@@ -8,1376 +8,1436 @@ Système : [[Scripts et moteur]]
 
 1371 éléments.
 
-Ces classes viennent de bibliothèques, pas du jeu. Elles sont listées ici, sans note à part.
+## C'est quoi, ces bibliothèques ?
 
-- `CefApp` : vtable `0x14695FD30`
-- `CefBaseRefCounted` : vtable `0x14695E078`
-- `CefBrowserProcessHandler` : vtable `0x14695FBD0`
-- `CefClient` : vtable `0x14695E2A0`
-- `CefContextMenuHandler` : vtable `0x14695E0A8`
-- `CefDisplayHandler` : vtable `0x14695E108`
-- `CefKeyboardHandler` : vtable `0x14695E190`
-- `CefLifeSpanHandler` : vtable `0x14695E1E0`
-- `CefLoadHandler` : vtable `0x14695E240`
-- `CefMainArgs` : vtable `0x14695D3B0`
-- `CefRect` : vtable `0x14695F180`
-- `CefRenderHandler` : vtable `0x14695F198`
-- `CefRenderProcessHandler` : vtable `0x14695FC88`
-- `CefV8Handler` : vtable `0x14695FC40`
-- `CefWindowInfo` : vtable `0x14695E060`
-- `Scaleform::AcquireInterface` : vtable `0x14647FA88`
-- `Scaleform::AmpMovieObjectDesc` : vtable `0x1466D6660`
-- `Scaleform::AmpServer` : vtable `0x1466D63E0`
-- `Scaleform::AmpStats` : vtable `0x1466DCDB0`
-- `Scaleform::BoolFormatter` : vtable `0x1466DD280`
-- `Scaleform::BufferedFile` : vtable `0x1466E1FD0`
-- `Scaleform::DefaultAcquireInterface` : vtable `0x1466D5E48`
-- `Scaleform::DefaultAmpServer` : vtable `0x1466D6678`
-- `Scaleform::DelegatedFile` : vtable `0x1466E1F00`
-- `Scaleform::DoubleFormatter` : vtable `0x1466DD3F0`
-- `Scaleform::Event` : vtable `0x1466D5EC8`
-- `Scaleform::File` : vtable `0x1466D96D8`
-- `Scaleform::FILEFile` : vtable `0x1466E7D40`
-- `Scaleform::FmtResource` : vtable `0x1466DD110`
-- `Scaleform::Formatter` : vtable `0x1466DD130`
-- `Scaleform::GFx::AMP::AmpFileWriter` : vtable `0x1466DF638`
-- `Scaleform::GFx::AMP::AmpStream` : vtable `0x1466E7670`
-- `Scaleform::GFx::AMP::AppControlMsgHandler` : vtable `0x1466DFC48`
-- `Scaleform::GFx::AMP::BaseMessageTypeDescriptor` : vtable `0x1466DFBD8`
-- `Scaleform::GFx::AMP::ConnStatusInterface` : vtable `0x1466E7528`
-- `Scaleform::GFx::AMP::FontRequestMsgHandler` : vtable `0x1466DFD08`
-- `Scaleform::GFx::AMP::FontVisitor` : vtable `0x1466DFB58`
-- `Scaleform::GFx::AMP::FunctionDesc` : vtable `0x1466DCE68`
-- `Scaleform::GFx::AMP::FuncTreeItem` : vtable `0x1466DCE98`
-- `Scaleform::GFx::AMP::ImageInfo` : vtable `0x1466DF700`
-- `Scaleform::GFx::AMP::ImageRequestMsgHandler` : vtable `0x1466DFCE8`
-- `Scaleform::GFx::AMP::IMessageHandler` : vtable `0x1466DF6A8`
-- `Scaleform::GFx::AMP::InitStateMsgHandler` : vtable `0x1466DFC68`
-- `Scaleform::GFx::AMP::Message` : vtable `0x1466E6918`
-- `Scaleform::GFx::AMP::MessageAppControl` : vtable `0x1466E6DB0`
-- `Scaleform::GFx::AMP::MessageCompressed` : vtable `0x1466E7348`
-- `Scaleform::GFx::AMP::MessageCurrentState` : vtable `0x1466E6A50`
-- `Scaleform::GFx::AMP::MessageFontData` : vtable `0x1466E6FA8`
-- `Scaleform::GFx::AMP::MessageFontRequest` : vtable `0x1466E6F48`
-- `Scaleform::GFx::AMP::MessageHeartbeat` : vtable `0x1466E72E8`
-- `Scaleform::GFx::AMP::MessageImageData` : vtable `0x1466E6ED8`
-- `Scaleform::GFx::AMP::MessageImageRequest` : vtable `0x1466E6E78`
-- `Scaleform::GFx::AMP::MessageInitState` : vtable `0x1466E6988`
-- `Scaleform::GFx::AMP::MessageLog` : vtable `0x1466E69E8`
-- `Scaleform::GFx::AMP::MessageObjectsReport` : vtable `0x1466E6C20`
-- `Scaleform::GFx::AMP::MessageObjectsReportRequest` : vtable `0x1466E6D50`
-- `Scaleform::GFx::AMP::MessagePort` : vtable `0x1466E6E10`
-- `Scaleform::GFx::AMP::MessageProfileFrame` : vtable `0x1466E6AD0`
-- `Scaleform::GFx::AMP::MessageSourceFile` : vtable `0x1466E6BB0`
-- `Scaleform::GFx::AMP::MessageSourceRequest` : vtable `0x1466E6CF0`
-- `Scaleform::GFx::AMP::MessageSwdFile` : vtable `0x1466E6B40`
-- `Scaleform::GFx::AMP::MessageSwdRequest` : vtable `0x1466E6C90`
-- `Scaleform::GFx::AMP::MessageTypeRegistry` : vtable `0x1466DFC10`
-- `Scaleform::GFx::AMP::MovieFunctionStats` : vtable `0x1466E4C38`
-- `Scaleform::GFx::AMP::MovieFunctionTreeStats` : vtable `0x1466E4C08`
-- `Scaleform::GFx::AMP::MovieInstructionStats` : vtable `0x1466E4BD8`
-- `Scaleform::GFx::AMP::MovieInstructionStats::ScriptBufferStats` : vtable `0x1466DCE38`
-- `Scaleform::GFx::AMP::MovieProfile` : vtable `0x1466E4C98`
-- `Scaleform::GFx::AMP::MovieProfile::MarkerInfo` : vtable `0x1466DCEB0`
-- `Scaleform::GFx::AMP::MovieSourceLineStats` : vtable `0x1466E4C68`
-- `Scaleform::GFx::AMP::ObjectsLog` : vtable `0x1466DFC28`
-- `Scaleform::GFx::AMP::ObjectsReportRequestMsgHandler` : vtable `0x1466DFCC8`
-- `Scaleform::GFx::AMP::ProfileFrame` : vtable `0x1466E4CC8`
-- `Scaleform::GFx::AMP::SendInterface` : vtable `0x1466DF6C8`
-- `Scaleform::GFx::AMP::SendThreadCallback` : vtable `0x1466DFB20`
-- `Scaleform::GFx::AMP::Server` : vtable `0x1466DF888`
-- `Scaleform::GFx::AMP::Server::RenderProfile` : vtable `0x1466DF870`
-- `Scaleform::GFx::AMP::Server::SourceFileInfo` : vtable `0x1466DF810`
-- `Scaleform::GFx::AMP::Server::SwdInfo` : vtable `0x1466DF7E0`
-- `Scaleform::GFx::AMP::Server::ViewProfile` : vtable `0x1466DF840`
-- `Scaleform::GFx::AMP::ServerState` : vtable `0x1466E4CF8`
-- `Scaleform::GFx::AMP::SourceRequestMsgHandler` : vtable `0x1466DFCA8`
-- `Scaleform::GFx::AMP::StatusChangedCallback` : vtable `0x1466E7570`
-- `Scaleform::GFx::AMP::SwdRequestMsgHandler` : vtable `0x1466DFC88`
-- `Scaleform::GFx::AMP::ThreadMgr` : vtable `0x1466E72D0`
-- `Scaleform::GFx::AMP::ViewStats` : vtable `0x1466DCF10`
-- `Scaleform::GFx::AMP::ViewStats::BufferInstructionTimes` : vtable `0x1466DCEF8`
-- `Scaleform::GFx::AS3::Abc::File` : vtable `0x1466EB348`
-- `Scaleform::GFx::AS3::AbcDataBuffer` : vtable `0x146A58790`
-- `Scaleform::GFx::AS3::ArrayBase` : vtable `0x146709820`
-- `Scaleform::GFx::AS3::AS3ByteArray_DIPixelProvider` : vtable `0x146725528`
-- `Scaleform::GFx::AS3::AS3Vectoruint_DIPixelProvider` : vtable `0x146725558`
-- `Scaleform::GFx::AS3::ASRefCountCollector` : vtable `0x1466EB468`
-- `Scaleform::GFx::AS3::ASVM` : vtable `0x1466EEFC8`
-- `Scaleform::GFx::AS3::ASVM::AbcFileWithMovieDef` : vtable `0x1466EEFB0`
-- `Scaleform::GFx::AS3::AvmBitmap` : vtable `0x1466ED1E0`
-- `Scaleform::GFx::AS3::AvmButton` : vtable `0x1466EF468`
-- `Scaleform::GFx::AS3::AvmDisplayObj` : vtable `0x1466ECC78`
-- `Scaleform::GFx::AS3::AvmDisplayObjContainer` : vtable `0x1466EDAF0`
-- `Scaleform::GFx::AS3::AvmInteractiveObj` : vtable `0x1466ED8E0`
-- `Scaleform::GFx::AS3::AvmLoader` : vtable `0x1466EF7C8`
-- `Scaleform::GFx::AS3::AvmMovieClip` : vtable `0x1466EE2C8`
-- `Scaleform::GFx::AS3::AvmSprite` : vtable `0x1466EDE30`
-- `Scaleform::GFx::AS3::AvmStage` : vtable `0x1466EEC48`
-- `Scaleform::GFx::AS3::AvmStaticText` : vtable `0x1466F0660`
-- `Scaleform::GFx::AS3::AvmTextField` : vtable `0x1466F0760`
-- `Scaleform::GFx::AS3::AvmTextField::CSSHolder` : vtable `0x14673BB40`
-- `Scaleform::GFx::AS3::BASlotFunctCalc` : vtable `0x1466EC2C8`
-- `Scaleform::GFx::AS3::BASlotFunctSrlzFixedName` : vtable `0x1466EC2E8`
-- `Scaleform::GFx::AS3::BASlotFunctSrlzFixedValue` : vtable `0x1466EC308`
-- `Scaleform::GFx::AS3::Class` : vtable `0x1466EB630`
-- `Scaleform::GFx::AS3::ClassCallConstruct` : vtable `0x1466F7D40`
-- `Scaleform::GFx::AS3::Classes::ClassClass` : vtable `0x1466F9200`
-- `Scaleform::GFx::AS3::Classes::fl::Array` : vtable `0x1466F96C0`
-- `Scaleform::GFx::AS3::Classes::fl::Boolean` : vtable `0x1466FAA20`
-- `Scaleform::GFx::AS3::Classes::fl::Catch` : vtable `0x1466F9B30`
-- `Scaleform::GFx::AS3::Classes::fl::Date` : vtable `0x1466FC110`
-- `Scaleform::GFx::AS3::Classes::fl::Domain` : vtable `0x1466FDE78`
-- `Scaleform::GFx::AS3::Classes::fl::Error` : vtable `0x1466FB548`
-- `Scaleform::GFx::AS3::Classes::fl::Function` : vtable `0x1466F8C78`
-- `Scaleform::GFx::AS3::Classes::fl::int_` : vtable `0x1466FA4C8`
-- `Scaleform::GFx::AS3::Classes::fl::Math` : vtable `0x1466FC370`
-- `Scaleform::GFx::AS3::Classes::fl::Namespace` : vtable `0x1466F9018`
-- `Scaleform::GFx::AS3::Classes::fl::Number` : vtable `0x1466FA200`
-- `Scaleform::GFx::AS3::Classes::fl::Object` : vtable `0x1466F80E0`
-- `Scaleform::GFx::AS3::Classes::fl::QName` : vtable `0x1466F9F08`
-- `Scaleform::GFx::AS3::Classes::fl::RegExp` : vtable `0x1466FB0A8`
-- `Scaleform::GFx::AS3::Classes::fl::String` : vtable `0x1466FACD0`
-- `Scaleform::GFx::AS3::Classes::fl::uint` : vtable `0x1466FA770`
-- `Scaleform::GFx::AS3::Classes::fl::XML` : vtable `0x1466FC8D0`
-- `Scaleform::GFx::AS3::Classes::fl::XMLList` : vtable `0x1466FD878`
-- `Scaleform::GFx::AS3::Classes::fl_accessibility::Accessibility` : vtable `0x1467313D8`
-- `Scaleform::GFx::AS3::Classes::fl_display::ActionScriptVersion` : vtable `0x146724308`
-- `Scaleform::GFx::AS3::Classes::fl_display::BitmapDataChannel` : vtable `0x146725908`
-- `Scaleform::GFx::AS3::Classes::fl_display::BlendMode` : vtable `0x1467253F0`
-- `Scaleform::GFx::AS3::Classes::fl_display::CapsStyle` : vtable `0x146725AF8`
-- `Scaleform::GFx::AS3::Classes::fl_display::GradientType` : vtable `0x146727168`
-- `Scaleform::GFx::AS3::Classes::fl_display::GraphicsPathCommand` : vtable `0x146728BF0`
-- `Scaleform::GFx::AS3::Classes::fl_display::GraphicsPathWinding` : vtable `0x146728DF0`
-- `Scaleform::GFx::AS3::Classes::fl_display::InterpolationMethod` : vtable `0x146729010`
-- `Scaleform::GFx::AS3::Classes::fl_display::JointStyle` : vtable `0x146729208`
-- `Scaleform::GFx::AS3::Classes::fl_display::LineScaleMode` : vtable `0x1467293F0`
-- `Scaleform::GFx::AS3::Classes::fl_display::LoaderInfo` : vtable `0x1467268A8`
-- `Scaleform::GFx::AS3::Classes::fl_display::PixelSnapping` : vtable `0x14672A528`
-- `Scaleform::GFx::AS3::Classes::fl_display::ShaderParameterType` : vtable `0x14672C358`
-- `Scaleform::GFx::AS3::Classes::fl_display::ShaderPrecision` : vtable `0x14672C5D8`
-- `Scaleform::GFx::AS3::Classes::fl_display::SpreadMethod` : vtable `0x14672AD78`
-- `Scaleform::GFx::AS3::Classes::fl_display::Stage` : vtable `0x1467264B0`
-- `Scaleform::GFx::AS3::Classes::fl_display::StageAlign` : vtable `0x14672B750`
-- `Scaleform::GFx::AS3::Classes::fl_display::StageDisplayState` : vtable `0x14672B948`
-- `Scaleform::GFx::AS3::Classes::fl_display::StageQuality` : vtable `0x14672BB58`
-- `Scaleform::GFx::AS3::Classes::fl_display::StageScaleMode` : vtable `0x14672BD68`
-- `Scaleform::GFx::AS3::Classes::fl_display::SWFVersion` : vtable `0x14672BF58`
-- `Scaleform::GFx::AS3::Classes::fl_events::AccelerometerEvent` : vtable `0x146714920`
-- `Scaleform::GFx::AS3::Classes::fl_events::ActivityEvent` : vtable `0x146715B68`
-- `Scaleform::GFx::AS3::Classes::fl_events::AppLifecycleEvent` : vtable `0x14671B618`
-- `Scaleform::GFx::AS3::Classes::fl_events::AsyncErrorEvent` : vtable `0x146715F98`
-- `Scaleform::GFx::AS3::Classes::fl_events::ContextMenuEvent` : vtable `0x1467161A0`
-- `Scaleform::GFx::AS3::Classes::fl_events::DataEvent` : vtable `0x1467163B8`
-- `Scaleform::GFx::AS3::Classes::fl_events::ErrorEvent` : vtable `0x146715548`
-- `Scaleform::GFx::AS3::Classes::fl_events::Event` : vtable `0x1467144F8`
-- `Scaleform::GFx::AS3::Classes::fl_events::EventDispatcher` : vtable `0x146714D40`
-- `Scaleform::GFx::AS3::Classes::fl_events::EventPhase` : vtable `0x146719D18`
-- `Scaleform::GFx::AS3::Classes::fl_events::FocusEvent` : vtable `0x146718668`
-- `Scaleform::GFx::AS3::Classes::fl_events::FullScreenEvent` : vtable `0x146719F98`
-- `Scaleform::GFx::AS3::Classes::fl_events::GeolocationEvent` : vtable `0x1467196C8`
-- `Scaleform::GFx::AS3::Classes::fl_events::GestureEvent` : vtable `0x1467171B0`
-- `Scaleform::GFx::AS3::Classes::fl_events::GesturePhase` : vtable `0x14671B1F8`
-- `Scaleform::GFx::AS3::Classes::fl_events::HTTPStatusEvent` : vtable `0x14671A1B0`
-- `Scaleform::GFx::AS3::Classes::fl_events::IMEEvent` : vtable `0x14671A5E0`
-- `Scaleform::GFx::AS3::Classes::fl_events::IOErrorEvent` : vtable `0x146718A78`
-- `Scaleform::GFx::AS3::Classes::fl_events::KeyboardEvent` : vtable `0x146717E48`
-- `Scaleform::GFx::AS3::Classes::fl_events::MouseEvent` : vtable `0x1467169A0`
-- `Scaleform::GFx::AS3::Classes::fl_events::NetStatusEvent` : vtable `0x146718E98`
-- `Scaleform::GFx::AS3::Classes::fl_events::PressAndTapGestureEvent` : vtable `0x146717A28`
-- `Scaleform::GFx::AS3::Classes::fl_events::ProgressEvent` : vtable `0x146718260`
-- `Scaleform::GFx::AS3::Classes::fl_events::SecurityErrorEvent` : vtable `0x14671A908`
-- `Scaleform::GFx::AS3::Classes::fl_events::StageOrientation` : vtable `0x14671BCA0`
-- `Scaleform::GFx::AS3::Classes::fl_events::StageOrientationEvent` : vtable `0x14671BA70`
-- `Scaleform::GFx::AS3::Classes::fl_events::StatusEvent` : vtable `0x1467192A8`
-- `Scaleform::GFx::AS3::Classes::fl_events::SyncEvent` : vtable `0x14671AB10`
-- `Scaleform::GFx::AS3::Classes::fl_events::TextEvent` : vtable `0x146715148`
-- `Scaleform::GFx::AS3::Classes::fl_events::TimerEvent` : vtable `0x14671AF18`
-- `Scaleform::GFx::AS3::Classes::fl_events::TouchEvent` : vtable `0x146716DA0`
-- `Scaleform::GFx::AS3::Classes::fl_events::TransformGestureEvent` : vtable `0x1467175E8`
-- `Scaleform::GFx::AS3::Classes::fl_events::UncaughtErrorEvent` : vtable `0x146715970`
-- `Scaleform::GFx::AS3::Classes::fl_external::ExternalInterface` : vtable `0x146A5A268`
-- `Scaleform::GFx::AS3::Classes::fl_filters::BitmapFilterQuality` : vtable `0x146743340`
-- `Scaleform::GFx::AS3::Classes::fl_filters::BitmapFilterType` : vtable `0x146743540`
-- `Scaleform::GFx::AS3::Classes::fl_filters::DisplacementMapFilterMode` : vtable `0x1467440B0`
-- `Scaleform::GFx::AS3::Classes::fl_geom::Point` : vtable `0x146735578`
-- `Scaleform::GFx::AS3::Classes::fl_geom::Utils3D` : vtable `0x146735FD0`
-- `Scaleform::GFx::AS3::Classes::fl_geom::Vector3D` : vtable `0x146734BA8`
-- `Scaleform::GFx::AS3::Classes::fl_gfx::DisplayObjectEx` : vtable `0x146A63650`
-- `Scaleform::GFx::AS3::Classes::fl_gfx::Extensions` : vtable `0x146A63040`
-- `Scaleform::GFx::AS3::Classes::fl_gfx::FocusManager` : vtable `0x146A62E00`
-- `Scaleform::GFx::AS3::Classes::fl_gfx::GamePad` : vtable `0x146A643E0`
-- `Scaleform::GFx::AS3::Classes::fl_gfx::GamePadAnalogEvent` : vtable `0x146A64800`
-- `Scaleform::GFx::AS3::Classes::fl_gfx::IMEEventEx` : vtable `0x146A65320`
-- `Scaleform::GFx::AS3::Classes::fl_gfx::IMEEx` : vtable `0x146A658B0`
-- `Scaleform::GFx::AS3::Classes::fl_gfx::InteractiveObjectEx` : vtable `0x146A63848`
-- `Scaleform::GFx::AS3::Classes::fl_gfx::MouseCursorEvent` : vtable `0x146A63458`
-- `Scaleform::GFx::AS3::Classes::fl_gfx::MouseEventEx` : vtable `0x146A63F10`
-- `Scaleform::GFx::AS3::Classes::fl_gfx::SystemEx` : vtable `0x146A62C18`
-- `Scaleform::GFx::AS3::Classes::fl_gfx::TextEventEx` : vtable `0x146A64F18`
-- `Scaleform::GFx::AS3::Classes::fl_gfx::TextFieldEx` : vtable `0x146A63A40`
-- `Scaleform::GFx::AS3::Classes::fl_media::Camera` : vtable `0x14673E228`
-- `Scaleform::GFx::AS3::Classes::fl_media::Microphone` : vtable `0x14673E6C0`
-- `Scaleform::GFx::AS3::Classes::fl_media::SoundMixer` : vtable `0x14673F798`
-- `Scaleform::GFx::AS3::Classes::fl_net::ObjectEncoding` : vtable `0x146706E70`
-- `Scaleform::GFx::AS3::Classes::fl_net::SharedObject` : vtable `0x146707328`
-- `Scaleform::GFx::AS3::Classes::fl_net::SharedObjectFlushStatus` : vtable `0x146707528`
-- `Scaleform::GFx::AS3::Classes::fl_net::URLLoaderDataFormat` : vtable `0x146708740`
-- `Scaleform::GFx::AS3::Classes::fl_net::URLRequestMethod` : vtable `0x146709058`
-- `Scaleform::GFx::AS3::Classes::fl_sensors::Accelerometer` : vtable `0x146A66E88`
-- `Scaleform::GFx::AS3::Classes::fl_system::ApplicationDomain` : vtable `0x14672E2E0`
-- `Scaleform::GFx::AS3::Classes::fl_system::Capabilities` : vtable `0x14672E4E8`
-- `Scaleform::GFx::AS3::Classes::fl_system::IME` : vtable `0x14672ECB8`
-- `Scaleform::GFx::AS3::Classes::fl_system::IMEConversionMode` : vtable `0x14672EF40`
-- `Scaleform::GFx::AS3::Classes::fl_system::Security` : vtable `0x14672F7F8`
-- `Scaleform::GFx::AS3::Classes::fl_system::SecurityDomain` : vtable `0x14672F348`
-- `Scaleform::GFx::AS3::Classes::fl_system::SecurityPanel` : vtable `0x14672FA90`
-- `Scaleform::GFx::AS3::Classes::fl_system::System` : vtable `0x14672FCC8`
-- `Scaleform::GFx::AS3::Classes::fl_text::AntiAliasType` : vtable `0x146739800`
-- `Scaleform::GFx::AS3::Classes::fl_text::Font` : vtable `0x146739EB0`
-- `Scaleform::GFx::AS3::Classes::fl_text::FontStyle` : vtable `0x14673A130`
-- `Scaleform::GFx::AS3::Classes::fl_text::FontType` : vtable `0x14673A318`
-- `Scaleform::GFx::AS3::Classes::fl_text::GridFitType` : vtable `0x14673A500`
-- `Scaleform::GFx::AS3::Classes::fl_text::TextColorType` : vtable `0x14673B100`
-- `Scaleform::GFx::AS3::Classes::fl_text::TextDisplayMode` : vtable `0x14673B308`
-- `Scaleform::GFx::AS3::Classes::fl_text::TextField` : vtable `0x14673B740`
-- `Scaleform::GFx::AS3::Classes::fl_text::TextFieldAutoSize` : vtable `0x14673BF08`
-- `Scaleform::GFx::AS3::Classes::fl_text::TextFieldType` : vtable `0x14673C0F8`
-- `Scaleform::GFx::AS3::Classes::fl_text::TextFormatAlign` : vtable `0x14673C2F0`
-- `Scaleform::GFx::AS3::Classes::fl_text::TextRenderer` : vtable `0x14673C4E0`
-- `Scaleform::GFx::AS3::Classes::fl_ui::Keyboard` : vtable `0x146A5E9A0`
-- `Scaleform::GFx::AS3::Classes::fl_ui::KeyLocation` : vtable `0x146A5EE28`
-- `Scaleform::GFx::AS3::Classes::fl_ui::Mouse` : vtable `0x146A5F010`
-- `Scaleform::GFx::AS3::Classes::fl_ui::MouseCursor` : vtable `0x146A5F248`
-- `Scaleform::GFx::AS3::Classes::fl_ui::Multitouch` : vtable `0x146A5F438`
-- `Scaleform::GFx::AS3::Classes::fl_ui::MultitouchInputMode` : vtable `0x146A5F658`
-- `Scaleform::GFx::AS3::Classes::fl_utils::ByteArray` : vtable `0x14670CDE8`
-- `Scaleform::GFx::AS3::Classes::fl_utils::Endian` : vtable `0x14670D4D0`
-- `Scaleform::GFx::AS3::Classes::fl_vec::Vector` : vtable `0x1467096E8`
-- `Scaleform::GFx::AS3::Classes::fl_vec::Vector_double` : vtable `0x14670A438`
-- `Scaleform::GFx::AS3::Classes::fl_vec::Vector_int` : vtable `0x146709BD0`
-- `Scaleform::GFx::AS3::Classes::fl_vec::Vector_object` : vtable `0x14670AC28`
-- `Scaleform::GFx::AS3::Classes::fl_vec::Vector_String` : vtable `0x14670A830`
-- `Scaleform::GFx::AS3::Classes::fl_vec::Vector_uint` : vtable `0x14670A000`
-- `Scaleform::GFx::AS3::Classes::fl_xml::XMLNodeType` : vtable `0x146A66900`
-- `Scaleform::GFx::AS3::Classes::UDBase` : vtable `0x1466EBFE8`
-- `Scaleform::GFx::AS3::Classes::UserDefined` : vtable `0x1466FE6D8`
-- `Scaleform::GFx::AS3::ClassTraits::ClassClass` : vtable `0x1466F9320`
-- `Scaleform::GFx::AS3::ClassTraits::fl::ArgumentError` : vtable `0x1466FBDC8`
-- `Scaleform::GFx::AS3::ClassTraits::fl::Array` : vtable `0x1466F9618`
-- `Scaleform::GFx::AS3::ClassTraits::fl::Boolean` : vtable `0x1466FA970`
-- `Scaleform::GFx::AS3::ClassTraits::fl::Catch` : vtable `0x1466F9A88`
-- `Scaleform::GFx::AS3::ClassTraits::fl::Date` : vtable `0x1466FC068`
-- `Scaleform::GFx::AS3::ClassTraits::fl::DefinitionError` : vtable `0x1466FB6D0`
-- `Scaleform::GFx::AS3::ClassTraits::fl::Domain` : vtable `0x1466FDDD0`
-- `Scaleform::GFx::AS3::ClassTraits::fl::Error` : vtable `0x1466FB4A0`
-- `Scaleform::GFx::AS3::ClassTraits::fl::EvalError` : vtable `0x1466FB788`
-- `Scaleform::GFx::AS3::ClassTraits::fl::Function` : vtable `0x1466F8BE8`
-- `Scaleform::GFx::AS3::ClassTraits::fl::int_` : vtable `0x1466FA420`
-- `Scaleform::GFx::AS3::ClassTraits::fl::Math` : vtable `0x1466FC2C8`
-- `Scaleform::GFx::AS3::ClassTraits::fl::Namespace` : vtable `0x1466F8F68`
-- `Scaleform::GFx::AS3::ClassTraits::fl::Number` : vtable `0x1466FA158`
-- `Scaleform::GFx::AS3::ClassTraits::fl::Object` : vtable `0x1466F8038`
-- `Scaleform::GFx::AS3::ClassTraits::fl::QName` : vtable `0x1466F9E60`
-- `Scaleform::GFx::AS3::ClassTraits::fl::RangeError` : vtable `0x1466FB838`
-- `Scaleform::GFx::AS3::ClassTraits::fl::ReferenceError` : vtable `0x1466FB8E8`
-- `Scaleform::GFx::AS3::ClassTraits::fl::RegExp` : vtable `0x1466FB000`
-- `Scaleform::GFx::AS3::ClassTraits::fl::SecurityError` : vtable `0x1466FB9A0`
-- `Scaleform::GFx::AS3::ClassTraits::fl::String` : vtable `0x1466FAC28`
-- `Scaleform::GFx::AS3::ClassTraits::fl::SyntaxError` : vtable `0x1466FBA50`
-- `Scaleform::GFx::AS3::ClassTraits::fl::TypeError` : vtable `0x1466FBB00`
-- `Scaleform::GFx::AS3::ClassTraits::fl::uint` : vtable `0x1466FA6C8`
-- `Scaleform::GFx::AS3::ClassTraits::fl::UninitializedError` : vtable `0x1466FBD10`
-- `Scaleform::GFx::AS3::ClassTraits::fl::URIError` : vtable `0x1466FBBB0`
-- `Scaleform::GFx::AS3::ClassTraits::fl::VerifyError` : vtable `0x1466FBC60`
-- `Scaleform::GFx::AS3::ClassTraits::fl::void_` : vtable `0x1466FB200`
-- `Scaleform::GFx::AS3::ClassTraits::fl::XML` : vtable `0x1466FC828`
-- `Scaleform::GFx::AS3::ClassTraits::fl::XMLList` : vtable `0x1466FD7C8`
-- `Scaleform::GFx::AS3::ClassTraits::fl_accessibility::Accessibility` : vtable `0x146731328`
-- `Scaleform::GFx::AS3::ClassTraits::fl_accessibility::AccessibilityImplementation` : vtable `0x146731750`
-- `Scaleform::GFx::AS3::ClassTraits::fl_accessibility::AccessibilityProperties` : vtable `0x146731A40`
-- `Scaleform::GFx::AS3::ClassTraits::fl_accessibility::ISearchableText` : vtable `0x1467311B8`
-- `Scaleform::GFx::AS3::ClassTraits::fl_accessibility::ISimpleTextSelection` : vtable `0x146731270`
-- `Scaleform::GFx::AS3::ClassTraits::fl_display::ActionScriptVersion` : vtable `0x146724250`
-- `Scaleform::GFx::AS3::ClassTraits::fl_display::AVM1Movie` : vtable `0x146724970`
-- `Scaleform::GFx::AS3::ClassTraits::fl_display::Bitmap` : vtable `0x146724EE8`
-- `Scaleform::GFx::AS3::ClassTraits::fl_display::BitmapData` : vtable `0x146724C20`
-- `Scaleform::GFx::AS3::ClassTraits::fl_display::BitmapDataChannel` : vtable `0x146725850`
-- `Scaleform::GFx::AS3::ClassTraits::fl_display::BlendMode` : vtable `0x146725340`
-- `Scaleform::GFx::AS3::ClassTraits::fl_display::CapsStyle` : vtable `0x146725A48`
-- `Scaleform::GFx::AS3::ClassTraits::fl_display::DisplayObject` : vtable `0x1467246A8`
-- `Scaleform::GFx::AS3::ClassTraits::fl_display::DisplayObjectContainer` : vtable `0x146725E70`
-- `Scaleform::GFx::AS3::ClassTraits::fl_display::FrameLabel` : vtable `0x146727008`
-- `Scaleform::GFx::AS3::ClassTraits::fl_display::GradientType` : vtable `0x1467270B8`
-- `Scaleform::GFx::AS3::ClassTraits::fl_display::Graphics` : vtable `0x1467274B8`
-- `Scaleform::GFx::AS3::ClassTraits::fl_display::GraphicsBitmapFill` : vtable `0x146727998`
-- `Scaleform::GFx::AS3::ClassTraits::fl_display::GraphicsEndFill` : vtable `0x146727C60`
-- `Scaleform::GFx::AS3::ClassTraits::fl_display::GraphicsGradientFill` : vtable `0x146727F38`
-- `Scaleform::GFx::AS3::ClassTraits::fl_display::GraphicsPath` : vtable `0x146728200`
-- `Scaleform::GFx::AS3::ClassTraits::fl_display::GraphicsPathCommand` : vtable `0x146728B38`
-- `Scaleform::GFx::AS3::ClassTraits::fl_display::GraphicsPathWinding` : vtable `0x146728D38`
-- `Scaleform::GFx::AS3::ClassTraits::fl_display::GraphicsSolidFill` : vtable `0x1467284C8`
-- `Scaleform::GFx::AS3::ClassTraits::fl_display::GraphicsStroke` : vtable `0x146728790`
-- `Scaleform::GFx::AS3::ClassTraits::fl_display::IBitmapDrawable` : vtable `0x146725288`
-- `Scaleform::GFx::AS3::ClassTraits::fl_display::IGraphicsData` : vtable `0x146727568`
-- `Scaleform::GFx::AS3::ClassTraits::fl_display::IGraphicsFill` : vtable `0x146727618`
-- `Scaleform::GFx::AS3::ClassTraits::fl_display::IGraphicsPath` : vtable `0x1467276C8`
-- `Scaleform::GFx::AS3::ClassTraits::fl_display::InteractiveObject` : vtable `0x1467251C0`
-- `Scaleform::GFx::AS3::ClassTraits::fl_display::InterpolationMethod` : vtable `0x146728F58`
-- `Scaleform::GFx::AS3::ClassTraits::fl_display::JointStyle` : vtable `0x146729158`
-- `Scaleform::GFx::AS3::ClassTraits::fl_display::LineScaleMode` : vtable `0x146729340`
-- `Scaleform::GFx::AS3::ClassTraits::fl_display::Loader` : vtable `0x146726148`
-- `Scaleform::GFx::AS3::ClassTraits::fl_display::LoaderInfo` : vtable `0x1467267F8`
-- `Scaleform::GFx::AS3::ClassTraits::fl_display::MorphShape` : vtable `0x146729B40`
-- `Scaleform::GFx::AS3::ClassTraits::fl_display::MovieClip` : vtable `0x14672A108`
-- `Scaleform::GFx::AS3::ClassTraits::fl_display::PixelSnapping` : vtable `0x14672A478`
-- `Scaleform::GFx::AS3::ClassTraits::fl_display::Scene` : vtable `0x14672A3B8`
-- `Scaleform::GFx::AS3::ClassTraits::fl_display::Shader` : vtable `0x14672C140`
-- `Scaleform::GFx::AS3::ClassTraits::fl_display::ShaderData` : vtable `0x14672C090`
-- `Scaleform::GFx::AS3::ClassTraits::fl_display::ShaderInput` : vtable `0x14672C7D0`
-- `Scaleform::GFx::AS3::ClassTraits::fl_display::ShaderJob` : vtable `0x14672C720`
-- `Scaleform::GFx::AS3::ClassTraits::fl_display::ShaderParameter` : vtable `0x14672C1E8`
-- `Scaleform::GFx::AS3::ClassTraits::fl_display::ShaderParameterType` : vtable `0x14672C2A0`
-- `Scaleform::GFx::AS3::ClassTraits::fl_display::ShaderPrecision` : vtable `0x14672C520`
-- `Scaleform::GFx::AS3::ClassTraits::fl_display::Shape` : vtable `0x14672A8A0`
-- `Scaleform::GFx::AS3::ClassTraits::fl_display::SimpleButton` : vtable `0x14672AB70`
-- `Scaleform::GFx::AS3::ClassTraits::fl_display::SpreadMethod` : vtable `0x14672ACC8`
-- `Scaleform::GFx::AS3::ClassTraits::fl_display::Sprite` : vtable `0x146729E28`
-- `Scaleform::GFx::AS3::ClassTraits::fl_display::Stage` : vtable `0x146726408`
-- `Scaleform::GFx::AS3::ClassTraits::fl_display::StageAlign` : vtable `0x14672B6A0`
-- `Scaleform::GFx::AS3::ClassTraits::fl_display::StageDisplayState` : vtable `0x14672B890`
-- `Scaleform::GFx::AS3::ClassTraits::fl_display::StageQuality` : vtable `0x14672BAA8`
-- `Scaleform::GFx::AS3::ClassTraits::fl_display::StageScaleMode` : vtable `0x14672BCB0`
-- `Scaleform::GFx::AS3::ClassTraits::fl_display::SWFVersion` : vtable `0x14672BEA8`
-- `Scaleform::GFx::AS3::ClassTraits::fl_errors::EOFError` : vtable `0x146730538`
-- `Scaleform::GFx::AS3::ClassTraits::fl_errors::IllegalOperationError` : vtable `0x146730310`
-- `Scaleform::GFx::AS3::ClassTraits::fl_errors::InvalidSWFError` : vtable `0x1467303D0`
-- `Scaleform::GFx::AS3::ClassTraits::fl_errors::IOError` : vtable `0x146730488`
-- `Scaleform::GFx::AS3::ClassTraits::fl_errors::MemoryError` : vtable `0x1467305E8`
-- `Scaleform::GFx::AS3::ClassTraits::fl_errors::ScriptTimeoutError` : vtable `0x146730698`
-- `Scaleform::GFx::AS3::ClassTraits::fl_errors::StackOverflowError` : vtable `0x146730750`
-- `Scaleform::GFx::AS3::ClassTraits::fl_events::AccelerometerEvent` : vtable `0x146714868`
-- `Scaleform::GFx::AS3::ClassTraits::fl_events::ActivityEvent` : vtable `0x146715AB8`
-- `Scaleform::GFx::AS3::ClassTraits::fl_events::AppLifecycleEvent` : vtable `0x14671B560`
-- `Scaleform::GFx::AS3::ClassTraits::fl_events::AsyncErrorEvent` : vtable `0x146715EE0`
-- `Scaleform::GFx::AS3::ClassTraits::fl_events::ContextMenuEvent` : vtable `0x1467160E8`
-- `Scaleform::GFx::AS3::ClassTraits::fl_events::DataEvent` : vtable `0x146716308`
-- `Scaleform::GFx::AS3::ClassTraits::fl_events::ErrorEvent` : vtable `0x146715498`
-- `Scaleform::GFx::AS3::ClassTraits::fl_events::Event` : vtable `0x146714450`
-- `Scaleform::GFx::AS3::ClassTraits::fl_events::EventDispatcher` : vtable `0x146714C88`
-- `Scaleform::GFx::AS3::ClassTraits::fl_events::EventPhase` : vtable `0x146719C68`
-- `Scaleform::GFx::AS3::ClassTraits::fl_events::FocusEvent` : vtable `0x1467185B8`
-- `Scaleform::GFx::AS3::ClassTraits::fl_events::FullScreenEvent` : vtable `0x146719EE0`
-- `Scaleform::GFx::AS3::ClassTraits::fl_events::GeolocationEvent` : vtable `0x146719610`
-- `Scaleform::GFx::AS3::ClassTraits::fl_events::GestureEvent` : vtable `0x146717100`
-- `Scaleform::GFx::AS3::ClassTraits::fl_events::GesturePhase` : vtable `0x14671B148`
-- `Scaleform::GFx::AS3::ClassTraits::fl_events::HTTPStatusEvent` : vtable `0x14671A0F8`
-- `Scaleform::GFx::AS3::ClassTraits::fl_events::IEventDispatcher` : vtable `0x146719808`
-- `Scaleform::GFx::AS3::ClassTraits::fl_events::IMEEvent` : vtable `0x14671A530`
-- `Scaleform::GFx::AS3::ClassTraits::fl_events::IOErrorEvent` : vtable `0x1467189C8`
-- `Scaleform::GFx::AS3::ClassTraits::fl_events::KeyboardEvent` : vtable `0x146717D98`
-- `Scaleform::GFx::AS3::ClassTraits::fl_events::MouseEvent` : vtable `0x1467168F0`
-- `Scaleform::GFx::AS3::ClassTraits::fl_events::NetStatusEvent` : vtable `0x146718DE0`
-- `Scaleform::GFx::AS3::ClassTraits::fl_events::PressAndTapGestureEvent` : vtable `0x146717968`
-- `Scaleform::GFx::AS3::ClassTraits::fl_events::ProgressEvent` : vtable `0x1467181B0`
-- `Scaleform::GFx::AS3::ClassTraits::fl_events::SecurityErrorEvent` : vtable `0x14671A850`
-- `Scaleform::GFx::AS3::ClassTraits::fl_events::StageOrientation` : vtable `0x14671BBE8`
-- `Scaleform::GFx::AS3::ClassTraits::fl_events::StageOrientationEvent` : vtable `0x14671B9B0`
-- `Scaleform::GFx::AS3::ClassTraits::fl_events::StatusEvent` : vtable `0x1467191F8`
-- `Scaleform::GFx::AS3::ClassTraits::fl_events::SyncEvent` : vtable `0x14671AA60`
-- `Scaleform::GFx::AS3::ClassTraits::fl_events::TextEvent` : vtable `0x146715098`
-- `Scaleform::GFx::AS3::ClassTraits::fl_events::TimerEvent` : vtable `0x14671AE68`
-- `Scaleform::GFx::AS3::ClassTraits::fl_events::TouchEvent` : vtable `0x146716CF0`
-- `Scaleform::GFx::AS3::ClassTraits::fl_events::TransformGestureEvent` : vtable `0x146717528`
-- `Scaleform::GFx::AS3::ClassTraits::fl_events::UncaughtErrorEvent` : vtable `0x1467158B8`
-- `Scaleform::GFx::AS3::ClassTraits::fl_events::UncaughtErrorEvents` : vtable `0x146719AF0`
-- `Scaleform::GFx::AS3::ClassTraits::fl_external::ExternalInterface` : vtable `0x146A5A1B0`
-- `Scaleform::GFx::AS3::ClassTraits::fl_filters::BevelFilter` : vtable `0x146743158`
-- `Scaleform::GFx::AS3::ClassTraits::fl_filters::BitmapFilter` : vtable `0x146742E90`
-- `Scaleform::GFx::AS3::ClassTraits::fl_filters::BitmapFilterQuality` : vtable `0x146743288`
-- `Scaleform::GFx::AS3::ClassTraits::fl_filters::BitmapFilterType` : vtable `0x146743488`
-- `Scaleform::GFx::AS3::ClassTraits::fl_filters::BlurFilter` : vtable `0x146743880`
-- `Scaleform::GFx::AS3::ClassTraits::fl_filters::ColorMatrixFilter` : vtable `0x146743B70`
-- `Scaleform::GFx::AS3::ClassTraits::fl_filters::ConvolutionFilter` : vtable `0x146743C58`
-- `Scaleform::GFx::AS3::ClassTraits::fl_filters::DisplacementMapFilter` : vtable `0x146743F30`
-- `Scaleform::GFx::AS3::ClassTraits::fl_filters::DisplacementMapFilterMode` : vtable `0x146743FF0`
-- `Scaleform::GFx::AS3::ClassTraits::fl_filters::DropShadowFilter` : vtable `0x146744418`
-- `Scaleform::GFx::AS3::ClassTraits::fl_filters::GlowFilter` : vtable `0x1467446F8`
-- `Scaleform::GFx::AS3::ClassTraits::fl_filters::GradientBevelFilter` : vtable `0x1467449F0`
-- `Scaleform::GFx::AS3::ClassTraits::fl_filters::GradientGlowFilter` : vtable `0x146744CF8`
-- `Scaleform::GFx::AS3::ClassTraits::fl_filters::ShaderFilter` : vtable `0x146744DE0`
-- `Scaleform::GFx::AS3::ClassTraits::fl_geom::ColorTransform` : vtable `0x1467347A0`
-- `Scaleform::GFx::AS3::ClassTraits::fl_geom::Matrix` : vtable `0x146735230`
-- `Scaleform::GFx::AS3::ClassTraits::fl_geom::Matrix3D` : vtable `0x146734EF8`
-- `Scaleform::GFx::AS3::ClassTraits::fl_geom::PerspectiveProjection` : vtable `0x1467358E8`
-- `Scaleform::GFx::AS3::ClassTraits::fl_geom::Point` : vtable `0x1467354D0`
-- `Scaleform::GFx::AS3::ClassTraits::fl_geom::Rectangle` : vtable `0x146735BA8`
-- `Scaleform::GFx::AS3::ClassTraits::fl_geom::Transform` : vtable `0x146735E60`
-- `Scaleform::GFx::AS3::ClassTraits::fl_geom::Utils3D` : vtable `0x146735F20`
-- `Scaleform::GFx::AS3::ClassTraits::fl_geom::Vector3D` : vtable `0x146734AF8`
-- `Scaleform::GFx::AS3::ClassTraits::fl_gfx::DisplayObjectEx` : vtable `0x146A63598`
-- `Scaleform::GFx::AS3::ClassTraits::fl_gfx::Extensions` : vtable `0x146A62F90`
-- `Scaleform::GFx::AS3::ClassTraits::fl_gfx::FocusEventEx` : vtable `0x146A64B98`
-- `Scaleform::GFx::AS3::ClassTraits::fl_gfx::FocusManager` : vtable `0x146A62D50`
-- `Scaleform::GFx::AS3::ClassTraits::fl_gfx::GamePad` : vtable `0x146A64330`
-- `Scaleform::GFx::AS3::ClassTraits::fl_gfx::GamePadAnalogEvent` : vtable `0x146A64748`
-- `Scaleform::GFx::AS3::ClassTraits::fl_gfx::IMECandidateListStyle` : vtable `0x146A65748`
-- `Scaleform::GFx::AS3::ClassTraits::fl_gfx::IMEEventEx` : vtable `0x146A65270`
-- `Scaleform::GFx::AS3::ClassTraits::fl_gfx::IMEEx` : vtable `0x146A65808`
-- `Scaleform::GFx::AS3::ClassTraits::fl_gfx::InteractiveObjectEx` : vtable `0x146A63790`
-- `Scaleform::GFx::AS3::ClassTraits::fl_gfx::KeyboardEventEx` : vtable `0x146A64278`
-- `Scaleform::GFx::AS3::ClassTraits::fl_gfx::MouseCursorEvent` : vtable `0x146A633A0`
-- `Scaleform::GFx::AS3::ClassTraits::fl_gfx::MouseEventEx` : vtable `0x146A63E60`
-- `Scaleform::GFx::AS3::ClassTraits::fl_gfx::SystemEx` : vtable `0x146A62B68`
-- `Scaleform::GFx::AS3::ClassTraits::fl_gfx::TextEventEx` : vtable `0x146A64E68`
-- `Scaleform::GFx::AS3::ClassTraits::fl_gfx::TextFieldEx` : vtable `0x146A63990`
-- `Scaleform::GFx::AS3::ClassTraits::fl_media::Camera` : vtable `0x14673E180`
-- `Scaleform::GFx::AS3::ClassTraits::fl_media::ID3Info` : vtable `0x14673E560`
-- `Scaleform::GFx::AS3::ClassTraits::fl_media::Microphone` : vtable `0x14673E610`
-- `Scaleform::GFx::AS3::ClassTraits::fl_media::Sound` : vtable `0x14673EF90`
-- `Scaleform::GFx::AS3::ClassTraits::fl_media::SoundChannel` : vtable `0x14673ECD8`
-- `Scaleform::GFx::AS3::ClassTraits::fl_media::SoundLoaderContext` : vtable `0x14673F250`
-- `Scaleform::GFx::AS3::ClassTraits::fl_media::SoundMixer` : vtable `0x14673F6E8`
-- `Scaleform::GFx::AS3::ClassTraits::fl_media::SoundTransform` : vtable `0x14673EA08`
-- `Scaleform::GFx::AS3::ClassTraits::fl_net::FileFilter` : vtable `0x1467059A0`
-- `Scaleform::GFx::AS3::ClassTraits::fl_net::FileReference` : vtable `0x146705C68`
-- `Scaleform::GFx::AS3::ClassTraits::fl_net::FileReferenceList` : vtable `0x146706290`
-- `Scaleform::GFx::AS3::ClassTraits::fl_net::IDynamicPropertyOutput` : vtable `0x146706348`
-- `Scaleform::GFx::AS3::ClassTraits::fl_net::IDynamicPropertyWriter` : vtable `0x146706408`
-- `Scaleform::GFx::AS3::ClassTraits::fl_net::LocalConnection` : vtable `0x1467064C8`
-- `Scaleform::GFx::AS3::ClassTraits::fl_net::NetConnection` : vtable `0x146706798`
-- `Scaleform::GFx::AS3::ClassTraits::fl_net::ObjectEncoding` : vtable `0x146706DB8`
-- `Scaleform::GFx::AS3::ClassTraits::fl_net::Responder` : vtable `0x146706FB0`
-- `Scaleform::GFx::AS3::ClassTraits::fl_net::SharedObject` : vtable `0x146707278`
-- `Scaleform::GFx::AS3::ClassTraits::fl_net::SharedObjectFlushStatus` : vtable `0x146707468`
-- `Scaleform::GFx::AS3::ClassTraits::fl_net::Socket` : vtable `0x146707DF8`
-- `Scaleform::GFx::AS3::ClassTraits::fl_net::URLLoader` : vtable `0x1467082B0`
-- `Scaleform::GFx::AS3::ClassTraits::fl_net::URLLoaderDataFormat` : vtable `0x146708688`
-- `Scaleform::GFx::AS3::ClassTraits::fl_net::URLRequest` : vtable `0x146705F18`
-- `Scaleform::GFx::AS3::ClassTraits::fl_net::URLRequestHeader` : vtable `0x146708EE8`
-- `Scaleform::GFx::AS3::ClassTraits::fl_net::URLRequestMethod` : vtable `0x146708FA0`
-- `Scaleform::GFx::AS3::ClassTraits::fl_net::URLStream` : vtable `0x146709198`
-- `Scaleform::GFx::AS3::ClassTraits::fl_net::URLVariables` : vtable `0x146708568`
-- `Scaleform::GFx::AS3::ClassTraits::fl_net::XMLSocket` : vtable `0x146709248`
-- `Scaleform::GFx::AS3::ClassTraits::fl_sensors::Accelerometer` : vtable `0x146A66DD8`
-- `Scaleform::GFx::AS3::ClassTraits::fl_system::ApplicationDomain` : vtable `0x14672E228`
-- `Scaleform::GFx::AS3::ClassTraits::fl_system::Capabilities` : vtable `0x14672E438`
-- `Scaleform::GFx::AS3::ClassTraits::fl_system::IME` : vtable `0x14672EC10`
-- `Scaleform::GFx::AS3::ClassTraits::fl_system::IMEConversionMode` : vtable `0x14672EE88`
-- `Scaleform::GFx::AS3::ClassTraits::fl_system::LoaderContext` : vtable `0x14672F698`
-- `Scaleform::GFx::AS3::ClassTraits::fl_system::Security` : vtable `0x14672F748`
-- `Scaleform::GFx::AS3::ClassTraits::fl_system::SecurityDomain` : vtable `0x14672F290`
-- `Scaleform::GFx::AS3::ClassTraits::fl_system::SecurityPanel` : vtable `0x14672F9E0`
-- `Scaleform::GFx::AS3::ClassTraits::fl_system::System` : vtable `0x14672FC20`
-- `Scaleform::GFx::AS3::ClassTraits::fl_text::AntiAliasType` : vtable `0x146739750`
-- `Scaleform::GFx::AS3::ClassTraits::fl_text::CSMSettings` : vtable `0x146739B58`
-- `Scaleform::GFx::AS3::ClassTraits::fl_text::Font` : vtable `0x146739E08`
-- `Scaleform::GFx::AS3::ClassTraits::fl_text::FontStyle` : vtable `0x14673A080`
-- `Scaleform::GFx::AS3::ClassTraits::fl_text::FontType` : vtable `0x14673A268`
-- `Scaleform::GFx::AS3::ClassTraits::fl_text::GridFitType` : vtable `0x14673A450`
-- `Scaleform::GFx::AS3::ClassTraits::fl_text::StaticText` : vtable `0x14673A890`
-- `Scaleform::GFx::AS3::ClassTraits::fl_text::StyleSheet` : vtable `0x14673ABB0`
-- `Scaleform::GFx::AS3::ClassTraits::fl_text::TextColorType` : vtable `0x14673B050`
-- `Scaleform::GFx::AS3::ClassTraits::fl_text::TextDisplayMode` : vtable `0x14673B250`
-- `Scaleform::GFx::AS3::ClassTraits::fl_text::TextField` : vtable `0x14673B690`
-- `Scaleform::GFx::AS3::ClassTraits::fl_text::TextFieldAutoSize` : vtable `0x14673BE50`
-- `Scaleform::GFx::AS3::ClassTraits::fl_text::TextFieldType` : vtable `0x14673C048`
-- `Scaleform::GFx::AS3::ClassTraits::fl_text::TextFormat` : vtable `0x14673AE60`
-- `Scaleform::GFx::AS3::ClassTraits::fl_text::TextFormatAlign` : vtable `0x14673C238`
-- `Scaleform::GFx::AS3::ClassTraits::fl_text::TextLineMetrics` : vtable `0x14673BA88`
-- `Scaleform::GFx::AS3::ClassTraits::fl_text::TextRenderer` : vtable `0x14673C430`
-- `Scaleform::GFx::AS3::ClassTraits::fl_text::TextSnapshot` : vtable `0x14673C828`
-- `Scaleform::GFx::AS3::ClassTraits::fl_ui::ContextMenu` : vtable `0x146A5E5F8`
-- `Scaleform::GFx::AS3::ClassTraits::fl_ui::ContextMenuBuiltInItems` : vtable `0x146A5DF80`
-- `Scaleform::GFx::AS3::ClassTraits::fl_ui::ContextMenuClipboardItems` : vtable `0x146A5E268`
-- `Scaleform::GFx::AS3::ClassTraits::fl_ui::ContextMenuItem` : vtable `0x146A5E328`
-- `Scaleform::GFx::AS3::ClassTraits::fl_ui::Keyboard` : vtable `0x146A5E8F0`
-- `Scaleform::GFx::AS3::ClassTraits::fl_ui::KeyLocation` : vtable `0x146A5ED78`
-- `Scaleform::GFx::AS3::ClassTraits::fl_ui::Mouse` : vtable `0x146A5EF68`
-- `Scaleform::GFx::AS3::ClassTraits::fl_ui::MouseCursor` : vtable `0x146A5F198`
-- `Scaleform::GFx::AS3::ClassTraits::fl_ui::Multitouch` : vtable `0x146A5F388`
-- `Scaleform::GFx::AS3::ClassTraits::fl_ui::MultitouchInputMode` : vtable `0x146A5F5A0`
-- `Scaleform::GFx::AS3::ClassTraits::fl_utils::ByteArray` : vtable `0x14670CD38`
-- `Scaleform::GFx::AS3::ClassTraits::fl_utils::Dictionary` : vtable `0x14670D120`
-- `Scaleform::GFx::AS3::ClassTraits::fl_utils::Endian` : vtable `0x14670D428`
-- `Scaleform::GFx::AS3::ClassTraits::fl_utils::IDataInput` : vtable `0x14670D608`
-- `Scaleform::GFx::AS3::ClassTraits::fl_utils::IDataOutput` : vtable `0x14670D6B8`
-- `Scaleform::GFx::AS3::ClassTraits::fl_utils::IExternalizable` : vtable `0x14670D1D0`
-- `Scaleform::GFx::AS3::ClassTraits::fl_utils::Proxy` : vtable `0x14670D960`
-- `Scaleform::GFx::AS3::ClassTraits::fl_utils::Timer` : vtable `0x14670DC88`
-- `Scaleform::GFx::AS3::ClassTraits::fl_vec::Vector` : vtable `0x146709640`
-- `Scaleform::GFx::AS3::ClassTraits::fl_vec::Vector_double` : vtable `0x14670A388`
-- `Scaleform::GFx::AS3::ClassTraits::fl_vec::Vector_int` : vtable `0x146709B20`
-- `Scaleform::GFx::AS3::ClassTraits::fl_vec::Vector_object` : vtable `0x14670AB78`
-- `Scaleform::GFx::AS3::ClassTraits::fl_vec::Vector_String` : vtable `0x14670A780`
-- `Scaleform::GFx::AS3::ClassTraits::fl_vec::Vector_uint` : vtable `0x146709F50`
-- `Scaleform::GFx::AS3::ClassTraits::fl_xml::XMLDocument` : vtable `0x146A667A0`
-- `Scaleform::GFx::AS3::ClassTraits::fl_xml::XMLNode` : vtable `0x146A664E8`
-- `Scaleform::GFx::AS3::ClassTraits::fl_xml::XMLNodeType` : vtable `0x146A66850`
-- `Scaleform::GFx::AS3::ClassTraits::Traits` : vtable `0x1466EB800`
-- `Scaleform::GFx::AS3::ClassTraits::UserDefined` : vtable `0x1466FE628`
-- `Scaleform::GFx::AS3::dbg::CLIEngine` : vtable `0x146701C60`
-- `Scaleform::GFx::AS3::dbg::ClnEngine` : vtable `0x146701D48`
-- `Scaleform::GFx::AS3::dbg::CmdBackTrace` : vtable `0x146701690`
-- `Scaleform::GFx::AS3::dbg::CmdBreak` : vtable `0x1467016D0`
-- `Scaleform::GFx::AS3::dbg::CmdCatch` : vtable `0x1467016F0`
-- `Scaleform::GFx::AS3::dbg::CmdClear` : vtable `0x146701738`
-- `Scaleform::GFx::AS3::dbg::CmdCommands` : vtable `0x1467017C8`
-- `Scaleform::GFx::AS3::dbg::CmdCondition` : vtable `0x146701760`
-- `Scaleform::GFx::AS3::dbg::CmdContinue` : vtable `0x146701798`
-- `Scaleform::GFx::AS3::dbg::CmdCurrentFile` : vtable `0x146701718`
-- `Scaleform::GFx::AS3::dbg::CmdDelete` : vtable `0x1467017F8`
-- `Scaleform::GFx::AS3::dbg::CmdDirectory` : vtable `0x146701820`
-- `Scaleform::GFx::AS3::dbg::CmdDisable` : vtable `0x146701850`
-- `Scaleform::GFx::AS3::dbg::CmdDisassemble` : vtable `0x146701888`
-- `Scaleform::GFx::AS3::dbg::CmdDisplay` : vtable `0x1467018C0`
-- `Scaleform::GFx::AS3::dbg::CmdEnable` : vtable `0x1467018F8`
-- `Scaleform::GFx::AS3::dbg::CmdFile` : vtable `0x146701920`
-- `Scaleform::GFx::AS3::dbg::CmdHandle` : vtable `0x146701968`
-- `Scaleform::GFx::AS3::dbg::CmdHelp` : vtable `0x146701990`
-- `Scaleform::GFx::AS3::dbg::CmdHome` : vtable `0x1467019B8`
-- `Scaleform::GFx::AS3::dbg::CmdInfo` : vtable `0x1467019E0`
-- `Scaleform::GFx::AS3::dbg::CmdKill` : vtable `0x146701A08`
-- `Scaleform::GFx::AS3::dbg::CmdList` : vtable `0x146701A28`
-- `Scaleform::GFx::AS3::dbg::CmdNext` : vtable `0x146701A50`
-- `Scaleform::GFx::AS3::dbg::CmdPrint` : vtable `0x146701A70`
-- `Scaleform::GFx::AS3::dbg::CmdPwd` : vtable `0x146701A90`
-- `Scaleform::GFx::AS3::dbg::CmdQuit` : vtable `0x146701AB8`
-- `Scaleform::GFx::AS3::dbg::CmdRun` : vtable `0x146701AE0`
-- `Scaleform::GFx::AS3::dbg::CmdSet` : vtable `0x146701B00`
-- `Scaleform::GFx::AS3::dbg::CmdSource` : vtable `0x146701B20`
-- `Scaleform::GFx::AS3::dbg::CmdStepIn` : vtable `0x146701B40`
-- `Scaleform::GFx::AS3::dbg::CmdStepOut` : vtable `0x146701940`
-- `Scaleform::GFx::AS3::dbg::CmdTutorial` : vtable `0x146701B60`
-- `Scaleform::GFx::AS3::dbg::CmdUndisplay` : vtable `0x146701B90`
-- `Scaleform::GFx::AS3::dbg::CmdViewSWF` : vtable `0x146701BC0`
-- `Scaleform::GFx::AS3::dbg::CmdWatch` : vtable `0x146701BF0`
-- `Scaleform::GFx::AS3::dbg::CmdWhat` : vtable `0x146701C18`
-- `Scaleform::GFx::AS3::dbg::CmdWhere` : vtable `0x146701C38`
-- `Scaleform::GFx::AS3::dbg::Command` : vtable `0x146701670`
-- `Scaleform::GFx::AS3::dbg::Engine` : vtable `0x146701618`
-- `Scaleform::GFx::AS3::dbg::NetEngine` : vtable `0x146701CE8`
-- `Scaleform::GFx::AS3::dbg::SocketThreadMgr` : vtable `0x146701CD0`
-- `Scaleform::GFx::AS3::dbg::SrvEngine` : vtable `0x146702068`
-- `Scaleform::GFx::AS3::DoAbc` : vtable `0x146A587E8`
-- `Scaleform::GFx::AS3::FlashUI` : vtable `0x1466EBD88`
-- `Scaleform::GFx::AS3::FrameCounter` : vtable `0x1466F0158`
-- `Scaleform::GFx::AS3::GASRefCountBase` : vtable `0x1466EB480`
-- `Scaleform::GFx::AS3::IMEManager` : vtable `0x146A68438`
-- `Scaleform::GFx::AS3::Impl::ArrayFunc` : vtable `0x1466EC108`
-- `Scaleform::GFx::AS3::Impl::Value2NumberCollector` : vtable `0x1466F9400`
-- `Scaleform::GFx::AS3::Impl::Value2StrCollector` : vtable `0x1466F93E0`
-- `Scaleform::GFx::AS3::Impl::ValuePtrCollector` : vtable `0x1466F93C0`
-- `Scaleform::GFx::AS3::Instance` : vtable `0x1466EBC60`
-- `Scaleform::GFx::AS3::Instances::fl::Array` : vtable `0x1466F9420`
-- `Scaleform::GFx::AS3::Instances::fl::AttrGet` : vtable `0x1466FDA30`
-- `Scaleform::GFx::AS3::Instances::fl::AttrGetFirst` : vtable `0x1466FD9D0`
-- `Scaleform::GFx::AS3::Instances::fl::Catch` : vtable `0x1466F9890`
-- `Scaleform::GFx::AS3::Instances::fl::CheckTypeTF` : vtable `0x1466F8758`
-- `Scaleform::GFx::AS3::Instances::fl::ChildGet` : vtable `0x1466FDA10`
-- `Scaleform::GFx::AS3::Instances::fl::ChildGetFirst` : vtable `0x1466FD9F0`
-- `Scaleform::GFx::AS3::Instances::fl::Date` : vtable `0x1466FBE78`
-- `Scaleform::GFx::AS3::Instances::fl::Domain` : vtable `0x1466FDBD8`
-- `Scaleform::GFx::AS3::Instances::fl::EmptyCallBack` : vtable `0x1466FD9B0`
-- `Scaleform::GFx::AS3::Instances::fl::Error` : vtable `0x1466FB2A8`
-- `Scaleform::GFx::AS3::Instances::fl::Function` : vtable `0x1466F8518`
-- `Scaleform::GFx::AS3::Instances::fl::FunctionAOT` : vtable `0x1466F83F8`
-- `Scaleform::GFx::AS3::Instances::fl::FunctionBase` : vtable `0x1466F82D8`
-- `Scaleform::GFx::AS3::Instances::fl::GlobalObject` : vtable `0x1466FDFF0`
-- `Scaleform::GFx::AS3::Instances::fl::GlobalObjectCPP` : vtable `0x1466FE260`
-- `Scaleform::GFx::AS3::Instances::fl::GlobalObjectScript` : vtable `0x1466FE128`
-- `Scaleform::GFx::AS3::Instances::fl::ListGet` : vtable `0x1466FDB98`
-- `Scaleform::GFx::AS3::Instances::fl::Namespace` : vtable `0x1466F8E48`
-- `Scaleform::GFx::AS3::Instances::fl::Object` : vtable `0x1466F7E60`
-- `Scaleform::GFx::AS3::Instances::fl::QName` : vtable `0x1466F9C68`
-- `Scaleform::GFx::AS3::Instances::fl::RegExp` : vtable `0x1466FAE08`
-- `Scaleform::GFx::AS3::Instances::fl::ThunkFunction` : vtable `0x1466F8638`
-- `Scaleform::GFx::AS3::Instances::fl::XML` : vtable `0x1466FC4F8`
-- `Scaleform::GFx::AS3::Instances::fl::XMLAttr` : vtable `0x1466FCA00`
-- `Scaleform::GFx::AS3::Instances::fl::XMLComment` : vtable `0x1466FD360`
-- `Scaleform::GFx::AS3::Instances::fl::XMLElement` : vtable `0x1466FCC70`
-- `Scaleform::GFx::AS3::Instances::fl::XMLElement::CallBack` : vtable `0x1466FCC50`
-- `Scaleform::GFx::AS3::Instances::fl::XMLList` : vtable `0x1466FD5D0`
-- `Scaleform::GFx::AS3::Instances::fl::XMLList::CallBack` : vtable `0x1466FD5B0`
-- `Scaleform::GFx::AS3::Instances::fl::XMLProcInstr` : vtable `0x1466FD110`
-- `Scaleform::GFx::AS3::Instances::fl::XMLText` : vtable `0x1466FCEC0`
-- `Scaleform::GFx::AS3::Instances::fl_accessibility::AccessibilityImplementation` : vtable `0x146731518`
-- `Scaleform::GFx::AS3::Instances::fl_accessibility::AccessibilityProperties` : vtable `0x146731818`
-- `Scaleform::GFx::AS3::Instances::fl_display::AVM1Movie` : vtable `0x146724758`
-- `Scaleform::GFx::AS3::Instances::fl_display::Bitmap` : vtable `0x146724CD0`
-- `Scaleform::GFx::AS3::Instances::fl_display::BitmapData` : vtable `0x146724A20`
-- `Scaleform::GFx::AS3::Instances::fl_display::DisplayObject` : vtable `0x146724480`
-- `Scaleform::GFx::AS3::Instances::fl_display::DisplayObjectContainer` : vtable `0x146725C38`
-- `Scaleform::GFx::AS3::Instances::fl_display::FrameLabel` : vtable `0x146726E08`
-- `Scaleform::GFx::AS3::Instances::fl_display::Graphics` : vtable `0x1467272B8`
-- `Scaleform::GFx::AS3::Instances::fl_display::GraphicsBitmapFill` : vtable `0x146727778`
-- `Scaleform::GFx::AS3::Instances::fl_display::GraphicsEndFill` : vtable `0x146727A50`
-- `Scaleform::GFx::AS3::Instances::fl_display::GraphicsGradientFill` : vtable `0x146727D18`
-- `Scaleform::GFx::AS3::Instances::fl_display::GraphicsPath` : vtable `0x146727FF0`
-- `Scaleform::GFx::AS3::Instances::fl_display::GraphicsSolidFill` : vtable `0x1467282B0`
-- `Scaleform::GFx::AS3::Instances::fl_display::GraphicsStroke` : vtable `0x146728580`
-- `Scaleform::GFx::AS3::Instances::fl_display::InteractiveObject` : vtable `0x146724F90`
-- `Scaleform::GFx::AS3::Instances::fl_display::Loader` : vtable `0x146725F30`
-- `Scaleform::GFx::AS3::Instances::fl_display::LoaderInfo` : vtable `0x1467265E8`
-- `Scaleform::GFx::AS3::Instances::fl_display::MorphShape` : vtable `0x146729928`
-- `Scaleform::GFx::AS3::Instances::fl_display::MovieClip` : vtable `0x146729ED0`
-- `Scaleform::GFx::AS3::Instances::fl_display::Scene` : vtable `0x14672A1B8`
-- `Scaleform::GFx::AS3::Instances::fl_display::Shape` : vtable `0x14672A688`
-- `Scaleform::GFx::AS3::Instances::fl_display::SimpleButton` : vtable `0x14672A948`
-- `Scaleform::GFx::AS3::Instances::fl_display::Sprite` : vtable `0x146729BF0`
-- `Scaleform::GFx::AS3::Instances::fl_display::Stage` : vtable `0x1467261F0`
-- `Scaleform::GFx::AS3::Instances::fl_events::AccelerometerEvent` : vtable `0x146714630`
-- `Scaleform::GFx::AS3::Instances::fl_events::AppLifecycleEvent` : vtable `0x14671B338`
-- `Scaleform::GFx::AS3::Instances::fl_events::AsyncErrorEvent` : vtable `0x146715CB8`
-- `Scaleform::GFx::AS3::Instances::fl_events::ErrorEvent` : vtable `0x146715280`
-- `Scaleform::GFx::AS3::Instances::fl_events::Event` : vtable `0x146714238`
-- `Scaleform::GFx::AS3::Instances::fl_events::EventDispatcher` : vtable `0x146714A68`
-- `Scaleform::GFx::AS3::Instances::fl_events::FocusEvent` : vtable `0x1467183A0`
-- `Scaleform::GFx::AS3::Instances::fl_events::GeolocationEvent` : vtable `0x1467193E8`
-- `Scaleform::GFx::AS3::Instances::fl_events::GestureEvent` : vtable `0x146716ED8`
-- `Scaleform::GFx::AS3::Instances::fl_events::IMEEvent` : vtable `0x14671A318`
-- `Scaleform::GFx::AS3::Instances::fl_events::IOErrorEvent` : vtable `0x1467187A0`
-- `Scaleform::GFx::AS3::Instances::fl_events::KeyboardEvent` : vtable `0x146717B70`
-- `Scaleform::GFx::AS3::Instances::fl_events::MouseEvent` : vtable `0x1467166D8`
-- `Scaleform::GFx::AS3::Instances::fl_events::NetStatusEvent` : vtable `0x146718BB8`
-- `Scaleform::GFx::AS3::Instances::fl_events::PressAndTapGestureEvent` : vtable `0x146717730`
-- `Scaleform::GFx::AS3::Instances::fl_events::ProgressEvent` : vtable `0x146717F88`
-- `Scaleform::GFx::AS3::Instances::fl_events::StageOrientationEvent` : vtable `0x14671B778`
-- `Scaleform::GFx::AS3::Instances::fl_events::StatusEvent` : vtable `0x146718FD8`
-- `Scaleform::GFx::AS3::Instances::fl_events::TextEvent` : vtable `0x146714E80`
-- `Scaleform::GFx::AS3::Instances::fl_events::TimerEvent` : vtable `0x14671AC50`
-- `Scaleform::GFx::AS3::Instances::fl_events::TouchEvent` : vtable `0x146716AD8`
-- `Scaleform::GFx::AS3::Instances::fl_events::TransformGestureEvent` : vtable `0x1467172F0`
-- `Scaleform::GFx::AS3::Instances::fl_events::UncaughtErrorEvent` : vtable `0x146715680`
-- `Scaleform::GFx::AS3::Instances::fl_events::UncaughtErrorEvents` : vtable `0x1467198C0`
-- `Scaleform::GFx::AS3::Instances::fl_filters::BevelFilter` : vtable `0x146742F40`
-- `Scaleform::GFx::AS3::Instances::fl_filters::BitmapFilter` : vtable `0x146742C80`
-- `Scaleform::GFx::AS3::Instances::fl_filters::BlurFilter` : vtable `0x146743680`
-- `Scaleform::GFx::AS3::Instances::fl_filters::ColorMatrixFilter` : vtable `0x146743958`
-- `Scaleform::GFx::AS3::Instances::fl_filters::DisplacementMapFilter` : vtable `0x146743D10`
-- `Scaleform::GFx::AS3::Instances::fl_filters::DropShadowFilter` : vtable `0x146744208`
-- `Scaleform::GFx::AS3::Instances::fl_filters::GlowFilter` : vtable `0x1467444F8`
-- `Scaleform::GFx::AS3::Instances::fl_filters::GradientBevelFilter` : vtable `0x1467447D0`
-- `Scaleform::GFx::AS3::Instances::fl_filters::GradientGlowFilter` : vtable `0x146744AD8`
-- `Scaleform::GFx::AS3::Instances::fl_geom::ColorTransform` : vtable `0x146734590`
-- `Scaleform::GFx::AS3::Instances::fl_geom::Matrix` : vtable `0x146735038`
-- `Scaleform::GFx::AS3::Instances::fl_geom::Matrix3D` : vtable `0x146734CF8`
-- `Scaleform::GFx::AS3::Instances::fl_geom::PerspectiveProjection` : vtable `0x1467356C8`
-- `Scaleform::GFx::AS3::Instances::fl_geom::Point` : vtable `0x1467352D8`
-- `Scaleform::GFx::AS3::Instances::fl_geom::Rectangle` : vtable `0x1467359A8`
-- `Scaleform::GFx::AS3::Instances::fl_geom::Transform` : vtable `0x146735C60`
-- `Scaleform::GFx::AS3::Instances::fl_geom::Vector3D` : vtable `0x1467348F8`
-- `Scaleform::GFx::AS3::Instances::fl_gfx::FocusEventEx` : vtable `0x146A64978`
-- `Scaleform::GFx::AS3::Instances::fl_gfx::GamePadAnalogEvent` : vtable `0x146A64518`
-- `Scaleform::GFx::AS3::Instances::fl_gfx::IMECandidateListStyle` : vtable `0x146A65528`
-- `Scaleform::GFx::AS3::Instances::fl_gfx::IMEEventEx` : vtable `0x146A65058`
-- `Scaleform::GFx::AS3::Instances::fl_gfx::KeyboardEventEx` : vtable `0x146A64050`
-- `Scaleform::GFx::AS3::Instances::fl_gfx::MouseCursorEvent` : vtable `0x146A63178`
-- `Scaleform::GFx::AS3::Instances::fl_gfx::MouseEventEx` : vtable `0x146A63C40`
-- `Scaleform::GFx::AS3::Instances::fl_gfx::TextEventEx` : vtable `0x146A64C48`
-- `Scaleform::GFx::AS3::Instances::fl_media::ID3Info` : vtable `0x14673E360`
-- `Scaleform::GFx::AS3::Instances::fl_media::Sound` : vtable `0x14673ED88`
-- `Scaleform::GFx::AS3::Instances::fl_media::SoundChannel` : vtable `0x14673EAC0`
-- `Scaleform::GFx::AS3::Instances::fl_media::SoundLoaderContext` : vtable `0x14673F038`
-- `Scaleform::GFx::AS3::Instances::fl_media::SoundTransform` : vtable `0x14673E7F8`
-- `Scaleform::GFx::AS3::Instances::fl_net::FileReference` : vtable `0x146705A50`
-- `Scaleform::GFx::AS3::Instances::fl_net::NetConnection` : vtable `0x146706580`
-- `Scaleform::GFx::AS3::Instances::fl_net::SharedObject` : vtable `0x146707060`
-- `Scaleform::GFx::AS3::Instances::fl_net::Socket` : vtable `0x146707BF0`
-- `Scaleform::GFx::AS3::Instances::fl_net::SocketReader` : vtable `0x146707BD0`
-- `Scaleform::GFx::AS3::Instances::fl_net::SocketWriter` : vtable `0x146707BB8`
-- `Scaleform::GFx::AS3::Instances::fl_net::URLLoader` : vtable `0x1467080A0`
-- `Scaleform::GFx::AS3::Instances::fl_net::URLRequest` : vtable `0x146705D18`
-- `Scaleform::GFx::AS3::Instances::fl_net::URLRequestHeader` : vtable `0x146708CD8`
-- `Scaleform::GFx::AS3::Instances::fl_net::URLVariables` : vtable `0x146708360`
-- `Scaleform::GFx::AS3::Instances::fl_sensors::Accelerometer` : vtable `0x146A66BB8`
-- `Scaleform::GFx::AS3::Instances::fl_system::ApplicationDomain` : vtable `0x14672E018`
-- `Scaleform::GFx::AS3::Instances::fl_system::LoaderContext` : vtable `0x14672F488`
-- `Scaleform::GFx::AS3::Instances::fl_system::SecurityDomain` : vtable `0x14672F080`
-- `Scaleform::GFx::AS3::Instances::fl_text::CSMSettings` : vtable `0x146739950`
-- `Scaleform::GFx::AS3::Instances::fl_text::Font` : vtable `0x146739C08`
-- `Scaleform::GFx::AS3::Instances::fl_text::StaticText` : vtable `0x14673A678`
-- `Scaleform::GFx::AS3::Instances::fl_text::StyleSheet` : vtable `0x14673A9A0`
-- `Scaleform::GFx::AS3::Instances::fl_text::TextField` : vtable `0x14673B478`
-- `Scaleform::GFx::AS3::Instances::fl_text::TextFormat` : vtable `0x14673AC60`
-- `Scaleform::GFx::AS3::Instances::fl_text::TextLineMetrics` : vtable `0x14673B878`
-- `Scaleform::GFx::AS3::Instances::fl_text::TextSnapshot` : vtable `0x14673C620`
-- `Scaleform::GFx::AS3::Instances::fl_ui::ContextMenu` : vtable `0x146A5E3E0`
-- `Scaleform::GFx::AS3::Instances::fl_ui::ContextMenuBuiltInItems` : vtable `0x146A5DD60`
-- `Scaleform::GFx::AS3::Instances::fl_ui::ContextMenuClipboardItems` : vtable `0x146A5E040`
-- `Scaleform::GFx::AS3::Instances::fl_utils::BAReader` : vtable `0x14670CB18`
-- `Scaleform::GFx::AS3::Instances::fl_utils::BASlotFunctCalc` : vtable `0x14670D388`
-- `Scaleform::GFx::AS3::Instances::fl_utils::BAWriter` : vtable `0x14670CB00`
-- `Scaleform::GFx::AS3::Instances::fl_utils::ByteArray` : vtable `0x14670CB38`
-- `Scaleform::GFx::AS3::Instances::fl_utils::Dictionary` : vtable `0x14670CF20`
-- `Scaleform::GFx::AS3::Instances::fl_utils::Proxy` : vtable `0x14670D768`
-- `Scaleform::GFx::AS3::Instances::fl_utils::Timer` : vtable `0x14670DA80`
-- `Scaleform::GFx::AS3::Instances::fl_vec::Vector_double` : vtable `0x14670A180`
-- `Scaleform::GFx::AS3::Instances::fl_vec::Vector_int` : vtable `0x146709920`
-- `Scaleform::GFx::AS3::Instances::fl_vec::Vector_object` : vtable `0x14670A970`
-- `Scaleform::GFx::AS3::Instances::fl_vec::Vector_String` : vtable `0x14670A578`
-- `Scaleform::GFx::AS3::Instances::fl_vec::Vector_uint` : vtable `0x146709D48`
-- `Scaleform::GFx::AS3::Instances::fl_xml::XMLDocument` : vtable `0x146A66598`
-- `Scaleform::GFx::AS3::Instances::fl_xml::XMLNode` : vtable `0x146A662F0`
-- `Scaleform::GFx::AS3::InstanceTraits::Activation` : vtable `0x1466F8D98`
-- `Scaleform::GFx::AS3::InstanceTraits::Anonimous` : vtable `0x1466EBBB0`
-- `Scaleform::GFx::AS3::InstanceTraits::ClassClass` : vtable `0x1466F9150`
-- `Scaleform::GFx::AS3::InstanceTraits::CTraits` : vtable `0x1466EB960`
-- `Scaleform::GFx::AS3::InstanceTraits::fl::Array` : vtable `0x1466F9548`
-- `Scaleform::GFx::AS3::InstanceTraits::fl::Boolean` : vtable `0x1466FA8A0`
-- `Scaleform::GFx::AS3::InstanceTraits::fl::Catch` : vtable `0x1466F99B8`
-- `Scaleform::GFx::AS3::InstanceTraits::fl::Date` : vtable `0x1466FBF98`
-- `Scaleform::GFx::AS3::InstanceTraits::fl::Domain` : vtable `0x1466FDD00`
-- `Scaleform::GFx::AS3::InstanceTraits::fl::Error` : vtable `0x1466FB3D0`
-- `Scaleform::GFx::AS3::InstanceTraits::fl::Function` : vtable `0x1466F8B38`
-- `Scaleform::GFx::AS3::InstanceTraits::fl::GlobalObject` : vtable `0x1466FE398`
-- `Scaleform::GFx::AS3::InstanceTraits::fl::GlobalObjectScript` : vtable `0x1466FE470`
-- `Scaleform::GFx::AS3::InstanceTraits::fl::int_` : vtable `0x1466FA350`
-- `Scaleform::GFx::AS3::InstanceTraits::fl::MethodInd` : vtable `0x1466F8928`
-- `Scaleform::GFx::AS3::InstanceTraits::fl::Namespace` : vtable `0x1466F8E98`
-- `Scaleform::GFx::AS3::InstanceTraits::fl::Number` : vtable `0x1466FA088`
-- `Scaleform::GFx::AS3::InstanceTraits::fl::Object` : vtable `0x1466F7F68`
-- `Scaleform::GFx::AS3::InstanceTraits::fl::QName` : vtable `0x1466F9D90`
-- `Scaleform::GFx::AS3::InstanceTraits::fl::RegExp` : vtable `0x1466FAF30`
-- `Scaleform::GFx::AS3::InstanceTraits::fl::String` : vtable `0x1466FAB58`
-- `Scaleform::GFx::AS3::InstanceTraits::fl::Thunk` : vtable `0x1466F8878`
-- `Scaleform::GFx::AS3::InstanceTraits::fl::ThunkFunction` : vtable `0x1466F8A88`
-- `Scaleform::GFx::AS3::InstanceTraits::fl::uint` : vtable `0x1466FA5F8`
-- `Scaleform::GFx::AS3::InstanceTraits::fl::VTableInd` : vtable `0x1466F89D8`
-- `Scaleform::GFx::AS3::InstanceTraits::fl::XML` : vtable `0x1466FC760`
-- `Scaleform::GFx::AS3::InstanceTraits::fl::XMLList` : vtable `0x1466FD6F8`
-- `Scaleform::GFx::AS3::InstanceTraits::fl_accessibility::AccessibilityImplementation` : vtable `0x146731668`
-- `Scaleform::GFx::AS3::InstanceTraits::fl_accessibility::AccessibilityProperties` : vtable `0x146731960`
-- `Scaleform::GFx::AS3::InstanceTraits::fl_display::AVM1Movie` : vtable `0x1467248A0`
-- `Scaleform::GFx::AS3::InstanceTraits::fl_display::Bitmap` : vtable `0x146724E18`
-- `Scaleform::GFx::AS3::InstanceTraits::fl_display::BitmapData` : vtable `0x146724B50`
-- `Scaleform::GFx::AS3::InstanceTraits::fl_display::DisplayObject` : vtable `0x1467245D0`
-- `Scaleform::GFx::AS3::InstanceTraits::fl_display::DisplayObjectContainer` : vtable `0x146725D90`
-- `Scaleform::GFx::AS3::InstanceTraits::fl_display::FrameLabel` : vtable `0x146726F38`
-- `Scaleform::GFx::AS3::InstanceTraits::fl_display::Graphics` : vtable `0x1467273E8`
-- `Scaleform::GFx::AS3::InstanceTraits::fl_display::GraphicsBitmapFill` : vtable `0x1467278B8`
-- `Scaleform::GFx::AS3::InstanceTraits::fl_display::GraphicsEndFill` : vtable `0x146727B88`
-- `Scaleform::GFx::AS3::InstanceTraits::fl_display::GraphicsGradientFill` : vtable `0x146727E58`
-- `Scaleform::GFx::AS3::InstanceTraits::fl_display::GraphicsPath` : vtable `0x146728128`
-- `Scaleform::GFx::AS3::InstanceTraits::fl_display::GraphicsSolidFill` : vtable `0x1467283F0`
-- `Scaleform::GFx::AS3::InstanceTraits::fl_display::GraphicsStroke` : vtable `0x1467286B8`
-- `Scaleform::GFx::AS3::InstanceTraits::fl_display::InteractiveObject` : vtable `0x1467250E8`
-- `Scaleform::GFx::AS3::InstanceTraits::fl_display::Loader` : vtable `0x146726078`
-- `Scaleform::GFx::AS3::InstanceTraits::fl_display::LoaderInfo` : vtable `0x146726728`
-- `Scaleform::GFx::AS3::InstanceTraits::fl_display::MorphShape` : vtable `0x146729A70`
-- `Scaleform::GFx::AS3::InstanceTraits::fl_display::MovieClip` : vtable `0x14672A038`
-- `Scaleform::GFx::AS3::InstanceTraits::fl_display::Scene` : vtable `0x14672A2E8`
-- `Scaleform::GFx::AS3::InstanceTraits::fl_display::Shape` : vtable `0x14672A7D0`
-- `Scaleform::GFx::AS3::InstanceTraits::fl_display::SimpleButton` : vtable `0x14672AA98`
-- `Scaleform::GFx::AS3::InstanceTraits::fl_display::Sprite` : vtable `0x146729D58`
-- `Scaleform::GFx::AS3::InstanceTraits::fl_display::Stage` : vtable `0x146726338`
-- `Scaleform::GFx::AS3::InstanceTraits::fl_events::AccelerometerEvent` : vtable `0x146714788`
-- `Scaleform::GFx::AS3::InstanceTraits::fl_events::AppLifecycleEvent` : vtable `0x14671B488`
-- `Scaleform::GFx::AS3::InstanceTraits::fl_events::AsyncErrorEvent` : vtable `0x146715E08`
-- `Scaleform::GFx::AS3::InstanceTraits::fl_events::ErrorEvent` : vtable `0x1467153C8`
-- `Scaleform::GFx::AS3::InstanceTraits::fl_events::Event` : vtable `0x146714380`
-- `Scaleform::GFx::AS3::InstanceTraits::fl_events::EventDispatcher` : vtable `0x146714BB0`
-- `Scaleform::GFx::AS3::InstanceTraits::fl_events::FocusEvent` : vtable `0x1467184E8`
-- `Scaleform::GFx::AS3::InstanceTraits::fl_events::GeolocationEvent` : vtable `0x146719538`
-- `Scaleform::GFx::AS3::InstanceTraits::fl_events::GestureEvent` : vtable `0x146717028`
-- `Scaleform::GFx::AS3::InstanceTraits::fl_events::IMEEvent` : vtable `0x14671A460`
-- `Scaleform::GFx::AS3::InstanceTraits::fl_events::IOErrorEvent` : vtable `0x1467188F0`
-- `Scaleform::GFx::AS3::InstanceTraits::fl_events::KeyboardEvent` : vtable `0x146717CC0`
-- `Scaleform::GFx::AS3::InstanceTraits::fl_events::MouseEvent` : vtable `0x146716820`
-- `Scaleform::GFx::AS3::InstanceTraits::fl_events::NetStatusEvent` : vtable `0x146718D08`
-- `Scaleform::GFx::AS3::InstanceTraits::fl_events::PressAndTapGestureEvent` : vtable `0x146717888`
-- `Scaleform::GFx::AS3::InstanceTraits::fl_events::ProgressEvent` : vtable `0x1467180D8`
-- `Scaleform::GFx::AS3::InstanceTraits::fl_events::StageOrientationEvent` : vtable `0x14671B8D0`
-- `Scaleform::GFx::AS3::InstanceTraits::fl_events::StatusEvent` : vtable `0x146719120`
-- `Scaleform::GFx::AS3::InstanceTraits::fl_events::TextEvent` : vtable `0x146714FC8`
-- `Scaleform::GFx::AS3::InstanceTraits::fl_events::TimerEvent` : vtable `0x14671AD98`
-- `Scaleform::GFx::AS3::InstanceTraits::fl_events::TouchEvent` : vtable `0x146716C20`
-- `Scaleform::GFx::AS3::InstanceTraits::fl_events::TransformGestureEvent` : vtable `0x146717448`
-- `Scaleform::GFx::AS3::InstanceTraits::fl_events::UncaughtErrorEvent` : vtable `0x1467157D8`
-- `Scaleform::GFx::AS3::InstanceTraits::fl_events::UncaughtErrorEvents` : vtable `0x146719A10`
-- `Scaleform::GFx::AS3::InstanceTraits::fl_filters::BevelFilter` : vtable `0x146743080`
-- `Scaleform::GFx::AS3::InstanceTraits::fl_filters::BitmapFilter` : vtable `0x146742DB8`
-- `Scaleform::GFx::AS3::InstanceTraits::fl_filters::BlurFilter` : vtable `0x1467437B0`
-- `Scaleform::GFx::AS3::InstanceTraits::fl_filters::ColorMatrixFilter` : vtable `0x146743A98`
-- `Scaleform::GFx::AS3::InstanceTraits::fl_filters::DisplacementMapFilter` : vtable `0x146743E50`
-- `Scaleform::GFx::AS3::InstanceTraits::fl_filters::DropShadowFilter` : vtable `0x146744340`
-- `Scaleform::GFx::AS3::InstanceTraits::fl_filters::GlowFilter` : vtable `0x146744628`
-- `Scaleform::GFx::AS3::InstanceTraits::fl_filters::GradientBevelFilter` : vtable `0x146744910`
-- `Scaleform::GFx::AS3::InstanceTraits::fl_filters::GradientGlowFilter` : vtable `0x146744C18`
-- `Scaleform::GFx::AS3::InstanceTraits::fl_geom::ColorTransform` : vtable `0x1467346C8`
-- `Scaleform::GFx::AS3::InstanceTraits::fl_geom::Matrix` : vtable `0x146735160`
-- `Scaleform::GFx::AS3::InstanceTraits::fl_geom::Matrix3D` : vtable `0x146734E28`
-- `Scaleform::GFx::AS3::InstanceTraits::fl_geom::PerspectiveProjection` : vtable `0x146735808`
-- `Scaleform::GFx::AS3::InstanceTraits::fl_geom::Point` : vtable `0x146735400`
-- `Scaleform::GFx::AS3::InstanceTraits::fl_geom::Rectangle` : vtable `0x146735AD8`
-- `Scaleform::GFx::AS3::InstanceTraits::fl_geom::Transform` : vtable `0x146735D90`
-- `Scaleform::GFx::AS3::InstanceTraits::fl_geom::Vector3D` : vtable `0x146734A28`
-- `Scaleform::GFx::AS3::InstanceTraits::fl_gfx::FocusEventEx` : vtable `0x146A64AC0`
-- `Scaleform::GFx::AS3::InstanceTraits::fl_gfx::GamePadAnalogEvent` : vtable `0x146A64668`
-- `Scaleform::GFx::AS3::InstanceTraits::fl_gfx::IMECandidateListStyle` : vtable `0x146A65668`
-- `Scaleform::GFx::AS3::InstanceTraits::fl_gfx::IMEEventEx` : vtable `0x146A651A0`
-- `Scaleform::GFx::AS3::InstanceTraits::fl_gfx::KeyboardEventEx` : vtable `0x146A641A0`
-- `Scaleform::GFx::AS3::InstanceTraits::fl_gfx::MouseCursorEvent` : vtable `0x146A632C8`
-- `Scaleform::GFx::AS3::InstanceTraits::fl_gfx::MouseEventEx` : vtable `0x146A63D88`
-- `Scaleform::GFx::AS3::InstanceTraits::fl_gfx::TextEventEx` : vtable `0x146A64D90`
-- `Scaleform::GFx::AS3::InstanceTraits::fl_media::ID3Info` : vtable `0x14673E490`
-- `Scaleform::GFx::AS3::InstanceTraits::fl_media::Sound` : vtable `0x14673EEC0`
-- `Scaleform::GFx::AS3::InstanceTraits::fl_media::SoundChannel` : vtable `0x14673EC00`
-- `Scaleform::GFx::AS3::InstanceTraits::fl_media::SoundLoaderContext` : vtable `0x14673F170`
-- `Scaleform::GFx::AS3::InstanceTraits::fl_media::SoundTransform` : vtable `0x14673E930`
-- `Scaleform::GFx::AS3::InstanceTraits::fl_net::FileReference` : vtable `0x146705B90`
-- `Scaleform::GFx::AS3::InstanceTraits::fl_net::NetConnection` : vtable `0x1467066C0`
-- `Scaleform::GFx::AS3::InstanceTraits::fl_net::SharedObject` : vtable `0x1467071A0`
-- `Scaleform::GFx::AS3::InstanceTraits::fl_net::Socket` : vtable `0x146707D28`
-- `Scaleform::GFx::AS3::InstanceTraits::fl_net::URLLoader` : vtable `0x1467081E0`
-- `Scaleform::GFx::AS3::InstanceTraits::fl_net::URLRequest` : vtable `0x146705E48`
-- `Scaleform::GFx::AS3::InstanceTraits::fl_net::URLRequestHeader` : vtable `0x146708E10`
-- `Scaleform::GFx::AS3::InstanceTraits::fl_net::URLVariables` : vtable `0x146708490`
-- `Scaleform::GFx::AS3::InstanceTraits::fl_sensors::Accelerometer` : vtable `0x146A66D00`
-- `Scaleform::GFx::AS3::InstanceTraits::fl_system::ApplicationDomain` : vtable `0x14672E150`
-- `Scaleform::GFx::AS3::InstanceTraits::fl_system::LoaderContext` : vtable `0x14672F5C0`
-- `Scaleform::GFx::AS3::InstanceTraits::fl_system::SecurityDomain` : vtable `0x14672F1B8`
-- `Scaleform::GFx::AS3::InstanceTraits::fl_text::CSMSettings` : vtable `0x146739A80`
-- `Scaleform::GFx::AS3::InstanceTraits::fl_text::Font` : vtable `0x146739D38`
-- `Scaleform::GFx::AS3::InstanceTraits::fl_text::StaticText` : vtable `0x14673A7C0`
-- `Scaleform::GFx::AS3::InstanceTraits::fl_text::StyleSheet` : vtable `0x14673AAE0`
-- `Scaleform::GFx::AS3::InstanceTraits::fl_text::TextField` : vtable `0x14673B5C0`
-- `Scaleform::GFx::AS3::InstanceTraits::fl_text::TextFormat` : vtable `0x14673AD90`
-- `Scaleform::GFx::AS3::InstanceTraits::fl_text::TextLineMetrics` : vtable `0x14673B9B0`
-- `Scaleform::GFx::AS3::InstanceTraits::fl_text::TextSnapshot` : vtable `0x14673C750`
-- `Scaleform::GFx::AS3::InstanceTraits::fl_ui::ContextMenu` : vtable `0x146A5E520`
-- `Scaleform::GFx::AS3::InstanceTraits::fl_ui::ContextMenuBuiltInItems` : vtable `0x146A5DEA0`
-- `Scaleform::GFx::AS3::InstanceTraits::fl_ui::ContextMenuClipboardItems` : vtable `0x146A5E180`
-- `Scaleform::GFx::AS3::InstanceTraits::fl_utils::ByteArray` : vtable `0x14670CC68`
-- `Scaleform::GFx::AS3::InstanceTraits::fl_utils::Dictionary` : vtable `0x14670D050`
-- `Scaleform::GFx::AS3::InstanceTraits::fl_utils::Proxy` : vtable `0x14670D890`
-- `Scaleform::GFx::AS3::InstanceTraits::fl_utils::Timer` : vtable `0x14670DBB8`
-- `Scaleform::GFx::AS3::InstanceTraits::fl_vec::Vector_double` : vtable `0x14670A2B0`
-- `Scaleform::GFx::AS3::InstanceTraits::fl_vec::Vector_int` : vtable `0x146709A50`
-- `Scaleform::GFx::AS3::InstanceTraits::fl_vec::Vector_object` : vtable `0x14670AAA0`
-- `Scaleform::GFx::AS3::InstanceTraits::fl_vec::Vector_String` : vtable `0x14670A6A8`
-- `Scaleform::GFx::AS3::InstanceTraits::fl_vec::Vector_uint` : vtable `0x146709E78`
-- `Scaleform::GFx::AS3::InstanceTraits::fl_xml::XMLDocument` : vtable `0x146A666C8`
-- `Scaleform::GFx::AS3::InstanceTraits::fl_xml::XMLNode` : vtable `0x146A66418`
-- `Scaleform::GFx::AS3::InstanceTraits::Interface` : vtable `0x1466F8228`
-- `Scaleform::GFx::AS3::InstanceTraits::Prototype` : vtable `0x1466EBB00`
-- `Scaleform::GFx::AS3::InstanceTraits::RTraits` : vtable `0x1466EBA30`
-- `Scaleform::GFx::AS3::InstanceTraits::Traits` : vtable `0x1466EB890`
-- `Scaleform::GFx::AS3::InstanceTraits::UserDefined` : vtable `0x1466FE550`
-- `Scaleform::GFx::AS3::IntervalTimer` : vtable `0x1466F1620`
-- `Scaleform::GFx::AS3::LoadQueueEntry` : vtable `0x1466EEF70`
-- `Scaleform::GFx::AS3::LoadQueueEntryMT_LoadMovie` : vtable `0x1466EEF88`
-- `Scaleform::GFx::AS3::MemoryContextImpl` : vtable `0x146A587D0`
-- `Scaleform::GFx::AS3::MemoryContextImpl::HeapLimit` : vtable `0x146A587A8`
-- `Scaleform::GFx::AS3::MovieDefRootNode` : vtable `0x1466EEFE8`
-- `Scaleform::GFx::AS3::MovieRoot` : vtable `0x1466EF020`
-- `Scaleform::GFx::AS3::MovieRoot::StickyVarNode` : vtable `0x1466EF000`
-- `Scaleform::GFx::AS3::NamespaceInstanceFactory` : vtable `0x1466FA070`
-- `Scaleform::GFx::AS3::NamespaceSet` : vtable `0x1466EB4C8`
-- `Scaleform::GFx::AS3::NotifyLoadInitC` : vtable `0x146A682E8`
-- `Scaleform::GFx::AS3::NotifyLoadInitCandidateList` : vtable `0x146A68580`
-- `Scaleform::GFx::AS3::NullObject` : vtable `0x1466FF2A0`
-- `Scaleform::GFx::AS3::Object` : vtable `0x1466EB520`
-- `Scaleform::GFx::AS3::Reader` : vtable `0x146705FC8`
-- `Scaleform::GFx::AS3::SerializeArrDense` : vtable `0x1466EC358`
-- `Scaleform::GFx::AS3::SerializeArrSparse` : vtable `0x1466EC338`
-- `Scaleform::GFx::AS3::ShapeObject` : vtable `0x1466ECD80`
-- `Scaleform::GFx::AS3::Slots::SlotFunct` : vtable `0x1466EB750`
-- `Scaleform::GFx::AS3::SocketBuffer` : vtable `0x1466F1EB8`
-- `Scaleform::GFx::AS3::SocketThreadMgr` : vtable `0x1466F16E8`
-- `Scaleform::GFx::AS3::SocketThreadMgr::EventInfo` : vtable `0x1466F16D0`
-- `Scaleform::GFx::AS3::Stage` : vtable `0x1466EE760`
-- `Scaleform::GFx::AS3::TextSnapshotGlyphVisitor` : vtable `0x14673C8D8`
-- `Scaleform::GFx::AS3::Tracer` : vtable `0x1466EBFD0`
-- `Scaleform::GFx::AS3::Traits` : vtable `0x1466EB770`
-- `Scaleform::GFx::AS3::UserDefinedFunction` : vtable `0x1466F0DC0`
-- `Scaleform::GFx::AS3::VM` : vtable `0x1466EBFB0`
-- `Scaleform::GFx::AS3::VMAbcFile` : vtable `0x1466EBE38`
-- `Scaleform::GFx::AS3::VMAppDomain` : vtable `0x1466EBF68`
-- `Scaleform::GFx::AS3::VMFile` : vtable `0x1466EBDB8`
-- `Scaleform::GFx::AS3::Writer` : vtable `0x146705FE8`
-- `Scaleform::GFx::AS3::XMLSupport` : vtable `0x1466EBEB8`
-- `Scaleform::GFx::AS3::XMLSupportImpl` : vtable `0x1466F4968`
-- `Scaleform::GFx::AS3Support` : vtable `0x146A586C0`
-- `Scaleform::GFx::ASIMEManager` : vtable `0x146A68358`
-- `Scaleform::GFx::ASIMEManager::IMEFuncHandler` : vtable `0x1466DCF80`
-- `Scaleform::GFx::ASIntervalTimerIntf` : vtable `0x1466ED830`
-- `Scaleform::GFx::ASMovieRootBase` : vtable `0x1466EC798`
-- `Scaleform::GFx::ASStringManager` : vtable `0x1466D7068`
-- `Scaleform::GFx::ASSupport` : vtable `0x146A585F0`
-- `Scaleform::GFx::AvmButtonBase` : vtable `0x1466EF360`
-- `Scaleform::GFx::AvmDisplayObjBase` : vtable `0x1466EC9F8`
-- `Scaleform::GFx::AvmDisplayObjContainerBase` : vtable `0x1466ECB78`
-- `Scaleform::GFx::AvmInteractiveObjBase` : vtable `0x1466ECA98`
-- `Scaleform::GFx::AvmSpriteBase` : vtable `0x1466ED648`
-- `Scaleform::GFx::AvmTextFieldBase` : vtable `0x1466F0010`
-- `Scaleform::GFx::Button` : vtable `0x146A56A30`
-- `Scaleform::GFx::ButtonDef` : vtable `0x1466E37C0`
-- `Scaleform::GFx::CharacterDef` : vtable `0x1466D9F28`
-- `Scaleform::GFx::Clipboard` : vtable `0x1466E1900`
-- `Scaleform::GFx::ConstShapeNoStyles` : vtable `0x1466DA648`
-- `Scaleform::GFx::ConstShapeWithStyles` : vtable `0x1466E0468`
-- `Scaleform::GFx::DecomprSupportBase` : vtable `0x1466D6060`
-- `Scaleform::GFx::DefaultFontLibNameState` : vtable `0x1466E20C0`
-- `Scaleform::GFx::DisplayObjContainer` : vtable `0x1466DB400`
-- `Scaleform::GFx::DisplayObject` : vtable `0x1466D92B8`
-- `Scaleform::GFx::DisplayObjectBase` : vtable `0x1466D8F70`
-- `Scaleform::GFx::DrawingContext` : vtable `0x1466DC0E8`
-- `Scaleform::GFx::DrawingContext::PackedShape` : vtable `0x1466DC070`
-- `Scaleform::GFx::DrawText` : vtable `0x1466D0780`
-- `Scaleform::GFx::DrawTextImpl` : vtable `0x1466D0988`
-- `Scaleform::GFx::DrawTextManager` : vtable `0x1466D0930`
-- `Scaleform::GFx::ExecuteTag` : vtable `0x1466DA500`
-- `Scaleform::GFx::FileOpener` : vtable `0x146A56428`
-- `Scaleform::GFx::FileOpenerBase` : vtable `0x146A563F8`
-- `Scaleform::GFx::FontCompactor` : vtable `0x1466E8630`
-- `Scaleform::GFx::FontData` : vtable `0x1466E2260`
-- `Scaleform::GFx::FontDataBound` : vtable `0x1466E2590`
-- `Scaleform::GFx::FontDataCompactedGfx` : vtable `0x1466E24A8`
-- `Scaleform::GFx::FontDataCompactedSwf` : vtable `0x1466E2378`
-- `Scaleform::GFx::FontGlyphPacker` : vtable `0x1466E39B8`
-- `Scaleform::GFx::FontHandle` : vtable `0x1466DC688`
-- `Scaleform::GFx::FontLib` : vtable `0x1466E20A0`
-- `Scaleform::GFx::FontManager` : vtable `0x1466DC6E8`
-- `Scaleform::GFx::FontManagerStates` : vtable `0x1466CE9A8`
-- `Scaleform::GFx::FontMap` : vtable `0x1466E4BA8`
-- `Scaleform::GFx::FontResource` : vtable `0x1466E2678`
-- `Scaleform::GFx::FontResourceCreator` : vtable `0x1466DAB00`
-- `Scaleform::GFx::FSCommandHandler` : vtable `0x146A537A8`
-- `Scaleform::GFx::FunctionHandler` : vtable `0x14635AC58`
-- `Scaleform::GFx::GFxInitImportActions` : vtable `0x1466E0358`
-- `Scaleform::GFx::GFxMovieDataDefFileKeyData` : vtable `0x1466DA910`
-- `Scaleform::GFx::GFxMovieDataDefFileKeyInterface` : vtable `0x1466D9E08`
-- `Scaleform::GFx::GFxMovieDefImplKey` : vtable `0x1466DAAD0`
-- `Scaleform::GFx::GFxMovieDefImplKeyInterface` : vtable `0x1466D9E58`
-- `Scaleform::GFx::GFxPlaceObjectBase` : vtable `0x1466DA558`
-- `Scaleform::GFx::GFxPlaceObjectUnpacked` : vtable `0x1466DA5D0`
-- `Scaleform::GFx::GFxSocketImpl` : vtable `0x1466E71A0`
-- `Scaleform::GFx::GFxSystemFontResourceKey` : vtable `0x1466E2B88`
-- `Scaleform::GFx::GFxSystemFontResourceKeyInterface` : vtable `0x1466E20D8`
-- `Scaleform::GFx::ImageCreator` : vtable `0x1466E1E68`
-- `Scaleform::GFx::ImageFileHandlerRegistry` : vtable `0x1466E1EB0`
-- `Scaleform::GFx::ImageFileInfo` : vtable `0x1466DACB0`
-- `Scaleform::GFx::ImageFileInfoKeyData` : vtable `0x1466E3AB8`
-- `Scaleform::GFx::ImageFileKeyInterface` : vtable `0x1466E3A50`
-- `Scaleform::GFx::ImageFileResourceCreator` : vtable `0x1466DAE20`
-- `Scaleform::GFx::ImageResource` : vtable `0x1466CE780`
-- `Scaleform::GFx::ImageResource::ImageDelegate` : vtable `0x1466CE660`
-- `Scaleform::GFx::ImageResourceCreator` : vtable `0x1466DAE50`
-- `Scaleform::GFx::ImageShapeCharacterDef` : vtable `0x1466E32D0`
-- `Scaleform::GFx::IMEManagerBase` : vtable `0x1466DCFA0`
-- `Scaleform::GFx::InteractiveObject` : vtable `0x1466DAF60`
-- `Scaleform::GFx::KeyboardState` : vtable `0x1466D7020`
-- `Scaleform::GFx::KeyboardState::IListener` : vtable `0x1466EB360`
-- `Scaleform::GFx::LoadBinaryTask` : vtable `0x1466DCC20`
-- `Scaleform::GFx::Loader` : vtable `0x1466D60A0`
-- `Scaleform::GFx::LoaderImpl` : vtable `0x1466D9918`
-- `Scaleform::GFx::LoaderTask` : vtable `0x1466D98B8`
-- `Scaleform::GFx::LoadProcess` : vtable `0x1466DADB8`
-- `Scaleform::GFx::LoadQueueEntry` : vtable `0x1466ED7D0`
-- `Scaleform::GFx::LoadQueueEntryMT` : vtable `0x1466DCB80`
-- `Scaleform::GFx::LoadQueueEntryMT_LoadBinary` : vtable `0x1466DCC48`
-- `Scaleform::GFx::LoadQueueEntryMT_LoadVars` : vtable `0x1466DCBF8`
-- `Scaleform::GFx::LoadStates` : vtable `0x1466DAD80`
-- `Scaleform::GFx::LoadUpdateSync` : vtable `0x1466DA1E8`
-- `Scaleform::GFx::LoadVarsTask` : vtable `0x1466DCBD0`
-- `Scaleform::GFx::LogState` : vtable `0x1466D72D8`
-- `Scaleform::GFx::LZMAFile` : vtable `0x1466E64F8`
-- `Scaleform::GFx::LZMASupport` : vtable `0x1466D6080`
-- `Scaleform::GFx::MemoryBufferZlibImage` : vtable `0x1466E7800`
-- `Scaleform::GFx::MemoryContext` : vtable `0x146A586A8`
-- `Scaleform::GFx::MorphCharacterDef` : vtable `0x1466E7B90`
-- `Scaleform::GFx::Movie` : vtable `0x1466CE2D8`
-- `Scaleform::GFx::MovieBindProcess` : vtable `0x1466DA4D8`
-- `Scaleform::GFx::MovieDataDef` : vtable `0x1466DA260`
-- `Scaleform::GFx::MovieDataDef::LoadTaskData` : vtable `0x1466DA230`
-- `Scaleform::GFx::MovieDataDef::LoadTaskDataBase` : vtable `0x1466DA218`
-- `Scaleform::GFx::MovieDef` : vtable `0x1466DA060`
-- `Scaleform::GFx::MovieDef::ResourceVisitor` : vtable `0x1466DA040`
-- `Scaleform::GFx::MovieDefBindStates` : vtable `0x1466DAD28`
-- `Scaleform::GFx::MovieDefImpl` : vtable `0x1466DA378`
-- `Scaleform::GFx::MovieDefImpl::BindTaskData` : vtable `0x1466DA360`
-- `Scaleform::GFx::MovieDefImpl::ReleaseNotifier` : vtable `0x1466ECA78`
-- `Scaleform::GFx::MovieDefRootNode` : vtable `0x1466ED7E8`
-- `Scaleform::GFx::MovieImageLoadTask` : vtable `0x1466D9BC0`
-- `Scaleform::GFx::MovieImpl` : vtable `0x1466CEA00`
-- `Scaleform::GFx::MovieImpl::StickyVarNode` : vtable `0x1466ED8C0`
-- `Scaleform::GFx::MovieImpl::WideStringStorage` : vtable `0x1466ED8A8`
-- `Scaleform::GFx::MoviePreloadTask` : vtable `0x1466DCBA8`
-- `Scaleform::GFx::ParseControl` : vtable `0x1466D6048`
-- `Scaleform::GFx::PlaceObject2Tag` : vtable `0x1466E00A0`
-- `Scaleform::GFx::PlaceObject2Taga` : vtable `0x1466E0120`
-- `Scaleform::GFx::PlaceObject3Tag` : vtable `0x1466E01A0`
-- `Scaleform::GFx::PlaceObjectTag` : vtable `0x1466E2C88`
-- `Scaleform::GFx::RemoveObject2Tag` : vtable `0x1466E0220`
-- `Scaleform::GFx::RemoveObjectTag` : vtable `0x1466E0290`
-- `Scaleform::GFx::Resource` : vtable `0x1466CE018`
-- `Scaleform::GFx::ResourceData::DataInterface` : vtable `0x1466DAC80`
-- `Scaleform::GFx::ResourceFileInfo` : vtable `0x1466D71B0`
-- `Scaleform::GFx::ResourceKey::KeyInterface` : vtable `0x1466D9EA8`
-- `Scaleform::GFx::ResourceLib` : vtable `0x1466D7258`
-- `Scaleform::GFx::ResourceLib::ResourceSlot` : vtable `0x1466D7240`
-- `Scaleform::GFx::ResourceLibBase` : vtable `0x1466D71E0`
-- `Scaleform::GFx::ResourceReport` : vtable `0x1466D9EF8`
-- `Scaleform::GFx::ResourceWeakLib` : vtable `0x1466D7270`
-- `Scaleform::GFx::SetBackgroundColorTag` : vtable `0x1466E0300`
-- `Scaleform::GFx::ShapeBaseCharacterDef` : vtable `0x1466E3188`
-- `Scaleform::GFx::ShapeDataBase` : vtable `0x1466E03B0`
-- `Scaleform::GFx::SocketImplFactory` : vtable `0x1466E7178`
-- `Scaleform::GFx::SocketInterface` : vtable `0x1466E7070`
-- `Scaleform::GFx::Sprite` : vtable `0x1466DC148`
-- `Scaleform::GFx::SpriteDef` : vtable `0x1466E2D00`
-- `Scaleform::GFx::State` : vtable `0x1466D6030`
-- `Scaleform::GFx::StateBag` : vtable `0x1466CE048`
-- `Scaleform::GFx::StateBagImpl` : vtable `0x1466CE5E8`
-- `Scaleform::GFx::StaticTextCharacter` : vtable `0x1466E4680`
-- `Scaleform::GFx::StaticTextDef` : vtable `0x1466E4610`
-- `Scaleform::GFx::StaticTextSnapshotData::GlyphVisitor` : vtable `0x14673A658`
-- `Scaleform::GFx::Stream` : vtable `0x1466E1D10`
-- `Scaleform::GFx::SubImageResource` : vtable `0x1466DACC8`
-- `Scaleform::GFx::SubImageResourceCreator` : vtable `0x1466DAE80`
-- `Scaleform::GFx::SubImageResourceInfo` : vtable `0x1466DFFB8`
-- `Scaleform::GFx::SwfShapeCharacterDef` : vtable `0x1466E3228`
-- `Scaleform::GFx::Task` : vtable `0x1466D9890`
-- `Scaleform::GFx::Text::CompositionString` : vtable `0x1466E8760`
-- `Scaleform::GFx::Text::EditorKit` : vtable `0x1466E87A8`
-- `Scaleform::GFx::Text::StyleManager` : vtable `0x14673A970`
-- `Scaleform::GFx::TextField` : vtable `0x1466E4F30`
-- `Scaleform::GFx::TextField::CSSHolderBase` : vtable `0x14673B450`
-- `Scaleform::GFx::TextField::TextDocumentListener` : vtable `0x1466E4E90`
-- `Scaleform::GFx::TextFieldDef` : vtable `0x1466E1988`
-- `Scaleform::GFx::TextKeyMap` : vtable `0x1466E1970`
-- `Scaleform::GFx::TextureGlyphBinder` : vtable `0x1466E2A98`
-- `Scaleform::GFx::TextureGlyphData` : vtable `0x1466E0088`
-- `Scaleform::GFx::TextureGlyphData::TextureGlyphVisitor` : vtable `0x1466E2240`
-- `Scaleform::GFx::TimelineDef` : vtable `0x1466D9F98`
-- `Scaleform::GFx::TimelineIODef` : vtable `0x1466E2BD0`
-- `Scaleform::GFx::Translator` : vtable `0x146A58540`
-- `Scaleform::GFx::URLBuilder` : vtable `0x146A682B0`
-- `Scaleform::GFx::Value::ObjectInterface` : vtable `0x1466EC768`
-- `Scaleform::GFx::Value::ObjectInterface::ArrVisitor` : vtable `0x14632FAD0`
-- `Scaleform::GFx::Value::ObjectInterface::ObjVisitor` : vtable `0x146216930`
-- `Scaleform::GFx::ZLibFile` : vtable `0x146A68120`
-- `Scaleform::GFx::ZlibImageSource` : vtable `0x1466E7750`
-- `Scaleform::GFx::ZlibSupport` : vtable `0x146A537C8`
-- `Scaleform::HeapPT::SysAllocGranulator` : vtable `0x1466E6390`
-- `Scaleform::HeapPT::SysAllocWrapper` : vtable `0x1466E6430`
-- `Scaleform::Log` : vtable `0x1466D06D0`
-- `Scaleform::LongFormatter` : vtable `0x1466DD328`
-- `Scaleform::MemItem` : vtable `0x1466DECA8`
-- `Scaleform::MemItemExtra` : vtable `0x1466DEC78`
-- `Scaleform::MemoryFile` : vtable `0x1466D97A8`
-- `Scaleform::MemoryHeap` : vtable `0x1466CF1E0`
-- `Scaleform::MemoryHeap::HeapVisitor` : vtable `0x1466E65C8`
-- `Scaleform::MemoryHeap::LimitHandler` : vtable `0x146A585C8`
-- `Scaleform::MemoryHeapMH` : vtable `0x1466D5BA0`
-- `Scaleform::MemoryHeapPT` : vtable `0x1466DF498`
-- `Scaleform::MsgFormat` : vtable `0x1466DD560`
-- `Scaleform::Mutex` : vtable `0x1466CF388`
-- `Scaleform::Mutex_AreadyLockedAcquireInterface` : vtable `0x1466CF488`
-- `Scaleform::RefCountImpl` : vtable `0x14635AC10`
-- `Scaleform::RefCountImplCore` : vtable `0x14635ABF8`
-- `Scaleform::RefCountNTSImpl` : vtable `0x1466CDC18`
-- `Scaleform::RefCountNTSImplCore` : vtable `0x1466CD810`
-- `Scaleform::RefCountVImpl` : vtable `0x1466CDBF0`
-- `Scaleform::RefCountWeakSupportImpl` : vtable `0x1466CD828`
-- `Scaleform::Render::AmpFileWriter` : vtable `0x1466DE2F0`
-- `Scaleform::Render::BevelFilter` : vtable `0x1466E1410`
-- `Scaleform::Render::BlendModeBundle` : vtable `0x1466E4550`
-- `Scaleform::Render::BlendModeEffect` : vtable `0x1466E5C48`
-- `Scaleform::Render::BlendPrimitive` : vtable `0x1466E1600`
-- `Scaleform::Render::BlurFilter` : vtable `0x1466E1380`
-- `Scaleform::Render::BlurFilterImpl` : vtable `0x1466E1350`
-- `Scaleform::Render::Bundle` : vtable `0x1466E4280`
-- `Scaleform::Render::CacheablePrimitive` : vtable `0x1466DDDB0`
-- `Scaleform::Render::CacheableTargetEffect` : vtable `0x1466E5BF8`
-- `Scaleform::Render::CacheAsBitmapFilter` : vtable `0x1466E14A0`
-- `Scaleform::Render::CacheBase` : vtable `0x1466DE3A0`
-- `Scaleform::Render::CacheEffect` : vtable `0x1466E5B68`
-- `Scaleform::Render::ColorMatrixFilter` : vtable `0x1466E1470`
-- `Scaleform::Render::ComplexFill` : vtable `0x1466D7518`
-- `Scaleform::Render::ComplexMesh` : vtable `0x1466DDD58`
-- `Scaleform::Render::ComplexMeshVertexOutput` : vtable `0x1466E57B0`
-- `Scaleform::Render::ComplexPrimitiveBundle` : vtable `0x1466E4490`
-- `Scaleform::Render::ContextImpl::ContextCaptureNotify` : vtable `0x1466CF5A8`
-- `Scaleform::Render::ContextImpl::ContextCaptureNotifyListVisitor` : vtable `0x1466CF608`
-- `Scaleform::Render::ContextImpl::ContextCaptureNotifyListVisitor_OnCapture` : vtable `0x1466CF680`
-- `Scaleform::Render::ContextImpl::ContextCaptureNotifyListVisitor_OnNextCapture` : vtable `0x1466CF658`
-- `Scaleform::Render::ContextImpl::ContextCaptureNotifyListVisitor_OnSetCaptureThreadId` : vtable `0x1466CF6A8`
-- `Scaleform::Render::ContextImpl::ContextCaptureNotifyListVisitor_OnShutdown` : vtable `0x1466CF630`
-- `Scaleform::Render::ContextImpl::ContextLock` : vtable `0x1466CF508`
-- `Scaleform::Render::ContextImpl::EntryData` : vtable `0x1466CE088`
-- `Scaleform::Render::ContextImpl::RenderNotify` : vtable `0x1466CF550`
-- `Scaleform::Render::ContextImpl::RenderNotify::ServiceCommand` : vtable `0x1466CF7E0`
-- `Scaleform::Render::ContextImpl::RTHandle::HandleData` : vtable `0x1466CF538`
-- `Scaleform::Render::D3D1x::DepthStencilSurface` : vtable `0x146A58CC8`
-- `Scaleform::Render::D3D1x::FenceWrapper` : vtable `0x146A68B88`
-- `Scaleform::Render::D3D1x::FenceWrapperList` : vtable `0x146A68BA0`
-- `Scaleform::Render::D3D1x::HAL` : vtable `0x146A59620`
-- `Scaleform::Render::D3D1x::IndexBuffer` : vtable `0x146A68DA0`
-- `Scaleform::Render::D3D1x::MappedTexture` : vtable `0x146A54C90`
-- `Scaleform::Render::D3D1x::MeshBuffer` : vtable `0x146A68C80`
-- `Scaleform::Render::D3D1x::MeshBufferSet` : vtable `0x146A68CC0`
-- `Scaleform::Render::D3D1x::MeshCache` : vtable `0x146A68E20`
-- `Scaleform::Render::D3D1x::MeshCacheItem` : vtable `0x146A68C68`
-- `Scaleform::Render::D3D1x::RenderEvents` : vtable `0x146A59148`
-- `Scaleform::Render::D3D1x::RenderSync` : vtable `0x146A68BD0`
-- `Scaleform::Render::D3D1x::RenderTargetData` : vtable `0x146A59AB8`
-- `Scaleform::Render::D3D1x::ShaderInterface` : vtable `0x146A590B8`
-- `Scaleform::Render::D3D1x::ShaderManager` : vtable `0x146A68F78`
-- `Scaleform::Render::D3D1x::SysVertexFormat` : vtable `0x146A68F60`
-- `Scaleform::Render::D3D1x::Texture` : vtable `0x146A58BD8`
-- `Scaleform::Render::D3D1x::TextureFormat` : vtable `0x146A58BA8`
-- `Scaleform::Render::D3D1x::TextureManager` : vtable `0x146A58CF8`
-- `Scaleform::Render::D3D1x::VertexBuffer` : vtable `0x146A68D20`
-- `Scaleform::Render::DDS::DDSFileImageSource` : vtable `0x1466E8568`
-- `Scaleform::Render::DDS::FileReader` : vtable `0x1466E8518`
-- `Scaleform::Render::DepthStencilBuffer` : vtable `0x146A59008`
-- `Scaleform::Render::DepthStencilSurface` : vtable `0x146A58B48`
-- `Scaleform::Render::DestroyDrawableImageThreadCommand` : vtable `0x1466D8D18`
-- `Scaleform::Render::DICommand` : vtable `0x1466D76B0`
-- `Scaleform::Render::DICommand_ApplyFilter` : vtable `0x1466D7988`
-- `Scaleform::Render::DICommand_Clear` : vtable `0x1466D7830`
-- `Scaleform::Render::DICommand_ColorTransform` : vtable `0x1466D7E40`
-- `Scaleform::Render::DICommand_Compare` : vtable `0x1466D7F50`
-- `Scaleform::Render::DICommand_CopyChannel` : vtable `0x1466D7C18`
-- `Scaleform::Render::DICommand_CopyPixels` : vtable `0x1466D7D28`
-- `Scaleform::Render::DICommand_CreateTexture` : vtable `0x1466D7770`
-- `Scaleform::Render::DICommand_Dispose` : vtable `0x1466D7B30`
-- `Scaleform::Render::DICommand_Draw` : vtable `0x1466D7A70`
-- `Scaleform::Render::DICommand_FillRect` : vtable `0x1466D8038`
-- `Scaleform::Render::DICommand_FloodFill` : vtable `0x1466D80F8`
-- `Scaleform::Render::DICommand_GetColorBoundsRect` : vtable `0x1466D81B8`
-- `Scaleform::Render::DICommand_GetPixel32` : vtable `0x1466D8278`
-- `Scaleform::Render::DICommand_GetPixels` : vtable `0x1466D8338`
-- `Scaleform::Render::DICommand_Histogram` : vtable `0x1466D83F8`
-- `Scaleform::Render::DICommand_HitTest` : vtable `0x1466D84B8`
-- `Scaleform::Render::DICommand_Merge` : vtable `0x1466D85A0`
-- `Scaleform::Render::DICommand_Noise` : vtable `0x1466D8688`
-- `Scaleform::Render::DICommand_PaletteMap` : vtable `0x1466D8770`
-- `Scaleform::Render::DICommand_PerlinNoise` : vtable `0x1466D8858`
-- `Scaleform::Render::DICommand_PixelDissolve` : vtable `0x1466D8918`
-- `Scaleform::Render::DICommand_Scroll` : vtable `0x1466D8B80`
-- `Scaleform::Render::DICommand_SetPixel32` : vtable `0x1466D89D8`
-- `Scaleform::Render::DICommand_SetPixels` : vtable `0x1466D8A98`
-- `Scaleform::Render::DICommand_SourceRect` : vtable `0x1466D7890`
-- `Scaleform::Render::DICommand_Threshold` : vtable `0x1466D8C90`
-- `Scaleform::Render::DICommandQueue` : vtable `0x1466E1568`
-- `Scaleform::Render::DICommandQueue::ExecuteCommand` : vtable `0x1466E1548`
-- `Scaleform::Render::DIPixelProvider` : vtable `0x146724450`
-- `Scaleform::Render::DisplacementMapFilter` : vtable `0x1466E14D0`
-- `Scaleform::Render::DrawableBundle` : vtable `0x1466E4430`
-- `Scaleform::Render::DrawableImage` : vtable `0x1466D7578`
-- `Scaleform::Render::DrawableImageContext` : vtable `0x1466D7530`
-- `Scaleform::Render::Fence` : vtable `0x1466DDAB8`
-- `Scaleform::Render::FenceWrapper` : vtable `0x146A68B70`
-- `Scaleform::Render::FenceWrapperList` : vtable `0x1466DDB78`
-- `Scaleform::Render::FileImageSource` : vtable `0x1466E8A98`
-- `Scaleform::Render::Filter` : vtable `0x1466E1320`
-- `Scaleform::Render::FilterBundle` : vtable `0x1466E4520`
-- `Scaleform::Render::FilterEffect` : vtable `0x1466E5C98`
-- `Scaleform::Render::FilterPrimitive` : vtable `0x1466E15A8`
-- `Scaleform::Render::FilterSet` : vtable `0x1466E1518`
-- `Scaleform::Render::Font` : vtable `0x1466E2140`
-- `Scaleform::Render::FontCacheHandleManager` : vtable `0x1466DE8C0`
-- `Scaleform::Render::GlowFilter` : vtable `0x1466E13E0`
-- `Scaleform::Render::GlyphCache` : vtable `0x1466DE840`
-- `Scaleform::Render::GlyphCache::EvictNotifier` : vtable `0x1466DE810`
-- `Scaleform::Render::GlyphCacheConfig` : vtable `0x1466DE600`
-- `Scaleform::Render::GlyphEvictNotifier` : vtable `0x1466DE5D0`
-- `Scaleform::Render::GlyphFitter` : vtable `0x1466E5A08`
-- `Scaleform::Render::GlyphRaster` : vtable `0x1466DE3F0`
-- `Scaleform::Render::GlyphShape` : vtable `0x1466DE498`
-- `Scaleform::Render::GlyphTextureImage` : vtable `0x1466DE6D8`
-- `Scaleform::Render::GradientData` : vtable `0x1466E3BD0`
-- `Scaleform::Render::GradientFilter` : vtable `0x1466E1440`
-- `Scaleform::Render::GradientImage` : vtable `0x1466E3BE8`
-- `Scaleform::Render::Hairliner` : vtable `0x1466DEBB8`
-- `Scaleform::Render::HAL` : vtable `0x1466CFD38`
-- `Scaleform::Render::HALBeginDisplayItem` : vtable `0x1466CF700`
-- `Scaleform::Render::HALEndDisplayItem` : vtable `0x1466CF730`
-- `Scaleform::Render::HALNotify` : vtable `0x1466D68F8`
-- `Scaleform::Render::HALSetUserMatrixItem::HALSetUserMatrixItemInterface` : vtable `0x1466CF760`
-- `Scaleform::Render::Image` : vtable `0x1466CDD30`
-- `Scaleform::Render::ImageBase` : vtable `0x1466CDCA0`
-- `Scaleform::Render::ImageDelegate` : vtable `0x1466CDE50`
-- `Scaleform::Render::ImageFileHandler` : vtable `0x1466DE330`
-- `Scaleform::Render::ImageFileHandlerRegistry` : vtable `0x1466E1E48`
-- `Scaleform::Render::ImageFileReader` : vtable `0x1466E7E20`
-- `Scaleform::Render::ImageFileWriter` : vtable `0x1466DE360`
-- `Scaleform::Render::ImageSource` : vtable `0x1466DAB30`
-- `Scaleform::Render::ImageSwizzler` : vtable `0x1466D6918`
-- `Scaleform::Render::ImageUpdate` : vtable `0x1466D69D0`
-- `Scaleform::Render::ImageUpdateSync` : vtable `0x1466D6990`
-- `Scaleform::Render::JPEG::ExtraData` : vtable `0x1466DFFE8`
-- `Scaleform::Render::JPEG::TablesHeader` : vtable `0x1466E0008`
-- `Scaleform::Render::MappedTextureBase` : vtable `0x146A54C68`
-- `Scaleform::Render::MaskBundle` : vtable `0x1466E44F0`
-- `Scaleform::Render::MaskEffect` : vtable `0x1466E5BB0`
-- `Scaleform::Render::MaskNodeState::Interface` : vtable `0x1466E1268`
-- `Scaleform::Render::MaskPrimitive` : vtable `0x1466E42C8`
-- `Scaleform::Render::MatrixPoolImpl::MatrixPool` : vtable `0x1466DDA50`
-- `Scaleform::Render::MatrixState` : vtable `0x1466CFB20`
-- `Scaleform::Render::MatrixStateFactory` : vtable `0x1466DE050`
-- `Scaleform::Render::MemoryBufferImage` : vtable `0x1466E8B48`
-- `Scaleform::Render::Mesh` : vtable `0x1466DDC58`
-- `Scaleform::Render::MeshBase` : vtable `0x1466DDC18`
-- `Scaleform::Render::MeshBuffer` : vtable `0x146A68C50`
-- `Scaleform::Render::MeshCache` : vtable `0x1466E5680`
-- `Scaleform::Render::MeshCacheConfig` : vtable `0x1466E5638`
-- `Scaleform::Render::MeshCacheItem` : vtable `0x1466E5668`
-- `Scaleform::Render::MeshKeyManager` : vtable `0x1466CFD08`
-- `Scaleform::Render::MeshKeySet` : vtable `0x1466DE070`
-- `Scaleform::Render::MeshProvider` : vtable `0x1466DB940`
-- `Scaleform::Render::MeshProvider_KeySupport` : vtable `0x1466DBA90`
-- `Scaleform::Render::MeshProvider_RCImpl` : vtable `0x1466DB9E8`
-- `Scaleform::Render::MeshStagingNode` : vtable `0x1466DDBC8`
-- `Scaleform::Render::MeshVertexOutput` : vtable `0x1466E5770`
-- `Scaleform::Render::MetaImage` : vtable `0x1466D6B88`
-- `Scaleform::Render::MorphInterpolator` : vtable `0x1466DBCC8`
-- `Scaleform::Render::MorphShapeData` : vtable `0x1466DBC08`
-- `Scaleform::Render::OrigScale9ParentState::Interface` : vtable `0x1466E1290`
-- `Scaleform::Render::PNG::FileReader` : vtable `0x1466E8168`
-- `Scaleform::Render::PNG::FileWriter` : vtable `0x1466E8200`
-- `Scaleform::Render::PNG::Input` : vtable `0x1466E8240`
-- `Scaleform::Render::PNG::LibPNGInput` : vtable `0x1466E8290`
-- `Scaleform::Render::PNG::MemoryBufferImage` : vtable `0x1466E82D8`
-- `Scaleform::Render::PNG::PNGFileImageSource` : vtable `0x1466E83F8`
-- `Scaleform::Render::Primitive` : vtable `0x1466DDD10`
-- `Scaleform::Render::PrimitiveBundle` : vtable `0x1466E4460`
-- `Scaleform::Render::PrimitiveFill` : vtable `0x1466DDCC8`
-- `Scaleform::Render::PrimitiveFillManager` : vtable `0x1466CF818`
-- `Scaleform::Render::ProfileModifier` : vtable `0x1466CF830`
-- `Scaleform::Render::ProfileModifier2Dvs3D` : vtable `0x1466CF9C8`
-- `Scaleform::Render::ProfileModifierBatch` : vtable `0x1466DDED8`
-- `Scaleform::Render::ProfileModifierBlending` : vtable `0x1466CF8B8`
-- `Scaleform::Render::ProfileModifierComplex` : vtable `0x1466DDF68`
-- `Scaleform::Render::ProfileModifierOverdraw` : vtable `0x1466DDE50`
-- `Scaleform::Render::ProfileModifierTDensity` : vtable `0x1466CF940`
-- `Scaleform::Render::ProfileViews` : vtable `0x1466CFA50`
-- `Scaleform::Render::ProjectionMatrix3DBundle` : vtable `0x1466E45B0`
-- `Scaleform::Render::ProjectionMatrix3DEffect` : vtable `0x1466E5D30`
-- `Scaleform::Render::ProjectionMatrix3DPrimitive` : vtable `0x1466E4388`
-- `Scaleform::Render::Rasterizer` : vtable `0x1466E5AB0`
-- `Scaleform::Render::RawImage` : vtable `0x1466D6CA8`
-- `Scaleform::Render::RBGenericImpl::DepthStencilBuffer` : vtable `0x146A67100`
-- `Scaleform::Render::RBGenericImpl::RenderBufferManager` : vtable `0x146A67040`
-- `Scaleform::Render::RBGenericImpl::RenderTarget` : vtable `0x146A670B8`
-- `Scaleform::Render::RenderBuffer` : vtable `0x146A58F98`
-- `Scaleform::Render::RenderBufferManager` : vtable `0x146A66FE0`
-- `Scaleform::Render::RenderEvents` : vtable `0x1466D0258`
-- `Scaleform::Render::RenderQueueItem::Interface` : vtable `0x1466CF6D0`
-- `Scaleform::Render::RenderSync` : vtable `0x1466DDAF8`
-- `Scaleform::Render::RenderTarget` : vtable `0x146A58FC0`
-- `Scaleform::Render::RenderTargetData` : vtable `0x146A58F70`
-- `Scaleform::Render::Scale9GridData` : vtable `0x1466DBE68`
-- `Scaleform::Render::Scale9GridInfo` : vtable `0x1466E18A0`
-- `Scaleform::Render::Scale9GridRect` : vtable `0x1466D7410`
-- `Scaleform::Render::ShadowFilter` : vtable `0x1466E13B0`
-- `Scaleform::Render::ShapeDataFloat` : vtable `0x1466CE840`
-- `Scaleform::Render::ShapeDataFloatMP` : vtable `0x1466E17E0`
-- `Scaleform::Render::ShapeDataInterface` : vtable `0x1466CDFA0`
-- `Scaleform::Render::ShapeMeshProvider` : vtable `0x1466DBC20`
-- `Scaleform::Render::SIF::FileReader` : vtable `0x1466E8010`
-- `Scaleform::Render::SIF::SIFFileImageSource` : vtable `0x1466E8060`
-- `Scaleform::Render::SKI_BlendMode` : vtable `0x1466E3E78`
-- `Scaleform::Render::SKI_ComplexPrimitive` : vtable `0x1466E40C8`
-- `Scaleform::Render::SKI_Filter` : vtable `0x1466E3EE8`
-- `Scaleform::Render::SKI_MaskEnd` : vtable `0x1466E3DC0`
-- `Scaleform::Render::SKI_MaskEnd::RQII_EndMask` : vtable `0x1466E3D90`
-- `Scaleform::Render::SKI_MaskStart` : vtable `0x1466E4208`
-- `Scaleform::Render::SKI_Primitive` : vtable `0x1466E3F58`
-- `Scaleform::Render::SKI_ProjectionMatrix3D` : vtable `0x1466E4110`
-- `Scaleform::Render::SKI_TextPrimitive` : vtable `0x1466E8808`
-- `Scaleform::Render::SKI_UserData` : vtable `0x1466E41B8`
-- `Scaleform::Render::SKI_ViewMatrix3D` : vtable `0x1466E3FA0`
-- `Scaleform::Render::SortKeyInterface` : vtable `0x1466E3FE8`
-- `Scaleform::Render::SortKeyInterface_RefCountImpl` : vtable `0x1466E4080`
-- `Scaleform::Render::StateData::Interface` : vtable `0x1466D7170`
-- `Scaleform::Render::StateData::Interface_RefCountImpl` : vtable `0x1466E12E0`
-- `Scaleform::Render::StateData::Interface_Value` : vtable `0x1466E12B8`
-- `Scaleform::Render::Stroker` : vtable `0x1466DE160`
-- `Scaleform::Render::StrokerAA` : vtable `0x1466DEB10`
-- `Scaleform::Render::StrokeScaler` : vtable `0x1466DE630`
-- `Scaleform::Render::StrokeSorter` : vtable `0x1466DE208`
-- `Scaleform::Render::SubImage` : vtable `0x1466D6EE8`
-- `Scaleform::Render::SystemVertexFormat` : vtable `0x1466E3D10`
-- `Scaleform::Render::TessBase` : vtable `0x1466CFBA0`
-- `Scaleform::Render::Tessellator` : vtable `0x1466DEA40`
-- `Scaleform::Render::Text::Allocator` : vtable `0x1466D0720`
-- `Scaleform::Render::Text::Allocator::TextFormatVisitor` : vtable `0x1466ED7B0`
-- `Scaleform::Render::Text::CompositionStringBase` : vtable `0x1466E86A8`
-- `Scaleform::Render::Text::DocView` : vtable `0x1466DF308`
-- `Scaleform::Render::Text::DocView::DocumentListener` : vtable `0x1466E4DF0`
-- `Scaleform::Render::Text::DocView::DocumentText` : vtable `0x1466DF2B8`
-- `Scaleform::Render::Text::EditorKitBase` : vtable `0x1466E8708`
-- `Scaleform::Render::Text::FontHandle` : vtable `0x1466DC670`
-- `Scaleform::Render::Text::FontManagerBase` : vtable `0x1466DC6B8`
-- `Scaleform::Render::Text::HTMLImageTagDesc` : vtable `0x1466E5DF0`
-- `Scaleform::Render::Text::ImageDesc` : vtable `0x1466E5DD8`
-- `Scaleform::Render::Text::StyledText` : vtable `0x1466DEFA8`
-- `Scaleform::Render::Text::StyleManagerBase` : vtable `0x14673A940`
-- `Scaleform::Render::Text::TextFilter` : vtable `0x1466DF288`
-- `Scaleform::Render::TextLayerPrimitive` : vtable `0x1466E8880`
-- `Scaleform::Render::TextLayout` : vtable `0x1466E6270`
-- `Scaleform::Render::TextMeshProvider` : vtable `0x1466E58E0`
-- `Scaleform::Render::TextPrimitiveBundle` : vtable `0x1466E88C8`
-- `Scaleform::Render::Texture` : vtable `0x146A58A40`
-- `Scaleform::Render::TextureFormat` : vtable `0x146A58B78`
-- `Scaleform::Render::TextureGlyph` : vtable `0x1466E0040`
-- `Scaleform::Render::TextureImage` : vtable `0x1466D6DC8`
-- `Scaleform::Render::TextureManager` : vtable `0x1466D6A28`
-- `Scaleform::Render::TextureManager::ServiceCommand` : vtable `0x1466D6A08`
-- `Scaleform::Render::TextureManagerLocks` : vtable `0x1466D6978`
-- `Scaleform::Render::TGA::FileReader` : vtable `0x1466E7EC0`
-- `Scaleform::Render::TGA::TGAFileImageSource` : vtable `0x1466E7F10`
-- `Scaleform::Render::ThreadCommand` : vtable `0x1466CF7A8`
-- `Scaleform::Render::ThreadCommandQueue` : vtable `0x146A54C40`
-- `Scaleform::Render::TransformerBase` : vtable `0x1466DBB38`
-- `Scaleform::Render::TreeCacheContainer` : vtable `0x1466D0148`
-- `Scaleform::Render::TreeCacheMeshBase` : vtable `0x1466DEDC8`
-- `Scaleform::Render::TreeCacheNode` : vtable `0x1466DED40`
-- `Scaleform::Render::TreeCacheRoot` : vtable `0x1466D01D0`
-- `Scaleform::Render::TreeCacheShape` : vtable `0x1466DBE80`
-- `Scaleform::Render::TreeCacheShapeLayer` : vtable `0x1466DBF08`
-- `Scaleform::Render::TreeCacheText` : vtable `0x1466E62E0`
-- `Scaleform::Render::TreeContainer::NodeData` : vtable `0x1466CE188`
-- `Scaleform::Render::TreeNode::NodeData` : vtable `0x1466CE0C8`
-- `Scaleform::Render::TreeRoot::NodeData` : vtable `0x1466CE248`
-- `Scaleform::Render::TreeShape::NodeData` : vtable `0x1466CE918`
-- `Scaleform::Render::TreeText::NodeData` : vtable `0x1466DF438`
-- `Scaleform::Render::UserDataBundle` : vtable `0x1466E45E0`
-- `Scaleform::Render::UserDataEffect` : vtable `0x1466E5D78`
-- `Scaleform::Render::UserDataPrimitive` : vtable `0x1466E43E8`
-- `Scaleform::Render::UserDataState::Data` : vtable `0x1466D74A0`
-- `Scaleform::Render::VectorGlyphShape` : vtable `0x1466DE528`
-- `Scaleform::Render::VertexOutput` : vtable `0x1466E55F8`
-- `Scaleform::Render::VertexPath` : vtable `0x1466CFC48`
-- `Scaleform::Render::ViewMatrix3DBundle` : vtable `0x1466E4580`
-- `Scaleform::Render::ViewMatrix3DEffect` : vtable `0x1466E5CE8`
-- `Scaleform::Render::ViewMatrix3DPrimitive` : vtable `0x1466E4328`
-- `Scaleform::Render::WrapperImageSource` : vtable `0x1466DABD8`
-- `Scaleform::RepeatFormatter` : vtable `0x1466DD628`
-- `Scaleform::ResourceFormatter` : vtable `0x1466DD4B8`
-- `Scaleform::Semaphore` : vtable `0x1466D5F30`
-- `Scaleform::SemaphoreWaitableIncrement` : vtable `0x1466D5F98`
-- `Scaleform::StatInfo::StatInterface` : vtable `0x1466D6260`
-- `Scaleform::StatsUpdate::FileVisitor` : vtable `0x1466E6668`
-- `Scaleform::StatsUpdate::HeapTreeCreator` : vtable `0x1466E6648`
-- `Scaleform::StatsUpdate::HolderVisitor` : vtable `0x1466E65E8`
-- `Scaleform::StatsUpdate::SummaryMemoryVisitor` : vtable `0x1466E6628`
-- `Scaleform::StatsUpdate::SummaryStatIdVisitor` : vtable `0x1466E6608`
-- `Scaleform::StrFormatter` : vtable `0x1466DD1D8`
-- `Scaleform::String::InitStruct` : vtable `0x1466CDC30`
-- `Scaleform::SwitchFormatter` : vtable `0x1466DD580`
-- `Scaleform::SysAlloc` : vtable `0x14647F9B0`
-- `Scaleform::SysAllocBase` : vtable `0x14647F988`
-- `Scaleform::SysAllocMalloc` : vtable `0x14647FA40`
-- `Scaleform::SysAllocMapper` : vtable `0x146A58988`
-- `Scaleform::SysAllocPaged` : vtable `0x1466D5D08`
-- `Scaleform::SysAllocStatic` : vtable `0x1466D5DA8`
-- `Scaleform::SysFile` : vtable `0x146A56ED0`
-- `Scaleform::SysMemMapper` : vtable `0x146A53760`
-- `Scaleform::Thread` : vtable `0x1466CF3F0`
-- `Scaleform::UnopenedFile` : vtable `0x146A56FA0`
-- `Scaleform::Waitable` : vtable `0x1466D5EA0`
+Deux outils tout faits, intégrés au jeu :
+
+- **Scaleform** affiche les menus : Pip-Boy, inventaire, carte, écran de chargement. Un menu est un fichier `.swf`, comme en Flash, avec ses propres scripts en ActionScript.
+- **CEF** (Chromium Embedded Framework) est un petit navigateur web. Il peut afficher des pages dans le jeu.
+
+**Pourquoi s'y intéresser ?** Pour comprendre comment un menu s'affiche, ou comment il parle au code du jeu. Pour savoir ce que fait un menu précis, commence plutôt par [[Classes - Menus et interface]].
+
+> [!info] D'où viennent ces explications
+> Les noms et les adresses sont lus dans l'exe. Les explications viennent du **nom** des classes et du fonctionnement connu de Scaleform et de CEF : elles n'ont pas été vérifiées une par une dans le code. Une même phrase peut servir à plusieurs classes proches.
+
+## Les familles
+
+| Famille | Classes | À quoi ça sert |
+|---|---|---|
+| **Navigateur intégré (CEF)** | 15 | Chromium Embedded Framework : un petit navigateur web dans le jeu, qui peut afficher des pages. |
+| **Menus et scripts (GFx)** | 231 | Le lecteur de menus. Les menus du jeu sont des fichiers `.swf`, comme en Flash. **C'est par ici qu'il faut commencer** pour comprendre un menu. |
+| **Classes ActionScript** | 689 | ActionScript 3 est le langage des menus. Chaque classe existe jusqu'à quatre fois : la classe, l'objet créé en jeu, et la description de chacun. |
+| **Dessin de l'interface (Render)** | 275 | Transforme les menus en images : formes, textes, effets et textures. |
+| **Mesure et débogage** | 111 | Des outils pour les développeurs. Rarement utiles pour comprendre le jeu. |
+| **Outils de base** | 50 | Mémoire, fichiers, texte, fils d'exécution. Rarement utiles pour comprendre le jeu. |
+
+## Je cherche…
+
+| Sujet | Classes à regarder |
+|---|---|
+| Le lien entre un menu et le jeu | `Scaleform::GFx::FunctionHandler`, `Scaleform::GFx::AS3::Classes::fl_external::ExternalInterface` |
+| Un menu chargé | `Scaleform::GFx::Movie`, `Scaleform::GFx::MovieDef` |
+| Le texte à l'écran | `Scaleform::GFx::AS3::Instances::fl_text::TextField` |
+| Le navigateur | `CefClient`, `CefV8Handler` |
+
+
+## Navigateur intégré (CEF)
+
+Chromium Embedded Framework : un petit navigateur web dans le jeu, qui peut afficher des pages.
+
+- `CefApp` : Le point d'entrée du navigateur intégré. Vtable `0x14695FD30`
+- `CefBaseRefCounted` : La base des objets CEF : compte combien d'endroits les utilisent. Vtable `0x14695E078`
+- `CefBrowserProcessHandler` : Réagit au démarrage du processus principal du navigateur. Vtable `0x14695FBD0`
+- `CefClient` : Relie le navigateur au jeu et fournit les classes qui réagissent. Vtable `0x14695E2A0`
+- `CefContextMenuHandler` : Gère le menu du clic droit d'une page. Vtable `0x14695E0A8`
+- `CefDisplayHandler` : Est prévenu d'un changement de titre, d'adresse ou de message. Vtable `0x14695E108`
+- `CefKeyboardHandler` : Gère les touches tapées dans une page. Vtable `0x14695E190`
+- `CefLifeSpanHandler` : Gère l'ouverture et la fermeture d'une page. Vtable `0x14695E1E0`
+- `CefLoadHandler` : Est prévenu quand une page se charge ou échoue. Vtable `0x14695E240`
+- `CefMainArgs` : Les paramètres de lancement du navigateur. Vtable `0x14695D3B0`
+- `CefRect` : Un rectangle à l'écran. Vtable `0x14695F180`
+- `CefRenderHandler` : Reçoit l'image de la page pour la dessiner dans le jeu. Vtable `0x14695F198`
+- `CefRenderProcessHandler` : Réagit à ce qui se passe dans le processus qui affiche les pages. Vtable `0x14695FC88`
+- `CefV8Handler` : Fait passer un appel du JavaScript d'une page au code du jeu. Vtable `0x14695FC40`
+- `CefWindowInfo` : Les réglages de la fenêtre du navigateur. Vtable `0x14695E060`
+
+## Menus et scripts (GFx)
+
+Le lecteur de menus. Les menus du jeu sont des fichiers `.swf`, comme en Flash. **C'est par ici qu'il faut commencer** pour comprendre un menu.
+
+- `Scaleform::GFx::AS3::Abc::File` : Lit ou écrit un fichier. Vtable `0x1466EB348`
+- `Scaleform::GFx::AS3::AbcDataBuffer` : Partie de la machine qui exécute l'ActionScript des menus. Vtable `0x146A58790`
+- `Scaleform::GFx::AS3::ArrayBase` : Partie de la machine qui exécute l'ActionScript des menus. Vtable `0x146709820`
+- `Scaleform::GFx::AS3::AS3ByteArray_DIPixelProvider` : Modifie une image en pixels depuis un menu. Vtable `0x146725528`
+- `Scaleform::GFx::AS3::AS3Vectoruint_DIPixelProvider` : Modifie une image en pixels depuis un menu. Vtable `0x146725558`
+- `Scaleform::GFx::AS3::ASRefCountCollector` : Gère la mémoire de Scaleform. Vtable `0x1466EB468`
+- `Scaleform::GFx::AS3::ASVM` : Partie de la machine qui exécute l'ActionScript des menus. Vtable `0x1466EEFC8`
+- `Scaleform::GFx::AS3::ASVM::AbcFileWithMovieDef` : Représente un menu .swf : son contenu chargé ou son exécution. Vtable `0x1466EEFB0`
+- `Scaleform::GFx::AS3::AvmBitmap` : Représente un élément affiché d'un menu ou une étape de sa ligne de temps. Vtable `0x1466ED1E0`
+- `Scaleform::GFx::AS3::AvmButton` : Représente un élément affiché d'un menu ou une étape de sa ligne de temps. Vtable `0x1466EF468`
+- `Scaleform::GFx::AS3::AvmDisplayObj` : Représente un élément affiché d'un menu ou une étape de sa ligne de temps. Vtable `0x1466ECC78`
+- `Scaleform::GFx::AS3::AvmDisplayObjContainer` : Représente un élément affiché d'un menu ou une étape de sa ligne de temps. Vtable `0x1466EDAF0`
+- `Scaleform::GFx::AS3::AvmInteractiveObj` : Représente un élément affiché d'un menu ou une étape de sa ligne de temps. Vtable `0x1466ED8E0`
+- `Scaleform::GFx::AS3::AvmLoader` : Charge un menu .swf, une image ou une police. Vtable `0x1466EF7C8`
+- `Scaleform::GFx::AS3::AvmMovieClip` : Représente un élément affiché d'un menu ou une étape de sa ligne de temps. Vtable `0x1466EE2C8`
+- `Scaleform::GFx::AS3::AvmSprite` : Représente un élément affiché d'un menu ou une étape de sa ligne de temps. Vtable `0x1466EDE30`
+- `Scaleform::GFx::AS3::AvmStage` : Représente un élément affiché d'un menu ou une étape de sa ligne de temps. Vtable `0x1466EEC48`
+- `Scaleform::GFx::AS3::AvmStaticText` : Met en forme et affiche le texte. Vtable `0x1466F0660`
+- `Scaleform::GFx::AS3::AvmTextField` : Met en forme et affiche le texte. Vtable `0x1466F0760`
+- `Scaleform::GFx::AS3::AvmTextField::CSSHolder` : Met en forme et affiche le texte. Vtable `0x14673BB40`
+- `Scaleform::GFx::AS3::BASlotFunctCalc` : Partie de la machine qui exécute l'ActionScript des menus. Vtable `0x1466EC2C8`
+- `Scaleform::GFx::AS3::BASlotFunctSrlzFixedName` : Partie de la machine qui exécute l'ActionScript des menus. Vtable `0x1466EC2E8`
+- `Scaleform::GFx::AS3::BASlotFunctSrlzFixedValue` : Partie de la machine qui exécute l'ActionScript des menus. Vtable `0x1466EC308`
+- `Scaleform::GFx::AS3::Class` : Partie de la machine qui exécute l'ActionScript des menus. Vtable `0x1466EB630`
+- `Scaleform::GFx::AS3::ClassCallConstruct` : Partie de la machine qui exécute l'ActionScript des menus. Vtable `0x1466F7D40`
+- `Scaleform::GFx::AS3::DoAbc` : Représente un élément affiché d'un menu ou une étape de sa ligne de temps. Vtable `0x146A587E8`
+- `Scaleform::GFx::AS3::FlashUI` : Partie de la machine qui exécute l'ActionScript des menus. Vtable `0x1466EBD88`
+- `Scaleform::GFx::AS3::FrameCounter` : Partie de la machine qui exécute l'ActionScript des menus. Vtable `0x1466F0158`
+- `Scaleform::GFx::AS3::GASRefCountBase` : Gère la mémoire de Scaleform. Vtable `0x1466EB480`
+- `Scaleform::GFx::AS3::IMEManager` : Gère la saisie des langues comme le japonais ou le chinois. Vtable `0x146A68438`
+- `Scaleform::GFx::AS3::Impl::ArrayFunc` : Partie de la machine qui exécute l'ActionScript des menus. Vtable `0x1466EC108`
+- `Scaleform::GFx::AS3::Impl::Value2NumberCollector` : Partie de la machine qui exécute l'ActionScript des menus. Vtable `0x1466F9400`
+- `Scaleform::GFx::AS3::Impl::Value2StrCollector` : Partie de la machine qui exécute l'ActionScript des menus. Vtable `0x1466F93E0`
+- `Scaleform::GFx::AS3::Impl::ValuePtrCollector` : Partie de la machine qui exécute l'ActionScript des menus. Vtable `0x1466F93C0`
+- `Scaleform::GFx::AS3::Instance` : Partie de la machine qui exécute l'ActionScript des menus. Vtable `0x1466EBC60`
+- `Scaleform::GFx::AS3::IntervalTimer` : Partie de la machine qui exécute l'ActionScript des menus. Vtable `0x1466F1620`
+- `Scaleform::GFx::AS3::LoadQueueEntry` : Charge un menu .swf, une image ou une police. Vtable `0x1466EEF70`
+- `Scaleform::GFx::AS3::LoadQueueEntryMT_LoadMovie` : Charge un menu .swf, une image ou une police. Vtable `0x1466EEF88`
+- `Scaleform::GFx::AS3::MemoryContextImpl` : Gère la mémoire des scripts de menus. Vtable `0x146A587D0`
+- `Scaleform::GFx::AS3::MemoryContextImpl::HeapLimit` : Gère la mémoire des scripts de menus. Vtable `0x146A587A8`
+- `Scaleform::GFx::AS3::MovieDefRootNode` : Représente un menu .swf : son contenu chargé ou son exécution. Vtable `0x1466EEFE8`
+- `Scaleform::GFx::AS3::MovieRoot` : Représente un menu .swf : son contenu chargé ou son exécution. Vtable `0x1466EF020`
+- `Scaleform::GFx::AS3::MovieRoot::StickyVarNode` : Représente un menu .swf : son contenu chargé ou son exécution. Vtable `0x1466EF000`
+- `Scaleform::GFx::AS3::NamespaceInstanceFactory` : Partie de la machine qui exécute l'ActionScript des menus. Vtable `0x1466FA070`
+- `Scaleform::GFx::AS3::NamespaceSet` : Partie de la machine qui exécute l'ActionScript des menus. Vtable `0x1466EB4C8`
+- `Scaleform::GFx::AS3::NotifyLoadInitC` : Charge un menu .swf, une image ou une police. Vtable `0x146A682E8`
+- `Scaleform::GFx::AS3::NotifyLoadInitCandidateList` : Charge un menu .swf, une image ou une police. Vtable `0x146A68580`
+- `Scaleform::GFx::AS3::NullObject` : Partie de la machine qui exécute l'ActionScript des menus. Vtable `0x1466FF2A0`
+- `Scaleform::GFx::AS3::Object` : Partie de la machine qui exécute l'ActionScript des menus. Vtable `0x1466EB520`
+- `Scaleform::GFx::AS3::Reader` : Partie de la machine qui exécute l'ActionScript des menus. Vtable `0x146705FC8`
+- `Scaleform::GFx::AS3::SerializeArrDense` : Partie de la machine qui exécute l'ActionScript des menus. Vtable `0x1466EC358`
+- `Scaleform::GFx::AS3::SerializeArrSparse` : Partie de la machine qui exécute l'ActionScript des menus. Vtable `0x1466EC338`
+- `Scaleform::GFx::AS3::ShapeObject` : Transforme les dessins vectoriels en triangles à afficher. Vtable `0x1466ECD80`
+- `Scaleform::GFx::AS3::Slots::SlotFunct` : Partie de la machine qui exécute l'ActionScript des menus. Vtable `0x1466EB750`
+- `Scaleform::GFx::AS3::SocketBuffer` : Relie l'interface au réseau, surtout pour les outils de test. Vtable `0x1466F1EB8`
+- `Scaleform::GFx::AS3::SocketThreadMgr` : Relie l'interface au réseau, surtout pour les outils de test. Vtable `0x1466F16E8`
+- `Scaleform::GFx::AS3::SocketThreadMgr::EventInfo` : Relie l'interface au réseau, surtout pour les outils de test. Vtable `0x1466F16D0`
+- `Scaleform::GFx::AS3::Stage` : Partie de la machine qui exécute l'ActionScript des menus. Vtable `0x1466EE760`
+- `Scaleform::GFx::AS3::TextSnapshotGlyphVisitor` : Charge, prépare ou garde les lettres d'une police. Vtable `0x14673C8D8`
+- `Scaleform::GFx::AS3::Tracer` : Partie de la machine qui exécute l'ActionScript des menus. Vtable `0x1466EBFD0`
+- `Scaleform::GFx::AS3::Traits` : Partie de la machine qui exécute l'ActionScript des menus. Vtable `0x1466EB770`
+- `Scaleform::GFx::AS3::UserDefinedFunction` : Partie de la machine qui exécute l'ActionScript des menus. Vtable `0x1466F0DC0`
+- `Scaleform::GFx::AS3::VM` : Partie de la machine qui exécute l'ActionScript des menus. Vtable `0x1466EBFB0`
+- `Scaleform::GFx::AS3::VMAbcFile` : Lit ou écrit un fichier. Vtable `0x1466EBE38`
+- `Scaleform::GFx::AS3::VMAppDomain` : Partie de la machine qui exécute l'ActionScript des menus. Vtable `0x1466EBF68`
+- `Scaleform::GFx::AS3::VMFile` : Lit ou écrit un fichier. Vtable `0x1466EBDB8`
+- `Scaleform::GFx::AS3::Writer` : Partie de la machine qui exécute l'ActionScript des menus. Vtable `0x146705FE8`
+- `Scaleform::GFx::AS3::XMLSupport` : Lit des données XML pour l'interface. Vtable `0x1466EBEB8`
+- `Scaleform::GFx::AS3::XMLSupportImpl` : Lit des données XML pour l'interface. Vtable `0x1466F4968`
+- `Scaleform::GFx::AS3Support` : Partie de la machine qui exécute l'ActionScript des menus. Vtable `0x146A586C0`
+- `Scaleform::GFx::ASIMEManager` : Gère la saisie des langues comme le japonais ou le chinois. Vtable `0x146A68358`
+- `Scaleform::GFx::ASIMEManager::IMEFuncHandler` : Gère la saisie des langues comme le japonais ou le chinois. Vtable `0x1466DCF80`
+- `Scaleform::GFx::ASIntervalTimerIntf` : Partie de la machine qui exécute l'ActionScript des menus. Vtable `0x1466ED830`
+- `Scaleform::GFx::ASMovieRootBase` : Représente un menu .swf : son contenu chargé ou son exécution. Vtable `0x1466EC798`
+- `Scaleform::GFx::ASStringManager` : Partie de la machine qui exécute l'ActionScript des menus. Vtable `0x1466D7068`
+- `Scaleform::GFx::ASSupport` : Partie de la machine qui exécute l'ActionScript des menus. Vtable `0x146A585F0`
+- `Scaleform::GFx::AvmButtonBase` : Représente un élément affiché d'un menu ou une étape de sa ligne de temps. Vtable `0x1466EF360`
+- `Scaleform::GFx::AvmDisplayObjBase` : Représente un élément affiché d'un menu ou une étape de sa ligne de temps. Vtable `0x1466EC9F8`
+- `Scaleform::GFx::AvmDisplayObjContainerBase` : Représente un élément affiché d'un menu ou une étape de sa ligne de temps. Vtable `0x1466ECB78`
+- `Scaleform::GFx::AvmInteractiveObjBase` : Représente un élément affiché d'un menu ou une étape de sa ligne de temps. Vtable `0x1466ECA98`
+- `Scaleform::GFx::AvmSpriteBase` : Représente un élément affiché d'un menu ou une étape de sa ligne de temps. Vtable `0x1466ED648`
+- `Scaleform::GFx::AvmTextFieldBase` : Met en forme et affiche le texte. Vtable `0x1466F0010`
+- `Scaleform::GFx::Button` : Représente un élément affiché d'un menu ou une étape de sa ligne de temps. Vtable `0x146A56A30`
+- `Scaleform::GFx::ButtonDef` : Représente un élément affiché d'un menu ou une étape de sa ligne de temps. Vtable `0x1466E37C0`
+- `Scaleform::GFx::CharacterDef` : Représente un élément affiché d'un menu ou une étape de sa ligne de temps. Vtable `0x1466D9F28`
+- `Scaleform::GFx::Clipboard` : Gère les touches, la souris ou le presse-papiers. Vtable `0x1466E1900`
+- `Scaleform::GFx::ConstShapeNoStyles` : Transforme les dessins vectoriels en triangles à afficher. Vtable `0x1466DA648`
+- `Scaleform::GFx::ConstShapeWithStyles` : Transforme les dessins vectoriels en triangles à afficher. Vtable `0x1466E0468`
+- `Scaleform::GFx::DecomprSupportBase` : Partie du lecteur de menus .swf. Vtable `0x1466D6060`
+- `Scaleform::GFx::DefaultFontLibNameState` : Charge, prépare ou garde les lettres d'une police. Vtable `0x1466E20C0`
+- `Scaleform::GFx::DisplayObjContainer` : Représente un élément affiché d'un menu ou une étape de sa ligne de temps. Vtable `0x1466DB400`
+- `Scaleform::GFx::DisplayObject` : Représente un élément affiché d'un menu ou une étape de sa ligne de temps. Vtable `0x1466D92B8`
+- `Scaleform::GFx::DisplayObjectBase` : Représente un élément affiché d'un menu ou une étape de sa ligne de temps. Vtable `0x1466D8F70`
+- `Scaleform::GFx::DrawingContext` : Garde l'arbre des éléments à afficher et ce qui a changé. Vtable `0x1466DC0E8`
+- `Scaleform::GFx::DrawingContext::PackedShape` : Transforme les dessins vectoriels en triangles à afficher. Vtable `0x1466DC070`
+- `Scaleform::GFx::DrawText` : Met en forme et affiche le texte. Vtable `0x1466D0780`
+- `Scaleform::GFx::DrawTextImpl` : Met en forme et affiche le texte. Vtable `0x1466D0988`
+- `Scaleform::GFx::DrawTextManager` : Met en forme et affiche le texte. Vtable `0x1466D0930`
+- `Scaleform::GFx::ExecuteTag` : Représente un élément affiché d'un menu ou une étape de sa ligne de temps. Vtable `0x1466DA500`
+- `Scaleform::GFx::FileOpener` : Charge un menu .swf, une image ou une police. Vtable `0x146A56428`
+- `Scaleform::GFx::FileOpenerBase` : Charge un menu .swf, une image ou une police. Vtable `0x146A563F8`
+- `Scaleform::GFx::FontCompactor` : Charge, prépare ou garde les lettres d'une police. Vtable `0x1466E8630`
+- `Scaleform::GFx::FontData` : Charge, prépare ou garde les lettres d'une police. Vtable `0x1466E2260`
+- `Scaleform::GFx::FontDataBound` : Charge, prépare ou garde les lettres d'une police. Vtable `0x1466E2590`
+- `Scaleform::GFx::FontDataCompactedGfx` : Charge, prépare ou garde les lettres d'une police. Vtable `0x1466E24A8`
+- `Scaleform::GFx::FontDataCompactedSwf` : Charge, prépare ou garde les lettres d'une police. Vtable `0x1466E2378`
+- `Scaleform::GFx::FontGlyphPacker` : Charge, prépare ou garde les lettres d'une police. Vtable `0x1466E39B8`
+- `Scaleform::GFx::FontHandle` : Charge, prépare ou garde les lettres d'une police. Vtable `0x1466DC688`
+- `Scaleform::GFx::FontLib` : Charge, prépare ou garde les lettres d'une police. Vtable `0x1466E20A0`
+- `Scaleform::GFx::FontManager` : Charge, prépare ou garde les lettres d'une police. Vtable `0x1466DC6E8`
+- `Scaleform::GFx::FontManagerStates` : Charge, prépare ou garde les lettres d'une police. Vtable `0x1466CE9A8`
+- `Scaleform::GFx::FontMap` : Charge, prépare ou garde les lettres d'une police. Vtable `0x1466E4BA8`
+- `Scaleform::GFx::FontResource` : Charge, prépare ou garde les lettres d'une police. Vtable `0x1466E2678`
+- `Scaleform::GFx::FontResourceCreator` : Charge, prépare ou garde les lettres d'une police. Vtable `0x1466DAB00`
+- `Scaleform::GFx::FSCommandHandler` : Fait passer un appel de l'interface au code du jeu. Un bon point de départ. Vtable `0x146A537A8`
+- `Scaleform::GFx::FunctionHandler` : Fait passer un appel de l'interface au code du jeu. Un bon point de départ. Vtable `0x14635AC58`
+- `Scaleform::GFx::GFxInitImportActions` : Partie du lecteur de menus .swf. Vtable `0x1466E0358`
+- `Scaleform::GFx::GFxMovieDataDefFileKeyData` : Représente un menu .swf : son contenu chargé ou son exécution. Vtable `0x1466DA910`
+- `Scaleform::GFx::GFxMovieDataDefFileKeyInterface` : Représente un menu .swf : son contenu chargé ou son exécution. Vtable `0x1466D9E08`
+- `Scaleform::GFx::GFxMovieDefImplKey` : Représente un menu .swf : son contenu chargé ou son exécution. Vtable `0x1466DAAD0`
+- `Scaleform::GFx::GFxMovieDefImplKeyInterface` : Représente un menu .swf : son contenu chargé ou son exécution. Vtable `0x1466D9E58`
+- `Scaleform::GFx::GFxPlaceObjectBase` : Représente un élément affiché d'un menu ou une étape de sa ligne de temps. Vtable `0x1466DA558`
+- `Scaleform::GFx::GFxPlaceObjectUnpacked` : Représente un élément affiché d'un menu ou une étape de sa ligne de temps. Vtable `0x1466DA5D0`
+- `Scaleform::GFx::GFxSocketImpl` : Relie l'interface au réseau, surtout pour les outils de test. Vtable `0x1466E71A0`
+- `Scaleform::GFx::GFxSystemFontResourceKey` : Charge, prépare ou garde les lettres d'une police. Vtable `0x1466E2B88`
+- `Scaleform::GFx::GFxSystemFontResourceKeyInterface` : Charge, prépare ou garde les lettres d'une police. Vtable `0x1466E20D8`
+- `Scaleform::GFx::ImageCreator` : Gère une image ou une texture de l'interface. Vtable `0x1466E1E68`
+- `Scaleform::GFx::ImageFileHandlerRegistry` : Lit ou écrit un fichier image ou compressé. Vtable `0x1466E1EB0`
+- `Scaleform::GFx::ImageFileInfo` : Lit ou écrit un fichier image ou compressé. Vtable `0x1466DACB0`
+- `Scaleform::GFx::ImageFileInfoKeyData` : Lit ou écrit un fichier image ou compressé. Vtable `0x1466E3AB8`
+- `Scaleform::GFx::ImageFileKeyInterface` : Lit ou écrit un fichier image ou compressé. Vtable `0x1466E3A50`
+- `Scaleform::GFx::ImageFileResourceCreator` : Charge un menu .swf, une image ou une police. Vtable `0x1466DAE20`
+- `Scaleform::GFx::ImageResource` : Charge un menu .swf, une image ou une police. Vtable `0x1466CE780`
+- `Scaleform::GFx::ImageResource::ImageDelegate` : Charge un menu .swf, une image ou une police. Vtable `0x1466CE660`
+- `Scaleform::GFx::ImageResourceCreator` : Charge un menu .swf, une image ou une police. Vtable `0x1466DAE50`
+- `Scaleform::GFx::ImageShapeCharacterDef` : Gère une image ou une texture de l'interface. Vtable `0x1466E32D0`
+- `Scaleform::GFx::IMEManagerBase` : Gère la saisie des langues comme le japonais ou le chinois. Vtable `0x1466DCFA0`
+- `Scaleform::GFx::InteractiveObject` : Représente un élément affiché d'un menu ou une étape de sa ligne de temps. Vtable `0x1466DAF60`
+- `Scaleform::GFx::KeyboardState` : Garde l'arbre des éléments à afficher et ce qui a changé. Vtable `0x1466D7020`
+- `Scaleform::GFx::KeyboardState::IListener` : Garde l'arbre des éléments à afficher et ce qui a changé. Vtable `0x1466EB360`
+- `Scaleform::GFx::LoadBinaryTask` : Charge un menu .swf, une image ou une police. Vtable `0x1466DCC20`
+- `Scaleform::GFx::Loader` : Charge un menu .swf, une image ou une police. Vtable `0x1466D60A0`
+- `Scaleform::GFx::LoaderImpl` : Charge un menu .swf, une image ou une police. Vtable `0x1466D9918`
+- `Scaleform::GFx::LoaderTask` : Charge un menu .swf, une image ou une police. Vtable `0x1466D98B8`
+- `Scaleform::GFx::LoadProcess` : Charge un menu .swf, une image ou une police. Vtable `0x1466DADB8`
+- `Scaleform::GFx::LoadQueueEntry` : Charge un menu .swf, une image ou une police. Vtable `0x1466ED7D0`
+- `Scaleform::GFx::LoadQueueEntryMT` : Charge un menu .swf, une image ou une police. Vtable `0x1466DCB80`
+- `Scaleform::GFx::LoadQueueEntryMT_LoadBinary` : Charge un menu .swf, une image ou une police. Vtable `0x1466DCC48`
+- `Scaleform::GFx::LoadQueueEntryMT_LoadVars` : Charge un menu .swf, une image ou une police. Vtable `0x1466DCBF8`
+- `Scaleform::GFx::LoadStates` : Charge un menu .swf, une image ou une police. Vtable `0x1466DAD80`
+- `Scaleform::GFx::LoadUpdateSync` : Charge un menu .swf, une image ou une police. Vtable `0x1466DA1E8`
+- `Scaleform::GFx::LoadVarsTask` : Charge un menu .swf, une image ou une police. Vtable `0x1466DCBD0`
+- `Scaleform::GFx::LogState` : Garde l'arbre des éléments à afficher et ce qui a changé. Vtable `0x1466D72D8`
+- `Scaleform::GFx::LZMAFile` : Lit ou écrit un fichier image ou compressé. Vtable `0x1466E64F8`
+- `Scaleform::GFx::LZMASupport` : Lit ou écrit un fichier image ou compressé. Vtable `0x1466D6080`
+- `Scaleform::GFx::MemoryBufferZlibImage` : Lit ou écrit un fichier image ou compressé. Vtable `0x1466E7800`
+- `Scaleform::GFx::MemoryContext` : Gère la mémoire des scripts de menus. Vtable `0x146A586A8`
+- `Scaleform::GFx::MorphCharacterDef` : Représente un élément affiché d'un menu ou une étape de sa ligne de temps. Vtable `0x1466E7B90`
+- `Scaleform::GFx::Movie` : Représente un menu .swf : son contenu chargé ou son exécution. Vtable `0x1466CE2D8`
+- `Scaleform::GFx::MovieBindProcess` : Représente un menu .swf : son contenu chargé ou son exécution. Vtable `0x1466DA4D8`
+- `Scaleform::GFx::MovieDataDef` : Représente un menu .swf : son contenu chargé ou son exécution. Vtable `0x1466DA260`
+- `Scaleform::GFx::MovieDataDef::LoadTaskData` : Représente un menu .swf : son contenu chargé ou son exécution. Vtable `0x1466DA230`
+- `Scaleform::GFx::MovieDataDef::LoadTaskDataBase` : Représente un menu .swf : son contenu chargé ou son exécution. Vtable `0x1466DA218`
+- `Scaleform::GFx::MovieDef` : Représente un menu .swf : son contenu chargé ou son exécution. Vtable `0x1466DA060`
+- `Scaleform::GFx::MovieDef::ResourceVisitor` : Représente un menu .swf : son contenu chargé ou son exécution. Vtable `0x1466DA040`
+- `Scaleform::GFx::MovieDefBindStates` : Représente un menu .swf : son contenu chargé ou son exécution. Vtable `0x1466DAD28`
+- `Scaleform::GFx::MovieDefImpl` : Représente un menu .swf : son contenu chargé ou son exécution. Vtable `0x1466DA378`
+- `Scaleform::GFx::MovieDefImpl::BindTaskData` : Représente un menu .swf : son contenu chargé ou son exécution. Vtable `0x1466DA360`
+- `Scaleform::GFx::MovieDefImpl::ReleaseNotifier` : Représente un menu .swf : son contenu chargé ou son exécution. Vtable `0x1466ECA78`
+- `Scaleform::GFx::MovieDefRootNode` : Représente un menu .swf : son contenu chargé ou son exécution. Vtable `0x1466ED7E8`
+- `Scaleform::GFx::MovieImageLoadTask` : Représente un menu .swf : son contenu chargé ou son exécution. Vtable `0x1466D9BC0`
+- `Scaleform::GFx::MovieImpl` : Représente un menu .swf : son contenu chargé ou son exécution. Vtable `0x1466CEA00`
+- `Scaleform::GFx::MovieImpl::StickyVarNode` : Représente un menu .swf : son contenu chargé ou son exécution. Vtable `0x1466ED8C0`
+- `Scaleform::GFx::MovieImpl::WideStringStorage` : Représente un menu .swf : son contenu chargé ou son exécution. Vtable `0x1466ED8A8`
+- `Scaleform::GFx::MoviePreloadTask` : Représente un menu .swf : son contenu chargé ou son exécution. Vtable `0x1466DCBA8`
+- `Scaleform::GFx::ParseControl` : Partie du lecteur de menus .swf. Vtable `0x1466D6048`
+- `Scaleform::GFx::PlaceObject2Tag` : Représente un élément affiché d'un menu ou une étape de sa ligne de temps. Vtable `0x1466E00A0`
+- `Scaleform::GFx::PlaceObject2Taga` : Représente un élément affiché d'un menu ou une étape de sa ligne de temps. Vtable `0x1466E0120`
+- `Scaleform::GFx::PlaceObject3Tag` : Représente un élément affiché d'un menu ou une étape de sa ligne de temps. Vtable `0x1466E01A0`
+- `Scaleform::GFx::PlaceObjectTag` : Représente un élément affiché d'un menu ou une étape de sa ligne de temps. Vtable `0x1466E2C88`
+- `Scaleform::GFx::RemoveObject2Tag` : Représente un élément affiché d'un menu ou une étape de sa ligne de temps. Vtable `0x1466E0220`
+- `Scaleform::GFx::RemoveObjectTag` : Représente un élément affiché d'un menu ou une étape de sa ligne de temps. Vtable `0x1466E0290`
+- `Scaleform::GFx::Resource` : Charge un menu .swf, une image ou une police. Vtable `0x1466CE018`
+- `Scaleform::GFx::ResourceData::DataInterface` : Charge un menu .swf, une image ou une police. Vtable `0x1466DAC80`
+- `Scaleform::GFx::ResourceFileInfo` : Charge un menu .swf, une image ou une police. Vtable `0x1466D71B0`
+- `Scaleform::GFx::ResourceKey::KeyInterface` : Charge un menu .swf, une image ou une police. Vtable `0x1466D9EA8`
+- `Scaleform::GFx::ResourceLib` : Charge un menu .swf, une image ou une police. Vtable `0x1466D7258`
+- `Scaleform::GFx::ResourceLib::ResourceSlot` : Charge un menu .swf, une image ou une police. Vtable `0x1466D7240`
+- `Scaleform::GFx::ResourceLibBase` : Charge un menu .swf, une image ou une police. Vtable `0x1466D71E0`
+- `Scaleform::GFx::ResourceReport` : Charge un menu .swf, une image ou une police. Vtable `0x1466D9EF8`
+- `Scaleform::GFx::ResourceWeakLib` : Charge un menu .swf, une image ou une police. Vtable `0x1466D7270`
+- `Scaleform::GFx::SetBackgroundColorTag` : Représente un élément affiché d'un menu ou une étape de sa ligne de temps. Vtable `0x1466E0300`
+- `Scaleform::GFx::ShapeBaseCharacterDef` : Transforme les dessins vectoriels en triangles à afficher. Vtable `0x1466E3188`
+- `Scaleform::GFx::ShapeDataBase` : Transforme les dessins vectoriels en triangles à afficher. Vtable `0x1466E03B0`
+- `Scaleform::GFx::SocketImplFactory` : Relie l'interface au réseau, surtout pour les outils de test. Vtable `0x1466E7178`
+- `Scaleform::GFx::SocketInterface` : Relie l'interface au réseau, surtout pour les outils de test. Vtable `0x1466E7070`
+- `Scaleform::GFx::Sprite` : Représente un élément affiché d'un menu ou une étape de sa ligne de temps. Vtable `0x1466DC148`
+- `Scaleform::GFx::SpriteDef` : Représente un élément affiché d'un menu ou une étape de sa ligne de temps. Vtable `0x1466E2D00`
+- `Scaleform::GFx::State` : Garde l'arbre des éléments à afficher et ce qui a changé. Vtable `0x1466D6030`
+- `Scaleform::GFx::StateBag` : Garde l'arbre des éléments à afficher et ce qui a changé. Vtable `0x1466CE048`
+- `Scaleform::GFx::StateBagImpl` : Garde l'arbre des éléments à afficher et ce qui a changé. Vtable `0x1466CE5E8`
+- `Scaleform::GFx::StaticTextCharacter` : Met en forme et affiche le texte. Vtable `0x1466E4680`
+- `Scaleform::GFx::StaticTextDef` : Met en forme et affiche le texte. Vtable `0x1466E4610`
+- `Scaleform::GFx::StaticTextSnapshotData::GlyphVisitor` : Charge, prépare ou garde les lettres d'une police. Vtable `0x14673A658`
+- `Scaleform::GFx::Stream` : Partie du lecteur de menus .swf. Vtable `0x1466E1D10`
+- `Scaleform::GFx::SubImageResource` : Charge un menu .swf, une image ou une police. Vtable `0x1466DACC8`
+- `Scaleform::GFx::SubImageResourceCreator` : Charge un menu .swf, une image ou une police. Vtable `0x1466DAE80`
+- `Scaleform::GFx::SubImageResourceInfo` : Charge un menu .swf, une image ou une police. Vtable `0x1466DFFB8`
+- `Scaleform::GFx::SwfShapeCharacterDef` : Transforme les dessins vectoriels en triangles à afficher. Vtable `0x1466E3228`
+- `Scaleform::GFx::Task` : Partie du lecteur de menus .swf. Vtable `0x1466D9890`
+- `Scaleform::GFx::Text::CompositionString` : Gère la saisie des langues comme le japonais ou le chinois. Vtable `0x1466E8760`
+- `Scaleform::GFx::Text::EditorKit` : Met en forme et affiche le texte. Vtable `0x1466E87A8`
+- `Scaleform::GFx::Text::StyleManager` : Met en forme et affiche le texte. Vtable `0x14673A970`
+- `Scaleform::GFx::TextField` : Met en forme et affiche le texte. Vtable `0x1466E4F30`
+- `Scaleform::GFx::TextField::CSSHolderBase` : Met en forme et affiche le texte. Vtable `0x14673B450`
+- `Scaleform::GFx::TextField::TextDocumentListener` : Met en forme et affiche le texte. Vtable `0x1466E4E90`
+- `Scaleform::GFx::TextFieldDef` : Met en forme et affiche le texte. Vtable `0x1466E1988`
+- `Scaleform::GFx::TextKeyMap` : Met en forme et affiche le texte. Vtable `0x1466E1970`
+- `Scaleform::GFx::TextureGlyphBinder` : Charge, prépare ou garde les lettres d'une police. Vtable `0x1466E2A98`
+- `Scaleform::GFx::TextureGlyphData` : Charge, prépare ou garde les lettres d'une police. Vtable `0x1466E0088`
+- `Scaleform::GFx::TextureGlyphData::TextureGlyphVisitor` : Charge, prépare ou garde les lettres d'une police. Vtable `0x1466E2240`
+- `Scaleform::GFx::TimelineDef` : Représente un élément affiché d'un menu ou une étape de sa ligne de temps. Vtable `0x1466D9F98`
+- `Scaleform::GFx::TimelineIODef` : Représente un élément affiché d'un menu ou une étape de sa ligne de temps. Vtable `0x1466E2BD0`
+- `Scaleform::GFx::Translator` : Partie du lecteur de menus .swf. Vtable `0x146A58540`
+- `Scaleform::GFx::URLBuilder` : Partie du lecteur de menus .swf. Vtable `0x146A682B0`
+- `Scaleform::GFx::Value::ObjectInterface` : Permet au code du jeu de lire ou changer une valeur de l'interface. Vtable `0x1466EC768`
+- `Scaleform::GFx::Value::ObjectInterface::ArrVisitor` : Permet au code du jeu de lire ou changer une valeur de l'interface. Vtable `0x14632FAD0`
+- `Scaleform::GFx::Value::ObjectInterface::ObjVisitor` : Permet au code du jeu de lire ou changer une valeur de l'interface. Vtable `0x146216930`
+- `Scaleform::GFx::ZLibFile` : Lit ou écrit un fichier. Vtable `0x146A68120`
+- `Scaleform::GFx::ZlibImageSource` : Lit ou écrit un fichier image ou compressé. Vtable `0x1466E7750`
+- `Scaleform::GFx::ZlibSupport` : Lit ou écrit un fichier image ou compressé. Vtable `0x146A537C8`
+
+## Classes ActionScript
+
+ActionScript 3 est le langage des menus. Chaque classe existe jusqu'à quatre fois : la classe, l'objet créé en jeu, et la description de chacun.
+
+- `Scaleform::GFx::AS3::Classes::ClassClass` : Un élément interne du langage (classe ActionScript). Vtable `0x1466F9200`
+- `Scaleform::GFx::AS3::Classes::fl::Array` : Une liste de valeurs (classe ActionScript). Vtable `0x1466F96C0`
+- `Scaleform::GFx::AS3::Classes::fl::Boolean` : Un oui ou non (classe ActionScript). Vtable `0x1466FAA20`
+- `Scaleform::GFx::AS3::Classes::fl::Catch` : La récupération d'une erreur (classe ActionScript). Vtable `0x1466F9B30`
+- `Scaleform::GFx::AS3::Classes::fl::Date` : Une date (classe ActionScript). Vtable `0x1466FC110`
+- `Scaleform::GFx::AS3::Classes::fl::Domain` : L'espace où sont rangées les classes chargées (classe ActionScript). Vtable `0x1466FDE78`
+- `Scaleform::GFx::AS3::Classes::fl::Error` : Une erreur (classe ActionScript). Vtable `0x1466FB548`
+- `Scaleform::GFx::AS3::Classes::fl::Function` : Une fonction (classe ActionScript). Vtable `0x1466F8C78`
+- `Scaleform::GFx::AS3::Classes::fl::int_` : Un nombre (classe ActionScript). Vtable `0x1466FA4C8`
+- `Scaleform::GFx::AS3::Classes::fl::Math` : Les calculs : arrondi, hasard, trigonométrie (classe ActionScript). Vtable `0x1466FC370`
+- `Scaleform::GFx::AS3::Classes::fl::Namespace` : Un nom complet, avec son domaine (classe ActionScript). Vtable `0x1466F9018`
+- `Scaleform::GFx::AS3::Classes::fl::Number` : Un nombre (classe ActionScript). Vtable `0x1466FA200`
+- `Scaleform::GFx::AS3::Classes::fl::Object` : Un objet de base (classe ActionScript). Vtable `0x1466F80E0`
+- `Scaleform::GFx::AS3::Classes::fl::QName` : Un nom complet, avec son domaine (classe ActionScript). Vtable `0x1466F9F08`
+- `Scaleform::GFx::AS3::Classes::fl::RegExp` : Une recherche de texte par motif (classe ActionScript). Vtable `0x1466FB0A8`
+- `Scaleform::GFx::AS3::Classes::fl::String` : Un texte (classe ActionScript). Vtable `0x1466FACD0`
+- `Scaleform::GFx::AS3::Classes::fl::uint` : Un nombre (classe ActionScript). Vtable `0x1466FA770`
+- `Scaleform::GFx::AS3::Classes::fl::XML` : Des données XML (classe ActionScript). Vtable `0x1466FC8D0`
+- `Scaleform::GFx::AS3::Classes::fl::XMLList` : Des données XML (classe ActionScript). Vtable `0x1466FD878`
+- `Scaleform::GFx::AS3::Classes::fl_accessibility::Accessibility` : L'accessibilité (classe ActionScript). Vtable `0x1467313D8`
+- `Scaleform::GFx::AS3::Classes::fl_display::ActionScriptVersion` : La version du fichier Flash (classe ActionScript). Vtable `0x146724308`
+- `Scaleform::GFx::AS3::Classes::fl_display::BitmapDataChannel` : Les canaux d'une image : rouge, vert, bleu, transparence (classe ActionScript). Vtable `0x146725908`
+- `Scaleform::GFx::AS3::Classes::fl_display::BlendMode` : La façon de mélanger une image avec le fond (classe ActionScript). Vtable `0x1467253F0`
+- `Scaleform::GFx::AS3::Classes::fl_display::CapsStyle` : Le style des traits (classe ActionScript). Vtable `0x146725AF8`
+- `Scaleform::GFx::AS3::Classes::fl_display::GradientType` : Les options d'un dégradé (classe ActionScript). Vtable `0x146727168`
+- `Scaleform::GFx::AS3::Classes::fl_display::GraphicsPathCommand` : Le dessin de lignes et de surfaces par le code (classe ActionScript). Vtable `0x146728BF0`
+- `Scaleform::GFx::AS3::Classes::fl_display::GraphicsPathWinding` : Le dessin de lignes et de surfaces par le code (classe ActionScript). Vtable `0x146728DF0`
+- `Scaleform::GFx::AS3::Classes::fl_display::InterpolationMethod` : Les options d'un dégradé (classe ActionScript). Vtable `0x146729010`
+- `Scaleform::GFx::AS3::Classes::fl_display::JointStyle` : Le style des traits (classe ActionScript). Vtable `0x146729208`
+- `Scaleform::GFx::AS3::Classes::fl_display::LineScaleMode` : Le style des traits (classe ActionScript). Vtable `0x1467293F0`
+- `Scaleform::GFx::AS3::Classes::fl_display::LoaderInfo` : Le chargement d'un autre menu .swf ou d'une image (classe ActionScript). Vtable `0x1467268A8`
+- `Scaleform::GFx::AS3::Classes::fl_display::PixelSnapping` : Les réglages d'affichage de l'écran (classe ActionScript). Vtable `0x14672A528`
+- `Scaleform::GFx::AS3::Classes::fl_display::ShaderParameterType` : Un effet graphique programmable (classe ActionScript). Vtable `0x14672C358`
+- `Scaleform::GFx::AS3::Classes::fl_display::ShaderPrecision` : Un effet graphique programmable (classe ActionScript). Vtable `0x14672C5D8`
+- `Scaleform::GFx::AS3::Classes::fl_display::SpreadMethod` : Les options d'un dégradé (classe ActionScript). Vtable `0x14672AD78`
+- `Scaleform::GFx::AS3::Classes::fl_display::Stage` : La racine de l'écran : tout ce qui est affiché est dedans (classe ActionScript). Vtable `0x1467264B0`
+- `Scaleform::GFx::AS3::Classes::fl_display::StageAlign` : Les réglages d'affichage de l'écran (classe ActionScript). Vtable `0x14672B750`
+- `Scaleform::GFx::AS3::Classes::fl_display::StageDisplayState` : Les réglages d'affichage de l'écran (classe ActionScript). Vtable `0x14672B948`
+- `Scaleform::GFx::AS3::Classes::fl_display::StageQuality` : Les réglages d'affichage de l'écran (classe ActionScript). Vtable `0x14672BB58`
+- `Scaleform::GFx::AS3::Classes::fl_display::StageScaleMode` : Les réglages d'affichage de l'écran (classe ActionScript). Vtable `0x14672BD68`
+- `Scaleform::GFx::AS3::Classes::fl_display::SWFVersion` : La version du fichier Flash (classe ActionScript). Vtable `0x14672BF58`
+- `Scaleform::GFx::AS3::Classes::fl_events::AccelerometerEvent` : Les capteurs d'un appareil mobile (classe ActionScript). Vtable `0x146714920`
+- `Scaleform::GFx::AS3::Classes::fl_events::ActivityEvent` : L'activité d'une caméra ou d'un micro (classe ActionScript). Vtable `0x146715B68`
+- `Scaleform::GFx::AS3::Classes::fl_events::AppLifecycleEvent` : L'application mise en pause ou reprise (classe ActionScript). Vtable `0x14671B618`
+- `Scaleform::GFx::AS3::Classes::fl_events::AsyncErrorEvent` : Une erreur (classe ActionScript). Vtable `0x146715F98`
+- `Scaleform::GFx::AS3::Classes::fl_events::ContextMenuEvent` : Le menu du clic droit (classe ActionScript). Vtable `0x1467161A0`
+- `Scaleform::GFx::AS3::Classes::fl_events::DataEvent` : Une connexion réseau (classe ActionScript). Vtable `0x1467163B8`
+- `Scaleform::GFx::AS3::Classes::fl_events::ErrorEvent` : Une erreur (classe ActionScript). Vtable `0x146715548`
+- `Scaleform::GFx::AS3::Classes::fl_events::Event` : L'envoi et la réception des événements (classe ActionScript). Vtable `0x1467144F8`
+- `Scaleform::GFx::AS3::Classes::fl_events::EventDispatcher` : L'envoi et la réception des événements (classe ActionScript). Vtable `0x146714D40`
+- `Scaleform::GFx::AS3::Classes::fl_events::EventPhase` : L'envoi et la réception des événements (classe ActionScript). Vtable `0x146719D18`
+- `Scaleform::GFx::AS3::Classes::fl_events::FocusEvent` : L'élément sélectionné, qui reçoit les touches (classe ActionScript). Vtable `0x146718668`
+- `Scaleform::GFx::AS3::Classes::fl_events::FullScreenEvent` : Le passage en plein écran (classe ActionScript). Vtable `0x146719F98`
+- `Scaleform::GFx::AS3::Classes::fl_events::GeolocationEvent` : Les capteurs d'un appareil mobile (classe ActionScript). Vtable `0x1467196C8`
+- `Scaleform::GFx::AS3::Classes::fl_events::GestureEvent` : L'écran tactile (classe ActionScript). Vtable `0x1467171B0`
+- `Scaleform::GFx::AS3::Classes::fl_events::GesturePhase` : L'écran tactile (classe ActionScript). Vtable `0x14671B1F8`
+- `Scaleform::GFx::AS3::Classes::fl_events::HTTPStatusEvent` : Une connexion réseau (classe ActionScript). Vtable `0x14671A1B0`
+- `Scaleform::GFx::AS3::Classes::fl_events::IMEEvent` : La saisie des langues comme le japonais ou le chinois (classe ActionScript). Vtable `0x14671A5E0`
+- `Scaleform::GFx::AS3::Classes::fl_events::IOErrorEvent` : Une erreur de lecture (classe ActionScript). Vtable `0x146718A78`
+- `Scaleform::GFx::AS3::Classes::fl_events::KeyboardEvent` : Une touche du clavier (classe ActionScript). Vtable `0x146717E48`
+- `Scaleform::GFx::AS3::Classes::fl_events::MouseEvent` : Un événement de souris : clic, survol, molette (classe ActionScript). Vtable `0x1467169A0`
+- `Scaleform::GFx::AS3::Classes::fl_events::NetStatusEvent` : Une connexion réseau (classe ActionScript). Vtable `0x146718E98`
+- `Scaleform::GFx::AS3::Classes::fl_events::PressAndTapGestureEvent` : L'écran tactile (classe ActionScript). Vtable `0x146717A28`
+- `Scaleform::GFx::AS3::Classes::fl_events::ProgressEvent` : L'avancement d'un chargement (classe ActionScript). Vtable `0x146718260`
+- `Scaleform::GFx::AS3::Classes::fl_events::SecurityErrorEvent` : Une erreur (classe ActionScript). Vtable `0x14671A908`
+- `Scaleform::GFx::AS3::Classes::fl_events::StageOrientation` : Les capteurs d'un appareil mobile (classe ActionScript). Vtable `0x14671BCA0`
+- `Scaleform::GFx::AS3::Classes::fl_events::StageOrientationEvent` : Les capteurs d'un appareil mobile (classe ActionScript). Vtable `0x14671BA70`
+- `Scaleform::GFx::AS3::Classes::fl_events::StatusEvent` : Une connexion réseau (classe ActionScript). Vtable `0x1467192A8`
+- `Scaleform::GFx::AS3::Classes::fl_events::SyncEvent` : Une connexion réseau (classe ActionScript). Vtable `0x14671AB10`
+- `Scaleform::GFx::AS3::Classes::fl_events::TextEvent` : Du texte saisi (classe ActionScript). Vtable `0x146715148`
+- `Scaleform::GFx::AS3::Classes::fl_events::TimerEvent` : Un minuteur (classe ActionScript). Vtable `0x14671AF18`
+- `Scaleform::GFx::AS3::Classes::fl_events::TouchEvent` : L'écran tactile (classe ActionScript). Vtable `0x146716DA0`
+- `Scaleform::GFx::AS3::Classes::fl_events::TransformGestureEvent` : L'écran tactile (classe ActionScript). Vtable `0x1467175E8`
+- `Scaleform::GFx::AS3::Classes::fl_events::UncaughtErrorEvent` : Une erreur (classe ActionScript). Vtable `0x146715970`
+- `Scaleform::GFx::AS3::Classes::fl_external::ExternalInterface` : L'appel entre l'interface et le code du jeu. Un bon point de départ (classe ActionScript). Vtable `0x146A5A268`
+- `Scaleform::GFx::AS3::Classes::fl_filters::BitmapFilterQuality` : Un effet appliqué à une image (classe ActionScript). Vtable `0x146743340`
+- `Scaleform::GFx::AS3::Classes::fl_filters::BitmapFilterType` : Un effet appliqué à une image (classe ActionScript). Vtable `0x146743540`
+- `Scaleform::GFx::AS3::Classes::fl_filters::DisplacementMapFilterMode` : Un effet appliqué à une image (classe ActionScript). Vtable `0x1467440B0`
+- `Scaleform::GFx::AS3::Classes::fl_geom::Point` : Une position (classe ActionScript). Vtable `0x146735578`
+- `Scaleform::GFx::AS3::Classes::fl_geom::Utils3D` : La position, la rotation et l'échelle d'un élément (classe ActionScript). Vtable `0x146735FD0`
+- `Scaleform::GFx::AS3::Classes::fl_geom::Vector3D` : Une position (classe ActionScript). Vtable `0x146734BA8`
+- `Scaleform::GFx::AS3::Classes::fl_gfx::DisplayObjectEx` : La base de tout ce qui s'affiche (classe ActionScript). Vtable `0x146A63650`
+- `Scaleform::GFx::AS3::Classes::fl_gfx::Extensions` : Des informations sur le système ou l'affichage (classe ActionScript). Vtable `0x146A63040`
+- `Scaleform::GFx::AS3::Classes::fl_gfx::FocusManager` : L'élément sélectionné, qui reçoit les touches (classe ActionScript). Vtable `0x146A62E00`
+- `Scaleform::GFx::AS3::Classes::fl_gfx::GamePad` : La manette (classe ActionScript). Vtable `0x146A643E0`
+- `Scaleform::GFx::AS3::Classes::fl_gfx::GamePadAnalogEvent` : La manette (classe ActionScript). Vtable `0x146A64800`
+- `Scaleform::GFx::AS3::Classes::fl_gfx::IMEEventEx` : La saisie des langues comme le japonais ou le chinois (classe ActionScript). Vtable `0x146A65320`
+- `Scaleform::GFx::AS3::Classes::fl_gfx::IMEEx` : La saisie des langues comme le japonais ou le chinois (classe ActionScript). Vtable `0x146A658B0`
+- `Scaleform::GFx::AS3::Classes::fl_gfx::InteractiveObjectEx` : Un élément qui réagit à la souris ou au clavier (classe ActionScript). Vtable `0x146A63848`
+- `Scaleform::GFx::AS3::Classes::fl_gfx::MouseCursorEvent` : Un événement de souris : clic, survol, molette (classe ActionScript). Vtable `0x146A63458`
+- `Scaleform::GFx::AS3::Classes::fl_gfx::MouseEventEx` : Un événement de souris : clic, survol, molette (classe ActionScript). Vtable `0x146A63F10`
+- `Scaleform::GFx::AS3::Classes::fl_gfx::SystemEx` : Des informations sur le système ou l'affichage (classe ActionScript). Vtable `0x146A62C18`
+- `Scaleform::GFx::AS3::Classes::fl_gfx::TextEventEx` : Du texte saisi (classe ActionScript). Vtable `0x146A64F18`
+- `Scaleform::GFx::AS3::Classes::fl_gfx::TextFieldEx` : Un champ de texte à l'écran (classe ActionScript). Vtable `0x146A63A40`
+- `Scaleform::GFx::AS3::Classes::fl_media::Camera` : La caméra ou le micro (classe ActionScript). Vtable `0x14673E228`
+- `Scaleform::GFx::AS3::Classes::fl_media::Microphone` : La caméra ou le micro (classe ActionScript). Vtable `0x14673E6C0`
+- `Scaleform::GFx::AS3::Classes::fl_media::SoundMixer` : Le son de l'interface (classe ActionScript). Vtable `0x14673F798`
+- `Scaleform::GFx::AS3::Classes::fl_net::ObjectEncoding` : Le format d'échange des objets (classe ActionScript). Vtable `0x146706E70`
+- `Scaleform::GFx::AS3::Classes::fl_net::SharedObject` : Une petite sauvegarde locale (classe ActionScript). Vtable `0x146707328`
+- `Scaleform::GFx::AS3::Classes::fl_net::SharedObjectFlushStatus` : Une petite sauvegarde locale (classe ActionScript). Vtable `0x146707528`
+- `Scaleform::GFx::AS3::Classes::fl_net::URLLoaderDataFormat` : Une demande de fichier ou d'adresse (classe ActionScript). Vtable `0x146708740`
+- `Scaleform::GFx::AS3::Classes::fl_net::URLRequestMethod` : Une demande de fichier ou d'adresse (classe ActionScript). Vtable `0x146709058`
+- `Scaleform::GFx::AS3::Classes::fl_sensors::Accelerometer` : Les capteurs d'un appareil mobile (classe ActionScript). Vtable `0x146A66E88`
+- `Scaleform::GFx::AS3::Classes::fl_system::ApplicationDomain` : L'espace où sont rangées les classes chargées (classe ActionScript). Vtable `0x14672E2E0`
+- `Scaleform::GFx::AS3::Classes::fl_system::Capabilities` : Des informations sur le système ou l'affichage (classe ActionScript). Vtable `0x14672E4E8`
+- `Scaleform::GFx::AS3::Classes::fl_system::IME` : La saisie des langues comme le japonais ou le chinois (classe ActionScript). Vtable `0x14672ECB8`
+- `Scaleform::GFx::AS3::Classes::fl_system::IMEConversionMode` : La saisie des langues comme le japonais ou le chinois (classe ActionScript). Vtable `0x14672EF40`
+- `Scaleform::GFx::AS3::Classes::fl_system::Security` : Les règles de sécurité de Flash (classe ActionScript). Vtable `0x14672F7F8`
+- `Scaleform::GFx::AS3::Classes::fl_system::SecurityDomain` : Les règles de sécurité de Flash (classe ActionScript). Vtable `0x14672F348`
+- `Scaleform::GFx::AS3::Classes::fl_system::SecurityPanel` : Les règles de sécurité de Flash (classe ActionScript). Vtable `0x14672FA90`
+- `Scaleform::GFx::AS3::Classes::fl_system::System` : Des informations sur le système ou l'affichage (classe ActionScript). Vtable `0x14672FCC8`
+- `Scaleform::GFx::AS3::Classes::fl_text::AntiAliasType` : La netteté du texte (classe ActionScript). Vtable `0x146739800`
+- `Scaleform::GFx::AS3::Classes::fl_text::Font` : Une police (classe ActionScript). Vtable `0x146739EB0`
+- `Scaleform::GFx::AS3::Classes::fl_text::FontStyle` : Une police (classe ActionScript). Vtable `0x14673A130`
+- `Scaleform::GFx::AS3::Classes::fl_text::FontType` : Une police (classe ActionScript). Vtable `0x14673A318`
+- `Scaleform::GFx::AS3::Classes::fl_text::GridFitType` : La netteté du texte (classe ActionScript). Vtable `0x14673A500`
+- `Scaleform::GFx::AS3::Classes::fl_text::TextColorType` : Le style d'un texte (classe ActionScript). Vtable `0x14673B100`
+- `Scaleform::GFx::AS3::Classes::fl_text::TextDisplayMode` : Le style d'un texte (classe ActionScript). Vtable `0x14673B308`
+- `Scaleform::GFx::AS3::Classes::fl_text::TextField` : Un champ de texte à l'écran (classe ActionScript). Vtable `0x14673B740`
+- `Scaleform::GFx::AS3::Classes::fl_text::TextFieldAutoSize` : Un champ de texte à l'écran (classe ActionScript). Vtable `0x14673BF08`
+- `Scaleform::GFx::AS3::Classes::fl_text::TextFieldType` : Un champ de texte à l'écran (classe ActionScript). Vtable `0x14673C0F8`
+- `Scaleform::GFx::AS3::Classes::fl_text::TextFormatAlign` : Le style d'un texte (classe ActionScript). Vtable `0x14673C2F0`
+- `Scaleform::GFx::AS3::Classes::fl_text::TextRenderer` : La netteté du texte (classe ActionScript). Vtable `0x14673C4E0`
+- `Scaleform::GFx::AS3::Classes::fl_ui::Keyboard` : Les touches du clavier (classe ActionScript). Vtable `0x146A5E9A0`
+- `Scaleform::GFx::AS3::Classes::fl_ui::KeyLocation` : Les touches du clavier (classe ActionScript). Vtable `0x146A5EE28`
+- `Scaleform::GFx::AS3::Classes::fl_ui::Mouse` : La souris et son curseur (classe ActionScript). Vtable `0x146A5F010`
+- `Scaleform::GFx::AS3::Classes::fl_ui::MouseCursor` : La souris et son curseur (classe ActionScript). Vtable `0x146A5F248`
+- `Scaleform::GFx::AS3::Classes::fl_ui::Multitouch` : L'écran tactile (classe ActionScript). Vtable `0x146A5F438`
+- `Scaleform::GFx::AS3::Classes::fl_ui::MultitouchInputMode` : L'écran tactile (classe ActionScript). Vtable `0x146A5F658`
+- `Scaleform::GFx::AS3::Classes::fl_utils::ByteArray` : Des données brutes, octet par octet (classe ActionScript). Vtable `0x14670CDE8`
+- `Scaleform::GFx::AS3::Classes::fl_utils::Endian` : Des données brutes, octet par octet (classe ActionScript). Vtable `0x14670D4D0`
+- `Scaleform::GFx::AS3::Classes::fl_vec::Vector` : Une liste de valeurs (classe ActionScript). Vtable `0x1467096E8`
+- `Scaleform::GFx::AS3::Classes::fl_vec::Vector_double` : Une liste de valeurs (classe ActionScript). Vtable `0x14670A438`
+- `Scaleform::GFx::AS3::Classes::fl_vec::Vector_int` : Une liste de valeurs (classe ActionScript). Vtable `0x146709BD0`
+- `Scaleform::GFx::AS3::Classes::fl_vec::Vector_object` : Une liste de valeurs (classe ActionScript). Vtable `0x14670AC28`
+- `Scaleform::GFx::AS3::Classes::fl_vec::Vector_String` : Une liste de valeurs (classe ActionScript). Vtable `0x14670A830`
+- `Scaleform::GFx::AS3::Classes::fl_vec::Vector_uint` : Une liste de valeurs (classe ActionScript). Vtable `0x14670A000`
+- `Scaleform::GFx::AS3::Classes::fl_xml::XMLNodeType` : Des données XML (classe ActionScript). Vtable `0x146A66900`
+- `Scaleform::GFx::AS3::Classes::UDBase` : Un élément interne du langage (classe ActionScript). Vtable `0x1466EBFE8`
+- `Scaleform::GFx::AS3::Classes::UserDefined` : Un élément interne du langage (classe ActionScript). Vtable `0x1466FE6D8`
+- `Scaleform::GFx::AS3::ClassTraits::ClassClass` : Un élément interne du langage (description de la classe). Vtable `0x1466F9320`
+- `Scaleform::GFx::AS3::ClassTraits::fl::ArgumentError` : Une erreur du langage (description de la classe). Vtable `0x1466FBDC8`
+- `Scaleform::GFx::AS3::ClassTraits::fl::Array` : Une liste de valeurs (description de la classe). Vtable `0x1466F9618`
+- `Scaleform::GFx::AS3::ClassTraits::fl::Boolean` : Un oui ou non (description de la classe). Vtable `0x1466FA970`
+- `Scaleform::GFx::AS3::ClassTraits::fl::Catch` : La récupération d'une erreur (description de la classe). Vtable `0x1466F9A88`
+- `Scaleform::GFx::AS3::ClassTraits::fl::Date` : Une date (description de la classe). Vtable `0x1466FC068`
+- `Scaleform::GFx::AS3::ClassTraits::fl::DefinitionError` : L'espace où sont rangées les classes chargées (description de la classe). Vtable `0x1466FB6D0`
+- `Scaleform::GFx::AS3::ClassTraits::fl::Domain` : L'espace où sont rangées les classes chargées (description de la classe). Vtable `0x1466FDDD0`
+- `Scaleform::GFx::AS3::ClassTraits::fl::Error` : Une erreur (description de la classe). Vtable `0x1466FB4A0`
+- `Scaleform::GFx::AS3::ClassTraits::fl::EvalError` : Une erreur du langage (description de la classe). Vtable `0x1466FB788`
+- `Scaleform::GFx::AS3::ClassTraits::fl::Function` : Une fonction (description de la classe). Vtable `0x1466F8BE8`
+- `Scaleform::GFx::AS3::ClassTraits::fl::int_` : Un nombre (description de la classe). Vtable `0x1466FA420`
+- `Scaleform::GFx::AS3::ClassTraits::fl::Math` : Les calculs : arrondi, hasard, trigonométrie (description de la classe). Vtable `0x1466FC2C8`
+- `Scaleform::GFx::AS3::ClassTraits::fl::Namespace` : Un nom complet, avec son domaine (description de la classe). Vtable `0x1466F8F68`
+- `Scaleform::GFx::AS3::ClassTraits::fl::Number` : Un nombre (description de la classe). Vtable `0x1466FA158`
+- `Scaleform::GFx::AS3::ClassTraits::fl::Object` : Un objet de base (description de la classe). Vtable `0x1466F8038`
+- `Scaleform::GFx::AS3::ClassTraits::fl::QName` : Un nom complet, avec son domaine (description de la classe). Vtable `0x1466F9E60`
+- `Scaleform::GFx::AS3::ClassTraits::fl::RangeError` : Une erreur du langage (description de la classe). Vtable `0x1466FB838`
+- `Scaleform::GFx::AS3::ClassTraits::fl::ReferenceError` : Une erreur du langage (description de la classe). Vtable `0x1466FB8E8`
+- `Scaleform::GFx::AS3::ClassTraits::fl::RegExp` : Une recherche de texte par motif (description de la classe). Vtable `0x1466FB000`
+- `Scaleform::GFx::AS3::ClassTraits::fl::SecurityError` : Une erreur du langage (description de la classe). Vtable `0x1466FB9A0`
+- `Scaleform::GFx::AS3::ClassTraits::fl::String` : Un texte (description de la classe). Vtable `0x1466FAC28`
+- `Scaleform::GFx::AS3::ClassTraits::fl::SyntaxError` : Une erreur du langage (description de la classe). Vtable `0x1466FBA50`
+- `Scaleform::GFx::AS3::ClassTraits::fl::TypeError` : Une erreur du langage (description de la classe). Vtable `0x1466FBB00`
+- `Scaleform::GFx::AS3::ClassTraits::fl::uint` : Un nombre (description de la classe). Vtable `0x1466FA6C8`
+- `Scaleform::GFx::AS3::ClassTraits::fl::UninitializedError` : Une erreur du langage (description de la classe). Vtable `0x1466FBD10`
+- `Scaleform::GFx::AS3::ClassTraits::fl::URIError` : Une erreur du langage (description de la classe). Vtable `0x1466FBBB0`
+- `Scaleform::GFx::AS3::ClassTraits::fl::VerifyError` : Une erreur du langage (description de la classe). Vtable `0x1466FBC60`
+- `Scaleform::GFx::AS3::ClassTraits::fl::void_` : L'absence de valeur (description de la classe). Vtable `0x1466FB200`
+- `Scaleform::GFx::AS3::ClassTraits::fl::XML` : Des données XML (description de la classe). Vtable `0x1466FC828`
+- `Scaleform::GFx::AS3::ClassTraits::fl::XMLList` : Des données XML (description de la classe). Vtable `0x1466FD7C8`
+- `Scaleform::GFx::AS3::ClassTraits::fl_accessibility::Accessibility` : L'accessibilité (description de la classe). Vtable `0x146731328`
+- `Scaleform::GFx::AS3::ClassTraits::fl_accessibility::AccessibilityImplementation` : L'accessibilité (description de la classe). Vtable `0x146731750`
+- `Scaleform::GFx::AS3::ClassTraits::fl_accessibility::AccessibilityProperties` : L'accessibilité (description de la classe). Vtable `0x146731A40`
+- `Scaleform::GFx::AS3::ClassTraits::fl_accessibility::ISearchableText` : L'accessibilité (description de la classe). Vtable `0x1467311B8`
+- `Scaleform::GFx::AS3::ClassTraits::fl_accessibility::ISimpleTextSelection` : L'accessibilité (description de la classe). Vtable `0x146731270`
+- `Scaleform::GFx::AS3::ClassTraits::fl_display::ActionScriptVersion` : La version du fichier Flash (description de la classe). Vtable `0x146724250`
+- `Scaleform::GFx::AS3::ClassTraits::fl_display::AVM1Movie` : La version du fichier Flash (description de la classe). Vtable `0x146724970`
+- `Scaleform::GFx::AS3::ClassTraits::fl_display::Bitmap` : Une image en pixels (description de la classe). Vtable `0x146724EE8`
+- `Scaleform::GFx::AS3::ClassTraits::fl_display::BitmapData` : Une image en pixels (description de la classe). Vtable `0x146724C20`
+- `Scaleform::GFx::AS3::ClassTraits::fl_display::BitmapDataChannel` : Les canaux d'une image : rouge, vert, bleu, transparence (description de la classe). Vtable `0x146725850`
+- `Scaleform::GFx::AS3::ClassTraits::fl_display::BlendMode` : La façon de mélanger une image avec le fond (description de la classe). Vtable `0x146725340`
+- `Scaleform::GFx::AS3::ClassTraits::fl_display::CapsStyle` : Le style des traits (description de la classe). Vtable `0x146725A48`
+- `Scaleform::GFx::AS3::ClassTraits::fl_display::DisplayObject` : La base de tout ce qui s'affiche (description de la classe). Vtable `0x1467246A8`
+- `Scaleform::GFx::AS3::ClassTraits::fl_display::DisplayObjectContainer` : Un élément qui en contient d'autres (description de la classe). Vtable `0x146725E70`
+- `Scaleform::GFx::AS3::ClassTraits::fl_display::FrameLabel` : Les repères de la ligne de temps d'une animation (description de la classe). Vtable `0x146727008`
+- `Scaleform::GFx::AS3::ClassTraits::fl_display::GradientType` : Les options d'un dégradé (description de la classe). Vtable `0x1467270B8`
+- `Scaleform::GFx::AS3::ClassTraits::fl_display::Graphics` : Le dessin de lignes et de surfaces par le code (description de la classe). Vtable `0x1467274B8`
+- `Scaleform::GFx::AS3::ClassTraits::fl_display::GraphicsBitmapFill` : Le dessin de lignes et de surfaces par le code (description de la classe). Vtable `0x146727998`
+- `Scaleform::GFx::AS3::ClassTraits::fl_display::GraphicsEndFill` : Le dessin de lignes et de surfaces par le code (description de la classe). Vtable `0x146727C60`
+- `Scaleform::GFx::AS3::ClassTraits::fl_display::GraphicsGradientFill` : Le dessin de lignes et de surfaces par le code (description de la classe). Vtable `0x146727F38`
+- `Scaleform::GFx::AS3::ClassTraits::fl_display::GraphicsPath` : Le dessin de lignes et de surfaces par le code (description de la classe). Vtable `0x146728200`
+- `Scaleform::GFx::AS3::ClassTraits::fl_display::GraphicsPathCommand` : Le dessin de lignes et de surfaces par le code (description de la classe). Vtable `0x146728B38`
+- `Scaleform::GFx::AS3::ClassTraits::fl_display::GraphicsPathWinding` : Le dessin de lignes et de surfaces par le code (description de la classe). Vtable `0x146728D38`
+- `Scaleform::GFx::AS3::ClassTraits::fl_display::GraphicsSolidFill` : Le dessin de lignes et de surfaces par le code (description de la classe). Vtable `0x1467284C8`
+- `Scaleform::GFx::AS3::ClassTraits::fl_display::GraphicsStroke` : Le dessin de lignes et de surfaces par le code (description de la classe). Vtable `0x146728790`
+- `Scaleform::GFx::AS3::ClassTraits::fl_display::IBitmapDrawable` : Une image en pixels (description de la classe). Vtable `0x146725288`
+- `Scaleform::GFx::AS3::ClassTraits::fl_display::IGraphicsData` : Le dessin de lignes et de surfaces par le code (description de la classe). Vtable `0x146727568`
+- `Scaleform::GFx::AS3::ClassTraits::fl_display::IGraphicsFill` : Le dessin de lignes et de surfaces par le code (description de la classe). Vtable `0x146727618`
+- `Scaleform::GFx::AS3::ClassTraits::fl_display::IGraphicsPath` : Le dessin de lignes et de surfaces par le code (description de la classe). Vtable `0x1467276C8`
+- `Scaleform::GFx::AS3::ClassTraits::fl_display::InteractiveObject` : Un élément qui réagit à la souris ou au clavier (description de la classe). Vtable `0x1467251C0`
+- `Scaleform::GFx::AS3::ClassTraits::fl_display::InterpolationMethod` : Les options d'un dégradé (description de la classe). Vtable `0x146728F58`
+- `Scaleform::GFx::AS3::ClassTraits::fl_display::JointStyle` : Le style des traits (description de la classe). Vtable `0x146729158`
+- `Scaleform::GFx::AS3::ClassTraits::fl_display::LineScaleMode` : Le style des traits (description de la classe). Vtable `0x146729340`
+- `Scaleform::GFx::AS3::ClassTraits::fl_display::Loader` : Le chargement d'un autre menu .swf ou d'une image (description de la classe). Vtable `0x146726148`
+- `Scaleform::GFx::AS3::ClassTraits::fl_display::LoaderInfo` : Le chargement d'un autre menu .swf ou d'une image (description de la classe). Vtable `0x1467267F8`
+- `Scaleform::GFx::AS3::ClassTraits::fl_display::MorphShape` : Un dessin vectoriel (description de la classe). Vtable `0x146729B40`
+- `Scaleform::GFx::AS3::ClassTraits::fl_display::MovieClip` : Un élément animé de l'interface, avec ses images clés (description de la classe). Vtable `0x14672A108`
+- `Scaleform::GFx::AS3::ClassTraits::fl_display::PixelSnapping` : Les réglages d'affichage de l'écran (description de la classe). Vtable `0x14672A478`
+- `Scaleform::GFx::AS3::ClassTraits::fl_display::Scene` : Les repères de la ligne de temps d'une animation (description de la classe). Vtable `0x14672A3B8`
+- `Scaleform::GFx::AS3::ClassTraits::fl_display::Shader` : Un effet graphique programmable (description de la classe). Vtable `0x14672C140`
+- `Scaleform::GFx::AS3::ClassTraits::fl_display::ShaderData` : Un effet graphique programmable (description de la classe). Vtable `0x14672C090`
+- `Scaleform::GFx::AS3::ClassTraits::fl_display::ShaderInput` : Un effet graphique programmable (description de la classe). Vtable `0x14672C7D0`
+- `Scaleform::GFx::AS3::ClassTraits::fl_display::ShaderJob` : Un effet graphique programmable (description de la classe). Vtable `0x14672C720`
+- `Scaleform::GFx::AS3::ClassTraits::fl_display::ShaderParameter` : Un effet graphique programmable (description de la classe). Vtable `0x14672C1E8`
+- `Scaleform::GFx::AS3::ClassTraits::fl_display::ShaderParameterType` : Un effet graphique programmable (description de la classe). Vtable `0x14672C2A0`
+- `Scaleform::GFx::AS3::ClassTraits::fl_display::ShaderPrecision` : Un effet graphique programmable (description de la classe). Vtable `0x14672C520`
+- `Scaleform::GFx::AS3::ClassTraits::fl_display::Shape` : Un dessin vectoriel (description de la classe). Vtable `0x14672A8A0`
+- `Scaleform::GFx::AS3::ClassTraits::fl_display::SimpleButton` : Un bouton (description de la classe). Vtable `0x14672AB70`
+- `Scaleform::GFx::AS3::ClassTraits::fl_display::SpreadMethod` : Les options d'un dégradé (description de la classe). Vtable `0x14672ACC8`
+- `Scaleform::GFx::AS3::ClassTraits::fl_display::Sprite` : Un élément d'interface qui peut en contenir d'autres (description de la classe). Vtable `0x146729E28`
+- `Scaleform::GFx::AS3::ClassTraits::fl_display::Stage` : La racine de l'écran : tout ce qui est affiché est dedans (description de la classe). Vtable `0x146726408`
+- `Scaleform::GFx::AS3::ClassTraits::fl_display::StageAlign` : Les réglages d'affichage de l'écran (description de la classe). Vtable `0x14672B6A0`
+- `Scaleform::GFx::AS3::ClassTraits::fl_display::StageDisplayState` : Les réglages d'affichage de l'écran (description de la classe). Vtable `0x14672B890`
+- `Scaleform::GFx::AS3::ClassTraits::fl_display::StageQuality` : Les réglages d'affichage de l'écran (description de la classe). Vtable `0x14672BAA8`
+- `Scaleform::GFx::AS3::ClassTraits::fl_display::StageScaleMode` : Les réglages d'affichage de l'écran (description de la classe). Vtable `0x14672BCB0`
+- `Scaleform::GFx::AS3::ClassTraits::fl_display::SWFVersion` : La version du fichier Flash (description de la classe). Vtable `0x14672BEA8`
+- `Scaleform::GFx::AS3::ClassTraits::fl_errors::EOFError` : Une erreur de lecture (description de la classe). Vtable `0x146730538`
+- `Scaleform::GFx::AS3::ClassTraits::fl_errors::IllegalOperationError` : Une erreur du langage (description de la classe). Vtable `0x146730310`
+- `Scaleform::GFx::AS3::ClassTraits::fl_errors::InvalidSWFError` : Une erreur du langage (description de la classe). Vtable `0x1467303D0`
+- `Scaleform::GFx::AS3::ClassTraits::fl_errors::IOError` : Une erreur de lecture (description de la classe). Vtable `0x146730488`
+- `Scaleform::GFx::AS3::ClassTraits::fl_errors::MemoryError` : Une erreur du langage (description de la classe). Vtable `0x1467305E8`
+- `Scaleform::GFx::AS3::ClassTraits::fl_errors::ScriptTimeoutError` : Une erreur du langage (description de la classe). Vtable `0x146730698`
+- `Scaleform::GFx::AS3::ClassTraits::fl_errors::StackOverflowError` : Une erreur du langage (description de la classe). Vtable `0x146730750`
+- `Scaleform::GFx::AS3::ClassTraits::fl_events::AccelerometerEvent` : Les capteurs d'un appareil mobile (description de la classe). Vtable `0x146714868`
+- `Scaleform::GFx::AS3::ClassTraits::fl_events::ActivityEvent` : L'activité d'une caméra ou d'un micro (description de la classe). Vtable `0x146715AB8`
+- `Scaleform::GFx::AS3::ClassTraits::fl_events::AppLifecycleEvent` : L'application mise en pause ou reprise (description de la classe). Vtable `0x14671B560`
+- `Scaleform::GFx::AS3::ClassTraits::fl_events::AsyncErrorEvent` : Une erreur (description de la classe). Vtable `0x146715EE0`
+- `Scaleform::GFx::AS3::ClassTraits::fl_events::ContextMenuEvent` : Le menu du clic droit (description de la classe). Vtable `0x1467160E8`
+- `Scaleform::GFx::AS3::ClassTraits::fl_events::DataEvent` : Une connexion réseau (description de la classe). Vtable `0x146716308`
+- `Scaleform::GFx::AS3::ClassTraits::fl_events::ErrorEvent` : Une erreur (description de la classe). Vtable `0x146715498`
+- `Scaleform::GFx::AS3::ClassTraits::fl_events::Event` : L'envoi et la réception des événements (description de la classe). Vtable `0x146714450`
+- `Scaleform::GFx::AS3::ClassTraits::fl_events::EventDispatcher` : L'envoi et la réception des événements (description de la classe). Vtable `0x146714C88`
+- `Scaleform::GFx::AS3::ClassTraits::fl_events::EventPhase` : L'envoi et la réception des événements (description de la classe). Vtable `0x146719C68`
+- `Scaleform::GFx::AS3::ClassTraits::fl_events::FocusEvent` : L'élément sélectionné, qui reçoit les touches (description de la classe). Vtable `0x1467185B8`
+- `Scaleform::GFx::AS3::ClassTraits::fl_events::FullScreenEvent` : Le passage en plein écran (description de la classe). Vtable `0x146719EE0`
+- `Scaleform::GFx::AS3::ClassTraits::fl_events::GeolocationEvent` : Les capteurs d'un appareil mobile (description de la classe). Vtable `0x146719610`
+- `Scaleform::GFx::AS3::ClassTraits::fl_events::GestureEvent` : L'écran tactile (description de la classe). Vtable `0x146717100`
+- `Scaleform::GFx::AS3::ClassTraits::fl_events::GesturePhase` : L'écran tactile (description de la classe). Vtable `0x14671B148`
+- `Scaleform::GFx::AS3::ClassTraits::fl_events::HTTPStatusEvent` : Une connexion réseau (description de la classe). Vtable `0x14671A0F8`
+- `Scaleform::GFx::AS3::ClassTraits::fl_events::IEventDispatcher` : L'envoi et la réception des événements (description de la classe). Vtable `0x146719808`
+- `Scaleform::GFx::AS3::ClassTraits::fl_events::IMEEvent` : La saisie des langues comme le japonais ou le chinois (description de la classe). Vtable `0x14671A530`
+- `Scaleform::GFx::AS3::ClassTraits::fl_events::IOErrorEvent` : Une erreur de lecture (description de la classe). Vtable `0x1467189C8`
+- `Scaleform::GFx::AS3::ClassTraits::fl_events::KeyboardEvent` : Une touche du clavier (description de la classe). Vtable `0x146717D98`
+- `Scaleform::GFx::AS3::ClassTraits::fl_events::MouseEvent` : Un événement de souris : clic, survol, molette (description de la classe). Vtable `0x1467168F0`
+- `Scaleform::GFx::AS3::ClassTraits::fl_events::NetStatusEvent` : Une connexion réseau (description de la classe). Vtable `0x146718DE0`
+- `Scaleform::GFx::AS3::ClassTraits::fl_events::PressAndTapGestureEvent` : L'écran tactile (description de la classe). Vtable `0x146717968`
+- `Scaleform::GFx::AS3::ClassTraits::fl_events::ProgressEvent` : L'avancement d'un chargement (description de la classe). Vtable `0x1467181B0`
+- `Scaleform::GFx::AS3::ClassTraits::fl_events::SecurityErrorEvent` : Une erreur (description de la classe). Vtable `0x14671A850`
+- `Scaleform::GFx::AS3::ClassTraits::fl_events::StageOrientation` : Les capteurs d'un appareil mobile (description de la classe). Vtable `0x14671BBE8`
+- `Scaleform::GFx::AS3::ClassTraits::fl_events::StageOrientationEvent` : Les capteurs d'un appareil mobile (description de la classe). Vtable `0x14671B9B0`
+- `Scaleform::GFx::AS3::ClassTraits::fl_events::StatusEvent` : Une connexion réseau (description de la classe). Vtable `0x1467191F8`
+- `Scaleform::GFx::AS3::ClassTraits::fl_events::SyncEvent` : Une connexion réseau (description de la classe). Vtable `0x14671AA60`
+- `Scaleform::GFx::AS3::ClassTraits::fl_events::TextEvent` : Du texte saisi (description de la classe). Vtable `0x146715098`
+- `Scaleform::GFx::AS3::ClassTraits::fl_events::TimerEvent` : Un minuteur (description de la classe). Vtable `0x14671AE68`
+- `Scaleform::GFx::AS3::ClassTraits::fl_events::TouchEvent` : L'écran tactile (description de la classe). Vtable `0x146716CF0`
+- `Scaleform::GFx::AS3::ClassTraits::fl_events::TransformGestureEvent` : L'écran tactile (description de la classe). Vtable `0x146717528`
+- `Scaleform::GFx::AS3::ClassTraits::fl_events::UncaughtErrorEvent` : Une erreur (description de la classe). Vtable `0x1467158B8`
+- `Scaleform::GFx::AS3::ClassTraits::fl_events::UncaughtErrorEvents` : Une erreur (description de la classe). Vtable `0x146719AF0`
+- `Scaleform::GFx::AS3::ClassTraits::fl_external::ExternalInterface` : L'appel entre l'interface et le code du jeu. Un bon point de départ (description de la classe). Vtable `0x146A5A1B0`
+- `Scaleform::GFx::AS3::ClassTraits::fl_filters::BevelFilter` : Un effet de relief (description de la classe). Vtable `0x146743158`
+- `Scaleform::GFx::AS3::ClassTraits::fl_filters::BitmapFilter` : Un effet appliqué à une image (description de la classe). Vtable `0x146742E90`
+- `Scaleform::GFx::AS3::ClassTraits::fl_filters::BitmapFilterQuality` : Un effet appliqué à une image (description de la classe). Vtable `0x146743288`
+- `Scaleform::GFx::AS3::ClassTraits::fl_filters::BitmapFilterType` : Un effet appliqué à une image (description de la classe). Vtable `0x146743488`
+- `Scaleform::GFx::AS3::ClassTraits::fl_filters::BlurFilter` : Un flou (description de la classe). Vtable `0x146743880`
+- `Scaleform::GFx::AS3::ClassTraits::fl_filters::ColorMatrixFilter` : Un changement de couleurs (description de la classe). Vtable `0x146743B70`
+- `Scaleform::GFx::AS3::ClassTraits::fl_filters::ConvolutionFilter` : Un effet appliqué à une image (description de la classe). Vtable `0x146743C58`
+- `Scaleform::GFx::AS3::ClassTraits::fl_filters::DisplacementMapFilter` : Un effet appliqué à une image (description de la classe). Vtable `0x146743F30`
+- `Scaleform::GFx::AS3::ClassTraits::fl_filters::DisplacementMapFilterMode` : Un effet appliqué à une image (description de la classe). Vtable `0x146743FF0`
+- `Scaleform::GFx::AS3::ClassTraits::fl_filters::DropShadowFilter` : Une ombre portée (description de la classe). Vtable `0x146744418`
+- `Scaleform::GFx::AS3::ClassTraits::fl_filters::GlowFilter` : Une lueur (description de la classe). Vtable `0x1467446F8`
+- `Scaleform::GFx::AS3::ClassTraits::fl_filters::GradientBevelFilter` : Un effet de relief (description de la classe). Vtable `0x1467449F0`
+- `Scaleform::GFx::AS3::ClassTraits::fl_filters::GradientGlowFilter` : Une lueur (description de la classe). Vtable `0x146744CF8`
+- `Scaleform::GFx::AS3::ClassTraits::fl_filters::ShaderFilter` : Un effet appliqué à une image (description de la classe). Vtable `0x146744DE0`
+- `Scaleform::GFx::AS3::ClassTraits::fl_geom::ColorTransform` : Un changement de couleur (description de la classe). Vtable `0x1467347A0`
+- `Scaleform::GFx::AS3::ClassTraits::fl_geom::Matrix` : La position, la rotation et l'échelle d'un élément (description de la classe). Vtable `0x146735230`
+- `Scaleform::GFx::AS3::ClassTraits::fl_geom::Matrix3D` : La position, la rotation et l'échelle d'un élément (description de la classe). Vtable `0x146734EF8`
+- `Scaleform::GFx::AS3::ClassTraits::fl_geom::PerspectiveProjection` : La position, la rotation et l'échelle d'un élément (description de la classe). Vtable `0x1467358E8`
+- `Scaleform::GFx::AS3::ClassTraits::fl_geom::Point` : Une position (description de la classe). Vtable `0x1467354D0`
+- `Scaleform::GFx::AS3::ClassTraits::fl_geom::Rectangle` : Un rectangle (description de la classe). Vtable `0x146735BA8`
+- `Scaleform::GFx::AS3::ClassTraits::fl_geom::Transform` : La position, la rotation et l'échelle d'un élément (description de la classe). Vtable `0x146735E60`
+- `Scaleform::GFx::AS3::ClassTraits::fl_geom::Utils3D` : La position, la rotation et l'échelle d'un élément (description de la classe). Vtable `0x146735F20`
+- `Scaleform::GFx::AS3::ClassTraits::fl_geom::Vector3D` : Une position (description de la classe). Vtable `0x146734AF8`
+- `Scaleform::GFx::AS3::ClassTraits::fl_gfx::DisplayObjectEx` : La base de tout ce qui s'affiche (description de la classe). Vtable `0x146A63598`
+- `Scaleform::GFx::AS3::ClassTraits::fl_gfx::Extensions` : Des informations sur le système ou l'affichage (description de la classe). Vtable `0x146A62F90`
+- `Scaleform::GFx::AS3::ClassTraits::fl_gfx::FocusEventEx` : L'élément sélectionné, qui reçoit les touches (description de la classe). Vtable `0x146A64B98`
+- `Scaleform::GFx::AS3::ClassTraits::fl_gfx::FocusManager` : L'élément sélectionné, qui reçoit les touches (description de la classe). Vtable `0x146A62D50`
+- `Scaleform::GFx::AS3::ClassTraits::fl_gfx::GamePad` : La manette (description de la classe). Vtable `0x146A64330`
+- `Scaleform::GFx::AS3::ClassTraits::fl_gfx::GamePadAnalogEvent` : La manette (description de la classe). Vtable `0x146A64748`
+- `Scaleform::GFx::AS3::ClassTraits::fl_gfx::IMECandidateListStyle` : La saisie des langues comme le japonais ou le chinois (description de la classe). Vtable `0x146A65748`
+- `Scaleform::GFx::AS3::ClassTraits::fl_gfx::IMEEventEx` : La saisie des langues comme le japonais ou le chinois (description de la classe). Vtable `0x146A65270`
+- `Scaleform::GFx::AS3::ClassTraits::fl_gfx::IMEEx` : La saisie des langues comme le japonais ou le chinois (description de la classe). Vtable `0x146A65808`
+- `Scaleform::GFx::AS3::ClassTraits::fl_gfx::InteractiveObjectEx` : Un élément qui réagit à la souris ou au clavier (description de la classe). Vtable `0x146A63790`
+- `Scaleform::GFx::AS3::ClassTraits::fl_gfx::KeyboardEventEx` : Une touche du clavier (description de la classe). Vtable `0x146A64278`
+- `Scaleform::GFx::AS3::ClassTraits::fl_gfx::MouseCursorEvent` : Un événement de souris : clic, survol, molette (description de la classe). Vtable `0x146A633A0`
+- `Scaleform::GFx::AS3::ClassTraits::fl_gfx::MouseEventEx` : Un événement de souris : clic, survol, molette (description de la classe). Vtable `0x146A63E60`
+- `Scaleform::GFx::AS3::ClassTraits::fl_gfx::SystemEx` : Des informations sur le système ou l'affichage (description de la classe). Vtable `0x146A62B68`
+- `Scaleform::GFx::AS3::ClassTraits::fl_gfx::TextEventEx` : Du texte saisi (description de la classe). Vtable `0x146A64E68`
+- `Scaleform::GFx::AS3::ClassTraits::fl_gfx::TextFieldEx` : Un champ de texte à l'écran (description de la classe). Vtable `0x146A63990`
+- `Scaleform::GFx::AS3::ClassTraits::fl_media::Camera` : La caméra ou le micro (description de la classe). Vtable `0x14673E180`
+- `Scaleform::GFx::AS3::ClassTraits::fl_media::ID3Info` : Le son de l'interface (description de la classe). Vtable `0x14673E560`
+- `Scaleform::GFx::AS3::ClassTraits::fl_media::Microphone` : La caméra ou le micro (description de la classe). Vtable `0x14673E610`
+- `Scaleform::GFx::AS3::ClassTraits::fl_media::Sound` : Le son de l'interface (description de la classe). Vtable `0x14673EF90`
+- `Scaleform::GFx::AS3::ClassTraits::fl_media::SoundChannel` : Le son de l'interface (description de la classe). Vtable `0x14673ECD8`
+- `Scaleform::GFx::AS3::ClassTraits::fl_media::SoundLoaderContext` : Les options d'un chargement (description de la classe). Vtable `0x14673F250`
+- `Scaleform::GFx::AS3::ClassTraits::fl_media::SoundMixer` : Le son de l'interface (description de la classe). Vtable `0x14673F6E8`
+- `Scaleform::GFx::AS3::ClassTraits::fl_media::SoundTransform` : Le son de l'interface (description de la classe). Vtable `0x14673EA08`
+- `Scaleform::GFx::AS3::ClassTraits::fl_net::FileFilter` : Le choix d'un fichier (description de la classe). Vtable `0x1467059A0`
+- `Scaleform::GFx::AS3::ClassTraits::fl_net::FileReference` : Le choix d'un fichier (description de la classe). Vtable `0x146705C68`
+- `Scaleform::GFx::AS3::ClassTraits::fl_net::FileReferenceList` : Le choix d'un fichier (description de la classe). Vtable `0x146706290`
+- `Scaleform::GFx::AS3::ClassTraits::fl_net::IDynamicPropertyOutput` : Un objet dont les accès sont interceptés (description de la classe). Vtable `0x146706348`
+- `Scaleform::GFx::AS3::ClassTraits::fl_net::IDynamicPropertyWriter` : Un objet dont les accès sont interceptés (description de la classe). Vtable `0x146706408`
+- `Scaleform::GFx::AS3::ClassTraits::fl_net::LocalConnection` : Une connexion réseau (description de la classe). Vtable `0x1467064C8`
+- `Scaleform::GFx::AS3::ClassTraits::fl_net::NetConnection` : Une connexion réseau (description de la classe). Vtable `0x146706798`
+- `Scaleform::GFx::AS3::ClassTraits::fl_net::ObjectEncoding` : Le format d'échange des objets (description de la classe). Vtable `0x146706DB8`
+- `Scaleform::GFx::AS3::ClassTraits::fl_net::Responder` : Une connexion réseau (description de la classe). Vtable `0x146706FB0`
+- `Scaleform::GFx::AS3::ClassTraits::fl_net::SharedObject` : Une petite sauvegarde locale (description de la classe). Vtable `0x146707278`
+- `Scaleform::GFx::AS3::ClassTraits::fl_net::SharedObjectFlushStatus` : Une petite sauvegarde locale (description de la classe). Vtable `0x146707468`
+- `Scaleform::GFx::AS3::ClassTraits::fl_net::Socket` : Une connexion réseau directe (description de la classe). Vtable `0x146707DF8`
+- `Scaleform::GFx::AS3::ClassTraits::fl_net::URLLoader` : Une demande de fichier ou d'adresse (description de la classe). Vtable `0x1467082B0`
+- `Scaleform::GFx::AS3::ClassTraits::fl_net::URLLoaderDataFormat` : Une demande de fichier ou d'adresse (description de la classe). Vtable `0x146708688`
+- `Scaleform::GFx::AS3::ClassTraits::fl_net::URLRequest` : Une demande de fichier ou d'adresse (description de la classe). Vtable `0x146705F18`
+- `Scaleform::GFx::AS3::ClassTraits::fl_net::URLRequestHeader` : Une demande de fichier ou d'adresse (description de la classe). Vtable `0x146708EE8`
+- `Scaleform::GFx::AS3::ClassTraits::fl_net::URLRequestMethod` : Une demande de fichier ou d'adresse (description de la classe). Vtable `0x146708FA0`
+- `Scaleform::GFx::AS3::ClassTraits::fl_net::URLStream` : Une demande de fichier ou d'adresse (description de la classe). Vtable `0x146709198`
+- `Scaleform::GFx::AS3::ClassTraits::fl_net::URLVariables` : Une demande de fichier ou d'adresse (description de la classe). Vtable `0x146708568`
+- `Scaleform::GFx::AS3::ClassTraits::fl_net::XMLSocket` : Une connexion réseau directe (description de la classe). Vtable `0x146709248`
+- `Scaleform::GFx::AS3::ClassTraits::fl_sensors::Accelerometer` : Les capteurs d'un appareil mobile (description de la classe). Vtable `0x146A66DD8`
+- `Scaleform::GFx::AS3::ClassTraits::fl_system::ApplicationDomain` : L'espace où sont rangées les classes chargées (description de la classe). Vtable `0x14672E228`
+- `Scaleform::GFx::AS3::ClassTraits::fl_system::Capabilities` : Des informations sur le système ou l'affichage (description de la classe). Vtable `0x14672E438`
+- `Scaleform::GFx::AS3::ClassTraits::fl_system::IME` : La saisie des langues comme le japonais ou le chinois (description de la classe). Vtable `0x14672EC10`
+- `Scaleform::GFx::AS3::ClassTraits::fl_system::IMEConversionMode` : La saisie des langues comme le japonais ou le chinois (description de la classe). Vtable `0x14672EE88`
+- `Scaleform::GFx::AS3::ClassTraits::fl_system::LoaderContext` : Les options d'un chargement (description de la classe). Vtable `0x14672F698`
+- `Scaleform::GFx::AS3::ClassTraits::fl_system::Security` : Les règles de sécurité de Flash (description de la classe). Vtable `0x14672F748`
+- `Scaleform::GFx::AS3::ClassTraits::fl_system::SecurityDomain` : Les règles de sécurité de Flash (description de la classe). Vtable `0x14672F290`
+- `Scaleform::GFx::AS3::ClassTraits::fl_system::SecurityPanel` : Les règles de sécurité de Flash (description de la classe). Vtable `0x14672F9E0`
+- `Scaleform::GFx::AS3::ClassTraits::fl_system::System` : Des informations sur le système ou l'affichage (description de la classe). Vtable `0x14672FC20`
+- `Scaleform::GFx::AS3::ClassTraits::fl_text::AntiAliasType` : La netteté du texte (description de la classe). Vtable `0x146739750`
+- `Scaleform::GFx::AS3::ClassTraits::fl_text::CSMSettings` : La netteté du texte (description de la classe). Vtable `0x146739B58`
+- `Scaleform::GFx::AS3::ClassTraits::fl_text::Font` : Une police (description de la classe). Vtable `0x146739E08`
+- `Scaleform::GFx::AS3::ClassTraits::fl_text::FontStyle` : Une police (description de la classe). Vtable `0x14673A080`
+- `Scaleform::GFx::AS3::ClassTraits::fl_text::FontType` : Une police (description de la classe). Vtable `0x14673A268`
+- `Scaleform::GFx::AS3::ClassTraits::fl_text::GridFitType` : La netteté du texte (description de la classe). Vtable `0x14673A450`
+- `Scaleform::GFx::AS3::ClassTraits::fl_text::StaticText` : Un texte fixe ou ses mesures (description de la classe). Vtable `0x14673A890`
+- `Scaleform::GFx::AS3::ClassTraits::fl_text::StyleSheet` : Le style d'un texte (description de la classe). Vtable `0x14673ABB0`
+- `Scaleform::GFx::AS3::ClassTraits::fl_text::TextColorType` : Le style d'un texte (description de la classe). Vtable `0x14673B050`
+- `Scaleform::GFx::AS3::ClassTraits::fl_text::TextDisplayMode` : Le style d'un texte (description de la classe). Vtable `0x14673B250`
+- `Scaleform::GFx::AS3::ClassTraits::fl_text::TextField` : Un champ de texte à l'écran (description de la classe). Vtable `0x14673B690`
+- `Scaleform::GFx::AS3::ClassTraits::fl_text::TextFieldAutoSize` : Un champ de texte à l'écran (description de la classe). Vtable `0x14673BE50`
+- `Scaleform::GFx::AS3::ClassTraits::fl_text::TextFieldType` : Un champ de texte à l'écran (description de la classe). Vtable `0x14673C048`
+- `Scaleform::GFx::AS3::ClassTraits::fl_text::TextFormat` : Le style d'un texte (description de la classe). Vtable `0x14673AE60`
+- `Scaleform::GFx::AS3::ClassTraits::fl_text::TextFormatAlign` : Le style d'un texte (description de la classe). Vtable `0x14673C238`
+- `Scaleform::GFx::AS3::ClassTraits::fl_text::TextLineMetrics` : Un texte fixe ou ses mesures (description de la classe). Vtable `0x14673BA88`
+- `Scaleform::GFx::AS3::ClassTraits::fl_text::TextRenderer` : La netteté du texte (description de la classe). Vtable `0x14673C430`
+- `Scaleform::GFx::AS3::ClassTraits::fl_text::TextSnapshot` : Un texte fixe ou ses mesures (description de la classe). Vtable `0x14673C828`
+- `Scaleform::GFx::AS3::ClassTraits::fl_ui::ContextMenu` : Le menu du clic droit (description de la classe). Vtable `0x146A5E5F8`
+- `Scaleform::GFx::AS3::ClassTraits::fl_ui::ContextMenuBuiltInItems` : Le menu du clic droit (description de la classe). Vtable `0x146A5DF80`
+- `Scaleform::GFx::AS3::ClassTraits::fl_ui::ContextMenuClipboardItems` : Le menu du clic droit (description de la classe). Vtable `0x146A5E268`
+- `Scaleform::GFx::AS3::ClassTraits::fl_ui::ContextMenuItem` : Le menu du clic droit (description de la classe). Vtable `0x146A5E328`
+- `Scaleform::GFx::AS3::ClassTraits::fl_ui::Keyboard` : Les touches du clavier (description de la classe). Vtable `0x146A5E8F0`
+- `Scaleform::GFx::AS3::ClassTraits::fl_ui::KeyLocation` : Les touches du clavier (description de la classe). Vtable `0x146A5ED78`
+- `Scaleform::GFx::AS3::ClassTraits::fl_ui::Mouse` : La souris et son curseur (description de la classe). Vtable `0x146A5EF68`
+- `Scaleform::GFx::AS3::ClassTraits::fl_ui::MouseCursor` : La souris et son curseur (description de la classe). Vtable `0x146A5F198`
+- `Scaleform::GFx::AS3::ClassTraits::fl_ui::Multitouch` : L'écran tactile (description de la classe). Vtable `0x146A5F388`
+- `Scaleform::GFx::AS3::ClassTraits::fl_ui::MultitouchInputMode` : L'écran tactile (description de la classe). Vtable `0x146A5F5A0`
+- `Scaleform::GFx::AS3::ClassTraits::fl_utils::ByteArray` : Des données brutes, octet par octet (description de la classe). Vtable `0x14670CD38`
+- `Scaleform::GFx::AS3::ClassTraits::fl_utils::Dictionary` : Un dictionnaire : une valeur rangée sous une clé (description de la classe). Vtable `0x14670D120`
+- `Scaleform::GFx::AS3::ClassTraits::fl_utils::Endian` : Des données brutes, octet par octet (description de la classe). Vtable `0x14670D428`
+- `Scaleform::GFx::AS3::ClassTraits::fl_utils::IDataInput` : Des données brutes, octet par octet (description de la classe). Vtable `0x14670D608`
+- `Scaleform::GFx::AS3::ClassTraits::fl_utils::IDataOutput` : Des données brutes, octet par octet (description de la classe). Vtable `0x14670D6B8`
+- `Scaleform::GFx::AS3::ClassTraits::fl_utils::IExternalizable` : Des données brutes, octet par octet (description de la classe). Vtable `0x14670D1D0`
+- `Scaleform::GFx::AS3::ClassTraits::fl_utils::Proxy` : Un objet dont les accès sont interceptés (description de la classe). Vtable `0x14670D960`
+- `Scaleform::GFx::AS3::ClassTraits::fl_utils::Timer` : Un minuteur (description de la classe). Vtable `0x14670DC88`
+- `Scaleform::GFx::AS3::ClassTraits::fl_vec::Vector` : Une liste de valeurs (description de la classe). Vtable `0x146709640`
+- `Scaleform::GFx::AS3::ClassTraits::fl_vec::Vector_double` : Une liste de valeurs (description de la classe). Vtable `0x14670A388`
+- `Scaleform::GFx::AS3::ClassTraits::fl_vec::Vector_int` : Une liste de valeurs (description de la classe). Vtable `0x146709B20`
+- `Scaleform::GFx::AS3::ClassTraits::fl_vec::Vector_object` : Une liste de valeurs (description de la classe). Vtable `0x14670AB78`
+- `Scaleform::GFx::AS3::ClassTraits::fl_vec::Vector_String` : Une liste de valeurs (description de la classe). Vtable `0x14670A780`
+- `Scaleform::GFx::AS3::ClassTraits::fl_vec::Vector_uint` : Une liste de valeurs (description de la classe). Vtable `0x146709F50`
+- `Scaleform::GFx::AS3::ClassTraits::fl_xml::XMLDocument` : Des données XML (description de la classe). Vtable `0x146A667A0`
+- `Scaleform::GFx::AS3::ClassTraits::fl_xml::XMLNode` : Des données XML (description de la classe). Vtable `0x146A664E8`
+- `Scaleform::GFx::AS3::ClassTraits::fl_xml::XMLNodeType` : Des données XML (description de la classe). Vtable `0x146A66850`
+- `Scaleform::GFx::AS3::ClassTraits::Traits` : Un élément interne du langage (description de la classe). Vtable `0x1466EB800`
+- `Scaleform::GFx::AS3::ClassTraits::UserDefined` : Un élément interne du langage (description de la classe). Vtable `0x1466FE628`
+- `Scaleform::GFx::AS3::Instances::fl::Array` : Une liste de valeurs (objet créé en jeu). Vtable `0x1466F9420`
+- `Scaleform::GFx::AS3::Instances::fl::AttrGet` : Un élément interne (type de base du langage) (objet créé en jeu). Vtable `0x1466FDA30`
+- `Scaleform::GFx::AS3::Instances::fl::AttrGetFirst` : Un élément interne (type de base du langage) (objet créé en jeu). Vtable `0x1466FD9D0`
+- `Scaleform::GFx::AS3::Instances::fl::Catch` : La récupération d'une erreur (objet créé en jeu). Vtable `0x1466F9890`
+- `Scaleform::GFx::AS3::Instances::fl::CheckTypeTF` : Un élément interne (type de base du langage) (objet créé en jeu). Vtable `0x1466F8758`
+- `Scaleform::GFx::AS3::Instances::fl::ChildGet` : Un élément interne (type de base du langage) (objet créé en jeu). Vtable `0x1466FDA10`
+- `Scaleform::GFx::AS3::Instances::fl::ChildGetFirst` : Un élément interne (type de base du langage) (objet créé en jeu). Vtable `0x1466FD9F0`
+- `Scaleform::GFx::AS3::Instances::fl::Date` : Une date (objet créé en jeu). Vtable `0x1466FBE78`
+- `Scaleform::GFx::AS3::Instances::fl::Domain` : L'espace où sont rangées les classes chargées (objet créé en jeu). Vtable `0x1466FDBD8`
+- `Scaleform::GFx::AS3::Instances::fl::EmptyCallBack` : Un élément interne (type de base du langage) (objet créé en jeu). Vtable `0x1466FD9B0`
+- `Scaleform::GFx::AS3::Instances::fl::Error` : Une erreur (objet créé en jeu). Vtable `0x1466FB2A8`
+- `Scaleform::GFx::AS3::Instances::fl::Function` : Une fonction (objet créé en jeu). Vtable `0x1466F8518`
+- `Scaleform::GFx::AS3::Instances::fl::FunctionAOT` : Une fonction (objet créé en jeu). Vtable `0x1466F83F8`
+- `Scaleform::GFx::AS3::Instances::fl::FunctionBase` : Une fonction (objet créé en jeu). Vtable `0x1466F82D8`
+- `Scaleform::GFx::AS3::Instances::fl::GlobalObject` : Un objet de base (objet créé en jeu). Vtable `0x1466FDFF0`
+- `Scaleform::GFx::AS3::Instances::fl::GlobalObjectCPP` : Un objet de base (objet créé en jeu). Vtable `0x1466FE260`
+- `Scaleform::GFx::AS3::Instances::fl::GlobalObjectScript` : Un objet de base (objet créé en jeu). Vtable `0x1466FE128`
+- `Scaleform::GFx::AS3::Instances::fl::ListGet` : Un élément interne (type de base du langage) (objet créé en jeu). Vtable `0x1466FDB98`
+- `Scaleform::GFx::AS3::Instances::fl::Namespace` : Un nom complet, avec son domaine (objet créé en jeu). Vtable `0x1466F8E48`
+- `Scaleform::GFx::AS3::Instances::fl::Object` : Un objet de base (objet créé en jeu). Vtable `0x1466F7E60`
+- `Scaleform::GFx::AS3::Instances::fl::QName` : Un nom complet, avec son domaine (objet créé en jeu). Vtable `0x1466F9C68`
+- `Scaleform::GFx::AS3::Instances::fl::RegExp` : Une recherche de texte par motif (objet créé en jeu). Vtable `0x1466FAE08`
+- `Scaleform::GFx::AS3::Instances::fl::ThunkFunction` : Une fonction (objet créé en jeu). Vtable `0x1466F8638`
+- `Scaleform::GFx::AS3::Instances::fl::XML` : Des données XML (objet créé en jeu). Vtable `0x1466FC4F8`
+- `Scaleform::GFx::AS3::Instances::fl::XMLAttr` : Des données XML (objet créé en jeu). Vtable `0x1466FCA00`
+- `Scaleform::GFx::AS3::Instances::fl::XMLComment` : Des données XML (objet créé en jeu). Vtable `0x1466FD360`
+- `Scaleform::GFx::AS3::Instances::fl::XMLElement` : Des données XML (objet créé en jeu). Vtable `0x1466FCC70`
+- `Scaleform::GFx::AS3::Instances::fl::XMLElement::CallBack` : Des données XML (objet créé en jeu). Vtable `0x1466FCC50`
+- `Scaleform::GFx::AS3::Instances::fl::XMLList` : Des données XML (objet créé en jeu). Vtable `0x1466FD5D0`
+- `Scaleform::GFx::AS3::Instances::fl::XMLList::CallBack` : Des données XML (objet créé en jeu). Vtable `0x1466FD5B0`
+- `Scaleform::GFx::AS3::Instances::fl::XMLProcInstr` : Des données XML (objet créé en jeu). Vtable `0x1466FD110`
+- `Scaleform::GFx::AS3::Instances::fl::XMLText` : Des données XML (objet créé en jeu). Vtable `0x1466FCEC0`
+- `Scaleform::GFx::AS3::Instances::fl_accessibility::AccessibilityImplementation` : L'accessibilité (objet créé en jeu). Vtable `0x146731518`
+- `Scaleform::GFx::AS3::Instances::fl_accessibility::AccessibilityProperties` : L'accessibilité (objet créé en jeu). Vtable `0x146731818`
+- `Scaleform::GFx::AS3::Instances::fl_display::AVM1Movie` : La version du fichier Flash (objet créé en jeu). Vtable `0x146724758`
+- `Scaleform::GFx::AS3::Instances::fl_display::Bitmap` : Une image en pixels (objet créé en jeu). Vtable `0x146724CD0`
+- `Scaleform::GFx::AS3::Instances::fl_display::BitmapData` : Une image en pixels (objet créé en jeu). Vtable `0x146724A20`
+- `Scaleform::GFx::AS3::Instances::fl_display::DisplayObject` : La base de tout ce qui s'affiche (objet créé en jeu). Vtable `0x146724480`
+- `Scaleform::GFx::AS3::Instances::fl_display::DisplayObjectContainer` : Un élément qui en contient d'autres (objet créé en jeu). Vtable `0x146725C38`
+- `Scaleform::GFx::AS3::Instances::fl_display::FrameLabel` : Les repères de la ligne de temps d'une animation (objet créé en jeu). Vtable `0x146726E08`
+- `Scaleform::GFx::AS3::Instances::fl_display::Graphics` : Le dessin de lignes et de surfaces par le code (objet créé en jeu). Vtable `0x1467272B8`
+- `Scaleform::GFx::AS3::Instances::fl_display::GraphicsBitmapFill` : Le dessin de lignes et de surfaces par le code (objet créé en jeu). Vtable `0x146727778`
+- `Scaleform::GFx::AS3::Instances::fl_display::GraphicsEndFill` : Le dessin de lignes et de surfaces par le code (objet créé en jeu). Vtable `0x146727A50`
+- `Scaleform::GFx::AS3::Instances::fl_display::GraphicsGradientFill` : Le dessin de lignes et de surfaces par le code (objet créé en jeu). Vtable `0x146727D18`
+- `Scaleform::GFx::AS3::Instances::fl_display::GraphicsPath` : Le dessin de lignes et de surfaces par le code (objet créé en jeu). Vtable `0x146727FF0`
+- `Scaleform::GFx::AS3::Instances::fl_display::GraphicsSolidFill` : Le dessin de lignes et de surfaces par le code (objet créé en jeu). Vtable `0x1467282B0`
+- `Scaleform::GFx::AS3::Instances::fl_display::GraphicsStroke` : Le dessin de lignes et de surfaces par le code (objet créé en jeu). Vtable `0x146728580`
+- `Scaleform::GFx::AS3::Instances::fl_display::InteractiveObject` : Un élément qui réagit à la souris ou au clavier (objet créé en jeu). Vtable `0x146724F90`
+- `Scaleform::GFx::AS3::Instances::fl_display::Loader` : Le chargement d'un autre menu .swf ou d'une image (objet créé en jeu). Vtable `0x146725F30`
+- `Scaleform::GFx::AS3::Instances::fl_display::LoaderInfo` : Le chargement d'un autre menu .swf ou d'une image (objet créé en jeu). Vtable `0x1467265E8`
+- `Scaleform::GFx::AS3::Instances::fl_display::MorphShape` : Un dessin vectoriel (objet créé en jeu). Vtable `0x146729928`
+- `Scaleform::GFx::AS3::Instances::fl_display::MovieClip` : Un élément animé de l'interface, avec ses images clés (objet créé en jeu). Vtable `0x146729ED0`
+- `Scaleform::GFx::AS3::Instances::fl_display::Scene` : Les repères de la ligne de temps d'une animation (objet créé en jeu). Vtable `0x14672A1B8`
+- `Scaleform::GFx::AS3::Instances::fl_display::Shape` : Un dessin vectoriel (objet créé en jeu). Vtable `0x14672A688`
+- `Scaleform::GFx::AS3::Instances::fl_display::SimpleButton` : Un bouton (objet créé en jeu). Vtable `0x14672A948`
+- `Scaleform::GFx::AS3::Instances::fl_display::Sprite` : Un élément d'interface qui peut en contenir d'autres (objet créé en jeu). Vtable `0x146729BF0`
+- `Scaleform::GFx::AS3::Instances::fl_display::Stage` : La racine de l'écran : tout ce qui est affiché est dedans (objet créé en jeu). Vtable `0x1467261F0`
+- `Scaleform::GFx::AS3::Instances::fl_events::AccelerometerEvent` : Les capteurs d'un appareil mobile (objet créé en jeu). Vtable `0x146714630`
+- `Scaleform::GFx::AS3::Instances::fl_events::AppLifecycleEvent` : L'application mise en pause ou reprise (objet créé en jeu). Vtable `0x14671B338`
+- `Scaleform::GFx::AS3::Instances::fl_events::AsyncErrorEvent` : Une erreur (objet créé en jeu). Vtable `0x146715CB8`
+- `Scaleform::GFx::AS3::Instances::fl_events::ErrorEvent` : Une erreur (objet créé en jeu). Vtable `0x146715280`
+- `Scaleform::GFx::AS3::Instances::fl_events::Event` : L'envoi et la réception des événements (objet créé en jeu). Vtable `0x146714238`
+- `Scaleform::GFx::AS3::Instances::fl_events::EventDispatcher` : L'envoi et la réception des événements (objet créé en jeu). Vtable `0x146714A68`
+- `Scaleform::GFx::AS3::Instances::fl_events::FocusEvent` : L'élément sélectionné, qui reçoit les touches (objet créé en jeu). Vtable `0x1467183A0`
+- `Scaleform::GFx::AS3::Instances::fl_events::GeolocationEvent` : Les capteurs d'un appareil mobile (objet créé en jeu). Vtable `0x1467193E8`
+- `Scaleform::GFx::AS3::Instances::fl_events::GestureEvent` : L'écran tactile (objet créé en jeu). Vtable `0x146716ED8`
+- `Scaleform::GFx::AS3::Instances::fl_events::IMEEvent` : La saisie des langues comme le japonais ou le chinois (objet créé en jeu). Vtable `0x14671A318`
+- `Scaleform::GFx::AS3::Instances::fl_events::IOErrorEvent` : Une erreur de lecture (objet créé en jeu). Vtable `0x1467187A0`
+- `Scaleform::GFx::AS3::Instances::fl_events::KeyboardEvent` : Une touche du clavier (objet créé en jeu). Vtable `0x146717B70`
+- `Scaleform::GFx::AS3::Instances::fl_events::MouseEvent` : Un événement de souris : clic, survol, molette (objet créé en jeu). Vtable `0x1467166D8`
+- `Scaleform::GFx::AS3::Instances::fl_events::NetStatusEvent` : Une connexion réseau (objet créé en jeu). Vtable `0x146718BB8`
+- `Scaleform::GFx::AS3::Instances::fl_events::PressAndTapGestureEvent` : L'écran tactile (objet créé en jeu). Vtable `0x146717730`
+- `Scaleform::GFx::AS3::Instances::fl_events::ProgressEvent` : L'avancement d'un chargement (objet créé en jeu). Vtable `0x146717F88`
+- `Scaleform::GFx::AS3::Instances::fl_events::StageOrientationEvent` : Les capteurs d'un appareil mobile (objet créé en jeu). Vtable `0x14671B778`
+- `Scaleform::GFx::AS3::Instances::fl_events::StatusEvent` : Une connexion réseau (objet créé en jeu). Vtable `0x146718FD8`
+- `Scaleform::GFx::AS3::Instances::fl_events::TextEvent` : Du texte saisi (objet créé en jeu). Vtable `0x146714E80`
+- `Scaleform::GFx::AS3::Instances::fl_events::TimerEvent` : Un minuteur (objet créé en jeu). Vtable `0x14671AC50`
+- `Scaleform::GFx::AS3::Instances::fl_events::TouchEvent` : L'écran tactile (objet créé en jeu). Vtable `0x146716AD8`
+- `Scaleform::GFx::AS3::Instances::fl_events::TransformGestureEvent` : L'écran tactile (objet créé en jeu). Vtable `0x1467172F0`
+- `Scaleform::GFx::AS3::Instances::fl_events::UncaughtErrorEvent` : Une erreur (objet créé en jeu). Vtable `0x146715680`
+- `Scaleform::GFx::AS3::Instances::fl_events::UncaughtErrorEvents` : Une erreur (objet créé en jeu). Vtable `0x1467198C0`
+- `Scaleform::GFx::AS3::Instances::fl_filters::BevelFilter` : Un effet de relief (objet créé en jeu). Vtable `0x146742F40`
+- `Scaleform::GFx::AS3::Instances::fl_filters::BitmapFilter` : Un effet appliqué à une image (objet créé en jeu). Vtable `0x146742C80`
+- `Scaleform::GFx::AS3::Instances::fl_filters::BlurFilter` : Un flou (objet créé en jeu). Vtable `0x146743680`
+- `Scaleform::GFx::AS3::Instances::fl_filters::ColorMatrixFilter` : Un changement de couleurs (objet créé en jeu). Vtable `0x146743958`
+- `Scaleform::GFx::AS3::Instances::fl_filters::DisplacementMapFilter` : Un effet appliqué à une image (objet créé en jeu). Vtable `0x146743D10`
+- `Scaleform::GFx::AS3::Instances::fl_filters::DropShadowFilter` : Une ombre portée (objet créé en jeu). Vtable `0x146744208`
+- `Scaleform::GFx::AS3::Instances::fl_filters::GlowFilter` : Une lueur (objet créé en jeu). Vtable `0x1467444F8`
+- `Scaleform::GFx::AS3::Instances::fl_filters::GradientBevelFilter` : Un effet de relief (objet créé en jeu). Vtable `0x1467447D0`
+- `Scaleform::GFx::AS3::Instances::fl_filters::GradientGlowFilter` : Une lueur (objet créé en jeu). Vtable `0x146744AD8`
+- `Scaleform::GFx::AS3::Instances::fl_geom::ColorTransform` : Un changement de couleur (objet créé en jeu). Vtable `0x146734590`
+- `Scaleform::GFx::AS3::Instances::fl_geom::Matrix` : La position, la rotation et l'échelle d'un élément (objet créé en jeu). Vtable `0x146735038`
+- `Scaleform::GFx::AS3::Instances::fl_geom::Matrix3D` : La position, la rotation et l'échelle d'un élément (objet créé en jeu). Vtable `0x146734CF8`
+- `Scaleform::GFx::AS3::Instances::fl_geom::PerspectiveProjection` : La position, la rotation et l'échelle d'un élément (objet créé en jeu). Vtable `0x1467356C8`
+- `Scaleform::GFx::AS3::Instances::fl_geom::Point` : Une position (objet créé en jeu). Vtable `0x1467352D8`
+- `Scaleform::GFx::AS3::Instances::fl_geom::Rectangle` : Un rectangle (objet créé en jeu). Vtable `0x1467359A8`
+- `Scaleform::GFx::AS3::Instances::fl_geom::Transform` : La position, la rotation et l'échelle d'un élément (objet créé en jeu). Vtable `0x146735C60`
+- `Scaleform::GFx::AS3::Instances::fl_geom::Vector3D` : Une position (objet créé en jeu). Vtable `0x1467348F8`
+- `Scaleform::GFx::AS3::Instances::fl_gfx::FocusEventEx` : L'élément sélectionné, qui reçoit les touches (objet créé en jeu). Vtable `0x146A64978`
+- `Scaleform::GFx::AS3::Instances::fl_gfx::GamePadAnalogEvent` : La manette (objet créé en jeu). Vtable `0x146A64518`
+- `Scaleform::GFx::AS3::Instances::fl_gfx::IMECandidateListStyle` : La saisie des langues comme le japonais ou le chinois (objet créé en jeu). Vtable `0x146A65528`
+- `Scaleform::GFx::AS3::Instances::fl_gfx::IMEEventEx` : La saisie des langues comme le japonais ou le chinois (objet créé en jeu). Vtable `0x146A65058`
+- `Scaleform::GFx::AS3::Instances::fl_gfx::KeyboardEventEx` : Une touche du clavier (objet créé en jeu). Vtable `0x146A64050`
+- `Scaleform::GFx::AS3::Instances::fl_gfx::MouseCursorEvent` : Un événement de souris : clic, survol, molette (objet créé en jeu). Vtable `0x146A63178`
+- `Scaleform::GFx::AS3::Instances::fl_gfx::MouseEventEx` : Un événement de souris : clic, survol, molette (objet créé en jeu). Vtable `0x146A63C40`
+- `Scaleform::GFx::AS3::Instances::fl_gfx::TextEventEx` : Du texte saisi (objet créé en jeu). Vtable `0x146A64C48`
+- `Scaleform::GFx::AS3::Instances::fl_media::ID3Info` : Le son de l'interface (objet créé en jeu). Vtable `0x14673E360`
+- `Scaleform::GFx::AS3::Instances::fl_media::Sound` : Le son de l'interface (objet créé en jeu). Vtable `0x14673ED88`
+- `Scaleform::GFx::AS3::Instances::fl_media::SoundChannel` : Le son de l'interface (objet créé en jeu). Vtable `0x14673EAC0`
+- `Scaleform::GFx::AS3::Instances::fl_media::SoundLoaderContext` : Les options d'un chargement (objet créé en jeu). Vtable `0x14673F038`
+- `Scaleform::GFx::AS3::Instances::fl_media::SoundTransform` : Le son de l'interface (objet créé en jeu). Vtable `0x14673E7F8`
+- `Scaleform::GFx::AS3::Instances::fl_net::FileReference` : Le choix d'un fichier (objet créé en jeu). Vtable `0x146705A50`
+- `Scaleform::GFx::AS3::Instances::fl_net::NetConnection` : Une connexion réseau (objet créé en jeu). Vtable `0x146706580`
+- `Scaleform::GFx::AS3::Instances::fl_net::SharedObject` : Une petite sauvegarde locale (objet créé en jeu). Vtable `0x146707060`
+- `Scaleform::GFx::AS3::Instances::fl_net::Socket` : Une connexion réseau directe (objet créé en jeu). Vtable `0x146707BF0`
+- `Scaleform::GFx::AS3::Instances::fl_net::SocketReader` : Une connexion réseau directe (objet créé en jeu). Vtable `0x146707BD0`
+- `Scaleform::GFx::AS3::Instances::fl_net::SocketWriter` : Une connexion réseau directe (objet créé en jeu). Vtable `0x146707BB8`
+- `Scaleform::GFx::AS3::Instances::fl_net::URLLoader` : Une demande de fichier ou d'adresse (objet créé en jeu). Vtable `0x1467080A0`
+- `Scaleform::GFx::AS3::Instances::fl_net::URLRequest` : Une demande de fichier ou d'adresse (objet créé en jeu). Vtable `0x146705D18`
+- `Scaleform::GFx::AS3::Instances::fl_net::URLRequestHeader` : Une demande de fichier ou d'adresse (objet créé en jeu). Vtable `0x146708CD8`
+- `Scaleform::GFx::AS3::Instances::fl_net::URLVariables` : Une demande de fichier ou d'adresse (objet créé en jeu). Vtable `0x146708360`
+- `Scaleform::GFx::AS3::Instances::fl_sensors::Accelerometer` : Les capteurs d'un appareil mobile (objet créé en jeu). Vtable `0x146A66BB8`
+- `Scaleform::GFx::AS3::Instances::fl_system::ApplicationDomain` : L'espace où sont rangées les classes chargées (objet créé en jeu). Vtable `0x14672E018`
+- `Scaleform::GFx::AS3::Instances::fl_system::LoaderContext` : Les options d'un chargement (objet créé en jeu). Vtable `0x14672F488`
+- `Scaleform::GFx::AS3::Instances::fl_system::SecurityDomain` : Les règles de sécurité de Flash (objet créé en jeu). Vtable `0x14672F080`
+- `Scaleform::GFx::AS3::Instances::fl_text::CSMSettings` : La netteté du texte (objet créé en jeu). Vtable `0x146739950`
+- `Scaleform::GFx::AS3::Instances::fl_text::Font` : Une police (objet créé en jeu). Vtable `0x146739C08`
+- `Scaleform::GFx::AS3::Instances::fl_text::StaticText` : Un texte fixe ou ses mesures (objet créé en jeu). Vtable `0x14673A678`
+- `Scaleform::GFx::AS3::Instances::fl_text::StyleSheet` : Le style d'un texte (objet créé en jeu). Vtable `0x14673A9A0`
+- `Scaleform::GFx::AS3::Instances::fl_text::TextField` : Un champ de texte à l'écran (objet créé en jeu). Vtable `0x14673B478`
+- `Scaleform::GFx::AS3::Instances::fl_text::TextFormat` : Le style d'un texte (objet créé en jeu). Vtable `0x14673AC60`
+- `Scaleform::GFx::AS3::Instances::fl_text::TextLineMetrics` : Un texte fixe ou ses mesures (objet créé en jeu). Vtable `0x14673B878`
+- `Scaleform::GFx::AS3::Instances::fl_text::TextSnapshot` : Un texte fixe ou ses mesures (objet créé en jeu). Vtable `0x14673C620`
+- `Scaleform::GFx::AS3::Instances::fl_ui::ContextMenu` : Le menu du clic droit (objet créé en jeu). Vtable `0x146A5E3E0`
+- `Scaleform::GFx::AS3::Instances::fl_ui::ContextMenuBuiltInItems` : Le menu du clic droit (objet créé en jeu). Vtable `0x146A5DD60`
+- `Scaleform::GFx::AS3::Instances::fl_ui::ContextMenuClipboardItems` : Le menu du clic droit (objet créé en jeu). Vtable `0x146A5E040`
+- `Scaleform::GFx::AS3::Instances::fl_utils::BAReader` : Des données brutes, octet par octet (objet créé en jeu). Vtable `0x14670CB18`
+- `Scaleform::GFx::AS3::Instances::fl_utils::BASlotFunctCalc` : Un élément interne (outils) (objet créé en jeu). Vtable `0x14670D388`
+- `Scaleform::GFx::AS3::Instances::fl_utils::BAWriter` : Des données brutes, octet par octet (objet créé en jeu). Vtable `0x14670CB00`
+- `Scaleform::GFx::AS3::Instances::fl_utils::ByteArray` : Des données brutes, octet par octet (objet créé en jeu). Vtable `0x14670CB38`
+- `Scaleform::GFx::AS3::Instances::fl_utils::Dictionary` : Un dictionnaire : une valeur rangée sous une clé (objet créé en jeu). Vtable `0x14670CF20`
+- `Scaleform::GFx::AS3::Instances::fl_utils::Proxy` : Un objet dont les accès sont interceptés (objet créé en jeu). Vtable `0x14670D768`
+- `Scaleform::GFx::AS3::Instances::fl_utils::Timer` : Un minuteur (objet créé en jeu). Vtable `0x14670DA80`
+- `Scaleform::GFx::AS3::Instances::fl_vec::Vector_double` : Une liste de valeurs (objet créé en jeu). Vtable `0x14670A180`
+- `Scaleform::GFx::AS3::Instances::fl_vec::Vector_int` : Une liste de valeurs (objet créé en jeu). Vtable `0x146709920`
+- `Scaleform::GFx::AS3::Instances::fl_vec::Vector_object` : Une liste de valeurs (objet créé en jeu). Vtable `0x14670A970`
+- `Scaleform::GFx::AS3::Instances::fl_vec::Vector_String` : Une liste de valeurs (objet créé en jeu). Vtable `0x14670A578`
+- `Scaleform::GFx::AS3::Instances::fl_vec::Vector_uint` : Une liste de valeurs (objet créé en jeu). Vtable `0x146709D48`
+- `Scaleform::GFx::AS3::Instances::fl_xml::XMLDocument` : Des données XML (objet créé en jeu). Vtable `0x146A66598`
+- `Scaleform::GFx::AS3::Instances::fl_xml::XMLNode` : Des données XML (objet créé en jeu). Vtable `0x146A662F0`
+- `Scaleform::GFx::AS3::InstanceTraits::Activation` : Un élément interne du langage (description de l'objet). Vtable `0x1466F8D98`
+- `Scaleform::GFx::AS3::InstanceTraits::Anonimous` : Un élément interne du langage (description de l'objet). Vtable `0x1466EBBB0`
+- `Scaleform::GFx::AS3::InstanceTraits::ClassClass` : Un élément interne du langage (description de l'objet). Vtable `0x1466F9150`
+- `Scaleform::GFx::AS3::InstanceTraits::CTraits` : Un élément interne du langage (description de l'objet). Vtable `0x1466EB960`
+- `Scaleform::GFx::AS3::InstanceTraits::fl::Array` : Une liste de valeurs (description de l'objet). Vtable `0x1466F9548`
+- `Scaleform::GFx::AS3::InstanceTraits::fl::Boolean` : Un oui ou non (description de l'objet). Vtable `0x1466FA8A0`
+- `Scaleform::GFx::AS3::InstanceTraits::fl::Catch` : La récupération d'une erreur (description de l'objet). Vtable `0x1466F99B8`
+- `Scaleform::GFx::AS3::InstanceTraits::fl::Date` : Une date (description de l'objet). Vtable `0x1466FBF98`
+- `Scaleform::GFx::AS3::InstanceTraits::fl::Domain` : L'espace où sont rangées les classes chargées (description de l'objet). Vtable `0x1466FDD00`
+- `Scaleform::GFx::AS3::InstanceTraits::fl::Error` : Une erreur (description de l'objet). Vtable `0x1466FB3D0`
+- `Scaleform::GFx::AS3::InstanceTraits::fl::Function` : Une fonction (description de l'objet). Vtable `0x1466F8B38`
+- `Scaleform::GFx::AS3::InstanceTraits::fl::GlobalObject` : Un objet de base (description de l'objet). Vtable `0x1466FE398`
+- `Scaleform::GFx::AS3::InstanceTraits::fl::GlobalObjectScript` : Un objet de base (description de l'objet). Vtable `0x1466FE470`
+- `Scaleform::GFx::AS3::InstanceTraits::fl::int_` : Un nombre (description de l'objet). Vtable `0x1466FA350`
+- `Scaleform::GFx::AS3::InstanceTraits::fl::MethodInd` : Une fonction (description de l'objet). Vtable `0x1466F8928`
+- `Scaleform::GFx::AS3::InstanceTraits::fl::Namespace` : Un nom complet, avec son domaine (description de l'objet). Vtable `0x1466F8E98`
+- `Scaleform::GFx::AS3::InstanceTraits::fl::Number` : Un nombre (description de l'objet). Vtable `0x1466FA088`
+- `Scaleform::GFx::AS3::InstanceTraits::fl::Object` : Un objet de base (description de l'objet). Vtable `0x1466F7F68`
+- `Scaleform::GFx::AS3::InstanceTraits::fl::QName` : Un nom complet, avec son domaine (description de l'objet). Vtable `0x1466F9D90`
+- `Scaleform::GFx::AS3::InstanceTraits::fl::RegExp` : Une recherche de texte par motif (description de l'objet). Vtable `0x1466FAF30`
+- `Scaleform::GFx::AS3::InstanceTraits::fl::String` : Un texte (description de l'objet). Vtable `0x1466FAB58`
+- `Scaleform::GFx::AS3::InstanceTraits::fl::Thunk` : Une fonction (description de l'objet). Vtable `0x1466F8878`
+- `Scaleform::GFx::AS3::InstanceTraits::fl::ThunkFunction` : Une fonction (description de l'objet). Vtable `0x1466F8A88`
+- `Scaleform::GFx::AS3::InstanceTraits::fl::uint` : Un nombre (description de l'objet). Vtable `0x1466FA5F8`
+- `Scaleform::GFx::AS3::InstanceTraits::fl::VTableInd` : Une fonction (description de l'objet). Vtable `0x1466F89D8`
+- `Scaleform::GFx::AS3::InstanceTraits::fl::XML` : Des données XML (description de l'objet). Vtable `0x1466FC760`
+- `Scaleform::GFx::AS3::InstanceTraits::fl::XMLList` : Des données XML (description de l'objet). Vtable `0x1466FD6F8`
+- `Scaleform::GFx::AS3::InstanceTraits::fl_accessibility::AccessibilityImplementation` : L'accessibilité (description de l'objet). Vtable `0x146731668`
+- `Scaleform::GFx::AS3::InstanceTraits::fl_accessibility::AccessibilityProperties` : L'accessibilité (description de l'objet). Vtable `0x146731960`
+- `Scaleform::GFx::AS3::InstanceTraits::fl_display::AVM1Movie` : La version du fichier Flash (description de l'objet). Vtable `0x1467248A0`
+- `Scaleform::GFx::AS3::InstanceTraits::fl_display::Bitmap` : Une image en pixels (description de l'objet). Vtable `0x146724E18`
+- `Scaleform::GFx::AS3::InstanceTraits::fl_display::BitmapData` : Une image en pixels (description de l'objet). Vtable `0x146724B50`
+- `Scaleform::GFx::AS3::InstanceTraits::fl_display::DisplayObject` : La base de tout ce qui s'affiche (description de l'objet). Vtable `0x1467245D0`
+- `Scaleform::GFx::AS3::InstanceTraits::fl_display::DisplayObjectContainer` : Un élément qui en contient d'autres (description de l'objet). Vtable `0x146725D90`
+- `Scaleform::GFx::AS3::InstanceTraits::fl_display::FrameLabel` : Les repères de la ligne de temps d'une animation (description de l'objet). Vtable `0x146726F38`
+- `Scaleform::GFx::AS3::InstanceTraits::fl_display::Graphics` : Le dessin de lignes et de surfaces par le code (description de l'objet). Vtable `0x1467273E8`
+- `Scaleform::GFx::AS3::InstanceTraits::fl_display::GraphicsBitmapFill` : Le dessin de lignes et de surfaces par le code (description de l'objet). Vtable `0x1467278B8`
+- `Scaleform::GFx::AS3::InstanceTraits::fl_display::GraphicsEndFill` : Le dessin de lignes et de surfaces par le code (description de l'objet). Vtable `0x146727B88`
+- `Scaleform::GFx::AS3::InstanceTraits::fl_display::GraphicsGradientFill` : Le dessin de lignes et de surfaces par le code (description de l'objet). Vtable `0x146727E58`
+- `Scaleform::GFx::AS3::InstanceTraits::fl_display::GraphicsPath` : Le dessin de lignes et de surfaces par le code (description de l'objet). Vtable `0x146728128`
+- `Scaleform::GFx::AS3::InstanceTraits::fl_display::GraphicsSolidFill` : Le dessin de lignes et de surfaces par le code (description de l'objet). Vtable `0x1467283F0`
+- `Scaleform::GFx::AS3::InstanceTraits::fl_display::GraphicsStroke` : Le dessin de lignes et de surfaces par le code (description de l'objet). Vtable `0x1467286B8`
+- `Scaleform::GFx::AS3::InstanceTraits::fl_display::InteractiveObject` : Un élément qui réagit à la souris ou au clavier (description de l'objet). Vtable `0x1467250E8`
+- `Scaleform::GFx::AS3::InstanceTraits::fl_display::Loader` : Le chargement d'un autre menu .swf ou d'une image (description de l'objet). Vtable `0x146726078`
+- `Scaleform::GFx::AS3::InstanceTraits::fl_display::LoaderInfo` : Le chargement d'un autre menu .swf ou d'une image (description de l'objet). Vtable `0x146726728`
+- `Scaleform::GFx::AS3::InstanceTraits::fl_display::MorphShape` : Un dessin vectoriel (description de l'objet). Vtable `0x146729A70`
+- `Scaleform::GFx::AS3::InstanceTraits::fl_display::MovieClip` : Un élément animé de l'interface, avec ses images clés (description de l'objet). Vtable `0x14672A038`
+- `Scaleform::GFx::AS3::InstanceTraits::fl_display::Scene` : Les repères de la ligne de temps d'une animation (description de l'objet). Vtable `0x14672A2E8`
+- `Scaleform::GFx::AS3::InstanceTraits::fl_display::Shape` : Un dessin vectoriel (description de l'objet). Vtable `0x14672A7D0`
+- `Scaleform::GFx::AS3::InstanceTraits::fl_display::SimpleButton` : Un bouton (description de l'objet). Vtable `0x14672AA98`
+- `Scaleform::GFx::AS3::InstanceTraits::fl_display::Sprite` : Un élément d'interface qui peut en contenir d'autres (description de l'objet). Vtable `0x146729D58`
+- `Scaleform::GFx::AS3::InstanceTraits::fl_display::Stage` : La racine de l'écran : tout ce qui est affiché est dedans (description de l'objet). Vtable `0x146726338`
+- `Scaleform::GFx::AS3::InstanceTraits::fl_events::AccelerometerEvent` : Les capteurs d'un appareil mobile (description de l'objet). Vtable `0x146714788`
+- `Scaleform::GFx::AS3::InstanceTraits::fl_events::AppLifecycleEvent` : L'application mise en pause ou reprise (description de l'objet). Vtable `0x14671B488`
+- `Scaleform::GFx::AS3::InstanceTraits::fl_events::AsyncErrorEvent` : Une erreur (description de l'objet). Vtable `0x146715E08`
+- `Scaleform::GFx::AS3::InstanceTraits::fl_events::ErrorEvent` : Une erreur (description de l'objet). Vtable `0x1467153C8`
+- `Scaleform::GFx::AS3::InstanceTraits::fl_events::Event` : L'envoi et la réception des événements (description de l'objet). Vtable `0x146714380`
+- `Scaleform::GFx::AS3::InstanceTraits::fl_events::EventDispatcher` : L'envoi et la réception des événements (description de l'objet). Vtable `0x146714BB0`
+- `Scaleform::GFx::AS3::InstanceTraits::fl_events::FocusEvent` : L'élément sélectionné, qui reçoit les touches (description de l'objet). Vtable `0x1467184E8`
+- `Scaleform::GFx::AS3::InstanceTraits::fl_events::GeolocationEvent` : Les capteurs d'un appareil mobile (description de l'objet). Vtable `0x146719538`
+- `Scaleform::GFx::AS3::InstanceTraits::fl_events::GestureEvent` : L'écran tactile (description de l'objet). Vtable `0x146717028`
+- `Scaleform::GFx::AS3::InstanceTraits::fl_events::IMEEvent` : La saisie des langues comme le japonais ou le chinois (description de l'objet). Vtable `0x14671A460`
+- `Scaleform::GFx::AS3::InstanceTraits::fl_events::IOErrorEvent` : Une erreur de lecture (description de l'objet). Vtable `0x1467188F0`
+- `Scaleform::GFx::AS3::InstanceTraits::fl_events::KeyboardEvent` : Une touche du clavier (description de l'objet). Vtable `0x146717CC0`
+- `Scaleform::GFx::AS3::InstanceTraits::fl_events::MouseEvent` : Un événement de souris : clic, survol, molette (description de l'objet). Vtable `0x146716820`
+- `Scaleform::GFx::AS3::InstanceTraits::fl_events::NetStatusEvent` : Une connexion réseau (description de l'objet). Vtable `0x146718D08`
+- `Scaleform::GFx::AS3::InstanceTraits::fl_events::PressAndTapGestureEvent` : L'écran tactile (description de l'objet). Vtable `0x146717888`
+- `Scaleform::GFx::AS3::InstanceTraits::fl_events::ProgressEvent` : L'avancement d'un chargement (description de l'objet). Vtable `0x1467180D8`
+- `Scaleform::GFx::AS3::InstanceTraits::fl_events::StageOrientationEvent` : Les capteurs d'un appareil mobile (description de l'objet). Vtable `0x14671B8D0`
+- `Scaleform::GFx::AS3::InstanceTraits::fl_events::StatusEvent` : Une connexion réseau (description de l'objet). Vtable `0x146719120`
+- `Scaleform::GFx::AS3::InstanceTraits::fl_events::TextEvent` : Du texte saisi (description de l'objet). Vtable `0x146714FC8`
+- `Scaleform::GFx::AS3::InstanceTraits::fl_events::TimerEvent` : Un minuteur (description de l'objet). Vtable `0x14671AD98`
+- `Scaleform::GFx::AS3::InstanceTraits::fl_events::TouchEvent` : L'écran tactile (description de l'objet). Vtable `0x146716C20`
+- `Scaleform::GFx::AS3::InstanceTraits::fl_events::TransformGestureEvent` : L'écran tactile (description de l'objet). Vtable `0x146717448`
+- `Scaleform::GFx::AS3::InstanceTraits::fl_events::UncaughtErrorEvent` : Une erreur (description de l'objet). Vtable `0x1467157D8`
+- `Scaleform::GFx::AS3::InstanceTraits::fl_events::UncaughtErrorEvents` : Une erreur (description de l'objet). Vtable `0x146719A10`
+- `Scaleform::GFx::AS3::InstanceTraits::fl_filters::BevelFilter` : Un effet de relief (description de l'objet). Vtable `0x146743080`
+- `Scaleform::GFx::AS3::InstanceTraits::fl_filters::BitmapFilter` : Un effet appliqué à une image (description de l'objet). Vtable `0x146742DB8`
+- `Scaleform::GFx::AS3::InstanceTraits::fl_filters::BlurFilter` : Un flou (description de l'objet). Vtable `0x1467437B0`
+- `Scaleform::GFx::AS3::InstanceTraits::fl_filters::ColorMatrixFilter` : Un changement de couleurs (description de l'objet). Vtable `0x146743A98`
+- `Scaleform::GFx::AS3::InstanceTraits::fl_filters::DisplacementMapFilter` : Un effet appliqué à une image (description de l'objet). Vtable `0x146743E50`
+- `Scaleform::GFx::AS3::InstanceTraits::fl_filters::DropShadowFilter` : Une ombre portée (description de l'objet). Vtable `0x146744340`
+- `Scaleform::GFx::AS3::InstanceTraits::fl_filters::GlowFilter` : Une lueur (description de l'objet). Vtable `0x146744628`
+- `Scaleform::GFx::AS3::InstanceTraits::fl_filters::GradientBevelFilter` : Un effet de relief (description de l'objet). Vtable `0x146744910`
+- `Scaleform::GFx::AS3::InstanceTraits::fl_filters::GradientGlowFilter` : Une lueur (description de l'objet). Vtable `0x146744C18`
+- `Scaleform::GFx::AS3::InstanceTraits::fl_geom::ColorTransform` : Un changement de couleur (description de l'objet). Vtable `0x1467346C8`
+- `Scaleform::GFx::AS3::InstanceTraits::fl_geom::Matrix` : La position, la rotation et l'échelle d'un élément (description de l'objet). Vtable `0x146735160`
+- `Scaleform::GFx::AS3::InstanceTraits::fl_geom::Matrix3D` : La position, la rotation et l'échelle d'un élément (description de l'objet). Vtable `0x146734E28`
+- `Scaleform::GFx::AS3::InstanceTraits::fl_geom::PerspectiveProjection` : La position, la rotation et l'échelle d'un élément (description de l'objet). Vtable `0x146735808`
+- `Scaleform::GFx::AS3::InstanceTraits::fl_geom::Point` : Une position (description de l'objet). Vtable `0x146735400`
+- `Scaleform::GFx::AS3::InstanceTraits::fl_geom::Rectangle` : Un rectangle (description de l'objet). Vtable `0x146735AD8`
+- `Scaleform::GFx::AS3::InstanceTraits::fl_geom::Transform` : La position, la rotation et l'échelle d'un élément (description de l'objet). Vtable `0x146735D90`
+- `Scaleform::GFx::AS3::InstanceTraits::fl_geom::Vector3D` : Une position (description de l'objet). Vtable `0x146734A28`
+- `Scaleform::GFx::AS3::InstanceTraits::fl_gfx::FocusEventEx` : L'élément sélectionné, qui reçoit les touches (description de l'objet). Vtable `0x146A64AC0`
+- `Scaleform::GFx::AS3::InstanceTraits::fl_gfx::GamePadAnalogEvent` : La manette (description de l'objet). Vtable `0x146A64668`
+- `Scaleform::GFx::AS3::InstanceTraits::fl_gfx::IMECandidateListStyle` : La saisie des langues comme le japonais ou le chinois (description de l'objet). Vtable `0x146A65668`
+- `Scaleform::GFx::AS3::InstanceTraits::fl_gfx::IMEEventEx` : La saisie des langues comme le japonais ou le chinois (description de l'objet). Vtable `0x146A651A0`
+- `Scaleform::GFx::AS3::InstanceTraits::fl_gfx::KeyboardEventEx` : Une touche du clavier (description de l'objet). Vtable `0x146A641A0`
+- `Scaleform::GFx::AS3::InstanceTraits::fl_gfx::MouseCursorEvent` : Un événement de souris : clic, survol, molette (description de l'objet). Vtable `0x146A632C8`
+- `Scaleform::GFx::AS3::InstanceTraits::fl_gfx::MouseEventEx` : Un événement de souris : clic, survol, molette (description de l'objet). Vtable `0x146A63D88`
+- `Scaleform::GFx::AS3::InstanceTraits::fl_gfx::TextEventEx` : Du texte saisi (description de l'objet). Vtable `0x146A64D90`
+- `Scaleform::GFx::AS3::InstanceTraits::fl_media::ID3Info` : Le son de l'interface (description de l'objet). Vtable `0x14673E490`
+- `Scaleform::GFx::AS3::InstanceTraits::fl_media::Sound` : Le son de l'interface (description de l'objet). Vtable `0x14673EEC0`
+- `Scaleform::GFx::AS3::InstanceTraits::fl_media::SoundChannel` : Le son de l'interface (description de l'objet). Vtable `0x14673EC00`
+- `Scaleform::GFx::AS3::InstanceTraits::fl_media::SoundLoaderContext` : Les options d'un chargement (description de l'objet). Vtable `0x14673F170`
+- `Scaleform::GFx::AS3::InstanceTraits::fl_media::SoundTransform` : Le son de l'interface (description de l'objet). Vtable `0x14673E930`
+- `Scaleform::GFx::AS3::InstanceTraits::fl_net::FileReference` : Le choix d'un fichier (description de l'objet). Vtable `0x146705B90`
+- `Scaleform::GFx::AS3::InstanceTraits::fl_net::NetConnection` : Une connexion réseau (description de l'objet). Vtable `0x1467066C0`
+- `Scaleform::GFx::AS3::InstanceTraits::fl_net::SharedObject` : Une petite sauvegarde locale (description de l'objet). Vtable `0x1467071A0`
+- `Scaleform::GFx::AS3::InstanceTraits::fl_net::Socket` : Une connexion réseau directe (description de l'objet). Vtable `0x146707D28`
+- `Scaleform::GFx::AS3::InstanceTraits::fl_net::URLLoader` : Une demande de fichier ou d'adresse (description de l'objet). Vtable `0x1467081E0`
+- `Scaleform::GFx::AS3::InstanceTraits::fl_net::URLRequest` : Une demande de fichier ou d'adresse (description de l'objet). Vtable `0x146705E48`
+- `Scaleform::GFx::AS3::InstanceTraits::fl_net::URLRequestHeader` : Une demande de fichier ou d'adresse (description de l'objet). Vtable `0x146708E10`
+- `Scaleform::GFx::AS3::InstanceTraits::fl_net::URLVariables` : Une demande de fichier ou d'adresse (description de l'objet). Vtable `0x146708490`
+- `Scaleform::GFx::AS3::InstanceTraits::fl_sensors::Accelerometer` : Les capteurs d'un appareil mobile (description de l'objet). Vtable `0x146A66D00`
+- `Scaleform::GFx::AS3::InstanceTraits::fl_system::ApplicationDomain` : L'espace où sont rangées les classes chargées (description de l'objet). Vtable `0x14672E150`
+- `Scaleform::GFx::AS3::InstanceTraits::fl_system::LoaderContext` : Les options d'un chargement (description de l'objet). Vtable `0x14672F5C0`
+- `Scaleform::GFx::AS3::InstanceTraits::fl_system::SecurityDomain` : Les règles de sécurité de Flash (description de l'objet). Vtable `0x14672F1B8`
+- `Scaleform::GFx::AS3::InstanceTraits::fl_text::CSMSettings` : La netteté du texte (description de l'objet). Vtable `0x146739A80`
+- `Scaleform::GFx::AS3::InstanceTraits::fl_text::Font` : Une police (description de l'objet). Vtable `0x146739D38`
+- `Scaleform::GFx::AS3::InstanceTraits::fl_text::StaticText` : Un texte fixe ou ses mesures (description de l'objet). Vtable `0x14673A7C0`
+- `Scaleform::GFx::AS3::InstanceTraits::fl_text::StyleSheet` : Le style d'un texte (description de l'objet). Vtable `0x14673AAE0`
+- `Scaleform::GFx::AS3::InstanceTraits::fl_text::TextField` : Un champ de texte à l'écran (description de l'objet). Vtable `0x14673B5C0`
+- `Scaleform::GFx::AS3::InstanceTraits::fl_text::TextFormat` : Le style d'un texte (description de l'objet). Vtable `0x14673AD90`
+- `Scaleform::GFx::AS3::InstanceTraits::fl_text::TextLineMetrics` : Un texte fixe ou ses mesures (description de l'objet). Vtable `0x14673B9B0`
+- `Scaleform::GFx::AS3::InstanceTraits::fl_text::TextSnapshot` : Un texte fixe ou ses mesures (description de l'objet). Vtable `0x14673C750`
+- `Scaleform::GFx::AS3::InstanceTraits::fl_ui::ContextMenu` : Le menu du clic droit (description de l'objet). Vtable `0x146A5E520`
+- `Scaleform::GFx::AS3::InstanceTraits::fl_ui::ContextMenuBuiltInItems` : Le menu du clic droit (description de l'objet). Vtable `0x146A5DEA0`
+- `Scaleform::GFx::AS3::InstanceTraits::fl_ui::ContextMenuClipboardItems` : Le menu du clic droit (description de l'objet). Vtable `0x146A5E180`
+- `Scaleform::GFx::AS3::InstanceTraits::fl_utils::ByteArray` : Des données brutes, octet par octet (description de l'objet). Vtable `0x14670CC68`
+- `Scaleform::GFx::AS3::InstanceTraits::fl_utils::Dictionary` : Un dictionnaire : une valeur rangée sous une clé (description de l'objet). Vtable `0x14670D050`
+- `Scaleform::GFx::AS3::InstanceTraits::fl_utils::Proxy` : Un objet dont les accès sont interceptés (description de l'objet). Vtable `0x14670D890`
+- `Scaleform::GFx::AS3::InstanceTraits::fl_utils::Timer` : Un minuteur (description de l'objet). Vtable `0x14670DBB8`
+- `Scaleform::GFx::AS3::InstanceTraits::fl_vec::Vector_double` : Une liste de valeurs (description de l'objet). Vtable `0x14670A2B0`
+- `Scaleform::GFx::AS3::InstanceTraits::fl_vec::Vector_int` : Une liste de valeurs (description de l'objet). Vtable `0x146709A50`
+- `Scaleform::GFx::AS3::InstanceTraits::fl_vec::Vector_object` : Une liste de valeurs (description de l'objet). Vtable `0x14670AAA0`
+- `Scaleform::GFx::AS3::InstanceTraits::fl_vec::Vector_String` : Une liste de valeurs (description de l'objet). Vtable `0x14670A6A8`
+- `Scaleform::GFx::AS3::InstanceTraits::fl_vec::Vector_uint` : Une liste de valeurs (description de l'objet). Vtable `0x146709E78`
+- `Scaleform::GFx::AS3::InstanceTraits::fl_xml::XMLDocument` : Des données XML (description de l'objet). Vtable `0x146A666C8`
+- `Scaleform::GFx::AS3::InstanceTraits::fl_xml::XMLNode` : Des données XML (description de l'objet). Vtable `0x146A66418`
+- `Scaleform::GFx::AS3::InstanceTraits::Interface` : Un élément interne du langage (description de l'objet). Vtable `0x1466F8228`
+- `Scaleform::GFx::AS3::InstanceTraits::Prototype` : Un élément interne du langage (description de l'objet). Vtable `0x1466EBB00`
+- `Scaleform::GFx::AS3::InstanceTraits::RTraits` : Un élément interne du langage (description de l'objet). Vtable `0x1466EBA30`
+- `Scaleform::GFx::AS3::InstanceTraits::Traits` : Un élément interne du langage (description de l'objet). Vtable `0x1466EB890`
+- `Scaleform::GFx::AS3::InstanceTraits::UserDefined` : Un élément interne du langage (description de l'objet). Vtable `0x1466FE550`
+
+## Dessin de l'interface (Render)
+
+Transforme les menus en images : formes, textes, effets et textures.
+
+- `Scaleform::Render::BevelFilter` : Applique un effet visuel : flou, ombre, lueur, couleur. Vtable `0x1466E1410`
+- `Scaleform::Render::BlendModeBundle` : Envoie l'interface à la carte graphique. Vtable `0x1466E4550`
+- `Scaleform::Render::BlendModeEffect` : Applique un effet visuel : flou, ombre, lueur, couleur. Vtable `0x1466E5C48`
+- `Scaleform::Render::BlendPrimitive` : Transforme les dessins vectoriels en triangles à afficher. Vtable `0x1466E1600`
+- `Scaleform::Render::BlurFilter` : Applique un effet visuel : flou, ombre, lueur, couleur. Vtable `0x1466E1380`
+- `Scaleform::Render::BlurFilterImpl` : Applique un effet visuel : flou, ombre, lueur, couleur. Vtable `0x1466E1350`
+- `Scaleform::Render::Bundle` : Envoie l'interface à la carte graphique. Vtable `0x1466E4280`
+- `Scaleform::Render::CacheablePrimitive` : Transforme les dessins vectoriels en triangles à afficher. Vtable `0x1466DDDB0`
+- `Scaleform::Render::CacheableTargetEffect` : Applique un effet visuel : flou, ombre, lueur, couleur. Vtable `0x1466E5BF8`
+- `Scaleform::Render::CacheAsBitmapFilter` : Applique un effet visuel : flou, ombre, lueur, couleur. Vtable `0x1466E14A0`
+- `Scaleform::Render::CacheBase` : Garde l'arbre des éléments à afficher et ce qui a changé. Vtable `0x1466DE3A0`
+- `Scaleform::Render::CacheEffect` : Applique un effet visuel : flou, ombre, lueur, couleur. Vtable `0x1466E5B68`
+- `Scaleform::Render::ColorMatrixFilter` : Applique un effet visuel : flou, ombre, lueur, couleur. Vtable `0x1466E1470`
+- `Scaleform::Render::ComplexFill` : Transforme les dessins vectoriels en triangles à afficher. Vtable `0x1466D7518`
+- `Scaleform::Render::ComplexMesh` : Transforme les dessins vectoriels en triangles à afficher. Vtable `0x1466DDD58`
+- `Scaleform::Render::ComplexMeshVertexOutput` : Transforme les dessins vectoriels en triangles à afficher. Vtable `0x1466E57B0`
+- `Scaleform::Render::ComplexPrimitiveBundle` : Transforme les dessins vectoriels en triangles à afficher. Vtable `0x1466E4490`
+- `Scaleform::Render::ContextImpl::ContextCaptureNotify` : Garde l'arbre des éléments à afficher et ce qui a changé. Vtable `0x1466CF5A8`
+- `Scaleform::Render::ContextImpl::ContextCaptureNotifyListVisitor` : Garde l'arbre des éléments à afficher et ce qui a changé. Vtable `0x1466CF608`
+- `Scaleform::Render::ContextImpl::ContextCaptureNotifyListVisitor_OnCapture` : Garde l'arbre des éléments à afficher et ce qui a changé. Vtable `0x1466CF680`
+- `Scaleform::Render::ContextImpl::ContextCaptureNotifyListVisitor_OnNextCapture` : Garde l'arbre des éléments à afficher et ce qui a changé. Vtable `0x1466CF658`
+- `Scaleform::Render::ContextImpl::ContextCaptureNotifyListVisitor_OnSetCaptureThreadId` : Garde l'arbre des éléments à afficher et ce qui a changé. Vtable `0x1466CF6A8`
+- `Scaleform::Render::ContextImpl::ContextCaptureNotifyListVisitor_OnShutdown` : Garde l'arbre des éléments à afficher et ce qui a changé. Vtable `0x1466CF630`
+- `Scaleform::Render::ContextImpl::ContextLock` : Garde l'arbre des éléments à afficher et ce qui a changé. Vtable `0x1466CF508`
+- `Scaleform::Render::ContextImpl::EntryData` : Garde l'arbre des éléments à afficher et ce qui a changé. Vtable `0x1466CE088`
+- `Scaleform::Render::ContextImpl::RenderNotify` : Garde l'arbre des éléments à afficher et ce qui a changé. Vtable `0x1466CF550`
+- `Scaleform::Render::ContextImpl::RenderNotify::ServiceCommand` : Garde l'arbre des éléments à afficher et ce qui a changé. Vtable `0x1466CF7E0`
+- `Scaleform::Render::ContextImpl::RTHandle::HandleData` : Garde l'arbre des éléments à afficher et ce qui a changé. Vtable `0x1466CF538`
+- `Scaleform::Render::D3D1x::DepthStencilSurface` : Dessine l'interface avec Direct3D. Vtable `0x146A58CC8`
+- `Scaleform::Render::D3D1x::FenceWrapper` : Dessine l'interface avec Direct3D. Vtable `0x146A68B88`
+- `Scaleform::Render::D3D1x::FenceWrapperList` : Dessine l'interface avec Direct3D. Vtable `0x146A68BA0`
+- `Scaleform::Render::D3D1x::HAL` : Dessine l'interface avec Direct3D. Vtable `0x146A59620`
+- `Scaleform::Render::D3D1x::IndexBuffer` : Dessine l'interface avec Direct3D. Vtable `0x146A68DA0`
+- `Scaleform::Render::D3D1x::MappedTexture` : Dessine l'interface avec Direct3D. Vtable `0x146A54C90`
+- `Scaleform::Render::D3D1x::MeshBuffer` : Dessine l'interface avec Direct3D. Vtable `0x146A68C80`
+- `Scaleform::Render::D3D1x::MeshBufferSet` : Dessine l'interface avec Direct3D. Vtable `0x146A68CC0`
+- `Scaleform::Render::D3D1x::MeshCache` : Dessine l'interface avec Direct3D. Vtable `0x146A68E20`
+- `Scaleform::Render::D3D1x::MeshCacheItem` : Dessine l'interface avec Direct3D. Vtable `0x146A68C68`
+- `Scaleform::Render::D3D1x::RenderEvents` : Dessine l'interface avec Direct3D. Vtable `0x146A59148`
+- `Scaleform::Render::D3D1x::RenderSync` : Dessine l'interface avec Direct3D. Vtable `0x146A68BD0`
+- `Scaleform::Render::D3D1x::RenderTargetData` : Dessine l'interface avec Direct3D. Vtable `0x146A59AB8`
+- `Scaleform::Render::D3D1x::ShaderInterface` : Dessine l'interface avec Direct3D. Vtable `0x146A590B8`
+- `Scaleform::Render::D3D1x::ShaderManager` : Dessine l'interface avec Direct3D. Vtable `0x146A68F78`
+- `Scaleform::Render::D3D1x::SysVertexFormat` : Dessine l'interface avec Direct3D. Vtable `0x146A68F60`
+- `Scaleform::Render::D3D1x::Texture` : Dessine l'interface avec Direct3D. Vtable `0x146A58BD8`
+- `Scaleform::Render::D3D1x::TextureFormat` : Dessine l'interface avec Direct3D. Vtable `0x146A58BA8`
+- `Scaleform::Render::D3D1x::TextureManager` : Dessine l'interface avec Direct3D. Vtable `0x146A58CF8`
+- `Scaleform::Render::D3D1x::VertexBuffer` : Dessine l'interface avec Direct3D. Vtable `0x146A68D20`
+- `Scaleform::Render::DDS::DDSFileImageSource` : Lit ou écrit un fichier image ou compressé. Vtable `0x1466E8568`
+- `Scaleform::Render::DDS::FileReader` : Lit ou écrit un fichier image ou compressé. Vtable `0x1466E8518`
+- `Scaleform::Render::DepthStencilBuffer` : Envoie l'interface à la carte graphique. Vtable `0x146A59008`
+- `Scaleform::Render::DepthStencilSurface` : Envoie l'interface à la carte graphique. Vtable `0x146A58B48`
+- `Scaleform::Render::DestroyDrawableImageThreadCommand` : Modifie une image en pixels depuis un menu. Vtable `0x1466D8D18`
+- `Scaleform::Render::DICommand` : Modifie une image en pixels depuis un menu. Vtable `0x1466D76B0`
+- `Scaleform::Render::DICommand_ApplyFilter` : Modifie une image en pixels : applique un effet. Vtable `0x1466D7988`
+- `Scaleform::Render::DICommand_Clear` : Modifie une image en pixels : efface l'image. Vtable `0x1466D7830`
+- `Scaleform::Render::DICommand_ColorTransform` : Modifie une image en pixels : change les couleurs. Vtable `0x1466D7E40`
+- `Scaleform::Render::DICommand_Compare` : Modifie une image en pixels : compare deux images. Vtable `0x1466D7F50`
+- `Scaleform::Render::DICommand_CopyChannel` : Modifie une image en pixels : copie un canal de couleur. Vtable `0x1466D7C18`
+- `Scaleform::Render::DICommand_CopyPixels` : Modifie une image en pixels : copie des pixels. Vtable `0x1466D7D28`
+- `Scaleform::Render::DICommand_CreateTexture` : Modifie une image en pixels : crée l'image. Vtable `0x1466D7770`
+- `Scaleform::Render::DICommand_Dispose` : Modifie une image en pixels : libère l'image. Vtable `0x1466D7B30`
+- `Scaleform::Render::DICommand_Draw` : Modifie une image en pixels : dessine un élément dans l'image. Vtable `0x1466D7A70`
+- `Scaleform::Render::DICommand_FillRect` : Modifie une image en pixels : remplit un rectangle. Vtable `0x1466D8038`
+- `Scaleform::Render::DICommand_FloodFill` : Modifie une image en pixels : remplit une zone. Vtable `0x1466D80F8`
+- `Scaleform::Render::DICommand_GetColorBoundsRect` : Modifie une image en pixels : cherche la zone d'une couleur. Vtable `0x1466D81B8`
+- `Scaleform::Render::DICommand_GetPixel32` : Modifie une image en pixels : lit des pixels. Vtable `0x1466D8278`
+- `Scaleform::Render::DICommand_GetPixels` : Modifie une image en pixels : lit des pixels. Vtable `0x1466D8338`
+- `Scaleform::Render::DICommand_Histogram` : Modifie une image en pixels : compte les couleurs. Vtable `0x1466D83F8`
+- `Scaleform::Render::DICommand_HitTest` : Modifie une image en pixels : teste si un point touche l'image. Vtable `0x1466D84B8`
+- `Scaleform::Render::DICommand_Merge` : Modifie une image en pixels : mélange deux images. Vtable `0x1466D85A0`
+- `Scaleform::Render::DICommand_Noise` : Modifie une image en pixels : ajoute du bruit. Vtable `0x1466D8688`
+- `Scaleform::Render::DICommand_PaletteMap` : Modifie une image en pixels : remplace des couleurs. Vtable `0x1466D8770`
+- `Scaleform::Render::DICommand_PerlinNoise` : Modifie une image en pixels : ajoute du bruit. Vtable `0x1466D8858`
+- `Scaleform::Render::DICommand_PixelDissolve` : Modifie une image en pixels : fait un fondu par pixels. Vtable `0x1466D8918`
+- `Scaleform::Render::DICommand_Scroll` : Modifie une image en pixels : décale l'image. Vtable `0x1466D8B80`
+- `Scaleform::Render::DICommand_SetPixel32` : Modifie une image en pixels : écrit des pixels. Vtable `0x1466D89D8`
+- `Scaleform::Render::DICommand_SetPixels` : Modifie une image en pixels : écrit des pixels. Vtable `0x1466D8A98`
+- `Scaleform::Render::DICommand_SourceRect` : Modifie une image en pixels : travaille sur une partie d'image. Vtable `0x1466D7890`
+- `Scaleform::Render::DICommand_Threshold` : Modifie une image en pixels : change les pixels selon un seuil. Vtable `0x1466D8C90`
+- `Scaleform::Render::DICommandQueue` : Modifie une image en pixels depuis un menu. Vtable `0x1466E1568`
+- `Scaleform::Render::DICommandQueue::ExecuteCommand` : Modifie une image en pixels depuis un menu. Vtable `0x1466E1548`
+- `Scaleform::Render::DIPixelProvider` : Modifie une image en pixels depuis un menu. Vtable `0x146724450`
+- `Scaleform::Render::DisplacementMapFilter` : Applique un effet visuel : flou, ombre, lueur, couleur. Vtable `0x1466E14D0`
+- `Scaleform::Render::DrawableBundle` : Envoie l'interface à la carte graphique. Vtable `0x1466E4430`
+- `Scaleform::Render::DrawableImage` : Modifie une image en pixels depuis un menu. Vtable `0x1466D7578`
+- `Scaleform::Render::DrawableImageContext` : Modifie une image en pixels depuis un menu. Vtable `0x1466D7530`
+- `Scaleform::Render::Fence` : Envoie l'interface à la carte graphique. Vtable `0x1466DDAB8`
+- `Scaleform::Render::FenceWrapper` : Envoie l'interface à la carte graphique. Vtable `0x146A68B70`
+- `Scaleform::Render::FenceWrapperList` : Envoie l'interface à la carte graphique. Vtable `0x1466DDB78`
+- `Scaleform::Render::FileImageSource` : Lit ou écrit un fichier image ou compressé. Vtable `0x1466E8A98`
+- `Scaleform::Render::Filter` : Applique un effet visuel : flou, ombre, lueur, couleur. Vtable `0x1466E1320`
+- `Scaleform::Render::FilterBundle` : Applique un effet visuel : flou, ombre, lueur, couleur. Vtable `0x1466E4520`
+- `Scaleform::Render::FilterEffect` : Applique un effet visuel : flou, ombre, lueur, couleur. Vtable `0x1466E5C98`
+- `Scaleform::Render::FilterPrimitive` : Applique un effet visuel : flou, ombre, lueur, couleur. Vtable `0x1466E15A8`
+- `Scaleform::Render::FilterSet` : Applique un effet visuel : flou, ombre, lueur, couleur. Vtable `0x1466E1518`
+- `Scaleform::Render::Font` : Charge, prépare ou garde les lettres d'une police. Vtable `0x1466E2140`
+- `Scaleform::Render::FontCacheHandleManager` : Charge, prépare ou garde les lettres d'une police. Vtable `0x1466DE8C0`
+- `Scaleform::Render::GlowFilter` : Applique un effet visuel : flou, ombre, lueur, couleur. Vtable `0x1466E13E0`
+- `Scaleform::Render::GlyphCache` : Charge, prépare ou garde les lettres d'une police. Vtable `0x1466DE840`
+- `Scaleform::Render::GlyphCache::EvictNotifier` : Charge, prépare ou garde les lettres d'une police. Vtable `0x1466DE810`
+- `Scaleform::Render::GlyphCacheConfig` : Charge, prépare ou garde les lettres d'une police. Vtable `0x1466DE600`
+- `Scaleform::Render::GlyphEvictNotifier` : Charge, prépare ou garde les lettres d'une police. Vtable `0x1466DE5D0`
+- `Scaleform::Render::GlyphFitter` : Charge, prépare ou garde les lettres d'une police. Vtable `0x1466E5A08`
+- `Scaleform::Render::GlyphRaster` : Charge, prépare ou garde les lettres d'une police. Vtable `0x1466DE3F0`
+- `Scaleform::Render::GlyphShape` : Charge, prépare ou garde les lettres d'une police. Vtable `0x1466DE498`
+- `Scaleform::Render::GlyphTextureImage` : Charge, prépare ou garde les lettres d'une police. Vtable `0x1466DE6D8`
+- `Scaleform::Render::GradientData` : Gère une image ou une texture de l'interface. Vtable `0x1466E3BD0`
+- `Scaleform::Render::GradientFilter` : Applique un effet visuel : flou, ombre, lueur, couleur. Vtable `0x1466E1440`
+- `Scaleform::Render::GradientImage` : Gère une image ou une texture de l'interface. Vtable `0x1466E3BE8`
+- `Scaleform::Render::Hairliner` : Transforme les dessins vectoriels en triangles à afficher. Vtable `0x1466DEBB8`
+- `Scaleform::Render::HAL` : Envoie l'interface à la carte graphique. Vtable `0x1466CFD38`
+- `Scaleform::Render::HALBeginDisplayItem` : Envoie l'interface à la carte graphique. Vtable `0x1466CF700`
+- `Scaleform::Render::HALEndDisplayItem` : Envoie l'interface à la carte graphique. Vtable `0x1466CF730`
+- `Scaleform::Render::HALNotify` : Envoie l'interface à la carte graphique. Vtable `0x1466D68F8`
+- `Scaleform::Render::HALSetUserMatrixItem::HALSetUserMatrixItemInterface` : Envoie l'interface à la carte graphique. Vtable `0x1466CF760`
+- `Scaleform::Render::Image` : Gère une image ou une texture de l'interface. Vtable `0x1466CDD30`
+- `Scaleform::Render::ImageBase` : Gère une image ou une texture de l'interface. Vtable `0x1466CDCA0`
+- `Scaleform::Render::ImageDelegate` : Gère une image ou une texture de l'interface. Vtable `0x1466CDE50`
+- `Scaleform::Render::ImageFileHandler` : Lit ou écrit un fichier image ou compressé. Vtable `0x1466DE330`
+- `Scaleform::Render::ImageFileHandlerRegistry` : Lit ou écrit un fichier image ou compressé. Vtable `0x1466E1E48`
+- `Scaleform::Render::ImageFileReader` : Lit ou écrit un fichier image ou compressé. Vtable `0x1466E7E20`
+- `Scaleform::Render::ImageFileWriter` : Lit ou écrit un fichier image ou compressé. Vtable `0x1466DE360`
+- `Scaleform::Render::ImageSource` : Gère une image ou une texture de l'interface. Vtable `0x1466DAB30`
+- `Scaleform::Render::ImageSwizzler` : Gère une image ou une texture de l'interface. Vtable `0x1466D6918`
+- `Scaleform::Render::ImageUpdate` : Gère une image ou une texture de l'interface. Vtable `0x1466D69D0`
+- `Scaleform::Render::ImageUpdateSync` : Gère une image ou une texture de l'interface. Vtable `0x1466D6990`
+- `Scaleform::Render::JPEG::ExtraData` : Lit ou écrit un fichier image ou compressé. Vtable `0x1466DFFE8`
+- `Scaleform::Render::JPEG::TablesHeader` : Lit ou écrit un fichier image ou compressé. Vtable `0x1466E0008`
+- `Scaleform::Render::MappedTextureBase` : Met en forme et affiche le texte. Vtable `0x146A54C68`
+- `Scaleform::Render::MaskBundle` : Envoie l'interface à la carte graphique. Vtable `0x1466E44F0`
+- `Scaleform::Render::MaskEffect` : Applique un effet visuel : flou, ombre, lueur, couleur. Vtable `0x1466E5BB0`
+- `Scaleform::Render::MaskNodeState::Interface` : Envoie l'interface à la carte graphique. Vtable `0x1466E1268`
+- `Scaleform::Render::MaskPrimitive` : Transforme les dessins vectoriels en triangles à afficher. Vtable `0x1466E42C8`
+- `Scaleform::Render::MatrixPoolImpl::MatrixPool` : Garde l'arbre des éléments à afficher et ce qui a changé. Vtable `0x1466DDA50`
+- `Scaleform::Render::MatrixState` : Garde l'arbre des éléments à afficher et ce qui a changé. Vtable `0x1466CFB20`
+- `Scaleform::Render::MatrixStateFactory` : Garde l'arbre des éléments à afficher et ce qui a changé. Vtable `0x1466DE050`
+- `Scaleform::Render::MemoryBufferImage` : Gère une image ou une texture de l'interface. Vtable `0x1466E8B48`
+- `Scaleform::Render::Mesh` : Transforme les dessins vectoriels en triangles à afficher. Vtable `0x1466DDC58`
+- `Scaleform::Render::MeshBase` : Transforme les dessins vectoriels en triangles à afficher. Vtable `0x1466DDC18`
+- `Scaleform::Render::MeshBuffer` : Transforme les dessins vectoriels en triangles à afficher. Vtable `0x146A68C50`
+- `Scaleform::Render::MeshCache` : Transforme les dessins vectoriels en triangles à afficher. Vtable `0x1466E5680`
+- `Scaleform::Render::MeshCacheConfig` : Transforme les dessins vectoriels en triangles à afficher. Vtable `0x1466E5638`
+- `Scaleform::Render::MeshCacheItem` : Transforme les dessins vectoriels en triangles à afficher. Vtable `0x1466E5668`
+- `Scaleform::Render::MeshKeyManager` : Transforme les dessins vectoriels en triangles à afficher. Vtable `0x1466CFD08`
+- `Scaleform::Render::MeshKeySet` : Transforme les dessins vectoriels en triangles à afficher. Vtable `0x1466DE070`
+- `Scaleform::Render::MeshProvider` : Transforme les dessins vectoriels en triangles à afficher. Vtable `0x1466DB940`
+- `Scaleform::Render::MeshProvider_KeySupport` : Transforme les dessins vectoriels en triangles à afficher. Vtable `0x1466DBA90`
+- `Scaleform::Render::MeshProvider_RCImpl` : Transforme les dessins vectoriels en triangles à afficher. Vtable `0x1466DB9E8`
+- `Scaleform::Render::MeshStagingNode` : Transforme les dessins vectoriels en triangles à afficher. Vtable `0x1466DDBC8`
+- `Scaleform::Render::MeshVertexOutput` : Transforme les dessins vectoriels en triangles à afficher. Vtable `0x1466E5770`
+- `Scaleform::Render::MetaImage` : Gère une image ou une texture de l'interface. Vtable `0x1466D6B88`
+- `Scaleform::Render::MorphInterpolator` : Partie du dessin de l'interface. Vtable `0x1466DBCC8`
+- `Scaleform::Render::MorphShapeData` : Transforme les dessins vectoriels en triangles à afficher. Vtable `0x1466DBC08`
+- `Scaleform::Render::OrigScale9ParentState::Interface` : Garde l'arbre des éléments à afficher et ce qui a changé. Vtable `0x1466E1290`
+- `Scaleform::Render::PNG::FileReader` : Lit ou écrit un fichier image ou compressé. Vtable `0x1466E8168`
+- `Scaleform::Render::PNG::FileWriter` : Lit ou écrit un fichier image ou compressé. Vtable `0x1466E8200`
+- `Scaleform::Render::PNG::Input` : Lit ou écrit un fichier image ou compressé. Vtable `0x1466E8240`
+- `Scaleform::Render::PNG::LibPNGInput` : Lit ou écrit un fichier image ou compressé. Vtable `0x1466E8290`
+- `Scaleform::Render::PNG::MemoryBufferImage` : Lit ou écrit un fichier image ou compressé. Vtable `0x1466E82D8`
+- `Scaleform::Render::PNG::PNGFileImageSource` : Lit ou écrit un fichier image ou compressé. Vtable `0x1466E83F8`
+- `Scaleform::Render::Primitive` : Transforme les dessins vectoriels en triangles à afficher. Vtable `0x1466DDD10`
+- `Scaleform::Render::PrimitiveBundle` : Transforme les dessins vectoriels en triangles à afficher. Vtable `0x1466E4460`
+- `Scaleform::Render::PrimitiveFill` : Transforme les dessins vectoriels en triangles à afficher. Vtable `0x1466DDCC8`
+- `Scaleform::Render::PrimitiveFillManager` : Transforme les dessins vectoriels en triangles à afficher. Vtable `0x1466CF818`
+- `Scaleform::Render::ProfileModifier` : Envoie l'interface à la carte graphique. Vtable `0x1466CF830`
+- `Scaleform::Render::ProfileModifier2Dvs3D` : Envoie l'interface à la carte graphique. Vtable `0x1466CF9C8`
+- `Scaleform::Render::ProfileModifierBatch` : Envoie l'interface à la carte graphique. Vtable `0x1466DDED8`
+- `Scaleform::Render::ProfileModifierBlending` : Envoie l'interface à la carte graphique. Vtable `0x1466CF8B8`
+- `Scaleform::Render::ProfileModifierComplex` : Envoie l'interface à la carte graphique. Vtable `0x1466DDF68`
+- `Scaleform::Render::ProfileModifierOverdraw` : Envoie l'interface à la carte graphique. Vtable `0x1466DDE50`
+- `Scaleform::Render::ProfileModifierTDensity` : Envoie l'interface à la carte graphique. Vtable `0x1466CF940`
+- `Scaleform::Render::ProfileViews` : Envoie l'interface à la carte graphique. Vtable `0x1466CFA50`
+- `Scaleform::Render::ProjectionMatrix3DBundle` : Envoie l'interface à la carte graphique. Vtable `0x1466E45B0`
+- `Scaleform::Render::ProjectionMatrix3DEffect` : Applique la perspective 3D à un élément de menu. Vtable `0x1466E5D30`
+- `Scaleform::Render::ProjectionMatrix3DPrimitive` : Transforme les dessins vectoriels en triangles à afficher. Vtable `0x1466E4388`
+- `Scaleform::Render::Rasterizer` : Partie du dessin de l'interface. Vtable `0x1466E5AB0`
+- `Scaleform::Render::RawImage` : Gère une image ou une texture de l'interface. Vtable `0x1466D6CA8`
+- `Scaleform::Render::RBGenericImpl::DepthStencilBuffer` : Envoie l'interface à la carte graphique. Vtable `0x146A67100`
+- `Scaleform::Render::RBGenericImpl::RenderBufferManager` : Envoie l'interface à la carte graphique. Vtable `0x146A67040`
+- `Scaleform::Render::RBGenericImpl::RenderTarget` : Envoie l'interface à la carte graphique. Vtable `0x146A670B8`
+- `Scaleform::Render::RenderBuffer` : Envoie l'interface à la carte graphique. Vtable `0x146A58F98`
+- `Scaleform::Render::RenderBufferManager` : Envoie l'interface à la carte graphique. Vtable `0x146A66FE0`
+- `Scaleform::Render::RenderEvents` : Partie du dessin de l'interface. Vtable `0x1466D0258`
+- `Scaleform::Render::RenderQueueItem::Interface` : Envoie l'interface à la carte graphique. Vtable `0x1466CF6D0`
+- `Scaleform::Render::RenderSync` : Envoie l'interface à la carte graphique. Vtable `0x1466DDAF8`
+- `Scaleform::Render::RenderTarget` : Envoie l'interface à la carte graphique. Vtable `0x146A58FC0`
+- `Scaleform::Render::RenderTargetData` : Envoie l'interface à la carte graphique. Vtable `0x146A58F70`
+- `Scaleform::Render::Scale9GridData` : Partie du dessin de l'interface. Vtable `0x1466DBE68`
+- `Scaleform::Render::Scale9GridInfo` : Partie du dessin de l'interface. Vtable `0x1466E18A0`
+- `Scaleform::Render::Scale9GridRect` : Partie du dessin de l'interface. Vtable `0x1466D7410`
+- `Scaleform::Render::ShadowFilter` : Applique un effet visuel : flou, ombre, lueur, couleur. Vtable `0x1466E13B0`
+- `Scaleform::Render::ShapeDataFloat` : Transforme les dessins vectoriels en triangles à afficher. Vtable `0x1466CE840`
+- `Scaleform::Render::ShapeDataFloatMP` : Transforme les dessins vectoriels en triangles à afficher. Vtable `0x1466E17E0`
+- `Scaleform::Render::ShapeDataInterface` : Transforme les dessins vectoriels en triangles à afficher. Vtable `0x1466CDFA0`
+- `Scaleform::Render::ShapeMeshProvider` : Transforme les dessins vectoriels en triangles à afficher. Vtable `0x1466DBC20`
+- `Scaleform::Render::SIF::FileReader` : Lit ou écrit un fichier image ou compressé. Vtable `0x1466E8010`
+- `Scaleform::Render::SIF::SIFFileImageSource` : Lit ou écrit un fichier image ou compressé. Vtable `0x1466E8060`
+- `Scaleform::Render::SKI_BlendMode` : Envoie l'interface à la carte graphique. Vtable `0x1466E3E78`
+- `Scaleform::Render::SKI_ComplexPrimitive` : Transforme les dessins vectoriels en triangles à afficher. Vtable `0x1466E40C8`
+- `Scaleform::Render::SKI_Filter` : Applique un effet visuel : flou, ombre, lueur, couleur. Vtable `0x1466E3EE8`
+- `Scaleform::Render::SKI_MaskEnd` : Envoie l'interface à la carte graphique. Vtable `0x1466E3DC0`
+- `Scaleform::Render::SKI_MaskEnd::RQII_EndMask` : Envoie l'interface à la carte graphique. Vtable `0x1466E3D90`
+- `Scaleform::Render::SKI_MaskStart` : Envoie l'interface à la carte graphique. Vtable `0x1466E4208`
+- `Scaleform::Render::SKI_Primitive` : Transforme les dessins vectoriels en triangles à afficher. Vtable `0x1466E3F58`
+- `Scaleform::Render::SKI_ProjectionMatrix3D` : Envoie l'interface à la carte graphique. Vtable `0x1466E4110`
+- `Scaleform::Render::SKI_TextPrimitive` : Met en forme et affiche le texte. Vtable `0x1466E8808`
+- `Scaleform::Render::SKI_UserData` : Envoie l'interface à la carte graphique. Vtable `0x1466E41B8`
+- `Scaleform::Render::SKI_ViewMatrix3D` : Envoie l'interface à la carte graphique. Vtable `0x1466E3FA0`
+- `Scaleform::Render::SortKeyInterface` : Envoie l'interface à la carte graphique. Vtable `0x1466E3FE8`
+- `Scaleform::Render::SortKeyInterface_RefCountImpl` : Envoie l'interface à la carte graphique. Vtable `0x1466E4080`
+- `Scaleform::Render::StateData::Interface` : Garde l'arbre des éléments à afficher et ce qui a changé. Vtable `0x1466D7170`
+- `Scaleform::Render::StateData::Interface_RefCountImpl` : Garde l'arbre des éléments à afficher et ce qui a changé. Vtable `0x1466E12E0`
+- `Scaleform::Render::StateData::Interface_Value` : Garde l'arbre des éléments à afficher et ce qui a changé. Vtable `0x1466E12B8`
+- `Scaleform::Render::Stroker` : Transforme les dessins vectoriels en triangles à afficher. Vtable `0x1466DE160`
+- `Scaleform::Render::StrokerAA` : Transforme les dessins vectoriels en triangles à afficher. Vtable `0x1466DEB10`
+- `Scaleform::Render::StrokeScaler` : Transforme les dessins vectoriels en triangles à afficher. Vtable `0x1466DE630`
+- `Scaleform::Render::StrokeSorter` : Transforme les dessins vectoriels en triangles à afficher. Vtable `0x1466DE208`
+- `Scaleform::Render::SubImage` : Gère une image ou une texture de l'interface. Vtable `0x1466D6EE8`
+- `Scaleform::Render::SystemVertexFormat` : Transforme les dessins vectoriels en triangles à afficher. Vtable `0x1466E3D10`
+- `Scaleform::Render::TessBase` : Transforme les dessins vectoriels en triangles à afficher. Vtable `0x1466CFBA0`
+- `Scaleform::Render::Tessellator` : Transforme les dessins vectoriels en triangles à afficher. Vtable `0x1466DEA40`
+- `Scaleform::Render::Text::Allocator` : Met en forme et affiche le texte. Vtable `0x1466D0720`
+- `Scaleform::Render::Text::Allocator::TextFormatVisitor` : Met en forme et affiche le texte. Vtable `0x1466ED7B0`
+- `Scaleform::Render::Text::CompositionStringBase` : Gère la saisie des langues comme le japonais ou le chinois. Vtable `0x1466E86A8`
+- `Scaleform::Render::Text::DocView` : Met en forme et affiche le texte. Vtable `0x1466DF308`
+- `Scaleform::Render::Text::DocView::DocumentListener` : Met en forme et affiche le texte. Vtable `0x1466E4DF0`
+- `Scaleform::Render::Text::DocView::DocumentText` : Met en forme et affiche le texte. Vtable `0x1466DF2B8`
+- `Scaleform::Render::Text::EditorKitBase` : Met en forme et affiche le texte. Vtable `0x1466E8708`
+- `Scaleform::Render::Text::FontHandle` : Charge, prépare ou garde les lettres d'une police. Vtable `0x1466DC670`
+- `Scaleform::Render::Text::FontManagerBase` : Charge, prépare ou garde les lettres d'une police. Vtable `0x1466DC6B8`
+- `Scaleform::Render::Text::HTMLImageTagDesc` : Met en forme et affiche le texte. Vtable `0x1466E5DF0`
+- `Scaleform::Render::Text::ImageDesc` : Met en forme et affiche le texte. Vtable `0x1466E5DD8`
+- `Scaleform::Render::Text::StyledText` : Met en forme et affiche le texte. Vtable `0x1466DEFA8`
+- `Scaleform::Render::Text::StyleManagerBase` : Met en forme et affiche le texte. Vtable `0x14673A940`
+- `Scaleform::Render::Text::TextFilter` : Met en forme et affiche le texte. Vtable `0x1466DF288`
+- `Scaleform::Render::TextLayerPrimitive` : Met en forme et affiche le texte. Vtable `0x1466E8880`
+- `Scaleform::Render::TextLayout` : Met en forme et affiche le texte. Vtable `0x1466E6270`
+- `Scaleform::Render::TextMeshProvider` : Met en forme et affiche le texte. Vtable `0x1466E58E0`
+- `Scaleform::Render::TextPrimitiveBundle` : Met en forme et affiche le texte. Vtable `0x1466E88C8`
+- `Scaleform::Render::Texture` : Met en forme et affiche le texte. Vtable `0x146A58A40`
+- `Scaleform::Render::TextureFormat` : Met en forme et affiche le texte. Vtable `0x146A58B78`
+- `Scaleform::Render::TextureGlyph` : Charge, prépare ou garde les lettres d'une police. Vtable `0x1466E0040`
+- `Scaleform::Render::TextureImage` : Met en forme et affiche le texte. Vtable `0x1466D6DC8`
+- `Scaleform::Render::TextureManager` : Met en forme et affiche le texte. Vtable `0x1466D6A28`
+- `Scaleform::Render::TextureManager::ServiceCommand` : Met en forme et affiche le texte. Vtable `0x1466D6A08`
+- `Scaleform::Render::TextureManagerLocks` : Met en forme et affiche le texte. Vtable `0x1466D6978`
+- `Scaleform::Render::TGA::FileReader` : Lit ou écrit un fichier image ou compressé. Vtable `0x1466E7EC0`
+- `Scaleform::Render::TGA::TGAFileImageSource` : Lit ou écrit un fichier image ou compressé. Vtable `0x1466E7F10`
+- `Scaleform::Render::ThreadCommand` : Envoie l'interface à la carte graphique. Vtable `0x1466CF7A8`
+- `Scaleform::Render::ThreadCommandQueue` : Envoie l'interface à la carte graphique. Vtable `0x146A54C40`
+- `Scaleform::Render::TransformerBase` : Partie du dessin de l'interface. Vtable `0x1466DBB38`
+- `Scaleform::Render::TreeCacheContainer` : Garde l'arbre des éléments à afficher et ce qui a changé. Vtable `0x1466D0148`
+- `Scaleform::Render::TreeCacheMeshBase` : Transforme les dessins vectoriels en triangles à afficher. Vtable `0x1466DEDC8`
+- `Scaleform::Render::TreeCacheNode` : Garde l'arbre des éléments à afficher et ce qui a changé. Vtable `0x1466DED40`
+- `Scaleform::Render::TreeCacheRoot` : Garde l'arbre des éléments à afficher et ce qui a changé. Vtable `0x1466D01D0`
+- `Scaleform::Render::TreeCacheShape` : Transforme les dessins vectoriels en triangles à afficher. Vtable `0x1466DBE80`
+- `Scaleform::Render::TreeCacheShapeLayer` : Transforme les dessins vectoriels en triangles à afficher. Vtable `0x1466DBF08`
+- `Scaleform::Render::TreeCacheText` : Met en forme et affiche le texte. Vtable `0x1466E62E0`
+- `Scaleform::Render::TreeContainer::NodeData` : Un élément de l'arbre d'affichage : groupe, forme ou texte. Vtable `0x1466CE188`
+- `Scaleform::Render::TreeNode::NodeData` : Un élément de l'arbre d'affichage : groupe, forme ou texte. Vtable `0x1466CE0C8`
+- `Scaleform::Render::TreeRoot::NodeData` : Un élément de l'arbre d'affichage : groupe, forme ou texte. Vtable `0x1466CE248`
+- `Scaleform::Render::TreeShape::NodeData` : Un élément de l'arbre d'affichage : groupe, forme ou texte. Vtable `0x1466CE918`
+- `Scaleform::Render::TreeText::NodeData` : Un élément de l'arbre d'affichage : groupe, forme ou texte. Vtable `0x1466DF438`
+- `Scaleform::Render::UserDataBundle` : Envoie l'interface à la carte graphique. Vtable `0x1466E45E0`
+- `Scaleform::Render::UserDataEffect` : Applique un effet visuel : flou, ombre, lueur, couleur. Vtable `0x1466E5D78`
+- `Scaleform::Render::UserDataPrimitive` : Transforme les dessins vectoriels en triangles à afficher. Vtable `0x1466E43E8`
+- `Scaleform::Render::UserDataState::Data` : Garde l'arbre des éléments à afficher et ce qui a changé. Vtable `0x1466D74A0`
+- `Scaleform::Render::VectorGlyphShape` : Charge, prépare ou garde les lettres d'une police. Vtable `0x1466DE528`
+- `Scaleform::Render::VertexOutput` : Transforme les dessins vectoriels en triangles à afficher. Vtable `0x1466E55F8`
+- `Scaleform::Render::VertexPath` : Transforme les dessins vectoriels en triangles à afficher. Vtable `0x1466CFC48`
+- `Scaleform::Render::ViewMatrix3DBundle` : Envoie l'interface à la carte graphique. Vtable `0x1466E4580`
+- `Scaleform::Render::ViewMatrix3DEffect` : Applique la perspective 3D à un élément de menu. Vtable `0x1466E5CE8`
+- `Scaleform::Render::ViewMatrix3DPrimitive` : Transforme les dessins vectoriels en triangles à afficher. Vtable `0x1466E4328`
+- `Scaleform::Render::WrapperImageSource` : Gère une image ou une texture de l'interface. Vtable `0x1466DABD8`
+
+## Mesure et débogage
+
+Des outils pour les développeurs. Rarement utiles pour comprendre le jeu.
+
+- `Scaleform::AmpMovieObjectDesc` : Outil de mesure des performances de Scaleform (AMP). Vtable `0x1466D6660`
+- `Scaleform::AmpServer` : Outil de mesure des performances de Scaleform (AMP). Vtable `0x1466D63E0`
+- `Scaleform::AmpStats` : Mesure la mémoire utilisée par l'interface. Vtable `0x1466DCDB0`
+- `Scaleform::DefaultAmpServer` : Outil de mesure des performances de Scaleform (AMP). Vtable `0x1466D6678`
+- `Scaleform::GFx::AMP::AmpFileWriter` : Outil de mesure des performances de Scaleform (AMP). Vtable `0x1466DF638`
+- `Scaleform::GFx::AMP::AmpStream` : Outil de mesure des performances de Scaleform (AMP). Vtable `0x1466E7670`
+- `Scaleform::GFx::AMP::AppControlMsgHandler` : Outil de mesure des performances de Scaleform (AMP). Vtable `0x1466DFC48`
+- `Scaleform::GFx::AMP::BaseMessageTypeDescriptor` : Outil de mesure des performances de Scaleform (AMP). Vtable `0x1466DFBD8`
+- `Scaleform::GFx::AMP::ConnStatusInterface` : Outil de mesure des performances de Scaleform (AMP). Vtable `0x1466E7528`
+- `Scaleform::GFx::AMP::FontRequestMsgHandler` : Outil de mesure des performances de Scaleform (AMP). Vtable `0x1466DFD08`
+- `Scaleform::GFx::AMP::FontVisitor` : Outil de mesure des performances de Scaleform (AMP). Vtable `0x1466DFB58`
+- `Scaleform::GFx::AMP::FunctionDesc` : Outil de mesure des performances de Scaleform (AMP). Vtable `0x1466DCE68`
+- `Scaleform::GFx::AMP::FuncTreeItem` : Outil de mesure des performances de Scaleform (AMP). Vtable `0x1466DCE98`
+- `Scaleform::GFx::AMP::ImageInfo` : Outil de mesure des performances de Scaleform (AMP). Vtable `0x1466DF700`
+- `Scaleform::GFx::AMP::ImageRequestMsgHandler` : Outil de mesure des performances de Scaleform (AMP). Vtable `0x1466DFCE8`
+- `Scaleform::GFx::AMP::IMessageHandler` : Outil de mesure des performances de Scaleform (AMP). Vtable `0x1466DF6A8`
+- `Scaleform::GFx::AMP::InitStateMsgHandler` : Outil de mesure des performances de Scaleform (AMP). Vtable `0x1466DFC68`
+- `Scaleform::GFx::AMP::Message` : Outil de mesure des performances de Scaleform (AMP). Vtable `0x1466E6918`
+- `Scaleform::GFx::AMP::MessageAppControl` : Outil de mesure des performances de Scaleform (AMP). Vtable `0x1466E6DB0`
+- `Scaleform::GFx::AMP::MessageCompressed` : Outil de mesure des performances de Scaleform (AMP). Vtable `0x1466E7348`
+- `Scaleform::GFx::AMP::MessageCurrentState` : Outil de mesure des performances de Scaleform (AMP). Vtable `0x1466E6A50`
+- `Scaleform::GFx::AMP::MessageFontData` : Outil de mesure des performances de Scaleform (AMP). Vtable `0x1466E6FA8`
+- `Scaleform::GFx::AMP::MessageFontRequest` : Outil de mesure des performances de Scaleform (AMP). Vtable `0x1466E6F48`
+- `Scaleform::GFx::AMP::MessageHeartbeat` : Outil de mesure des performances de Scaleform (AMP). Vtable `0x1466E72E8`
+- `Scaleform::GFx::AMP::MessageImageData` : Outil de mesure des performances de Scaleform (AMP). Vtable `0x1466E6ED8`
+- `Scaleform::GFx::AMP::MessageImageRequest` : Outil de mesure des performances de Scaleform (AMP). Vtable `0x1466E6E78`
+- `Scaleform::GFx::AMP::MessageInitState` : Outil de mesure des performances de Scaleform (AMP). Vtable `0x1466E6988`
+- `Scaleform::GFx::AMP::MessageLog` : Outil de mesure des performances de Scaleform (AMP). Vtable `0x1466E69E8`
+- `Scaleform::GFx::AMP::MessageObjectsReport` : Outil de mesure des performances de Scaleform (AMP). Vtable `0x1466E6C20`
+- `Scaleform::GFx::AMP::MessageObjectsReportRequest` : Outil de mesure des performances de Scaleform (AMP). Vtable `0x1466E6D50`
+- `Scaleform::GFx::AMP::MessagePort` : Outil de mesure des performances de Scaleform (AMP). Vtable `0x1466E6E10`
+- `Scaleform::GFx::AMP::MessageProfileFrame` : Outil de mesure des performances de Scaleform (AMP). Vtable `0x1466E6AD0`
+- `Scaleform::GFx::AMP::MessageSourceFile` : Outil de mesure des performances de Scaleform (AMP). Vtable `0x1466E6BB0`
+- `Scaleform::GFx::AMP::MessageSourceRequest` : Outil de mesure des performances de Scaleform (AMP). Vtable `0x1466E6CF0`
+- `Scaleform::GFx::AMP::MessageSwdFile` : Outil de mesure des performances de Scaleform (AMP). Vtable `0x1466E6B40`
+- `Scaleform::GFx::AMP::MessageSwdRequest` : Outil de mesure des performances de Scaleform (AMP). Vtable `0x1466E6C90`
+- `Scaleform::GFx::AMP::MessageTypeRegistry` : Outil de mesure des performances de Scaleform (AMP). Vtable `0x1466DFC10`
+- `Scaleform::GFx::AMP::MovieFunctionStats` : Mesure la mémoire utilisée par l'interface. Vtable `0x1466E4C38`
+- `Scaleform::GFx::AMP::MovieFunctionTreeStats` : Mesure la mémoire utilisée par l'interface. Vtable `0x1466E4C08`
+- `Scaleform::GFx::AMP::MovieInstructionStats` : Mesure la mémoire utilisée par l'interface. Vtable `0x1466E4BD8`
+- `Scaleform::GFx::AMP::MovieInstructionStats::ScriptBufferStats` : Mesure la mémoire utilisée par l'interface. Vtable `0x1466DCE38`
+- `Scaleform::GFx::AMP::MovieProfile` : Outil de mesure des performances de Scaleform (AMP). Vtable `0x1466E4C98`
+- `Scaleform::GFx::AMP::MovieProfile::MarkerInfo` : Outil de mesure des performances de Scaleform (AMP). Vtable `0x1466DCEB0`
+- `Scaleform::GFx::AMP::MovieSourceLineStats` : Mesure la mémoire utilisée par l'interface. Vtable `0x1466E4C68`
+- `Scaleform::GFx::AMP::ObjectsLog` : Outil de mesure des performances de Scaleform (AMP). Vtable `0x1466DFC28`
+- `Scaleform::GFx::AMP::ObjectsReportRequestMsgHandler` : Outil de mesure des performances de Scaleform (AMP). Vtable `0x1466DFCC8`
+- `Scaleform::GFx::AMP::ProfileFrame` : Outil de mesure des performances de Scaleform (AMP). Vtable `0x1466E4CC8`
+- `Scaleform::GFx::AMP::SendInterface` : Outil de mesure des performances de Scaleform (AMP). Vtable `0x1466DF6C8`
+- `Scaleform::GFx::AMP::SendThreadCallback` : Outil de mesure des performances de Scaleform (AMP). Vtable `0x1466DFB20`
+- `Scaleform::GFx::AMP::Server` : Outil de mesure des performances de Scaleform (AMP). Vtable `0x1466DF888`
+- `Scaleform::GFx::AMP::Server::RenderProfile` : Outil de mesure des performances de Scaleform (AMP). Vtable `0x1466DF870`
+- `Scaleform::GFx::AMP::Server::SourceFileInfo` : Outil de mesure des performances de Scaleform (AMP). Vtable `0x1466DF810`
+- `Scaleform::GFx::AMP::Server::SwdInfo` : Outil de mesure des performances de Scaleform (AMP). Vtable `0x1466DF7E0`
+- `Scaleform::GFx::AMP::Server::ViewProfile` : Outil de mesure des performances de Scaleform (AMP). Vtable `0x1466DF840`
+- `Scaleform::GFx::AMP::ServerState` : Outil de mesure des performances de Scaleform (AMP). Vtable `0x1466E4CF8`
+- `Scaleform::GFx::AMP::SourceRequestMsgHandler` : Outil de mesure des performances de Scaleform (AMP). Vtable `0x1466DFCA8`
+- `Scaleform::GFx::AMP::StatusChangedCallback` : Outil de mesure des performances de Scaleform (AMP). Vtable `0x1466E7570`
+- `Scaleform::GFx::AMP::SwdRequestMsgHandler` : Outil de mesure des performances de Scaleform (AMP). Vtable `0x1466DFC88`
+- `Scaleform::GFx::AMP::ThreadMgr` : Outil de mesure des performances de Scaleform (AMP). Vtable `0x1466E72D0`
+- `Scaleform::GFx::AMP::ViewStats` : Mesure la mémoire utilisée par l'interface. Vtable `0x1466DCF10`
+- `Scaleform::GFx::AMP::ViewStats::BufferInstructionTimes` : Mesure la mémoire utilisée par l'interface. Vtable `0x1466DCEF8`
+- `Scaleform::GFx::AS3::dbg::CLIEngine` : Partie du débogueur ActionScript. Vtable `0x146701C60`
+- `Scaleform::GFx::AS3::dbg::ClnEngine` : Partie du débogueur ActionScript. Vtable `0x146701D48`
+- `Scaleform::GFx::AS3::dbg::CmdBackTrace` : Commande du débogueur ActionScript : montre la liste des appels. Vtable `0x146701690`
+- `Scaleform::GFx::AS3::dbg::CmdBreak` : Commande du débogueur ActionScript : pose un point d'arrêt. Vtable `0x1467016D0`
+- `Scaleform::GFx::AS3::dbg::CmdCatch` : Commande du débogueur ActionScript : s'arrête sur une erreur. Vtable `0x1467016F0`
+- `Scaleform::GFx::AS3::dbg::CmdClear` : Commande du débogueur ActionScript : enlève un point d'arrêt. Vtable `0x146701738`
+- `Scaleform::GFx::AS3::dbg::CmdCommands` : Commande du débogueur ActionScript. Vtable `0x1467017C8`
+- `Scaleform::GFx::AS3::dbg::CmdCondition` : Commande du débogueur ActionScript : règle un point d'arrêt. Vtable `0x146701760`
+- `Scaleform::GFx::AS3::dbg::CmdContinue` : Commande du débogueur ActionScript : reprend l'exécution. Vtable `0x146701798`
+- `Scaleform::GFx::AS3::dbg::CmdCurrentFile` : Commande du débogueur ActionScript : gère les fichiers source. Vtable `0x146701718`
+- `Scaleform::GFx::AS3::dbg::CmdDelete` : Commande du débogueur ActionScript : enlève un point d'arrêt. Vtable `0x1467017F8`
+- `Scaleform::GFx::AS3::dbg::CmdDirectory` : Commande du débogueur ActionScript : gère les fichiers source. Vtable `0x146701820`
+- `Scaleform::GFx::AS3::dbg::CmdDisable` : Commande du débogueur ActionScript : règle un point d'arrêt. Vtable `0x146701850`
+- `Scaleform::GFx::AS3::dbg::CmdDisassemble` : Commande du débogueur ActionScript : montre les instructions. Vtable `0x146701888`
+- `Scaleform::GFx::AS3::dbg::CmdDisplay` : Commande du débogueur ActionScript : affiche une valeur. Vtable `0x1467018C0`
+- `Scaleform::GFx::AS3::dbg::CmdEnable` : Commande du débogueur ActionScript : règle un point d'arrêt. Vtable `0x1467018F8`
+- `Scaleform::GFx::AS3::dbg::CmdFile` : Commande du débogueur ActionScript : gère les fichiers source. Vtable `0x146701920`
+- `Scaleform::GFx::AS3::dbg::CmdHandle` : Commande du débogueur ActionScript. Vtable `0x146701968`
+- `Scaleform::GFx::AS3::dbg::CmdHelp` : Commande du débogueur ActionScript. Vtable `0x146701990`
+- `Scaleform::GFx::AS3::dbg::CmdHome` : Commande du débogueur ActionScript : gère les fichiers source. Vtable `0x1467019B8`
+- `Scaleform::GFx::AS3::dbg::CmdInfo` : Commande du débogueur ActionScript. Vtable `0x1467019E0`
+- `Scaleform::GFx::AS3::dbg::CmdKill` : Commande du débogueur ActionScript : arrête. Vtable `0x146701A08`
+- `Scaleform::GFx::AS3::dbg::CmdList` : Commande du débogueur ActionScript : gère les fichiers source. Vtable `0x146701A28`
+- `Scaleform::GFx::AS3::dbg::CmdNext` : Commande du débogueur ActionScript : avance d'une étape. Vtable `0x146701A50`
+- `Scaleform::GFx::AS3::dbg::CmdPrint` : Commande du débogueur ActionScript : affiche une valeur. Vtable `0x146701A70`
+- `Scaleform::GFx::AS3::dbg::CmdPwd` : Commande du débogueur ActionScript : gère les fichiers source. Vtable `0x146701A90`
+- `Scaleform::GFx::AS3::dbg::CmdQuit` : Commande du débogueur ActionScript : arrête. Vtable `0x146701AB8`
+- `Scaleform::GFx::AS3::dbg::CmdRun` : Commande du débogueur ActionScript : lance le programme. Vtable `0x146701AE0`
+- `Scaleform::GFx::AS3::dbg::CmdSet` : Commande du débogueur ActionScript. Vtable `0x146701B00`
+- `Scaleform::GFx::AS3::dbg::CmdSource` : Commande du débogueur ActionScript : gère les fichiers source. Vtable `0x146701B20`
+- `Scaleform::GFx::AS3::dbg::CmdStepIn` : Commande du débogueur ActionScript : avance d'une étape. Vtable `0x146701B40`
+- `Scaleform::GFx::AS3::dbg::CmdStepOut` : Commande du débogueur ActionScript : avance d'une étape. Vtable `0x146701940`
+- `Scaleform::GFx::AS3::dbg::CmdTutorial` : Commande du débogueur ActionScript. Vtable `0x146701B60`
+- `Scaleform::GFx::AS3::dbg::CmdUndisplay` : Commande du débogueur ActionScript : arrête d'afficher une valeur. Vtable `0x146701B90`
+- `Scaleform::GFx::AS3::dbg::CmdViewSWF` : Commande du débogueur ActionScript : gère les fichiers source. Vtable `0x146701BC0`
+- `Scaleform::GFx::AS3::dbg::CmdWatch` : Commande du débogueur ActionScript : surveille une valeur. Vtable `0x146701BF0`
+- `Scaleform::GFx::AS3::dbg::CmdWhat` : Commande du débogueur ActionScript : affiche une valeur. Vtable `0x146701C18`
+- `Scaleform::GFx::AS3::dbg::CmdWhere` : Commande du débogueur ActionScript : montre la liste des appels. Vtable `0x146701C38`
+- `Scaleform::GFx::AS3::dbg::Command` : Partie du débogueur ActionScript. Vtable `0x146701670`
+- `Scaleform::GFx::AS3::dbg::Engine` : Partie du débogueur ActionScript. Vtable `0x146701618`
+- `Scaleform::GFx::AS3::dbg::NetEngine` : Partie du débogueur ActionScript. Vtable `0x146701CE8`
+- `Scaleform::GFx::AS3::dbg::SocketThreadMgr` : Partie du débogueur ActionScript. Vtable `0x146701CD0`
+- `Scaleform::GFx::AS3::dbg::SrvEngine` : Partie du débogueur ActionScript. Vtable `0x146702068`
+- `Scaleform::Render::AmpFileWriter` : Outil de mesure des performances de Scaleform (AMP). Vtable `0x1466DE2F0`
+- `Scaleform::StatInfo::StatInterface` : Mesure la mémoire utilisée par l'interface. Vtable `0x1466D6260`
+- `Scaleform::StatsUpdate::FileVisitor` : Mesure la mémoire utilisée par l'interface. Vtable `0x1466E6668`
+- `Scaleform::StatsUpdate::HeapTreeCreator` : Mesure la mémoire utilisée par l'interface. Vtable `0x1466E6648`
+- `Scaleform::StatsUpdate::HolderVisitor` : Mesure la mémoire utilisée par l'interface. Vtable `0x1466E65E8`
+- `Scaleform::StatsUpdate::SummaryMemoryVisitor` : Mesure la mémoire utilisée par l'interface. Vtable `0x1466E6628`
+- `Scaleform::StatsUpdate::SummaryStatIdVisitor` : Mesure la mémoire utilisée par l'interface. Vtable `0x1466E6608`
+
+## Outils de base
+
+Mémoire, fichiers, texte, fils d'exécution. Rarement utiles pour comprendre le jeu.
+
+- `Scaleform::AcquireInterface` : Gère la mémoire de Scaleform. Vtable `0x14647FA88`
+- `Scaleform::BoolFormatter` : Met un texte ou un nombre en forme. Vtable `0x1466DD280`
+- `Scaleform::BufferedFile` : Lit ou écrit un fichier. Vtable `0x1466E1FD0`
+- `Scaleform::DefaultAcquireInterface` : Gère la mémoire de Scaleform. Vtable `0x1466D5E48`
+- `Scaleform::DelegatedFile` : Lit ou écrit un fichier. Vtable `0x1466E1F00`
+- `Scaleform::DoubleFormatter` : Met un texte ou un nombre en forme. Vtable `0x1466DD3F0`
+- `Scaleform::Event` : Coordonne plusieurs fils d'exécution. Vtable `0x1466D5EC8`
+- `Scaleform::File` : Lit ou écrit un fichier. Vtable `0x1466D96D8`
+- `Scaleform::FILEFile` : Lit ou écrit un fichier. Vtable `0x1466E7D40`
+- `Scaleform::FmtResource` : Charge un menu .swf, une image ou une police. Vtable `0x1466DD110`
+- `Scaleform::Formatter` : Met un texte ou un nombre en forme. Vtable `0x1466DD130`
+- `Scaleform::HeapPT::SysAllocGranulator` : Gère la mémoire de Scaleform. Vtable `0x1466E6390`
+- `Scaleform::HeapPT::SysAllocWrapper` : Gère la mémoire de Scaleform. Vtable `0x1466E6430`
+- `Scaleform::Log` : Écrit les messages de Scaleform. Vtable `0x1466D06D0`
+- `Scaleform::LongFormatter` : Met un texte ou un nombre en forme. Vtable `0x1466DD328`
+- `Scaleform::MemItem` : Mesure la mémoire utilisée par l'interface. Vtable `0x1466DECA8`
+- `Scaleform::MemItemExtra` : Mesure la mémoire utilisée par l'interface. Vtable `0x1466DEC78`
+- `Scaleform::MemoryFile` : Gère la mémoire de Scaleform. Vtable `0x1466D97A8`
+- `Scaleform::MemoryHeap` : Gère la mémoire de Scaleform. Vtable `0x1466CF1E0`
+- `Scaleform::MemoryHeap::HeapVisitor` : Gère la mémoire de Scaleform. Vtable `0x1466E65C8`
+- `Scaleform::MemoryHeap::LimitHandler` : Gère la mémoire de Scaleform. Vtable `0x146A585C8`
+- `Scaleform::MemoryHeapMH` : Gère la mémoire de Scaleform. Vtable `0x1466D5BA0`
+- `Scaleform::MemoryHeapPT` : Gère la mémoire de Scaleform. Vtable `0x1466DF498`
+- `Scaleform::MsgFormat` : Met un texte ou un nombre en forme. Vtable `0x1466DD560`
+- `Scaleform::Mutex` : Coordonne plusieurs fils d'exécution. Vtable `0x1466CF388`
+- `Scaleform::Mutex_AreadyLockedAcquireInterface` : Gère la mémoire de Scaleform. Vtable `0x1466CF488`
+- `Scaleform::RefCountImpl` : Gère la mémoire de Scaleform. Vtable `0x14635AC10`
+- `Scaleform::RefCountImplCore` : Gère la mémoire de Scaleform. Vtable `0x14635ABF8`
+- `Scaleform::RefCountNTSImpl` : Gère la mémoire de Scaleform. Vtable `0x1466CDC18`
+- `Scaleform::RefCountNTSImplCore` : Gère la mémoire de Scaleform. Vtable `0x1466CD810`
+- `Scaleform::RefCountVImpl` : Gère la mémoire de Scaleform. Vtable `0x1466CDBF0`
+- `Scaleform::RefCountWeakSupportImpl` : Gère la mémoire de Scaleform. Vtable `0x1466CD828`
+- `Scaleform::RepeatFormatter` : Met un texte ou un nombre en forme. Vtable `0x1466DD628`
+- `Scaleform::ResourceFormatter` : Met un texte ou un nombre en forme. Vtable `0x1466DD4B8`
+- `Scaleform::Semaphore` : Coordonne plusieurs fils d'exécution. Vtable `0x1466D5F30`
+- `Scaleform::SemaphoreWaitableIncrement` : Coordonne plusieurs fils d'exécution. Vtable `0x1466D5F98`
+- `Scaleform::StrFormatter` : Met un texte ou un nombre en forme. Vtable `0x1466DD1D8`
+- `Scaleform::String::InitStruct` : Range des textes ou des données. Vtable `0x1466CDC30`
+- `Scaleform::SwitchFormatter` : Met un texte ou un nombre en forme. Vtable `0x1466DD580`
+- `Scaleform::SysAlloc` : Gère la mémoire de Scaleform. Vtable `0x14647F9B0`
+- `Scaleform::SysAllocBase` : Gère la mémoire de Scaleform. Vtable `0x14647F988`
+- `Scaleform::SysAllocMalloc` : Gère la mémoire de Scaleform. Vtable `0x14647FA40`
+- `Scaleform::SysAllocMapper` : Gère la mémoire de Scaleform. Vtable `0x146A58988`
+- `Scaleform::SysAllocPaged` : Gère la mémoire de Scaleform. Vtable `0x1466D5D08`
+- `Scaleform::SysAllocStatic` : Gère la mémoire de Scaleform. Vtable `0x1466D5DA8`
+- `Scaleform::SysFile` : Lit ou écrit un fichier. Vtable `0x146A56ED0`
+- `Scaleform::SysMemMapper` : Gère la mémoire de Scaleform. Vtable `0x146A53760`
+- `Scaleform::Thread` : Coordonne plusieurs fils d'exécution. Vtable `0x1466CF3F0`
+- `Scaleform::UnopenedFile` : Lit ou écrit un fichier. Vtable `0x146A56FA0`
+- `Scaleform::Waitable` : Coordonne plusieurs fils d'exécution. Vtable `0x1466D5EA0`

@@ -8,1509 +8,1600 @@ Système : [[Animation et physique]]
 
 1504 éléments.
 
-Ces classes viennent de bibliothèques, pas du jeu. Elles sont listées ici, sans note à part.
+## C'est quoi, Havok ?
 
-- `bhkAabbPhantom` : vtable `0x1467AF720`
-- `bhkAction` : vtable `0x14678B028`
-- `bhkAngularDashpotAction` : vtable `0x1467ADC18`
-- `bhkBallAndSocketConstraint` : vtable `0x1467A83E8`
-- `bhkBallSocketConstraintChain` : vtable `0x1467A8C30`
-- `bhkBinaryAction` : vtable `0x1467AD9A8`
-- `bhkBipedOrientationController` : vtable `0x14697C820`
-- `bhkBlendCollisionObject` : vtable `0x1467B0200`
-- `bhkBlendController` : vtable `0x1467B0630`
-- `bhkBoxShape` : vtable `0x1467A0AD0`
-- `bhkBreakableConstraint` : vtable `0x1467AD0C0`
-- `bhkBvTreeShape` : vtable `0x1467A68C8`
-- `bhkCachingShapePhantom` : vtable `0x1467B1200`
-- `bhkCapsuleShape` : vtable `0x1467A77C0`
-- `bhkCharacterCollisionHandler` : vtable `0x1464D1780`
-- `bhkCharacterController` : vtable `0x14696E900`
-- `bhkCharacterControllerCinfo` : vtable `0x14696E860`
-- `bhkCharacterPointCollector` : vtable `0x146A25018`
-- `bhkCharacterProxy` : vtable `0x146974100`
-- `bhkCharacterRigidBody` : vtable `0x146975930`
-- `bhkCharacterRigidBodyCinfo` : vtable `0x146975908`
-- `bhkCharacterState` : vtable `0x14696E580`
-- `bhkCharacterStateClimbing` : vtable `0x14696ED38`
-- `bhkCharacterStateFloating` : vtable `0x146A22E58`
-- `bhkCharacterStateFlying` : vtable `0x14696ED98`
-- `bhkCharacterStateInAir` : vtable `0x146A22EE8`
-- `bhkCharacterStateJumping` : vtable `0x146A22F78`
-- `bhkCharacterStateOnGround` : vtable `0x146A231B8`
-- `bhkCharacterStateSwimming` : vtable `0x146A23248`
-- `bhkCharProxyController` : vtable `0x146974320`
-- `bhkCharProxyControllerCinfo` : vtable `0x1469742C8`
-- `bhkCharProxyManager` : vtable `0x146968A58`
-- `bhkCharRigidBodyController` : vtable `0x146975B50`
-- `bhkCharRigidBodyControllerCinfo` : vtable `0x146975AF8`
-- `bhkCharRigidBodyManager` : vtable `0x146968AD0`
-- `bhkCollisionFilter` : vtable `0x146972250`
-- `bhkCollisionObject` : vtable `0x14678E858`
-- `bhkCommand` : vtable `0x146979A70`
-- `bhkCompressedMeshShape` : vtable `0x1467A1908`
-- `bhkCompressedMeshShapeData` : vtable `0x1467A1740`
-- `bhkConstraint` : vtable `0x14678E3A0`
-- `bhkConstraintChain` : vtable `0x1467A8960`
-- `bhkConvexShape` : vtable `0x1467A0840`
-- `bhkConvexTransformShape` : vtable `0x1467A1FC0`
-- `bhkConvexTranslateShape` : vtable `0x1467A2810`
-- `bhkConvexVerticesShape` : vtable `0x1467A2E78`
-- `bhkCylinderShape` : vtable `0x1467A3418`
-- `bhkDashpotAction` : vtable `0x1467AE0A8`
-- `bhkEntity` : vtable `0x14678CCD8`
-- `bhkExtraData` : vtable `0x1469774C8`
-- `bhkFixedConstraint` : vtable `0x1467AA820`
-- `bhkGenericConstraint` : vtable `0x1467AA558`
-- `bhkGroupConstraint` : vtable `0x1467A90E0`
-- `bhkHeightFieldShape` : vtable `0x1467A53F0`
-- `bhkHingeConstraint` : vtable `0x1467A9678`
-- `bhkHingeLimitsConstraint` : vtable `0x1467A9C38`
-- `bhkIAddToWorld` : vtable `0x146492F70`
-- `bhkICharOrientationController` : vtable `0x14696EC98`
-- `bhkIWorldStepListener` : vtable `0x145FA09F0`
-- `bhkLimitedHingeConstraint` : vtable `0x1467AAD98`
-- `bhkListShape` : vtable `0x1467A7DE0`
-- `bhkMalleableConstraint` : vtable `0x1467AA290`
-- `bhkMemorySystem` : vtable `0x14697CB90`
-- `bhkMigrationCollisionFilter` : vtable `0x14679F5D8`
-- `bhkMigrationWorld` : vtable `0x14678ADA8`
-- `bhkMoppBvTreeShape` : vtable `0x1467A6C30`
-- `bhkMotorAction` : vtable `0x1467AE560`
-- `bhkMouseSpringAction` : vtable `0x14678B4D8`
-- `bhkNiCollisionObject` : vtable `0x14678DBA8`
-- `bhkNiTriStripsShape` : vtable `0x1467A3CA0`
-- `bhkNPBodyInterface` : vtable `0x146964FA8`
-- `bhkNPCollisionObject` : vtable `0x146965578`
-- `bhkNPCollisionObjectBase` : vtable `0x146965380`
-- `bhkNPCollisionObjectSystem` : vtable `0x146965DC0`
-- `bhkNPCollisionObjectUnlinked` : vtable `0x146965998`
-- `bhkNPCollisionObjectUnlinked::LinkExtraData` : vtable `0x1469657A8`
-- `bhkNPCollisionProxyObject` : vtable `0x146965BC8`
-- `bhkNPSingleBody` : vtable `0x146978450`
-- `bhkPackedNiTriStripsShape` : vtable `0x1467A4358`
-- `bhkPCollisionObject` : vtable `0x1467AFAF8`
-- `bhkPhantom` : vtable `0x1467AF4B8`
-- `bhkPhysicsSystem` : vtable `0x14696F928`
-- `bhkPlaneShape` : vtable `0x1467A5680`
-- `bhkPointToPathConstraint` : vtable `0x1467CBDE8`
-- `bhkPoseArray` : vtable `0x1467B2050`
-- `bhkPositionConstraintMotor` : vtable `0x1467B9E68`
-- `bhkPrismaticConstraint` : vtable `0x1467AB310`
-- `bhkQuadOrientationController` : vtable `0x146A23448`
-- `bhkRagdollConstraint` : vtable `0x1467AB890`
-- `bhkRagdollLimitsConstraint` : vtable `0x1467ABEA0`
-- `bhkRagdollPenetrationUtil` : vtable `0x146973518`
-- `bhkRagdollSystem` : vtable `0x14696FB08`
-- `bhkRagdollTemplate` : vtable `0x1467B1C70`
-- `bhkRagdollTemplateData` : vtable `0x1467B1A38`
-- `bhkRefObject` : vtable `0x14679ED18`
-- `bhkRemoteCharacterManager` : vtable `0x146968B48`
-- `bhkRemoteCharController` : vtable `0x1469769B8`
-- `bhkRemoteCharControllerCinfo` : vtable `0x146976960`
-- `bhkRigidBody` : vtable `0x14678CF40`
-- `bhkRigidBodyT` : vtable `0x14678ED50`
-- `bhkSerializable` : vtable `0x14679EB10`
-- `bhkShape` : vtable `0x1467A0320`
-- `bhkShapeCollection` : vtable `0x1467A14A8`
-- `bhkShapePhantom` : vtable `0x1467B0AD0`
-- `bhkSimpleShapePhantom` : vtable `0x1467B0D38`
-- `bhkSPCollisionObject` : vtable `0x1467AFE78`
-- `bhkSphereRepShape` : vtable `0x1467A05B0`
-- `bhkSphereShape` : vtable `0x1467A5BB8`
-- `bhkSpringAction` : vtable `0x1467AEA18`
-- `bhkSpringDamperConstraintMotor` : vtable `0x1467BA2F0`
-- `bhkStickyContactAction` : vtable `0x1467AEFE0`
-- `bhkStiffSpringConstraint` : vtable `0x1467AC3F0`
-- `bhkThreadMemorySource` : vtable `0x146A25E40`
-- `bhkThreadPool` : vtable `0x146974C20`
-- `bhkTransformShape` : vtable `0x1467A71F8`
-- `bhkTrapListener` : vtable `0x1460760C0`
-- `bhkTriangleShape` : vtable `0x1467A6060`
-- `bhkUnaryAction` : vtable `0x14678B280`
-- `bhkUtilFunctions::ICombinedShapeCuller` : vtable `0x145FA0FD8`
-- `bhkVelocityConstraintMotor` : vtable `0x1467BA0A8`
-- `bhkVisualDebugger::ColorQueryI` : vtable `0x1460737F8`
-- `bhkWheelConstraint` : vtable `0x1467AC940`
-- `bhkWorld` : vtable `0x146968C10`
-- `bhkWorldCinfo` : vtable `0x14678AD80`
-- `bhkWorldM` : vtable `0x146972D88`
-- `bhkWorldObject` : vtable `0x14678C1D0`
-- `BShkbAnimationGraph` : vtable `0x14691C150`
-- `BShkbGlobalTransitionData` : vtable `0x14691E710`
-- `BShkbGraphPhysicsStepListener` : vtable `0x145FA0F60`
-- `BShkbHkxDB::hkxDBData` : vtable `0x14691E380`
-- `BShkbHkxDB::ProjectDBData` : vtable `0x14691E470`
-- `BShkbHkxDB::QueuedHandles` : vtable `0x14691E600`
-- `BShkbHkxDB::StreamAdaptor` : vtable `0x14691E738`
-- `BShkbUtils::GraphInspectionFunctor` : vtable `0x1464C5E98`
-- `BShkbUtils::ProspectiveEventClipAddingFunctor` : vtable `0x146922968`
-- `BShkbUtils::SearchAllStateMachineChildrenFunctor` : vtable `0x146926588`
-- `BShkFloatController` : vtable `0x146139F78`
-- `BShkNonTransformController` : vtable `0x146139F48`
-- `BShkVisibilityController` : vtable `0x146927A10`
-- `hclAction` : vtable `0x146A21358`
-- `hclAntiPinchConstraintInstanceData` : vtable `0x146A29D38`
-- `hclAntiPinchConstraintSet` : vtable `0x146A1A2B0`
-- `hclBendLinkConstraintSet` : vtable `0x146A1EDA8`
-- `hclBendLinkConstraintSetMx` : vtable `0x146A1BEA8`
-- `hclBendStiffnessConstraintSet` : vtable `0x146A20B20`
-- `hclBendStiffnessConstraintSetMx` : vtable `0x146A1E298`
-- `hclBlendOperatorInstanceData` : vtable `0x146A25F60`
-- `hclBlendSomeVerticesOperator` : vtable `0x146A21690`
-- `hclBonePlanesConstraintSet` : vtable `0x146A17A08`
-- `hclBoneSpaceMeshMeshDeformOperator` : vtable `0x146A21210`
-- `hclBoneSpaceMeshMeshDeformPNOperator` : vtable `0x146A1D848`
-- `hclBoneSpaceMeshMeshDeformPNTBOperator` : vtable `0x146A193F8`
-- `hclBoneSpaceMeshMeshDeformPNTOperator` : vtable `0x146A205F0`
-- `hclBoneSpaceMeshMeshDeformPOperator` : vtable `0x146A1C6A0`
-- `hclBoneSpaceSkinOperator` : vtable `0x146A1E048`
-- `hclBoneSpaceSkinPNOperator` : vtable `0x146A1EA38`
-- `hclBoneSpaceSkinPNTBOperator` : vtable `0x146A1F3F0`
-- `hclBoneSpaceSkinPNTOperator` : vtable `0x146A1FE58`
-- `hclBoneSpaceSkinPOperator` : vtable `0x146A20AA0`
-- `hclBoneSpaceTransferSimulationOperator` : vtable `0x146A26218`
-- `hclBSClothParameterizedWindAction` : vtable `0x14697CCA0`
-- `hclBSWorld` : vtable `0x146968BC0`
-- `hclBuffer` : vtable `0x146A22750`
-- `hclBufferDefinition` : vtable `0x146A29EE8`
-- `hclCapsuleShape` : vtable `0x146A175A8`
-- `hclClothContainer` : vtable `0x146A2A340`
-- `hclClothContext` : vtable `0x146970C58`
-- `hclClothContextWorldListener` : vtable `0x146A23FA8`
-- `hclClothData` : vtable `0x146A22700`
-- `hclClothInstance` : vtable `0x14697CD48`
-- `hclClothPickingAction` : vtable `0x146A2C3A0`
-- `hclClothState` : vtable `0x146A226B0`
-- `hclClothStateInstanceData` : vtable `0x146A26E90`
-- `hclCollidable` : vtable `0x146A22728`
-- `hclCollidableViewer` : vtable `0x146A23FD8`
-- `hclCompressibleLinkConstraintSet` : vtable `0x146A1C0E8`
-- `hclCompressibleLinkConstraintSetMx` : vtable `0x146A19198`
-- `hclConstraintSet` : vtable `0x146A1FC98`
-- `hclConstraintStiffnessDispatcher` : vtable `0x146A25948`
-- `hclConvexGeometryShape` : vtable `0x146A19BD8`
-- `hclConvexHeightFieldShape` : vtable `0x146A1C378`
-- `hclConvexPlanesShape` : vtable `0x146A1E1D8`
-- `hclCopyVerticesOperator` : vtable `0x146A19598`
-- `hclFullClothTask` : vtable `0x146A259A0`
-- `hclGatherAllVerticesOperator` : vtable `0x146A1ABA0`
-- `hclGatherSomeVerticesOperator` : vtable `0x146A1F810`
-- `hclGeometryViewer` : vtable `0x146A24118`
-- `hclInputConvertOperator` : vtable `0x146A21790`
-- `hclInstantiationUtil` : vtable `0x14696C688`
-- `hclLocalRangeConstraintSet` : vtable `0x146A1EC10`
-- `hclMeshBoneDeformOperator` : vtable `0x146A1CCD8`
-- `hclMeshMeshDeformOperator` : vtable `0x146A1B8C0`
-- `hclMoveParticlesOperator` : vtable `0x146A20968`
-- `hclObjectSpaceMeshMeshDeformOperator` : vtable `0x146A173C8`
-- `hclObjectSpaceMeshMeshDeformPNOperator` : vtable `0x146A1EB50`
-- `hclObjectSpaceMeshMeshDeformPNTBOperator` : vtable `0x146A1A758`
-- `hclObjectSpaceMeshMeshDeformPNTOperator` : vtable `0x146A21ED0`
-- `hclObjectSpaceMeshMeshDeformPOperator` : vtable `0x146A1DBE8`
-- `hclObjectSpaceSkinOperator` : vtable `0x146A1F250`
-- `hclObjectSpaceSkinPNOperator` : vtable `0x146A1FC18`
-- `hclObjectSpaceSkinPNTBOperator` : vtable `0x146A206C8`
-- `hclObjectSpaceSkinPNTOperator` : vtable `0x146A21410`
-- `hclObjectSpaceSkinPOperator` : vtable `0x146A22188`
-- `hclObjectSpaceTransferSimulationOperator` : vtable `0x146A26760`
-- `hclOperator` : vtable `0x146A1DCC0`
-- `hclOperatorSequenceTask` : vtable `0x146A259F8`
-- `hclOutputConvertOperator` : vtable `0x146A22540`
-- `hclParticleRadiusViewer` : vtable `0x146A24248`
-- `hclPlaneShape` : vtable `0x146A1F630`
-- `hclPointContactPlanesShape` : vtable `0x146A2A4A0`
-- `hclPostExecuteClothTask` : vtable `0x146A25AA8`
-- `hclPreExecuteClothTask` : vtable `0x146A25A50`
-- `hclScratchBuffer` : vtable `0x146A2A368`
-- `hclScratchBufferDefinition` : vtable `0x146A29F28`
-- `hclShadowBuffer` : vtable `0x146A2A3C8`
-- `hclShadowBufferDefinition` : vtable `0x146A2A0F8`
-- `hclShape` : vtable `0x146A17028`
-- `hclSimBendLinksViewer` : vtable `0x146A24910`
-- `hclSimBendStiffnessViewer` : vtable `0x146A24A48`
-- `hclSimClothData` : vtable `0x146A19EB0`
-- `hclSimClothInstance` : vtable `0x146A229E8`
-- `hclSimClothPose` : vtable `0x146A208F8`
-- `hclSimClothViewerBase` : vtable `0x146A24368`
-- `hclSimNormalsViewer` : vtable `0x146A24560`
-- `hclSimParticlePositionViewer` : vtable `0x146A24428`
-- `hclSimpleMeshBoneDeformOperator` : vtable `0x146A21710`
-- `hclSimpleWindAction` : vtable `0x146A22340`
-- `hclSimStandardLinksViewer` : vtable `0x146A24690`
-- `hclSimStretchLinksViewer` : vtable `0x146A247D8`
-- `hclSimulateOperator` : vtable `0x146A1CA58`
-- `hclSimulateOperatorInstanceData` : vtable `0x146A26968`
-- `hclSimVolumeTransformsViewer` : vtable `0x146A24B80`
-- `hclSkinOperator` : vtable `0x146A1D5D0`
-- `hclSphereShape` : vtable `0x146A17718`
-- `hclStandardLinkConstraintSet` : vtable `0x146A18570`
-- `hclStandardLinkConstraintSetMx` : vtable `0x146A208A8`
-- `hclStateDependencyGraph` : vtable `0x146A25978`
-- `hclStateTransition` : vtable `0x146A226D8`
-- `hclStaticShadowBuffer` : vtable `0x146A2A428`
-- `hclStaticShadowBufferDefinition` : vtable `0x146A2A138`
-- `hclStretchLinkConstraintSet` : vtable `0x146A19E50`
-- `hclStretchLinkConstraintSetMx` : vtable `0x146A17178`
-- `hclTaperedCapsuleShape` : vtable `0x146A19D40`
-- `hclTransformSet` : vtable `0x14696C700`
-- `hclTransformSetDefinition` : vtable `0x146A2A178`
-- `hclTransitionConstraintInstanceData` : vtable `0x146A29A70`
-- `hclTransitionConstraintSet` : vtable `0x146A1C928`
-- `hclUpdateAllVertexFramesOperator` : vtable `0x146A1E670`
-- `hclUpdateSomeVertexFramesOperator` : vtable `0x146A17E88`
-- `hclVirtualCollisionPointsLandscapeViewer` : vtable `0x146A2C280`
-- `hclVirtualCollisionPointsViewer` : vtable `0x146A2C168`
-- `hclVirtualCollisionPointsViewerBase` : vtable `0x146A2C070`
-- `hclVolumeConstraint` : vtable `0x146A1A260`
-- `hclVolumeConstraintInstanceData` : vtable `0x146A29C10`
-- `hclVolumeConstraintMx` : vtable `0x146A1F938`
-- `hclVolumeConstraintMxInstanceData` : vtable `0x146A29B60`
-- `hclWorld` : vtable `0x14697ADC0`
-- `hclWorldListener` : vtable `0x14697ADE8`
-- `hk::IsValueArray::Impl` : vtable `0x1467F34D0`
-- `hkaAngularReferenceFrame` : vtable `0x14692DB70`
-- `hkaAnimatedReferenceFrame` : vtable `0x14692F1D0`
-- `hkaAnimation` : vtable `0x14692F460`
-- `hkaAnimationBinding` : vtable `0x146840790`
-- `hkaAnimationContainer` : vtable `0x14692E3C8`
-- `hkaAnimationControl` : vtable `0x14692FB20`
-- `hkaAnimationPreviewColorContainer` : vtable `0x14693E530`
-- `hkaBoneAttachment` : vtable `0x146840508`
-- `hkaDefaultAnimatedReferenceFrame` : vtable `0x14692CA00`
-- `hkaDefaultAnimationControl` : vtable `0x14692FBD0`
-- `hkaDefaultAnimationControlMapperData` : vtable `0x14692FC80`
-- `hkaDirectionalReferenceFrame` : vtable `0x14692DDC8`
-- `hkaFootPlacementIkSolver` : vtable `0x1467CF2E0`
-- `hkaFootstepAnalysisInfo` : vtable `0x14692F5A0`
-- `hkaFootstepAnalysisInfoContainer` : vtable `0x14693E580`
-- `hkaInterleavedUncompressedAnimation` : vtable `0x14692BC50`
-- `hkAlignSceneToNodeOptions` : vtable `0x14693E8E8`
-- `hkaLosslessCompressedAnimation` : vtable `0x14692BE28`
-- `hkaMeshBinding` : vtable `0x14693E558`
-- `hkaMirroredSkeleton` : vtable `0x14692F8A0`
-- `hkaNpRagdollPenetrationDetector` : vtable `0x146A24CC0`
-- `hkaNpRagdollRaycastInterface` : vtable `0x1469734F8`
-- `hkaParameterizedAnimationReferenceFrame` : vtable `0x14692F558`
-- `hkaParameterizedReferenceFrame` : vtable `0x14692D088`
-- `hkaPredictiveCompressedAnimation` : vtable `0x14692EF40`
-- `hkaQuantizedAnimation` : vtable `0x14692E2F8`
-- `hkaRaycastInterface` : vtable `0x146196128`
-- `hkaReferencePoseAnimation` : vtable `0x14692CBE0`
-- `hkArrayStreamWriter` : vtable `0x1467CCE00`
-- `hkaSkeleton` : vtable `0x1467CF3F0`
-- `hkaSkeletonMapper` : vtable `0x14692F530`
-- `hkaSplineCompressedAnimation` : vtable `0x14692F228`
-- `hkbAabbViewer` : vtable `0x146A2A8C8`
-- `hkbAiControlCancelPathCommand` : vtable `0x146874EC8`
-- `hkbAiControlPathToCommand` : vtable `0x1468744B8`
-- `hkbAiDriver` : vtable `0x1468797D0`
-- `hkbAlignBoneModifier` : vtable `0x146871078`
-- `hkBallAndSocketConstraintCinfo` : vtable `0x1467A83A0`
-- `hkBallSocketChainCinfo` : vtable `0x1467A8BE8`
-- `hkbAnimatedSkeletonGenerator` : vtable `0x146879F58`
-- `hkbAnimationBindingSet` : vtable `0x1468404B8`
-- `hkbAnimationBindingWithTriggers` : vtable `0x1468403E0`
-- `hkbAnimationControlWithTriggers` : vtable `0x146840408`
-- `hkBaseObject` : vtable `0x145E4C358`
-- `hkbAssetBundle` : vtable `0x146873DB0`
-- `hkbAssetLoader` : vtable `0x146879B50`
-- `hkbAttachmentFixupSceneModifier` : vtable `0x146846608`
-- `hkbAttachmentModifier` : vtable `0x146842CE8`
-- `hkbAttachmentSceneModifier` : vtable `0x1468465D8`
-- `hkbAttachmentSetup` : vtable `0x1468412F8`
-- `hkbAttributeModifier` : vtable `0x146839870`
-- `hkbAuxiliaryNodeInfo` : vtable `0x1468712F8`
-- `hkbBehaviorClient` : vtable `0x14687A750`
-- `hkbBehaviorContext` : vtable `0x146A23CE0`
-- `hkbBehaviorContextWorldListener` : vtable `0x146A2BE78`
-- `hkbBehaviorEventsInfo` : vtable `0x146877E10`
-- `hkbBehaviorGraph` : vtable `0x146803D50`
-- `hkbBehaviorGraph::GlobalTransitionData` : vtable `0x146803D28`
-- `hkbBehaviorGraphData` : vtable `0x1468415F0`
-- `hkbBehaviorGraphInternalState` : vtable `0x1468304F0`
-- `hkbBehaviorGraphInternalStateInfo` : vtable `0x146874F30`
-- `hkbBehaviorGraphStringData` : vtable `0x146827C40`
-- `hkbBehaviorInfo` : vtable `0x146877000`
-- `hkbBehaviorReferenceGenerator` : vtable `0x146840610`
-- `hkbBehaviorServer` : vtable `0x146A2A6A0`
-- `hkbBindable` : vtable `0x146804310`
-- `hkbBindable::CacheBindablesCollector` : vtable `0x1468403A0`
-- `hkbBindableCollector` : vtable `0x146840380`
-- `hkbBlenderGenerator` : vtable `0x146841D80`
-- `hkbBlenderGeneratorChild` : vtable `0x14682CCA0`
-- `hkbBlenderGeneratorInternalState` : vtable `0x14682A878`
-- `hkbBlendingTransitionEffect` : vtable `0x146845DA0`
-- `hkbBlendingTransitionEffectInternalState` : vtable `0x1468268A8`
-- `hkbBodyIkControllerCinfo` : vtable `0x146879740`
-- `hkbBodyIkControlsModifier` : vtable `0x1468413E0`
-- `hkbBodyIkControlsModifierInternalState` : vtable `0x14683F9F8`
-- `hkbBodyIkDriver` : vtable `0x146846870`
-- `hkbBodyIkSceneModifier` : vtable `0x146840248`
-- `hkbBodyIkViewer` : vtable `0x146A2BCB0`
-- `hkbBoneIndexArray` : vtable `0x1468338A0`
-- `hkbBoneNameViewer` : vtable `0x146A2AA58`
-- `hkbBoneWeightArray` : vtable `0x146835920`
-- `hkbBoolVariableSequencedData` : vtable `0x146845D40`
-- `hkbCameraShakeEventPayload` : vtable `0x146873CD0`
-- `hkbCameraVariablesChangedCommand` : vtable `0x1468726A8`
-- `hkbCharacter` : vtable `0x146831850`
-- `hkbCharacterAddedInfo` : vtable `0x1468768E8`
-- `hkbCharacterControlCommand` : vtable `0x146873170`
-- `hkbCharacterController` : vtable `0x14685DE08`
-- `hkbCharacterControllerDriver` : vtable `0x146846800`
-- `hkbCharacterControllerModifier` : vtable `0x1468430D8`
-- `hkbCharacterControllerModifierInternalState` : vtable `0x146827FF8`
-- `hkbCharacterControllerSceneModifier` : vtable `0x146846668`
-- `hkbCharacterData` : vtable `0x146804870`
-- `hkbCharacterDebugData` : vtable `0x146A2A4E8`
-- `hkbCharacterInfo` : vtable `0x146877FB0`
-- `hkbCharacterSelectedInfo` : vtable `0x1468758D8`
-- `hkbCharacterSetup` : vtable `0x14683B218`
-- `hkbCharacterSkeletonChangedCommand` : vtable `0x146873B08`
-- `hkbCharacterSkinInfo` : vtable `0x146872AA0`
-- `hkbCharacterSteppedInfo` : vtable `0x146878EF8`
-- `hkbCharacterStringData` : vtable `0x1468291F8`
-- `hkbCharacterSymbolLinker` : vtable `0x146879878`
-- `hkbCharacterViewer` : vtable `0x146A2ABE0`
-- `hkbClientCharacterState` : vtable `0x1468718B0`
-- `hkbClipGenerator` : vtable `0x1468407B8`
-- `hkbClipGeneratorInternalState` : vtable `0x14682F428`
-- `hkbClipTriggerArray` : vtable `0x146828060`
-- `hkbClosestLocalFrameCollector` : vtable `0x146846E70`
-- `hkbCombineTransformsModifier` : vtable `0x1468431F8`
-- `hkbCombineTransformsModifierInternalState` : vtable `0x14682C120`
-- `hkbCompiledExpressionSet` : vtable `0x1468416E0`
-- `hkbComputeDirectionModifier` : vtable `0x146843318`
-- `hkbComputeDirectionModifierInternalState` : vtable `0x1468302D8`
-- `hkbComputeRotationFromAxisAngleModifier` : vtable `0x146843438`
-- `hkbComputeRotationFromAxisAngleModifierInternalState` : vtable `0x1468338E8`
-- `hkbComputeRotationToTargetModifier` : vtable `0x146843558`
-- `hkbComputeRotationToTargetModifierInternalState` : vtable `0x146837B60`
-- `hkbComputeWorldFromModelModifier` : vtable `0x1468721F0`
-- `hkbCondition` : vtable `0x146821C38`
-- `hkbCustomIdSelector` : vtable `0x146827F88`
-- `hkbCustomPropertySheet` : vtable `0x146831F58`
-- `hkbCustomTestGenerator` : vtable `0x146876E40`
-- `hkbCustomTestGeneratorAnnotatedTypes` : vtable `0x146876300`
-- `hkbCustomTestGeneratorBoneTypes` : vtable `0x1468751A0`
-- `hkbCustomTestGeneratorComplexTypes` : vtable `0x1468754C8`
-- `hkbCustomTestGeneratorHiddenTypes` : vtable `0x1468759F8`
-- `hkbCustomTestGeneratorNestedTypes` : vtable `0x146874628`
-- `hkbCustomTestGeneratorNestedTypesBase` : vtable `0x1468716B0`
-- `hkbCustomTestGeneratorSimpleTypes` : vtable `0x146876928`
-- `hkbDampingModifier` : vtable `0x146843678`
-- `hkbDampingModifierInternalState` : vtable `0x14683DA70`
-- `hkbDefaultAssetLoader` : vtable `0x146879C38`
-- `hkbDefaultResourceLoader` : vtable `0x146879BE8`
-- `hkbDelayedModifier` : vtable `0x1468437C8`
-- `hkbDelayedModifierInternalState` : vtable `0x146825CF8`
-- `hkbDetectCloseToGroundModifier` : vtable `0x1468438E8`
-- `hkbDetectCloseToGroundModifierInternalState` : vtable `0x14682A3B0`
-- `hkbDockingDriver` : vtable `0x1468404E0`
-- `hkbDockingGenerator` : vtable `0x146842060`
-- `hkbDockingGeneratorInternalState` : vtable `0x146839B70`
-- `hkbDockingSceneModifier` : vtable `0x146840278`
-- `hkbDockingTarget` : vtable `0x14682FCE8`
-- `hkbDockingViewer` : vtable `0x146A2B958`
-- `hkbEvaluateExpressionModifier` : vtable `0x146843AC0`
-- `hkbEvaluateExpressionModifierInternalState` : vtable `0x14682CBC0`
-- `hkbEvaluateHandleModifier` : vtable `0x146843CF8`
-- `hkbEventDrivenModifier` : vtable `0x146843E18`
-- `hkbEventDrivenModifierInternalState` : vtable `0x146837FD8`
-- `hkbEventPayload` : vtable `0x146837570`
-- `hkbEventPayloadList` : vtable `0x146832270`
-- `hkbEventRaisedInfo` : vtable `0x146878A68`
-- `hkbEventRangeDataArray` : vtable `0x146829AA0`
-- `hkbEventSequencedData` : vtable `0x146845CE0`
-- `hkbEventsFromRangeModifier` : vtable `0x146843F38`
-- `hkbEventsFromRangeModifierInternalState` : vtable `0x146837CB8`
-- `hkbExpressionCondition` : vtable `0x14683C2A8`
-- `hkbExpressionDataArray` : vtable `0x1468380F0`
-- `hkbExtractedMotionViewer` : vtable `0x146A2AE78`
-- `hkbExtractRagdollPoseModifier` : vtable `0x146844D78`
-- `hkbExtrapolatingTransitionEffect` : vtable `0x146845F38`
-- `hkbExtrapolatingTransitionEffectInternalState` : vtable `0x146824228`
-- `hkbFootIkControlsModifier` : vtable `0x14682AEB8`
-- `hkbFootIkDriver` : vtable `0x1468047F0`
-- `hkbFootIkDriverInfo` : vtable `0x1468353E0`
-- `hkbFootIkModifier` : vtable `0x1468440F8`
-- `hkbFootIkSceneModifier` : vtable `0x1468401B8`
-- `hkbFootIkViewer` : vtable `0x146A23DF0`
-- `hkbGenerateBehaviorGraphTask` : vtable `0x146846EE0`
-- `hkbGenerator` : vtable `0x146803BC8`
-- `hkbGeneratorOutputListener` : vtable `0x146877BA8`
-- `hkbGeneratorTransitionEffect` : vtable `0x1468460D0`
-- `hkbGeneratorTransitionEffectInternalState` : vtable `0x146832A10`
-- `hkbGetHandleOnBoneModifier` : vtable `0x146844260`
-- `hkbGetUpModifier` : vtable `0x1468443C8`
-- `hkbGetUpModifierInternalState` : vtable `0x146830290`
-- `hkbGetWorldFromModelModifier` : vtable `0x146844548`
-- `hkbGetWorldFromModelModifierInternalState` : vtable `0x146833708`
-- `hkbGlobalSymbolLinker` : vtable `0x146840160`
-- `hkbGravityModifier` : vtable `0x1468728A0`
-- `hkbHandIkControlsModifier` : vtable `0x146826C78`
-- `hkbHandIkDriver` : vtable `0x146846828`
-- `hkbHandIkDriverInfo` : vtable `0x146824F48`
-- `hkbHandIkFixupSceneModifier` : vtable `0x146840218`
-- `hkbHandIkModifier` : vtable `0x146844668`
-- `hkbHandIkSceneModifier` : vtable `0x1468401E8`
-- `hkbHandle` : vtable `0x146825868`
-- `hkbHoldFromBlendingTransitionEffect` : vtable `0x14687A598`
-- `hkbInternal::hks::ChunkVisitor` : vtable `0x146863728`
-- `hkbInternal::hks::CodeGenerator` : vtable `0x146861058`
-- `hkbInternal::hks::CompilerParseAcceptor` : vtable `0x146860AC0`
-- `hkbInternal::hks::CompilerStateInterface` : vtable `0x1468615F0`
-- `hkbInternal::hks::FrequencyProfiler` : vtable `0x146862CB0`
-- `hkbInternal::hks::GettableProfiler` : vtable `0x146862D00`
-- `hkbInternal::hks::HeapVisualizer` : vtable `0x146864338`
-- `hkbInternal::hks::IProfiler` : vtable `0x146862C70`
-- `hkbInternal::hks::MemoryAllocationsByType` : vtable `0x146864B70`
-- `hkbInternal::hks::netTransport` : vtable `0x146860180`
-- `hkbInternal::hks::netTransportTCPIP` : vtable `0x1468601D8`
-- `hkbInternal::hks::Preprocessor` : vtable `0x146861730`
-- `hkbInternal::hks::Preprocessor::PreprocessorStateProxy` : vtable `0x1468616C0`
-- `hkbInternal::hks::ReachableChunksAreValid` : vtable `0x146863D28`
-- `hkbInternal::hks::SimpleCompilerState` : vtable `0x146861650`
-- `hkbInternal::hks::Visitor` : vtable `0x146863130`
-- `hkbInternal::LuaPlus::LuaStateOutFile` : vtable `0x146860230`
-- `hkbIntEventPayload` : vtable `0x14683C548`
-- `hkbIntVariableSequencedData` : vtable `0x146845D70`
-- `hkbJigglerGroup` : vtable `0x146844830`
-- `hkbJigglerModifier` : vtable `0x146844878`
-- `hkbJigglerModifierInternalState` : vtable `0x146835408`
-- `hkbKeyframeBonesModifier` : vtable `0x14683D458`
-- `hkbLayer` : vtable `0x146841B40`
-- `hkbLayerGenerator` : vtable `0x146841B88`
-- `hkbLayerGeneratorInternalState` : vtable `0x146829B98`
-- `hkbLineDockingTarget` : vtable `0x146826670`
-- `hkbLinkedSymbolInfo` : vtable `0x146870978`
-- `hkbLocalFrameViewer` : vtable `0x146A2B008`
-- `hkBlockStreamAllocator` : vtable `0x1467F36A8`
-- `hkBlockStreamCommandWriter` : vtable `0x1467F0F60`
-- `hkbLookAtIkViewer` : vtable `0x146A2B1B0`
-- `hkbLookAtModifier` : vtable `0x1468449D8`
-- `hkbLookAtModifierInternalState` : vtable `0x146828928`
-- `hkbManualSelectorGenerator` : vtable `0x146842238`
-- `hkbManualSelectorGeneratorInternalState` : vtable `0x146824A38`
-- `hkbManualSelectorTransitionEffect` : vtable `0x146846268`
-- `hkbManualSelectorTransitionEffectInternalState` : vtable `0x146822DD8`
-- `hkbMirroredSkeletonInfo` : vtable `0x146827D90`
-- `hkbMirrorModifier` : vtable `0x146844B38`
-- `hkbModelVectorViewer` : vtable `0x146A2B348`
-- `hkbModifier` : vtable `0x1468295B0`
-- `hkbModifierGenerator` : vtable `0x146842410`
-- `hkbModifierList` : vtable `0x146823458`
-- `hkbModifierWrapper` : vtable `0x14683FFC0`
-- `hkbMoveBoneAttachmentModifier` : vtable `0x146842F38`
-- `hkbMoveCharacterModifier` : vtable `0x146844C58`
-- `hkbMoveCharacterModifierInternalState` : vtable `0x14682ED30`
-- `hkbMultiThreadedAccessRInterface` : vtable `0x1461961A0`
-- `hkbMultiThreadedAccessRWInterface` : vtable `0x14685D608`
-- `hkbNamedEventPayload` : vtable `0x1468221C8`
-- `hkbNamedIntEventPayload` : vtable `0x1468265F8`
-- `hkbNamedRealEventPayload` : vtable `0x146824480`
-- `hkbNamedStringEventPayload` : vtable `0x146828760`
-- `hkbNativeResourceLoader` : vtable `0x146879BA0`
-- `hkbNode` : vtable `0x146803AD0`
-- `hkbNode::BoundVariablesCollector` : vtable `0x1468403C0`
-- `hkbNodeInternalStateInfo` : vtable `0x146803E88`
-- `hkbnpCharacterController` : vtable `0x14685DE98`
-- `hkbnpCharacterProxyController` : vtable `0x14685DBE8`
-- `hkbnpCharacterRigidBodyController` : vtable `0x14685DC98`
-- `hkbnpPhysicsInterface` : vtable `0x14685D7B8`
-- `hkbnpRagdollInterface` : vtable `0x14685D340`
-- `hkbnpRagdollPoweredConstraintController` : vtable `0x14685DD78`
-- `hkbnpRagdollRigidBodyController` : vtable `0x14685DDA8`
-- `hkbnpRagdollScaledSkeleton` : vtable `0x146920E70`
-- `hkbnpRagdollSkeletonRemapData` : vtable `0x146920E48`
-- `hkbnpSerializedRagdollInterface` : vtable `0x146920D68`
-- `hkbParametricMotionGenerator` : vtable `0x1468425F8`
-- `hkbParametricMotionGeneratorViewer` : vtable `0x146A2BB08`
-- `hkbParticleSystemEventPayload` : vtable `0x146875020`
-- `hkbPhysicsInterface` : vtable `0x14685D628`
-- `hkbPinBonesGenerator` : vtable `0x14687A0F8`
-- `hkbPlaneDockingTarget` : vtable `0x1468284F0`
-- `hkbPoseMatchingGenerator` : vtable `0x1468428B0`
-- `hkbPoseMatchingGeneratorInternalState` : vtable `0x146837528`
-- `hkbPoseStoringGeneratorOutputListener` : vtable `0x146872410`
-- `hkbPoseStoringGeneratorOutputListener::StoredPose` : vtable `0x146879F30`
-- `hkbPoseViewer` : vtable `0x146A2B4D8`
-- `hkbPoweredRagdollControlsModifier` : vtable `0x146844F08`
-- `hkbProceduralBlenderGenerator` : vtable `0x146846CC0`
-- `hkbProjectAssetManager` : vtable `0x1468798A0`
-- `hkbProjectData` : vtable `0x1468415C8`
-- `hkbProjectStringData` : vtable `0x14683E838`
-- `hkbRadialSelectorGenerator` : vtable `0x14687A2C0`
-- `hkbRagdollController` : vtable `0x14685DD48`
-- `hkbRagdollDriver` : vtable `0x146803A70`
-- `hkbRagdollInterface` : vtable `0x14685D260`
-- `hkbRagdollSceneModifier` : vtable `0x146846638`
-- `hkbRaiseEventCommand` : vtable `0x146873DD8`
-- `hkBreakableConstraintCinfo` : vtable `0x1467AD078`
-- `hkbRealEventPayload` : vtable `0x146839B48`
-- `hkbRealVariableSequencedData` : vtable `0x146845D10`
-- `hkbRebuildScriptsCommand` : vtable `0x146871E68`
-- `hkbReferencedGeneratorSyncInfo` : vtable `0x14683FE30`
-- `hkbReferencePoseGenerator` : vtable `0x146842A78`
-- `hkbRigidBodyRagdollControlsModifier` : vtable `0x146845148`
-- `hkbRotateCharacterModifier` : vtable `0x146845268`
-- `hkbRotateCharacterModifierInternalState` : vtable `0x14682B168`
-- `hkbSceneModifier` : vtable `0x146840188`
-- `hkbScriptAssetLoader` : vtable `0x146879E90`
-- `hkbScriptCondition` : vtable `0x14683E470`
-- `hkbScriptGenerator` : vtable `0x146842BB0`
-- `hkBsdSocket` : vtable `0x1468036B8`
-- `hkbSenseHandleModifier` : vtable `0x146845388`
-- `hkbSequence` : vtable `0x146845B90`
-- `hkbSequencedData` : vtable `0x146845CB0`
-- `hkbSequenceInternalState` : vtable `0x14682EEB0`
-- `hkbSequenceStringData` : vtable `0x14683FA50`
-- `hkbSetBehaviorCommand` : vtable `0x146870D28`
-- `hkbSetLocalTimeOfClipGeneratorCommand` : vtable `0x1468766E0`
-- `hkbSetNodePropertyCommand` : vtable `0x146871528`
-- `hkbSetSelectedCharacterCommand` : vtable `0x146874928`
-- `hkbSetWordVariableCommand` : vtable `0x146875B78`
-- `hkbSetWorldFromModelModifier` : vtable `0x146845650`
-- `hkbSimulationControlCommand` : vtable `0x146871E08`
-- `hkbSimulationStateInfo` : vtable `0x1468792E0`
-- `hkbSkeletonViewer` : vtable `0x146A2B658`
-- `hkbSkinLoader` : vtable `0x146A2A510`
-- `hkbSpatialQueryInterface` : vtable `0x1461961C0`
-- `hkbStateChooserWrapper` : vtable `0x14682C238`
-- `hkbStateDependentModifier` : vtable `0x14687A478`
-- `hkbStateListener` : vtable `0x14682ED58`
-- `hkbStateMachine` : vtable `0x1468043F0`
-- `hkbStateMachine::EventPropertyArray` : vtable `0x146804380`
-- `hkbStateMachine::StateInfo` : vtable `0x1468043A8`
-- `hkbStateMachine::TransitionInfoArray` : vtable `0x146804358`
-- `hkbStateMachineInternalState` : vtable `0x146831A58`
-- `hkbStringCondition` : vtable `0x146821E98`
-- `hkbStringEventPayload` : vtable `0x14683E9B8`
-- `hkbSymbolIdMap` : vtable `0x14687A9B8`
-- `hkbSymbolLinker` : vtable `0x146840110`
-- `hkbTestIdSelector` : vtable `0x1468735B0`
-- `hkbTimerModifier` : vtable `0x146845770`
-- `hkbTimerModifierInternalState` : vtable `0x146823D08`
-- `hkbTransformVectorModifier` : vtable `0x146845890`
-- `hkbTransformVectorModifierInternalState` : vtable `0x1468282F0`
-- `hkbTransitionEffect` : vtable `0x14683FE58`
-- `hkbTwistModifier` : vtable `0x1468459B0`
-- `hkBufferedStreamReader` : vtable `0x1467FB588`
-- `hkBufferedStreamWriter` : vtable `0x1467FB600`
-- `hkbUpdateCharacterTask` : vtable `0x146846F38`
-- `hkbVariableBindingSet` : vtable `0x146831718`
-- `hkbVariableValueSet` : vtable `0x146803D00`
-- `hkbVerifiable` : vtable `0x14682B380`
-- `hkbWorld` : vtable `0x1468400E0`
-- `hkbWorldFromModelViewer` : vtable `0x146A2B7C8`
-- `hkbWorldListener` : vtable `0x146A23C70`
-- `hkbWorldViewerBase` : vtable `0x146A2BED8`
-- `hkcdConvexCellsTree3D` : vtable `0x14687D1C0`
-- `hkcdConvexCellsTree3D::Data` : vtable `0x14687D198`
-- `hkcdConvexHullFaceOptimizer` : vtable `0x14687AB10`
-- `hkcdDynamicAabbTree` : vtable `0x14687F2B0`
-- `hkcdGsk_Vector4ShapeInterface` : vtable `0x146880490`
-- `hkcdGskBase::ShapeInterface` : vtable `0x146791A40`
-- `hkcdNewCellsCollection` : vtable `0x14687D140`
-- `hkcdPlanarCsgOperand` : vtable `0x14687C600`
-- `hkcdPlanarEntity` : vtable `0x14687BF60`
-- `hkcdPlanarGeometry` : vtable `0x14687CD08`
-- `hkcdPlanarGeometry::VertexStorage` : vtable `0x14687CCE0`
-- `hkcdPlanarGeometryPlanesCollection` : vtable `0x14687CC98`
-- `hkcdPlanarGeometryPolygonCollection` : vtable `0x14687CC70`
-- `hkcdPlanarSolid` : vtable `0x14687CBE0`
-- `hkcdPlanarSolid::ArrayMgr` : vtable `0x14687CFC0`
-- `hkcdPlanarSolid::NodeStorage` : vtable `0x14687BB48`
-- `hkcdShape` : vtable `0x1467A4A08`
-- `hkcdSimdTree` : vtable `0x146785D50`
-- `hkcdSimdTree::BuildContext` : vtable `0x146786CC0`
-- `hkcdSimdTree::IParallelBuild::IRunnable` : vtable `0x146880798`
-- `hkcdSimdTree::LeafCollector` : vtable `0x146785D30`
-- `hkcdSimdTree::PairCollector` : vtable `0x1467895B8`
-- `hkcdSimdTreeUtils::Build::EmptyRunnable` : vtable `0x1468807B8`
-- `hkcdSimdTreeUtils::Build::IRefit` : vtable `0x1468807D8`
-- `hkcdSimdTreeUtils::Build::Task` : vtable `0x146880800`
-- `hkcdStaticAabbTree` : vtable `0x14687F538`
-- `hkCommandRouter` : vtable `0x146889CE0`
-- `hkCompatFormats` : vtable `0x146A0A880`
-- `hkCompatFormats::ReadFormat` : vtable `0x146A0AAB8`
-- `hkConstraintChainCinfo` : vtable `0x1467A8918`
-- `hkConstraintCinfo` : vtable `0x1467A8358`
-- `hkContainerDebugAllocator::Allocator` : vtable `0x1467F09D8`
-- `hkContainerResourceMap` : vtable `0x1467F3830`
-- `hkContainerTempAllocator::Allocator` : vtable `0x1467F0958`
-- `hkCrc32StreamWriter` : vtable `0x146A27298`
-- `hkDebugCommandProcessor` : vtable `0x146778990`
-- `hkDebugDisplay` : vtable `0x146888DE0`
-- `hkDebugDisplayHandler` : vtable `0x146888EC0`
-- `hkDebugDisplayProcess` : vtable `0x146889040`
-- `hkDefaultCompoundMeshBody` : vtable `0x1468847A8`
-- `hkDefaultCompoundMeshShape` : vtable `0x146886290`
-- `hkDefaultError` : vtable `0x1467FB7A0`
-- `hkDefaultImage` : vtable `0x146887F70`
-- `hkDefaultMeshMaterialRegistry` : vtable `0x146A2A5A8`
-- `hkDefaultTaskQueue` : vtable `0x1467F2B00`
-- `hkDefaultTaskQueue::EmptyTask` : vtable `0x1467F2AD0`
-- `hkDefaultTaskQueueEx::ExecutionContext` : vtable `0x1467F2BB8`
-- `hkDisplayAABB` : vtable `0x1468893F8`
-- `hkDisplayBox` : vtable `0x1468895D0`
-- `hkDisplayCapsule` : vtable `0x146889290`
-- `hkDisplayCone` : vtable `0x1468894F8`
-- `hkDisplayConvex` : vtable `0x1468893B8`
-- `hkDisplayCylinder` : vtable `0x146889478`
-- `hkDisplayGeometry` : vtable `0x146889250`
-- `hkDisplayGeometryBuilder` : vtable `0x146A2AD68`
-- `hkDisplayMesh` : vtable `0x146889C60`
-- `hkDisplayPlane` : vtable `0x146889538`
-- `hkDisplaySemiCircle` : vtable `0x1468894B8`
-- `hkDisplaySerializeIStream` : vtable `0x146889348`
-- `hkDisplaySerializeOStream` : vtable `0x14688A038`
-- `hkDisplaySphere` : vtable `0x146889370`
-- `hkDisplayTaperedCapsule` : vtable `0x146889CA0`
-- `hkDisplayWireframe` : vtable `0x146889438`
-- `hkDrawUtil` : vtable `0x146A2C048`
-- `hkDynamicLibrary` : vtable `0x146A26FC0`
-- `hkError` : vtable `0x146074250`
-- `hkErrStream` : vtable `0x1467EFBE0`
-- `hkFileSystem` : vtable `0x1460743B8`
-- `hkFileSystem::Iterator::Impl` : vtable `0x1467EFAB0`
-- `hkFileSystem::Watcher` : vtable `0x1467EFAE0`
-- `hkFixedBlockStreamAllocator` : vtable `0x1467F3718`
-- `hkFixedConstraintCinfo` : vtable `0x1467AA7D8`
-- `hkForwardingDisplayGeometryBuilder` : vtable `0x146A2ADB0`
-- `hkGenericConstraintCinfo` : vtable `0x1467AA510`
-- `hkGeometry` : vtable `0x14677A438`
-- `hkGeometryUtils::IVertices` : vtable `0x146785D00`
-- `hkgpCgoInternal::ICollapse` : vtable `0x146888BE0`
-- `hkgpCgoInternal::UpdateEdgesTask` : vtable `0x146888C20`
-- `hkgpConvexHull` : vtable `0x146887FF0`
-- `hkgpIndexedMesh` : vtable `0x1468884D8`
-- `hkgpIndexedMesh::EdgeBarrier` : vtable `0x146888BC0`
-- `hkgpIndexedMesh::IEdgeCollapse` : vtable `0x146888498`
-- `hkgpIndexedMesh::ITriangleRemoval` : vtable `0x146888470`
-- `hkgpIndexedMesh::IVertexRemoval` : vtable `0x146888450`
-- `hkgpIndexedMeshInternals::DefaultEdgeCollapseInterface` : vtable `0x146888508`
-- `hkgpJobQueue::IJob` : vtable `0x1468888B8`
-- `hkgpMesh` : vtable `0x146888810`
-- `hkgpMesh::ExternShape` : vtable `0x1468887E0`
-- `hkgpMesh::IConvexOverlap` : vtable `0x146888728`
-- `hkgpMesh::IConvexOverlap::IConvexShape` : vtable `0x146888780`
-- `hkgpMesh::TriangleShape` : vtable `0x1468887B0`
-- `hkgpTriangulatorBase` : vtable `0x14685D010`
-- `hkHardwareInfo` : vtable `0x1467F2CC8`
-- `hkHingeConstraintCinfo` : vtable `0x1467A9630`
-- `hkHingeLimitsConstraintCinfo` : vtable `0x1467A9BF0`
-- `hkIArchive` : vtable `0x1467F29F8`
-- `hkImage` : vtable `0x146887F30`
-- `hkIndexedTransformSet` : vtable `0x1468877C8`
-- `hkInplaceStreamReader` : vtable `0x1467FD170`
-- `hkIstream` : vtable `0x1467FAB78`
-- `hkLifoAllocator` : vtable `0x1467EEBB0`
-- `hkLimitedHingeConstraintCinfo` : vtable `0x1467AAD50`
-- `hkLoader` : vtable `0x14691E308`
-- `hkLocalFrame` : vtable `0x1467EA760`
-- `hkLocalFrameCollector` : vtable `0x146846E40`
-- `hkLocalFrameGroup` : vtable `0x1467E1B20`
-- `hkLog::MultiOutput` : vtable `0x1467FAC58`
-- `hkLog::Output` : vtable `0x1467FABD8`
-- `hkLog::PrintOutput` : vtable `0x1467FAD18`
-- `hkLog::Raii::CaptureOutput` : vtable `0x1467EEB38`
-- `hkLog::Registry` : vtable `0x1467FAD58`
-- `hkLog::Registry::RegOutput` : vtable `0x1467FAD80`
-- `hkLog::TextOutput` : vtable `0x1467FAC18`
-- `hkMalleableConstraintCinfo` : vtable `0x1467AA248`
-- `hkMallocAllocator` : vtable `0x1467FB998`
-- `hkMemoryAllocator` : vtable `0x1467EDD60`
-- `hkMemoryMeshBody` : vtable `0x146885DC8`
-- `hkMemoryMeshMaterial` : vtable `0x146887288`
-- `hkMemoryMeshShape` : vtable `0x1468871C0`
-- `hkMemoryMeshSystem` : vtable `0x146A2CA60`
-- `hkMemoryMeshTexture` : vtable `0x146887590`
-- `hkMemoryMeshTexture::Sampler` : vtable `0x146887A78`
-- `hkMemoryMeshVertexBuffer` : vtable `0x146884428`
-- `hkMemoryResourceContainer` : vtable `0x1467E32F8`
-- `hkMemoryResourceHandle` : vtable `0x1467E8010`
-- `hkMemorySnapshotProcess` : vtable `0x146889F08`
-- `hkMemoryStreamReader` : vtable `0x1467FD1F8`
-- `hkMemorySystem` : vtable `0x1467F35D0`
-- `hkMemoryTracker` : vtable `0x146934DB0`
-- `hkMemoryTrackStreamReader` : vtable `0x1467F4088`
-- `hkMemoryTrackStreamWriter` : vtable `0x1467F0898`
-- `hkMeshBody` : vtable `0x1468876F8`
-- `hkMeshMaterial` : vtable `0x146884D70`
-- `hkMeshMaterialRegistry` : vtable `0x146A2A538`
-- `hkMeshShape` : vtable `0x146886EB8`
-- `hkMeshSystem` : vtable `0x146A2C9A8`
-- `hkMeshTexture` : vtable `0x146885450`
-- `hkMeshTexture::Sampler` : vtable `0x146887EF0`
-- `hkMeshVertexBuffer` : vtable `0x146884610`
-- `hkMonitorStreamAnalyzer::Node` : vtable `0x1467FA228`
-- `hkMonitorStreamAnalyzer::NodeBase` : vtable `0x1467FA210`
-- `hkMonitorStreamAnalyzer::Tree` : vtable `0x1467FA240`
-- `hkMonitorStreamColorTable` : vtable `0x1467E9868`
-- `hkMonitorStreamContainer` : vtable `0x1467E2E68`
-- `hkMonitorStreamParser::Node` : vtable `0x14693E6B8`
-- `hkMonitorStreamParser::NodeBase` : vtable `0x14693E6A0`
-- `hkMonitorStreamStringMap` : vtable `0x1467E59D0`
-- `hkMonitorStreamTypeMap` : vtable `0x1467E3860`
-- `hkMoppBvTreeShapeBase` : vtable `0x1467A6718`
-- `hkMultipleVertexBuffer` : vtable `0x1468877F0`
-- `hkNiTriStripsShape` : vtable `0x1467CA860`
-- `hkNormalTriangleShape` : vtable `0x1467A5098`
-- `hknp1dAngularFollowCam` : vtable `0x1467871D8`
-- `hknpAction` : vtable `0x145E76EC0`
-- `hknpActionManager` : vtable `0x146789870`
-- `hknpAddActiveBodyPairsTask` : vtable `0x146788B30`
-- `hknpAllHitsCollector` : vtable `0x145EC9860`
-- `hknpAllShapeViewer` : vtable `0x146A23780`
-- `hknpAnimatedShapeSurfaceVelocityModifier` : vtable `0x146779030`
-- `hknpAnyHitCollector` : vtable `0x145F0A490`
-- `hknpApiCommandProcessor` : vtable `0x146778BD0`
-- `hknpArrayAction` : vtable `0x1467787E8`
-- `hknpBackfaceCollisionModifier` : vtable `0x146968DD8`
-- `hknpBallGun` : vtable `0x14676E580`
-- `hknpBinaryAction` : vtable `0x146769F50`
-- `hknpBodyData` : vtable `0x146778870`
-- `hknpBodyIdViewer` : vtable `0x1467CC8C0`
-- `hknpBodyQuality` : vtable `0x14676DA78`
-- `hknpBodyQualityLibrary` : vtable `0x146770F00`
-- `hknpBodyReference` : vtable `0x146777D98`
-- `hknpBoundingRadiusViewer` : vtable `0x1467CC9A0`
-- `hknpBoxShape` : vtable `0x146778258`
-- `hknpBreakableConstraintData` : vtable `0x14676C818`
-- `hknpBroadPhase` : vtable `0x1467891F8`
-- `hknpBroadPhaseConfig` : vtable `0x14676E6D8`
-- `hknpBroadphaseTriggerCollisionDetector` : vtable `0x1467793B0`
-- `hknpBroadPhaseViewer` : vtable `0x1467CC600`
-- `hknpBSBpPairViewer` : vtable `0x146A23B40`
-- `hknpBSBroadPhaseConfig` : vtable `0x146977210`
-- `hknpBSCharacterProxy` : vtable `0x146A25258`
-- `hknpBSCharacterRigidBody` : vtable `0x146A25728`
-- `hknpBSCustomCollisionFilter` : vtable `0x145ECED20`
-- `hknpBSMaterial` : vtable `0x14677A460`
-- `hknpBSMaterialProperties` : vtable `0x145F29388`
-- `hknpBSMoveLimitModifier` : vtable `0x14696E7D0`
-- `hknpBSShapeCodec` : vtable `0x146968E68`
-- `hknpBSWorld` : vtable `0x146968BE8`
-- `hknpBuildConstraintJacobiansTask` : vtable `0x146791500`
-- `hknpCapsuleCapsuleConvexConvexManifoldGenerator` : vtable `0x146779240`
-- `hknpCapsuleShape` : vtable `0x146778368`
-- `hknpCellViewer` : vtable `0x1467CC6E8`
-- `hknpCharacterContext` : vtable `0x14677AA80`
-- `hknpCharacterProxy` : vtable `0x14688A390`
-- `hknpCharacterProxyCinfo` : vtable `0x14676EC78`
-- `hknpCharacterProxyInternals::QueryCollector` : vtable `0x14688A3B8`
-- `hknpCharacterProxyListener` : vtable `0x1467CCF58`
-- `hknpCharacterProxyViewer` : vtable `0x1467CD048`
-- `hknpCharacterProxyViewer::CharacterProxyListener` : vtable `0x1467CCFD0`
-- `hknpCharacterRigidBody` : vtable `0x146786FD0`
-- `hknpCharacterRigidBodyCinfo` : vtable `0x1467719D8`
-- `hknpCharacterRigidBodyListener` : vtable `0x1469758C0`
-- `hknpCharacterState` : vtable `0x146786F20`
-- `hknpCharacterStateClimbing` : vtable `0x146786F78`
-- `hknpCharacterStateInAir` : vtable `0x146790CA0`
-- `hknpCharacterStateJumping` : vtable `0x146790CF8`
-- `hknpCharacterStateManager` : vtable `0x14677B720`
-- `hknpCharacterStateOnGround` : vtable `0x146790C48`
-- `hknpCircularSurfaceVelocity` : vtable `0x14676AD60`
-- `hknpCleanInactiveCachesTask` : vtable `0x146788A58`
-- `hknpClosestHitCollector` : vtable `0x145E4C3B8`
-- `hknpClosestUniqueBodyIdHitCollector` : vtable `0x1469725B8`
-- `hknpCollideSyncTask` : vtable `0x146788CC0`
-- `hknpCollisionCacheStatsViewer` : vtable `0x1467CD570`
-- `hknpCollisionDetector` : vtable `0x146778AF0`
-- `hknpCollisionFilter` : vtable `0x145ECEC90`
-- `hknpCollisionQueryCollector` : vtable `0x145E4C378`
-- `hknpCollisionSkinViewer` : vtable `0x1467CD360`
-- `hknpCollisionSkinViewer::ExpandableGeometry` : vtable `0x1467CD338`
-- `hknpCompositeCollisionDetector` : vtable `0x146778B20`
-- `hknpCompositeCompositeCollisionDetector` : vtable `0x146779280`
-- `hknpCompositeEdgeWeldingViewer` : vtable `0x1467CD768`
-- `hknpCompositeQueryAabbViewer` : vtable `0x1467CCB78`
-- `hknpCompositeShape` : vtable `0x14676E350`
-- `hknpCompoundShape` : vtable `0x146769640`
-- `hknpCompoundShapeBase` : vtable `0x14676F7A0`
-- `hknpCompoundShapeInternalsKeyMask` : vtable `0x146786820`
-- `hknpCompoundShapeKeyMask` : vtable `0x1467867B0`
-- `hknpCompressedMeshShape` : vtable `0x146776690`
-- `hknpCompressedMeshShapeCinfo` : vtable `0x14677A488`
-- `hknpCompressedMeshShapeData` : vtable `0x146785DA8`
-- `hknpCompressedMeshShapeInternals::KeyMask` : vtable `0x146785DD0`
-- `hknpConstraintAtomSolver` : vtable `0x146779528`
-- `hknpConstraintCollisionFilter` : vtable `0x146786A58`
-- `hknpConstraintForceEventCreator` : vtable `0x1467793E0`
-- `hknpConstraintForceExceededEventCreator` : vtable `0x146779470`
-- `hknpConstraintSolver` : vtable `0x146778AB0`
-- `hknpConstraintViewer` : vtable `0x1467CC130`
-- `hknpContactConstraintSolver` : vtable `0x14677AAA8`
-- `hknpContactImpulseClippedEventCreator` : vtable `0x146778CD0`
-- `hknpContactImpulseEventCreator` : vtable `0x146778D60`
-- `hknpConvexCompositeCollisionDetector` : vtable `0x1467791B0`
-- `hknpConvexConvexCollisionDetector` : vtable `0x146789100`
-- `hknpConvexConvexManifoldGenerator` : vtable `0x146779200`
-- `hknpConvexConvexShapeBaseInterface` : vtable `0x146791A60`
-- `hknpConvexPolytopeShape` : vtable `0x146778148`
-- `hknpConvexPolytopeShape::Connectivity` : vtable `0x14676F258`
-- `hknpConvexShape` : vtable `0x145EDEBA8`
-- `hknpDeactivationViewer` : vtable `0x1467CC7D0`
-- `hknpDebrisCdClosestHitCollector` : vtable `0x146789170`
-- `hknpDebrisCompositeCollisionDetector` : vtable `0x146779360`
-- `hknpDebrisConvexManifoldGenerator` : vtable `0x146779320`
-- `hknpDebrisShape` : vtable `0x146778478`
-- `hknpDecoratorShape` : vtable `0x14676DDC0`
-- `hknpDefaultBroadPhaseConfig` : vtable `0x14676FB70`
-- `hknpDefaultCompressedMeshShapeCinfo` : vtable `0x14677A4E8`
-- `hknpDefaultExternMeshShapeGeometry` : vtable `0x146777250`
-- `hknpDefaultHeightFieldGeometry` : vtable `0x14676A0D0`
-- `hknpDefaultModifierSet` : vtable `0x146779500`
-- `hknpDefaultViewerColorScheme` : vtable `0x1467CC100`
-- `hknpDestructionShapeProperties` : vtable `0x146787188`
-- `hknpDisableCollisionFilter` : vtable `0x14676DB20`
-- `hknpDummyShape` : vtable `0x146775280`
-- `hknpDynamicCompoundShapeData` : vtable `0x1467867F8`
-- `hknpDynamicCompoundShapeKeyMask` : vtable `0x146786868`
-- `hknpDynamicSpaceSplitter` : vtable `0x14677BB48`
-- `hknpEaseConstraintsAction` : vtable `0x1469350A0`
-- `hknpEstimatedNumShapeKeysViewer` : vtable `0x1467CD668`
-- `hknpEventDispatcher` : vtable `0x146788560`
-- `hknpEventMergeAndDispatcherMultipleFrames` : vtable `0x1467885A8`
-- `hknpExternMeshShape` : vtable `0x146778038`
-- `hknpExternMeshShapeBuildContext` : vtable `0x146786CE0`
-- `hknpExternMeshShapeData` : vtable `0x146786D00`
-- `hknpExternMeshShapeGeometry` : vtable `0x1467699F0`
-- `hknpFaceClipConvexConvexManifoldGenerator` : vtable `0x1467890C0`
-- `hknpFinalizeNarrowPhaseGridTask` : vtable `0x1467889A0`
-- `hknpFinalizeNarrowPhasePairsTask` : vtable `0x146788898`
-- `hknpFirstPersonCharacter` : vtable `0x14676C110`
-- `hknpFirstPersonGun` : vtable `0x14676B1F8`
-- `hknpFixedClosestHitCollector` : vtable `0x146971BA0`
-- `hknpFlippedGetClosestPointsQueryCollector` : vtable `0x146785E10`
-- `hknpFlippedShapeCastQueryCollector` : vtable `0x146787418`
-- `hknpGlobals` : vtable `0x14678F1F8`
-- `hknpGravityGun` : vtable `0x14676FDB0`
-- `hknpGridSpaceSplitter` : vtable `0x14677BB20`
-- `hknpGroupCollisionFilter` : vtable `0x1467751C0`
-- `hknpGunProjectile` : vtable `0x146785C50`
-- `hknpHeightFieldBoundingVolume` : vtable `0x146785B80`
-- `hknpHeightFieldGeometry` : vtable `0x146771600`
-- `hknpHeightFieldShape` : vtable `0x146776EA8`
-- `hknpHybridBPTreeVsTreeTask` : vtable `0x146791BB8`
-- `hknpHybridBpUpdateDirtyBodiesTask` : vtable `0x146791B10`
-- `hknpHybridBpUpdateTreeTask` : vtable `0x146791B68`
-- `hknpHybridBroadPhase` : vtable `0x1467892E0`
-- `hknpHybridBroadphaseFinishQueryTask` : vtable `0x146791C28`
-- `hknpHybridBroadphaseFinishUpdateTask` : vtable `0x146791CB8`
-- `hknpInternalCommandProcessor` : vtable `0x146778C10`
-- `hknpLinearSurfaceVelocity` : vtable `0x14675CC38`
-- `hknpLodManager` : vtable `0x14677BB90`
-- `hknpLodMeshShape` : vtable `0x146777F28`
-- `hknpLodShape` : vtable `0x146777E18`
-- `hknpMalleableConstraintData` : vtable `0x146776110`
-- `hknpManifoldEventCreator` : vtable `0x1467790C0`
-- `hknpManifoldViewer` : vtable `0x1467CC2B8`
-- `hknpManifoldViewerBase` : vtable `0x1467CEB70`
-- `hknpManifoldViewerBase::WorldContext` : vtable `0x1467CEC38`
-- `hknpMaskedShape` : vtable `0x1467703D0`
-- `hknpMaskedShape::MaskWrapper` : vtable `0x14676FD70`
-- `hknpMassChangerModifier` : vtable `0x146778DF0`
-- `hknpMassPropertiesViewer` : vtable `0x1467CC4C8`
-- `hknpMaterial` : vtable `0x14675CB40`
-- `hknpMaterialData` : vtable `0x146778848`
-- `hknpMaterialLibrary` : vtable `0x14675CB68`
-- `hknpMaterialPalette` : vtable `0x146776940`
-- `hknpModifier` : vtable `0x1460742C8`
-- `hknpMotionIdViewer` : vtable `0x1467CCE78`
-- `hknpMotionPropertiesData` : vtable `0x146773950`
-- `hknpMotionPropertiesLibrary` : vtable `0x146776AF8`
-- `hknpMotionTrailViewer` : vtable `0x1467CCA90`
-- `hknpMotionWeldingModifier` : vtable `0x146779190`
-- `hknpMountedBallGun` : vtable `0x146786E88`
-- `hknpMultiThreadedShapeViewer` : vtable `0x14677AFE8`
-- `hknpMultithreadedSimulation` : vtable `0x146788800`
-- `hknpNeighborWeldingModifier` : vtable `0x146779170`
-- `hknpNullShapeTagCodec` : vtable `0x1467873D8`
-- `hknpPairCollisionFilter` : vtable `0x146777DC0`
-- `hknpPhysicsSceneData` : vtable `0x1467871B0`
-- `hknpPhysicsSystem` : vtable `0x146779DE0`
-- `hknpPhysicsSystemData` : vtable `0x145E775B8`
-- `hknpPostCollideTask` : vtable `0x146779688`
-- `hknpPostSolveTask` : vtable `0x1467796F0`
-- `hknpPrepareConstraintsTask` : vtable `0x1467914A8`
-- `hknpPrepareNarrowPhasePairsTask` : vtable `0x146791358`
-- `hknpPrepareNarrowPhaseTask` : vtable `0x146791288`
-- `hknpPreSolveTask` : vtable `0x146779620`
-- `hknpProcessContext` : vtable `0x1467BA580`
-- `hknpProcessContextListener` : vtable `0x14678F4F0`
-- `hknpProcessNarrowPhaseGridTask` : vtable `0x146788840`
-- `hknpProcessNarrowPhasePairsTask` : vtable `0x1467918F8`
-- `hknpProjectileGun` : vtable `0x14676A880`
-- `hknpRagdoll` : vtable `0x1467CF3C8`
-- `hknpRagdollController` : vtable `0x146933F28`
-- `hknpRagdollData` : vtable `0x1467CF398`
-- `hknpRagdollKeyFrameHierarchyController` : vtable `0x146933F58`
-- `hknpRagdollMotorController` : vtable `0x146933EF8`
-- `hknpRefMassDistribution` : vtable `0x14676FC70`
-- `hknpRefMaterial` : vtable `0x14676C5D8`
-- `hknpRefWorldCinfo` : vtable `0x14676EAE0`
-- `hknpRestitutionModifier` : vtable `0x146778F10`
-- `hknpSafeEaseConstraintsAction` : vtable `0x146977830`
-- `hknpScaledConvexShape` : vtable `0x146773840`
-- `hknpScaledConvexShapeBase` : vtable `0x146772A60`
-- `hknpSetShapeKeyACdDetector` : vtable `0x146778B70`
-- `hknpShape` : vtable `0x145EDEA98`
-- `hknpShapeKeyArrayCacheCdDetector` : vtable `0x146778BA0`
-- `hknpShapeKeyMask` : vtable `0x146773370`
-- `hknpShapeManager` : vtable `0x14677B9D0`
-- `hknpShapeMassProperties` : vtable `0x14676ACF8`
-- `hknpShapeScalingUtil` : vtable `0x14697CFE0`
-- `hknpShapeTagCodec` : vtable `0x1467787A8`
-- `hknpShapeViewer` : vtable `0x14677AE78`
-- `hknpShapeViewerImpl::AddDisplayGroupTask` : vtable `0x14677B1F8`
-- `hknpShapeViewerImpl::BuildDisplayGeometriesTask` : vtable `0x14677B150`
-- `hknpShapeViewerImpl::FlushTransformUpdateTask` : vtable `0x14677B370`
-- `hknpShapeViewerImpl::ShapeDisplayGeometry` : vtable `0x14677B128`
-- `hknpShapeViewerImpl::UpdateDisplayGroupsTask` : vtable `0x14677B288`
-- `hknpSignedDistanceFieldCollisionDetector` : vtable `0x1467792D0`
-- `hknpSimpleShapeViewer` : vtable `0x14677B4B8`
-- `hknpSimulation` : vtable `0x146778C50`
-- `hknpSingleCellSpaceSplitter` : vtable `0x14677BAF8`
-- `hknpSingleThreadedSimulation` : vtable `0x146778C90`
-- `hknpSingleThreadedSolverData` : vtable `0x146791108`
-- `hknpSoftContactModifier` : vtable `0x146778FA0`
-- `hknpSolveFinalizeTask` : vtable `0x146788C50`
-- `hknpSolverData` : vtable `0x1467910C0`
-- `hknpSolverFactoryTask` : vtable `0x146788BD0`
-- `hknpSolverSchedulerTask` : vtable `0x146791650`
-- `hknpSolverTask` : vtable `0x146791770`
-- `hknpSortFinalizeNarrowPhasePairsTask` : vtable `0x146788920`
-- `hknpSpaceSplitter` : vtable `0x14677BAD0`
-- `hknpSphereShape` : vtable `0x146778588`
-- `hknpSpringAction` : vtable `0x14676CDF8`
-- `hknpStreamContactSolver` : vtable `0x14677AC10`
-- `hknpStreamContactSolverBase` : vtable `0x14677AB58`
-- `hknpSurfaceVelocity` : vtable `0x14675CC08`
-- `hknpSurfaceVelocityModifier` : vtable `0x146788F48`
-- `hknpTaskGraph` : vtable `0x146779598`
-- `hknpTriangleShape` : vtable `0x146778698`
-- `hknpTriangleWeldingModifier` : vtable `0x146779150`
-- `hknpTriggerModifier` : vtable `0x146778E80`
-- `hknpTyremarksInfo` : vtable `0x146778898`
-- `hknpTyremarksWheel` : vtable `0x146787230`
-- `hknpUnaryAction` : vtable `0x145E76F20`
-- `hknpUniqueBodyIdHitCollector` : vtable `0x146972578`
-- `hknpVehicleAerodynamics` : vtable `0x1467759E0`
-- `hknpVehicleBrake` : vtable `0x146777708`
-- `hknpVehicleData` : vtable `0x146787258`
-- `hknpVehicleDefaultAerodynamics` : vtable `0x146776B98`
-- `hknpVehicleDefaultAnalogDriverInput` : vtable `0x146776AA0`
-- `hknpVehicleDefaultBrake` : vtable `0x14676EB40`
-- `hknpVehicleDefaultEngine` : vtable `0x14676C980`
-- `hknpVehicleDefaultSteering` : vtable `0x14676F3C0`
-- `hknpVehicleDefaultSuspension` : vtable `0x146770FE0`
-- `hknpVehicleDefaultTransmission` : vtable `0x146772C18`
-- `hknpVehicleDefaultVelocityDamper` : vtable `0x146771060`
-- `hknpVehicleDriverInput` : vtable `0x14676AB20`
-- `hknpVehicleDriverInputAnalogStatus` : vtable `0x146775888`
-- `hknpVehicleDriverInputStatus` : vtable `0x146777B88`
-- `hknpVehicleEngine` : vtable `0x14676B378`
-- `hknpVehicleInstance` : vtable `0x146772320`
-- `hknpVehicleLinearCastWheelCollide` : vtable `0x1467778B8`
-- `hknpVehicleRayCastWheelCollide` : vtable `0x1467740E8`
-- `hknpVehicleSteering` : vtable `0x14676E038`
-- `hknpVehicleSuspension` : vtable `0x14676B190`
-- `hknpVehicleTransmission` : vtable `0x146769DD0`
-- `hknpVehicleVelocityDamper` : vtable `0x146770340`
-- `hknpVehicleViewer` : vtable `0x1467CD1C8`
-- `hknpVehicleWheelCollide` : vtable `0x1467733B0`
-- `hknpVehicleWheelCollide::WheelHitCollector` : vtable `0x14678F5F8`
-- `hknpViewer` : vtable `0x14678F530`
-- `hknpViewerColorScheme` : vtable `0x1467BA550`
-- `hknpWeldingModifier` : vtable `0x146778A90`
-- `hknpWeldingTriangleViewer` : vtable `0x1467CC3C8`
-- `hknpWideBroadPhase` : vtable `0x1467894D0`
-- `hknpWideBroadPhaseTaskBase` : vtable `0x1467895E8`
-- `hknpWideBroadPhaseTasks::CollideTrees` : vtable `0x1467896B0`
-- `hknpWideBroadPhaseTasks::Finalize` : vtable `0x146789720`
-- `hknpWideBroadPhaseTasks::Update` : vtable `0x146789640`
-- `hknpWorld` : vtable `0x146778928`
-- `hknpWorldSnapshot` : vtable `0x1467788D8`
-- `hknpWorldSnapshotViewer` : vtable `0x1467CCCE0`
-- `hknpWorldTask` : vtable `0x1467795C8`
-- `hkOArchive` : vtable `0x1467F29D0`
-- `hkObjectResource` : vtable `0x1467FC350`
-- `hkOstream` : vtable `0x1467F0870`
-- `hkp6DofConstraintData` : vtable `0x146782990`
-- `hkpAabbCastCollector` : vtable `0x1467C8B80`
-- `hkpAabbPhantom` : vtable `0x146798568`
-- `hkPackedNiTriStripsData` : vtable `0x1467A4DA0`
-- `hkPackedNiTriStripsShape` : vtable `0x1467A4F68`
-- `hkpAction` : vtable `0x14679A3D0`
-- `hkpAngularDashpotAction` : vtable `0x1467B6F58`
-- `hkpAngularFrictionConstraintData` : vtable `0x146791D08`
-- `hkParserBuffer` : vtable `0x146802AA0`
-- `hkpBallAndSocketConstraintData` : vtable `0x146783E28`
-- `hkpBallGun` : vtable `0x1467B8898`
-- `hkpBallSocketChainData` : vtable `0x146799A18`
-- `hkpBinaryAction` : vtable `0x14679D888`
-- `hkpBoxBoxAgent` : vtable `0x1467C8468`
-- `hkpBoxMotion` : vtable `0x146799FD0`
-- `hkpBoxShape` : vtable `0x1467BF588`
-- `hkpBreakableBody` : vtable `0x14679DC00`
-- `hkpBreakableBody::Controller` : vtable `0x146797C70`
-- `hkpBreakableConstraintData` : vtable `0x14679C2B8`
-- `hkpBreakableMaterial` : vtable `0x14679D930`
-- `hkpBreakableMultiMaterial` : vtable `0x14679D9C0`
-- `hkpBreakableMultiMaterial::InverseMapping` : vtable `0x1467C6CE8`
-- `hkpBreakableShape` : vtable `0x14679CBC0`
-- `hkpBroadPhase` : vtable `0x1467C7840`
-- `hkpBroadPhaseBorder` : vtable `0x1467C71F0`
-- `hkpBroadPhaseBorderListener` : vtable `0x14679E258`
-- `hkpBroadPhaseCastCollector` : vtable `0x14679E188`
-- `hkpBroadPhaseListener` : vtable `0x14679E020`
-- `hkpBvAgent` : vtable `0x14679FE88`
-- `hkpBvCompressedMeshAgent` : vtable `0x1467C8BC0`
-- `hkpBvCompressedMeshShape` : vtable `0x1467C65D0`
-- `hkpBvCompressedMeshShapeGc` : vtable `0x1467CDEB8`
-- `hkpBvShape` : vtable `0x1467C4FE0`
-- `hkpBvTreeAgent` : vtable `0x1467C8508`
-- `hkpBvTreeAgent::LinearCastAabbCastCollector` : vtable `0x1467C8BA0`
-- `hkpBvTreeShape` : vtable `0x1467C1668`
-- `hkpBvTreeStreamAgent` : vtable `0x1467C86D8`
-- `hkpCachingShapePhantom` : vtable `0x14679B628`
-- `hkpCallbackConstraintMotor` : vtable `0x1467819F8`
-- `hkpCapsuleCapsuleAgent` : vtable `0x1467C91A0`
-- `hkpCapsuleShape` : vtable `0x1467C1198`
-- `hkpCapsuleTriangleAgent` : vtable `0x1467C9240`
-- `hkpCdBodyPairCollector` : vtable `0x14679FDE8`
-- `hkpCdPointCollector` : vtable `0x14679FD30`
-- `hkpCharacterControllerCinfo` : vtable `0x1467B7050`
-- `hkpCharacterMotion` : vtable `0x146789ED0`
-- `hkpCharacterProxyCinfo` : vtable `0x1467B7448`
-- `hkpCharacterRigidBodyCinfo` : vtable `0x1467B7920`
-- `hkpClosestCdPointCollector` : vtable `0x1467C7DD0`
-- `hkpClosestRayHitCollector` : vtable `0x1467CBB60`
-- `hkpCogWheelConstraintData` : vtable `0x1467858D8`
-- `hkpCollidableCollidableFilter` : vtable `0x146798778`
-- `hkpCollisionAgent` : vtable `0x14679FD58`
-- `hkpCollisionCallbackUtil` : vtable `0x14679E2D8`
-- `hkpCollisionDispatcher` : vtable `0x1467C6D50`
-- `hkpCollisionFilter` : vtable `0x1467B7650`
-- `hkpCollisionFilterList` : vtable `0x1467C0C60`
-- `hkpCompressedMeshShape` : vtable `0x1467B25C0`
-- `hkpCompressedSampledHeightFieldShape` : vtable `0x1467C4E20`
-- `hkpConstrainedSystemFilter` : vtable `0x1467B74E0`
-- `hkpConstraintChainData` : vtable `0x14679CE50`
-- `hkpConstraintChainInstance` : vtable `0x14679D8E0`
-- `hkpConstraintChainInstanceAction` : vtable `0x14679AB50`
-- `hkpConstraintCollisionFilter` : vtable `0x1467C6B20`
-- `hkpConstraintData` : vtable `0x146777C38`
-- `hkpConstraintInstance` : vtable `0x14679D838`
-- `hkpConstraintListener` : vtable `0x14678DEF0`
-- `hkpConstraintMotor` : vtable `0x146784B00`
-- `hkpConstraintOwner` : vtable `0x1467C5178`
-- `hkpContactListener` : vtable `0x14679A750`
-- `hkpContactMgr` : vtable `0x14679DF10`
-- `hkpContactMgrFactory` : vtable `0x14679DEE0`
-- `hkpConvexListAgent` : vtable `0x1467C9980`
-- `hkpConvexListFilter` : vtable `0x14679E128`
-- `hkpConvexListShape` : vtable `0x1467C36B8`
-- `hkpConvexPieceMeshShape` : vtable `0x1467C4558`
-- `hkpConvexPieceShape` : vtable `0x1467CED20`
-- `hkpConvexPieceStreamData` : vtable `0x1467C6410`
-- `hkpConvexShape` : vtable `0x1467A4C20`
-- `hkpConvexTransformShape` : vtable `0x1467C00F0`
-- `hkpConvexTransformShapeBase` : vtable `0x1467B2740`
-- `hkpConvexTranslateShape` : vtable `0x1467A2750`
-- `hkpConvexVerticesConnectivity` : vtable `0x1467C2C80`
-- `hkpConvexVerticesShape` : vtable `0x1467B2800`
-- `hkpCylinderShape` : vtable `0x1467C1C10`
-- `hkpDashpotAction` : vtable `0x1467B73F0`
-- `hkpDefaultConvexListFilter` : vtable `0x14679E158`
-- `hkpDefaultWorldMaintenanceMgr` : vtable `0x1467C76F8`
-- `hkpDefaultWorldMemoryWatchDog` : vtable `0x146799020`
-- `hkpDeformableFixedConstraintData` : vtable `0x146781D48`
-- `hkpDisableEntityCollisionFilter` : vtable `0x1467B7B80`
-- `hkpDisplayBindingData` : vtable `0x1467B8E98`
-- `hkpDisplayBindingData::PhysicsSystem` : vtable `0x1467B79F8`
-- `hkpDisplayBindingData::RigidBody` : vtable `0x1467B66F8`
-- `hkpDynamicsContactMgr` : vtable `0x1467C72C0`
-- `hkpEndOfStepCallbackUtil` : vtable `0x1467C77B0`
-- `hkpEntity` : vtable `0x14679DE90`
-- `hkpEntityActivationListener` : vtable `0x1467CB6A0`
-- `hkpEntityEntityBroadPhaseListener` : vtable `0x1467C70D8`
-- `hkpEntityListener` : vtable `0x1467996D8`
-- `hkpExtendedMeshShape` : vtable `0x1467BFC68`
-- `hkpExtendedMeshShapeBreakableMaterial` : vtable `0x14679DAE0`
-- `hkpFastMeshShape` : vtable `0x1467CDC30`
-- `hkpFirstPersonGun` : vtable `0x1467B8038`
-- `hkpFixedConstraintData` : vtable `0x146783428`
-- `hkpFixedRigidMotion` : vtable `0x14679DD50`
-- `hkpFlagCdBodyPairCollector` : vtable `0x14679FF18`
-- `hkpGenericConstraintData` : vtable `0x14679D4D8`
-- `hkpGravityGun` : vtable `0x1467B9288`
-- `hkpGroupCollisionFilter` : vtable `0x1467B82E0`
-- `hkpGroupFilter` : vtable `0x1467C42E8`
-- `hkpGskBaseAgent` : vtable `0x1467CE790`
-- `hkpGskfAgent` : vtable `0x1467CE840`
-- `hkpGunProjectile` : vtable `0x1467CBAA0`
-- `hkpHeightFieldShape` : vtable `0x1467C32C0`
-- `hkpHingeConstraintData` : vtable `0x1467841C0`
-- `hkpHingeLimitsData` : vtable `0x146784D18`
-- `hkpIterativeLinearCastAgent` : vtable `0x1467C83D8`
-- `hkpKeyframedRigidMotion` : vtable `0x146789C08`
-- `hkpLimitedForceConstraintMotor` : vtable `0x146785450`
-- `hkpLimitedHingeConstraintData` : vtable `0x146781738`
-- `hkpLinearClearanceConstraintData` : vtable `0x1467849C0`
-- `hkpLinearParametricCurve` : vtable `0x146785108`
-- `hkpListAgent` : vtable `0x1467C97D0`
-- `hkpListShape` : vtable `0x1467C33F8`
-- `hkpListShapeBreakableMaterial` : vtable `0x14679DA50`
-- `hkpMalleableConstraintData` : vtable `0x1467980F8`
-- `hkpMapPointsToSubShapeContactMgr` : vtable `0x1467C9A10`
-- `hkpMaxSizeMotion` : vtable `0x146789D40`
-- `hkpMeshShape` : vtable `0x1467C2028`
-- `hkpMoppAgent` : vtable `0x1467C89C8`
-- `hkpMoppAssembler` : vtable `0x1467CF070`
-- `hkpMoppBvTreeShape` : vtable `0x1467A67F0`
-- `hkpMoppCachedShapeMediator` : vtable `0x1467CEAB8`
-- `hkpMoppCode` : vtable `0x1467A66F0`
-- `hkpMoppCodeGenerator` : vtable `0x1467CF028`
-- `hkpMoppCostFunction` : vtable `0x1467CEB28`
-- `hkpMoppDefaultAssembler` : vtable `0x1467CF0C0`
-- `hkpMoppDefaultSplitter` : vtable `0x1467CEF58`
-- `hkpMoppMediator` : vtable `0x1467CE9D8`
-- `hkpMoppModifier` : vtable `0x1467BF8E0`
-- `hkpMoppNodeMgr` : vtable `0x1467CEED0`
-- `hkpMoppShapeMediator` : vtable `0x1467CEA48`
-- `hkpMoppSplitter` : vtable `0x1467CEF10`
-- `hkpMotion` : vtable `0x146791E08`
-- `hkpMotorAction` : vtable `0x1467B81F8`
-- `hkpMountedBallGun` : vtable `0x1467B9A70`
-- `hkpMouseSpringAction` : vtable `0x1467B9878`
-- `hkpMultiRayShape` : vtable `0x1467C5090`
-- `hkpMultiSphereAgent` : vtable `0x1467C9CC0`
-- `hkpMultiSphereShape` : vtable `0x1467C4D70`
-- `hkpMultiSphereTriangleAgent` : vtable `0x1467C94B8`
-- `hkpNullAgent` : vtable `0x1467C6F78`
-- `hkpNullBroadPhaseListener` : vtable `0x1467C6F28`
-- `hkpNullCollisionFilter` : vtable `0x14679E048`
-- `hkpNullContactMgr` : vtable `0x14679DF80`
-- `hkpNullContactMgrFactory` : vtable `0x14679DFF0`
-- `hkPointToPathConstraintCinfo` : vtable `0x1467B9BF0`
-- `hkpPairCollisionFilter` : vtable `0x14679CC50`
-- `hkpParametricCurve` : vtable `0x146782150`
-- `hkpPhantom` : vtable `0x146799DA0`
-- `hkpPhantomAgent` : vtable `0x1467C8E00`
-- `hkpPhantomBroadPhaseListener` : vtable `0x14679E208`
-- `hkpPhantomOverlapListener` : vtable `0x1467C7190`
-- `hkpPhysicsData` : vtable `0x1467A00C0`
-- `hkpPhysicsSystem` : vtable `0x1467C6D10`
-- `hkpPhysicsSystemWithContacts` : vtable `0x1467B6980`
-- `hkpPlaneShape` : vtable `0x1467C3800`
-- `hkpPointToPathConstraintData` : vtable `0x1467818F8`
-- `hkpPointToPlaneConstraintData` : vtable `0x146782AD0`
-- `hkpPositionConstraintMotor` : vtable `0x146781C60`
-- `hkpPoweredChainData` : vtable `0x14679C470`
-- `hkpPoweredChainMapper` : vtable `0x1467B9A48`
-- `hkpPredGskfAgent` : vtable `0x1467C8340`
-- `hkpPrismaticConstraintData` : vtable `0x146783A10`
-- `hkpProjectileGun` : vtable `0x1467B7AD0`
-- `hkpPulleyConstraintData` : vtable `0x1467847F8`
-- `hkpRackAndPinionConstraintData` : vtable `0x1467857D8`
-- `hkpRagdollConstraintData` : vtable `0x1467827B0`
-- `hkpRagdollLimitsData` : vtable `0x146783CE0`
-- `hkpRayCollidableFilter` : vtable `0x146798AD8`
-- `hkpRayHitCollector` : vtable `0x1467CBB40`
-- `hkpRayShapeCollectionFilter` : vtable `0x146798F18`
-- `hkpRemoveTerminalsMoppModifier` : vtable `0x1467BFFC8`
-- `hkpRemoveTerminalsMoppModifier2` : vtable `0x1467CDA60`
-- `hkpReorientAction` : vtable `0x1467B6730`
-- `hkpReportContactMgr` : vtable `0x1467C75C0`
-- `hkpReportContactMgr::Factory` : vtable `0x1467C7590`
-- `hkpRigidBody` : vtable `0x146789E78`
-- `hkPrismaticConstraintCinfo` : vtable `0x1467AB2C8`
-- `hkProcess` : vtable `0x14678F498`
-- `hkProcessContext` : vtable `0x1467BA528`
-- `hkProcessContextBase` : vtable `0x1467BA510`
-- `hkProcessFactory` : vtable `0x1468892E8`
-- `hkProcessHandler` : vtable `0x146889D08`
-- `hkpRotationalConstraintData` : vtable `0x146784BA8`
-- `hkPruneRedundantMaterialRegistry` : vtable `0x146A2A618`
-- `hkpSampledHeightFieldShape` : vtable `0x1467C12C8`
-- `hkpSaveContactPointsUtil::EntitySelector` : vtable `0x1467CE978`
-- `hkpSerializedAgentNnEntry` : vtable `0x1467B8BC0`
-- `hkpSerializedDisplayMarker` : vtable `0x1467B6E40`
-- `hkpSerializedDisplayMarkerList` : vtable `0x1467B8180`
-- `hkpSerializedDisplayRbTransforms` : vtable `0x1467B9738`
-- `hkpShape` : vtable `0x1467A4AC0`
-- `hkpShapeBase` : vtable `0x1467A4A30`
-- `hkpShapeCollection` : vtable `0x1467C4A28`
-- `hkpShapeCollectionAgent` : vtable `0x1467C9C18`
-- `hkpShapeCollectionFilter` : vtable `0x146798D08`
-- `hkpShapeContainer` : vtable `0x1467A2618`
-- `hkpShapeInfo` : vtable `0x1467C2298`
-- `hkpShapePhantom` : vtable `0x146798D58`
-- `hkpSimpleBreakableMaterial` : vtable `0x1467C6C58`
-- `hkpSimpleClosestContactCollector` : vtable `0x14679FF40`
-- `hkpSimpleConstraintContactMgr` : vtable `0x1467C74C0`
-- `hkpSimpleConstraintContactMgr::Factory` : vtable `0x1467C7490`
-- `hkpSimpleContactConstraintData` : vtable `0x1467C7380`
-- `hkpSimpleMeshShape` : vtable `0x1467C2660`
-- `hkpSimpleShapePhantom` : vtable `0x146797E40`
-- `hkpSimpleWorldRayCaster` : vtable `0x14679E1A8`
-- `hkpSimulation` : vtable `0x14679E7F0`
-- `hkpSimulationIsland` : vtable `0x1467C7128`
-- `hkpSingleShapeContainer` : vtable `0x1467A2670`
-- `hkpSphereBoxAgent` : vtable `0x1467C9388`
-- `hkpSphereCapsuleAgent` : vtable `0x1467C8F38`
-- `hkpSphereMotion` : vtable `0x146789FF0`
-- `hkpSphereRepShape` : vtable `0x1467A4B70`
-- `hkpSphereShape` : vtable `0x1467C2980`
-- `hkpSphereSphereAgent` : vtable `0x1467C8E90`
-- `hkpSphereTriangleAgent` : vtable `0x1467C9070`
-- `hkpSpringAction` : vtable `0x1467B6B90`
-- `hkpSpringDamperConstraintMotor` : vtable `0x1467826E8`
-- `hkpStaticCompoundAgent` : vtable `0x1467C8D70`
-- `hkpStaticCompoundShape` : vtable `0x1467C6468`
-- `hkpStaticCompoundShape_Internals::AabbCastQuery::AabbCastCollectorWrapper` : vtable `0x1467CDF30`
-- `hkpStaticCompoundShapeBreakableMaterial` : vtable `0x14679DB70`
-- `hkpStickContactParam` : vtable `0x1467CB6C8`
-- `hkpStickyContactAction` : vtable `0x1467CB6F0`
-- `hkpStiffSpringChainData` : vtable `0x1467992E8`
-- `hkpStiffSpringConstraintData` : vtable `0x1467856B8`
-- `hkpStorageExtendedMeshShape` : vtable `0x1467CA108`
-- `hkpStorageExtendedMeshShape::MeshSubpartStorage` : vtable `0x1467C0D98`
-- `hkpStorageExtendedMeshShape::ShapeSubpartStorage` : vtable `0x1467C1170`
-- `hkpStorageMeshShape` : vtable `0x1467C9FE0`
-- `hkpStorageMeshShape::SubpartStorage` : vtable `0x1467C01E0`
-- `hkpStorageSampledHeightFieldShape` : vtable `0x1467C4F00`
-- `hkpSymmetricAgentFlipBodyCollector` : vtable `0x14679FE60`
-- `hkpSymmetricAgentFlipCastCollector` : vtable `0x14679FE38`
-- `hkpSymmetricAgentFlipCollector` : vtable `0x14679FE10`
-- `hkpThinBoxMotion` : vtable `0x14679DC30`
-- `hkpTransformAgent` : vtable `0x1467C9610`
-- `hkpTransformShape` : vtable `0x1467C3D58`
-- `hkpTriangleShape` : vtable `0x1467A4CE0`
-- `hkpTriggerVolume` : vtable `0x1467B8D20`
-- `hkpTriSampledHeightFieldBvTreeShape` : vtable `0x1467C47C8`
-- `hkpTriSampledHeightFieldCollection` : vtable `0x1467BF720`
-- `hkpUnaryAction` : vtable `0x1467B7A68`
-- `hkpVehicleFrictionDescription` : vtable `0x14677C440`
-- `hkpVelocityConstraintMotor` : vtable `0x146782A90`
-- `hkpWheelConstraintData` : vtable `0x146782520`
-- `hkpWheelFrictionConstraintData` : vtable `0x146783600`
-- `hkpWorld` : vtable `0x14679A188`
-- `hkpWorldCinfo` : vtable `0x14678AD30`
-- `hkpWorldDeletionListener` : vtable `0x1467C71C0`
-- `hkpWorldExtension` : vtable `0x1467C7770`
-- `hkpWorldLinearCaster` : vtable `0x14679E1E8`
-- `hkpWorldMaintenanceMgr` : vtable `0x1467C76B0`
-- `hkpWorldObject` : vtable `0x146798368`
-- `hkpWorldPostSimulationListener` : vtable `0x14679E2A8`
-- `hkpWorldRayCaster` : vtable `0x14679E1C8`
-- `hkpWrappedConstraintData` : vtable `0x14676B440`
-- `hkRagdollConstraintCinfo` : vtable `0x1467AB848`
-- `hkRagdollLimitsConstraintCinfo` : vtable `0x1467ABE58`
-- `hkRefCountedProperties` : vtable `0x1467ED8D8`
-- `hkReferencedObject` : vtable `0x145E76B50`
-- `hkReferencedObjectLock` : vtable `0x1467EDAB0`
-- `hkReferencedTask` : vtable `0x146778A00`
-- `hkReflect::Any::ArrayImpl` : vtable `0x1467F40E8`
-- `hkReflect::Cloner::Callback` : vtable `0x1467F1B58`
-- `hkReflect::Detail::AllocationImpl` : vtable `0x1467EFF58`
-- `hkReflect::Detail::ArrayImpl` : vtable `0x1467EB628`
-- `hkReflect::Detail::BoolImpl` : vtable `0x1467E82E8`
-- `hkReflect::Detail::BoolPropertyImpl` : vtable `0x1467E84C8`
-- `hkReflect::Detail::BuiltinTypeReg` : vtable `0x1467FB8F8`
-- `hkReflect::Detail::BuiltinTypeReg::SubscriptionImpl` : vtable `0x1467FB970`
-- `hkReflect::Detail::CharBufferImpl` : vtable `0x1467EFE68`
-- `hkReflect::Detail::CloneOnHeap` : vtable `0x1467F39F8`
-- `hkReflect::Detail::CompoundImpl` : vtable `0x1467E9748`
-- `hkReflect::Detail::ContainerImpl` : vtable `0x1467E9F78`
-- `hkReflect::Detail::CustomAllocImpl` : vtable `0x146A276C8`
-- `hkReflect::Detail::DerivedDataCache` : vtable `0x1467F39A0`
-- `hkReflect::Detail::FloatImpl` : vtable `0x1467E8C08`
-- `hkReflect::Detail::HavokRecordImpl` : vtable `0x1467F06A8`
-- `hkReflect::Detail::HavokStringImpl` : vtable `0x1467F0810`
-- `hkReflect::Detail::HeapAllocImpl` : vtable `0x1467EFCE0`
-- `hkReflect::Detail::hkArrayImpl` : vtable `0x1467F0780`
-- `hkReflect::Detail::HomogeneousArrayImpl` : vtable `0x1467F0618`
-- `hkReflect::Detail::Impl` : vtable `0x1467E7538`
-- `hkReflect::Detail::IntImpl` : vtable `0x1467E86E0`
-- `hkReflect::Detail::OpaqueImpl` : vtable `0x1467FC998`
-- `hkReflect::Detail::PointerImpl` : vtable `0x1467EA930`
-- `hkReflect::Detail::RawPointerImpl` : vtable `0x1467EFEB0`
-- `hkReflect::Detail::RecordImpl` : vtable `0x1467EC0C8`
-- `hkReflect::Detail::ReferencedObjectAllocImpl` : vtable `0x1467F0548`
-- `hkReflect::Detail::ReferencedObjectPointerImpl` : vtable `0x1467EFF98`
-- `hkReflect::Detail::ReferenceImpl` : vtable `0x1467EFDE8`
-- `hkReflect::Detail::RepeatImpl` : vtable `0x1467F0018`
-- `hkReflect::Detail::ScopedPtrImpl` : vtable `0x1467FA138`
-- `hkReflect::Detail::StaticArrayImpl` : vtable `0x1467F0588`
-- `hkReflect::Detail::StaticStringImpl` : vtable `0x1467EFDA0`
-- `hkReflect::Detail::stdCStringImpl` : vtable `0x1467F4178`
-- `hkReflect::Detail::StringImpl` : vtable `0x1467E9120`
-- `hkReflect::Detail::StringOut::StringOutImpl` : vtable `0x1467F44B0`
-- `hkReflect::Detail::StringPropertyImpl` : vtable `0x1467E6CF8`
-- `hkReflect::Detail::ValueImpl` : vtable `0x1467E7D80`
-- `hkReflect::Detail::VarPropertyImpl` : vtable `0x1467DF6E0`
-- `hkReflect::Detail::ViewPointerImpl` : vtable `0x1467F0700`
-- `hkReflect::Detail::VoidImpl` : vtable `0x1467FC9C0`
-- `hkReflect::MutableTypeReg` : vtable `0x1467FB888`
-- `hkReflect::TypeBuilder` : vtable `0x1467FDB40`
-- `hkReflect::TypeReg` : vtable `0x1467EEAF8`
-- `hkReflect::Var::VarImpl` : vtable `0x1467F7588`
-- `hkReflect::Version::PatchAdder` : vtable `0x146803618`
-- `hkReflect::Version::Patcher` : vtable `0x1467FBA18`
-- `hkReflect::Version::PatcherInterface` : vtable `0x146A0B220`
-- `hkReflect::Version::PatchHandler` : vtable `0x1468035F8`
-- `hkReflect::Version::PatchInfoCache` : vtable `0x146803658`
-- `hkReflect::Version::PatchRegistry` : vtable `0x1468035D0`
-- `hkReflect::Version::PatchRemover` : vtable `0x146803638`
-- `hkReflect::Version::PatchSet` : vtable `0x146803680`
-- `hkRelArray_ArrayImpl` : vtable `0x1467F0CC0`
-- `hkRemoteObjectClientSideListener` : vtable `0x14687A730`
-- `hkRemoteObjectProcess` : vtable `0x146889B78`
-- `hkRemoteObjectServerSideListener` : vtable `0x146A2BEB8`
-- `hkReplayStreamReader` : vtable `0x14688A060`
-- `hkResource` : vtable `0x1467F1BA8`
-- `hkResourceBase` : vtable `0x1467EC750`
-- `hkResourceContainer` : vtable `0x1467E1130`
-- `hkResourceHandle` : vtable `0x1467DF550`
-- `hkResourceMap` : vtable `0x1467F3810`
-- `hkScalarF_FloatImpl` : vtable `0x1467F44F8`
-- `hkScaledMoppBvTreeShape` : vtable `0x1467A6B58`
-- `hkSecondaryCommandDispatcher` : vtable `0x146778950`
-- `hkSeekableStreamReader` : vtable `0x1467FB510`
-- `hkSerialize::Bundle` : vtable `0x1467FCA28`
-- `hkSerialize::Bundle::Storage` : vtable `0x1467FC9E8`
-- `hkSerialize::BundleBuilder` : vtable `0x1467F2228`
-- `hkSerialize::Detail::ArrayWriteBufferImpl` : vtable `0x1467F17A0`
-- `hkSerialize::Detail::BundleWithRelocs` : vtable `0x146A0B860`
-- `hkSerialize::Detail::CloneToRegistered` : vtable `0x1467FAAA0`
-- `hkSerialize::Detail::DefaultIndexedBundle` : vtable `0x146A0B170`
-- `hkSerialize::Detail::IndexedArrayImpl` : vtable `0x146A0B8A8`
-- `hkSerialize::Detail::IndexedBundle` : vtable `0x146A0B128`
-- `hkSerialize::Detail::IndexedPointerImpl` : vtable `0x146A0B938`
-- `hkSerialize::Detail::MakeTargetedTypeWriter` : vtable `0x1467FB380`
-- `hkSerialize::Detail::MemoryReaderImpl` : vtable `0x1467FB1A0`
-- `hkSerialize::Detail::OwnedResource` : vtable `0x1467FAAF0`
-- `hkSerialize::Detail::ReadBufferImpl` : vtable `0x1467FB060`
-- `hkSerialize::Detail::StreamReaderImpl` : vtable `0x1467FB0C0`
-- `hkSerialize::Detail::StreamWriteBufferImpl` : vtable `0x1467F16D8`
-- `hkSerialize::Detail::TagfileArrayImpl` : vtable `0x1467FCBE8`
-- `hkSerialize::Detail::TagfileBundle` : vtable `0x1467FCBA0`
-- `hkSerialize::Detail::TagfileBundle::ReadStorage` : vtable `0x1467FCB60`
-- `hkSerialize::Detail::TagfilePointerImpl` : vtable `0x1467FCC78`
-- `hkSerialize::Detail::TagfileStringImpl` : vtable `0x1467FCCF8`
-- `hkSerialize::Detail::TagfileTypeWriter` : vtable `0x1467FB340`
-- `hkSerialize::Detail::WriteBufferImpl` : vtable `0x1467F1680`
-- `hkSerialize::IdFromVar` : vtable `0x1467F21E8`
-- `hkSerialize::ReadFormat` : vtable `0x1467FCA70`
-- `hkSerialize::TagfileReadFormat` : vtable `0x1467FCAB8`
-- `hkSerialize::TagfileReadFormat2014` : vtable `0x146A0B298`
-- `hkSerialize::TagfileWriteFormat` : vtable `0x1467FB268`
-- `hkSerialize::TagfileWriteFormat::Impl` : vtable `0x1467FB318`
-- `hkSerialize::TypeWriter` : vtable `0x1467F2508`
-- `hkSerialize::WriteFormat` : vtable `0x1467F2548`
-- `hkSerialize::XmlReadFormat` : vtable `0x146A0B818`
-- `hkSerialize::XmlReadFormat::Impl::AllocationImpl` : vtable `0x146A0B9F8`
-- `hkSerialize::XmlReadFormat::Impl::ReadStorage` : vtable `0x146A0B9B8`
-- `hkSerialize::XmlReadFormat::Impl::StringImpl` : vtable `0x146A0BA38`
-- `hkSerialize::XmlWriteFormat` : vtable `0x1467F25A8`
-- `hkSerialize::XmlWriteFormat::TypeWriter` : vtable `0x1467F2608`
-- `hkServerDebugDisplayHandler` : vtable `0x14688A120`
-- `hkServerProcessHandler` : vtable `0x146889D68`
-- `hkSignal0::Slot` : vtable `0x14677B990`
-- `hkSimdDouble64_FloatImpl` : vtable `0x1467F7648`
-- `hkSimpleLocalFrame` : vtable `0x1467E7EF8`
-- `hkSkinBinding` : vtable `0x1468859C0`
-- `hkSkinnedMeshShape` : vtable `0x1468869C8`
-- `hkSkinnedRefMeshShape` : vtable `0x146884C28`
-- `hkSlot` : vtable `0x145FA09C0`
-- `hkSocket` : vtable `0x1467FD3F8`
-- `hkSocket::ReaderAdapter` : vtable `0x1467FD328`
-- `hkSocket::WriterAdapter` : vtable `0x1467FD388`
-- `hkSolverAllocator` : vtable `0x146A25B00`
-- `hkStackTracer` : vtable `0x1467FD580`
-- `hkStatisticsProcess` : vtable `0x146889FA8`
-- `hkStdioStreamReader` : vtable `0x1467FB670`
-- `hkStiffSpringConstraintCinfo` : vtable `0x1467AC3A8`
-- `hkStorageSkinnedMeshShape` : vtable `0x146886AB8`
-- `hkStreamReader` : vtable `0x146074358`
-- `hkStreamWriter` : vtable `0x1460741E0`
-- `hkStringBuf::StringImpl` : vtable `0x1467F0D50`
-- `hkStringObject` : vtable `0x1467E1AF8`
-- `hkStringPtr::StringImpl` : vtable `0x1467EE9F0`
-- `hkStringView::StringImpl` : vtable `0x1467FA0F0`
-- `hkTask` : vtable `0x1467789D0`
-- `hkTask::ExecutionContext` : vtable `0x1467F2A20`
-- `hkTaskGraph` : vtable `0x146779568`
-- `hkTaskQueue` : vtable `0x1467F2A40`
-- `hkTaskQueue_BatchingTask` : vtable `0x1467FD280`
-- `hkThreadMemory` : vtable `0x14697CB08`
-- `hkThreadPool` : vtable `0x146974B90`
-- `hkTraceStream` : vtable `0x1467F4058`
-- `hkTransientAllocator` : vtable `0x146802B18`
-- `hkTypeVm::BlockPass` : vtable `0x1467FD2C8`
-- `hkTypeVm::CheckTypeKindsPass` : vtable `0x1467FC060`
-- `hkTypeVm::InlineFixedArrayPass` : vtable `0x1467F2C20`
-- `hkTypeVm::InlineRecordPass` : vtable `0x1467F2C40`
-- `hkTypeVm::InstructionFilterPass` : vtable `0x1467FD2E8`
-- `hkTypeVm::IntAndFloatConversionPass` : vtable `0x1467FB2C8`
-- `hkTypeVm::Pass` : vtable `0x1467F2C00`
-- `hkUuidObject` : vtable `0x1467F3420`
-- `hkUuidPseudoRandomGenerator` : vtable `0x1467F3448`
-- `hkVdbCommandWriter` : vtable `0x146934D40`
-- `hkVisualDebugger` : vtable `0x146889610`
-- `hkWheelConstraintCinfo` : vtable `0x1467AC8F8`
-- `hkWin32FileSystem` : vtable `0x1460745B0`
-- `hkWin32FileSystem::WatcherImpl` : vtable `0x1467EFB70`
-- `hkWin32StreamWriter` : vtable `0x1467FB6F0`
-- `hkWorldMemoryAvailableWatchDog` : vtable `0x14679D658`
-- `hkxAnimatedFloat` : vtable `0x14693A1C0`
-- `hkxAnimatedMatrix` : vtable `0x14693A648`
-- `hkxAnimatedQuaternion` : vtable `0x14693A960`
-- `hkxAnimatedVector` : vtable `0x14693AD00`
-- `hkxAttributeHolder` : vtable `0x14693CF90`
-- `hkxBlob` : vtable `0x146939D20`
-- `hkxBlobMeshShape` : vtable `0x14693CCE0`
-- `hkxCamera` : vtable `0x14693D5A0`
-- `hkxEdgeSelectionChannel` : vtable `0x1469392E0`
-- `hkxEnum` : vtable `0x14693B7A0`
-- `hkxEnvironment` : vtable `0x14693EA00`
-- `hkxIndexBuffer` : vtable `0x146939DC8`
-- `hkxLight` : vtable `0x14693CBD8`
-- `hkxMaterial` : vtable `0x146939418`
-- `hkxMaterialEffect` : vtable `0x14693A620`
-- `hkxMaterialShader` : vtable `0x14693AE70`
-- `hkxMaterialShaderSet` : vtable `0x14693ED70`
-- `hkxMesh` : vtable `0x14693DDE0`
-- `hkxMesh::UserChannelInfo` : vtable `0x14693A9B8`
-- `hkxMeshSection` : vtable `0x14693A4D0`
-- `hkXmlLexAnalyzer` : vtable `0x1468039C8`
-- `hkXmlParser` : vtable `0x146A273A8`
-- `hkXmlParser::Characters` : vtable `0x146A27380`
-- `hkXmlParser::EndElement` : vtable `0x146A27358`
-- `hkXmlParser::Node` : vtable `0x146A27308`
-- `hkXmlParser::StartElement` : vtable `0x146A27330`
-- `hkXmlStreamParser` : vtable `0x146802AC8`
-- `hkxNode` : vtable `0x14693ED48`
-- `hkxNodeSelectionSet` : vtable `0x146939600`
-- `hkxScene` : vtable `0x14693EE28`
-- `hkxSkinBinding` : vtable `0x14693A2B0`
-- `hkxSparselyAnimatedBool` : vtable `0x14693CAE8`
-- `hkxSparselyAnimatedEnum` : vtable `0x14693C400`
-- `hkxSparselyAnimatedInt` : vtable `0x146939B10`
-- `hkxSparselyAnimatedString` : vtable `0x146939548`
-- `hkxSpline` : vtable `0x14693C1B8`
-- `hkxTextureFile` : vtable `0x14693D7D8`
-- `hkxTextureInplace` : vtable `0x14693DC78`
-- `hkxTriangleSelectionChannel` : vtable `0x146939778`
-- `hkxVertexAnimation` : vtable `0x146939478`
-- `hkxVertexBuffer` : vtable `0x146939388`
-- `hkxVertexFloatDataChannel` : vtable `0x14693A2D8`
-- `hkxVertexIntDataChannel` : vtable `0x14693A7C0`
-- `hkxVertexSelectionChannel` : vtable `0x14693AB60`
-- `hkxVertexVectorDataChannel` : vtable `0x14693B0D0`
+Havok est un moteur acheté par Bethesda et intégré au jeu. Il s'occupe de tout ce qui bouge :
+
+- **La physique** : les objets tombent, se cognent et roulent. Un mur t'arrête, une balle touche quelque chose.
+- **Les personnages** : marcher, sauter, nager, et tomber en ragdoll une fois mort.
+- **Les animations** : quelle animation jouer, et comment passer de la marche à la course.
+- **Les tissus** : le mouvement des vêtements et des drapeaux.
+
+**Pourquoi s'y intéresser ?** Pour comprendre une collision, un saut, un ragdoll ou une animation. Pour les dégâts, les quêtes ou les objets, regarde plutôt les classes du jeu.
+
+> [!info] D'où viennent ces explications
+> Les noms et les adresses sont lus dans l'exe. Les explications viennent du **nom** des classes et du fonctionnement connu de Havok : elles n'ont pas été vérifiées une par une dans le code. Une même phrase peut servir à plusieurs classes proches.
+
+## Les familles
+
+| Famille | Classes | À quoi ça sert |
+|---|---|---|
+| **Pont entre le jeu et la physique** (`bhk`) | 126 | Les classes de Bethesda qui relient les objets du jeu à Havok. **C'est par ici qu'il faut commencer** : le jeu passe par elles pour créer un corps, déplacer un personnage ou lancer un rayon. |
+| **Animation, version Bethesda** (`BShk`, `BShkb`) | 13 | Les classes de Bethesda qui relient les personnages du jeu aux animations Havok. |
+| **Nouvelle physique** (`hknp`) | 279 | La version récente du moteur physique de Havok (« new physics ») : corps, collisions, contacts, liaisons. |
+| **Ancienne physique** (`hkp`) | 259 | La version précédente du moteur physique. Beaucoup de ses classes ont un équivalent en `hknp`. Leur présence dans l'exe ne prouve pas que le jeu s'en sert encore. |
+| **Comportement et choix des animations** (`hkb`, `hkbnp`) | 296 | Havok Behavior : il décide quelle animation jouer, comment passer de l'une à l'autre et comment corriger la pose (pieds, mains, regard). |
+| **Squelettes et animations** (`hka`) | 30 | Les squelettes et les animations elles-mêmes : os, poses, compression. |
+| **Tissus et vêtements** (`hcl`) | 119 | Havok Cloth : il fait bouger les tissus, comme un manteau ou un drapeau. |
+| **Scènes 3D importées** (`hkx`) | 38 | Le contenu venu d'un logiciel 3D (maillages, matières, caméras). Surtout utile aux outils de création. |
+| **Calculs de géométrie** (`hkcd`, `hkgp`) | 42 | Des calculs internes : distances, arbres de recherche, simplification de maillages. Rarement utile pour comprendre le jeu. |
+| **Outils de base de Havok** (`hk`) | 302 | Tout ce qui fait tourner Havok : mémoire, fichiers, erreurs, tâches, débogage. Rarement utile pour comprendre le jeu. |
+
+## Je cherche…
+
+| Sujet | Classes à regarder |
+|---|---|
+| Un objet solide | `bhkRigidBody`, `hknpBodyData` |
+| Les murs et le décor | `bhkCollisionObject`, `hknpCompressedMeshShape` |
+| Qui peut toucher qui | `bhkCollisionFilter`, `hknpBSCustomCollisionFilter` |
+| Le saut, la chute, la nage | `bhkCharacterStateJumping`, `bhkCharacterStateInAir`, `bhkCharacterStateSwimming` |
+| Le corps physique du personnage | `bhkCharacterController`, `hknpBSCharacterProxy` |
+| Le ragdoll | `bhkRagdollSystem`, `hknpRagdoll` |
+| Le choix des animations | `BShkbAnimationGraph`, `hkbBehaviorGraph`, `hkbStateMachine` |
+| Les pieds posés sur le sol | `hkbFootIkModifier` |
+| La gravité et le monde physique | `bhkWorld`, `hknpBSWorld` |
+
+
+## Pont entre le jeu et la physique
+
+Les classes de Bethesda qui relient les objets du jeu à Havok. **C'est par ici qu'il faut commencer** : le jeu passe par elles pour créer un corps, déplacer un personnage ou lancer un rayon.
+
+- `bhkAabbPhantom` : Une zone de détection en boîte droite. Vtable `0x1467AF720`
+- `bhkAction` : Une force ou un effet appliqué à chaque pas de physique. Vtable `0x14678B028`
+- `bhkAngularDashpotAction` : Un amortisseur de rotation entre deux corps. Vtable `0x1467ADC18`
+- `bhkBallAndSocketConstraint` : Une liaison en rotule : un point fixe, rotation libre. Vtable `0x1467A83E8`
+- `bhkBallSocketConstraintChain` : Une chaîne de rotules, comme une corde. Vtable `0x1467A8C30`
+- `bhkBinaryAction` : La base des forces appliquées entre deux corps. Vtable `0x1467AD9A8`
+- `bhkBipedOrientationController` : L'orientation d'un personnage (à deux ou quatre pattes). Vtable `0x14697C820`
+- `bhkBlendCollisionObject` : Le lien entre un objet affiché (.nif) et son corps physique. Vtable `0x1467B0200`
+- `bhkBlendController` : Le passage progressif entre animation et ragdoll. Vtable `0x1467B0630`
+- `bhkBoxShape` : Une forme de collision en boîte. Vtable `0x1467A0AD0`
+- `bhkBreakableConstraint` : Une liaison qui casse si la force est trop grande. Vtable `0x1467AD0C0`
+- `bhkBvTreeShape` : Une forme rangée dans des volumes simples, pour écarter vite ce qui est loin. Vtable `0x1467A68C8`
+- `bhkCachingShapePhantom` : Une zone de détection qui a une forme précise. Vtable `0x1467B1200`
+- `bhkCapsuleShape` : Une forme de collision en capsule (cylindre aux bouts ronds), typique d'un corps ou d'un membre. Vtable `0x1467A77C0`
+- `bhkCharacterCollisionHandler` : La réaction du jeu quand un personnage touche quelque chose. Vtable `0x1464D1780`
+- `bhkCharacterController` : Le corps physique d'un personnage : marcher, monter, être bloqué par un mur. Vtable `0x14696E900`
+- `bhkCharacterControllerCinfo` : Réglages pour créer le corps physique d'un personnage : marcher, monter, être bloqué par un mur. Vtable `0x14696E860`
+- `bhkCharacterPointCollector` : Les points touchés par le corps du personnage. Vtable `0x146A25018`
+- `bhkCharacterProxy` : Le corps physique d'un personnage : marcher, monter, être bloqué par un mur. Vtable `0x146974100`
+- `bhkCharacterRigidBody` : Le corps physique d'un personnage : marcher, monter, être bloqué par un mur. Vtable `0x146975930`
+- `bhkCharacterRigidBodyCinfo` : Réglages pour créer le corps physique d'un personnage : marcher, monter, être bloqué par un mur. Vtable `0x146975908`
+- `bhkCharacterState` : Un état de déplacement du personnage. Vtable `0x14696E580`
+- `bhkCharacterStateClimbing` : L'état « grimpe ». Vtable `0x14696ED38`
+- `bhkCharacterStateFloating` : L'état « flotte ». Vtable `0x146A22E58`
+- `bhkCharacterStateFlying` : L'état « vole ». Vtable `0x14696ED98`
+- `bhkCharacterStateInAir` : L'état « en l'air ». Vtable `0x146A22EE8`
+- `bhkCharacterStateJumping` : L'état « saute ». Vtable `0x146A22F78`
+- `bhkCharacterStateOnGround` : L'état « au sol ». Vtable `0x146A231B8`
+- `bhkCharacterStateSwimming` : L'état « nage ». Vtable `0x146A23248`
+- `bhkCharProxyController` : Le déplacement physique d'un personnage. Vtable `0x146974320`
+- `bhkCharProxyControllerCinfo` : Réglages pour créer le déplacement physique d'un personnage. Vtable `0x1469742C8`
+- `bhkCharProxyManager` : La liste des corps de personnages à mettre à jour. Vtable `0x146968A58`
+- `bhkCharRigidBodyController` : Le déplacement physique d'un personnage. Vtable `0x146975B50`
+- `bhkCharRigidBodyControllerCinfo` : Réglages pour créer le déplacement physique d'un personnage. Vtable `0x146975AF8`
+- `bhkCharRigidBodyManager` : La liste des corps de personnages à mettre à jour. Vtable `0x146968AD0`
+- `bhkCollisionFilter` : Le choix de qui peut toucher qui. Vtable `0x146972250`
+- `bhkCollisionObject` : Le lien entre un objet affiché (.nif) et son corps physique. Vtable `0x14678E858`
+- `bhkCommand` : Un ordre envoyé à la physique, exécuté au bon moment. Vtable `0x146979A70`
+- `bhkCompressedMeshShape` : Un gros maillage de collision compressé, surtout pour les décors fixes. Vtable `0x1467A1908`
+- `bhkCompressedMeshShapeData` : Les données d'un maillage de collision. Vtable `0x1467A1740`
+- `bhkConstraint` : Une liaison entre deux corps. Vtable `0x14678E3A0`
+- `bhkConstraintChain` : Une chaîne de liaisons calculées ensemble. Vtable `0x1467A8960`
+- `bhkConvexShape` : Une forme de collision sans creux. Vtable `0x1467A0840`
+- `bhkConvexTransformShape` : Une forme déplacée et tournée par rapport à son corps. Vtable `0x1467A1FC0`
+- `bhkConvexTranslateShape` : Une forme seulement décalée par rapport à son corps. Vtable `0x1467A2810`
+- `bhkConvexVerticesShape` : Une forme sans creux définie par ses points ou ses faces. Vtable `0x1467A2E78`
+- `bhkCylinderShape` : Une forme de collision en cylindre. Vtable `0x1467A3418`
+- `bhkDashpotAction` : Un amortisseur entre deux corps. Vtable `0x1467AE0A8`
+- `bhkEntity` : Un objet physique qui peut bouger ou être touché. Vtable `0x14678CCD8`
+- `bhkExtraData` : Des données physiques ajoutées à un objet affiché. Vtable `0x1469774C8`
+- `bhkFixedConstraint` : Une liaison rigide entre deux corps. Vtable `0x1467AA820`
+- `bhkGenericConstraint` : Une liaison montée à la carte. Vtable `0x1467AA558`
+- `bhkGroupConstraint` : Un groupe de liaisons. Vtable `0x1467A90E0`
+- `bhkHeightFieldShape` : Un terrain de collision décrit par une grille de hauteurs. Vtable `0x1467A53F0`
+- `bhkHingeConstraint` : Une charnière, comme une porte. Vtable `0x1467A9678`
+- `bhkHingeLimitsConstraint` : Les limites d'angle d'une charnière. Vtable `0x1467A9C38`
+- `bhkIAddToWorld` : L'ajout d'un objet au monde physique. Vtable `0x146492F70`
+- `bhkICharOrientationController` : L'orientation d'un personnage (à deux ou quatre pattes). Vtable `0x14696EC98`
+- `bhkIWorldStepListener` : Est prévenu à chaque pas de physique. Vtable `0x145FA09F0`
+- `bhkLimitedHingeConstraint` : Une charnière avec un angle maximal, comme un genou. Vtable `0x1467AAD98`
+- `bhkListShape` : Plusieurs formes réunies en une seule. Vtable `0x1467A7DE0`
+- `bhkMalleableConstraint` : Une liaison affaiblie, plus souple. Vtable `0x1467AA290`
+- `bhkMemorySystem` : Le suivi de la mémoire de Havok. Vtable `0x14697CB90`
+- `bhkMigrationCollisionFilter` : Le choix de qui peut toucher qui. Vtable `0x14679F5D8`
+- `bhkMigrationWorld` : Un monde physique de transition, sans doute entre deux versions de Havok. Vtable `0x14678ADA8`
+- `bhkMoppBvTreeShape` : Un maillage rangé dans un arbre MOPP, pour trouver vite les triangles touchés. Vtable `0x1467A6C30`
+- `bhkMotorAction` : Une force qui fait tourner un corps. Vtable `0x1467AE560`
+- `bhkMouseSpringAction` : Un corps tiré par la souris ou par la main. Vtable `0x14678B4D8`
+- `bhkNiCollisionObject` : Le lien entre un objet affiché (.nif) et son corps physique. Vtable `0x14678DBA8`
+- `bhkNiTriStripsShape` : Un maillage de collision tiré d'un modèle Gamebryo (.nif). Vtable `0x1467A3CA0`
+- `bhkNPBodyInterface` : L'accès du jeu à un corps du monde physique. Vtable `0x146964FA8`
+- `bhkNPCollisionObject` : Le lien entre un objet affiché (.nif) et son corps physique. Vtable `0x146965578`
+- `bhkNPCollisionObjectBase` : Le lien entre un objet affiché (.nif) et son corps physique. Vtable `0x146965380`
+- `bhkNPCollisionObjectSystem` : Les corps physiques d'un modèle affiché. Vtable `0x146965DC0`
+- `bhkNPCollisionObjectUnlinked` : Le lien entre un objet affiché (.nif) et son corps physique. Vtable `0x146965998`
+- `bhkNPCollisionObjectUnlinked::LinkExtraData` : Des données physiques ajoutées à un objet affiché. Vtable `0x1469657A8`
+- `bhkNPCollisionProxyObject` : Le lien entre un objet affiché (.nif) et son corps physique. Vtable `0x146965BC8`
+- `bhkNPSingleBody` : L'accès du jeu à un corps du monde physique. Vtable `0x146978450`
+- `bhkPackedNiTriStripsShape` : Un maillage de collision tiré d'un modèle Gamebryo (.nif). Vtable `0x1467A4358`
+- `bhkPCollisionObject` : Le lien entre un objet affiché (.nif) et son corps physique. Vtable `0x1467AFAF8`
+- `bhkPhantom` : Une zone sans matière qui détecte ce qui y entre. Vtable `0x1467AF4B8`
+- `bhkPhysicsSystem` : Un ensemble de corps et de liaisons chargé d'un bloc. Vtable `0x14696F928`
+- `bhkPlaneShape` : Un plan de collision sans fin. Vtable `0x1467A5680`
+- `bhkPointToPathConstraint` : Un point qui suit un chemin. Vtable `0x1467CBDE8`
+- `bhkPoseArray` : Une liste de poses enregistrées. Vtable `0x1467B2050`
+- `bhkPositionConstraintMotor` : Un moteur qui ramène une articulation à une position. Vtable `0x1467B9E68`
+- `bhkPrismaticConstraint` : Une glissière, comme un tiroir. Vtable `0x1467AB310`
+- `bhkQuadOrientationController` : L'orientation d'un personnage (à deux ou quatre pattes). Vtable `0x146A23448`
+- `bhkRagdollConstraint` : Une articulation de ragdoll, comme une épaule. Vtable `0x1467AB890`
+- `bhkRagdollLimitsConstraint` : Les limites d'une articulation de ragdoll. Vtable `0x1467ABEA0`
+- `bhkRagdollPenetrationUtil` : La détection d'un ragdoll coincé dans un mur. Vtable `0x146973518`
+- `bhkRagdollSystem` : Un ragdoll : le corps d'un personnage qui tombe selon la physique. Vtable `0x14696FB08`
+- `bhkRagdollTemplate` : Un ragdoll : le corps d'un personnage qui tombe selon la physique. Vtable `0x1467B1C70`
+- `bhkRagdollTemplateData` : Un ragdoll : le corps d'un personnage qui tombe selon la physique. Vtable `0x1467B1A38`
+- `bhkRefObject` : La base des objets Havok : compte combien d'endroits les utilisent. Vtable `0x14679ED18`
+- `bhkRemoteCharacterManager` : La liste des corps de personnages à mettre à jour. Vtable `0x146968B48`
+- `bhkRemoteCharController` : Le déplacement physique d'un personnage distant, sans doute un autre joueur. Vtable `0x1469769B8`
+- `bhkRemoteCharControllerCinfo` : Réglages pour créer le déplacement physique d'un personnage distant, sans doute un autre joueur. Vtable `0x146976960`
+- `bhkRigidBody` : Un objet solide : il a une forme, une masse et une vitesse. Vtable `0x14678CF40`
+- `bhkRigidBodyT` : Un objet solide : il a une forme, une masse et une vitesse. Vtable `0x14678ED50`
+- `bhkSerializable` : La base des objets physiques enregistrés dans un .nif. Vtable `0x14679EB10`
+- `bhkShape` : La base de toutes les formes de collision. Vtable `0x1467A0320`
+- `bhkShapeCollection` : Un contenant qui donne accès à plusieurs formes. Vtable `0x1467A14A8`
+- `bhkShapePhantom` : Une zone de détection qui a une forme précise. Vtable `0x1467B0AD0`
+- `bhkSimpleShapePhantom` : Une zone de détection qui a une forme précise. Vtable `0x1467B0D38`
+- `bhkSPCollisionObject` : Le lien entre un objet affiché (.nif) et son corps physique. Vtable `0x1467AFE78`
+- `bhkSphereRepShape` : Une forme faite de boules. Vtable `0x1467A05B0`
+- `bhkSphereShape` : Une forme de collision en boule. Vtable `0x1467A5BB8`
+- `bhkSpringAction` : Un ressort entre deux corps. Vtable `0x1467AEA18`
+- `bhkSpringDamperConstraintMotor` : Un moteur d'articulation qui agit comme un ressort amorti. Vtable `0x1467BA2F0`
+- `bhkStickyContactAction` : Un contact qui colle. Vtable `0x1467AEFE0`
+- `bhkStiffSpringConstraint` : Une distance gardée fixe entre deux points. Vtable `0x1467AC3F0`
+- `bhkThreadMemorySource` : La mémoire rapide propre à chaque fil d'exécution. Vtable `0x146A25E40`
+- `bhkThreadPool` : Les fils d'exécution qui se partagent le travail. Vtable `0x146974C20`
+- `bhkTransformShape` : Une forme déplacée et tournée par rapport à son corps. Vtable `0x1467A71F8`
+- `bhkTrapListener` : Est prévenu quand un piège touche quelque chose (supposé). Vtable `0x1460760C0`
+- `bhkTriangleShape` : Un seul triangle de collision. Vtable `0x1467A6060`
+- `bhkUnaryAction` : La base des forces appliquées à un seul corps. Vtable `0x14678B280`
+- `bhkUtilFunctions::ICombinedShapeCuller` : Le tri des formes à garder dans un groupe. Vtable `0x145FA0FD8`
+- `bhkVelocityConstraintMotor` : Un moteur qui fait tourner une articulation à une vitesse donnée. Vtable `0x1467BA0A8`
+- `bhkVisualDebugger::ColorQueryI` : La couleur des objets dans l'outil de débogage. Vtable `0x1460737F8`
+- `bhkWheelConstraint` : Une roue et sa suspension. Vtable `0x1467AC940`
+- `bhkWorld` : Le monde physique : il contient les corps et les fait avancer dans le temps. Vtable `0x146968C10`
+- `bhkWorldCinfo` : Réglages pour créer le monde physique : gravité, taille, précision. Vtable `0x14678AD80`
+- `bhkWorldM` : Le monde physique : il contient les corps et les fait avancer dans le temps. Vtable `0x146972D88`
+- `bhkWorldObject` : La base de tout ce qu'on place dans le monde physique. Vtable `0x14678C1D0`
+
+## Animation, version Bethesda
+
+Les classes de Bethesda qui relient les personnages du jeu aux animations Havok.
+
+- `BShkbAnimationGraph` : Le graphe d'animation d'un personnage, version Bethesda. Vtable `0x14691C150`
+- `BShkbGlobalTransitionData` : Les transitions possibles depuis n'importe quel état. Vtable `0x14691E710`
+- `BShkbGraphPhysicsStepListener` : Est prévenu quand un événement physique ou d'animation arrive. Vtable `0x145FA0F60`
+- `BShkbHkxDB::hkxDBData` : Les fichiers d'animation .hkx chargés par le jeu. Vtable `0x14691E380`
+- `BShkbHkxDB::ProjectDBData` : Les fichiers d'animation .hkx chargés par le jeu. Vtable `0x14691E470`
+- `BShkbHkxDB::QueuedHandles` : Les fichiers d'animation .hkx chargés par le jeu. Vtable `0x14691E600`
+- `BShkbHkxDB::StreamAdaptor` : Les fichiers d'animation .hkx chargés par le jeu. Vtable `0x14691E738`
+- `BShkbUtils::GraphInspectionFunctor` : Parcourt le graphe de comportement pour y chercher un élément. Vtable `0x1464C5E98`
+- `BShkbUtils::ProspectiveEventClipAddingFunctor` : Parcourt le graphe pour trouver les animations qu'un événement pourrait lancer (supposé). Vtable `0x146922968`
+- `BShkbUtils::SearchAllStateMachineChildrenFunctor` : Parcourt le graphe de comportement pour y chercher un élément. Vtable `0x146926588`
+- `BShkFloatController` : Une valeur d'un modèle (visibilité, nombre) pilotée par l'animation Havok. Vtable `0x146139F78`
+- `BShkNonTransformController` : Une valeur d'un modèle (visibilité, nombre) pilotée par l'animation Havok. Vtable `0x146139F48`
+- `BShkVisibilityController` : Une valeur d'un modèle (visibilité, nombre) pilotée par l'animation Havok. Vtable `0x146927A10`
+
+## Nouvelle physique
+
+La version récente du moteur physique de Havok (« new physics ») : corps, collisions, contacts, liaisons.
+
+- `hknp1dAngularFollowCam` : Un personnage ou une caméra de test des démos Havok. Vtable `0x1467871D8`
+- `hknpAction` : Une force ou un effet appliqué à chaque pas de physique. Vtable `0x145E76EC0`
+- `hknpActionManager` : Une force ou un effet appliqué à chaque pas de physique. Vtable `0x146789870`
+- `hknpAddActiveBodyPairsTask` : Une étape du calcul, confiée à un fil d'exécution. Vtable `0x146788B30`
+- `hknpAllHitsCollector` : Garde tous les objets touchés par un test. Vtable `0x145EC9860`
+- `hknpAllShapeViewer` : Outil de débogage : affiche une partie de la simulation à l'écran. Vtable `0x146A23780`
+- `hknpAnimatedShapeSurfaceVelocityModifier` : La vitesse d'une surface transmise à ce qui la touche. Vtable `0x146779030`
+- `hknpAnyHitCollector` : S'arrête au premier objet trouvé par un test. Vtable `0x145F0A490`
+- `hknpApiCommandProcessor` : Reçoit des ordres et les envoie au bon endroit. Vtable `0x146778BD0`
+- `hknpArrayAction` : La base des forces appliquées à plusieurs corps. Vtable `0x1467787E8`
+- `hknpBackfaceCollisionModifier` : L'arrière des triangles ignoré ou non. Vtable `0x146968DD8`
+- `hknpBallGun` : Une arme de test des démos Havok, pas une arme du jeu. Vtable `0x14676E580`
+- `hknpBinaryAction` : La base des forces appliquées entre deux corps. Vtable `0x146769F50`
+- `hknpBodyData` : Les données d'un corps solide. Vtable `0x146778870`
+- `hknpBodyIdViewer` : Outil de débogage : affiche une partie de la simulation à l'écran. Vtable `0x1467CC8C0`
+- `hknpBodyQuality` : La précision de calcul choisie pour un corps. Vtable `0x14676DA78`
+- `hknpBodyQualityLibrary` : La précision de calcul choisie pour un corps. Vtable `0x146770F00`
+- `hknpBodyReference` : Les données d'un corps solide. Vtable `0x146777D98`
+- `hknpBoundingRadiusViewer` : Outil de débogage : affiche une partie de la simulation à l'écran. Vtable `0x1467CC9A0`
+- `hknpBoxShape` : Une forme de collision en boîte. Vtable `0x146778258`
+- `hknpBreakableConstraintData` : Une liaison qui casse si la force est trop grande. Vtable `0x14676C818`
+- `hknpBroadPhase` : Le premier tri des collisions : trouver les objets assez proches pour se toucher. Vtable `0x1467891F8`
+- `hknpBroadPhaseConfig` : Les réglages du premier tri des collisions. Vtable `0x14676E6D8`
+- `hknpBroadphaseTriggerCollisionDetector` : Calcule les contacts entre deux types de formes précis. Vtable `0x1467793B0`
+- `hknpBroadPhaseViewer` : Outil de débogage : affiche le premier tri des collisions : trouver les objets assez proches pour se toucher. Vtable `0x1467CC600`
+- `hknpBSBpPairViewer` : Outil de débogage : affiche une partie de la simulation à l'écran. Vtable `0x146A23B40`
+- `hknpBSBroadPhaseConfig` : Les réglages du premier tri des collisions. Vtable `0x146977210`
+- `hknpBSCharacterProxy` : Le corps physique d'un personnage : marcher, monter, être bloqué par un mur. Vtable `0x146A25258`
+- `hknpBSCharacterRigidBody` : Le corps physique d'un personnage : marcher, monter, être bloqué par un mur. Vtable `0x146A25728`
+- `hknpBSCustomCollisionFilter` : Le choix de qui peut toucher qui. Vtable `0x145ECED20`
+- `hknpBSMaterial` : Une matière physique : frottement, rebond. Vtable `0x14677A460`
+- `hknpBSMaterialProperties` : Une matière physique : frottement, rebond. Vtable `0x145F29388`
+- `hknpBSMoveLimitModifier` : Une limite au déplacement d'un corps. Vtable `0x14696E7D0`
+- `hknpBSShapeCodec` : Le décodage des étiquettes (matière, filtre) d'une forme. Vtable `0x146968E68`
+- `hknpBSWorld` : Le monde physique : il contient les corps et les fait avancer dans le temps. Vtable `0x146968BE8`
+- `hknpBuildConstraintJacobiansTask` : Une étape du calcul, confiée à un fil d'exécution. Vtable `0x146791500`
+- `hknpCapsuleCapsuleConvexConvexManifoldGenerator` : Trouve les points de contact entre deux formes. Vtable `0x146779240`
+- `hknpCapsuleShape` : Une forme de collision en capsule (cylindre aux bouts ronds), typique d'un corps ou d'un membre. Vtable `0x146778368`
+- `hknpCellViewer` : Outil de débogage : affiche une partie de la simulation à l'écran. Vtable `0x1467CC6E8`
+- `hknpCharacterContext` : L'état courant du personnage et les règles pour en changer. Vtable `0x14677AA80`
+- `hknpCharacterProxy` : Le corps physique d'un personnage : marcher, monter, être bloqué par un mur. Vtable `0x14688A390`
+- `hknpCharacterProxyCinfo` : Réglages pour créer le corps physique d'un personnage : marcher, monter, être bloqué par un mur. Vtable `0x14676EC78`
+- `hknpCharacterProxyInternals::QueryCollector` : Garde les résultats d'un test de collision ou de rayon. Vtable `0x14688A3B8`
+- `hknpCharacterProxyListener` : Est prévenu quand un événement physique ou d'animation arrive. Vtable `0x1467CCF58`
+- `hknpCharacterProxyViewer` : Outil de débogage : affiche le corps physique d'un personnage : marcher, monter, être bloqué par un mur. Vtable `0x1467CD048`
+- `hknpCharacterProxyViewer::CharacterProxyListener` : Outil de débogage : affiche une partie de la simulation à l'écran. Vtable `0x1467CCFD0`
+- `hknpCharacterRigidBody` : Le corps physique d'un personnage : marcher, monter, être bloqué par un mur. Vtable `0x146786FD0`
+- `hknpCharacterRigidBodyCinfo` : Réglages pour créer le corps physique d'un personnage : marcher, monter, être bloqué par un mur. Vtable `0x1467719D8`
+- `hknpCharacterRigidBodyListener` : Est prévenu quand un événement physique ou d'animation arrive. Vtable `0x1469758C0`
+- `hknpCharacterState` : Un état de déplacement du personnage. Vtable `0x146786F20`
+- `hknpCharacterStateClimbing` : L'état « grimpe ». Vtable `0x146786F78`
+- `hknpCharacterStateInAir` : L'état « en l'air ». Vtable `0x146790CA0`
+- `hknpCharacterStateJumping` : L'état « saute ». Vtable `0x146790CF8`
+- `hknpCharacterStateManager` : La liste des états possibles d'un personnage. Vtable `0x14677B720`
+- `hknpCharacterStateOnGround` : L'état « au sol ». Vtable `0x146790C48`
+- `hknpCircularSurfaceVelocity` : Une surface qui entraîne ce qui est posé dessus, comme un tapis roulant. Vtable `0x14676AD60`
+- `hknpCleanInactiveCachesTask` : Une étape du calcul, confiée à un fil d'exécution. Vtable `0x146788A58`
+- `hknpClosestHitCollector` : Garde seulement l'objet touché le plus proche. Vtable `0x145E4C3B8`
+- `hknpClosestUniqueBodyIdHitCollector` : Garde les résultats d'un test de collision ou de rayon. Vtable `0x1469725B8`
+- `hknpCollideSyncTask` : Une étape du calcul, confiée à un fil d'exécution. Vtable `0x146788CC0`
+- `hknpCollisionCacheStatsViewer` : Outil de débogage : affiche une partie de la simulation à l'écran. Vtable `0x1467CD570`
+- `hknpCollisionDetector` : Calcule les contacts entre deux types de formes précis. Vtable `0x146778AF0`
+- `hknpCollisionFilter` : Le choix de qui peut toucher qui. Vtable `0x145ECEC90`
+- `hknpCollisionQueryCollector` : Garde les résultats d'un test de collision ou de rayon. Vtable `0x145E4C378`
+- `hknpCollisionSkinViewer` : Outil de débogage : affiche une partie de la simulation à l'écran. Vtable `0x1467CD360`
+- `hknpCollisionSkinViewer::ExpandableGeometry` : Outil de débogage : affiche une partie de la simulation à l'écran. Vtable `0x1467CD338`
+- `hknpCompositeCollisionDetector` : Calcule les contacts entre deux types de formes précis. Vtable `0x146778B20`
+- `hknpCompositeCompositeCollisionDetector` : Calcule les contacts entre deux types de formes précis. Vtable `0x146779280`
+- `hknpCompositeEdgeWeldingViewer` : Outil de débogage : affiche une partie de la simulation à l'écran. Vtable `0x1467CD768`
+- `hknpCompositeQueryAabbViewer` : Outil de débogage : affiche une partie de la simulation à l'écran. Vtable `0x1467CCB78`
+- `hknpCompositeShape` : Un groupe de formes réunies dans un seul corps. Vtable `0x14676E350`
+- `hknpCompoundShape` : Un groupe de formes réunies dans un seul corps. Vtable `0x146769640`
+- `hknpCompoundShapeBase` : Un groupe de formes réunies dans un seul corps. Vtable `0x14676F7A0`
+- `hknpCompoundShapeInternalsKeyMask` : Active ou coupe certaines parties d'une forme. Vtable `0x146786820`
+- `hknpCompoundShapeKeyMask` : Active ou coupe certaines parties d'une forme. Vtable `0x1467867B0`
+- `hknpCompressedMeshShape` : Un gros maillage de collision compressé, surtout pour les décors fixes. Vtable `0x146776690`
+- `hknpCompressedMeshShapeCinfo` : Réglages pour créer un gros maillage de collision compressé, surtout pour les décors fixes. Vtable `0x14677A488`
+- `hknpCompressedMeshShapeData` : Les données d'un maillage de collision. Vtable `0x146785DA8`
+- `hknpCompressedMeshShapeInternals::KeyMask` : Active ou coupe certaines parties d'une forme. Vtable `0x146785DD0`
+- `hknpConstraintAtomSolver` : Le calcul final des forces : contacts et liaisons. Vtable `0x146779528`
+- `hknpConstraintCollisionFilter` : L'absence de collision entre deux corps reliés. Vtable `0x146786A58`
+- `hknpConstraintForceEventCreator` : Crée un événement quand un contact ou une liaison dépasse un seuil. Vtable `0x1467793E0`
+- `hknpConstraintForceExceededEventCreator` : Crée un événement quand un contact ou une liaison dépasse un seuil. Vtable `0x146779470`
+- `hknpConstraintSolver` : Le calcul final des forces : contacts et liaisons. Vtable `0x146778AB0`
+- `hknpConstraintViewer` : Outil de débogage : affiche une liaison entre deux corps. Vtable `0x1467CC130`
+- `hknpContactConstraintSolver` : Le calcul final des forces : contacts et liaisons. Vtable `0x14677AAA8`
+- `hknpContactImpulseClippedEventCreator` : Crée un événement quand un contact ou une liaison dépasse un seuil. Vtable `0x146778CD0`
+- `hknpContactImpulseEventCreator` : Crée un événement quand un contact ou une liaison dépasse un seuil. Vtable `0x146778D60`
+- `hknpConvexCompositeCollisionDetector` : Calcule les contacts entre deux types de formes précis. Vtable `0x1467791B0`
+- `hknpConvexConvexCollisionDetector` : Calcule les contacts entre deux types de formes précis. Vtable `0x146789100`
+- `hknpConvexConvexManifoldGenerator` : Trouve les points de contact entre deux formes. Vtable `0x146779200`
+- `hknpConvexConvexShapeBaseInterface` : Accès commun à deux formes sans creux pendant un test. Vtable `0x146791A60`
+- `hknpConvexPolytopeShape` : Une forme sans creux définie par ses points ou ses faces. Vtable `0x146778148`
+- `hknpConvexPolytopeShape::Connectivity` : Les liens entre les points et les faces d'une forme sans creux. Vtable `0x14676F258`
+- `hknpConvexShape` : Une forme de collision sans creux. Vtable `0x145EDEBA8`
+- `hknpDeactivationViewer` : Outil de débogage : affiche une partie de la simulation à l'écran. Vtable `0x1467CC7D0`
+- `hknpDebrisCdClosestHitCollector` : Garde les résultats d'un test de collision ou de rayon. Vtable `0x146789170`
+- `hknpDebrisCompositeCollisionDetector` : Calcule les contacts entre deux types de formes précis. Vtable `0x146779360`
+- `hknpDebrisConvexManifoldGenerator` : Trouve les points de contact entre deux formes. Vtable `0x146779320`
+- `hknpDebrisShape` : La forme simplifiée d'un débris. Vtable `0x146778478`
+- `hknpDecoratorShape` : Une forme qui en enveloppe une autre et peut en cacher des parties. Vtable `0x14676DDC0`
+- `hknpDefaultBroadPhaseConfig` : Les réglages du premier tri des collisions. Vtable `0x14676FB70`
+- `hknpDefaultCompressedMeshShapeCinfo` : Réglages pour créer un gros maillage de collision compressé, surtout pour les décors fixes. Vtable `0x14677A4E8`
+- `hknpDefaultExternMeshShapeGeometry` : L'accès aux triangles d'un maillage gardé hors de Havok. Vtable `0x146777250`
+- `hknpDefaultHeightFieldGeometry` : La géométrie d'un terrain en grille de hauteurs. Vtable `0x14676A0D0`
+- `hknpDefaultModifierSet` : Les corrections de contact activées par défaut. Vtable `0x146779500`
+- `hknpDefaultViewerColorScheme` : Choisit les couleurs de l'outil de débogage. Vtable `0x1467CC100`
+- `hknpDestructionShapeProperties` : Les données de destruction d'une forme. Vtable `0x146787188`
+- `hknpDisableCollisionFilter` : La coupure des collisions pour certains corps. Vtable `0x14676DB20`
+- `hknpDummyShape` : Une forme vide, sans vraie collision. Vtable `0x146775280`
+- `hknpDynamicCompoundShapeData` : Un groupe de formes réunies dans un seul corps. Vtable `0x1467867F8`
+- `hknpDynamicCompoundShapeKeyMask` : Active ou coupe certaines parties d'une forme. Vtable `0x146786868`
+- `hknpDynamicSpaceSplitter` : Le monde découpé en zones pour partager le calcul. Vtable `0x14677BB48`
+- `hknpEaseConstraintsAction` : Des liaisons assouplies un moment, pour éviter une explosion de la physique. Vtable `0x1469350A0`
+- `hknpEstimatedNumShapeKeysViewer` : Outil de débogage : affiche une partie de la simulation à l'écran. Vtable `0x1467CD668`
+- `hknpEventDispatcher` : Les événements physiques transmis au jeu. Vtable `0x146788560`
+- `hknpEventMergeAndDispatcherMultipleFrames` : Les événements physiques transmis au jeu. Vtable `0x1467885A8`
+- `hknpExternMeshShape` : Un maillage de triangles qui sert de collision, par exemple un décor. Vtable `0x146778038`
+- `hknpExternMeshShapeBuildContext` : Les données de travail pour construire un maillage de collision. Vtable `0x146786CE0`
+- `hknpExternMeshShapeData` : Les données d'un maillage de collision. Vtable `0x146786D00`
+- `hknpExternMeshShapeGeometry` : L'accès aux triangles d'un maillage gardé hors de Havok. Vtable `0x1467699F0`
+- `hknpFaceClipConvexConvexManifoldGenerator` : Trouve les points de contact entre deux formes. Vtable `0x1467890C0`
+- `hknpFinalizeNarrowPhaseGridTask` : Une étape du calcul, confiée à un fil d'exécution. Vtable `0x1467889A0`
+- `hknpFinalizeNarrowPhasePairsTask` : Une étape du calcul, confiée à un fil d'exécution. Vtable `0x146788898`
+- `hknpFirstPersonCharacter` : Un personnage ou une caméra de test des démos Havok. Vtable `0x14676C110`
+- `hknpFirstPersonGun` : Une arme de test des démos Havok, pas une arme du jeu. Vtable `0x14676B1F8`
+- `hknpFixedClosestHitCollector` : Garde seulement l'objet touché le plus proche. Vtable `0x146971BA0`
+- `hknpFlippedGetClosestPointsQueryCollector` : Garde les résultats d'un test de collision ou de rayon. Vtable `0x146785E10`
+- `hknpFlippedShapeCastQueryCollector` : Garde les résultats d'un test de collision ou de rayon. Vtable `0x146787418`
+- `hknpGlobals` : Les données communes de la physique. Vtable `0x14678F1F8`
+- `hknpGravityGun` : Une arme de test des démos Havok, pas une arme du jeu. Vtable `0x14676FDB0`
+- `hknpGridSpaceSplitter` : Le monde découpé en zones pour partager le calcul. Vtable `0x14677BB20`
+- `hknpGroupCollisionFilter` : Le choix de qui peut toucher qui, par groupes et par couches. Vtable `0x1467751C0`
+- `hknpGunProjectile` : Une arme de test des démos Havok, pas une arme du jeu. Vtable `0x146785C50`
+- `hknpHeightFieldBoundingVolume` : La géométrie d'un terrain en grille de hauteurs. Vtable `0x146785B80`
+- `hknpHeightFieldGeometry` : La géométrie d'un terrain en grille de hauteurs. Vtable `0x146771600`
+- `hknpHeightFieldShape` : Un terrain de collision décrit par une grille de hauteurs. Vtable `0x146776EA8`
+- `hknpHybridBPTreeVsTreeTask` : Une étape du calcul, confiée à un fil d'exécution. Vtable `0x146791BB8`
+- `hknpHybridBpUpdateDirtyBodiesTask` : Une étape du calcul, confiée à un fil d'exécution. Vtable `0x146791B10`
+- `hknpHybridBpUpdateTreeTask` : Une étape du calcul, confiée à un fil d'exécution. Vtable `0x146791B68`
+- `hknpHybridBroadPhase` : Le premier tri des collisions : trouver les objets assez proches pour se toucher. Vtable `0x1467892E0`
+- `hknpHybridBroadphaseFinishQueryTask` : Une étape du calcul, confiée à un fil d'exécution. Vtable `0x146791C28`
+- `hknpHybridBroadphaseFinishUpdateTask` : Une étape du calcul, confiée à un fil d'exécution. Vtable `0x146791CB8`
+- `hknpInternalCommandProcessor` : Reçoit des ordres et les envoie au bon endroit. Vtable `0x146778C10`
+- `hknpLinearSurfaceVelocity` : Une surface qui entraîne ce qui est posé dessus, comme un tapis roulant. Vtable `0x14675CC38`
+- `hknpLodManager` : La précision de calcul selon l'importance. Vtable `0x14677BB90`
+- `hknpLodMeshShape` : Une forme qui change de précision selon le besoin. Vtable `0x146777F28`
+- `hknpLodShape` : Une forme qui change de précision selon le besoin. Vtable `0x146777E18`
+- `hknpMalleableConstraintData` : Une liaison affaiblie, plus souple. Vtable `0x146776110`
+- `hknpManifoldEventCreator` : Crée un événement quand un contact ou une liaison dépasse un seuil. Vtable `0x1467790C0`
+- `hknpManifoldViewer` : Outil de débogage : affiche une partie de la simulation à l'écran. Vtable `0x1467CC2B8`
+- `hknpManifoldViewerBase` : Outil de débogage : affiche une partie de la simulation à l'écran. Vtable `0x1467CEB70`
+- `hknpManifoldViewerBase::WorldContext` : Outil de débogage : affiche une partie de la simulation à l'écran. Vtable `0x1467CEC38`
+- `hknpMaskedShape` : Une forme qui en enveloppe une autre et peut en cacher des parties. Vtable `0x1467703D0`
+- `hknpMaskedShape::MaskWrapper` : Le masque qui active ou coupe des parties d'une forme. Vtable `0x14676FD70`
+- `hknpMassChangerModifier` : Une masse différente selon le corps touché. Vtable `0x146778DF0`
+- `hknpMassPropertiesViewer` : Outil de débogage : affiche une partie de la simulation à l'écran. Vtable `0x1467CC4C8`
+- `hknpMaterial` : Une matière physique : frottement, rebond. Vtable `0x14675CB40`
+- `hknpMaterialData` : Une matière physique : frottement, rebond. Vtable `0x146778848`
+- `hknpMaterialLibrary` : Une matière physique : frottement, rebond. Vtable `0x14675CB68`
+- `hknpMaterialPalette` : Une matière physique : frottement, rebond. Vtable `0x146776940`
+- `hknpModifier` : La base de tout ce qui corrige une pose après l'animation. Vtable `0x1460742C8`
+- `hknpMotionIdViewer` : Outil de débogage : affiche une partie de la simulation à l'écran. Vtable `0x1467CCE78`
+- `hknpMotionPropertiesData` : Les réglages de mouvement des corps (freinage, vitesse maximale, mise en sommeil). Vtable `0x146773950`
+- `hknpMotionPropertiesLibrary` : Les réglages de mouvement des corps (freinage, vitesse maximale, mise en sommeil). Vtable `0x146776AF8`
+- `hknpMotionTrailViewer` : Outil de débogage : affiche une partie de la simulation à l'écran. Vtable `0x1467CCA90`
+- `hknpMotionWeldingModifier` : Des contacts lissés, pour ne pas buter sur les bords des triangles. Vtable `0x146779190`
+- `hknpMountedBallGun` : Une arme de test des démos Havok, pas une arme du jeu. Vtable `0x146786E88`
+- `hknpMultiThreadedShapeViewer` : Outil de débogage : affiche une partie de la simulation à l'écran. Vtable `0x14677AFE8`
+- `hknpMultithreadedSimulation` : Le déroulement d'un pas de physique. Vtable `0x146788800`
+- `hknpNeighborWeldingModifier` : Des contacts lissés, pour ne pas buter sur les bords des triangles. Vtable `0x146779170`
+- `hknpNullShapeTagCodec` : Le décodage des étiquettes (matière, filtre) d'une forme. Vtable `0x1467873D8`
+- `hknpPairCollisionFilter` : Des paires d'objets qui doivent s'ignorer. Vtable `0x146777DC0`
+- `hknpPhysicsSceneData` : La physique complète d'un fichier. Vtable `0x1467871B0`
+- `hknpPhysicsSystem` : Un ensemble de corps et de liaisons chargé d'un bloc. Vtable `0x146779DE0`
+- `hknpPhysicsSystemData` : Un ensemble de corps et de liaisons chargé d'un bloc. Vtable `0x145E775B8`
+- `hknpPostCollideTask` : Une étape du calcul, confiée à un fil d'exécution. Vtable `0x146779688`
+- `hknpPostSolveTask` : Une étape du calcul, confiée à un fil d'exécution. Vtable `0x1467796F0`
+- `hknpPrepareConstraintsTask` : Une étape du calcul, confiée à un fil d'exécution. Vtable `0x1467914A8`
+- `hknpPrepareNarrowPhasePairsTask` : Une étape du calcul, confiée à un fil d'exécution. Vtable `0x146791358`
+- `hknpPrepareNarrowPhaseTask` : Une étape du calcul, confiée à un fil d'exécution. Vtable `0x146791288`
+- `hknpPreSolveTask` : Une étape du calcul, confiée à un fil d'exécution. Vtable `0x146779620`
+- `hknpProcessContext` : Les données partagées avec le Visual Debugger. Vtable `0x1467BA580`
+- `hknpProcessContextListener` : Est prévenu quand un événement physique ou d'animation arrive. Vtable `0x14678F4F0`
+- `hknpProcessNarrowPhaseGridTask` : Une étape du calcul, confiée à un fil d'exécution. Vtable `0x146788840`
+- `hknpProcessNarrowPhasePairsTask` : Une étape du calcul, confiée à un fil d'exécution. Vtable `0x1467918F8`
+- `hknpProjectileGun` : Une arme de test des démos Havok, pas une arme du jeu. Vtable `0x14676A880`
+- `hknpRagdoll` : Un ragdoll : le corps d'un personnage qui tombe selon la physique. Vtable `0x1467CF3C8`
+- `hknpRagdollController` : Pilote une valeur ou un corps au fil du temps. Vtable `0x146933F28`
+- `hknpRagdollData` : Un ragdoll : le corps d'un personnage qui tombe selon la physique. Vtable `0x1467CF398`
+- `hknpRagdollKeyFrameHierarchyController` : Pilote une valeur ou un corps au fil du temps. Vtable `0x146933F58`
+- `hknpRagdollMotorController` : Pilote une valeur ou un corps au fil du temps. Vtable `0x146933EF8`
+- `hknpRefMassDistribution` : La masse d'un corps et sa répartition. Vtable `0x14676FC70`
+- `hknpRefMaterial` : Une matière physique : frottement, rebond. Vtable `0x14676C5D8`
+- `hknpRefWorldCinfo` : Réglages pour créer le monde physique : gravité, taille, précision. Vtable `0x14676EAE0`
+- `hknpRestitutionModifier` : Le rebond. Vtable `0x146778F10`
+- `hknpSafeEaseConstraintsAction` : Des liaisons assouplies un moment, pour éviter une explosion de la physique. Vtable `0x146977830`
+- `hknpScaledConvexShape` : Une forme sans creux agrandie ou réduite. Vtable `0x146773840`
+- `hknpScaledConvexShapeBase` : Une forme sans creux agrandie ou réduite. Vtable `0x146772A60`
+- `hknpSetShapeKeyACdDetector` : Calcule les contacts entre deux types de formes précis. Vtable `0x146778B70`
+- `hknpShape` : La base de toutes les formes de collision. Vtable `0x145EDEA98`
+- `hknpShapeKeyArrayCacheCdDetector` : Calcule les contacts entre deux types de formes précis. Vtable `0x146778BA0`
+- `hknpShapeKeyMask` : Active ou coupe certaines parties d'une forme. Vtable `0x146773370`
+- `hknpShapeManager` : Le suivi des formes qui changent en cours de jeu. Vtable `0x14677B9D0`
+- `hknpShapeMassProperties` : La masse d'un corps et sa répartition. Vtable `0x14676ACF8`
+- `hknpShapeScalingUtil` : L'agrandissement ou la réduction des formes. Vtable `0x14697CFE0`
+- `hknpShapeTagCodec` : Le décodage des étiquettes (matière, filtre) d'une forme. Vtable `0x1467787A8`
+- `hknpShapeViewer` : Outil de débogage : affiche la base de toutes les formes de collision. Vtable `0x14677AE78`
+- `hknpShapeViewerImpl::AddDisplayGroupTask` : Prépare les formes affichées dans l'outil de débogage. Vtable `0x14677B1F8`
+- `hknpShapeViewerImpl::BuildDisplayGeometriesTask` : Prépare les formes affichées dans l'outil de débogage. Vtable `0x14677B150`
+- `hknpShapeViewerImpl::FlushTransformUpdateTask` : Prépare les formes affichées dans l'outil de débogage. Vtable `0x14677B370`
+- `hknpShapeViewerImpl::ShapeDisplayGeometry` : Prépare les formes affichées dans l'outil de débogage. Vtable `0x14677B128`
+- `hknpShapeViewerImpl::UpdateDisplayGroupsTask` : Prépare les formes affichées dans l'outil de débogage. Vtable `0x14677B288`
+- `hknpSignedDistanceFieldCollisionDetector` : Calcule les contacts entre deux types de formes précis. Vtable `0x1467792D0`
+- `hknpSimpleShapeViewer` : Outil de débogage : affiche une partie de la simulation à l'écran. Vtable `0x14677B4B8`
+- `hknpSimulation` : Le déroulement d'un pas de physique. Vtable `0x146778C50`
+- `hknpSingleCellSpaceSplitter` : Le monde découpé en zones pour partager le calcul. Vtable `0x14677BAF8`
+- `hknpSingleThreadedSimulation` : Le déroulement d'un pas de physique. Vtable `0x146778C90`
+- `hknpSingleThreadedSolverData` : Le calcul final des forces : contacts et liaisons. Vtable `0x146791108`
+- `hknpSoftContactModifier` : Un contact plus mou. Vtable `0x146778FA0`
+- `hknpSolveFinalizeTask` : Une étape du calcul, confiée à un fil d'exécution. Vtable `0x146788C50`
+- `hknpSolverData` : Le calcul final des forces : contacts et liaisons. Vtable `0x1467910C0`
+- `hknpSolverFactoryTask` : Une étape du calcul, confiée à un fil d'exécution. Vtable `0x146788BD0`
+- `hknpSolverSchedulerTask` : Une étape du calcul, confiée à un fil d'exécution. Vtable `0x146791650`
+- `hknpSolverTask` : Une étape du calcul, confiée à un fil d'exécution. Vtable `0x146791770`
+- `hknpSortFinalizeNarrowPhasePairsTask` : Une étape du calcul, confiée à un fil d'exécution. Vtable `0x146788920`
+- `hknpSpaceSplitter` : Le monde découpé en zones pour partager le calcul. Vtable `0x14677BAD0`
+- `hknpSphereShape` : Une forme de collision en boule. Vtable `0x146778588`
+- `hknpSpringAction` : Un ressort entre deux corps. Vtable `0x14676CDF8`
+- `hknpStreamContactSolver` : Le calcul final des forces : contacts et liaisons. Vtable `0x14677AC10`
+- `hknpStreamContactSolverBase` : Le calcul final des forces : contacts et liaisons. Vtable `0x14677AB58`
+- `hknpSurfaceVelocity` : Une surface qui entraîne ce qui est posé dessus, comme un tapis roulant. Vtable `0x14675CC08`
+- `hknpSurfaceVelocityModifier` : La vitesse d'une surface transmise à ce qui la touche. Vtable `0x146788F48`
+- `hknpTaskGraph` : La file des calculs à faire et leur ordre. Vtable `0x146779598`
+- `hknpTriangleShape` : Un seul triangle de collision. Vtable `0x146778698`
+- `hknpTriangleWeldingModifier` : Des contacts lissés, pour ne pas buter sur les bords des triangles. Vtable `0x146779150`
+- `hknpTriggerModifier` : Un contact qui prévient sans bloquer. Vtable `0x146778E80`
+- `hknpTyremarksInfo` : Les traces de pneus. Vtable `0x146778898`
+- `hknpTyremarksWheel` : Les traces de pneus. Vtable `0x146787230`
+- `hknpUnaryAction` : La base des forces appliquées à un seul corps. Vtable `0x145E76F20`
+- `hknpUniqueBodyIdHitCollector` : Garde les résultats d'un test de collision ou de rayon. Vtable `0x146972578`
+- `hknpVehicleAerodynamics` : La résistance de l'air sur un véhicule. Vtable `0x1467759E0`
+- `hknpVehicleBrake` : Les freins d'un véhicule. Vtable `0x146777708`
+- `hknpVehicleData` : Un véhicule complet et ses réglages. Vtable `0x146787258`
+- `hknpVehicleDefaultAerodynamics` : La résistance de l'air sur un véhicule. Vtable `0x146776B98`
+- `hknpVehicleDefaultAnalogDriverInput` : Les commandes du conducteur d'un véhicule. Vtable `0x146776AA0`
+- `hknpVehicleDefaultBrake` : Les freins d'un véhicule. Vtable `0x14676EB40`
+- `hknpVehicleDefaultEngine` : Le moteur d'un véhicule. Vtable `0x14676C980`
+- `hknpVehicleDefaultSteering` : La direction d'un véhicule. Vtable `0x14676F3C0`
+- `hknpVehicleDefaultSuspension` : La suspension d'un véhicule. Vtable `0x146770FE0`
+- `hknpVehicleDefaultTransmission` : La boîte de vitesses d'un véhicule. Vtable `0x146772C18`
+- `hknpVehicleDefaultVelocityDamper` : Le freinage des rotations d'un véhicule. Vtable `0x146771060`
+- `hknpVehicleDriverInput` : Les commandes du conducteur d'un véhicule. Vtable `0x14676AB20`
+- `hknpVehicleDriverInputAnalogStatus` : Les commandes du conducteur d'un véhicule. Vtable `0x146775888`
+- `hknpVehicleDriverInputStatus` : Les commandes du conducteur d'un véhicule. Vtable `0x146777B88`
+- `hknpVehicleEngine` : Le moteur d'un véhicule. Vtable `0x14676B378`
+- `hknpVehicleInstance` : Un véhicule complet et ses réglages. Vtable `0x146772320`
+- `hknpVehicleLinearCastWheelCollide` : La recherche du sol sous les roues. Vtable `0x1467778B8`
+- `hknpVehicleRayCastWheelCollide` : La recherche du sol sous les roues. Vtable `0x1467740E8`
+- `hknpVehicleSteering` : La direction d'un véhicule. Vtable `0x14676E038`
+- `hknpVehicleSuspension` : La suspension d'un véhicule. Vtable `0x14676B190`
+- `hknpVehicleTransmission` : La boîte de vitesses d'un véhicule. Vtable `0x146769DD0`
+- `hknpVehicleVelocityDamper` : Le freinage des rotations d'un véhicule. Vtable `0x146770340`
+- `hknpVehicleViewer` : Outil de débogage : affiche une partie de la simulation à l'écran. Vtable `0x1467CD1C8`
+- `hknpVehicleWheelCollide` : La recherche du sol sous les roues. Vtable `0x1467733B0`
+- `hknpVehicleWheelCollide::WheelHitCollector` : La recherche du sol sous les roues. Vtable `0x14678F5F8`
+- `hknpViewer` : Outil de débogage : affiche une partie de la simulation à l'écran. Vtable `0x14678F530`
+- `hknpViewerColorScheme` : Choisit les couleurs de l'outil de débogage. Vtable `0x1467BA550`
+- `hknpWeldingModifier` : Des contacts lissés, pour ne pas buter sur les bords des triangles. Vtable `0x146778A90`
+- `hknpWeldingTriangleViewer` : Outil de débogage : affiche une partie de la simulation à l'écran. Vtable `0x1467CC3C8`
+- `hknpWideBroadPhase` : Le premier tri des collisions : trouver les objets assez proches pour se toucher. Vtable `0x1467894D0`
+- `hknpWideBroadPhaseTaskBase` : Une étape du calcul, confiée à un fil d'exécution. Vtable `0x1467895E8`
+- `hknpWideBroadPhaseTasks::CollideTrees` : Une étape du calcul, confiée à un fil d'exécution. Vtable `0x1467896B0`
+- `hknpWideBroadPhaseTasks::Finalize` : Une étape du calcul, confiée à un fil d'exécution. Vtable `0x146789720`
+- `hknpWideBroadPhaseTasks::Update` : Une étape du calcul, confiée à un fil d'exécution. Vtable `0x146789640`
+- `hknpWorld` : Le monde physique : il contient les corps et les fait avancer dans le temps. Vtable `0x146778928`
+- `hknpWorldSnapshot` : Une copie de l'état du monde physique à un instant. Vtable `0x1467788D8`
+- `hknpWorldSnapshotViewer` : Outil de débogage : affiche une copie de l'état du monde physique à un instant. Vtable `0x1467CCCE0`
+- `hknpWorldTask` : Une étape du calcul, confiée à un fil d'exécution. Vtable `0x1467795C8`
+
+## Ancienne physique
+
+La version précédente du moteur physique. Beaucoup de ses classes ont un équivalent en `hknp`. Leur présence dans l'exe ne prouve pas que le jeu s'en sert encore.
+
+- `hkp6DofConstraintData` : Une liaison réglable sur les six mouvements possibles. Vtable `0x146782990`
+- `hkpAabbCastCollector` : Garde les résultats d'un test de collision ou de rayon. Vtable `0x1467C8B80`
+- `hkpAabbPhantom` : Une zone de détection en boîte droite. Vtable `0x146798568`
+- `hkpAction` : Une force ou un effet appliqué à chaque pas de physique. Vtable `0x14679A3D0`
+- `hkpAngularDashpotAction` : Un amortisseur de rotation entre deux corps. Vtable `0x1467B6F58`
+- `hkpAngularFrictionConstraintData` : Un frottement qui freine la rotation. Vtable `0x146791D08`
+- `hkpBallAndSocketConstraintData` : Une liaison en rotule : un point fixe, rotation libre. Vtable `0x146783E28`
+- `hkpBallGun` : Une arme de test des démos Havok, pas une arme du jeu. Vtable `0x1467B8898`
+- `hkpBallSocketChainData` : Une chaîne de rotules, comme une corde. Vtable `0x146799A18`
+- `hkpBinaryAction` : La base des forces appliquées entre deux corps. Vtable `0x14679D888`
+- `hkpBoxBoxAgent` : Calcule le contact entre deux boîtes. Vtable `0x1467C8468`
+- `hkpBoxMotion` : La façon dont un corps bouge : masse, vitesse, inertie. Vtable `0x146799FD0`
+- `hkpBoxShape` : Une forme de collision en boîte. Vtable `0x1467BF588`
+- `hkpBreakableBody` : Un corps solide qui peut casser. Vtable `0x14679DC00`
+- `hkpBreakableBody::Controller` : Ce qui décide quand un corps casse. Vtable `0x146797C70`
+- `hkpBreakableConstraintData` : Une liaison qui casse si la force est trop grande. Vtable `0x14679C2B8`
+- `hkpBreakableMaterial` : La solidité d'une matière cassable. Vtable `0x14679D930`
+- `hkpBreakableMultiMaterial` : La solidité d'une matière cassable. Vtable `0x14679D9C0`
+- `hkpBreakableMultiMaterial::InverseMapping` : La solidité d'une matière cassable. Vtable `0x1467C6CE8`
+- `hkpBreakableShape` : Une forme qui peut casser. Vtable `0x14679CBC0`
+- `hkpBroadPhase` : Le premier tri des collisions : trouver les objets assez proches pour se toucher. Vtable `0x1467C7840`
+- `hkpBroadPhaseBorder` : La limite du monde physique. Vtable `0x1467C71F0`
+- `hkpBroadPhaseBorderListener` : Est prévenu quand un événement physique ou d'animation arrive. Vtable `0x14679E258`
+- `hkpBroadPhaseCastCollector` : Garde les résultats d'un test de collision ou de rayon. Vtable `0x14679E188`
+- `hkpBroadPhaseListener` : Est prévenu quand deux objets deviennent proches ou s'éloignent. Vtable `0x14679E020`
+- `hkpBvAgent` : Calcule les contacts entre deux types de formes précis. Vtable `0x14679FE88`
+- `hkpBvCompressedMeshAgent` : Calcule les contacts entre deux types de formes précis. Vtable `0x1467C8BC0`
+- `hkpBvCompressedMeshShape` : Un gros maillage de collision compressé, surtout pour les décors fixes. Vtable `0x1467C65D0`
+- `hkpBvCompressedMeshShapeGc` : Les données d'un maillage de collision. Vtable `0x1467CDEB8`
+- `hkpBvShape` : Une forme rangée dans des volumes simples, pour écarter vite ce qui est loin. Vtable `0x1467C4FE0`
+- `hkpBvTreeAgent` : Calcule les contacts entre deux types de formes précis. Vtable `0x1467C8508`
+- `hkpBvTreeAgent::LinearCastAabbCastCollector` : Calcule les contacts entre deux types de formes précis. Vtable `0x1467C8BA0`
+- `hkpBvTreeShape` : Une forme rangée dans des volumes simples, pour écarter vite ce qui est loin. Vtable `0x1467C1668`
+- `hkpBvTreeStreamAgent` : Calcule les contacts entre deux types de formes précis. Vtable `0x1467C86D8`
+- `hkpCachingShapePhantom` : Une zone de détection qui a une forme précise. Vtable `0x14679B628`
+- `hkpCallbackConstraintMotor` : Un moteur d'articulation calculé par le programme. Vtable `0x1467819F8`
+- `hkpCapsuleCapsuleAgent` : Calcule le contact entre deux capsules. Vtable `0x1467C91A0`
+- `hkpCapsuleShape` : Une forme de collision en capsule (cylindre aux bouts ronds), typique d'un corps ou d'un membre. Vtable `0x1467C1198`
+- `hkpCapsuleTriangleAgent` : Calcule les contacts entre deux types de formes précis. Vtable `0x1467C9240`
+- `hkpCdBodyPairCollector` : Garde les résultats d'un test de collision ou de rayon. Vtable `0x14679FDE8`
+- `hkpCdPointCollector` : Garde les résultats d'un test de collision ou de rayon. Vtable `0x14679FD30`
+- `hkpCharacterControllerCinfo` : Réglages pour créer le corps physique d'un personnage : marcher, monter, être bloqué par un mur. Vtable `0x1467B7050`
+- `hkpCharacterMotion` : Le mouvement d'un corps qui représente un personnage. Vtable `0x146789ED0`
+- `hkpCharacterProxyCinfo` : Réglages pour créer le corps physique d'un personnage : marcher, monter, être bloqué par un mur. Vtable `0x1467B7448`
+- `hkpCharacterRigidBodyCinfo` : Réglages pour créer le corps physique d'un personnage : marcher, monter, être bloqué par un mur. Vtable `0x1467B7920`
+- `hkpClosestCdPointCollector` : Garde seulement l'objet touché le plus proche. Vtable `0x1467C7DD0`
+- `hkpClosestRayHitCollector` : Garde seulement l'objet touché le plus proche. Vtable `0x1467CBB60`
+- `hkpCogWheelConstraintData` : Deux roues dentées. Vtable `0x1467858D8`
+- `hkpCollidableCollidableFilter` : Choisit ce qui est gardé ou ignoré dans un test. Vtable `0x146798778`
+- `hkpCollisionAgent` : Calcule les contacts entre deux types de formes précis. Vtable `0x14679FD58`
+- `hkpCollisionCallbackUtil` : Prévient le jeu à un moment précis du calcul physique. Vtable `0x14679E2D8`
+- `hkpCollisionDispatcher` : Le choix du bon calcul selon les deux formes qui se touchent. Vtable `0x1467C6D50`
+- `hkpCollisionFilter` : Le choix de qui peut toucher qui. Vtable `0x1467B7650`
+- `hkpCollisionFilterList` : Le choix de qui peut toucher qui. Vtable `0x1467C0C60`
+- `hkpCompressedMeshShape` : Un gros maillage de collision compressé, surtout pour les décors fixes. Vtable `0x1467B25C0`
+- `hkpCompressedSampledHeightFieldShape` : Un terrain de collision décrit par une grille de hauteurs. Vtable `0x1467C4E20`
+- `hkpConstrainedSystemFilter` : Choisit ce qui est gardé ou ignoré dans un test. Vtable `0x1467B74E0`
+- `hkpConstraintChainData` : Une chaîne de liaisons calculées ensemble. Vtable `0x14679CE50`
+- `hkpConstraintChainInstance` : Une chaîne de liaisons calculées ensemble. Vtable `0x14679D8E0`
+- `hkpConstraintChainInstanceAction` : Le suivi d'une chaîne de liaisons. Vtable `0x14679AB50`
+- `hkpConstraintCollisionFilter` : L'absence de collision entre deux corps reliés. Vtable `0x1467C6B20`
+- `hkpConstraintData` : Une liaison entre deux corps. Vtable `0x146777C38`
+- `hkpConstraintInstance` : Une liaison entre deux corps. Vtable `0x14679D838`
+- `hkpConstraintListener` : Est prévenu quand une liaison est ajoutée, retirée ou cassée. Vtable `0x14678DEF0`
+- `hkpConstraintMotor` : Un moteur qui fait bouger une articulation. Vtable `0x146784B00`
+- `hkpConstraintOwner` : Le groupe qui possède des liaisons. Vtable `0x1467C5178`
+- `hkpContactListener` : Est prévenu quand deux corps se touchent. Vtable `0x14679A750`
+- `hkpContactMgr` : Le suivi des points de contact entre deux corps. Vtable `0x14679DF10`
+- `hkpContactMgrFactory` : Crée le suivi des contacts entre deux corps. Vtable `0x14679DEE0`
+- `hkpConvexListAgent` : Calcule les contacts entre deux types de formes précis. Vtable `0x1467C9980`
+- `hkpConvexListFilter` : Choisit ce qui est gardé ou ignoré dans un test. Vtable `0x14679E128`
+- `hkpConvexListShape` : Une liste de formes sans creux. Vtable `0x1467C36B8`
+- `hkpConvexPieceMeshShape` : Un maillage découpé en morceaux sans creux. Vtable `0x1467C4558`
+- `hkpConvexPieceShape` : Un maillage découpé en morceaux sans creux. Vtable `0x1467CED20`
+- `hkpConvexPieceStreamData` : Un maillage découpé en morceaux sans creux. Vtable `0x1467C6410`
+- `hkpConvexShape` : Une forme de collision sans creux. Vtable `0x1467A4C20`
+- `hkpConvexTransformShape` : Une forme déplacée et tournée par rapport à son corps. Vtable `0x1467C00F0`
+- `hkpConvexTransformShapeBase` : Une forme déplacée et tournée par rapport à son corps. Vtable `0x1467B2740`
+- `hkpConvexTranslateShape` : Une forme seulement décalée par rapport à son corps. Vtable `0x1467A2750`
+- `hkpConvexVerticesConnectivity` : Les liens entre les points et les faces d'une forme sans creux. Vtable `0x1467C2C80`
+- `hkpConvexVerticesShape` : Une forme sans creux définie par ses points ou ses faces. Vtable `0x1467B2800`
+- `hkpCylinderShape` : Une forme de collision en cylindre. Vtable `0x1467C1C10`
+- `hkpDashpotAction` : Un amortisseur entre deux corps. Vtable `0x1467B73F0`
+- `hkpDefaultConvexListFilter` : Choisit ce qui est gardé ou ignoré dans un test. Vtable `0x14679E158`
+- `hkpDefaultWorldMaintenanceMgr` : L'entretien régulier du monde physique. Vtable `0x1467C76F8`
+- `hkpDefaultWorldMemoryWatchDog` : Le suivi de la mémoire de Havok. Vtable `0x146799020`
+- `hkpDeformableFixedConstraintData` : Une liaison rigide entre deux corps. Vtable `0x146781D48`
+- `hkpDisableEntityCollisionFilter` : La coupure des collisions pour certains corps. Vtable `0x1467B7B80`
+- `hkpDisplayBindingData` : Le lien enregistré entre l'affichage et la physique. Vtable `0x1467B8E98`
+- `hkpDisplayBindingData::PhysicsSystem` : Le lien enregistré entre l'affichage et la physique. Vtable `0x1467B79F8`
+- `hkpDisplayBindingData::RigidBody` : Le lien enregistré entre l'affichage et la physique. Vtable `0x1467B66F8`
+- `hkpDynamicsContactMgr` : Le suivi des points de contact entre deux corps. Vtable `0x1467C72C0`
+- `hkpEndOfStepCallbackUtil` : Prévient le jeu à un moment précis du calcul physique. Vtable `0x1467C77B0`
+- `hkpEntity` : Un objet physique qui peut bouger ou être touché. Vtable `0x14679DE90`
+- `hkpEntityActivationListener` : Est prévenu quand un corps est ajouté, retiré, réveillé ou endormi. Vtable `0x1467CB6A0`
+- `hkpEntityEntityBroadPhaseListener` : Est prévenu quand deux objets deviennent proches ou s'éloignent. Vtable `0x1467C70D8`
+- `hkpEntityListener` : Est prévenu quand un corps est ajouté, retiré, réveillé ou endormi. Vtable `0x1467996D8`
+- `hkpExtendedMeshShape` : Un maillage de triangles qui sert de collision, par exemple un décor. Vtable `0x1467BFC68`
+- `hkpExtendedMeshShapeBreakableMaterial` : La solidité de chaque partie d'une forme cassable. Vtable `0x14679DAE0`
+- `hkpFastMeshShape` : Un maillage de triangles qui sert de collision, par exemple un décor. Vtable `0x1467CDC30`
+- `hkpFirstPersonGun` : Une arme de test des démos Havok, pas une arme du jeu. Vtable `0x1467B8038`
+- `hkpFixedConstraintData` : Une liaison rigide entre deux corps. Vtable `0x146783428`
+- `hkpFixedRigidMotion` : Un corps qui ne bouge jamais. Vtable `0x14679DD50`
+- `hkpFlagCdBodyPairCollector` : Garde les résultats d'un test de collision ou de rayon. Vtable `0x14679FF18`
+- `hkpGenericConstraintData` : Une liaison montée à la carte. Vtable `0x14679D4D8`
+- `hkpGravityGun` : Une arme de test des démos Havok, pas une arme du jeu. Vtable `0x1467B9288`
+- `hkpGroupCollisionFilter` : Le choix de qui peut toucher qui, par groupes et par couches. Vtable `0x1467B82E0`
+- `hkpGroupFilter` : Le choix de qui peut toucher qui, par groupes et par couches. Vtable `0x1467C42E8`
+- `hkpGskBaseAgent` : Calcul de géométrie interne : distances, arbres de recherche ou découpe. Vtable `0x1467CE790`
+- `hkpGskfAgent` : Calcul de géométrie interne : distances, arbres de recherche ou découpe. Vtable `0x1467CE840`
+- `hkpGunProjectile` : Une arme de test des démos Havok, pas une arme du jeu. Vtable `0x1467CBAA0`
+- `hkpHeightFieldShape` : Un terrain de collision décrit par une grille de hauteurs. Vtable `0x1467C32C0`
+- `hkpHingeConstraintData` : Une charnière, comme une porte. Vtable `0x1467841C0`
+- `hkpHingeLimitsData` : Les limites d'angle d'une charnière. Vtable `0x146784D18`
+- `hkpIterativeLinearCastAgent` : Calcule les contacts entre deux types de formes précis. Vtable `0x1467C83D8`
+- `hkpKeyframedRigidMotion` : Un corps déplacé par une animation, que rien ne peut pousser. Vtable `0x146789C08`
+- `hkpLimitedForceConstraintMotor` : Un moteur d'articulation à force limitée. Vtable `0x146785450`
+- `hkpLimitedHingeConstraintData` : Une charnière avec un angle maximal, comme un genou. Vtable `0x146781738`
+- `hkpLinearClearanceConstraintData` : Une glissière avec du jeu. Vtable `0x1467849C0`
+- `hkpLinearParametricCurve` : Un chemin que suit un point. Vtable `0x146785108`
+- `hkpListAgent` : Calcule les contacts entre deux types de formes précis. Vtable `0x1467C97D0`
+- `hkpListShape` : Plusieurs formes réunies en une seule. Vtable `0x1467C33F8`
+- `hkpListShapeBreakableMaterial` : La solidité de chaque partie d'une forme cassable. Vtable `0x14679DA50`
+- `hkpMalleableConstraintData` : Une liaison affaiblie, plus souple. Vtable `0x1467980F8`
+- `hkpMapPointsToSubShapeContactMgr` : Le suivi des points de contact entre deux corps. Vtable `0x1467C9A10`
+- `hkpMaxSizeMotion` : La façon dont un corps bouge : masse, vitesse, inertie. Vtable `0x146789D40`
+- `hkpMeshShape` : Un maillage de triangles qui sert de collision, par exemple un décor. Vtable `0x1467C2028`
+- `hkpMoppAgent` : Construit ou parcourt l'arbre MOPP, qui accélère les collisions avec un maillage. Vtable `0x1467C89C8`
+- `hkpMoppAssembler` : Construit ou parcourt l'arbre MOPP, qui accélère les collisions avec un maillage. Vtable `0x1467CF070`
+- `hkpMoppBvTreeShape` : Un maillage rangé dans un arbre MOPP, pour trouver vite les triangles touchés. Vtable `0x1467A67F0`
+- `hkpMoppCachedShapeMediator` : Construit ou parcourt l'arbre MOPP, qui accélère les collisions avec un maillage. Vtable `0x1467CEAB8`
+- `hkpMoppCode` : Les données compactes de l'arbre MOPP, qui accélère les collisions avec un maillage. Vtable `0x1467A66F0`
+- `hkpMoppCodeGenerator` : Construit ou parcourt l'arbre MOPP, qui accélère les collisions avec un maillage. Vtable `0x1467CF028`
+- `hkpMoppCostFunction` : Construit ou parcourt l'arbre MOPP, qui accélère les collisions avec un maillage. Vtable `0x1467CEB28`
+- `hkpMoppDefaultAssembler` : Construit ou parcourt l'arbre MOPP, qui accélère les collisions avec un maillage. Vtable `0x1467CF0C0`
+- `hkpMoppDefaultSplitter` : Construit ou parcourt l'arbre MOPP, qui accélère les collisions avec un maillage. Vtable `0x1467CEF58`
+- `hkpMoppMediator` : Construit ou parcourt l'arbre MOPP, qui accélère les collisions avec un maillage. Vtable `0x1467CE9D8`
+- `hkpMoppModifier` : Construit ou parcourt l'arbre MOPP, qui accélère les collisions avec un maillage. Vtable `0x1467BF8E0`
+- `hkpMoppNodeMgr` : Construit ou parcourt l'arbre MOPP, qui accélère les collisions avec un maillage. Vtable `0x1467CEED0`
+- `hkpMoppShapeMediator` : Construit ou parcourt l'arbre MOPP, qui accélère les collisions avec un maillage. Vtable `0x1467CEA48`
+- `hkpMoppSplitter` : Construit ou parcourt l'arbre MOPP, qui accélère les collisions avec un maillage. Vtable `0x1467CEF10`
+- `hkpMotion` : La façon dont un corps bouge : masse, vitesse, inertie. Vtable `0x146791E08`
+- `hkpMotorAction` : Une force qui fait tourner un corps. Vtable `0x1467B81F8`
+- `hkpMountedBallGun` : Une arme de test des démos Havok, pas une arme du jeu. Vtable `0x1467B9A70`
+- `hkpMouseSpringAction` : Un corps tiré par la souris ou par la main. Vtable `0x1467B9878`
+- `hkpMultiRayShape` : Une forme faite de rayons. Vtable `0x1467C5090`
+- `hkpMultiSphereAgent` : Calcule les contacts entre deux types de formes précis. Vtable `0x1467C9CC0`
+- `hkpMultiSphereShape` : Une forme faite de boules. Vtable `0x1467C4D70`
+- `hkpMultiSphereTriangleAgent` : Calcule les contacts entre deux types de formes précis. Vtable `0x1467C94B8`
+- `hkpNullAgent` : Ne calcule rien : les deux objets s'ignorent. Vtable `0x1467C6F78`
+- `hkpNullBroadPhaseListener` : Est prévenu quand deux objets deviennent proches ou s'éloignent. Vtable `0x1467C6F28`
+- `hkpNullCollisionFilter` : L'absence de filtre : tout touche tout. Vtable `0x14679E048`
+- `hkpNullContactMgr` : L'absence de suivi des contacts. Vtable `0x14679DF80`
+- `hkpNullContactMgrFactory` : Crée le suivi des contacts entre deux corps. Vtable `0x14679DFF0`
+- `hkpPairCollisionFilter` : Des paires d'objets qui doivent s'ignorer. Vtable `0x14679CC50`
+- `hkpParametricCurve` : Un chemin que suit un point. Vtable `0x146782150`
+- `hkpPhantom` : Une zone sans matière qui détecte ce qui y entre. Vtable `0x146799DA0`
+- `hkpPhantomAgent` : Calcule les contacts entre deux types de formes précis. Vtable `0x1467C8E00`
+- `hkpPhantomBroadPhaseListener` : Est prévenu quand deux objets deviennent proches ou s'éloignent. Vtable `0x14679E208`
+- `hkpPhantomOverlapListener` : Est prévenu quand un corps entre ou sort d'une zone. Vtable `0x1467C7190`
+- `hkpPhysicsData` : La physique complète d'un fichier. Vtable `0x1467A00C0`
+- `hkpPhysicsSystem` : Un ensemble de corps et de liaisons chargé d'un bloc. Vtable `0x1467C6D10`
+- `hkpPhysicsSystemWithContacts` : Un ensemble de corps et de liaisons chargé d'un bloc. Vtable `0x1467B6980`
+- `hkpPlaneShape` : Un plan de collision sans fin. Vtable `0x1467C3800`
+- `hkpPointToPathConstraintData` : Un point qui suit un chemin. Vtable `0x1467818F8`
+- `hkpPointToPlaneConstraintData` : Un point qui reste sur un plan. Vtable `0x146782AD0`
+- `hkpPositionConstraintMotor` : Un moteur qui ramène une articulation à une position. Vtable `0x146781C60`
+- `hkpPoweredChainData` : Une chaîne d'articulations avec moteurs. Vtable `0x14679C470`
+- `hkpPoweredChainMapper` : Une chaîne d'articulations avec moteurs. Vtable `0x1467B9A48`
+- `hkpPredGskfAgent` : Calcul de géométrie interne : distances, arbres de recherche ou découpe. Vtable `0x1467C8340`
+- `hkpPrismaticConstraintData` : Une glissière, comme un tiroir. Vtable `0x146783A10`
+- `hkpProjectileGun` : Une arme de test des démos Havok, pas une arme du jeu. Vtable `0x1467B7AD0`
+- `hkpPulleyConstraintData` : Une poulie. Vtable `0x1467847F8`
+- `hkpRackAndPinionConstraintData` : Une crémaillère et sa roue dentée. Vtable `0x1467857D8`
+- `hkpRagdollConstraintData` : Une articulation de ragdoll, comme une épaule. Vtable `0x1467827B0`
+- `hkpRagdollLimitsData` : Les limites d'une articulation de ragdoll. Vtable `0x146783CE0`
+- `hkpRayCollidableFilter` : Choisit ce qui est gardé ou ignoré dans un test. Vtable `0x146798AD8`
+- `hkpRayHitCollector` : Garde les résultats d'un test de collision ou de rayon. Vtable `0x1467CBB40`
+- `hkpRayShapeCollectionFilter` : Choisit ce qui est gardé ou ignoré dans un test. Vtable `0x146798F18`
+- `hkpRemoveTerminalsMoppModifier` : Construit ou parcourt l'arbre MOPP, qui accélère les collisions avec un maillage. Vtable `0x1467BFFC8`
+- `hkpRemoveTerminalsMoppModifier2` : Construit ou parcourt l'arbre MOPP, qui accélère les collisions avec un maillage. Vtable `0x1467CDA60`
+- `hkpReorientAction` : Un corps remis dans une orientation donnée. Vtable `0x1467B6730`
+- `hkpReportContactMgr` : Le suivi des points de contact entre deux corps. Vtable `0x1467C75C0`
+- `hkpReportContactMgr::Factory` : Crée le suivi des contacts entre deux corps. Vtable `0x1467C7590`
+- `hkpRigidBody` : Un objet solide : il a une forme, une masse et une vitesse. Vtable `0x146789E78`
+- `hkpRotationalConstraintData` : Une orientation gardée fixe entre deux corps. Vtable `0x146784BA8`
+- `hkpSampledHeightFieldShape` : Un terrain de collision décrit par une grille de hauteurs. Vtable `0x1467C12C8`
+- `hkpSaveContactPointsUtil::EntitySelector` : Choisit ce qui est gardé ou ignoré dans un test. Vtable `0x1467CE978`
+- `hkpSerializedAgentNnEntry` : Un contact enregistré dans un fichier. Vtable `0x1467B8BC0`
+- `hkpSerializedDisplayMarker` : Le lien enregistré entre l'affichage et la physique. Vtable `0x1467B6E40`
+- `hkpSerializedDisplayMarkerList` : Le lien enregistré entre l'affichage et la physique. Vtable `0x1467B8180`
+- `hkpSerializedDisplayRbTransforms` : Le lien enregistré entre l'affichage et la physique. Vtable `0x1467B9738`
+- `hkpShape` : La base de toutes les formes de collision. Vtable `0x1467A4AC0`
+- `hkpShapeBase` : La base de toutes les formes de collision. Vtable `0x1467A4A30`
+- `hkpShapeCollection` : Un contenant qui donne accès à plusieurs formes. Vtable `0x1467C4A28`
+- `hkpShapeCollectionAgent` : Calcule les contacts entre deux types de formes précis. Vtable `0x1467C9C18`
+- `hkpShapeCollectionFilter` : Choisit ce qui est gardé ou ignoré dans un test. Vtable `0x146798D08`
+- `hkpShapeContainer` : Un contenant qui donne accès à plusieurs formes. Vtable `0x1467A2618`
+- `hkpShapeInfo` : Des informations sur la création d'une forme. Vtable `0x1467C2298`
+- `hkpShapePhantom` : Une zone de détection qui a une forme précise. Vtable `0x146798D58`
+- `hkpSimpleBreakableMaterial` : La solidité d'une matière cassable. Vtable `0x1467C6C58`
+- `hkpSimpleClosestContactCollector` : Garde les résultats d'un test de collision ou de rayon. Vtable `0x14679FF40`
+- `hkpSimpleConstraintContactMgr` : Le suivi des points de contact entre deux corps. Vtable `0x1467C74C0`
+- `hkpSimpleConstraintContactMgr::Factory` : Crée le suivi des contacts entre deux corps. Vtable `0x1467C7490`
+- `hkpSimpleContactConstraintData` : Le contact entre deux corps, traité comme une liaison. Vtable `0x1467C7380`
+- `hkpSimpleMeshShape` : Un maillage de triangles qui sert de collision, par exemple un décor. Vtable `0x1467C2660`
+- `hkpSimpleShapePhantom` : Une zone de détection qui a une forme précise. Vtable `0x146797E40`
+- `hkpSimpleWorldRayCaster` : Le lancer d'un rayon dans le monde physique. Vtable `0x14679E1A8`
+- `hkpSimulation` : Le déroulement d'un pas de physique. Vtable `0x14679E7F0`
+- `hkpSimulationIsland` : Un groupe de corps qui se touchent, calculés ensemble. Vtable `0x1467C7128`
+- `hkpSingleShapeContainer` : Un contenant qui donne accès à plusieurs formes. Vtable `0x1467A2670`
+- `hkpSphereBoxAgent` : Calcule les contacts entre deux types de formes précis. Vtable `0x1467C9388`
+- `hkpSphereCapsuleAgent` : Calcule les contacts entre deux types de formes précis. Vtable `0x1467C8F38`
+- `hkpSphereMotion` : La façon dont un corps bouge : masse, vitesse, inertie. Vtable `0x146789FF0`
+- `hkpSphereRepShape` : Une forme faite de boules. Vtable `0x1467A4B70`
+- `hkpSphereShape` : Une forme de collision en boule. Vtable `0x1467C2980`
+- `hkpSphereSphereAgent` : Calcule le contact entre deux boules. Vtable `0x1467C8E90`
+- `hkpSphereTriangleAgent` : Calcule les contacts entre deux types de formes précis. Vtable `0x1467C9070`
+- `hkpSpringAction` : Un ressort entre deux corps. Vtable `0x1467B6B90`
+- `hkpSpringDamperConstraintMotor` : Un moteur d'articulation qui agit comme un ressort amorti. Vtable `0x1467826E8`
+- `hkpStaticCompoundAgent` : Calcule les contacts entre deux types de formes précis. Vtable `0x1467C8D70`
+- `hkpStaticCompoundShape` : Un groupe de formes réunies dans un seul corps. Vtable `0x1467C6468`
+- `hkpStaticCompoundShape_Internals::AabbCastQuery::AabbCastCollectorWrapper` : Garde les résultats d'un test de collision ou de rayon. Vtable `0x1467CDF30`
+- `hkpStaticCompoundShapeBreakableMaterial` : La solidité de chaque partie d'une forme cassable. Vtable `0x14679DB70`
+- `hkpStickContactParam` : Un contact qui colle. Vtable `0x1467CB6C8`
+- `hkpStickyContactAction` : Un contact qui colle. Vtable `0x1467CB6F0`
+- `hkpStiffSpringChainData` : Une chaîne de liaisons à distance fixe. Vtable `0x1467992E8`
+- `hkpStiffSpringConstraintData` : Une distance gardée fixe entre deux points. Vtable `0x1467856B8`
+- `hkpStorageExtendedMeshShape` : Un maillage de collision qui garde ses propres triangles. Vtable `0x1467CA108`
+- `hkpStorageExtendedMeshShape::MeshSubpartStorage` : Triangles gardés par un maillage de collision. Vtable `0x1467C0D98`
+- `hkpStorageExtendedMeshShape::ShapeSubpartStorage` : Triangles gardés par un maillage de collision. Vtable `0x1467C1170`
+- `hkpStorageMeshShape` : Un maillage de collision qui garde ses propres triangles. Vtable `0x1467C9FE0`
+- `hkpStorageMeshShape::SubpartStorage` : Triangles gardés par un maillage de collision. Vtable `0x1467C01E0`
+- `hkpStorageSampledHeightFieldShape` : Un terrain de collision décrit par une grille de hauteurs. Vtable `0x1467C4F00`
+- `hkpSymmetricAgentFlipBodyCollector` : Garde les résultats d'un test de collision ou de rayon. Vtable `0x14679FE60`
+- `hkpSymmetricAgentFlipCastCollector` : Garde les résultats d'un test de collision ou de rayon. Vtable `0x14679FE38`
+- `hkpSymmetricAgentFlipCollector` : Garde les résultats d'un test de collision ou de rayon. Vtable `0x14679FE10`
+- `hkpThinBoxMotion` : La façon dont un corps bouge : masse, vitesse, inertie. Vtable `0x14679DC30`
+- `hkpTransformAgent` : Calcule les contacts entre deux types de formes précis. Vtable `0x1467C9610`
+- `hkpTransformShape` : Une forme déplacée et tournée par rapport à son corps. Vtable `0x1467C3D58`
+- `hkpTriangleShape` : Un seul triangle de collision. Vtable `0x1467A4CE0`
+- `hkpTriggerVolume` : Une zone qui prévient quand un corps y entre ou en sort. Vtable `0x1467B8D20`
+- `hkpTriSampledHeightFieldBvTreeShape` : Un terrain en grille de hauteurs, traité comme des triangles. Vtable `0x1467C47C8`
+- `hkpTriSampledHeightFieldCollection` : Un terrain en grille de hauteurs, traité comme des triangles. Vtable `0x1467BF720`
+- `hkpUnaryAction` : La base des forces appliquées à un seul corps. Vtable `0x1467B7A68`
+- `hkpVehicleFrictionDescription` : Un véhicule complet et ses réglages. Vtable `0x14677C440`
+- `hkpVelocityConstraintMotor` : Un moteur qui fait tourner une articulation à une vitesse donnée. Vtable `0x146782A90`
+- `hkpWheelConstraintData` : Une roue et sa suspension. Vtable `0x146782520`
+- `hkpWheelFrictionConstraintData` : Une roue et sa suspension. Vtable `0x146783600`
+- `hkpWorld` : Le monde physique : il contient les corps et les fait avancer dans le temps. Vtable `0x14679A188`
+- `hkpWorldCinfo` : Réglages pour créer le monde physique : gravité, taille, précision. Vtable `0x14678AD30`
+- `hkpWorldDeletionListener` : Est prévenu quand un événement physique ou d'animation arrive. Vtable `0x1467C71C0`
+- `hkpWorldExtension` : Un ajout branché sur le monde physique. Vtable `0x1467C7770`
+- `hkpWorldLinearCaster` : Le lancer d'une forme en ligne droite dans le monde physique. Vtable `0x14679E1E8`
+- `hkpWorldMaintenanceMgr` : L'entretien régulier du monde physique. Vtable `0x1467C76B0`
+- `hkpWorldObject` : La base de tout ce qu'on place dans le monde physique. Vtable `0x146798368`
+- `hkpWorldPostSimulationListener` : Est prévenu quand un événement physique ou d'animation arrive. Vtable `0x14679E2A8`
+- `hkpWorldRayCaster` : Le lancer d'un rayon dans le monde physique. Vtable `0x14679E1C8`
+- `hkpWrappedConstraintData` : Une liaison qui en contient une autre. Vtable `0x14676B440`
+
+## Comportement et choix des animations
+
+Havok Behavior : il décide quelle animation jouer, comment passer de l'une à l'autre et comment corriger la pose (pieds, mains, regard).
+
+- `hkbAabbViewer` : Outil de débogage : affiche une partie de la simulation à l'écran. Vtable `0x146A2A8C8`
+- `hkbAiControlCancelPathCommand` : Ordre envoyé par l'outil Havok Behavior, ou vers lui. Vtable `0x146874EC8`
+- `hkbAiControlPathToCommand` : Ordre envoyé par l'outil Havok Behavior, ou vers lui. Vtable `0x1468744B8`
+- `hkbAiDriver` : Le lien entre l'animation et la recherche de chemin. Vtable `0x1468797D0`
+- `hkbAlignBoneModifier` : Aligne un os sur un autre. Vtable `0x146871078`
+- `hkbAnimatedSkeletonGenerator` : Une pose tirée d'un squelette animé. Vtable `0x146879F58`
+- `hkbAnimationBindingSet` : Le lien entre une animation et les os qu'elle bouge. Vtable `0x1468404B8`
+- `hkbAnimationBindingWithTriggers` : Le lien entre une animation et les os qu'elle bouge. Vtable `0x1468403E0`
+- `hkbAnimationControlWithTriggers` : La lecture d'une animation : temps, vitesse, poids. Vtable `0x146840408`
+- `hkbAssetBundle` : Les fichiers d'animation chargés. Vtable `0x146873DB0`
+- `hkbAssetLoader` : Charge les fichiers d'animation. Vtable `0x146879B50`
+- `hkbAttachmentFixupSceneModifier` : Corrige la pose de plusieurs personnages en même temps. Vtable `0x146846608`
+- `hkbAttachmentModifier` : Un objet ou un personnage attaché à un os. Vtable `0x146842CE8`
+- `hkbAttachmentSceneModifier` : Corrige la pose de plusieurs personnages en même temps. Vtable `0x1468465D8`
+- `hkbAttachmentSetup` : Un objet ou un personnage attaché à un os. Vtable `0x1468412F8`
+- `hkbAttributeModifier` : Change une valeur ajoutée à une animation. Vtable `0x146839870`
+- `hkbAuxiliaryNodeInfo` : Informations sur un nœud du graphe. Vtable `0x1468712F8`
+- `hkbBehaviorClient` : La connexion entre le jeu et l'outil Havok Behavior. Vtable `0x14687A750`
+- `hkbBehaviorContext` : Les informations du personnage pendant le calcul du graphe. Vtable `0x146A23CE0`
+- `hkbBehaviorContextWorldListener` : Est prévenu quand un événement physique ou d'animation arrive. Vtable `0x146A2BE78`
+- `hkbBehaviorEventsInfo` : Des informations sur le graphe, envoyées à l'outil. Vtable `0x146877E10`
+- `hkbBehaviorGraph` : Le graphe de comportement : il choisit quelle animation jouer et comment les mélanger. Vtable `0x146803D50`
+- `hkbBehaviorGraph::GlobalTransitionData` : Les transitions possibles depuis n'importe quel état. Vtable `0x146803D28`
+- `hkbBehaviorGraphData` : Les variables, les événements et les noms du graphe de comportement. Vtable `0x1468415F0`
+- `hkbBehaviorGraphInternalState` : Garde en mémoire où en est ce nœud : le graphe de comportement : il choisit quelle animation jouer et comment les mélanger. Vtable `0x1468304F0`
+- `hkbBehaviorGraphInternalStateInfo` : Garde en mémoire où en est ce nœud : le graphe de comportement : il choisit quelle animation jouer et comment les mélanger. Vtable `0x146874F30`
+- `hkbBehaviorGraphStringData` : Les variables, les événements et les noms du graphe de comportement. Vtable `0x146827C40`
+- `hkbBehaviorInfo` : Des informations sur le graphe, envoyées à l'outil. Vtable `0x146877000`
+- `hkbBehaviorReferenceGenerator` : Un graphe de comportement placé dans un autre. Vtable `0x146840610`
+- `hkbBehaviorServer` : La connexion entre le jeu et l'outil Havok Behavior. Vtable `0x146A2A6A0`
+- `hkbBindable` : Le lien entre une variable et une propriété d'un nœud. Vtable `0x146804310`
+- `hkbBindable::CacheBindablesCollector` : Cherche dans le graphe les propriétés reliées à des variables. Vtable `0x1468403A0`
+- `hkbBindableCollector` : Cherche dans le graphe les propriétés reliées à des variables. Vtable `0x146840380`
+- `hkbBlenderGenerator` : Le mélange de plusieurs animations selon un poids. Vtable `0x146841D80`
+- `hkbBlenderGeneratorChild` : Le mélange de plusieurs animations selon un poids. Vtable `0x14682CCA0`
+- `hkbBlenderGeneratorInternalState` : Garde en mémoire où en est ce nœud : le mélange de plusieurs animations selon un poids. Vtable `0x14682A878`
+- `hkbBlendingTransitionEffect` : Le fondu entre deux animations. Vtable `0x146845DA0`
+- `hkbBlendingTransitionEffectInternalState` : Garde en mémoire où en est ce nœud : le fondu entre deux animations. Vtable `0x1468268A8`
+- `hkbBodyIkControllerCinfo` : Réglages pour créer l'ajustement du corps entier vers une position. Vtable `0x146879740`
+- `hkbBodyIkControlsModifier` : Le corps entier ajusté pour atteindre une position. Vtable `0x1468413E0`
+- `hkbBodyIkControlsModifierInternalState` : Garde en mémoire où en est ce nœud : le corps entier ajusté pour atteindre une position. Vtable `0x14683F9F8`
+- `hkbBodyIkDriver` : Le corps entier ajusté pour atteindre une position. Vtable `0x146846870`
+- `hkbBodyIkSceneModifier` : Corrige la pose de plusieurs personnages en même temps. Vtable `0x146840248`
+- `hkbBodyIkViewer` : Outil de débogage : affiche une partie de la simulation à l'écran. Vtable `0x146A2BCB0`
+- `hkbBoneIndexArray` : Une liste d'os. Vtable `0x1468338A0`
+- `hkbBoneNameViewer` : Outil de débogage : affiche les os d'un personnage. Vtable `0x146A2AA58`
+- `hkbBoneWeightArray` : Le poids de chaque os dans un mélange. Vtable `0x146835920`
+- `hkbBoolVariableSequencedData` : Une suite d'événements ou de valeurs dans le temps. Vtable `0x146845D40`
+- `hkbCameraShakeEventPayload` : Données jointes à un événement d'animation. Vtable `0x146873CD0`
+- `hkbCameraVariablesChangedCommand` : Ordre envoyé par l'outil Havok Behavior, ou vers lui. Vtable `0x1468726A8`
+- `hkbCharacter` : Un personnage animé. Vtable `0x146831850`
+- `hkbCharacterAddedInfo` : Informations envoyées à l'outil de débogage ou d'animation. Vtable `0x1468768E8`
+- `hkbCharacterControlCommand` : Ordre envoyé par l'outil Havok Behavior, ou vers lui. Vtable `0x146873170`
+- `hkbCharacterController` : Le lien entre l'animation et le corps physique du personnage. Vtable `0x14685DE08`
+- `hkbCharacterControllerDriver` : Le lien entre l'animation et le corps physique du personnage. Vtable `0x146846800`
+- `hkbCharacterControllerModifier` : Le lien entre l'animation et le corps physique du personnage. Vtable `0x1468430D8`
+- `hkbCharacterControllerModifierInternalState` : Garde en mémoire où en est ce nœud : le lien entre l'animation et le corps physique du personnage. Vtable `0x146827FF8`
+- `hkbCharacterControllerSceneModifier` : Corrige la pose de plusieurs personnages en même temps. Vtable `0x146846668`
+- `hkbCharacterData` : Les réglages d'un personnage : squelette, fichiers, animations. Vtable `0x146804870`
+- `hkbCharacterDebugData` : Données de test d'un personnage animé. Vtable `0x146A2A4E8`
+- `hkbCharacterInfo` : Informations envoyées à l'outil de débogage ou d'animation. Vtable `0x146877FB0`
+- `hkbCharacterSelectedInfo` : Informations envoyées à l'outil de débogage ou d'animation. Vtable `0x1468758D8`
+- `hkbCharacterSetup` : Les réglages d'un personnage : squelette, fichiers, animations. Vtable `0x14683B218`
+- `hkbCharacterSkeletonChangedCommand` : Ordre envoyé par l'outil Havok Behavior, ou vers lui. Vtable `0x146873B08`
+- `hkbCharacterSkinInfo` : Informations envoyées à l'outil de débogage ou d'animation. Vtable `0x146872AA0`
+- `hkbCharacterSteppedInfo` : Informations envoyées à l'outil de débogage ou d'animation. Vtable `0x146878EF8`
+- `hkbCharacterStringData` : Les réglages d'un personnage : squelette, fichiers, animations. Vtable `0x1468291F8`
+- `hkbCharacterSymbolLinker` : La correspondance entre les noms et les numéros des événements et variables. Vtable `0x146879878`
+- `hkbCharacterViewer` : Outil de débogage : affiche un personnage animé. Vtable `0x146A2ABE0`
+- `hkbClientCharacterState` : L'état d'un personnage tel que l'outil d'animation le voit. Vtable `0x1468718B0`
+- `hkbClipGenerator` : La lecture d'une seule animation. Vtable `0x1468407B8`
+- `hkbClipGeneratorInternalState` : Garde en mémoire où en est ce nœud : la lecture d'une seule animation. Vtable `0x14682F428`
+- `hkbClipTriggerArray` : Les événements placés à des moments précis d'une animation. Vtable `0x146828060`
+- `hkbClosestLocalFrameCollector` : Garde les points repères trouvés, par exemple le plus proche. Vtable `0x146846E70`
+- `hkbCombineTransformsModifier` : Calcule une position ou une direction pour le graphe. Vtable `0x1468431F8`
+- `hkbCombineTransformsModifierInternalState` : Garde en mémoire où en est ce nœud pendant le jeu. Vtable `0x14682C120`
+- `hkbCompiledExpressionSet` : Un petit calcul écrit dans le graphe. Vtable `0x1468416E0`
+- `hkbComputeDirectionModifier` : Calcule la direction et la distance d'un point par rapport au personnage. Vtable `0x146843318`
+- `hkbComputeDirectionModifierInternalState` : Garde en mémoire où en est ce nœud pendant le jeu. Vtable `0x1468302D8`
+- `hkbComputeRotationFromAxisAngleModifier` : Calcule une rotation, par exemple pour faire face à une cible. Vtable `0x146843438`
+- `hkbComputeRotationFromAxisAngleModifierInternalState` : Garde en mémoire où en est ce nœud pendant le jeu. Vtable `0x1468338E8`
+- `hkbComputeRotationToTargetModifier` : Calcule une rotation, par exemple pour faire face à une cible. Vtable `0x146843558`
+- `hkbComputeRotationToTargetModifierInternalState` : Garde en mémoire où en est ce nœud pendant le jeu. Vtable `0x146837B60`
+- `hkbComputeWorldFromModelModifier` : Corrige la pose ou une valeur après l'animation. Vtable `0x1468721F0`
+- `hkbCondition` : Condition à remplir pour changer d'état d'animation. Vtable `0x146821C38`
+- `hkbCustomIdSelector` : Choisit l'état de départ d'une machine à états. Vtable `0x146827F88`
+- `hkbCustomPropertySheet` : Exemple de test fourni par Havok. Vtable `0x146831F58`
+- `hkbCustomTestGenerator` : Exemple de test fourni par Havok. Vtable `0x146876E40`
+- `hkbCustomTestGeneratorAnnotatedTypes` : Exemple de test fourni par Havok. Vtable `0x146876300`
+- `hkbCustomTestGeneratorBoneTypes` : Exemple de test fourni par Havok. Vtable `0x1468751A0`
+- `hkbCustomTestGeneratorComplexTypes` : Exemple de test fourni par Havok. Vtable `0x1468754C8`
+- `hkbCustomTestGeneratorHiddenTypes` : Exemple de test fourni par Havok. Vtable `0x1468759F8`
+- `hkbCustomTestGeneratorNestedTypes` : Exemple de test fourni par Havok. Vtable `0x146874628`
+- `hkbCustomTestGeneratorNestedTypesBase` : Exemple de test fourni par Havok. Vtable `0x1468716B0`
+- `hkbCustomTestGeneratorSimpleTypes` : Exemple de test fourni par Havok. Vtable `0x146876928`
+- `hkbDampingModifier` : Une valeur adoucie, sans à-coups. Vtable `0x146843678`
+- `hkbDampingModifierInternalState` : Garde en mémoire où en est ce nœud : une valeur adoucie, sans à-coups. Vtable `0x14683DA70`
+- `hkbDefaultAssetLoader` : Charge les fichiers d'animation. Vtable `0x146879C38`
+- `hkbDefaultResourceLoader` : Charge les fichiers d'animation. Vtable `0x146879BE8`
+- `hkbDelayedModifier` : Une correction qui commence après un délai. Vtable `0x1468437C8`
+- `hkbDelayedModifierInternalState` : Garde en mémoire où en est ce nœud : une correction qui commence après un délai. Vtable `0x146825CF8`
+- `hkbDetectCloseToGroundModifier` : La détection du sol tout proche. Vtable `0x1468438E8`
+- `hkbDetectCloseToGroundModifierInternalState` : Garde en mémoire où en est ce nœud : la détection du sol tout proche. Vtable `0x14682A3B0`
+- `hkbDockingDriver` : Ajuste une animation pour finir pile au bon endroit. Vtable `0x1468404E0`
+- `hkbDockingGenerator` : Une animation ajustée pour finir pile au bon endroit. Vtable `0x146842060`
+- `hkbDockingGeneratorInternalState` : Garde en mémoire où en est ce nœud : une animation ajustée pour finir pile au bon endroit. Vtable `0x146839B70`
+- `hkbDockingSceneModifier` : Corrige la pose de plusieurs personnages en même temps. Vtable `0x146840278`
+- `hkbDockingTarget` : L'endroit visé par une animation ajustée. Vtable `0x14682FCE8`
+- `hkbDockingViewer` : Outil de débogage : affiche une partie de la simulation à l'écran. Vtable `0x146A2B958`
+- `hkbEvaluateExpressionModifier` : Un petit calcul écrit dans le graphe. Vtable `0x146843AC0`
+- `hkbEvaluateExpressionModifierInternalState` : Garde en mémoire où en est ce nœud : un petit calcul écrit dans le graphe. Vtable `0x14682CBC0`
+- `hkbEvaluateHandleModifier` : Corrige la pose ou une valeur après l'animation. Vtable `0x146843CF8`
+- `hkbEventDrivenModifier` : Une correction allumée ou coupée par un événement. Vtable `0x146843E18`
+- `hkbEventDrivenModifierInternalState` : Garde en mémoire où en est ce nœud : une correction allumée ou coupée par un événement. Vtable `0x146837FD8`
+- `hkbEventPayload` : Données jointes à un événement d'animation. Vtable `0x146837570`
+- `hkbEventPayloadList` : Données jointes à un événement d'animation. Vtable `0x146832270`
+- `hkbEventRaisedInfo` : Informations envoyées à l'outil de débogage ou d'animation. Vtable `0x146878A68`
+- `hkbEventRangeDataArray` : Un événement envoyé quand une valeur entre dans une plage. Vtable `0x146829AA0`
+- `hkbEventSequencedData` : Une suite d'événements ou de valeurs dans le temps. Vtable `0x146845CE0`
+- `hkbEventsFromRangeModifier` : Un événement envoyé quand une valeur entre dans une plage. Vtable `0x146843F38`
+- `hkbEventsFromRangeModifierInternalState` : Garde en mémoire où en est ce nœud : un événement envoyé quand une valeur entre dans une plage. Vtable `0x146837CB8`
+- `hkbExpressionCondition` : Condition à remplir pour changer d'état d'animation. Vtable `0x14683C2A8`
+- `hkbExpressionDataArray` : Un petit calcul écrit dans le graphe. Vtable `0x1468380F0`
+- `hkbExtractedMotionViewer` : Outil de débogage : affiche le déplacement contenu dans l'animation. Vtable `0x146A2AE78`
+- `hkbExtractRagdollPoseModifier` : La pose du ragdoll reprise dans l'animation. Vtable `0x146844D78`
+- `hkbExtrapolatingTransitionEffect` : Un fondu qui prolonge le mouvement de départ. Vtable `0x146845F38`
+- `hkbExtrapolatingTransitionEffectInternalState` : Garde en mémoire où en est ce nœud : un fondu qui prolonge le mouvement de départ. Vtable `0x146824228`
+- `hkbFootIkControlsModifier` : Les pieds posés sur le sol inégal. Vtable `0x14682AEB8`
+- `hkbFootIkDriver` : Les pieds posés sur le sol inégal. Vtable `0x1468047F0`
+- `hkbFootIkDriverInfo` : Réglages des jambes ou des bras pour poser pieds et mains. Vtable `0x1468353E0`
+- `hkbFootIkModifier` : Les pieds posés sur le sol inégal. Vtable `0x1468440F8`
+- `hkbFootIkSceneModifier` : Corrige la pose de plusieurs personnages en même temps. Vtable `0x1468401B8`
+- `hkbFootIkViewer` : Outil de débogage : affiche une partie de la simulation à l'écran. Vtable `0x146A23DF0`
+- `hkbGenerateBehaviorGraphTask` : Met à jour l'animation d'un personnage, sur un fil d'exécution. Vtable `0x146846EE0`
+- `hkbGenerator` : La base de tout ce qui produit une pose. Vtable `0x146803BC8`
+- `hkbGeneratorOutputListener` : Est prévenu quand un événement physique ou d'animation arrive. Vtable `0x146877BA8`
+- `hkbGeneratorTransitionEffect` : Une animation jouée entre deux états. Vtable `0x1468460D0`
+- `hkbGeneratorTransitionEffectInternalState` : Garde en mémoire où en est ce nœud : une animation jouée entre deux états. Vtable `0x146832A10`
+- `hkbGetHandleOnBoneModifier` : Corrige la pose ou une valeur après l'animation. Vtable `0x146844260`
+- `hkbGetUpModifier` : Le corps redressé quand le personnage se relève. Vtable `0x1468443C8`
+- `hkbGetUpModifierInternalState` : Garde en mémoire où en est ce nœud : le corps redressé quand le personnage se relève. Vtable `0x146830290`
+- `hkbGetWorldFromModelModifier` : Corrige la pose ou une valeur après l'animation. Vtable `0x146844548`
+- `hkbGetWorldFromModelModifierInternalState` : Garde en mémoire où en est ce nœud pendant le jeu. Vtable `0x146833708`
+- `hkbGlobalSymbolLinker` : La correspondance entre les noms et les numéros des événements et variables. Vtable `0x146840160`
+- `hkbGravityModifier` : La gravité appliquée au personnage. Vtable `0x1468728A0`
+- `hkbHandIkControlsModifier` : Les mains posées à un endroit précis, comme sur une arme. Vtable `0x146826C78`
+- `hkbHandIkDriver` : Les mains posées à un endroit précis, comme sur une arme. Vtable `0x146846828`
+- `hkbHandIkDriverInfo` : Réglages des jambes ou des bras pour poser pieds et mains. Vtable `0x146824F48`
+- `hkbHandIkFixupSceneModifier` : Corrige la pose de plusieurs personnages en même temps. Vtable `0x146840218`
+- `hkbHandIkModifier` : Les mains posées à un endroit précis, comme sur une arme. Vtable `0x146844668`
+- `hkbHandIkSceneModifier` : Corrige la pose de plusieurs personnages en même temps. Vtable `0x1468401E8`
+- `hkbHandle` : Un point repère sur un os ou un objet. Vtable `0x146825868`
+- `hkbHoldFromBlendingTransitionEffect` : Un fondu où l'animation de départ reste figée. Vtable `0x14687A598`
+- `hkbInternal::hks::ChunkVisitor` : Partie interne du langage de script Lua inclus dans Havok (lecture ou compilation). Vtable `0x146863728`
+- `hkbInternal::hks::CodeGenerator` : Partie interne du langage de script Lua inclus dans Havok (lecture ou compilation). Vtable `0x146861058`
+- `hkbInternal::hks::CompilerParseAcceptor` : Partie interne du langage de script Lua inclus dans Havok (lecture ou compilation). Vtable `0x146860AC0`
+- `hkbInternal::hks::CompilerStateInterface` : Partie interne du langage de script Lua inclus dans Havok (lecture ou compilation). Vtable `0x1468615F0`
+- `hkbInternal::hks::FrequencyProfiler` : Mesure la vitesse ou la mémoire des scripts Lua de Havok. Vtable `0x146862CB0`
+- `hkbInternal::hks::GettableProfiler` : Mesure la vitesse ou la mémoire des scripts Lua de Havok. Vtable `0x146862D00`
+- `hkbInternal::hks::HeapVisualizer` : Mesure la vitesse ou la mémoire des scripts Lua de Havok. Vtable `0x146864338`
+- `hkbInternal::hks::IProfiler` : Mesure la vitesse ou la mémoire des scripts Lua de Havok. Vtable `0x146862C70`
+- `hkbInternal::hks::MemoryAllocationsByType` : Mesure la vitesse ou la mémoire des scripts Lua de Havok. Vtable `0x146864B70`
+- `hkbInternal::hks::netTransport` : Relie le débogueur de scripts Lua par le réseau. Vtable `0x146860180`
+- `hkbInternal::hks::netTransportTCPIP` : Relie le débogueur de scripts Lua par le réseau. Vtable `0x1468601D8`
+- `hkbInternal::hks::Preprocessor` : Partie interne du langage de script Lua inclus dans Havok (lecture ou compilation). Vtable `0x146861730`
+- `hkbInternal::hks::Preprocessor::PreprocessorStateProxy` : Partie interne du langage de script Lua inclus dans Havok (lecture ou compilation). Vtable `0x1468616C0`
+- `hkbInternal::hks::ReachableChunksAreValid` : Partie interne du langage de script Lua inclus dans Havok (lecture ou compilation). Vtable `0x146863D28`
+- `hkbInternal::hks::SimpleCompilerState` : Partie interne du langage de script Lua inclus dans Havok (lecture ou compilation). Vtable `0x146861650`
+- `hkbInternal::hks::Visitor` : Partie interne du langage de script Lua inclus dans Havok (lecture ou compilation). Vtable `0x146863130`
+- `hkbInternal::LuaPlus::LuaStateOutFile` : Partie interne du langage de script Lua inclus dans Havok (lecture ou compilation). Vtable `0x146860230`
+- `hkbIntEventPayload` : Données jointes à un événement d'animation. Vtable `0x14683C548`
+- `hkbIntVariableSequencedData` : Une suite d'événements ou de valeurs dans le temps. Vtable `0x146845D70`
+- `hkbJigglerGroup` : Le balancement de parties souples. Vtable `0x146844830`
+- `hkbJigglerModifier` : Le balancement de parties souples. Vtable `0x146844878`
+- `hkbJigglerModifierInternalState` : Garde en mémoire où en est ce nœud : le balancement de parties souples. Vtable `0x146835408`
+- `hkbKeyframeBonesModifier` : Des os qui suivent l'animation au lieu du ragdoll. Vtable `0x14683D458`
+- `hkbLayer` : Des animations empilées en couches, par exemple le haut du corps par-dessus la marche. Vtable `0x146841B40`
+- `hkbLayerGenerator` : Des animations empilées en couches, par exemple le haut du corps par-dessus la marche. Vtable `0x146841B88`
+- `hkbLayerGeneratorInternalState` : Garde en mémoire où en est ce nœud : des animations empilées en couches, par exemple le haut du corps par-dessus la marche. Vtable `0x146829B98`
+- `hkbLineDockingTarget` : L'endroit visé par une animation ajustée. Vtable `0x146826670`
+- `hkbLinkedSymbolInfo` : La correspondance entre les noms et les numéros des événements et variables. Vtable `0x146870978`
+- `hkbLocalFrameViewer` : Outil de débogage : affiche un point repère avec une orientation. Vtable `0x146A2B008`
+- `hkbLookAtIkViewer` : Outil de débogage : affiche une partie de la simulation à l'écran. Vtable `0x146A2B1B0`
+- `hkbLookAtModifier` : La tête et le buste tournés vers une cible. Vtable `0x1468449D8`
+- `hkbLookAtModifierInternalState` : Garde en mémoire où en est ce nœud : la tête et le buste tournés vers une cible. Vtable `0x146828928`
+- `hkbManualSelectorGenerator` : Le choix d'une animation par son numéro. Vtable `0x146842238`
+- `hkbManualSelectorGeneratorInternalState` : Garde en mémoire où en est ce nœud : le choix d'une animation par son numéro. Vtable `0x146824A38`
+- `hkbManualSelectorTransitionEffect` : Le choix d'un fondu par son numéro. Vtable `0x146846268`
+- `hkbManualSelectorTransitionEffectInternalState` : Garde en mémoire où en est ce nœud : le choix d'un fondu par son numéro. Vtable `0x146822DD8`
+- `hkbMirroredSkeletonInfo` : Quels os échanger pour inverser une pose gauche-droite. Vtable `0x146827D90`
+- `hkbMirrorModifier` : La pose inversée gauche-droite. Vtable `0x146844B38`
+- `hkbModelVectorViewer` : Outil de débogage : affiche une partie de la simulation à l'écran. Vtable `0x146A2B348`
+- `hkbModifier` : La base de tout ce qui corrige une pose après l'animation. Vtable `0x1468295B0`
+- `hkbModifierGenerator` : Une animation suivie d'une correction de la pose. Vtable `0x146842410`
+- `hkbModifierList` : Plusieurs corrections à la suite. Vtable `0x146823458`
+- `hkbModifierWrapper` : Une correction qui en contient une autre. Vtable `0x14683FFC0`
+- `hkbMoveBoneAttachmentModifier` : Un objet ou un personnage attaché à un os. Vtable `0x146842F38`
+- `hkbMoveCharacterModifier` : Le personnage déplacé par l'animation. Vtable `0x146844C58`
+- `hkbMoveCharacterModifierInternalState` : Garde en mémoire où en est ce nœud : le personnage déplacé par l'animation. Vtable `0x14682ED30`
+- `hkbMultiThreadedAccessRInterface` : Protège une donnée utilisée par plusieurs fils d'exécution. Vtable `0x1461961A0`
+- `hkbMultiThreadedAccessRWInterface` : Protège une donnée utilisée par plusieurs fils d'exécution. Vtable `0x14685D608`
+- `hkbNamedEventPayload` : Données jointes à un événement d'animation. Vtable `0x1468221C8`
+- `hkbNamedIntEventPayload` : Données jointes à un événement d'animation. Vtable `0x1468265F8`
+- `hkbNamedRealEventPayload` : Données jointes à un événement d'animation. Vtable `0x146824480`
+- `hkbNamedStringEventPayload` : Données jointes à un événement d'animation. Vtable `0x146828760`
+- `hkbNativeResourceLoader` : Charge les fichiers d'animation. Vtable `0x146879BA0`
+- `hkbNode` : Un nœud du graphe de comportement. Vtable `0x146803AD0`
+- `hkbNode::BoundVariablesCollector` : Cherche dans le graphe les propriétés reliées à des variables. Vtable `0x1468403C0`
+- `hkbNodeInternalStateInfo` : Informations sur un nœud du graphe. Vtable `0x146803E88`
+- `hkbnpCharacterController` : Le corps physique d'un personnage : marcher, monter, être bloqué par un mur. Vtable `0x14685DE98`
+- `hkbnpCharacterProxyController` : Le déplacement physique d'un personnage. Vtable `0x14685DBE8`
+- `hkbnpCharacterRigidBodyController` : Le déplacement physique d'un personnage. Vtable `0x14685DC98`
+- `hkbnpPhysicsInterface` : L'accès de l'animation à la physique. Vtable `0x14685D7B8`
+- `hkbnpRagdollInterface` : Le lien entre le ragdoll et l'animation. Vtable `0x14685D340`
+- `hkbnpRagdollPoweredConstraintController` : Pilote une valeur ou un corps au fil du temps. Vtable `0x14685DD78`
+- `hkbnpRagdollRigidBodyController` : Pilote une valeur ou un corps au fil du temps. Vtable `0x14685DDA8`
+- `hkbnpRagdollScaledSkeleton` : Le lien entre le ragdoll et l'animation. Vtable `0x146920E70`
+- `hkbnpRagdollSkeletonRemapData` : Le lien entre le ragdoll et l'animation. Vtable `0x146920E48`
+- `hkbnpSerializedRagdollInterface` : Le lien entre le ragdoll et l'animation. Vtable `0x146920D68`
+- `hkbParametricMotionGenerator` : Une animation ajustée selon une vitesse ou une direction. Vtable `0x1468425F8`
+- `hkbParametricMotionGeneratorViewer` : Outil de débogage : affiche une animation ajustée selon une vitesse ou une direction. Vtable `0x146A2BB08`
+- `hkbParticleSystemEventPayload` : Données jointes à un événement d'animation. Vtable `0x146875020`
+- `hkbPhysicsInterface` : L'accès de l'animation à la physique. Vtable `0x14685D628`
+- `hkbPinBonesGenerator` : Une pose où certains os restent en place. Vtable `0x14687A0F8`
+- `hkbPlaneDockingTarget` : L'endroit visé par une animation ajustée. Vtable `0x1468284F0`
+- `hkbPoseMatchingGenerator` : L'animation dont la pose est la plus proche, par exemple pour se relever après un ragdoll. Vtable `0x1468428B0`
+- `hkbPoseMatchingGeneratorInternalState` : Garde en mémoire où en est ce nœud : l'animation dont la pose est la plus proche, par exemple pour se relever après un ragdoll. Vtable `0x146837528`
+- `hkbPoseStoringGeneratorOutputListener` : Est prévenu quand un événement physique ou d'animation arrive. Vtable `0x146872410`
+- `hkbPoseStoringGeneratorOutputListener::StoredPose` : Une pose enregistrée pendant le calcul du graphe. Vtable `0x146879F30`
+- `hkbPoseViewer` : Outil de débogage : affiche les os d'un personnage. Vtable `0x146A2B4D8`
+- `hkbPoweredRagdollControlsModifier` : Un ragdoll qui essaie de suivre l'animation avec des moteurs. Vtable `0x146844F08`
+- `hkbProceduralBlenderGenerator` : Le mélange de plusieurs animations selon un poids. Vtable `0x146846CC0`
+- `hkbProjectAssetManager` : Les fichiers d'animation chargés. Vtable `0x1468798A0`
+- `hkbProjectData` : Les fichiers et réglages d'un projet d'animation. Vtable `0x1468415C8`
+- `hkbProjectStringData` : Les fichiers et réglages d'un projet d'animation. Vtable `0x14683E838`
+- `hkbRadialSelectorGenerator` : Le choix d'une animation selon un angle et une distance. Vtable `0x14687A2C0`
+- `hkbRagdollController` : Fait passer un personnage de l'animation au ragdoll, et l'inverse. Vtable `0x14685DD48`
+- `hkbRagdollDriver` : Fait passer un personnage de l'animation au ragdoll, et l'inverse. Vtable `0x146803A70`
+- `hkbRagdollInterface` : Le lien entre le ragdoll et l'animation. Vtable `0x14685D260`
+- `hkbRagdollSceneModifier` : Corrige la pose de plusieurs personnages en même temps. Vtable `0x146846638`
+- `hkbRaiseEventCommand` : Ordre envoyé par l'outil Havok Behavior, ou vers lui. Vtable `0x146873DD8`
+- `hkbRealEventPayload` : Données jointes à un événement d'animation. Vtable `0x146839B48`
+- `hkbRealVariableSequencedData` : Une suite d'événements ou de valeurs dans le temps. Vtable `0x146845D10`
+- `hkbRebuildScriptsCommand` : Ordre envoyé par l'outil Havok Behavior, ou vers lui. Vtable `0x146871E68`
+- `hkbReferencedGeneratorSyncInfo` : Informations pour garder plusieurs animations au même rythme. Vtable `0x14683FE30`
+- `hkbReferencePoseGenerator` : La pose de repos du squelette. Vtable `0x146842A78`
+- `hkbRigidBodyRagdollControlsModifier` : Un ragdoll qui suit l'animation en déplaçant ses corps. Vtable `0x146845148`
+- `hkbRotateCharacterModifier` : Le personnage tourné par l'animation. Vtable `0x146845268`
+- `hkbRotateCharacterModifierInternalState` : Garde en mémoire où en est ce nœud : le personnage tourné par l'animation. Vtable `0x14682B168`
+- `hkbSceneModifier` : La base des corrections qui touchent plusieurs personnages. Vtable `0x146840188`
+- `hkbScriptAssetLoader` : Charge les fichiers d'animation. Vtable `0x146879E90`
+- `hkbScriptCondition` : Condition à remplir pour changer d'état d'animation. Vtable `0x14683E470`
+- `hkbScriptGenerator` : Une animation pilotée par un script. Vtable `0x146842BB0`
+- `hkbSenseHandleModifier` : La recherche d'un point d'appui proche. Vtable `0x146845388`
+- `hkbSequence` : Une suite d'événements ou de valeurs dans le temps. Vtable `0x146845B90`
+- `hkbSequencedData` : Une suite d'événements ou de valeurs dans le temps. Vtable `0x146845CB0`
+- `hkbSequenceInternalState` : Garde en mémoire où en est ce nœud : une suite d'événements ou de valeurs dans le temps. Vtable `0x14682EEB0`
+- `hkbSequenceStringData` : Une suite d'événements ou de valeurs dans le temps. Vtable `0x14683FA50`
+- `hkbSetBehaviorCommand` : Ordre envoyé par l'outil Havok Behavior, ou vers lui. Vtable `0x146870D28`
+- `hkbSetLocalTimeOfClipGeneratorCommand` : Ordre envoyé par l'outil Havok Behavior, ou vers lui. Vtable `0x1468766E0`
+- `hkbSetNodePropertyCommand` : Ordre envoyé par l'outil Havok Behavior, ou vers lui. Vtable `0x146871528`
+- `hkbSetSelectedCharacterCommand` : Ordre envoyé par l'outil Havok Behavior, ou vers lui. Vtable `0x146874928`
+- `hkbSetWordVariableCommand` : Ordre envoyé par l'outil Havok Behavior, ou vers lui. Vtable `0x146875B78`
+- `hkbSetWorldFromModelModifier` : Corrige la pose ou une valeur après l'animation. Vtable `0x146845650`
+- `hkbSimulationControlCommand` : Ordre envoyé par l'outil Havok Behavior, ou vers lui. Vtable `0x146871E08`
+- `hkbSimulationStateInfo` : Informations envoyées à l'outil de débogage ou d'animation. Vtable `0x1468792E0`
+- `hkbSkeletonViewer` : Outil de débogage : affiche les os d'un personnage. Vtable `0x146A2B658`
+- `hkbSkinLoader` : Le chargement de la peau d'un personnage dans l'outil. Vtable `0x146A2A510`
+- `hkbSpatialQueryInterface` : L'accès aux tests de rayon dans le décor. Vtable `0x1461961C0`
+- `hkbStateChooserWrapper` : Choisit l'état de départ d'une machine à états. Vtable `0x14682C238`
+- `hkbStateDependentModifier` : Une correction active seulement dans certains états. Vtable `0x14687A478`
+- `hkbStateListener` : Est prévenu quand un événement physique ou d'animation arrive. Vtable `0x14682ED58`
+- `hkbStateMachine` : Une machine à états : elle passe d'une animation à l'autre (repos, marche, course). Vtable `0x1468043F0`
+- `hkbStateMachine::EventPropertyArray` : Les événements envoyés en entrant ou en sortant d'un état. Vtable `0x146804380`
+- `hkbStateMachine::StateInfo` : Un état de la machine et l'animation qu'il joue. Vtable `0x1468043A8`
+- `hkbStateMachine::TransitionInfoArray` : Les règles de passage d'un état à l'autre. Vtable `0x146804358`
+- `hkbStateMachineInternalState` : Garde en mémoire où en est ce nœud : une machine à états : elle passe d'une animation à l'autre (repos, marche, course). Vtable `0x146831A58`
+- `hkbStringCondition` : Condition à remplir pour changer d'état d'animation. Vtable `0x146821E98`
+- `hkbStringEventPayload` : Données jointes à un événement d'animation. Vtable `0x14683E9B8`
+- `hkbSymbolIdMap` : La correspondance entre les noms et les numéros des événements et variables. Vtable `0x14687A9B8`
+- `hkbSymbolLinker` : La correspondance entre les noms et les numéros des événements et variables. Vtable `0x146840110`
+- `hkbTestIdSelector` : Exemple de test fourni par Havok. Vtable `0x1468735B0`
+- `hkbTimerModifier` : Un événement envoyé après un délai. Vtable `0x146845770`
+- `hkbTimerModifierInternalState` : Garde en mémoire où en est ce nœud : un événement envoyé après un délai. Vtable `0x146823D08`
+- `hkbTransformVectorModifier` : Calcule une position ou une direction pour le graphe. Vtable `0x146845890`
+- `hkbTransformVectorModifierInternalState` : Garde en mémoire où en est ce nœud pendant le jeu. Vtable `0x1468282F0`
+- `hkbTransitionEffect` : La base des passages d'une animation à l'autre. Vtable `0x14683FE58`
+- `hkbTwistModifier` : La torsion d'une suite d'os. Vtable `0x1468459B0`
+- `hkbUpdateCharacterTask` : Met à jour l'animation d'un personnage, sur un fil d'exécution. Vtable `0x146846F38`
+- `hkbVariableBindingSet` : Le lien entre une variable et une propriété d'un nœud. Vtable `0x146831718`
+- `hkbVariableValueSet` : Les valeurs des variables du graphe. Vtable `0x146803D00`
+- `hkbVerifiable` : Base des éléments dont l'outil peut vérifier les réglages. Vtable `0x14682B380`
+- `hkbWorld` : L'ensemble des personnages animés, mis à jour ensemble. Vtable `0x1468400E0`
+- `hkbWorldFromModelViewer` : Outil de débogage : affiche la position du personnage dans le monde. Vtable `0x146A2B7C8`
+- `hkbWorldListener` : Est prévenu quand un événement physique ou d'animation arrive. Vtable `0x146A23C70`
+- `hkbWorldViewerBase` : Outil de débogage : affiche une partie de la simulation à l'écran. Vtable `0x146A2BED8`
+
+## Squelettes et animations
+
+Les squelettes et les animations elles-mêmes : os, poses, compression.
+
+- `hkaAngularReferenceFrame` : Le déplacement du personnage contenu dans l'animation. Vtable `0x14692DB70`
+- `hkaAnimatedReferenceFrame` : Le déplacement du personnage contenu dans l'animation. Vtable `0x14692F1D0`
+- `hkaAnimation` : La base d'une animation de squelette. Vtable `0x14692F460`
+- `hkaAnimationBinding` : Le lien entre une animation et les os qu'elle bouge. Vtable `0x146840790`
+- `hkaAnimationContainer` : Le contenu d'un fichier d'animation : squelettes, animations, liens. Vtable `0x14692E3C8`
+- `hkaAnimationControl` : La lecture d'une animation : temps, vitesse, poids. Vtable `0x14692FB20`
+- `hkaAnimationPreviewColorContainer` : Des couleurs pour l'aperçu dans l'outil d'animation. Vtable `0x14693E530`
+- `hkaBoneAttachment` : Un objet attaché à un os. Vtable `0x146840508`
+- `hkaDefaultAnimatedReferenceFrame` : Le déplacement du personnage contenu dans l'animation. Vtable `0x14692CA00`
+- `hkaDefaultAnimationControl` : La lecture d'une animation : temps, vitesse, poids. Vtable `0x14692FBD0`
+- `hkaDefaultAnimationControlMapperData` : La lecture d'une animation : temps, vitesse, poids. Vtable `0x14692FC80`
+- `hkaDirectionalReferenceFrame` : Le déplacement du personnage contenu dans l'animation. Vtable `0x14692DDC8`
+- `hkaFootPlacementIkSolver` : Le calcul qui pose les pieds sur le sol. Vtable `0x1467CF2E0`
+- `hkaFootstepAnalysisInfo` : Les moments où chaque pied touche le sol. Vtable `0x14692F5A0`
+- `hkaFootstepAnalysisInfoContainer` : Les moments où chaque pied touche le sol. Vtable `0x14693E580`
+- `hkaInterleavedUncompressedAnimation` : Une animation non compressée. Vtable `0x14692BC50`
+- `hkaLosslessCompressedAnimation` : Une animation compressée pour prendre moins de place. Vtable `0x14692BE28`
+- `hkaMeshBinding` : Le lien entre un maillage et les os qui le déforment. Vtable `0x14693E558`
+- `hkaMirroredSkeleton` : Le squelette : la liste des os et leurs parents. Vtable `0x14692F8A0`
+- `hkaNpRagdollPenetrationDetector` : La détection d'un ragdoll coincé dans un mur. Vtable `0x146A24CC0`
+- `hkaNpRagdollRaycastInterface` : Le lien entre le ragdoll et l'animation. Vtable `0x1469734F8`
+- `hkaParameterizedAnimationReferenceFrame` : Le déplacement du personnage contenu dans l'animation. Vtable `0x14692F558`
+- `hkaParameterizedReferenceFrame` : Le déplacement du personnage contenu dans l'animation. Vtable `0x14692D088`
+- `hkaPredictiveCompressedAnimation` : Une animation compressée pour prendre moins de place. Vtable `0x14692EF40`
+- `hkaQuantizedAnimation` : Une animation compressée pour prendre moins de place. Vtable `0x14692E2F8`
+- `hkaRaycastInterface` : L'accès aux tests de rayon dans le décor. Vtable `0x146196128`
+- `hkaReferencePoseAnimation` : Une animation qui garde la pose de repos. Vtable `0x14692CBE0`
+- `hkaSkeleton` : Le squelette : la liste des os et leurs parents. Vtable `0x1467CF3F0`
+- `hkaSkeletonMapper` : La correspondance entre deux squelettes, par exemple animation et ragdoll. Vtable `0x14692F530`
+- `hkaSplineCompressedAnimation` : Une animation compressée pour prendre moins de place. Vtable `0x14692F228`
+
+## Tissus et vêtements
+
+Havok Cloth : il fait bouger les tissus, comme un manteau ou un drapeau.
+
+- `hclAction` : La base des effets appliqués aux tissus, comme le vent. Vtable `0x146A21358`
+- `hclAntiPinchConstraintInstanceData` : Données en cours d'un tissu pour une de ses règles ou étapes de calcul. Vtable `0x146A29D38`
+- `hclAntiPinchConstraintSet` : Un tissu qui ne reste pas pincé entre deux parties du corps. Vtable `0x146A1A2B0`
+- `hclBendLinkConstraintSet` : Des liens qui règlent la rigidité des plis. Vtable `0x146A1EDA8`
+- `hclBendLinkConstraintSetMx` : Version rapide, plusieurs calculs à la fois : des liens qui règlent la rigidité des plis. Vtable `0x146A1BEA8`
+- `hclBendStiffnessConstraintSet` : Des liens qui règlent la rigidité des plis. Vtable `0x146A20B20`
+- `hclBendStiffnessConstraintSetMx` : Version rapide, plusieurs calculs à la fois : des liens qui règlent la rigidité des plis. Vtable `0x146A1E298`
+- `hclBlendOperatorInstanceData` : Données en cours d'un tissu pour une de ses règles ou étapes de calcul. Vtable `0x146A25F60`
+- `hclBlendSomeVerticesOperator` : Le mélange de deux versions du tissu. Vtable `0x146A21690`
+- `hclBonePlanesConstraintSet` : Une limite : le tissu reste du bon côté des os. Vtable `0x146A17A08`
+- `hclBoneSpaceMeshMeshDeformOperator` : Fait suivre le maillage détaillé affiché au tissu simulé, plus simple. Vtable `0x146A21210`
+- `hclBoneSpaceMeshMeshDeformPNOperator` : Fait suivre le maillage détaillé affiché au tissu simulé, plus simple. Vtable `0x146A1D848`
+- `hclBoneSpaceMeshMeshDeformPNTBOperator` : Fait suivre le maillage détaillé affiché au tissu simulé, plus simple. Vtable `0x146A193F8`
+- `hclBoneSpaceMeshMeshDeformPNTOperator` : Fait suivre le maillage détaillé affiché au tissu simulé, plus simple. Vtable `0x146A205F0`
+- `hclBoneSpaceMeshMeshDeformPOperator` : Fait suivre le maillage détaillé affiché au tissu simulé, plus simple. Vtable `0x146A1C6A0`
+- `hclBoneSpaceSkinOperator` : Déforme le tissu avec les os. Vtable `0x146A1E048`
+- `hclBoneSpaceSkinPNOperator` : Déforme le tissu avec les os. Vtable `0x146A1EA38`
+- `hclBoneSpaceSkinPNTBOperator` : Déforme le tissu avec les os. Vtable `0x146A1F3F0`
+- `hclBoneSpaceSkinPNTOperator` : Déforme le tissu avec les os. Vtable `0x146A1FE58`
+- `hclBoneSpaceSkinPOperator` : Déforme le tissu avec les os. Vtable `0x146A20AA0`
+- `hclBoneSpaceTransferSimulationOperator` : Déforme le tissu avec les os. Vtable `0x146A26218`
+- `hclBSClothParameterizedWindAction` : Le vent sur les tissus. Vtable `0x14697CCA0`
+- `hclBSWorld` : L'ensemble des tissus simulés, mis à jour ensemble. Vtable `0x146968BC0`
+- `hclBuffer` : Une zone mémoire qui contient les points du tissu. Vtable `0x146A22750`
+- `hclBufferDefinition` : Une zone mémoire qui contient les points du tissu. Vtable `0x146A29EE8`
+- `hclCapsuleShape` : Une forme de collision en capsule (cylindre aux bouts ronds), typique d'un corps ou d'un membre. Vtable `0x146A175A8`
+- `hclClothContainer` : La description d'un vêtement ou tissu et de ses réglages. Vtable `0x146A2A340`
+- `hclClothContext` : Un tissu en cours de simulation. Vtable `0x146970C58`
+- `hclClothContextWorldListener` : Est prévenu quand un événement physique ou d'animation arrive. Vtable `0x146A23FA8`
+- `hclClothData` : La description d'un vêtement ou tissu et de ses réglages. Vtable `0x146A22700`
+- `hclClothInstance` : Un tissu en cours de simulation. Vtable `0x14697CD48`
+- `hclClothPickingAction` : Un tissu attrapé à la souris, pour les tests. Vtable `0x146A2C3A0`
+- `hclClothState` : Les états d'un tissu (simulé ou simplement animé) et le passage entre eux. Vtable `0x146A226B0`
+- `hclClothStateInstanceData` : Les états d'un tissu (simulé ou simplement animé) et le passage entre eux. Vtable `0x146A26E90`
+- `hclCollidable` : Une partie du corps que le tissu ne doit pas traverser. Vtable `0x146A22728`
+- `hclCollidableViewer` : Outil de débogage : affiche une partie du corps que le tissu ne doit pas traverser. Vtable `0x146A23FD8`
+- `hclCompressibleLinkConstraintSet` : Des liens qui laissent le tissu se comprimer un peu. Vtable `0x146A1C0E8`
+- `hclCompressibleLinkConstraintSetMx` : Version rapide, plusieurs calculs à la fois : des liens qui laissent le tissu se comprimer un peu. Vtable `0x146A19198`
+- `hclConstraintSet` : La base des règles qui tiennent un tissu. Vtable `0x146A1FC98`
+- `hclConstraintStiffnessDispatcher` : Règle la rigidité des liens du tissu. Vtable `0x146A25948`
+- `hclConvexGeometryShape` : Une forme sans creux définie par ses points ou ses faces. Vtable `0x146A19BD8`
+- `hclConvexHeightFieldShape` : Une forme sans creux codée par des hauteurs. Vtable `0x146A1C378`
+- `hclConvexPlanesShape` : Une forme sans creux définie par ses points ou ses faces. Vtable `0x146A1E1D8`
+- `hclCopyVerticesOperator` : La copie ou la conversion des points du tissu. Vtable `0x146A19598`
+- `hclFullClothTask` : Met à jour un tissu, sur un fil d'exécution. Vtable `0x146A259A0`
+- `hclGatherAllVerticesOperator` : La copie ou la conversion des points du tissu. Vtable `0x146A1ABA0`
+- `hclGatherSomeVerticesOperator` : La copie ou la conversion des points du tissu. Vtable `0x146A1F810`
+- `hclGeometryViewer` : Outil de débogage : affiche une liste simple de points et de triangles. Vtable `0x146A24118`
+- `hclInputConvertOperator` : La copie ou la conversion des points du tissu. Vtable `0x146A21790`
+- `hclInstantiationUtil` : Crée un tissu en jeu à partir de sa description. Vtable `0x14696C688`
+- `hclLocalRangeConstraintSet` : Une limite : le tissu ne s'éloigne pas trop de sa position animée. Vtable `0x146A1EC10`
+- `hclMeshBoneDeformOperator` : Des os qui suivent le tissu simulé. Vtable `0x146A1CCD8`
+- `hclMeshMeshDeformOperator` : Fait suivre le maillage détaillé affiché au tissu simulé, plus simple. Vtable `0x146A1B8C0`
+- `hclMoveParticlesOperator` : Des points du tissu déplacés avec l'animation. Vtable `0x146A20968`
+- `hclObjectSpaceMeshMeshDeformOperator` : Fait suivre le maillage détaillé affiché au tissu simulé, plus simple. Vtable `0x146A173C8`
+- `hclObjectSpaceMeshMeshDeformPNOperator` : Fait suivre le maillage détaillé affiché au tissu simulé, plus simple. Vtable `0x146A1EB50`
+- `hclObjectSpaceMeshMeshDeformPNTBOperator` : Fait suivre le maillage détaillé affiché au tissu simulé, plus simple. Vtable `0x146A1A758`
+- `hclObjectSpaceMeshMeshDeformPNTOperator` : Fait suivre le maillage détaillé affiché au tissu simulé, plus simple. Vtable `0x146A21ED0`
+- `hclObjectSpaceMeshMeshDeformPOperator` : Fait suivre le maillage détaillé affiché au tissu simulé, plus simple. Vtable `0x146A1DBE8`
+- `hclObjectSpaceSkinOperator` : Déforme le tissu avec les os. Vtable `0x146A1F250`
+- `hclObjectSpaceSkinPNOperator` : Déforme le tissu avec les os. Vtable `0x146A1FC18`
+- `hclObjectSpaceSkinPNTBOperator` : Déforme le tissu avec les os. Vtable `0x146A206C8`
+- `hclObjectSpaceSkinPNTOperator` : Déforme le tissu avec les os. Vtable `0x146A21410`
+- `hclObjectSpaceSkinPOperator` : Déforme le tissu avec les os. Vtable `0x146A22188`
+- `hclObjectSpaceTransferSimulationOperator` : Déforme le tissu avec les os. Vtable `0x146A26760`
+- `hclOperator` : La base des étapes du calcul d'un tissu. Vtable `0x146A1DCC0`
+- `hclOperatorSequenceTask` : Met à jour un tissu, sur un fil d'exécution. Vtable `0x146A259F8`
+- `hclOutputConvertOperator` : La copie ou la conversion des points du tissu. Vtable `0x146A22540`
+- `hclParticleRadiusViewer` : Outil de débogage : affiche une partie de la simulation à l'écran. Vtable `0x146A24248`
+- `hclPlaneShape` : Un plan de collision sans fin. Vtable `0x146A1F630`
+- `hclPointContactPlanesShape` : Forme de collision d'un tissu faite de plans. Vtable `0x146A2A4A0`
+- `hclPostExecuteClothTask` : Met à jour un tissu, sur un fil d'exécution. Vtable `0x146A25AA8`
+- `hclPreExecuteClothTask` : Met à jour un tissu, sur un fil d'exécution. Vtable `0x146A25A50`
+- `hclScratchBuffer` : Une zone mémoire qui contient les points du tissu. Vtable `0x146A2A368`
+- `hclScratchBufferDefinition` : Une zone mémoire qui contient les points du tissu. Vtable `0x146A29F28`
+- `hclShadowBuffer` : Une zone mémoire qui contient les points du tissu. Vtable `0x146A2A3C8`
+- `hclShadowBufferDefinition` : Une zone mémoire qui contient les points du tissu. Vtable `0x146A2A0F8`
+- `hclShape` : La base des formes que le tissu ne doit pas traverser. Vtable `0x146A17028`
+- `hclSimBendLinksViewer` : Outil de débogage : affiche une partie de la simulation à l'écran. Vtable `0x146A24910`
+- `hclSimBendStiffnessViewer` : Outil de débogage : affiche une partie de la simulation à l'écran. Vtable `0x146A24A48`
+- `hclSimClothData` : La partie simulée d'un tissu : ses points et leur position. Vtable `0x146A19EB0`
+- `hclSimClothInstance` : La partie simulée d'un tissu : ses points et leur position. Vtable `0x146A229E8`
+- `hclSimClothPose` : La partie simulée d'un tissu : ses points et leur position. Vtable `0x146A208F8`
+- `hclSimClothViewerBase` : Outil de débogage : affiche une partie de la simulation à l'écran. Vtable `0x146A24368`
+- `hclSimNormalsViewer` : Outil de débogage : affiche une partie de la simulation à l'écran. Vtable `0x146A24560`
+- `hclSimParticlePositionViewer` : Outil de débogage : affiche une partie de la simulation à l'écran. Vtable `0x146A24428`
+- `hclSimpleMeshBoneDeformOperator` : Des os qui suivent le tissu simulé. Vtable `0x146A21710`
+- `hclSimpleWindAction` : Le vent sur les tissus. Vtable `0x146A22340`
+- `hclSimStandardLinksViewer` : Outil de débogage : affiche une partie de la simulation à l'écran. Vtable `0x146A24690`
+- `hclSimStretchLinksViewer` : Outil de débogage : affiche une partie de la simulation à l'écran. Vtable `0x146A247D8`
+- `hclSimulateOperator` : Le calcul du mouvement du tissu. Vtable `0x146A1CA58`
+- `hclSimulateOperatorInstanceData` : Le calcul du mouvement du tissu. Vtable `0x146A26968`
+- `hclSimVolumeTransformsViewer` : Outil de débogage : affiche une partie de la simulation à l'écran. Vtable `0x146A24B80`
+- `hclSkinOperator` : Déforme le tissu avec les os. Vtable `0x146A1D5D0`
+- `hclSphereShape` : Une forme de collision en boule. Vtable `0x146A17718`
+- `hclStandardLinkConstraintSet` : Des liens qui gardent la longueur du tissu. Vtable `0x146A18570`
+- `hclStandardLinkConstraintSetMx` : Version rapide, plusieurs calculs à la fois : des liens qui gardent la longueur du tissu. Vtable `0x146A208A8`
+- `hclStateDependencyGraph` : Les états d'un tissu (simulé ou simplement animé) et le passage entre eux. Vtable `0x146A25978`
+- `hclStateTransition` : Les états d'un tissu (simulé ou simplement animé) et le passage entre eux. Vtable `0x146A226D8`
+- `hclStaticShadowBuffer` : Une zone mémoire qui contient les points du tissu. Vtable `0x146A2A428`
+- `hclStaticShadowBufferDefinition` : Une zone mémoire qui contient les points du tissu. Vtable `0x146A2A138`
+- `hclStretchLinkConstraintSet` : Des liens qui empêchent le tissu de trop s'étirer. Vtable `0x146A19E50`
+- `hclStretchLinkConstraintSetMx` : Version rapide, plusieurs calculs à la fois : des liens qui empêchent le tissu de trop s'étirer. Vtable `0x146A17178`
+- `hclTaperedCapsuleShape` : Une capsule plus large d'un côté. Vtable `0x146A19D40`
+- `hclTransformSet` : Les positions des os utilisées par le tissu. Vtable `0x14696C700`
+- `hclTransformSetDefinition` : Les positions des os utilisées par le tissu. Vtable `0x146A2A178`
+- `hclTransitionConstraintInstanceData` : Données en cours d'un tissu pour une de ses règles ou étapes de calcul. Vtable `0x146A29A70`
+- `hclTransitionConstraintSet` : Les états d'un tissu (simulé ou simplement animé) et le passage entre eux. Vtable `0x146A1C928`
+- `hclUpdateAllVertexFramesOperator` : L'orientation de la surface du tissu, pour la lumière. Vtable `0x146A1E670`
+- `hclUpdateSomeVertexFramesOperator` : L'orientation de la surface du tissu, pour la lumière. Vtable `0x146A17E88`
+- `hclVirtualCollisionPointsLandscapeViewer` : Outil de débogage : affiche une partie de la simulation à l'écran. Vtable `0x146A2C280`
+- `hclVirtualCollisionPointsViewer` : Outil de débogage : affiche une partie de la simulation à l'écran. Vtable `0x146A2C168`
+- `hclVirtualCollisionPointsViewerBase` : Outil de débogage : affiche une partie de la simulation à l'écran. Vtable `0x146A2C070`
+- `hclVolumeConstraint` : Le volume du tissu conservé. Vtable `0x146A1A260`
+- `hclVolumeConstraintInstanceData` : Le volume du tissu conservé. Vtable `0x146A29C10`
+- `hclVolumeConstraintMx` : Version rapide, plusieurs calculs à la fois : le volume du tissu conservé. Vtable `0x146A1F938`
+- `hclVolumeConstraintMxInstanceData` : Version rapide, plusieurs calculs à la fois : le volume du tissu conservé. Vtable `0x146A29B60`
+- `hclWorld` : L'ensemble des tissus simulés, mis à jour ensemble. Vtable `0x14697ADC0`
+- `hclWorldListener` : Est prévenu quand un événement physique ou d'animation arrive. Vtable `0x14697ADE8`
+
+## Scènes 3D importées
+
+Le contenu venu d'un logiciel 3D (maillages, matières, caméras). Surtout utile aux outils de création.
+
+- `hkxAnimatedFloat` : Une valeur de la scène qui change dans le temps. Vtable `0x14693A1C0`
+- `hkxAnimatedMatrix` : Une valeur de la scène qui change dans le temps. Vtable `0x14693A648`
+- `hkxAnimatedQuaternion` : Une valeur de la scène qui change dans le temps. Vtable `0x14693A960`
+- `hkxAnimatedVector` : Une valeur de la scène qui change dans le temps. Vtable `0x14693AD00`
+- `hkxAttributeHolder` : Des informations ajoutées à un élément de la scène. Vtable `0x14693CF90`
+- `hkxBlob` : Un bloc de données brutes. Vtable `0x146939D20`
+- `hkxBlobMeshShape` : Un bloc de données brutes. Vtable `0x14693CCE0`
+- `hkxCamera` : Une caméra de la scène. Vtable `0x14693D5A0`
+- `hkxEdgeSelectionChannel` : Une sélection faite dans le logiciel 3D. Vtable `0x1469392E0`
+- `hkxEnum` : Une liste de choix nommés. Vtable `0x14693B7A0`
+- `hkxEnvironment` : Des variables notées à l'export de la scène. Vtable `0x14693EA00`
+- `hkxIndexBuffer` : L'ordre des points qui forment les triangles. Vtable `0x146939DC8`
+- `hkxLight` : Une lumière de la scène. Vtable `0x14693CBD8`
+- `hkxMaterial` : Une matière graphique de la scène exportée. Vtable `0x146939418`
+- `hkxMaterialEffect` : Un effet graphique lié à une matière. Vtable `0x14693A620`
+- `hkxMaterialShader` : Un effet graphique lié à une matière. Vtable `0x14693AE70`
+- `hkxMaterialShaderSet` : Un effet graphique lié à une matière. Vtable `0x14693ED70`
+- `hkxMesh` : Un maillage à afficher. Vtable `0x14693DDE0`
+- `hkxMesh::UserChannelInfo` : Des données ajoutées aux points d'un maillage. Vtable `0x14693A9B8`
+- `hkxMeshSection` : Un maillage à afficher. Vtable `0x14693A4D0`
+- `hkxNode` : Un élément de la scène : objet, os ou point repère. Vtable `0x14693ED48`
+- `hkxNodeSelectionSet` : Une sélection faite dans le logiciel 3D. Vtable `0x146939600`
+- `hkxScene` : Le contenu d'une scène exportée d'un logiciel 3D. Vtable `0x14693EE28`
+- `hkxSkinBinding` : Le lien entre un maillage et les os qui le déforment. Vtable `0x14693A2B0`
+- `hkxSparselyAnimatedBool` : Une valeur de la scène qui change dans le temps. Vtable `0x14693CAE8`
+- `hkxSparselyAnimatedEnum` : Une valeur de la scène qui change dans le temps. Vtable `0x14693C400`
+- `hkxSparselyAnimatedInt` : Une valeur de la scène qui change dans le temps. Vtable `0x146939B10`
+- `hkxSparselyAnimatedString` : Une valeur de la scène qui change dans le temps. Vtable `0x146939548`
+- `hkxSpline` : Une courbe de la scène. Vtable `0x14693C1B8`
+- `hkxTextureFile` : Une texture, dans un fichier ou incluse. Vtable `0x14693D7D8`
+- `hkxTextureInplace` : Une texture, dans un fichier ou incluse. Vtable `0x14693DC78`
+- `hkxTriangleSelectionChannel` : Une sélection faite dans le logiciel 3D. Vtable `0x146939778`
+- `hkxVertexAnimation` : Un maillage animé point par point. Vtable `0x146939478`
+- `hkxVertexBuffer` : Les points d'un maillage. Vtable `0x146939388`
+- `hkxVertexFloatDataChannel` : Des données ajoutées aux points d'un maillage. Vtable `0x14693A2D8`
+- `hkxVertexIntDataChannel` : Des données ajoutées aux points d'un maillage. Vtable `0x14693A7C0`
+- `hkxVertexSelectionChannel` : Une sélection faite dans le logiciel 3D. Vtable `0x14693AB60`
+- `hkxVertexVectorDataChannel` : Des données ajoutées aux points d'un maillage. Vtable `0x14693B0D0`
+
+## Calculs de géométrie
+
+Des calculs internes : distances, arbres de recherche, simplification de maillages. Rarement utile pour comprendre le jeu.
+
+- `hkcdConvexCellsTree3D` : Un volume découpé par des plans, pour couper ou combiner des formes. Vtable `0x14687D1C0`
+- `hkcdConvexCellsTree3D::Data` : Un volume découpé par des plans, pour couper ou combiner des formes. Vtable `0x14687D198`
+- `hkcdConvexHullFaceOptimizer` : La plus petite enveloppe sans creux autour de points. Vtable `0x14687AB10`
+- `hkcdDynamicAabbTree` : Un arbre de boîtes, pour trouver vite ce qui est proche. Vtable `0x14687F2B0`
+- `hkcdGsk_Vector4ShapeInterface` : Calcul de géométrie interne : distances, arbres de recherche ou découpe. Vtable `0x146880490`
+- `hkcdGskBase::ShapeInterface` : Calcul de géométrie interne : distances, arbres de recherche ou découpe. Vtable `0x146791A40`
+- `hkcdNewCellsCollection` : Un volume découpé par des plans, pour couper ou combiner des formes. Vtable `0x14687D140`
+- `hkcdPlanarCsgOperand` : Un volume découpé par des plans, pour couper ou combiner des formes. Vtable `0x14687C600`
+- `hkcdPlanarEntity` : Un volume découpé par des plans, pour couper ou combiner des formes. Vtable `0x14687BF60`
+- `hkcdPlanarGeometry` : Un volume découpé par des plans, pour couper ou combiner des formes. Vtable `0x14687CD08`
+- `hkcdPlanarGeometry::VertexStorage` : Calcul de géométrie interne : distances, arbres de recherche ou découpe. Vtable `0x14687CCE0`
+- `hkcdPlanarGeometryPlanesCollection` : Calcul de géométrie interne : distances, arbres de recherche ou découpe. Vtable `0x14687CC98`
+- `hkcdPlanarGeometryPolygonCollection` : Calcul de géométrie interne : distances, arbres de recherche ou découpe. Vtable `0x14687CC70`
+- `hkcdPlanarSolid` : Un volume découpé par des plans, pour couper ou combiner des formes. Vtable `0x14687CBE0`
+- `hkcdPlanarSolid::ArrayMgr` : Calcul de géométrie interne : distances, arbres de recherche ou découpe. Vtable `0x14687CFC0`
+- `hkcdPlanarSolid::NodeStorage` : Calcul de géométrie interne : distances, arbres de recherche ou découpe. Vtable `0x14687BB48`
+- `hkcdShape` : La base de toutes les formes de collision. Vtable `0x1467A4A08`
+- `hkcdSimdTree` : Un arbre de boîtes, pour trouver vite ce qui est proche. Vtable `0x146785D50`
+- `hkcdSimdTree::BuildContext` : Calcul de géométrie interne : distances, arbres de recherche ou découpe. Vtable `0x146786CC0`
+- `hkcdSimdTree::IParallelBuild::IRunnable` : Calcul de géométrie interne : distances, arbres de recherche ou découpe. Vtable `0x146880798`
+- `hkcdSimdTree::LeafCollector` : Calcul de géométrie interne : distances, arbres de recherche ou découpe. Vtable `0x146785D30`
+- `hkcdSimdTree::PairCollector` : Calcul de géométrie interne : distances, arbres de recherche ou découpe. Vtable `0x1467895B8`
+- `hkcdSimdTreeUtils::Build::EmptyRunnable` : Calcul de géométrie interne : distances, arbres de recherche ou découpe. Vtable `0x1468807B8`
+- `hkcdSimdTreeUtils::Build::IRefit` : Calcul de géométrie interne : distances, arbres de recherche ou découpe. Vtable `0x1468807D8`
+- `hkcdSimdTreeUtils::Build::Task` : Calcul de géométrie interne : distances, arbres de recherche ou découpe. Vtable `0x146880800`
+- `hkcdStaticAabbTree` : Un arbre de boîtes, pour trouver vite ce qui est proche. Vtable `0x14687F538`
+- `hkgpCgoInternal::ICollapse` : Calcul interne qui simplifie un maillage. Vtable `0x146888BE0`
+- `hkgpCgoInternal::UpdateEdgesTask` : Une étape du calcul, confiée à un fil d'exécution. Vtable `0x146888C20`
+- `hkgpConvexHull` : La plus petite enveloppe sans creux autour de points. Vtable `0x146887FF0`
+- `hkgpIndexedMesh` : Un maillage que Havok peut simplifier. Vtable `0x1468884D8`
+- `hkgpIndexedMesh::EdgeBarrier` : Calcul de géométrie interne sur un maillage. Vtable `0x146888BC0`
+- `hkgpIndexedMesh::IEdgeCollapse` : Calcul de géométrie interne sur un maillage. Vtable `0x146888498`
+- `hkgpIndexedMesh::ITriangleRemoval` : Calcul de géométrie interne sur un maillage. Vtable `0x146888470`
+- `hkgpIndexedMesh::IVertexRemoval` : Calcul de géométrie interne sur un maillage. Vtable `0x146888450`
+- `hkgpIndexedMeshInternals::DefaultEdgeCollapseInterface` : Calcul de géométrie interne sur un maillage. Vtable `0x146888508`
+- `hkgpJobQueue::IJob` : Une étape du calcul, confiée à un fil d'exécution. Vtable `0x1468888B8`
+- `hkgpMesh` : Un maillage à afficher. Vtable `0x146888810`
+- `hkgpMesh::ExternShape` : Calcul de géométrie interne sur un maillage. Vtable `0x1468887E0`
+- `hkgpMesh::IConvexOverlap` : Calcul de géométrie interne sur un maillage. Vtable `0x146888728`
+- `hkgpMesh::IConvexOverlap::IConvexShape` : Calcul de géométrie interne sur un maillage. Vtable `0x146888780`
+- `hkgpMesh::TriangleShape` : Calcul de géométrie interne sur un maillage. Vtable `0x1468887B0`
+- `hkgpTriangulatorBase` : Le découpage d'une surface en triangles. Vtable `0x14685D010`
+
+## Outils de base de Havok
+
+Tout ce qui fait tourner Havok : mémoire, fichiers, erreurs, tâches, débogage. Rarement utile pour comprendre le jeu.
+
+- `hk::IsValueArray::Impl` : Décrit un type de donnée, pour que Havok sache le lire et le copier tout seul. Vtable `0x1467F34D0`
+- `hkAlignSceneToNodeOptions` : Options d'export : aligne la scène 3D sur un de ses éléments. Vtable `0x14693E8E8`
+- `hkArrayStreamWriter` : Lit ou écrit un flux de données. Vtable `0x1467CCE00`
+- `hkBallAndSocketConstraintCinfo` : Réglages pour créer une liaison en rotule : un point fixe, rotation libre. Vtable `0x1467A83A0`
+- `hkBallSocketChainCinfo` : Réglages pour créer une chaîne de rotules, comme une corde. Vtable `0x1467A8BE8`
+- `hkBaseObject` : La base des objets Havok : compte combien d'endroits les utilisent. Vtable `0x145E4C358`
+- `hkBlockStreamAllocator` : Réserve et libère de la mémoire. Vtable `0x1467F36A8`
+- `hkBlockStreamCommandWriter` : Reçoit des ordres et les envoie au bon endroit. Vtable `0x1467F0F60`
+- `hkBreakableConstraintCinfo` : Réglages pour créer une liaison qui casse si la force est trop grande. Vtable `0x1467AD078`
+- `hkBsdSocket` : La connexion réseau de l'outil de débogage. Vtable `0x1468036B8`
+- `hkBufferedStreamReader` : Lit ou écrit un flux de données. Vtable `0x1467FB588`
+- `hkBufferedStreamWriter` : Lit ou écrit un flux de données. Vtable `0x1467FB600`
+- `hkCommandRouter` : Reçoit des ordres et les envoie au bon endroit. Vtable `0x146889CE0`
+- `hkCompatFormats` : Convertit des données Havok faites avec une ancienne version. Vtable `0x146A0A880`
+- `hkCompatFormats::ReadFormat` : Convertit des données Havok faites avec une ancienne version. Vtable `0x146A0AAB8`
+- `hkConstraintChainCinfo` : Réglages pour créer une chaîne de liaisons calculées ensemble. Vtable `0x1467A8918`
+- `hkConstraintCinfo` : Réglages pour créer une liaison entre deux corps. Vtable `0x1467A8358`
+- `hkContainerDebugAllocator::Allocator` : Réserve et libère de la mémoire. Vtable `0x1467F09D8`
+- `hkContainerResourceMap` : Des données Havok chargées en mémoire. Vtable `0x1467F3830`
+- `hkContainerTempAllocator::Allocator` : Réserve et libère de la mémoire. Vtable `0x1467F0958`
+- `hkCrc32StreamWriter` : Lit ou écrit un flux de données. Vtable `0x146A27298`
+- `hkDebugCommandProcessor` : Reçoit des ordres et les envoie au bon endroit. Vtable `0x146778990`
+- `hkDebugDisplay` : L'affichage de lignes et de formes de test. Vtable `0x146888DE0`
+- `hkDebugDisplayHandler` : Dessine des formes dans l'outil de débogage. Vtable `0x146888EC0`
+- `hkDebugDisplayProcess` : Un module du Visual Debugger. Vtable `0x146889040`
+- `hkDefaultCompoundMeshBody` : Un maillage à afficher. Vtable `0x1468847A8`
+- `hkDefaultCompoundMeshShape` : Un maillage à afficher. Vtable `0x146886290`
+- `hkDefaultError` : Les messages d'erreur de Havok. Vtable `0x1467FB7A0`
+- `hkDefaultImage` : Une image. Vtable `0x146887F70`
+- `hkDefaultMeshMaterialRegistry` : Les matières d'un maillage affiché. Vtable `0x146A2A5A8`
+- `hkDefaultTaskQueue` : La file des calculs à faire et leur ordre. Vtable `0x1467F2B00`
+- `hkDefaultTaskQueue::EmptyTask` : Une étape du calcul, confiée à un fil d'exécution. Vtable `0x1467F2AD0`
+- `hkDefaultTaskQueueEx::ExecutionContext` : Une étape du calcul, confiée à un fil d'exécution. Vtable `0x1467F2BB8`
+- `hkDisplayAABB` : Dessine une forme simple dans l'outil de débogage. Vtable `0x1468893F8`
+- `hkDisplayBox` : Dessine une forme simple dans l'outil de débogage. Vtable `0x1468895D0`
+- `hkDisplayCapsule` : Dessine une forme simple dans l'outil de débogage. Vtable `0x146889290`
+- `hkDisplayCone` : Dessine une forme simple dans l'outil de débogage. Vtable `0x1468894F8`
+- `hkDisplayConvex` : Dessine une forme simple dans l'outil de débogage. Vtable `0x1468893B8`
+- `hkDisplayCylinder` : Dessine une forme simple dans l'outil de débogage. Vtable `0x146889478`
+- `hkDisplayGeometry` : Dessine une forme simple dans l'outil de débogage. Vtable `0x146889250`
+- `hkDisplayGeometryBuilder` : Dessine une forme simple dans l'outil de débogage. Vtable `0x146A2AD68`
+- `hkDisplayMesh` : Dessine une forme simple dans l'outil de débogage. Vtable `0x146889C60`
+- `hkDisplayPlane` : Dessine une forme simple dans l'outil de débogage. Vtable `0x146889538`
+- `hkDisplaySemiCircle` : Dessine une forme simple dans l'outil de débogage. Vtable `0x1468894B8`
+- `hkDisplaySerializeIStream` : Dessine une forme simple dans l'outil de débogage. Vtable `0x146889348`
+- `hkDisplaySerializeOStream` : Dessine une forme simple dans l'outil de débogage. Vtable `0x14688A038`
+- `hkDisplaySphere` : Dessine une forme simple dans l'outil de débogage. Vtable `0x146889370`
+- `hkDisplayTaperedCapsule` : Dessine une forme simple dans l'outil de débogage. Vtable `0x146889CA0`
+- `hkDisplayWireframe` : Dessine une forme simple dans l'outil de débogage. Vtable `0x146889438`
+- `hkDrawUtil` : Dessine des formes dans l'outil de débogage. Vtable `0x146A2C048`
+- `hkDynamicLibrary` : Le chargement d'une DLL. Vtable `0x146A26FC0`
+- `hkError` : Les messages d'erreur de Havok. Vtable `0x146074250`
+- `hkErrStream` : Les messages d'erreur de Havok. Vtable `0x1467EFBE0`
+- `hkFileSystem` : L'accès aux fichiers. Vtable `0x1460743B8`
+- `hkFileSystem::Iterator::Impl` : Parcourt un dossier ou surveille ses changements. Vtable `0x1467EFAB0`
+- `hkFileSystem::Watcher` : Parcourt un dossier ou surveille ses changements. Vtable `0x1467EFAE0`
+- `hkFixedBlockStreamAllocator` : Réserve et libère de la mémoire. Vtable `0x1467F3718`
+- `hkFixedConstraintCinfo` : Réglages pour créer une liaison rigide entre deux corps. Vtable `0x1467AA7D8`
+- `hkForwardingDisplayGeometryBuilder` : Dessine des formes dans l'outil de débogage. Vtable `0x146A2ADB0`
+- `hkGenericConstraintCinfo` : Réglages pour créer une liaison montée à la carte. Vtable `0x1467AA510`
+- `hkGeometry` : Une liste simple de points et de triangles. Vtable `0x14677A438`
+- `hkGeometryUtils::IVertices` : Une liste simple de points et de triangles. Vtable `0x146785D00`
+- `hkHardwareInfo` : Les capacités du processeur. Vtable `0x1467F2CC8`
+- `hkHingeConstraintCinfo` : Réglages pour créer une charnière, comme une porte. Vtable `0x1467A9630`
+- `hkHingeLimitsConstraintCinfo` : Réglages pour créer les limites d'angle d'une charnière. Vtable `0x1467A9BF0`
+- `hkIArchive` : Lit ou écrit un flux de données. Vtable `0x1467F29F8`
+- `hkImage` : Une image. Vtable `0x146887F30`
+- `hkIndexedTransformSet` : Les positions des os utilisées par un maillage affiché. Vtable `0x1468877C8`
+- `hkInplaceStreamReader` : Lit ou écrit un flux de données. Vtable `0x1467FD170`
+- `hkIstream` : Lit ou écrit un flux de données. Vtable `0x1467FAB78`
+- `hkLifoAllocator` : Réserve et libère de la mémoire. Vtable `0x1467EEBB0`
+- `hkLimitedHingeConstraintCinfo` : Réglages pour créer une charnière avec un angle maximal, comme un genou. Vtable `0x1467AAD50`
+- `hkLoader` : Le chargement de fichiers Havok. Vtable `0x14691E308`
+- `hkLocalFrame` : Un point repère avec une orientation. Vtable `0x1467EA760`
+- `hkLocalFrameCollector` : Garde les points repères trouvés, par exemple le plus proche. Vtable `0x146846E40`
+- `hkLocalFrameGroup` : Un point repère avec une orientation. Vtable `0x1467E1B20`
+- `hkLog::MultiOutput` : Écrit les messages de Havok dans un journal. Vtable `0x1467FAC58`
+- `hkLog::Output` : Écrit les messages de Havok dans un journal. Vtable `0x1467FABD8`
+- `hkLog::PrintOutput` : Écrit les messages de Havok dans un journal. Vtable `0x1467FAD18`
+- `hkLog::Raii::CaptureOutput` : Écrit les messages de Havok dans un journal. Vtable `0x1467EEB38`
+- `hkLog::Registry` : Écrit les messages de Havok dans un journal. Vtable `0x1467FAD58`
+- `hkLog::Registry::RegOutput` : Écrit les messages de Havok dans un journal. Vtable `0x1467FAD80`
+- `hkLog::TextOutput` : Écrit les messages de Havok dans un journal. Vtable `0x1467FAC18`
+- `hkMalleableConstraintCinfo` : Réglages pour créer une liaison affaiblie, plus souple. Vtable `0x1467AA248`
+- `hkMallocAllocator` : Réserve et libère de la mémoire. Vtable `0x1467FB998`
+- `hkMemoryAllocator` : Réserve et libère de la mémoire. Vtable `0x1467EDD60`
+- `hkMemoryMeshBody` : Un maillage à afficher. Vtable `0x146885DC8`
+- `hkMemoryMeshMaterial` : Les matières d'un maillage affiché. Vtable `0x146887288`
+- `hkMemoryMeshShape` : Un maillage à afficher. Vtable `0x1468871C0`
+- `hkMemoryMeshSystem` : La création des maillages à afficher. Vtable `0x146A2CA60`
+- `hkMemoryMeshTexture` : Les textures d'un maillage. Vtable `0x146887590`
+- `hkMemoryMeshTexture::Sampler` : Les textures d'un maillage. Vtable `0x146887A78`
+- `hkMemoryMeshVertexBuffer` : Les points d'un maillage. Vtable `0x146884428`
+- `hkMemoryResourceContainer` : Des données Havok chargées en mémoire. Vtable `0x1467E32F8`
+- `hkMemoryResourceHandle` : Des données Havok chargées en mémoire. Vtable `0x1467E8010`
+- `hkMemorySnapshotProcess` : Le suivi de la mémoire de Havok. Vtable `0x146889F08`
+- `hkMemoryStreamReader` : Lit ou écrit un flux de données. Vtable `0x1467FD1F8`
+- `hkMemorySystem` : Le suivi de la mémoire de Havok. Vtable `0x1467F35D0`
+- `hkMemoryTracker` : Le suivi de la mémoire de Havok. Vtable `0x146934DB0`
+- `hkMemoryTrackStreamReader` : Lit ou écrit un flux de données. Vtable `0x1467F4088`
+- `hkMemoryTrackStreamWriter` : Lit ou écrit un flux de données. Vtable `0x1467F0898`
+- `hkMeshBody` : Un maillage à afficher. Vtable `0x1468876F8`
+- `hkMeshMaterial` : Les matières d'un maillage affiché. Vtable `0x146884D70`
+- `hkMeshMaterialRegistry` : Les matières d'un maillage affiché. Vtable `0x146A2A538`
+- `hkMeshShape` : Un maillage à afficher. Vtable `0x146886EB8`
+- `hkMeshSystem` : La création des maillages à afficher. Vtable `0x146A2C9A8`
+- `hkMeshTexture` : Les textures d'un maillage. Vtable `0x146885450`
+- `hkMeshTexture::Sampler` : Les textures d'un maillage. Vtable `0x146887EF0`
+- `hkMeshVertexBuffer` : Les points d'un maillage. Vtable `0x146884610`
+- `hkMonitorStreamAnalyzer::Node` : Lit et classe les mesures de performance. Vtable `0x1467FA228`
+- `hkMonitorStreamAnalyzer::NodeBase` : Lit et classe les mesures de performance. Vtable `0x1467FA210`
+- `hkMonitorStreamAnalyzer::Tree` : Lit et classe les mesures de performance. Vtable `0x1467FA240`
+- `hkMonitorStreamColorTable` : Lit et classe les mesures de performance. Vtable `0x1467E9868`
+- `hkMonitorStreamContainer` : Lit et classe les mesures de performance. Vtable `0x1467E2E68`
+- `hkMonitorStreamParser::Node` : Lit et classe les mesures de performance. Vtable `0x14693E6B8`
+- `hkMonitorStreamParser::NodeBase` : Lit et classe les mesures de performance. Vtable `0x14693E6A0`
+- `hkMonitorStreamStringMap` : Lit et classe les mesures de performance. Vtable `0x1467E59D0`
+- `hkMonitorStreamTypeMap` : Lit et classe les mesures de performance. Vtable `0x1467E3860`
+- `hkMoppBvTreeShapeBase` : Un maillage rangé dans un arbre MOPP, pour trouver vite les triangles touchés. Vtable `0x1467A6718`
+- `hkMultipleVertexBuffer` : Les points d'un maillage. Vtable `0x1468877F0`
+- `hkNiTriStripsShape` : Un maillage de collision tiré d'un modèle Gamebryo (.nif). Vtable `0x1467CA860`
+- `hkNormalTriangleShape` : Un seul triangle de collision. Vtable `0x1467A5098`
+- `hkOArchive` : Lit ou écrit un flux de données. Vtable `0x1467F29D0`
+- `hkObjectResource` : Des données Havok chargées en mémoire. Vtable `0x1467FC350`
+- `hkOstream` : Lit ou écrit un flux de données. Vtable `0x1467F0870`
+- `hkPackedNiTriStripsData` : Un maillage de collision tiré d'un modèle Gamebryo (.nif). Vtable `0x1467A4DA0`
+- `hkPackedNiTriStripsShape` : Un maillage de collision tiré d'un modèle Gamebryo (.nif). Vtable `0x1467A4F68`
+- `hkParserBuffer` : Lit ou écrit un flux de données. Vtable `0x146802AA0`
+- `hkPointToPathConstraintCinfo` : Réglages pour créer un point qui suit un chemin. Vtable `0x1467B9BF0`
+- `hkPrismaticConstraintCinfo` : Réglages pour créer une glissière, comme un tiroir. Vtable `0x1467AB2C8`
+- `hkProcess` : Un module du Visual Debugger. Vtable `0x14678F498`
+- `hkProcessContext` : Les données partagées avec le Visual Debugger. Vtable `0x1467BA528`
+- `hkProcessContextBase` : Les données partagées avec le Visual Debugger. Vtable `0x1467BA510`
+- `hkProcessFactory` : Un module du Visual Debugger. Vtable `0x1468892E8`
+- `hkProcessHandler` : Un module du Visual Debugger. Vtable `0x146889D08`
+- `hkPruneRedundantMaterialRegistry` : Les matières d'un maillage affiché. Vtable `0x146A2A618`
+- `hkRagdollConstraintCinfo` : Réglages pour créer une articulation de ragdoll, comme une épaule. Vtable `0x1467AB848`
+- `hkRagdollLimitsConstraintCinfo` : Réglages pour créer les limites d'une articulation de ragdoll. Vtable `0x1467ABE58`
+- `hkRefCountedProperties` : Des informations ajoutées à un objet. Vtable `0x1467ED8D8`
+- `hkReferencedObject` : La base des objets Havok : compte combien d'endroits les utilisent. Vtable `0x145E76B50`
+- `hkReferencedObjectLock` : Le verrou qui protège le comptage des utilisations. Vtable `0x1467EDAB0`
+- `hkReferencedTask` : Un calcul confié à un fil d'exécution. Vtable `0x146778A00`
+- `hkReflect::Any::ArrayImpl` : Décrit un type de donnée, pour que Havok sache le lire et le copier tout seul. Vtable `0x1467F40E8`
+- `hkReflect::Cloner::Callback` : Décrit un type de donnée, pour que Havok sache le lire et le copier tout seul. Vtable `0x1467F1B58`
+- `hkReflect::Detail::AllocationImpl` : Décrit un type de donnée, pour que Havok sache le lire et le copier tout seul. Vtable `0x1467EFF58`
+- `hkReflect::Detail::ArrayImpl` : Décrit un type de donnée, pour que Havok sache le lire et le copier tout seul. Vtable `0x1467EB628`
+- `hkReflect::Detail::BoolImpl` : Décrit un type de donnée, pour que Havok sache le lire et le copier tout seul. Vtable `0x1467E82E8`
+- `hkReflect::Detail::BoolPropertyImpl` : Décrit un type de donnée, pour que Havok sache le lire et le copier tout seul. Vtable `0x1467E84C8`
+- `hkReflect::Detail::BuiltinTypeReg` : Décrit un type de donnée, pour que Havok sache le lire et le copier tout seul. Vtable `0x1467FB8F8`
+- `hkReflect::Detail::BuiltinTypeReg::SubscriptionImpl` : Décrit un type de donnée, pour que Havok sache le lire et le copier tout seul. Vtable `0x1467FB970`
+- `hkReflect::Detail::CharBufferImpl` : Décrit un type de donnée, pour que Havok sache le lire et le copier tout seul. Vtable `0x1467EFE68`
+- `hkReflect::Detail::CloneOnHeap` : Décrit un type de donnée, pour que Havok sache le lire et le copier tout seul. Vtable `0x1467F39F8`
+- `hkReflect::Detail::CompoundImpl` : Décrit un type de donnée, pour que Havok sache le lire et le copier tout seul. Vtable `0x1467E9748`
+- `hkReflect::Detail::ContainerImpl` : Décrit un type de donnée, pour que Havok sache le lire et le copier tout seul. Vtable `0x1467E9F78`
+- `hkReflect::Detail::CustomAllocImpl` : Décrit un type de donnée, pour que Havok sache le lire et le copier tout seul. Vtable `0x146A276C8`
+- `hkReflect::Detail::DerivedDataCache` : Décrit un type de donnée, pour que Havok sache le lire et le copier tout seul. Vtable `0x1467F39A0`
+- `hkReflect::Detail::FloatImpl` : Décrit un type de donnée, pour que Havok sache le lire et le copier tout seul. Vtable `0x1467E8C08`
+- `hkReflect::Detail::HavokRecordImpl` : Décrit un type de donnée, pour que Havok sache le lire et le copier tout seul. Vtable `0x1467F06A8`
+- `hkReflect::Detail::HavokStringImpl` : Décrit un type de donnée, pour que Havok sache le lire et le copier tout seul. Vtable `0x1467F0810`
+- `hkReflect::Detail::HeapAllocImpl` : Décrit un type de donnée, pour que Havok sache le lire et le copier tout seul. Vtable `0x1467EFCE0`
+- `hkReflect::Detail::hkArrayImpl` : Décrit un type de donnée, pour que Havok sache le lire et le copier tout seul. Vtable `0x1467F0780`
+- `hkReflect::Detail::HomogeneousArrayImpl` : Décrit un type de donnée, pour que Havok sache le lire et le copier tout seul. Vtable `0x1467F0618`
+- `hkReflect::Detail::Impl` : Décrit un type de donnée, pour que Havok sache le lire et le copier tout seul. Vtable `0x1467E7538`
+- `hkReflect::Detail::IntImpl` : Décrit un type de donnée, pour que Havok sache le lire et le copier tout seul. Vtable `0x1467E86E0`
+- `hkReflect::Detail::OpaqueImpl` : Décrit un type de donnée, pour que Havok sache le lire et le copier tout seul. Vtable `0x1467FC998`
+- `hkReflect::Detail::PointerImpl` : Décrit un type de donnée, pour que Havok sache le lire et le copier tout seul. Vtable `0x1467EA930`
+- `hkReflect::Detail::RawPointerImpl` : Décrit un type de donnée, pour que Havok sache le lire et le copier tout seul. Vtable `0x1467EFEB0`
+- `hkReflect::Detail::RecordImpl` : Décrit un type de donnée, pour que Havok sache le lire et le copier tout seul. Vtable `0x1467EC0C8`
+- `hkReflect::Detail::ReferencedObjectAllocImpl` : Décrit un type de donnée, pour que Havok sache le lire et le copier tout seul. Vtable `0x1467F0548`
+- `hkReflect::Detail::ReferencedObjectPointerImpl` : Décrit un type de donnée, pour que Havok sache le lire et le copier tout seul. Vtable `0x1467EFF98`
+- `hkReflect::Detail::ReferenceImpl` : Décrit un type de donnée, pour que Havok sache le lire et le copier tout seul. Vtable `0x1467EFDE8`
+- `hkReflect::Detail::RepeatImpl` : Décrit un type de donnée, pour que Havok sache le lire et le copier tout seul. Vtable `0x1467F0018`
+- `hkReflect::Detail::ScopedPtrImpl` : Décrit un type de donnée, pour que Havok sache le lire et le copier tout seul. Vtable `0x1467FA138`
+- `hkReflect::Detail::StaticArrayImpl` : Décrit un type de donnée, pour que Havok sache le lire et le copier tout seul. Vtable `0x1467F0588`
+- `hkReflect::Detail::StaticStringImpl` : Décrit un type de donnée, pour que Havok sache le lire et le copier tout seul. Vtable `0x1467EFDA0`
+- `hkReflect::Detail::stdCStringImpl` : Décrit un type de donnée, pour que Havok sache le lire et le copier tout seul. Vtable `0x1467F4178`
+- `hkReflect::Detail::StringImpl` : Décrit un type de donnée, pour que Havok sache le lire et le copier tout seul. Vtable `0x1467E9120`
+- `hkReflect::Detail::StringOut::StringOutImpl` : Décrit un type de donnée, pour que Havok sache le lire et le copier tout seul. Vtable `0x1467F44B0`
+- `hkReflect::Detail::StringPropertyImpl` : Décrit un type de donnée, pour que Havok sache le lire et le copier tout seul. Vtable `0x1467E6CF8`
+- `hkReflect::Detail::ValueImpl` : Décrit un type de donnée, pour que Havok sache le lire et le copier tout seul. Vtable `0x1467E7D80`
+- `hkReflect::Detail::VarPropertyImpl` : Décrit un type de donnée, pour que Havok sache le lire et le copier tout seul. Vtable `0x1467DF6E0`
+- `hkReflect::Detail::ViewPointerImpl` : Décrit un type de donnée, pour que Havok sache le lire et le copier tout seul. Vtable `0x1467F0700`
+- `hkReflect::Detail::VoidImpl` : Décrit un type de donnée, pour que Havok sache le lire et le copier tout seul. Vtable `0x1467FC9C0`
+- `hkReflect::MutableTypeReg` : Décrit un type de donnée, pour que Havok sache le lire et le copier tout seul. Vtable `0x1467FB888`
+- `hkReflect::TypeBuilder` : Décrit un type de donnée, pour que Havok sache le lire et le copier tout seul. Vtable `0x1467FDB40`
+- `hkReflect::TypeReg` : Décrit un type de donnée, pour que Havok sache le lire et le copier tout seul. Vtable `0x1467EEAF8`
+- `hkReflect::Var::VarImpl` : Décrit un type de donnée, pour que Havok sache le lire et le copier tout seul. Vtable `0x1467F7588`
+- `hkReflect::Version::PatchAdder` : Convertit des données Havok faites avec une ancienne version. Vtable `0x146803618`
+- `hkReflect::Version::Patcher` : Convertit des données Havok faites avec une ancienne version. Vtable `0x1467FBA18`
+- `hkReflect::Version::PatcherInterface` : Convertit des données Havok faites avec une ancienne version. Vtable `0x146A0B220`
+- `hkReflect::Version::PatchHandler` : Convertit des données Havok faites avec une ancienne version. Vtable `0x1468035F8`
+- `hkReflect::Version::PatchInfoCache` : Convertit des données Havok faites avec une ancienne version. Vtable `0x146803658`
+- `hkReflect::Version::PatchRegistry` : Convertit des données Havok faites avec une ancienne version. Vtable `0x1468035D0`
+- `hkReflect::Version::PatchRemover` : Convertit des données Havok faites avec une ancienne version. Vtable `0x146803638`
+- `hkReflect::Version::PatchSet` : Convertit des données Havok faites avec une ancienne version. Vtable `0x146803680`
+- `hkRelArray_ArrayImpl` : Décrit un type de donnée, pour que Havok sache le lire et le copier tout seul. Vtable `0x1467F0CC0`
+- `hkRemoteObjectClientSideListener` : Transmet des objets entre le jeu et l'outil de débogage. Vtable `0x14687A730`
+- `hkRemoteObjectProcess` : Transmet des objets entre le jeu et l'outil de débogage. Vtable `0x146889B78`
+- `hkRemoteObjectServerSideListener` : Transmet des objets entre le jeu et l'outil de débogage. Vtable `0x146A2BEB8`
+- `hkReplayStreamReader` : Lit ou écrit un flux de données. Vtable `0x14688A060`
+- `hkResource` : Des données Havok chargées en mémoire. Vtable `0x1467F1BA8`
+- `hkResourceBase` : Des données Havok chargées en mémoire. Vtable `0x1467EC750`
+- `hkResourceContainer` : Des données Havok chargées en mémoire. Vtable `0x1467E1130`
+- `hkResourceHandle` : Des données Havok chargées en mémoire. Vtable `0x1467DF550`
+- `hkResourceMap` : Des données Havok chargées en mémoire. Vtable `0x1467F3810`
+- `hkScalarF_FloatImpl` : Décrit un type de donnée, pour que Havok sache le lire et le copier tout seul. Vtable `0x1467F44F8`
+- `hkScaledMoppBvTreeShape` : Un maillage rangé dans un arbre MOPP, pour trouver vite les triangles touchés. Vtable `0x1467A6B58`
+- `hkSecondaryCommandDispatcher` : Reçoit des ordres et les envoie au bon endroit. Vtable `0x146778950`
+- `hkSeekableStreamReader` : Lit ou écrit un flux de données. Vtable `0x1467FB510`
+- `hkSerialize::Bundle` : Enregistre ou relit des données Havok. Vtable `0x1467FCA28`
+- `hkSerialize::Bundle::Storage` : Enregistre ou relit des données Havok. Vtable `0x1467FC9E8`
+- `hkSerialize::BundleBuilder` : Enregistre ou relit des données Havok. Vtable `0x1467F2228`
+- `hkSerialize::Detail::ArrayWriteBufferImpl` : Enregistre ou relit des données Havok. Vtable `0x1467F17A0`
+- `hkSerialize::Detail::BundleWithRelocs` : Enregistre ou relit des données Havok. Vtable `0x146A0B860`
+- `hkSerialize::Detail::CloneToRegistered` : Enregistre ou relit des données Havok. Vtable `0x1467FAAA0`
+- `hkSerialize::Detail::DefaultIndexedBundle` : Enregistre ou relit des données Havok. Vtable `0x146A0B170`
+- `hkSerialize::Detail::IndexedArrayImpl` : Décrit un type de donnée, pour que Havok sache le lire et le copier tout seul. Vtable `0x146A0B8A8`
+- `hkSerialize::Detail::IndexedBundle` : Enregistre ou relit des données Havok. Vtable `0x146A0B128`
+- `hkSerialize::Detail::IndexedPointerImpl` : Enregistre ou relit des données Havok. Vtable `0x146A0B938`
+- `hkSerialize::Detail::MakeTargetedTypeWriter` : Enregistre ou relit des données Havok. Vtable `0x1467FB380`
+- `hkSerialize::Detail::MemoryReaderImpl` : Enregistre ou relit des données Havok. Vtable `0x1467FB1A0`
+- `hkSerialize::Detail::OwnedResource` : Enregistre ou relit des données Havok. Vtable `0x1467FAAF0`
+- `hkSerialize::Detail::ReadBufferImpl` : Enregistre ou relit des données Havok. Vtable `0x1467FB060`
+- `hkSerialize::Detail::StreamReaderImpl` : Enregistre ou relit des données Havok. Vtable `0x1467FB0C0`
+- `hkSerialize::Detail::StreamWriteBufferImpl` : Enregistre ou relit des données Havok. Vtable `0x1467F16D8`
+- `hkSerialize::Detail::TagfileArrayImpl` : Décrit un type de donnée, pour que Havok sache le lire et le copier tout seul. Vtable `0x1467FCBE8`
+- `hkSerialize::Detail::TagfileBundle` : Lit ou écrit le format « tagfile », celui des fichiers Havok récents. Vtable `0x1467FCBA0`
+- `hkSerialize::Detail::TagfileBundle::ReadStorage` : Lit ou écrit le format « tagfile », celui des fichiers Havok récents. Vtable `0x1467FCB60`
+- `hkSerialize::Detail::TagfilePointerImpl` : Lit ou écrit le format « tagfile », celui des fichiers Havok récents. Vtable `0x1467FCC78`
+- `hkSerialize::Detail::TagfileStringImpl` : Décrit un type de donnée, pour que Havok sache le lire et le copier tout seul. Vtable `0x1467FCCF8`
+- `hkSerialize::Detail::TagfileTypeWriter` : Lit ou écrit le format « tagfile », celui des fichiers Havok récents. Vtable `0x1467FB340`
+- `hkSerialize::Detail::WriteBufferImpl` : Enregistre ou relit des données Havok. Vtable `0x1467F1680`
+- `hkSerialize::IdFromVar` : Enregistre ou relit des données Havok. Vtable `0x1467F21E8`
+- `hkSerialize::ReadFormat` : Enregistre ou relit des données Havok. Vtable `0x1467FCA70`
+- `hkSerialize::TagfileReadFormat` : Lit ou écrit le format « tagfile », celui des fichiers Havok récents. Vtable `0x1467FCAB8`
+- `hkSerialize::TagfileReadFormat2014` : Lit ou écrit le format « tagfile », celui des fichiers Havok récents. Vtable `0x146A0B298`
+- `hkSerialize::TagfileWriteFormat` : Lit ou écrit le format « tagfile », celui des fichiers Havok récents. Vtable `0x1467FB268`
+- `hkSerialize::TagfileWriteFormat::Impl` : Lit ou écrit le format « tagfile », celui des fichiers Havok récents. Vtable `0x1467FB318`
+- `hkSerialize::TypeWriter` : Enregistre ou relit des données Havok. Vtable `0x1467F2508`
+- `hkSerialize::WriteFormat` : Enregistre ou relit des données Havok. Vtable `0x1467F2548`
+- `hkSerialize::XmlReadFormat` : Lit ou écrit des données Havok au format XML. Vtable `0x146A0B818`
+- `hkSerialize::XmlReadFormat::Impl::AllocationImpl` : Lit ou écrit des données Havok au format XML. Vtable `0x146A0B9F8`
+- `hkSerialize::XmlReadFormat::Impl::ReadStorage` : Lit ou écrit des données Havok au format XML. Vtable `0x146A0B9B8`
+- `hkSerialize::XmlReadFormat::Impl::StringImpl` : Décrit un type de donnée, pour que Havok sache le lire et le copier tout seul. Vtable `0x146A0BA38`
+- `hkSerialize::XmlWriteFormat` : Lit ou écrit des données Havok au format XML. Vtable `0x1467F25A8`
+- `hkSerialize::XmlWriteFormat::TypeWriter` : Lit ou écrit des données Havok au format XML. Vtable `0x1467F2608`
+- `hkServerDebugDisplayHandler` : Dessine des formes dans l'outil de débogage. Vtable `0x14688A120`
+- `hkServerProcessHandler` : Un module du Visual Debugger. Vtable `0x146889D68`
+- `hkSignal0::Slot` : Appelle une fonction quand un événement arrive. Vtable `0x14677B990`
+- `hkSimdDouble64_FloatImpl` : Décrit un type de donnée, pour que Havok sache le lire et le copier tout seul. Vtable `0x1467F7648`
+- `hkSimpleLocalFrame` : Un point repère avec une orientation. Vtable `0x1467E7EF8`
+- `hkSkinBinding` : Le lien entre un maillage et les os qui le déforment. Vtable `0x1468859C0`
+- `hkSkinnedMeshShape` : Un maillage affiché qui se déforme avec le squelette. Vtable `0x1468869C8`
+- `hkSkinnedRefMeshShape` : Un maillage affiché qui se déforme avec le squelette. Vtable `0x146884C28`
+- `hkSlot` : Appelle une fonction quand un événement arrive. Vtable `0x145FA09C0`
+- `hkSocket` : La connexion réseau de l'outil de débogage. Vtable `0x1467FD3F8`
+- `hkSocket::ReaderAdapter` : Lit ou écrit un flux de données. Vtable `0x1467FD328`
+- `hkSocket::WriterAdapter` : Lit ou écrit un flux de données. Vtable `0x1467FD388`
+- `hkSolverAllocator` : Réserve et libère de la mémoire. Vtable `0x146A25B00`
+- `hkStackTracer` : La liste des appels en cours, pour comprendre un plantage. Vtable `0x1467FD580`
+- `hkStatisticsProcess` : Le suivi de la mémoire de Havok. Vtable `0x146889FA8`
+- `hkStdioStreamReader` : Lit ou écrit un flux de données. Vtable `0x1467FB670`
+- `hkStiffSpringConstraintCinfo` : Réglages pour créer une distance gardée fixe entre deux points. Vtable `0x1467AC3A8`
+- `hkStorageSkinnedMeshShape` : Un maillage affiché qui se déforme avec le squelette. Vtable `0x146886AB8`
+- `hkStreamReader` : Lit ou écrit un flux de données. Vtable `0x146074358`
+- `hkStreamWriter` : Lit ou écrit un flux de données. Vtable `0x1460741E0`
+- `hkStringBuf::StringImpl` : Décrit un type de donnée, pour que Havok sache le lire et le copier tout seul. Vtable `0x1467F0D50`
+- `hkStringObject` : Outil interne pour manipuler du texte. Vtable `0x1467E1AF8`
+- `hkStringPtr::StringImpl` : Décrit un type de donnée, pour que Havok sache le lire et le copier tout seul. Vtable `0x1467EE9F0`
+- `hkStringView::StringImpl` : Décrit un type de donnée, pour que Havok sache le lire et le copier tout seul. Vtable `0x1467FA0F0`
+- `hkTask` : Un calcul confié à un fil d'exécution. Vtable `0x1467789D0`
+- `hkTask::ExecutionContext` : Une étape du calcul, confiée à un fil d'exécution. Vtable `0x1467F2A20`
+- `hkTaskGraph` : La file des calculs à faire et leur ordre. Vtable `0x146779568`
+- `hkTaskQueue` : La file des calculs à faire et leur ordre. Vtable `0x1467F2A40`
+- `hkTaskQueue_BatchingTask` : Une étape du calcul, confiée à un fil d'exécution. Vtable `0x1467FD280`
+- `hkThreadMemory` : La mémoire rapide propre à chaque fil d'exécution. Vtable `0x14697CB08`
+- `hkThreadPool` : Les fils d'exécution qui se partagent le travail. Vtable `0x146974B90`
+- `hkTraceStream` : Lit ou écrit un flux de données. Vtable `0x1467F4058`
+- `hkTransientAllocator` : Réserve et libère de la mémoire. Vtable `0x146802B18`
+- `hkTypeVm::BlockPass` : Prépare une conversion rapide entre deux types de données. Vtable `0x1467FD2C8`
+- `hkTypeVm::CheckTypeKindsPass` : Prépare une conversion rapide entre deux types de données. Vtable `0x1467FC060`
+- `hkTypeVm::InlineFixedArrayPass` : Prépare une conversion rapide entre deux types de données. Vtable `0x1467F2C20`
+- `hkTypeVm::InlineRecordPass` : Prépare une conversion rapide entre deux types de données. Vtable `0x1467F2C40`
+- `hkTypeVm::InstructionFilterPass` : Prépare une conversion rapide entre deux types de données. Vtable `0x1467FD2E8`
+- `hkTypeVm::IntAndFloatConversionPass` : Prépare une conversion rapide entre deux types de données. Vtable `0x1467FB2C8`
+- `hkTypeVm::Pass` : Prépare une conversion rapide entre deux types de données. Vtable `0x1467F2C00`
+- `hkUuidObject` : Des identifiants uniques. Vtable `0x1467F3420`
+- `hkUuidPseudoRandomGenerator` : Des identifiants uniques. Vtable `0x1467F3448`
+- `hkVdbCommandWriter` : L'outil qui montre la physique sur un autre écran, le Visual Debugger. Vtable `0x146934D40`
+- `hkVisualDebugger` : L'outil qui montre la physique sur un autre écran, le Visual Debugger. Vtable `0x146889610`
+- `hkWheelConstraintCinfo` : Réglages pour créer une roue et sa suspension. Vtable `0x1467AC8F8`
+- `hkWin32FileSystem` : L'accès aux fichiers. Vtable `0x1460745B0`
+- `hkWin32FileSystem::WatcherImpl` : Parcourt un dossier ou surveille ses changements. Vtable `0x1467EFB70`
+- `hkWin32StreamWriter` : Lit ou écrit un flux de données. Vtable `0x1467FB6F0`
+- `hkWorldMemoryAvailableWatchDog` : Le suivi de la mémoire de Havok. Vtable `0x14679D658`
+- `hkXmlLexAnalyzer` : Lit un texte XML. Vtable `0x1468039C8`
+- `hkXmlParser` : Lit un texte XML. Vtable `0x146A273A8`
+- `hkXmlParser::Characters` : Lit un texte XML. Vtable `0x146A27380`
+- `hkXmlParser::EndElement` : Lit un texte XML. Vtable `0x146A27358`
+- `hkXmlParser::Node` : Lit un texte XML. Vtable `0x146A27308`
+- `hkXmlParser::StartElement` : Lit un texte XML. Vtable `0x146A27330`
+- `hkXmlStreamParser` : Lit un texte XML. Vtable `0x146802AC8`

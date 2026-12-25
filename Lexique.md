@@ -17,6 +17,9 @@ Les mots qui reviennent partout dans ce coffre. Retour : [[Accueil]].
 | **Script** | Un petit programme écrit en Papyrus | Savoir ce qui gère une quête ou un objet | [[WorkshopScript (script)]] |
 | **Fonction Papyrus** | Une action du moteur qu'un script peut demander | Trouver le code de cette action dans l'exe | [[objectreference.MoveTo]] : déplacer un objet |
 | **Message serveur** | Une information échangée entre le jeu et le serveur | Savoir ce qui dépend du serveur | [[RequestPickUpItemMsg]] : ramasser un objet |
+| **Havok** | Le moteur de physique et d'animation utilisé par le jeu | Comprendre une collision, un saut, un ragdoll ou une animation | [[Classes - Physique et animation Havok]] |
+| **Ragdoll** | Un corps qui tombe selon la physique, sans animation | Comprendre la chute d'un personnage mort | |
+| **Scaleform** | L'outil qui affiche les menus du jeu | Comprendre comment un menu s'affiche | [[Classes - Bibliothèques externes]] |
 | **`sub_…`** | Une fonction sans nom connu : IDA utilise son adresse | La retrouver dans IDA avec la touche **G** | [[sub_1424237D0]] |
 
 **Les outils :** [Obsidian](https://obsidian.md) affiche les notes et leurs liens. **IDA** montre le code de l'exe. **Cheat Engine** montre la mémoire du jeu pendant qu'il tourne.
