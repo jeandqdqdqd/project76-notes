@@ -1,0 +1,86 @@
+---
+type: "catégorie"
+elements: 76
+---
+# Fonctions Papyrus - Événements
+
+Système : [[Quêtes et dialogues]]
+
+76 éléments.
+
+- [[scriptobject.AddInventoryEventFilter]] : Limite les événements d'inventaire à cet objet
+- [[scriptobject.AddLocationChangeEventFilter]] : Limite les événements de changement de lieu à celui-ci
+- [[scriptobject.RegisterAllPlayersForDistanceGreaterThanEvent]] : Prévient le script quand un joueur s'éloigne au-delà d'une distance
+- [[scriptobject.RegisterAllPlayersForDistanceLessThanEvent]] : Prévient le script quand un joueur s'approche sous une distance
+- [[scriptobject.RegisterForAllPlayersEvents]] : Prévient le script pour un événement de tous les joueurs
+- [[scriptobject.RegisterForAnimationEvent]] : Prévient le script d'une animation précise
+- [[scriptobject.RegisterForChallengeCompleteEvent]] : Prévient le script quand un défi est réussi
+- [[scriptobject.RegisterForCustomEvent]] : Prévient le script d'un événement créé par un autre script
+- [[scriptobject.RegisterForDamageDealtEvent]] : Prévient le script quand quelqu'un inflige des dégâts
+- [[scriptobject.RegisterForDetectionLOSGain]] : Prévient le script quand un personnage commence à voir une cible (détection)
+- [[scriptobject.RegisterForDetectionLOSLost]] : Prévient le script quand un personnage ne voit plus une cible (détection)
+- [[scriptobject.RegisterForDirectLOSGain]] : Prévient le script quand un objet a une vue directe sur une cible
+- [[scriptobject.RegisterForDirectLOSLost]] : Prévient le script quand un objet perd la vue directe sur une cible
+- [[scriptobject.RegisterForDistanceGreaterThanEvent]] : Prévient le script quand deux objets s'éloignent au-delà d'une distance
+- [[scriptobject.RegisterForDistanceLessThanEvent]] : Prévient le script quand deux objets s'approchent sous une distance
+- [[scriptobject.RegisterForHitEvent]] : Prévient le script quand la cible reçoit un coup
+- [[scriptobject.RegisterForHitEventFromAllPlayers]] : Prévient le script quand un joueur, n'importe lequel, touche la cible
+- [[scriptobject.RegisterForLooksMenuEvent]] : Prévient le script des événements du menu d'apparence
+- [[scriptobject.RegisterForMagicEffectApplyEvent]] : Prévient le script quand la cible reçoit un effet magique
+- [[scriptobject.RegisterForMenuOpenCloseEvent]] : Prévient le script quand un menu s'ouvre ou se ferme
+- [[scriptobject.RegisterForMessageBoxPressEvent]] : Prévient le script quand un bouton d'un message est choisi
+- [[scriptobject.RegisterForPlayerConnectionEvent]] : Prévient le script quand un joueur se connecte ou se déconnecte
+- [[scriptobject.RegisterForPlayerSleep]] : Prévient le script quand le joueur dort
+- [[scriptobject.RegisterForPlayerTeleport]] : Prévient le script quand le joueur est téléporté
+- [[scriptobject.RegisterForPlayerWait]] : Prévient le script quand le joueur attend
+- [[scriptobject.RegisterForPlayerWorkshopObjectPlaced]] : Prévient le script quand le joueur place un objet d'atelier
+- [[scriptobject.RegisterForPlayerWorkshopObjectRemoved]] : Prévient le script quand le joueur enlève un objet d'atelier
+- [[scriptobject.RegisterForRadiationDamageEvent]] : Prévient le script quand la cible reçoit des radiations
+- [[scriptobject.RegisterForRemoteEvent]] : Prévient le script d'un événement reçu par un autre objet
+- [[scriptobject.RegisterForSyncAnimProgress]] : Prévient le script quand une animation synchronisée atteint un point
+- [[scriptobject.RegisterForTrackedStatsEvent]] : Prévient le script quand une statistique de suivi atteint un seuil
+- [[scriptobject.RegisterForTutorialEvent]] : Prévient le script d'un événement de tutoriel
+- [[scriptobject.RemoveAllInventoryEventFilters]] : Enlève tous les filtres d'inventaire
+- [[scriptobject.RemoveAllLocationChangeEventFilters]] : Enlève tous les filtres de changement de lieu
+- [[scriptobject.RemoveInventoryEventFilter]] : Enlève un filtre d'inventaire
+- [[scriptobject.RemoveLocationChangeEventFilter]] : Enlève un filtre de changement de lieu
+- [[scriptobject.SendCustomEvent]] : Envoie un événement créé par le script
+- [[scriptobject.SendRMIToServer]] : Demande au serveur de lancer une fonction du script
+- [[scriptobject.UnregisterAllPlayersForDistanceEvents]] : Arrête de prévenir de la distance des joueurs
+- [[scriptobject.UnregisterForAllChallengeCompleteEvents]] : Arrête de prévenir le script pour tous les événements de défi réussi
+- [[scriptobject.UnregisterForAllCustomEvents]] : Arrête de prévenir le script pour tous les événements créés par des scripts
+- [[scriptobject.UnregisterForAllDamageDealtEvents]] : Arrête de prévenir le script pour tous les événements de dégâts infligés
+- [[scriptobject.UnregisterForAllEvents]] : Arrête de prévenir le script pour tous les événements suivis
+- [[scriptobject.UnregisterForAllHitEvents]] : Arrête de prévenir le script pour tous les événements de coups reçus
+- [[scriptobject.UnregisterForAllMagicEffectApplyEvents]] : Arrête de prévenir le script pour tous les événements d'effets magiques reçus
+- [[scriptobject.UnregisterForAllMenuOpenCloseEvents]] : Arrête de prévenir le script pour tous les menus
+- [[scriptobject.UnregisterForAllMessageBoxPressEvents]] : Arrête de prévenir le script pour tous les événements de boutons de message
+- [[scriptobject.UnregisterForAllPlayersEvents]] : Arrête de prévenir le script pour tous les événements de ce nom, pour tous les joueurs
+- [[scriptobject.UnregisterForAllPlayerWorkshopEvents]] : Arrête de prévenir le script pour tous les événements d'atelier
+- [[scriptobject.UnregisterForAllRadiationDamageEvents]] : Arrête de prévenir le script pour tous les événements de radiations
+- [[scriptobject.UnregisterForAllRemoteEvents]] : Arrête de prévenir le script pour tous les événements reçus par d'autres objets
+- [[scriptobject.UnregisterForAllSyncAnimProgress]] : Arrête de prévenir le script pour tous les événements d'animations synchronisées
+- [[scriptobject.UnregisterForAllTrackedStatsEvents]] : Arrête de prévenir le script pour tous les événements de statistiques de suivi
+- [[scriptobject.UnregisterForAnimationEvent]] : Arrête de prévenir le script d'une animation précise
+- [[scriptobject.UnregisterForChallengeCompleteEvent]] : Arrête de prévenir le script quand un défi est réussi
+- [[scriptobject.UnregisterForCustomEvent]] : Arrête de prévenir le script d'un événement créé par un autre script
+- [[scriptobject.UnregisterForDamageDealtEvent]] : Arrête de prévenir le script quand quelqu'un inflige des dégâts
+- [[scriptobject.UnregisterForDistanceEvents]] : Arrête de prévenir le script de la distance entre deux objets
+- [[scriptobject.UnregisterForHitEvent]] : Arrête de prévenir le script quand la cible reçoit un coup
+- [[scriptobject.UnregisterForHitEventFromAllPlayers]] : Arrête de prévenir le script quand un joueur, n'importe lequel, touche la cible
+- [[scriptobject.UnregisterForLooksMenuEvent]] : Arrête de prévenir le script pour le menu d'apparence
+- [[scriptobject.UnregisterForLOS]] : Arrête de prévenir le script des changements de vue entre deux objets
+- [[scriptobject.UnregisterForMagicEffectApplyEvent]] : Arrête de prévenir le script quand la cible reçoit un effet magique
+- [[scriptobject.UnregisterForMenuOpenCloseEvent]] : Arrête de prévenir le script pour ce menu
+- [[scriptobject.UnregisterForMessageBoxPressEvent]] : Arrête de prévenir le script quand un bouton d'un message est choisi
+- [[scriptobject.UnregisterForPlayerConnectionEvent]] : Arrête de prévenir le script quand un joueur se connecte ou se déconnecte
+- [[scriptobject.UnregisterForPlayerSleep]] : Arrête de prévenir le script quand le joueur dort
+- [[scriptobject.UnregisterForPlayerTeleport]] : Arrête de prévenir le script quand le joueur est téléporté
+- [[scriptobject.UnregisterForPlayerWait]] : Arrête de prévenir le script quand le joueur attend
+- [[scriptobject.UnregisterForPlayerWorkshopObjectPlaced]] : Arrête de prévenir le script quand le joueur place un objet d'atelier
+- [[scriptobject.UnregisterForPlayerWorkshopObjectRemoved]] : Arrête de prévenir le script quand le joueur enlève un objet d'atelier
+- [[scriptobject.UnregisterForRadiationDamageEvent]] : Arrête de prévenir le script quand la cible reçoit des radiations
+- [[scriptobject.UnregisterForRemoteEvent]] : Arrête de prévenir le script d'un événement reçu par un autre objet
+- [[scriptobject.UnregisterForSyncAnimProgress]] : Arrête de prévenir le script quand une animation synchronisée atteint un point
+- [[scriptobject.UnregisterForTrackedStatsEvent]] : Arrête de prévenir le script quand une statistique de suivi atteint un seuil
+- [[scriptobject.UnregisterForTutorialEvent]] : Arrête de prévenir le script pour ce tutoriel

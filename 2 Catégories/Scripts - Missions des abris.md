@@ -1,0 +1,122 @@
+---
+type: "catégorie"
+elements: 112
+---
+# Scripts - Missions des abris
+
+Système : [[CAMP et atelier]]
+
+112 éléments.
+
+- [[V94_1_StranglerHeartScript (script)|V94_1_StranglerHeartScript]] : Cœur de Strangler, boss de l'abri 94, mission 1
+- [[V94_2_VaultVoteIDCardReaderScript (script)|V94_2_VaultVoteIDCardReaderScript]] : Lecteurs de carte pour voter (abri 94, mission 2)
+- [[V96_1_CentrifugeScript (script)|V96_1_CentrifugeScript]] : Gère l'objet « Automated Centrifuge ». Dans son code : joue un son ou un effet
+- [[V96_2_AccessIDCardReaderScript (script)|V96_2_AccessIDCardReaderScript]] : Lecteurs de carte de l'accès (abri 96, mission 2)
+- [[V96_2_MainframeCoreReformatterScript (script)|V96_2_MainframeCoreReformatterScript]] : Gère l'objet « Mainframe Core Reformatter ». Dans son code : joue un son ou un effet, joue une animation
+- [[v96_2_scan_eyebotscanscript (script)|v96_2_scan_eyebotscanscript]] : Gère le personnage « Virus Scanner ». Dans son code : joue un son ou un effet, arrête une quête ou un effet
+- [[V96_2_Scan_EyebotScanScript_Over (script)|V96_2_Scan_EyebotScanScript_Over]] : Gère le personnage « Overcharged Virus Scanner ». Dans son code : fait apparaître quelque chose
+- [[V96_BiofabricatorPodScript (script)|V96_BiofabricatorPodScript]] : Capsules de biofabrication de l'abri 96
+- [[V96_QuantumFieldGeneratorScript (script)|V96_QuantumFieldGeneratorScript]] : Alimentation électrique pour l'objet « Quantum Field Generator ». Dans son code : joue un son ou un effet
+- [[V96_VaultExteriorGearDoorScript (script)|V96_VaultExteriorGearDoorScript]] : Porte : V96 Vault Exterior Gear Door
+- [[VaultBoyHUDEffectScript (script)|VaultBoyHUDEffectScript]] : Gère l'effet « Fortify Damage Vs. Robots ». Dans son code : change une valeur
+- [[VaultCanisterPanelScript (script)|VaultCanisterPanelScript]] : Panneau à cartouches des abris
+- [[VaultDefault1StateActivator (script)|VaultDefault1StateActivator]] : Objet à une animation (version des abris)
+- [[VaultDefault2StateActivator (script)|VaultDefault2StateActivator]] : Objet à deux états (version des abris)
+- [[VaultDefaultBreakable2StateActivator (script)|VaultDefaultBreakable2StateActivator]] : Objet cassable à deux états (version des abris)
+- [[VaultDefaultMultiStateActivator (script)|VaultDefaultMultiStateActivator]] : Objet à plusieurs états (version des abris)
+- [[VaultHandScannerScript (script)|VaultHandScannerScript]] : Lecteur de main des abris
+- [[VaultIDCardReaderScript (script)|VaultIDCardReaderScript]] : Lecteur de carte d'accès des abris
+- [[VaultKeylockPanelScript (script)|VaultKeylockPanelScript]] : Panneau à clé des abris
+- [[VaultMainframeCorePanelScript (script)|VaultMainframeCorePanelScript]] : Panneau du cœur de l'ordinateur des abris
+- [[VaultOxygenTankScript (script)|VaultOxygenTankScript]] : Gère la destruction de la cuve de l'abri sur ton écran
+- [[VaultRespiteZoneExitToggleButtonScript (script)|VaultRespiteZoneExitToggleButtonScript]] : Bouton de sortie de la zone de repos, avec confirmation
+- [[vaultSuitPackageSCRIPT (script)|vaultSuitPackageSCRIPT]] : Objet placé dans le monde : vault Suit Package SCRIPT. Dans son code : donne un objet, retire un objet
+- [[V63_1_VaultMissionQuestScript (script)|V63_1_VaultMissionQuestScript]] : Abri 63, mission 1 (sans code ici)
+- [[V63_2_VaultMissionQuestScript (script)|V63_2_VaultMissionQuestScript]] : Abri 63, mission 2 (sans code ici)
+- [[V63_3_VaultMissionQuestScript (script)|V63_3_VaultMissionQuestScript]] : Abri 63, mission 3 (sans code ici)
+- [[V63_VaultQuestScript (script)|V63_VaultQuestScript]] : Script principal de l'abri 63 (sans code ici)
+- [[V63TerminalTextReplacementScript (script)|V63TerminalTextReplacementScript]] : Change les textes des terminaux de l'abri 63 (sans code ici)
+- [[V94_1_RepairablePipeScript (script)|V94_1_RepairablePipeScript]] : Tuyaux à réparer (abri 94, mission 1) (sans code ici)
+- [[V94_1_VaultMissionPersonalQuestScript (script)|V94_1_VaultMissionPersonalQuestScript]] : Quête personnelle (abri 94, mission 1) (sans code ici)
+- [[V94_1_VaultMissionQuestScript_Access (script)|V94_1_VaultMissionQuestScript_Access]] : Abri 94, mission 1 : accès (sans code ici)
+- [[V94_1_VaultMissionQuestScript_Main (script)|V94_1_VaultMissionQuestScript_Main]] : Abri 94, mission 1 : script principal (sans code ici)
+- [[V94_1_VaultMissionQuestScript_Reactor (script)|V94_1_VaultMissionQuestScript_Reactor]] : Abri 94, mission 1 : réacteur (sans code ici)
+- [[V94_1_VaultMissionQuestScript_Restart (script)|V94_1_VaultMissionQuestScript_Restart]] : Abri 94, mission 1 : redémarrage (sans code ici)
+- [[V94_2_VaultMissionPersonalQuestScript (script)|V94_2_VaultMissionPersonalQuestScript]] : Quête personnelle (abri 94, mission 2) (sans code ici)
+- [[V94_2_VaultMissionQuestScript_Core (script)|V94_2_VaultMissionQuestScript_Core]] : Abri 94, mission 2 : cœur de l'ordinateur (sans code ici)
+- [[V94_2_VaultMissionQuestScript_GECK (script)|V94_2_VaultMissionQuestScript_GECK]] : Abri 94, mission 2 : G.E.C.K. (sans code ici)
+- [[V94_2_VaultMissionQuestScript_Green (script)|V94_2_VaultMissionQuestScript_Green]] : Abri 94, mission 2 : serre (sans code ici)
+- [[V94_2_VaultMissionQuestScript_Main (script)|V94_2_VaultMissionQuestScript_Main]] : Abri 94, mission 2 : script principal (sans code ici)
+- [[V94_2_VaultMissionQuestScript_Robot (script)|V94_2_VaultMissionQuestScript_Robot]] : Abri 94, mission 2 : robots du quartier résidentiel (sans code ici)
+- [[V94_2_VaultMissionQuestScript_Utility (script)|V94_2_VaultMissionQuestScript_Utility]] : Abri 94, mission 2 : salle des pompes (sans code ici)
+- [[v94_2_vaultmissionquestscript_vote (script)|v94_2_vaultmissionquestscript_vote]] : Abri 94, mission 2 : système de vote (sans code ici)
+- [[V94_3_AtriumEnemyKillTriggerScript (script)|V94_3_AtriumEnemyKillTriggerScript]] : Tue les ennemis qui traversent les murs (abri 94, mission 3) (sans code ici)
+- [[V94_3_AtriumEnemyRefCollectionScript (script)|V94_3_AtriumEnemyRefCollectionScript]] : Groupe d'ennemis de l'atrium (abri 94, mission 3) (sans code ici)
+- [[V94_3_GearRoomIDCardCaseScript (script)|V94_3_GearRoomIDCardCaseScript]] : Boîtier de la carte d'accès (abri 94, mission 3) (sans code ici)
+- [[V94_3_VaultMissionPersonalQuestScript (script)|V94_3_VaultMissionPersonalQuestScript]] : Quête personnelle (abri 94, mission 3) (sans code ici)
+- [[V94_3_VaultMissionQuestScript_Access (script)|V94_3_VaultMissionQuestScript_Access]] : Abri 94, mission 3 : entrée et accès (sans code ici)
+- [[V94_3_VaultMissionQuestScript_Atrium (script)|V94_3_VaultMissionQuestScript_Atrium]] : Abri 94, mission 3 : atrium et fuite (sans code ici)
+- [[V94_3_VaultMissionQuestScript_Delay (script)|V94_3_VaultMissionQuestScript_Delay]] : Abri 94, mission 3 : attente (sans code ici)
+- [[V94_3_VaultMissionQuestScript_Main (script)|V94_3_VaultMissionQuestScript_Main]] : Abri 94, mission 3 : script principal (sans code ici)
+- [[V94_3_VaultMissionQuestScript_Maze (script)|V94_3_VaultMissionQuestScript_Maze]] : Abri 94, mission 3 : labyrinthe (sans code ici)
+- [[V94_3_VaultMissionQuestScript_Pump (script)|V94_3_VaultMissionQuestScript_Pump]] : Abri 94, mission 3 : contrôle des pompes (sans code ici)
+- [[V94_3_VaultMissionQuestScript_Reactor (script)|V94_3_VaultMissionQuestScript_Reactor]] : Abri 94, mission 3 : arrêt du réacteur (sans code ici)
+- [[V94_3_VaultMissionQuestScript_Seed (script)|V94_3_VaultMissionQuestScript_Seed]] : Abri 94, mission 3 : banque de graines (sans code ici)
+- [[V94_TrapElectricArcSystem (script)|V94_TrapElectricArcSystem]] : Piège électrique de la salle des pompes (abri 94) (sans code ici)
+- [[V94_VaultInstanceQuestScript (script)|V94_VaultInstanceQuestScript]] : Gère une instance de l'abri 94 (sans code ici)
+- [[V94_VaultQuestScript (script)|V94_VaultQuestScript]] : Script principal de l'abri 94 (sans code ici)
+- [[V94TerminalScript (script)|V94TerminalScript]] : Change les textes des terminaux de l'abri 94 (sans code ici)
+- [[V96_1_AtriumEnemyRefCollectionScript (script)|V96_1_AtriumEnemyRefCollectionScript]] : Gère un groupe d'objets ou de personnages de la quête « Vault Mission: Creature Feature » (sans code ici)
+- [[V96_1_CryoPipeScript (script)|V96_1_CryoPipeScript]] : Gère l'objet « Cryogenics System Pipe » (sans code ici)
+- [[V96_1_DeconMistVFXScript (script)|V96_1_DeconMistVFXScript]] : Effets visuels pour l'objet V96\_DeconMistVentCeiling02BigFX (sans code ici)
+- [[V96_1_QuantumParticleCellScript (script)|V96_1_QuantumParticleCellScript]] : Gère l'objet « Depleted Quantum Particle Cell » (sans code ici)
+- [[V96_1_VaultMissionPersonalQuestScript (script)|V96_1_VaultMissionPersonalQuestScript]] : Quête personnelle ou commune (abri 96, mission 1) (sans code ici)
+- [[V96_1_VaultMissionQuestScript_Atrium (script)|V96_1_VaultMissionQuestScript_Atrium]] : Abri 96, mission 1 : atrium (sans code ici)
+- [[V96_1_VaultMissionQuestScript_Cryo (script)|V96_1_VaultMissionQuestScript_Cryo]] : Abri 96, mission 1 : cryogénie (sans code ici)
+- [[v96_1_vaultmissionquestscript_engineer (script)|v96_1_vaultmissionquestscript_engineer]] : Abri 96, mission 1 : ingénierie (sans code ici)
+- [[V96_1_VaultMissionQuestScript_Foyer (script)|V96_1_VaultMissionQuestScript_Foyer]] : Abri 96, mission 1 : entrée (sans code ici)
+- [[V96_1_VaultMissionQuestScript_Genetics (script)|V96_1_VaultMissionQuestScript_Genetics]] : Abri 96, mission 1 : génétique (sans code ici)
+- [[V96_1_VaultMissionQuestScript_Main (script)|V96_1_VaultMissionQuestScript_Main]] : Script principal de la quête « Vault Mission: Creature Feature » (sans code ici)
+- [[v96_1_vaultmissionquestscript_mainfram (script)|v96_1_vaultmissionquestscript_mainfram]] : Abri 96, mission 1 : ordinateur central (sans code ici)
+- [[V96_1_VaultMissionQuestScript_Research (script)|V96_1_VaultMissionQuestScript_Research]] : Abri 96, mission 1 : recherche (sans code ici)
+- [[V96_1_VaultMissionQuestScript_TeleMgr (script)|V96_1_VaultMissionQuestScript_TeleMgr]] : Script principal de la quête « Vault Mission: Creature Feature » (sans code ici)
+- [[V96_1_VaultMissionQuestScript_ZoneBase (script)|V96_1_VaultMissionQuestScript_ZoneBase]] : Abri 96, mission 1 : base des zones (sans code ici)
+- [[V96_1_VaultRespiteZoneExitTBScript (script)|V96_1_VaultRespiteZoneExitTBScript]] : Gère l'objet « Button » (sans code ici)
+- [[V96_2_QuantumParticleCellScript (script)|V96_2_QuantumParticleCellScript]] : Gère l'objet « Quantum Particle Cell » (sans code ici)
+- [[V96_2_ResidentialIDCardScript (script)|V96_2_ResidentialIDCardScript]] : Contrôle un accès pour la clé « Vault 96 ID Card » (sans code ici)
+- [[V96_2_Scan_EyebotScanScript_Stealth (script)|V96_2_Scan_EyebotScanScript_Stealth]] : Gère le personnage « Stealth Virus Scanner » (sans code ici)
+- [[V96_2_Scan_MainframeLightScript (script)|V96_2_Scan_MainframeLightScript]] : Éclairage pour l'objet V96\_2\_Scan\_MainframeLight (sans code ici)
+- [[V96_2_Scan_OverchargedEyebotScript (script)|V96_2_Scan_OverchargedEyebotScript]] : Objet placé dans le monde de la quête « Vault Mission: Gone Viral » (sans code ici)
+- [[V96_2_ShutdownEnemyRefCollectionScript (script)|V96_2_ShutdownEnemyRefCollectionScript]] : Gère un groupe d'objets ou de personnages de la quête « Vault Mission: Gone Viral » (sans code ici)
+- [[V96_2_VaultMissionPersonalQuestScript (script)|V96_2_VaultMissionPersonalQuestScript]] : Quête personnelle ou commune (abri 96, mission 1) (sans code ici)
+- [[V96_2_VaultMissionQuestScript_Access (script)|V96_2_VaultMissionQuestScript_Access]] : Abri 96, mission 2 : accès (sans code ici)
+- [[V96_2_VaultMissionQuestScript_Analyze (script)|V96_2_VaultMissionQuestScript_Analyze]] : Abri 96, mission 2 : analyse (sans code ici)
+- [[V96_2_VaultMissionQuestScript_Main (script)|V96_2_VaultMissionQuestScript_Main]] : Abri 96, mission 2 : script principal (sans code ici)
+- [[V96_2_VaultMissionQuestScript_Power (script)|V96_2_VaultMissionQuestScript_Power]] : Abri 96, mission 2 : cœur d'énergie (sans code ici)
+- [[V96_2_VaultMissionQuestScript_ScanBase (script)|V96_2_VaultMissionQuestScript_ScanBase]] : Abri 96, mission 2 : base des scans (sans code ici)
+- [[v96_2_vaultmissionquestscript_scancryo (script)|v96_2_vaultmissionquestscript_scancryo]] : Abri 96, mission 2 : scan de la cryogénie (sans code ici)
+- [[v96_2_vaultmissionquestscript_scaneng (script)|v96_2_vaultmissionquestscript_scaneng]] : Abri 96, mission 2 : scan de l'ingénierie (sans code ici)
+- [[v96_2_vaultmissionquestscript_scanmain (script)|v96_2_vaultmissionquestscript_scanmain]] : Abri 96, mission 2 : scan de l'ordinateur central (sans code ici)
+- [[V96_2_VaultMissionQuestScript_ScanMgr (script)|V96_2_VaultMissionQuestScript_ScanMgr]] : Abri 96, mission 2 : gère les scans (sans code ici)
+- [[v96_2_vaultmissionquestscript_scanrese (script)|v96_2_vaultmissionquestscript_scanrese]] : Abri 96, mission 2 : scan de la recherche (sans code ici)
+- [[V96_2_VaultMissionQuestScript_Shutdown (script)|V96_2_VaultMissionQuestScript_Shutdown]] : Script principal de la quête « Vault Mission: Gone Viral » (sans code ici)
+- [[V96_SuppressorAddKeywordEffectScript (script)|V96_SuppressorAddKeywordEffectScript]] : Effet magique : V96 Suppressor Add Keyword Effect (sans code ici)
+- [[V96_TeleportAbilityScript (script)|V96_TeleportAbilityScript]] : Gère l'effet « Shifting Effect » (sans code ici)
+- [[V96_VaultInstanceQuestScript (script)|V96_VaultInstanceQuestScript]] : Gère une instance de l'abri 96 (sans code ici)
+- [[V96_VaultQuestScript (script)|V96_VaultQuestScript]] : Script principal de l'abri 96 (sans code ici)
+- [[V96TerminalScript (script)|V96TerminalScript]] : Change les textes des terminaux de l'abri 96 (sans code ici)
+- [[VaultCircuitBreakerScript (script)|VaultCircuitBreakerScript]] : Disjoncteur des abris (sans code ici)
+- [[VaultDeconArchScript (script)|VaultDeconArchScript]] : Arche de décontamination des abris (sans code ici)
+- [[VaultDefaultDestMultiStateActivator (script)|VaultDefaultDestMultiStateActivator]] : Objet destructible à plusieurs états (version des abris) (sans code ici)
+- [[VaultDotMatrixPrinterScript (script)|VaultDotMatrixPrinterScript]] : Imprimante matricielle des abris (sans code ici)
+- [[VaultKlaxonScript (script)|VaultKlaxonScript]] : Alarme des abris (sans code ici)
+- [[VaultSetPreferredCombatTargets (script)|VaultSetPreferredCombatTargets]] : Choisit les cibles préférées des ennemis dans les abris (sans code ici)
+- [[VaultSystemExploitCheckTriggerScript (script)|VaultSystemExploitCheckTriggerScript]] : Zone qui empêche la triche dans les abris (sans code ici)
+- [[VaultSystemMiscQuestScript (script)|VaultSystemMiscQuestScript]] : Quêtes secondaires des abris (sans code ici)
+- [[VaultSystemScript (script)|VaultSystemScript]] : Quête principale du système des abris (sans code ici)
+- [[VaultSystemTerminalScript (script)|VaultSystemTerminalScript]] : Base des terminaux des abris (sans code ici)
+- [[VaultSystemVaultInstanceScript (script)|VaultSystemVaultInstanceScript]] : Gère l'état d'une instance d'abri (sans code ici)
+- [[VaultSystemVaultMissionPersonalScript (script)|VaultSystemVaultMissionPersonalScript]] : Base des quêtes personnelles des missions d'abri (sans code ici)
+- [[VaultSystemVaultMissionScript (script)|VaultSystemVaultMissionScript]] : Base des missions d'abri (sans code ici)
+- [[vaultsystemvaultscript (script)|vaultsystemvaultscript]] : Gère l'état global d'un abri (sans code ici)
+- [[VaultToggleButtonScript (script)|VaultToggleButtonScript]] : Bouton marche/arrêt qui n'active rien d'autre (sans code ici)

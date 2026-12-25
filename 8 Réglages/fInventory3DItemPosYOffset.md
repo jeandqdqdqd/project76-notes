@@ -1,0 +1,21 @@
+---
+type: "réglage"
+role: "Interface : inventaire + 3 + D + objet + position + Y + décalage"
+valeur: "-40"
+type_ce: "Float"
+cheat_engine: "Project76Profile.exe+80676D8"
+formules: 0
+categorie: "Interface et Pip-Boy"
+---
+# fInventory3DItemPosYOffset
+
+Système : [[Interface et Pip-Boy]] · Catégorie : [[Réglages - Interface et Pip-Boy]]
+
+Interface : inventaire + 3 + D + objet + position + Y + décalage
+
+- Nom complet : `fInventory3DItemPosYOffset:Interface`
+- Valeur dans le jeu : **-40**
+- Type Cheat Engine : Float
+- Adresse IDA de la valeur : `0x1480676D8`
+- Adresse Cheat Engine : `Project76Profile.exe+80676D8`
+- Lu par : [[sub_142EB5630]] [[sub_142EB8390]]

@@ -1,0 +1,1284 @@
+---
+type: "catégorie"
+elements: 1274
+---
+# Classes - Autres
+
+Système : [[Scripts et moteur]]
+
+1274 éléments.
+
+- [[_com_error]] : « com » + erreur
+- [[AbstractHeap]] : « abstract » + « heap »
+- [[ActionActivateDoneHandler]] : action + activer + « done » + gestion
+- [[ActionInput]] : action + entrée
+- [[ActivateChoiceListener]] : activer + « choice » + écoute
+- [[ActivateHandler]] : activer + gestion
+- [[ActivatorListener]] : « activator » + écoute
+- [[AddRagdollHandler]] : ajouter + « ragdoll » + gestion
+- [[AdjustableSetting]] : « adjustable » + « setting »
+- [[ahkpBreakableConstraintData]] : « ahkp » + « breakable » + contrainte + données
+- [[ahkpMalleableConstraintData]] : « ahkp » + « malleable » + contrainte + données
+- [[ahkpWorld]] : « ahkp » + monde
+- [[AimModel.Component|AimModel::Component]] : visée + modèle + composant
+- [[AlertStateChangeHandler]] : alerte + état + changement + gestion
+- [[AllowRotationHandler]] : autoriser + rotation + gestion
+- [[AnimationBoneLODDBData]] : animation + os + « loddb » + données
+- [[AnimationClipDataSingleton]] : animation + chargeur/coupe + données + « singleton »
+- [[AnimationClipDataSingleton.ILoadedGraphForEachFunctor|AnimationClipDataSingleton::ILoadedGraphForEachFunctor]] : animation + chargeur/coupe + données + « singleton » + chargé + graphe + pour + « each » + petite fonction
+- [[AnimationClipDataSingleton.ISubgraphClipDataForEachFunctor|AnimationClipDataSingleton::ISubgraphClipDataForEachFunctor]] : animation + chargeur/coupe + données + « singleton » + « subgraph » + pour + « each » + petite fonction
+- [[AnimationDrivenHandler]] : animation + « driven » + gestion
+- [[AnimationFileManagerSingleton]] : animation + fichier + gestion + « singleton »
+- [[AnimationObjectDrawHandler]] : animation + objet + affichage/dégainer + gestion
+- [[AnimationObjectLoadHandler]] : animation + objet + chargement + gestion
+- [[AnimationOriginBasedTweenerAgent]] : animation + « origin » + « based » + « tweener » + « agent »
+- [[AnimationOverlay]] : animation + superposition
+- [[AnimationProgressComponent]] : animation + progression + composant
+- [[AnimationSpeedContour]] : animation + vitesse + « contour »
+- [[AnimationSpeedInformationDBData]] : animation + vitesse + « information » + « db » + données
+- [[AnimationStanceDataSingletonDBData]] : animation + posture + données + « singleton » + « db »
+- [[AnimationStreamLoadGame]] : animation + flux + chargement + jeu
+- [[AnimationStreamSaveGame]] : animation + flux + sauvegarde + jeu
+- [[AnimationSystemUtils.QueuedReferenceAnimationTask|AnimationSystemUtils::QueuedReferenceAnimationTask]] : animation + système + outils + en attente + référence + tâche
+- [[AnimationSystemUtils.TESModelAndAnimationHandles|AnimationSystemUtils::TESModelAndAnimationHandles]] : animation + système + outils + modèle + et + référence
+- [[Archive]] : archive
+- [[ArchiveFile]] : archive + fichier
+- [[ArchiveValidation.ClientManager|ArchiveValidation::ClientManager]] : archive + validation + client + gestion
+- [[ArrowAttachHandler]] : flèche + attacher + gestion
+- [[ArrowDetachHandler]] : flèche + détacher + gestion
+- [[Atmosphere]] : « atmosphere »
+- [[AttachDistant3DTask]] : attacher + lointain + tâche
+- [[AttachReferenceHandler]] : attacher + référence + gestion
+- [[AttractionObjectLOSUtils.CacheEntry|AttractionObjectLOSUtils::CacheEntry]] : « attraction » + objet + ligne de vue + outils + cache + entrée
+- [[AutoMoveHandler]] : automatique + déplacer + gestion
+- [[AutoVanityState]] : automatique + caméra libre + état
+- [[BaseFormComponent]] : base + fiche + composant
+- [[BasicOverlay]] : « basic » + superposition
+- [[bcs.telemetry.Counter|bcs::telemetry::Counter]] : « bcs » + « telemetry » + « counter »
+- [[bcs.telemetry.DuplicateMetricError|bcs::telemetry::DuplicateMetricError]] : « bcs » + « telemetry » + copie + « metric » + erreur
+- [[bcs.telemetry.FactoryDataError|bcs::telemetry::FactoryDataError]] : « bcs » + « telemetry » + fabrique + données + erreur
+- [[bcs.telemetry.FactoryInitializationError|bcs::telemetry::FactoryInitializationError]] : « bcs » + « telemetry » + fabrique + « initialization » + erreur
+- [[bcs.telemetry.Gauge|bcs::telemetry::Gauge]] : « bcs » + « telemetry » + « gauge »
+- [[bcs.telemetry.ISampleStorage|bcs::telemetry::ISampleStorage]] : « bcs » + « telemetry » + « sample » + « storage »
+- [[bcs.telemetry.MetricBase|bcs::telemetry::MetricBase]] : « bcs » + « telemetry » + « metric » + base
+- [[bcs.telemetry.RegistryInitializationError|bcs::telemetry::RegistryInitializationError]] : « bcs » + « telemetry » + « registry » + « initialization » + erreur
+- [[BedEnterHandler]] : « bed » + entrée + gestion
+- [[BedFurnitureExitHandler]] : « bed » + meuble + sortie + gestion
+- [[bnet.Account.ExternalAuthInfo|bnet::Account::ExternalAuthInfo]] : « bnet » + « account » + externe + « auth » + information
+- [[bnet.AsyncOperationProxy|bnet::AsyncOperationProxy]] : « bnet » + « async » + « operation » + remplaçant
+- [[bnet.BaseCallback|bnet::BaseCallback]] : « bnet » + base + rappel
+- [[bnet.CustomData.StringValue|bnet::CustomData::StringValue]] : « bnet » + personnalisé + données + texte + valeur
+- [[bnet.CustomData.Value|bnet::CustomData::Value]] : « bnet » + personnalisé + données + valeur
+- [[bnet.impl.AsyncOperation|bnet::impl::AsyncOperation]] : « bnet » + « impl » + « async » + « operation »
+- [[bnet.Notification.BaseEventCallback|bnet::Notification::BaseEventCallback]] : « bnet » + notification + base + événement + rappel
+- [[BNETSecReportTask]] : « bnet » + secondes + « report » + tâche
+- [[BNetTracking.ErrorEvent|BNetTracking::ErrorEvent]] : réseau + suivi + erreur + événement
+- [[BNetTracking.FriendshipEvent|BNetTracking::FriendshipEvent]] : réseau + suivi + « friendship » + événement
+- [[BNetTracking.PresenceEvent|BNetTracking::PresenceEvent]] : réseau + suivi + « presence » + événement
+- [[BNetTracking.PurchaseEvent|BNetTracking::PurchaseEvent]] : réseau + suivi + achat + événement
+- [[BNetTracking.RequestReceivedEvent|BNetTracking::RequestReceivedEvent]] : réseau + suivi + demande + « received » + événement
+- [[BNetTracking.TrackerEvent|BNetTracking::TrackerEvent]] : réseau + suivi + « tracker » + événement
+- [[BoolAdjustableSetting]] : « bool » + « adjustable » + « setting »
+- [[BowDrawnHandler]] : arc + « drawn » + gestion
+- [[BowReleaseHandler]] : arc + relâcher + gestion
+- [[BowZoomStartHandler]] : arc + zoom + début + gestion
+- [[BowZoomStopHandler]] : arc + zoom + arrêt + gestion
+- [[bps.client.AccountClient.FetchAccountSummariesResult|bps::client::AccountClient::FetchAccountSummariesResult]] : « bps » + client + « account » + « fetch » + « summaries » + résultat
+- [[bps.client.AccountClient.FetchProviderSummariesResult|bps::client::AccountClient::FetchProviderSummariesResult]] : « bps » + client + « account » + « fetch » + « provider » + « summaries » + résultat
+- [[bps.client.AccountClient.GetFriendAccountsResult|bps::client::AccountClient::GetFriendAccountsResult]] : « bps » + client + « account » + obtenir + ami + « accounts » + résultat
+- [[bps.client.AccountClient.ListBlockedAccountsResult|bps::client::AccountClient::ListBlockedAccountsResult]] : « bps » + client + « account » + liste + bloqué + « accounts » + résultat
+- [[bps.client.AccountClient.RenewSessionResult|bps::client::AccountClient::RenewSessionResult]] : « bps » + client + « account » + « renew » + session + résultat
+- [[bps.client.BaseRequestImpl|bps::client::BaseRequestImpl]] : « bps » + client + base + demande + « impl »
+- [[bps.client.BIEventClient.BulkEventsResult|bps::client::BIEventClient::BulkEventsResult]] : « bps » + client + « bi » + événement + « bulk » + résultat
+- [[bps.client.BIEventClient.CreateSessionResult|bps::client::BIEventClient::CreateSessionResult]] : « bps » + client + « bi » + événement + créer + session + résultat
+- [[bps.client.BIEventClient.SendEventResult|bps::client::BIEventClient::SendEventResult]] : « bps » + client + « bi » + événement + « send » + résultat
+- [[bps.client.CrateClient.GetManifestResult|bps::client::CrateClient::GetManifestResult]] : « bps » + client + « crate » + obtenir + « manifest » + résultat
+- [[bps.client.CrateClient.OpenResult|bps::client::CrateClient::OpenResult]] : « bps » + client + « crate » + ouvrir + résultat
+- [[bps.client.CSClient.SendIncidentReportResult|bps::client::CSClient::SendIncidentReportResult]] : « bps » + client + « cs » + « send » + « incident » + « report » + résultat
+- [[bps.client.LobbyClient.GetUserLobbyResult|bps::client::LobbyClient::GetUserLobbyResult]] : « bps » + client + « lobby » + obtenir + « user » + résultat
+- [[bps.client.LobbyClient.LobbyCreateResult|bps::client::LobbyClient::LobbyCreateResult]] : « bps » + client + « lobby » + créer + résultat
+- [[bps.client.LobbyClient.LobbyDeleteResult|bps::client::LobbyClient::LobbyDeleteResult]] : « bps » + client + « lobby » + supprimer + résultat
+- [[bps.client.LobbyClient.LobbyGetResult|bps::client::LobbyClient::LobbyGetResult]] : « bps » + client + « lobby » + obtenir + résultat
+- [[bps.client.LobbyClient.LobbyUpdateResult|bps::client::LobbyClient::LobbyUpdateResult]] : « bps » + client + « lobby » + mise à jour + résultat
+- [[bps.client.LobbyClient.MemberChatResult|bps::client::LobbyClient::MemberChatResult]] : « bps » + client + « lobby » + membre + « chat » + résultat
+- [[bps.client.LobbyClient.MemberInviteResult|bps::client::LobbyClient::MemberInviteResult]] : « bps » + client + « lobby » + membre + invitation + résultat
+- [[bps.client.LobbyClient.MemberJoinConfirmResult|bps::client::LobbyClient::MemberJoinConfirmResult]] : « bps » + client + « lobby » + membre + rejoindre + confirmation + résultat
+- [[bps.client.LobbyClient.MemberJoinRequestResult|bps::client::LobbyClient::MemberJoinRequestResult]] : « bps » + client + « lobby » + membre + rejoindre + demande + résultat
+- [[bps.client.LobbyClient.MemberKickResult|bps::client::LobbyClient::MemberKickResult]] : « bps » + client + « lobby » + membre + « kick » + résultat
+- [[bps.client.LobbyClient.MemberLeaveResult|bps::client::LobbyClient::MemberLeaveResult]] : « bps » + client + « lobby » + membre + quitter + résultat
+- [[bps.client.LobbyClient.MemberLeaveResultV2|bps::client::LobbyClient::MemberLeaveResultV2]] : « bps » + client + « lobby » + membre + quitter + résultat
+- [[bps.client.LobbyClient.MemberMessageResult|bps::client::LobbyClient::MemberMessageResult]] : « bps » + client + « lobby » + membre + message + résultat
+- [[bps.client.LobbyClient.MemberPromoteResult|bps::client::LobbyClient::MemberPromoteResult]] : « bps » + client + « lobby » + membre + « promote » + résultat
+- [[bps.client.LobbyClient.MemberUpdateResult|bps::client::LobbyClient::MemberUpdateResult]] : « bps » + client + « lobby » + membre + mise à jour + résultat
+- [[bps.client.LobbyClient.ReconnectResult|bps::client::LobbyClient::ReconnectResult]] : « bps » + client + « lobby » + « reconnect » + résultat
+- [[bps.client.LoginClient.DeleteTicketResult|bps::client::LoginClient::DeleteTicketResult]] : « bps » + client + connexion + supprimer + « ticket » + résultat
+- [[bps.client.LoginClient.GatewayLoginResult|bps::client::LoginClient::GatewayLoginResult]] : « bps » + client + connexion + « gateway » + résultat
+- [[bps.client.LoginClient.GatewayRefreshSessionResult|bps::client::LoginClient::GatewayRefreshSessionResult]] : « bps » + client + connexion + « gateway » + actualiser + session + résultat
+- [[bps.client.LoginClient.PlatformLoginResult|bps::client::LoginClient::PlatformLoginResult]] : « bps » + client + connexion + plateforme + résultat
+- [[bps.client.LoginClient.RequestTicketResult|bps::client::LoginClient::RequestTicketResult]] : « bps » + client + connexion + demande + « ticket » + résultat
+- [[bps.client.LoginClient.UpdateTicketResult|bps::client::LoginClient::UpdateTicketResult]] : « bps » + client + connexion + mise à jour + « ticket » + résultat
+- [[bps.client.MatchMakeClient.CancelRequestResult|bps::client::MatchMakeClient::CancelRequestResult]] : « bps » + client + partie + « make » + annuler + demande + résultat
+- [[bps.client.MatchMakeClient.CheckRequestResult|bps::client::MatchMakeClient::CheckRequestResult]] : « bps » + client + partie + « make » + vérification + demande + résultat
+- [[bps.client.MatchMakeClient.FindNWWorldResult|bps::client::MatchMakeClient::FindNWWorldResult]] : « bps » + client + partie + « make » + trouver + « nw » + monde + résultat
+- [[bps.client.MatchMakeClient.FindWorldResult|bps::client::MatchMakeClient::FindWorldResult]] : « bps » + client + partie + « make » + trouver + monde + résultat
+- [[bps.client.MatchMakeClient.GetAvailablePlaylistsResult|bps::client::MatchMakeClient::GetAvailablePlaylistsResult]] : « bps » + client + partie + « make » + obtenir + disponible + « playlists » + résultat
+- [[bps.client.MatchMakeClient.GrantPermResult|bps::client::MatchMakeClient::GrantPermResult]] : « bps » + client + partie + « make » + « grant » + « perm » + résultat
+- [[bps.client.MatchMakeClient.ListWorldResult|bps::client::MatchMakeClient::ListWorldResult]] : « bps » + client + partie + « make » + liste + monde + résultat
+- [[bps.client.MatchMakeClient.RevokePermResult|bps::client::MatchMakeClient::RevokePermResult]] : « bps » + client + partie + « make » + « revoke » + « perm » + résultat
+- [[bps.client.PushyWebsocketThread|bps::client::PushyWebsocketThread]] : « bps » + client + « pushy » + « websocket » + fil d'exécution
+- [[bps.client.RemoteCfgClient.GetResourcesResult|bps::client::RemoteCfgClient::GetResourcesResult]] : « bps » + client + distant + « cfg » + obtenir + ressource + résultat
+- [[bps.client.SeasonClient.BulkIncrementLevelResult|bps::client::SeasonClient::BulkIncrementLevelResult]] : « bps » + client + saison + « bulk » + « increment » + niveau + résultat
+- [[bps.client.SeasonClient.ClaimRewardResult|bps::client::SeasonClient::ClaimRewardResult]] : « bps » + client + saison + « claim » + récompense + résultat
+- [[bps.client.SeasonClient.GetManifestsResult|bps::client::SeasonClient::GetManifestsResult]] : « bps » + client + saison + obtenir + « manifests » + résultat
+- [[bps.client.SeasonClient.GetProgressionResult|bps::client::SeasonClient::GetProgressionResult]] : « bps » + client + saison + obtenir + « progression » + résultat
+- [[bps.client.SeasonClient.IncrementLevelResult|bps::client::SeasonClient::IncrementLevelResult]] : « bps » + client + saison + « increment » + niveau + résultat
+- [[bps.client.Services|bps::client::Services]] : « bps » + client + « services »
+- [[ButtonEvent]] : bouton + événement
+- [[ButtonHintBar]] : bouton + « hint » + barre
+- [[ButtonHintData]] : bouton + « hint » + données
+- [[ButtonHintDataVector]] : bouton + « hint » + données + « vector »
+- [[ButtonHintDataWithClone]] : bouton + « hint » + données + avec + « clone »
+- [[CachedRaycastData]] : « cached » + test de ligne de vue + données
+- [[CalcContainerWeight]] : « calc » + conteneur + poids
+- [[CaptureMessage.Sink|CaptureMessage::Sink]] : « capture » + message + « sink »
+- [[castTest.Interface0|castTest::Interface0]] : lancer + test + « interface »
+- [[castTest.Interface1|castTest::Interface1]] : lancer + test + « interface »
+- [[castTest.Interface2|castTest::Interface2]] : lancer + test + « interface »
+- [[castTest.InterfaceBase|castTest::InterfaceBase]] : lancer + test + « interface » + base
+- [[castTest.InterfaceOtherBase|castTest::InterfaceOtherBase]] : lancer + test + « interface » + autre + base
+- [[castTest.Leaf|castTest::Leaf]] : lancer + test + « leaf »
+- [[castTest.OtherLeaf|castTest::OtherLeaf]] : lancer + test + autre + « leaf »
+- [[castTest.Root|castTest::Root]] : lancer + test + « root »
+- [[castTest.WithInterfaces|castTest::WithInterfaces]] : lancer + test + avec + « interfaces »
+- [[CCallbackBase]] : rappel + base
+- [[CDX]] : « cdx »
+- [[CDX.ResourceBatchIter|CDX::ResourceBatchIter]] : « cdx » + ressource + « batch » + « iter »
+- [[CellHfCollision]] : cellule du monde + « hf » + collision
+- [[CellLoaderTask]] : cellule du monde + « loader » + tâche
+- [[CellNonRefr_InstanceExtraDataComponent]] : cellule du monde + non + objet placé + en cours + donnée ajoutée + données + composant
+- [[CellNonRefrEntity]] : cellule du monde + non + objet placé + « entity »
+- [[CellNonRefrEntity_ActivatorDataComponent]] : cellule du monde + non + objet placé + « entity » + « activator » + données + composant
+- [[CellNonRefrEntity_ContainerDataComponent]] : cellule du monde + non + objet placé + « entity » + conteneur + données + composant
+- [[CellNonRefrEntity_IdleMarkerDataComponent]] : cellule du monde + non + objet placé + « entity » + inactivité + marqueur + données + composant
+- [[CellNonRefrEntity_ProduceDataComponent]] : cellule du monde + non + objet placé + « entity » + « produce » + données + composant
+- [[CellNonRefrEntity_StaticDataComponent]] : cellule du monde + non + objet placé + « entity » + fixe + données + composant
+- [[CellOverlay]] : cellule du monde + superposition
+- [[CGMRequest]] : « cgm » + demande
+- [[ChairEnterHandler]] : « chair » + entrée + gestion
+- [[ChairFurnitureExitHandler]] : « chair » + meuble + sortie + gestion
+- [[ChallengeInfoJSONFile]] : défi + information + « json » + fichier
+- [[ChangeAppearanceEvent]] : changement + apparence + événement
+- [[CharDelete_ConfirmCallback]] : personnage + supprimer + confirmation + rappel
+- [[CheckAnimationEventData]] : vérification + animation + événement + données
+- [[CheckForDataWithAppropriateParent]] : vérification + pour + données + avec + « appropriate » + « parent »
+- [[CheckGoalReachedFunctor]] : vérification + but + « reached » + petite fonction
+- [[CheckLineOfSightFilterMisc]] : vérification + ligne + de + vue/viseur + filtre + divers
+- [[CheckPackageFunctor]] : vérification + comportement d'IA + petite fonction
+- [[CheckParameterReachedFunctor]] : vérification + « parameter » + « reached » + petite fonction
+- [[CheckStoppedMovingFunctor]] : vérification + « stopped » + en mouvement + petite fonction
+- [[ChoiceVisibilityEvent]] : « choice » + visibilité + événement
+- [[CivetException]] : « civet » + « exception »
+- [[CivetHandler]] : « civet » + gestion
+- [[ClickHandler]] : « click » + gestion
+- [[ClientAccountsDataManager]] : client + « accounts » + données + gestion
+- [[ClientAuthBehaviorComponent]] : client + « auth » + comportement + composant
+- [[ClientHealthDiagnosticsReport1]] : client + vie + « diagnostics » + « report »
+- [[ClientHealthDiagnosticsReport2]] : client + vie + « diagnostics » + « report »
+- [[ClientHealthDiagnosticsReport3]] : client + vie + « diagnostics » + « report »
+- [[ClientLobbyData]] : client + « lobby » + données
+- [[ClientLobbyData.Operation|ClientLobbyData::Operation]] : client + « lobby » + données + « operation »
+- [[ClientLobbyData.SendInviteLobbyOperation|ClientLobbyData::SendInviteLobbyOperation]] : client + « lobby » + données + « send » + invitation + « operation »
+- [[ClientLobbyData.SendJoinConfirmLobbyOperation|ClientLobbyData::SendJoinConfirmLobbyOperation]] : client + « lobby » + données + « send » + rejoindre + confirmation + « operation »
+- [[ClientLobbyData.SendJoinRequestOperation|ClientLobbyData::SendJoinRequestOperation]] : client + « lobby » + données + « send » + rejoindre + demande + « operation »
+- [[ClientLobbyData.SendLobbyMessageOperation|ClientLobbyData::SendLobbyMessageOperation]] : client + « lobby » + données + « send » + message + « operation »
+- [[ClientRealtimeMetricsComponent]] : client + « realtime » + « metrics » + composant
+- [[CloseBrowserHandler]] : proche/fermer + navigateur + gestion
+- [[ClosestHitIgnoreRefCollector]] : « closest » + coup reçu/donné + ignorer + objet placé + collecte
+- [[Clouds]] : nuage
+- [[CMChallengeTrackedPayload]] : « cm » + défi + « tracked » + « payload »
+- [[CollectActivatedIDsForTransitionGenerators]] : « collect » + « activated » + « ds » + pour + transition + « generators »
+- [[CollectionAnimationSpeedContour]] : « collection » + animation + vitesse + « contour »
+- [[CollectionManager.Impl.CreateCollectionOperation|CollectionManager::Impl::CreateCollectionOperation]] : « collection » + gestion + « impl » + créer + « operation »
+- [[CollectionManager.Impl.DeleteCollectionOperation|CollectionManager::Impl::DeleteCollectionOperation]] : « collection » + gestion + « impl » + supprimer + « operation »
+- [[CollectionManager.Impl.GetAccountCollectionsOperation|CollectionManager::Impl::GetAccountCollectionsOperation]] : « collection » + gestion + « impl » + obtenir + « account » + « collections » + « operation »
+- [[CollectionManager.Impl.GetCollectionOperation|CollectionManager::Impl::GetCollectionOperation]] : « collection » + gestion + « impl » + obtenir + « operation »
+- [[CollectionManager.Impl.Operation|CollectionManager::Impl::Operation]] : « collection » + gestion + « impl » + « operation »
+- [[CollectionManager.Impl.UpdateCollectionOperation|CollectionManager::Impl::UpdateCollectionOperation]] : « collection » + gestion + « impl » + mise à jour + « operation »
+- [[CollisionMeshOverlay]] : collision + modèle 3D + superposition
+- [[CompactingStore.MoveCallback|CompactingStore::MoveCallback]] : « compacting » + boutique + déplacer + rappel
+- [[CompactingStore.NoopMoveCallback|CompactingStore::NoopMoveCallback]] : « compacting » + boutique + « noop » + déplacer + rappel
+- [[CompactingStore.Store|CompactingStore::Store]] : « compacting » + boutique
+- [[CompanionListener]] : compagnon + écoute
+- [[CompatPatcher]] : « compat » + « patcher »
+- [[CompatPatcher.ForwardingArrayImpl|CompatPatcher::ForwardingArrayImpl]] : « compat » + « patcher » + « forwarding » + tableau + « impl »
+- [[CompatPatcher.ForwardingPointerImpl|CompatPatcher::ForwardingPointerImpl]] : « compat » + « patcher » + « forwarding » + « pointer » + « impl »
+- [[CompatPatcher.ReadStorage|CompatPatcher::ReadStorage]] : « compat » + « patcher » + « read » + « storage »
+- [[CompatPatcher.VersioningArrayImpl|CompatPatcher::VersioningArrayImpl]] : « compat » + « patcher » + « versioning » + tableau + « impl »
+- [[CompatPatcher.VersioningPointerImpl|CompatPatcher::VersioningPointerImpl]] : « compat » + « patcher » + « versioning » + « pointer » + « impl »
+- [[CompletedQuestTab]] : terminé + quête + onglet
+- [[ComponentExtraLinkedRefHandler]] : composant + donnée ajoutée + « linked » + objet placé + gestion
+- [[CompressedArchiveFile]] : « compressed » + archive + fichier
+- [[ConfirmPurchaseHandler]] : confirmation + achat + gestion
+- [[Console.VMBridge|Console::VMBridge]] : console + « vm » + « bridge »
+- [[ConsoleData]] : console + données
+- [[ConsoleLog]] : console + journal
+- [[ContraptionBehavior]] : « contraption » + comportement
+- [[ControlMap_EndEditText]] : contrôle + carte + fin + « edit » + texte
+- [[ControlMap_StartEditText]] : contrôle + carte + début + « edit » + texte
+- [[ConversationHistoryData]] : conversation + historique + données
+- [[ConversationHistoryEntry]] : conversation + historique + entrée
+- [[CorpseHighlight]] : cadavre + surbrillance
+- [[CPBulkRankUpEvent]] : « cp » + « bulk » + rang + haut + événement
+- [[CPBulkRankUpPayload]] : « cp » + « bulk » + rang + haut + « payload »
+- [[CPClaimEvent]] : « cp » + « claim » + événement
+- [[CPClaimTimeEndEvent]] : « cp » + « claim » + temps + fin + événement
+- [[CPClaimTimeStartEvent]] : « cp » + « claim » + temps + début + événement
+- [[CPDeltaConsumedEvent]] : « cp » + écart + « consumed » + événement
+- [[CPHideEvent]] : « cp » + cacher + événement
+- [[CPInteractHoverEndEvent]] : « cp » + « interact » + survol + fin + événement
+- [[CPInteractHoverStartEvent]] : « cp » + « interact » + survol + début + événement
+- [[CPInteractionPayload]] : « cp » + interaction + « payload »
+- [[CPLevelUpEvent]] : « cp » + niveau + haut + événement
+- [[CPOpenEvent]] : « cp » + ouvrir + événement
+- [[CPRewardInspectEvent]] : « cp » + récompense + inspecter + événement
+- [[CPRewardInspectPayload]] : « cp » + récompense + inspecter + « payload »
+- [[CPUInfo]] : « cpu » + information
+- [[CPUInfo_Win32]] : « cpu » + information + « win » + « 32 »
+- [[CPViewTutorialEvent]] : « cp » + vue + tutoriel + événement
+- [[CPViewTutorialPayload]] : « cp » + vue + tutoriel + « payload »
+- [[Crafting_isCrafting]] : fabrication + est
+- [[Crafting_isCraftingProvider]] : fabrication + est + « provider »
+- [[CullFurnitureBoneHandler]] : « cull » + meuble + os + gestion
+- [[Currency_DiscardTransaction]] : monnaie + « discard » + « transaction »
+- [[CursorMoveEvent]] : curseur + déplacer + événement
+- [[CustomUtils.HasForceGreetVisitor|CustomUtils::HasForceGreetVisitor]] : personnalisé + outils + a + force + « greet » + parcours
+- [[DailyOpsCompletionData]] : « daily » + « ops » + « completion » + données
+- [[DailyOpsExitEvent]] : « daily » + « ops » + sortie + événement
+- [[DailyOpsRankData]] : « daily » + « ops » + rang + données
+- [[DailyOpsRewardData]] : « daily » + « ops » + récompense + données
+- [[DeathEmoteHandler]] : mort + « emote » + gestion
+- [[DeathRespawn_Ignore]] : mort + réapparition + ignorer
+- [[DeathStopHandler]] : mort + arrêt + gestion
+- [[DebugConnectionClient]] : test/débogage + connexion + client
+- [[DebugConnectionComponent]] : test/débogage + connexion + composant
+- [[DebugConnectionComponentThread]] : test/débogage + connexion + composant + fil d'exécution
+- [[DebugOverlayManager]] : test/débogage + superposition + gestion
+- [[DebugOverlayVariableCollection]] : test/débogage + superposition + « variable » + « collection »
+- [[DebugText]] : test/débogage + texte
+- [[DebugTextAnimation]] : test/débogage + texte + animation
+- [[DebugTextAnimation.AnimEventSink|DebugTextAnimation::AnimEventSink]] : test/débogage + texte + animation + événement + « sink »
+- [[DebugTextBackgroundLoad]] : test/débogage + texte + arrière-plan + chargement
+- [[DebugTextCaching]] : test/débogage + texte + « caching »
+- [[DebugTextCellNonRefr]] : test/débogage + texte + cellule du monde + non + objet placé
+- [[DebugTextClientRefrCreateCallback]] : test/débogage + texte + client + objet placé + créer + rappel
+- [[DebugTextDestruction]] : test/débogage + texte + « destruction »
+- [[DebugTextDialogueCam]] : test/débogage + texte + dialogue + caméra
+- [[DebugTextEnlighten]] : test/débogage + texte + éclairage (Enlighten)
+- [[DebugTextExteriorLoader]] : test/débogage + texte + extérieur + « loader »
+- [[DebugTextFaceGen]] : test/débogage + texte + visage + génération
+- [[DebugTextImagespace]] : test/débogage + texte + « imagespace »
+- [[DebugTextInstancedCells]] : test/débogage + texte + « instanced » + cellules du monde
+- [[DebugTextLimits]] : test/débogage + texte + limite
+- [[DebugTextLoadedAreaManager]] : test/débogage + texte + chargé + zone + gestion
+- [[DebugTextLoadedReferences]] : test/débogage + texte + chargé + référence
+- [[DebugTextMods]] : test/débogage + texte + modifications
+- [[DebugTextNavmesh]] : test/débogage + texte + zone de marche
+- [[DebugTextNetVisibility]] : test/débogage + texte + réseau + visibilité
+- [[DebugTextNetwork]] : test/débogage + texte + réseau
+- [[DebugTextNetworkQuest]] : test/débogage + texte + réseau + quête
+- [[DebugTextNpcAi]] : test/débogage + texte + PNJ + IA
+- [[DebugTextObstacles]] : test/débogage + texte + obstacle
+- [[DebugTextPapyrus]] : test/débogage + texte + « papyrus »
+- [[DebugTextPapyrusEventReceiver]] : test/débogage + texte + « papyrus » + événement + « receiver »
+- [[DebugTextPerformanceTiming]] : test/débogage + texte + « performance » + durée
+- [[DebugTextQuestInstance]] : test/débogage + texte + quête + en cours
+- [[DebugTextQuickPlay]] : test/débogage + texte + rapide + jouer
+- [[DebugTextRecipe]] : test/débogage + texte + « recipe »
+- [[DebugTextRefrPerf]] : test/débogage + texte + objet placé + performance
+- [[DebugTextSaveGame]] : test/débogage + texte + sauvegarde + jeu
+- [[DebugTextScene]] : test/débogage + texte + scène
+- [[DebugTextSky]] : test/débogage + texte + ciel
+- [[DebugTextStoryEvents]] : test/débogage + texte + histoire + événement
+- [[DebugTextTrees]] : test/débogage + texte + arbres
+- [[DebugTextTurfManagementSystem]] : test/débogage + texte + « turf » + « management » + système
+- [[DebugTextUIDataProvider]] : test/débogage + texte + interface + données + « provider »
+- [[DebugTextWater]] : test/débogage + texte + eau
+- [[DebugVariableViewer]] : test/débogage + « variable » + « viewer »
+- [[DebugVariableViewerFactory]] : test/débogage + « variable » + « viewer » + fabrique
+- [[DebugVariableViewerText]] : test/débogage + « variable » + « viewer » + texte
+- [[DefaultMessageBoxCallback]] : par défaut + message + boîte + rappel
+- [[DeferredComponentUpdate.detail.IBlockingCommand|DeferredComponentUpdate::detail::IBlockingCommand]] : « deferred » + composant + mise à jour + « detail » + « blocking » + commande
+- [[DeferredComponentUpdate.detail.ICommand|DeferredComponentUpdate::detail::ICommand]] : « deferred » + composant + mise à jour + « detail » + commande
+- [[DeferredComponentUpdate.detail.JoinControl|DeferredComponentUpdate::detail::JoinControl]] : « deferred » + composant + mise à jour + « detail » + rejoindre + contrôle
+- [[DeleteWorld_ConfirmCallback]] : supprimer + monde + confirmation + rappel
+- [[DependentAnimationGraphManagerHolder]] : « dependent » + animation + graphe + gestion + support
+- [[DestructionUtils.DestructionHighlighter|DestructionUtils::DestructionHighlighter]] : « destruction » + outils + « highlighter »
+- [[DesyncInteractionHandler]] : « desync » + interaction + gestion
+- [[DetectionCollector]] : détection + collecte
+- [[DetectionListener]] : détection + écoute
+- [[DetectionState]] : détection + état
+- [[DeviceConnectEvent]] : « device » + connexion + événement
+- [[DialogueEntryData]] : dialogue + entrée + données
+- [[DialogueListData]] : dialogue + liste + données
+- [[DialogueUIData]] : dialogue + interface + données
+- [[DirectionalHitIndicators]] : directionnel + coup reçu/donné + « indicators »
+- [[DisableCollisionHandler]] : désactiver + collision + gestion
+- [[DisconnectHandler]] : déconnexion + gestion
+- [[DismemberLimbHandler]] : « dismember » + membre + gestion
+- [[DoNotInterruptAnimationHandler]] : « do » + pas + interruption + animation + gestion
+- [[DPageSettingCollection]] : page + « setting » + « collection »
+- [[DropFavoritedItem_ConfirmCallback]] : lâcher + « favorited » + objet + confirmation + rappel
+- [[DropLinkedRefrHandler]] : lâcher + « linked » + objet placé + gestion
+- [[DropOrDestroyItem_ConfirmCallback]] : lâcher + ou + détruire + objet + confirmation + rappel
+- [[DummyAiDriver]] : « dummy » + IA + « driver »
+- [[DynamicAnimationTaggingGenerator]] : dynamique + animation + « tagging » + « generator »
+- [[DynamicIdleDataSingletonHelper]] : dynamique + inactivité + données + « singleton » + aide
+- [[DynamicNavmesh.BuildThread|DynamicNavmesh::BuildThread]] : dynamique + zone de marche + construction + fil d'exécution
+- [[EjectShellCasingHandler]] : « eject » + « shell » + « casing » + gestion
+- [[EligibleLevelsComponent]] : « eligible » + niveau + composant
+- [[EnableCollisionHandler]] : activer + collision + gestion
+- [[endMouseLook]] : fin + souris + regard
+- [[EndSummonAnimationHandler]] : fin + « summon » + animation + gestion
+- [[Enlighten.BakeOutputProbeSet|Enlighten::BakeOutputProbeSet]] : éclairage (Enlighten) + « bake » + sortie + sonde + définir
+- [[Enlighten.BakeOutputProbeSetVisibility|Enlighten::BakeOutputProbeSetVisibility]] : éclairage (Enlighten) + « bake » + sortie + sonde + définir + visibilité
+- [[Enlighten.BaseAlbedoHandler|Enlighten::BaseAlbedoHandler]] : éclairage (Enlighten) + base + « albedo » + gestion
+- [[Enlighten.BaseCubeMap|Enlighten::BaseCubeMap]] : éclairage (Enlighten) + base + « cube » + carte
+- [[Enlighten.BaseDynamicObject|Enlighten::BaseDynamicObject]] : éclairage (Enlighten) + base + dynamique + objet
+- [[Enlighten.BaseEnvironment|Enlighten::BaseEnvironment]] : éclairage (Enlighten) + base + « environment »
+- [[Enlighten.BaseProbeSet|Enlighten::BaseProbeSet]] : éclairage (Enlighten) + base + sonde + définir
+- [[Enlighten.BaseSystem|Enlighten::BaseSystem]] : éclairage (Enlighten) + base + système
+- [[Enlighten.BaseSystemSolutionSpace|Enlighten::BaseSystemSolutionSpace]] : éclairage (Enlighten) + base + système + « solution » + espace
+- [[Enlighten.BaseUpdateManager|Enlighten::BaseUpdateManager]] : éclairage (Enlighten) + base + mise à jour + gestion
+- [[Enlighten.BaseWorker|Enlighten::BaseWorker]] : éclairage (Enlighten) + base + « worker »
+- [[Enlighten.ClusteringOutput|Enlighten::ClusteringOutput]] : éclairage (Enlighten) + « clustering » + sortie
+- [[Enlighten.Command|Enlighten::Command]] : éclairage (Enlighten) + commande
+- [[Enlighten.CpuAlbedoHandler|Enlighten::CpuAlbedoHandler]] : éclairage (Enlighten) + « cpu » + « albedo » + gestion
+- [[Enlighten.CpuCubeMap|Enlighten::CpuCubeMap]] : éclairage (Enlighten) + « cpu » + « cube » + carte
+- [[Enlighten.CpuDynamicObject|Enlighten::CpuDynamicObject]] : éclairage (Enlighten) + « cpu » + dynamique + objet
+- [[Enlighten.CpuEnvironment|Enlighten::CpuEnvironment]] : éclairage (Enlighten) + « cpu » + « environment »
+- [[Enlighten.CpuSystem|Enlighten::CpuSystem]] : éclairage (Enlighten) + « cpu » + système
+- [[Enlighten.CpuSystemSolutionSpace|Enlighten::CpuSystemSolutionSpace]] : éclairage (Enlighten) + « cpu » + système + « solution » + espace
+- [[Enlighten.CpuUpdateManager|Enlighten::CpuUpdateManager]] : éclairage (Enlighten) + « cpu » + mise à jour + gestion
+- [[Enlighten.CpuWorker|Enlighten::CpuWorker]] : éclairage (Enlighten) + « cpu » + « worker »
+- [[Enlighten.CpuWorkerQuitCommand|Enlighten::CpuWorkerQuitCommand]] : éclairage (Enlighten) + « cpu » + « worker » + « quit » + commande
+- [[Enlighten.DefaultThreadGroup|Enlighten::DefaultThreadGroup]] : éclairage (Enlighten) + par défaut + fil d'exécution + groupe
+- [[Enlighten.EnlightenProfile|Enlighten::EnlightenProfile]] : éclairage (Enlighten) + profil
+- [[Enlighten.FixedTimeLimiter|Enlighten::FixedTimeLimiter]] : éclairage (Enlighten) + « fixed » + temps + limiteur
+- [[Enlighten.FlushCommand|Enlighten::FlushCommand]] : éclairage (Enlighten) + « flush » + commande
+- [[Enlighten.IBakeOutputProbeSet|Enlighten::IBakeOutputProbeSet]] : éclairage (Enlighten) + « bake » + sortie + sonde + définir
+- [[Enlighten.IBakeOutputProbeSetVisibility|Enlighten::IBakeOutputProbeSetVisibility]] : éclairage (Enlighten) + « bake » + sortie + sonde + définir + visibilité
+- [[Enlighten.IClusteringOutput|Enlighten::IClusteringOutput]] : éclairage (Enlighten) + « clustering » + sortie
+- [[Enlighten.ILimiter|Enlighten::ILimiter]] : éclairage (Enlighten) + limiteur
+- [[Enlighten.IMeshSimpOutput|Enlighten::IMeshSimpOutput]] : éclairage (Enlighten) + modèle 3D + « simp » + sortie
+- [[Enlighten.IProbeSetManager|Enlighten::IProbeSetManager]] : éclairage (Enlighten) + sonde + définir + gestion
+- [[Enlighten.ISystemSolutionSpace|Enlighten::ISystemSolutionSpace]] : éclairage (Enlighten) + système + « solution » + espace
+- [[Enlighten.IThreadGroup|Enlighten::IThreadGroup]] : éclairage (Enlighten) + fil d'exécution + groupe
+- [[Enlighten.IUpdateManager|Enlighten::IUpdateManager]] : éclairage (Enlighten) + mise à jour + gestion
+- [[Enlighten.IUpdateManagerWorker|Enlighten::IUpdateManagerWorker]] : éclairage (Enlighten) + mise à jour + gestion + « worker »
+- [[Enlighten.LogDispatcher|Enlighten::LogDispatcher]] : éclairage (Enlighten) + journal + « dispatcher »
+- [[Enlighten.MeshSimpOutput|Enlighten::MeshSimpOutput]] : éclairage (Enlighten) + modèle 3D + « simp » + sortie
+- [[Enlighten.MultithreadCpuUpdateManager|Enlighten::MultithreadCpuUpdateManager]] : éclairage (Enlighten) + « multithread » + « cpu » + mise à jour + gestion
+- [[Enlighten.MultithreadCpuWorker|Enlighten::MultithreadCpuWorker]] : éclairage (Enlighten) + « multithread » + « cpu » + « worker »
+- [[Enlighten.MultithreadCpuWorkerCommon|Enlighten::MultithreadCpuWorkerCommon]] : éclairage (Enlighten) + « multithread » + « cpu » + « worker » + « common »
+- [[Enlighten.ProbeSetManagerVoxel|Enlighten::ProbeSetManagerVoxel]] : éclairage (Enlighten) + sonde + définir + gestion + « voxel »
+- [[Enlighten.WorkerFunctionCommand|Enlighten::WorkerFunctionCommand]] : éclairage (Enlighten) + « worker » + fonction + commande
+- [[EntitlementMappingsManager]] : droit d'accès (boutique) + correspondance + gestion
+- [[EntitlementMappingsManager.CachedMappings.EntitlementInstance|EntitlementMappingsManager::CachedMappings::EntitlementInstance]] : droit d'accès (boutique) + correspondance + gestion + « cached » + en cours
+- [[EntityManager]] : « entity » + gestion
+- [[EnumLibrariesTask]] : « enum » + « libraries » + tâche
+- [[EnumToolsTask]] : « enum » + « tools » + tâche
+- [[EnumWindowsTask]] : « enum » + fenêtre + tâche
+- [[EquippedItemData]] : équipé + objet + données
+- [[EventDispatcherBackend]] : événement + « dispatcher » + « backend »
+- [[ExpeditionChangedPayload]] : « expedition » + « changed » + « payload »
+- [[Expeditions_JoinExpedition]] : « expeditions » + rejoindre + « expedition »
+- [[Expeditions_LaunchExpedition]] : « expeditions » + « launch » + « expedition »
+- [[Expeditions_ResumeExpedition]] : « expeditions » + « resume » + « expedition »
+- [[Expeditions_TravelWhitesprings]] : « expeditions » + voyage + « whitesprings »
+- [[ExpeditionsExitEvent]] : « expeditions » + sortie + événement
+- [[ExpeditionsShowPostMatch]] : « expeditions » + afficher + après + partie
+- [[ExplosiveIndicators]] : explosif + « indicators »
+- [[ExternalPurchaseItemData]] : externe + achat + objet + données
+- [[FaceEmotionalIdleHandler]] : visage + « emotional » + inactivité + gestion
+- [[FaderData]] : « fader » + données
+- [[Fallout76PCMinDiskSizePrerequisiteNotMet_ConfirmCallback]] : « fallout » + « 76 » + joueur + minimum + « disk » + taille + « prerequisite » + pas + « met » + confirmation + rappel
+- [[FalloutWorldDataProvider]] : « fallout » + monde + données + « provider »
+- [[FalloutWorldImagesDataProvider]] : « fallout » + monde + image + données + « provider »
+- [[FalloutWorlds_CloseAthenaDetailsModal]] : « fallout » + monde + proche/fermer + « athena » + « details » + « modal »
+- [[FalloutWorlds_ConfirmAthenaDetailsModal]] : « fallout » + monde + confirmation + « athena » + « details » + « modal »
+- [[FalloutWorlds_CreateNewWorld]] : « fallout » + monde + créer + nouveau
+- [[FalloutWorlds_DeleteWorld]] : « fallout » + monde + supprimer
+- [[FalloutWorlds_EditDescription]] : « fallout » + monde + « edit » + description
+- [[FalloutWorlds_EditName]] : « fallout » + monde + « edit » + nom
+- [[FalloutWorlds_OnSettingChanged]] : « fallout » + monde + actif/sur + « setting » + « changed »
+- [[FalloutWorlds_OnSettingChangedFailed]] : « fallout » + monde + actif/sur + « setting » + « changed » + échoué
+- [[FalloutWorlds_PlayWorld]] : « fallout » + monde + jouer
+- [[FalloutWorlds_RequestWorldEditSettings]] : « fallout » + monde + demande + « edit » + réglages
+- [[FalloutWorlds_SaveSettings]] : « fallout » + monde + sauvegarde + réglages
+- [[FalloutWorlds_SelectWorldImage]] : « fallout » + monde + sélection + image
+- [[FalloutWorlds_SetActiveWorldTemplate]] : « fallout » + monde + définir + actif + « template »
+- [[FalloutWorlds_SettingReset]] : « fallout » + monde + « setting » + remise à zéro
+- [[FalloutWorlds_SettingsCategoryReset]] : « fallout » + monde + réglages + catégorie + remise à zéro
+- [[FalloutWorldsDataProvider]] : « fallout » + monde + données + « provider »
+- [[FalloutWorldsEditSettingsDataProvider]] : « fallout » + monde + « edit » + réglages + données + « provider »
+- [[FalloutWorldsNavigateDataProvider]] : « fallout » + monde + « navigate » + données + « provider »
+- [[FanfareEvent_FadeOut]] : annonce à l'écran + événement + fondu + sortie
+- [[FastTravel_ConfirmCallback]] : rapide + voyage + confirmation + rappel
+- [[FavoritesManager]] : « favorites » + gestion
+- [[FindDirectAtModifierVisitor]] : trouver + « direct » + à + modificateur + parcours
+- [[FindEqualsFunctor]] : trouver + « equals » + petite fonction
+- [[FindNonExcludedDeliveryFunctor]] : trouver + non + « excluded » + « delivery » + petite fonction
+- [[FindRefs]] : trouver + objet placé
+- [[FindTriangleForLocationFilter]] : trouver + triangle + pour + lieu + filtre
+- [[FindTriangleForLocationFilterBox]] : trouver + triangle + pour + lieu + filtre + boîte
+- [[FindTriangleForLocationFilterCheckDeltaZ]] : trouver + triangle + pour + lieu + filtre + vérification + écart
+- [[FindTriangleForLocationTraversableFilter]] : trouver + triangle + pour + lieu + « traversable » + filtre
+- [[FindTriangleForLocationWaterFilter]] : trouver + triangle + pour + lieu + eau + filtre
+- [[FireForgetModel]] : tir/feu + « forget » + modèle
+- [[FirstPersonState]] : premier + personne + état
+- [[FixedTimeListAdjustableSetting]] : « fixed » + temps + liste + « adjustable » + « setting »
+- [[FlashDirectionalHitIndicators]] : flash + directionnel + coup reçu/donné + « indicators »
+- [[FlashDirectionalHitIndicators.DirectionalHitIndicatorPayload|FlashDirectionalHitIndicators::DirectionalHitIndicatorPayload]] : flash + directionnel + coup reçu/donné + « indicators » + « indicator » + « payload »
+- [[FlashDirectionalHitIndicators.DirectionalHitIndicatorPayload.Hit|FlashDirectionalHitIndicators::DirectionalHitIndicatorPayload::Hit]] : flash + directionnel + coup reçu/donné + « indicators » + « indicator » + « payload »
+- [[FlashDirectionalHitIndicators.SingleDirectionalHitIndicator|FlashDirectionalHitIndicators::SingleDirectionalHitIndicator]] : flash + directionnel + coup reçu/donné + « indicators » + un seul + « indicator »
+- [[FlashExplosiveIndicators]] : flash + explosif + « indicators »
+- [[FlashExplosiveIndicators.SingleExplosiveIndicator|FlashExplosiveIndicators::SingleExplosiveIndicator]] : flash + explosif + « indicators » + un seul + « indicator »
+- [[FlashHitIndicator]] : flash + coup reçu/donné + « indicator »
+- [[FlashLocationText]] : flash + lieu + texte
+- [[FlashStealth]] : flash + discrétion
+- [[FlashVaultBoyCondition]] : flash + Abri (Vault) + Boy + état
+- [[flatbuffers.Allocator|flatbuffers::Allocator]] : « flatbuffers » + « allocator »
+- [[flatbuffers.DefaultAllocator|flatbuffers::DefaultAllocator]] : « flatbuffers » + par défaut + « allocator »
+- [[FloatAngleGraphViewer]] : « float » + angle + graphe + « viewer »
+- [[FloatAngleSpeedGraphViewer]] : « float » + angle + vitesse + graphe + « viewer »
+- [[FloatAngleSpeedViewer]] : « float » + angle + vitesse + « viewer »
+- [[FloatAngleStaticGraphViewer]] : « float » + angle + fixe + graphe + « viewer »
+- [[FloatAngleViewer]] : « float » + angle + « viewer »
+- [[FloatDistanceGraphViewer]] : « float » + distance + graphe + « viewer »
+- [[FloatDistanceViewer]] : « float » + distance + « viewer »
+- [[FloatGraphViewer]] : « float » + graphe + « viewer »
+- [[FloatSpeedGraphViewer]] : « float » + vitesse + graphe + « viewer »
+- [[FloatSpeedStaticGraphViewer]] : « float » + vitesse + fixe + graphe + « viewer »
+- [[FloatSpeedViewer]] : « float » + vitesse + « viewer »
+- [[FloatViewer]] : « float » + « viewer »
+- [[fmt.v6.format_error|fmt::v6::format_error]] : « fmt » + « format » + erreur
+- [[FOCollisionListener]] : « fo » + collision + écoute
+- [[FormIDAdjustableSetting]] : fiche + « id » + « adjustable » + « setting »
+- [[FormIDRemapper]] : fiche + « id » + « remapper »
+- [[FOWSetting]] : « fow » + « setting »
+- [[FOWSettingEnumBase]] : « fow » + « setting » + « enum » + base
+- [[FOWSettingFloatRange]] : « fow » + « setting » + « float » + portée
+- [[FriendList.SortingToken|FriendList::SortingToken]] : ami + liste + « sorting » + « token »
+- [[FriendManager]] : ami + gestion
+- [[FriendManager.Operation|FriendManager::Operation]] : ami + gestion + « operation »
+- [[FrobberButtonEvent]] : « frobber » + bouton + événement
+- [[FrobberButtonEventData]] : « frobber » + bouton + événement + données
+- [[FrobCompanionListener]] : « frob » + compagnon + écoute
+- [[FrobContainerListener]] : « frob » + conteneur + écoute
+- [[FrobDoorListener]] : « frob » + porte + écoute
+- [[FrobLootListener]] : « frob » + butin + écoute
+- [[FrobTerminalListener]] : « frob » + terminal + écoute
+- [[FutBinaryFileC]] : « fut » + « binary » + fichier
+- [[GameplayAutomatedTesting]] : jeu + « automated » + « testing »
+- [[GameScript.BaseHandleReaderWriter|GameScript::BaseHandleReaderWriter]] : jeu + script + base + référence + « reader » + « writer »
+- [[GameScript.BasicEventHandler|GameScript::BasicEventHandler]] : jeu + script + « basic » + événement + gestion
+- [[GameScript.ChallengeEventHandler|GameScript::ChallengeEventHandler]] : jeu + script + défi + événement + gestion
+- [[GameScript.ConnectionEventHandler|GameScript::ConnectionEventHandler]] : jeu + script + connexion + événement + gestion
+- [[GameScript.CustomEventHandler|GameScript::CustomEventHandler]] : jeu + script + personnalisé + événement + gestion
+- [[GameScript.DataFileHandleReaderWriter|GameScript::DataFileHandleReaderWriter]] : jeu + script + données + fichier + référence + « reader » + « writer »
+- [[GameScript.DebuggerMessages.ContinueRequest|GameScript::DebuggerMessages::ContinueRequest]] : jeu + script + « debugger » + message + « continue » + demande
+- [[GameScript.DebuggerMessages.DisconnectRequest|GameScript::DebuggerMessages::DisconnectRequest]] : jeu + script + « debugger » + message + déconnexion + demande
+- [[GameScript.DebuggerMessages.Event|GameScript::DebuggerMessages::Event]] : jeu + script + « debugger » + message + événement
+- [[GameScript.DebuggerMessages.NextRequest|GameScript::DebuggerMessages::NextRequest]] : jeu + script + « debugger » + message + « next » + demande
+- [[GameScript.DebuggerMessages.OutputEvent|GameScript::DebuggerMessages::OutputEvent]] : jeu + script + « debugger » + message + sortie + événement
+- [[GameScript.DebuggerMessages.PauseRequest|GameScript::DebuggerMessages::PauseRequest]] : jeu + script + « debugger » + message + pause + demande
+- [[GameScript.DebuggerMessages.ProtocolMessage|GameScript::DebuggerMessages::ProtocolMessage]] : jeu + script + « debugger » + message + « protocol »
+- [[GameScript.DebuggerMessages.Request|GameScript::DebuggerMessages::Request]] : jeu + script + « debugger » + message + demande
+- [[GameScript.DebuggerMessages.Response|GameScript::DebuggerMessages::Response]] : jeu + script + « debugger » + message + réponse
+- [[GameScript.DebuggerMessages.SetBreakpointsRequest|GameScript::DebuggerMessages::SetBreakpointsRequest]] : jeu + script + « debugger » + message + définir + « breakpoints » + demande
+- [[GameScript.DebuggerMessages.SetBreakpointsResponse|GameScript::DebuggerMessages::SetBreakpointsResponse]] : jeu + script + « debugger » + message + définir + « breakpoints » + réponse
+- [[GameScript.DebuggerMessages.StackTraceRequest|GameScript::DebuggerMessages::StackTraceRequest]] : jeu + script + « debugger » + message + pile + « trace » + demande
+- [[GameScript.DebuggerMessages.StackTraceResponse|GameScript::DebuggerMessages::StackTraceResponse]] : jeu + script + « debugger » + message + pile + « trace » + réponse
+- [[GameScript.DebuggerMessages.StepInRequest|GameScript::DebuggerMessages::StepInRequest]] : jeu + script + « debugger » + message + pas/étape + dans + demande
+- [[GameScript.DebuggerMessages.StepOutRequest|GameScript::DebuggerMessages::StepOutRequest]] : jeu + script + « debugger » + message + pas/étape + sortie + demande
+- [[GameScript.DebuggerMessages.StoppedEvent|GameScript::DebuggerMessages::StoppedEvent]] : jeu + script + « debugger » + message + « stopped » + événement
+- [[GameScript.DebuggerMessages.ThreadEvent|GameScript::DebuggerMessages::ThreadEvent]] : jeu + script + « debugger » + message + fil d'exécution + événement
+- [[GameScript.DebuggerMessages.ThreadsRequest|GameScript::DebuggerMessages::ThreadsRequest]] : jeu + script + « debugger » + message + fil d'exécution + demande
+- [[GameScript.DebuggerMessages.ThreadsResponse|GameScript::DebuggerMessages::ThreadsResponse]] : jeu + script + « debugger » + message + fil d'exécution + réponse
+- [[GameScript.DebuggerMessages.ValueRequest|GameScript::DebuggerMessages::ValueRequest]] : jeu + script + « debugger » + message + valeur + demande
+- [[GameScript.DebuggerMessages.ValueResponse|GameScript::DebuggerMessages::ValueResponse]] : jeu + script + « debugger » + message + valeur + réponse
+- [[GameScript.DebuggerMessages.VariablesRequest|GameScript::DebuggerMessages::VariablesRequest]] : jeu + script + « debugger » + message + « variables » + demande
+- [[GameScript.DebuggerMessages.VariablesResponse|GameScript::DebuggerMessages::VariablesResponse]] : jeu + script + « debugger » + message + « variables » + réponse
+- [[GameScript.DebuggerMessages.VersionEvent|GameScript::DebuggerMessages::VersionEvent]] : jeu + script + « debugger » + message + « version » + événement
+- [[GameScript.DelayFunctor|GameScript::DelayFunctor]] : jeu + script + délai + petite fonction
+- [[GameScript.DelayFunctorFactory|GameScript::DelayFunctorFactory]] : jeu + script + délai + petite fonction + fabrique
+- [[GameScript.DistanceEventHandler|GameScript::DistanceEventHandler]] : jeu + script + distance + événement + gestion
+- [[GameScript.FragmentEventHandler|GameScript::FragmentEventHandler]] : jeu + script + « fragment » + événement + gestion
+- [[GameScript.HandlePolicy|GameScript::HandlePolicy]] : jeu + script + référence + « policy »
+- [[GameScript.Internal.AnimationCallbacks|GameScript::Internal::AnimationCallbacks]] : jeu + script + interne + animation + rappel
+- [[GameScript.Internal.IProfileCallQuery|GameScript::Internal::IProfileCallQuery]] : jeu + script + interne + profil + « call » + requête
+- [[GameScript.Internal.LOSDetectionEventData|GameScript::Internal::LOSDetectionEventData]] : jeu + script + interne + ligne de vue + détection + événement + données
+- [[GameScript.Internal.LOSDirectEventData|GameScript::Internal::LOSDirectEventData]] : jeu + script + interne + ligne de vue + « direct » + événement + données
+- [[GameScript.Internal.LOSEventData|GameScript::Internal::LOSEventData]] : jeu + script + interne + ligne de vue + événement + données
+- [[GameScript.InventoryEventHandler|GameScript::InventoryEventHandler]] : jeu + script + inventaire + événement + gestion
+- [[GameScript.LocationChangeEventHandler|GameScript::LocationChangeEventHandler]] : jeu + script + lieu + changement + événement + gestion
+- [[GameScript.Logger|GameScript::Logger]] : jeu + script + « logger »
+- [[GameScript.LOSEventHandler|GameScript::LOSEventHandler]] : jeu + script + ligne de vue + événement + gestion
+- [[GameScript.MessageBoxEventHandler|GameScript::MessageBoxEventHandler]] : jeu + script + message + boîte + événement + gestion
+- [[GameScript.MoveToBaseFunctor|GameScript::MoveToBaseFunctor]] : jeu + script + déplacer + vers + base + petite fonction
+- [[GameScript.MoveToFunctor|GameScript::MoveToFunctor]] : jeu + script + déplacer + vers + petite fonction
+- [[GameScript.ObjectBindPolicy|GameScript::ObjectBindPolicy]] : jeu + script + objet + « bind » + « policy »
+- [[GameScript.Profiler|GameScript::Profiler]] : jeu + script + « profiler »
+- [[GameScript.QuestCallbackMgr|GameScript::QuestCallbackMgr]] : jeu + script + quête + rappel + « mgr »
+- [[GameScript.RemoteDebugger|GameScript::RemoteDebugger]] : jeu + script + distant + « debugger »
+- [[GameScript.SaveFileHandleReaderWriter|GameScript::SaveFileHandleReaderWriter]] : jeu + script + sauvegarde + fichier + référence + « reader » + « writer »
+- [[GameScript.SavePatcher|GameScript::SavePatcher]] : jeu + script + sauvegarde + « patcher »
+- [[GameScript.ScriptCommandLine|GameScript::ScriptCommandLine]] : jeu + script + commande + ligne
+- [[GameScript.SleepEventHandler|GameScript::SleepEventHandler]] : jeu + script + sommeil + événement + gestion
+- [[GameScript.Store|GameScript::Store]] : jeu + script + boutique
+- [[GameScript.SyncAnimEventHandler|GameScript::SyncAnimEventHandler]] : jeu + script + synchronisation + animation + événement + gestion
+- [[GameScript.TeleportEventHandler|GameScript::TeleportEventHandler]] : jeu + script + téléportation + événement + gestion
+- [[GameScript.TimerEventHandler|GameScript::TimerEventHandler]] : jeu + script + minuteur + événement + gestion
+- [[GameScript.TrackedStatsEventHandler|GameScript::TrackedStatsEventHandler]] : jeu + script + « tracked » + statistiques + événement + gestion
+- [[GameScript.TransactionHandler|GameScript::TransactionHandler]] : jeu + script + « transaction » + gestion
+- [[GameScript.WaitEventHandler|GameScript::WaitEventHandler]] : jeu + script + attente + événement + gestion
+- [[GameSettingCollection]] : jeu + « setting » + « collection »
+- [[GameStatePrompt_AFKDisconnectWarning]] : jeu + état + invite + joueur inactif + déconnexion + avertissement
+- [[GameStatePrompt_Cancel]] : jeu + état + invite + annuler
+- [[GameStatePrompt_CheckingGameModes]] : jeu + état + invite + « checking » + mode
+- [[GameStatePrompt_CheckingPSPlus]] : jeu + état + invite + « checking » + « ps » + « plus »
+- [[GameStatePrompt_ConnectingBabylon]] : jeu + état + invite + « connecting » + Babylon (mode de jeu)
+- [[GameStatePrompt_ConnectingQuickplay]] : jeu + état + invite + « connecting » + partie rapide
+- [[GameStatePrompt_EnteringEventArea]] : jeu + état + invite + entrée + événement + zone
+- [[GameStatePrompt_ExitingEventArea]] : jeu + état + invite + « exiting » + événement + zone
+- [[GameStatePrompt_ExitingQuickplay]] : jeu + état + invite + « exiting » + partie rapide
+- [[GameStatePrompt_FindingBabylon]] : jeu + état + invite + « finding » + Babylon (mode de jeu)
+- [[GameStatePrompt_FindingQuickplay]] : jeu + état + invite + « finding » + partie rapide
+- [[GameStatePrompt_ForceExitFromInstancedCell]] : jeu + état + invite + force + sortie + depuis + « instanced » + cellule du monde
+- [[GameStatePrompt_ForceExitFromInstancedCellDueToTeamLeader]] : jeu + état + invite + force + sortie + depuis + « instanced » + cellule du monde + « due » + vers + équipe + « leader »
+- [[GameStatePrompt_LeavingWorld]] : jeu + état + invite + « leaving » + monde
+- [[GameStatePrompt_LoadingCGM]] : jeu + état + invite + chargement + « cgm »
+- [[GameStatePrompt_PendingFastTravel]] : jeu + état + invite + en attente + rapide + voyage
+- [[GameStatePrompt_QueueingForWorld]] : jeu + état + invite + « queueing » + pour + monde
+- [[GameStatePrompt_WaitingOnAreaLoad]] : jeu + état + invite + attente + actif/sur + zone + chargement
+- [[GameStatePrompt_WaitingOnJoinBabylonWorldInvites]] : jeu + état + invite + attente + actif/sur + rejoindre + Babylon (mode de jeu) + monde + invitation
+- [[GameStatePrompt_WaitingOnJoinWorldInvites]] : jeu + état + invite + attente + actif/sur + rejoindre + monde + invitation
+- [[GameStatePrompt_WaitingOnQuickplayInvites]] : jeu + état + invite + attente + actif/sur + partie rapide + invitation
+- [[GameStatePromptDataBase]] : jeu + état + invite + données + base
+- [[GameSystemTogglesManager]] : jeu + système + « toggles » + gestion
+- [[GameUIModel]] : jeu + interface + modèle
+- [[GameVM]] : jeu + « vm »
+- [[GenericData]] : « generic » + données
+- [[Geo.AnsiAllocator|Geo::AnsiAllocator]] : « geo » + « ansi » + « allocator »
+- [[Geo.GeoBufferedFileStream|Geo::GeoBufferedFileStream]] : « geo » + « buffered » + fichier + flux
+- [[Geo.GeoBufferedInputStream|Geo::GeoBufferedInputStream]] : « geo » + « buffered » + entrée + flux
+- [[Geo.GeoDebugAllocator|Geo::GeoDebugAllocator]] : « geo » + test/débogage + « allocator »
+- [[Geo.GeoDepthCubeMap|Geo::GeoDepthCubeMap]] : « geo » + profondeur + « cube » + carte
+- [[Geo.GeoFileStream|Geo::GeoFileStream]] : « geo » + fichier + flux
+- [[Geo.GeoMemoryDefault|Geo::GeoMemoryDefault]] : « geo » + mémoire + par défaut
+- [[Geo.GeoMemoryStream|Geo::GeoMemoryStream]] : « geo » + mémoire + flux
+- [[Geo.GeoProgress|Geo::GeoProgress]] : « geo » + progression
+- [[Geo.GeoRefCount|Geo::GeoRefCount]] : « geo » + objet placé + nombre
+- [[Geo.GeoVirtualPageAllocator|Geo::GeoVirtualPageAllocator]] : « geo » + virtuelle + page + « allocator »
+- [[Geo.IffReader|Geo::IffReader]] : « geo » + « iff » + « reader »
+- [[Geo.IffWriter|Geo::IffWriter]] : « geo » + « iff » + « writer »
+- [[Geo.IGeoInputStream|Geo::IGeoInputStream]] : « geo » + entrée + flux
+- [[Geo.IGeoProgressProxy|Geo::IGeoProgressProxy]] : « geo » + progression + remplaçant
+- [[Geo.IGeoReleasable|Geo::IGeoReleasable]] : « geo » + « releasable »
+- [[Geo.IGeoSerialisable|Geo::IGeoSerialisable]] : « geo » + « serialisable »
+- [[Geo.IGeoStream|Geo::IGeoStream]] : « geo » + flux
+- [[Geo.MemoryAllocator|Geo::MemoryAllocator]] : « geo » + mémoire + « allocator »
+- [[Geo.TxtProgressBar|Geo::TxtProgressBar]] : « geo » + « txt » + progression + barre
+- [[GetBestAmmoFunctor]] : obtenir + « best » + munitions + petite fonction
+- [[GetBestArmorFunctor]] : obtenir + « best » + armure + petite fonction
+- [[GetUpEndHandler]] : obtenir + haut + fin + gestion
+- [[GetUpStartHandler]] : obtenir + haut + début + gestion
+- [[GFxConvertHandler]] : « fx » + « convert » + gestion
+- [[GraphTab]] : graphe + onglet
+- [[GridArray]] : grille + tableau
+- [[GroupMatchmakingManager]] : groupe + « matchmaking » + gestion
+- [[GuardPackageData]] : garde + comportement d'IA + données
+- [[GunChargedStateChangeHandler]] : arme à feu + « charged » + état + changement + gestion
+- [[GunDownStateChangeHandler]] : arme à feu + bas + état + changement + gestion
+- [[HackingGame]] : piratage + jeu
+- [[HackingGameClient]] : piratage + jeu + client
+- [[HavokError]] : physique (Havok) + erreur
+- [[HavokFileStreambufReader]] : physique (Havok) + fichier + « streambuf » + « reader »
+- [[HavokFileStreambufWriter]] : physique (Havok) + fichier + « streambuf » + « writer »
+- [[HavokStepOverlay]] : physique (Havok) + pas/étape + superposition
+- [[HavokStreambufFactory]] : physique (Havok) + « streambuf » + fabrique
+- [[hctClothSetup20151Options]] : « hct » + tissu + « setup » + « 20151 » + « options »
+- [[hctClothSetupClothData20151Options]] : « hct » + tissu + « setup » + données + « 20151 » + « options »
+- [[hctClothSetupObjectData20151]] : « hct » + tissu + « setup » + objet + données + « 20151 »
+- [[HeadTrackingOffHandler]] : tête + suivi + arrêt + gestion
+- [[HeadTrackingOnHandler]] : tête + suivi + actif/sur + gestion
+- [[HeadTrackingRotationOffHandler]] : tête + suivi + rotation + arrêt + gestion
+- [[HeadTrackingRotationOnHandler]] : tête + suivi + rotation + actif/sur + gestion
+- [[HealthDamageFunctor]] : vie + dégâts + petite fonction
+- [[HeldStateHandler]] : « held » + état + gestion
+- [[HelpMessageManager]] : aide + message + gestion
+- [[HitFrameHandler]] : coup reçu/donné + image + gestion
+- [[HoldToReviveListener]] : maintenir + vers + réanimation + écoute
+- [[HolotapeActivateListener]] : holobande + activer + écoute
+- [[HolotapeLoadedHandler]] : holobande + chargé + gestion
+- [[HotLoader]] : « hot » + « loader »
+- [[HttpUtils.CprBaseHttpRequest|HttpUtils::CprBaseHttpRequest]] : « http » + outils + « cpr » + base + demande
+- [[HttpUtils.CprHeadDownloadRequest|HttpUtils::CprHeadDownloadRequest]] : « http » + outils + « cpr » + tête + téléchargement + demande
+- [[HttpUtils.CprPartialDownloadRequest|HttpUtils::CprPartialDownloadRequest]] : « http » + outils + « cpr » + partiel + téléchargement + demande
+- [[HttpUtils.CprUploadRequest|HttpUtils::CprUploadRequest]] : « http » + outils + « cpr » + « upload » + demande
+- [[HttpUtils.HttpFileRequest.Impl|HttpUtils::HttpFileRequest::Impl]] : « http » + outils + fichier + demande + « impl »
+- [[HttpUtils.LegacyDownloadRequest|HttpUtils::LegacyDownloadRequest]] : « http » + outils + « legacy » + téléchargement + demande
+- [[Hub_BabylonDisconnect]] : « hub » + Babylon (mode de jeu) + déconnexion
+- [[Hub_Disconnect]] : « hub » + déconnexion
+- [[Hub_QuitGame]] : « hub » + « quit » + jeu
+- [[IAnimationClipLoaderSingleton]] : animation + chargeur/coupe + « loader » + « singleton »
+- [[IAnimationEventDataForEachFunctor]] : animation + événement + données + pour + « each » + petite fonction
+- [[IAnimationGraphManagerHolder]] : animation + graphe + gestion + support
+- [[IAnimationGraphManagerLoadingTask]] : animation + graphe + gestion + chargement + tâche
+- [[IAnimationStanceData]] : animation + posture + données
+- [[IAnimationStreamRead]] : animation + flux + « read »
+- [[IAnimationStreamWrite]] : animation + flux + « write »
+- [[IBehaviorGraphSwapSingleton]] : comportement + graphe + échange + « singleton »
+- [[IBehaviorGraphSymbolSwapSingleton]] : comportement + graphe + « symbol » + échange + « singleton »
+- [[IBSButtonBar]] : « ibs » + bouton + barre
+- [[ICGMRequest]] : « icgm » + demande
+- [[ICheckEndReachedFunctor]] : vérification + fin + « reached » + petite fonction
+- [[ICheckEndReachedFunctorMapper]] : vérification + fin + « reached » + petite fonction + « mapper »
+- [[ICommandLineHandler]] : commande + ligne + gestion
+- [[IConvexOverlapImpl]] : « convex » + chevauchement + « impl »
+- [[IConvexOverlapImpl.ShapeInterface|IConvexOverlapImpl::ShapeInterface]] : « convex » + chevauchement + « impl » + forme + « interface »
+- [[id.Compressor|id::Compressor]] : « id » + « compressor »
+- [[id.LzwCompressor|id::LzwCompressor]] : « id » + « lzw » + « compressor »
+- [[id.NullCompressor|id::NullCompressor]] : « id » + « null » + « compressor »
+- [[IDDQueueCollection]] : « idd » + file d'attente + « collection »
+- [[IDebugOverlay]] : test/débogage + superposition
+- [[IDebugText]] : test/débogage + texte
+- [[IDebugTextPage]] : test/débogage + texte + page
+- [[IDebugVariableCollection]] : test/débogage + « variable » + « collection »
+- [[IDebugVariableCollectionManager]] : test/débogage + « variable » + « collection » + gestion
+- [[IDEvent]] : « id » + événement
+- [[IdleDialogueEnterHandler]] : inactivité + dialogue + entrée + gestion
+- [[IdleDialogueExitHandler]] : inactivité + dialogue + sortie + gestion
+- [[IdleFlavorHandler]] : inactivité + « flavor » + gestion
+- [[idLogging.ILogger|idLogging::ILogger]] : « id » + journal + « logger »
+- [[idTCP]] : « id » + « tcp »
+- [[idUDP]] : « id » + « udp »
+- [[IFadeDoneCallback]] : fondu + « done » + rappel
+- [[IForEachDynamicIdleInDir]] : pour + « each » + dynamique + inactivité + dans + direction
+- [[IFormFactory]] : fiche + fabrique
+- [[IFormFactory.IFactoryVisitor|IFormFactory::IFactoryVisitor]] : fiche + fabrique + parcours
+- [[IFrobberListener]] : « frobber » + écoute
+- [[IGamebryoSequenceGeneratorHolderSingleton]] : « gamebryo » + « sequence » + « generator » + support + « singleton »
+- [[IGCQueue]] : « igc » + file d'attente
+- [[IgnoredBlockedManager]] : « ignored » + bloqué + gestion
+- [[IiStateTaggingListenerSingleton]] : « ii » + état + « tagging » + écoute + « singleton »
+- [[IJSONSerializer]] : « ijson » + « serializer »
+- [[IKeywordFormBase]] : mot-clé + fiche + base
+- [[ImageFixtureEvent_DemandImage]] : image + « fixture » + événement + « demand »
+- [[ImageFixtureEvent_RegisterImage]] : image + « fixture » + événement + « register »
+- [[ImageFixtureEvent_UnregisterImage]] : image + « fixture » + événement + « unregister »
+- [[ImageFixtureManager]] : image + « fixture » + gestion
+- [[IMemoryHeap]] : mémoire + « heap »
+- [[IMemoryManagerFile]] : mémoire + gestion + fichier
+- [[IMemoryManagerFileFactory]] : mémoire + gestion + fichier + fabrique
+- [[IMemoryStore]] : mémoire + boutique
+- [[IMemoryStoreBase]] : mémoire + boutique + base
+- [[IMessageBoxCallback]] : message + boîte + rappel
+- [[ImGuiAtomicMods]] : « im » + interface + « atomic » + modifications
+- [[ImGuiBNetTracker]] : « im » + interface + réseau + « tracker »
+- [[ImGuiEntitlements]] : « im » + interface + droit d'accès (boutique)
+- [[ImGuiFalloutWorlds]] : « im » + interface + « fallout » + monde
+- [[ImGuiFalloutWorldsCGMEditor]] : « im » + interface + « fallout » + monde + « cgm » + « editor »
+- [[ImGuiHitData]] : « im » + interface + coup reçu/donné + données
+- [[ImGuiJira]] : « im » + interface + « jira »
+- [[ImGuiSocialSystems]] : « im » + interface + social + système
+- [[ImGuiUIState]] : « im » + interface + état
+- [[IMultiActivateUser]] : « multi » + activer + « user »
+- [[INavmeshSearchFilterSet]] : zone de marche + recherche + filtre + définir
+- [[IndividualClipAnimationSpeedContour]] : « individual » + chargeur/coupe + animation + vitesse + « contour »
+- [[INIPrefSettingCollection]] : « ini » + « pref » + « setting » + « collection »
+- [[INISettingCollection]] : « ini » + « setting » + « collection »
+- [[InitActionI]] : « init » + action
+- [[InitialLoadListener]] : initial + chargement + écoute
+- [[InputEvent]] : entrée + événement
+- [[inspectItem]] : inspecter + objet
+- [[InstancedCellManager]] : « instanced » + cellule du monde + gestion
+- [[InterpolatorComponent]] : « interpolator » + composant
+- [[InterruptCastHandler]] : interruption + lancer + gestion
+- [[IntSeenData]] : « int » + vu + données
+- [[Inventory3DManager]] : inventaire + gestion
+- [[InventoryContraptionBehavior]] : inventaire + « contraption » + comportement
+- [[InventoryScoringFunctor]] : inventaire + « scoring » + petite fonction
+- [[InventoryUpdateData]] : inventaire + mise à jour + données
+- [[InventoryUserUIInterface]] : inventaire + « user » + interface + « interface »
+- [[InvSortRequestPayload]] : « inv » + tri + demande + « payload »
+- [[IOManager]] : « io » + gestion
+- [[IOManagerThread]] : « io » + gestion + fil d'exécution
+- [[IOSystemTask]] : « io » + système + tâche
+- [[IOTask]] : « io » + tâche
+- [[IPackageData]] : comportement d'IA + données
+- [[IPackageDataTypeCheck]] : comportement d'IA + données + type + vérification
+- [[IPipelineStageInterface]] : « pipeline » + « stage » + « interface »
+- [[IPostAnimationChannelUpdateFunctor]] : après + animation + canal + mise à jour + petite fonction
+- [[IProcedure]] : comportement d'IA
+- [[IProcedureTreeExecState]] : comportement d'IA + arbre + en cours + état
+- [[IProcedureTreeItem]] : comportement d'IA + arbre + objet
+- [[IProcedureTreeVisitor]] : comportement d'IA + arbre + parcours
+- [[IRaceSubGraphDataFunctor]] : race + « sub » + graphe + données + petite fonction
+- [[IronSightsState]] : mire métallique + viseur + état
+- [[iSelectedQuestData]] : sélectionné + quête + données
+- [[ISelectIdleFilter]] : sélection + inactivité + filtre
+- [[ISmoothingRayValidator]] : lissage + rayon + « validator »
+- [[IStateMachineCallbackSingleton]] : état + machine + rappel + « singleton »
+- [[IStaticAvoidNodeManager]] : fixe + éviter + nœud + gestion
+- [[IStringForwarder]] : texte + « forwarder »
+- [[ISynchronizedAnimationSingleton]] : « synchronized » + animation + « singleton »
+- [[ITweenerNodeFollowerSetup]] : « tweener » + nœud + compagnon + « setup »
+- [[IUIDataPayload]] : « iui » + données + « payload »
+- [[IUIMessageData]] : « iui » + message + données
+- [[IUIValue]] : « iui » + valeur
+- [[IVisitProcedures]] : « visit » + comportement d'IA
+- [[Jira.AuthenticatedInterface|Jira::AuthenticatedInterface]] : « jira » + « authenticated » + « interface »
+- [[Jira.ClientInterface|Jira::ClientInterface]] : « jira » + client + « interface »
+- [[JobListManager.ServingThread|JobListManager::ServingThread]] : tâche + liste + gestion + « serving » + fil d'exécution
+- [[Json.BuiltStyledStreamWriter|Json::BuiltStyledStreamWriter]] : « json » + « built » + « styled » + flux + « writer »
+- [[Json.CharReader|Json::CharReader]] : « json » + personnage + « reader »
+- [[Json.CharReader.Factory|Json::CharReader::Factory]] : « json » + personnage + « reader » + fabrique
+- [[Json.CharReaderBuilder|Json::CharReaderBuilder]] : « json » + personnage + « reader » + construction
+- [[Json.Exception|Json::Exception]] : « json » + « exception »
+- [[Json.FastWriter|Json::FastWriter]] : « json » + rapide + « writer »
+- [[Json.LogicError|Json::LogicError]] : « json » + « logic » + erreur
+- [[Json.OurCharReader|Json::OurCharReader]] : « json » + « our » + personnage + « reader »
+- [[Json.RuntimeError|Json::RuntimeError]] : « json » + « runtime » + erreur
+- [[Json.StreamWriter|Json::StreamWriter]] : « json » + flux + « writer »
+- [[Json.StreamWriter.Factory|Json::StreamWriter::Factory]] : « json » + flux + « writer » + fabrique
+- [[Json.StreamWriterBuilder|Json::StreamWriterBuilder]] : « json » + flux + « writer » + construction
+- [[Json.StyledWriter|Json::StyledWriter]] : « json » + « styled » + « writer »
+- [[Json.Writer|Json::Writer]] : « json » + « writer »
+- [[JumpAnimEventHandler]] : saut + animation + événement + gestion
+- [[JumpHandler]] : saut + gestion
+- [[KillMoveEndHandler]] : élimination + déplacer + fin + gestion
+- [[KillMoveStartHandler]] : élimination + déplacer + début + gestion
+- [[KinectEvent]] : « kinect » + événement
+- [[KnockdownHandler]] : mise à terre + gestion
+- [[KnockdownTargetHandler]] : mise à terre + cible + gestion
+- [[LabelSelectorPayload]] : « label » + choix + « payload »
+- [[LargestAreaFunctor]] : « largest » + zone + petite fonction
+- [[LeveledObjectUserData]] : selon le niveau + objet + « user » + données
+- [[LifeStateData]] : « life » + état + données
+- [[ListBox]] : liste + boîte
+- [[LoadedAreaBound]] : chargé + zone + « bound »
+- [[LoadedAreaManager]] : chargé + zone + gestion
+- [[LoadFileSerializer]] : chargement + fichier + « serializer »
+- [[LoadoutDataManager]] : « loadout » + données + gestion
+- [[LoadStorageWrapper]] : chargement + « storage » + enveloppe
+- [[LobbyMemberMessages.LobbyMessage|LobbyMemberMessages::LobbyMessage]] : « lobby » + membre + message
+- [[LobbyMemberMessages.RequestTeamInviteLobbyMessage|LobbyMemberMessages::RequestTeamInviteLobbyMessage]] : « lobby » + membre + message + demande + équipe + invitation
+- [[LobbyMemberMessages.SendBabylonTeammateAlreadyInWorldLobbyMessage|LobbyMemberMessages::SendBabylonTeammateAlreadyInWorldLobbyMessage]] : « lobby » + membre + message + « send » + Babylon (mode de jeu) + coéquipier + déjà + dans + monde
+- [[LobbyMemberMessages.SendInviteTimedOutMessage|LobbyMemberMessages::SendInviteTimedOutMessage]] : « lobby » + membre + message + « send » + invitation + « timed » + sortie
+- [[LobbyMemberMessages.SendPermissionsKeyLobbyMessage|LobbyMemberMessages::SendPermissionsKeyLobbyMessage]] : « lobby » + membre + message + « send » + permission + touche/clé
+- [[LobbyMemberMessages.SendPermissionsKeyResultLobbyMessage|LobbyMemberMessages::SendPermissionsKeyResultLobbyMessage]] : « lobby » + membre + message + « send » + permission + touche/clé + résultat
+- [[LobbyMemberMessages.SendRevokePermissionsKeyLobbyMessage|LobbyMemberMessages::SendRevokePermissionsKeyLobbyMessage]] : « lobby » + membre + message + « send » + « revoke » + permission + touche/clé
+- [[LobbyMemberMessages.SendRevokePermissionsKeyResultLobbyMessage|LobbyMemberMessages::SendRevokePermissionsKeyResultLobbyMessage]] : « lobby » + membre + message + « send » + « revoke » + permission + touche/clé + résultat
+- [[LobbyMemberMessages.SendWorldJoinInviteLobbyMessage|LobbyMemberMessages::SendWorldJoinInviteLobbyMessage]] : « lobby » + membre + message + « send » + monde + rejoindre + invitation
+- [[LobbyMemberMessages.SendWorldJoinInviteResponseLobbyMessage|LobbyMemberMessages::SendWorldJoinInviteResponseLobbyMessage]] : « lobby » + membre + message + « send » + monde + rejoindre + invitation + réponse
+- [[LobbyMemberMessages.UpdatePresenceInformationMessage|LobbyMemberMessages::UpdatePresenceInformationMessage]] : « lobby » + membre + message + mise à jour + « presence » + « information »
+- [[LobbyOperation]] : « lobby » + « operation »
+- [[LobbyTeamData]] : « lobby » + équipe + données
+- [[LocationData]] : lieu + données
+- [[logging.BGSMessageHandlerDebugOutput|logging::BGSMessageHandlerDebugOutput]] : journal + message + gestion + test/débogage + sortie
+- [[logging.BGSMessageHandlerOutput|logging::BGSMessageHandlerOutput]] : journal + message + gestion + sortie
+- [[logging.BSFreqFilterOutput|logging::BSFreqFilterOutput]] : journal + « freq » + filtre + sortie
+- [[logging.BSLogOutput|logging::BSLogOutput]] : journal + sortie
+- [[logging.ConsoleLogOutput|logging::ConsoleLogOutput]] : journal + console + sortie
+- [[logging.DejaLogOutput|logging::DejaLogOutput]] : journal + « deja » + sortie
+- [[logging.FileLogOutput|logging::FileLogOutput]] : journal + fichier + sortie
+- [[logging.JsonLogFormatter|logging::JsonLogFormatter]] : journal + « json » + « formatter »
+- [[logging.LogFormatter|logging::LogFormatter]] : journal + « formatter »
+- [[logging.LogOutput|logging::LogOutput]] : journal + sortie
+- [[logging.MultiLogOutput|logging::MultiLogOutput]] : journal + « multi » + sortie
+- [[logging.NullLogOutput|logging::NullLogOutput]] : journal + « null » + sortie
+- [[logging.PassThruLogFormatter|logging::PassThruLogFormatter]] : journal + passe + « thru » + « formatter »
+- [[logging.StandardLogFormatter|logging::StandardLogFormatter]] : journal + standard + « formatter »
+- [[logging.TcpLogOutput|logging::TcpLogOutput]] : journal + « tcp » + sortie
+- [[logging.TextCallbackLogOutput|logging::TextCallbackLogOutput]] : journal + texte + rappel + sortie
+- [[logging.TextLogOutput|logging::TextLogOutput]] : journal + texte + sortie
+- [[Login_acceptLegalDoc]] : connexion + accepter + « legal » + « doc »
+- [[Login_attemptLinked]] : connexion + « attempt » + « linked »
+- [[Login_attemptLogin]] : connexion + « attempt »
+- [[Login_createQuickAccount]] : connexion + créer + rapide + « account »
+- [[Login_rejectLegalDoc]] : connexion + refus + « legal » + « doc »
+- [[LoginLegalArrayData]] : connexion + « legal » + tableau + données
+- [[LoginMessageCallback]] : connexion + message + rappel
+- [[LogOverlayInternal.PapyrusLogOverlay|LogOverlayInternal::PapyrusLogOverlay]] : journal + superposition + interne + « papyrus »
+- [[LongestDurationFunctor]] : « longest » + durée + petite fonction
+- [[LookHandler]] : regard + gestion
+- [[LooksInputRepeatHandler]] : apparence + entrée + répétition + gestion
+- [[LoopingActivateHandler]] : « looping » + activer + gestion
+- [[LuaTerminalOverlay]] : « lua » + terminal + superposition
+- [[Main]] : principal
+- [[MainSinks.DoorObstacleAdapter|MainSinks::DoorObstacleAdapter]] : principal + « sinks » + porte + obstacle + « adapter »
+- [[MarkerSelectionChangeEvent]] : marqueur + sélection + changement + événement
+- [[MarkerSelectionEvent]] : marqueur + sélection + événement
+- [[MeleeThrowHandler]] : corps à corps + lancer + gestion
+- [[MemoryHeap]] : mémoire + « heap »
+- [[MemoryManagement.PMPEventSource|MemoryManagement::PMPEventSource]] : mémoire + « management » + « pmp » + événement + source
+- [[MemoryManagerFile]] : mémoire + gestion + fichier
+- [[MessageBoxData]] : message + boîte + données
+- [[MessageBoxLambdaCallback]] : message + boîte + « lambda » + rappel
+- [[MessageBoxNetwork.ScriptMessageBoxCallback|MessageBoxNetwork::ScriptMessageBoxCallback]] : message + boîte + réseau + script + rappel
+- [[MiscStatManager.FindStatByCRC|MiscStatManager::FindStatByCRC]] : divers + statistique + gestion + trouver + par + « crc »
+- [[MiscStatManager.IMiscStatVisitor|MiscStatManager::IMiscStatVisitor]] : divers + statistique + gestion + parcours
+- [[MobIterOperator]] : « mob » + « iter » + « operator »
+- [[ModelLoader]] : modèle + « loader »
+- [[ModManager_Priv.AsyncModRequest|ModManager_Priv::AsyncModRequest]] : modification + gestion + « priv » + « async » + demande
+- [[ModManager_Priv.CategorySearchRequest|ModManager_Priv::CategorySearchRequest]] : modification + gestion + « priv » + catégorie + recherche + demande
+- [[ModManager_Priv.CloseModManager_ConfirmCallback|ModManager_Priv::CloseModManager_ConfirmCallback]] : modification + gestion + « priv » + proche/fermer + confirmation + rappel
+- [[ModManager_Priv.DeleteAllMods_ConfirmCallback|ModManager_Priv::DeleteAllMods_ConfirmCallback]] : modification + gestion + « priv » + supprimer + tout + modifications + confirmation + rappel
+- [[ModManager_Priv.DeleteLibraryMod_ConfirmCallback|ModManager_Priv::DeleteLibraryMod_ConfirmCallback]] : modification + gestion + « priv » + supprimer + « library » + confirmation + rappel
+- [[ModManager_Priv.DeleteMod_ConfirmCallback|ModManager_Priv::DeleteMod_ConfirmCallback]] : modification + gestion + « priv » + supprimer + confirmation + rappel
+- [[ModManager_Priv.DownloadImageRequest|ModManager_Priv::DownloadImageRequest]] : modification + gestion + « priv » + téléchargement + image + demande
+- [[ModManager_Priv.DownloadModRequest|ModManager_Priv::DownloadModRequest]] : modification + gestion + « priv » + téléchargement + demande
+- [[ModManager_Priv.GetDetailsRequest|ModManager_Priv::GetDetailsRequest]] : modification + gestion + « priv » + obtenir + « details » + demande
+- [[ModManager_Priv.ModsChanged_ConfirmResetCallback|ModManager_Priv::ModsChanged_ConfirmResetCallback]] : modification + gestion + « priv » + modifications + « changed » + confirmation + remise à zéro + rappel
+- [[ModManager_Priv.ReportMod_CategoryCallback|ModManager_Priv::ReportMod_CategoryCallback]] : modification + gestion + « priv » + « report » + catégorie + rappel
+- [[ModManager_Priv.ReportMod_ConfirmCallback|ModManager_Priv::ReportMod_ConfirmCallback]] : modification + gestion + « priv » + « report » + confirmation + rappel
+- [[Moon]] : « moon »
+- [[MotdData]] : « motd » + données
+- [[MotdManager]] : « motd » + gestion
+- [[MotionDrivenHandler]] : mouvement + « driven » + gestion
+- [[MountDismountEndHandler]] : monture + « dismount » + fin + gestion
+- [[MountInteraction]] : monture + interaction
+- [[MouseMoveEvent]] : souris + déplacer + événement
+- [[Movie]] : « movie »
+- [[MPSTab]] : « mps » + onglet
+- [[MultiActivateManager]] : « multi » + activer + gestion
+- [[MutableStringUIValue]] : « mutable » + texte + interface + valeur
+- [[NavmeshDebugManager]] : zone de marche + test/débogage + gestion
+- [[net.AsyncNetworkSessionManager|net::AsyncNetworkSessionManager]] : réseau + « async » + session + gestion
+- [[net.BadRequestError|net::BadRequestError]] : réseau + « bad » + demande + erreur
+- [[net.BandwidthSource|net::BandwidthSource]] : réseau + « bandwidth » + source
+- [[net.BaseNetworkSessionManager|net::BaseNetworkSessionManager]] : réseau + base + session + gestion
+- [[net.BasicNetworkConnection|net::BasicNetworkConnection]] : réseau + « basic » + connexion
+- [[net.BasicNetworkSession|net::BasicNetworkSession]] : réseau + « basic » + session
+- [[net.BasicNetworkSessionManager|net::BasicNetworkSessionManager]] : réseau + « basic » + session + gestion
+- [[net.BitMsgWriter|net::BitMsgWriter]] : réseau + « bit » + message + « writer »
+- [[net.Client|net::Client]] : réseau + client
+- [[net.Component|net::Component]] : réseau + composant
+- [[net.CVarBase|net::CVarBase]] : réseau + « var » + base
+- [[net.DefaultStorage|net::DefaultStorage]] : réseau + par défaut + « storage »
+- [[net.DelayedNetworkSession|net::DelayedNetworkSession]] : réseau + « delayed » + session
+- [[net.detail.IBlockAllocator|net::detail::IBlockAllocator]] : réseau + « detail » + blocage + « allocator »
+- [[net.DuplicateKeyError|net::DuplicateKeyError]] : réseau + copie + touche/clé + erreur
+- [[net.Entity|net::Entity]] : réseau + « entity »
+- [[net.EntityInterface|net::EntityInterface]] : réseau + « entity » + « interface »
+- [[net.Exception|net::Exception]] : réseau + « exception »
+- [[net.Host|net::Host]] : réseau + « host »
+- [[net.IllegalDataError|net::IllegalDataError]] : réseau + « illegal » + données + erreur
+- [[net.InternalAuthComponent|net::InternalAuthComponent]] : réseau + interne + « auth » + composant
+- [[net.InternalAuthStubDeleteComponent|net::InternalAuthStubDeleteComponent]] : réseau + interne + « auth » + « stub » + supprimer + composant
+- [[net.InternalClient|net::InternalClient]] : réseau + interne + client
+- [[net.InternalComponentBase|net::InternalComponentBase]] : réseau + interne + composant + base
+- [[net.InternalEntity.StubDeleteComponent|net::InternalEntity::StubDeleteComponent]] : réseau + interne + « entity » + « stub » + supprimer + composant
+- [[net.InternalHost|net::InternalHost]] : réseau + interne + « host »
+- [[net.InternalNonAuthComponent|net::InternalNonAuthComponent]] : réseau + interne + non + « auth » + composant
+- [[net.InternalPeer|net::InternalPeer]] : réseau + interne + « peer »
+- [[net.InternalStateError|net::InternalStateError]] : réseau + interne + état + erreur
+- [[net.IPreNetReceiveListener|net::IPreNetReceiveListener]] : réseau + avant + « receive » + écoute
+- [[net.IPreNetSendListener|net::IPreNetSendListener]] : réseau + avant + « send » + écoute
+- [[net.LobbyPort|net::LobbyPort]] : réseau + « lobby » + « port »
+- [[net.LossyNetworkSession|net::LossyNetworkSession]] : réseau + « lossy » + session
+- [[net.NetworkConnection|net::NetworkConnection]] : réseau + connexion
+- [[net.NetworkConnectionConsumer|net::NetworkConnectionConsumer]] : réseau + connexion + « consumer »
+- [[net.NetworkSession|net::NetworkSession]] : réseau + session
+- [[net.NetworkSessionManager|net::NetworkSessionManager]] : réseau + session + gestion
+- [[net.openssl.EncryptedNetworkSession|net::openssl::EncryptedNetworkSession]] : réseau + « openssl » + « encrypted » + session
+- [[net.OverflowError|net::OverflowError]] : réseau + « overflow » + erreur
+- [[net.SpammyNetworkSession|net::SpammyNetworkSession]] : réseau + « spammy » + session
+- [[net.SpatialPartition|net::SpatialPartition]] : réseau + « spatial » + « partition »
+- [[net.UdpLobbyPort|net::UdpLobbyPort]] : réseau + « udp » + « lobby » + « port »
+- [[NetworkComponent]] : réseau + composant
+- [[Networked_UIEvent]] : « networked » + interface + événement
+- [[NetworkedPhysicsImpulseManager]] : « networked » + physique + impulsion + gestion
+- [[NetworkedUIEventModel]] : « networked » + interface + événement + modèle
+- [[NetworkEntity]] : réseau + « entity »
+- [[NetworkEntityManager]] : réseau + « entity » + gestion
+- [[NetworkOperation.ThreadExecContext.IRecordedCommand|NetworkOperation::ThreadExecContext::IRecordedCommand]] : réseau + « operation » + fil d'exécution + en cours + contexte + « recorded » + commande
+- [[NetworkQuest]] : réseau + quête
+- [[NetworkQuestManager]] : réseau + quête + gestion
+- [[NEW_REFR_DATA]] : nouveau + objet placé + données
+- [[NonRefrNetworkEntity]] : non + objet placé + réseau + « entity »
+- [[NPCAttachHandler]] : PNJ + attacher + gestion
+- [[NPCDetachHandler]] : PNJ + détacher + gestion
+- [[nsWS_Caravan.MessageData|nsWS_Caravan::MessageData]] : « ns » + « ws » + « caravan » + message + données
+- [[ObjectListItem]] : objet + liste
+- [[ObjectREFRNetworkEntity]] : objet + objet placé + réseau + « entity »
+- [[ObjectREFRNetworkEntityComponent]] : objet + objet placé + réseau + « entity » + composant
+- [[ObstacleTaskData]] : obstacle + tâche + données
+- [[oldTagfileProvider.Bundle2014|oldTagfileProvider::Bundle2014]] : « old » + « tagfile » + « provider » + « bundle » + « 2014 »
+- [[oldTagfileProvider.OldTagfileArrayImpl|oldTagfileProvider::OldTagfileArrayImpl]] : « old » + « tagfile » + « provider » + tableau + « impl »
+- [[oldTagfileProvider.OldTagfileHomogenousArrayImpl|oldTagfileProvider::OldTagfileHomogenousArrayImpl]] : « old » + « tagfile » + « provider » + « homogenous » + tableau + « impl »
+- [[oldTagfileProvider.OldTagfilePointerImpl|oldTagfileProvider::OldTagfilePointerImpl]] : « old » + « tagfile » + « provider » + « pointer » + « impl »
+- [[OnChallengeTrackedEvent]] : actif/sur + défi + « tracked » + événement
+- [[onDialogueSelect]] : actif/sur + dialogue + sélection
+- [[onListAccept]] : actif/sur + liste + accepter
+- [[onPlaceBounty]] : actif/sur + placer + prime
+- [[OnResendVerification]] : actif/sur + « resend » + « verification »
+- [[OnSettingChanged]] : actif/sur + « setting » + « changed »
+- [[OnSettingChangedFailed]] : actif/sur + « setting » + « changed » + échoué
+- [[OnSettingsReset]] : actif/sur + réglages + remise à zéro
+- [[OpenPhotoModeEvent]] : ouvrir + photo + mode + événement
+- [[OpenSettings]] : ouvrir + réglages
+- [[OperationFunctor]] : « operation » + petite fonction
+- [[OwnedController]] : possédé + contrôleur
+- [[PackageCreator]] : comportement d'IA + « creator »
+- [[PackageList.IPackageVisitor|PackageList::IPackageVisitor]] : comportement d'IA + liste + parcours
+- [[PackageLocation]] : comportement d'IA + lieu
+- [[PairedStopHandler]] : à deux + arrêt + gestion
+- [[PapyrusLogDataStore]] : « papyrus » + journal + données + boutique
+- [[PapyrusStatsInternal.GraphTab|PapyrusStatsInternal::GraphTab]] : « papyrus » + statistiques + interne + graphe + onglet
+- [[PapyrusStatsInternal.PapyrusStatsOverlay|PapyrusStatsInternal::PapyrusStatsOverlay]] : « papyrus » + statistiques + interne + superposition
+- [[PassengerInteraction]] : « passenger » + interaction
+- [[PassThroughSpeedContour]] : passe + « through » + vitesse + « contour »
+- [[PerfMetricHandler]] : performance + « metric » + gestion
+- [[PerformActivationHandler]] : « perform » + « activation » + gestion
+- [[PerformOpFunc]] : « perform » + « op » + « func »
+- [[PickNewIdleHandler]] : choix + nouveau + inactivité + gestion
+- [[PitchOverrideEndHandler]] : inclinaison/hauteur du son + remplacer + fin + gestion
+- [[PitchOverrideStartHandler]] : inclinaison/hauteur du son + remplacer + début + gestion
+- [[PlatformSessionManager]] : plateforme + session + gestion
+- [[PolyOverlay]] : « poly » + superposition
+- [[PostAttachActionsFunctor]] : après + attacher + action + petite fonction
+- [[PowerArmor.ActiveArmor|PowerArmor::ActiveArmor]] : puissance + armure + actif
+- [[PowerArmor.ClientActiveArmor|PowerArmor::ClientActiveArmor]] : puissance + armure + client + actif
+- [[PowerContraptionBehavior]] : puissance + « contraption » + comportement
+- [[Precipitation]] : « precipitation »
+- [[PurchaseCompleteData]] : achat + terminé + données
+- [[PvpEventData]] : joueur contre joueur + événement + données
+- [[QuestDispenserTracker]] : quête + « dispenser » + « tracker »
+- [[QuestInstanceTextTask]] : quête + en cours + texte + tâche
+- [[QuestOverlay]] : quête + superposition
+- [[QuestTab]] : quête + onglet
+- [[QueuedFile]] : en attente + fichier
+- [[QueuedHead]] : en attente + tête
+- [[QueuedModel]] : en attente + modèle
+- [[QueuedNamedFile]] : en attente + « named » + fichier
+- [[QueuedPromoteLargeReferencesTask]] : en attente + « promote » + grand + référence + tâche
+- [[QueuedPromoteQuestTask]] : en attente + « promote » + quête + tâche
+- [[QueuedPromoteReferencesTask]] : en attente + « promote » + référence + tâche
+- [[QueuedQuestTab]] : en attente + quête + onglet
+- [[QueuedReference]] : en attente + référence
+- [[QueuedTree]] : en attente + arbre
+- [[QuickPlayActivitySpaceComponent]] : rapide + jouer + « activity » + espace + composant
+- [[QuickPlayBabylonDataComponent]] : rapide + jouer + Babylon (mode de jeu) + données + composant
+- [[QuickPlayBabylonFacadeComponent]] : rapide + jouer + Babylon (mode de jeu) + « facade » + composant
+- [[QuickPlayClockComponent]] : rapide + jouer + « clock » + composant
+- [[QuickPlayContext]] : rapide + jouer + contexte
+- [[QuickPlayContextComponent]] : rapide + jouer + contexte + composant
+- [[QuickPlayMapVotingComponent]] : rapide + jouer + carte + « voting » + composant
+- [[QuickPlayNukeSchedulerComponent]] : rapide + jouer + bombe nucléaire + « scheduler » + composant
+- [[QuickPlayPrivateBabylonDataComponent]] : rapide + jouer + « private » + Babylon (mode de jeu) + données + composant
+- [[QuickPlaySpawnPickerComponent]] : rapide + jouer + apparition + « picker » + composant
+- [[QuickPlaySpectatorComponent]] : rapide + jouer + spectateur + composant
+- [[QuickPlayStagingAreaComponent]] : rapide + jouer + « staging » + zone + composant
+- [[QuickPlayTeamComponent]] : rapide + jouer + équipe + composant
+- [[RadialManager]] : « radial » + gestion
+- [[RadialSlotItem]] : « radial » + « slot » + objet
+- [[RadioFileComponent]] : radio + fichier + composant
+- [[RadioReceiverComponent]] : radio + « receiver » + composant
+- [[RadioReceiverOpenCloseEventListener]] : radio + « receiver » + ouvrir + proche/fermer + événement + écoute
+- [[RagdollAndGetUpHandler]] : « ragdoll » + et + obtenir + haut + gestion
+- [[RagdollFurnitureModifier]] : « ragdoll » + meuble + modificateur
+- [[RagdollStartHandler]] : « ragdoll » + début + gestion
+- [[ReadyStateChangeHandler]] : prêt + état + changement + gestion
+- [[RecentActivityData_ExecuteAction]] : « recent » + « activity » + données + « execute » + action
+- [[RecentActivityData_TabChange]] : « recent » + « activity » + données + onglet + changement
+- [[RecoilStopHandler]] : recul + arrêt + gestion
+- [[ReEquipper]] : « re » + « equipper »
+- [[ReevaluateGraphStateHandler]] : « reevaluate » + graphe + état + gestion
+- [[RefAttachTechniqueInput]] : objet placé + attacher + « technique » + entrée
+- [[RefHandleUIData]] : objet placé + référence + interface + données
+- [[ReflectStrings]] : « reflect » + texte
+- [[RefreshWorldTypeListCallback]] : actualiser + monde + type + liste + rappel
+- [[REFREventCallbacks.IEventCallback|REFREventCallbacks::IEventCallback]] : objet placé + événement + rappel
+- [[REFREventCallbacks.IEventCallbackFactory|REFREventCallbacks::IEventCallbackFactory]] : objet placé + événement + rappel + fabrique
+- [[RefrInteraction]] : objet placé + interaction
+- [[RegSettingCollection]] : « reg » + « setting » + « collection »
+- [[Reimport_ConfirmCallback]] : « reimport » + confirmation + rappel
+- [[RelaxedStateChangeHandler]] : « relaxed » + état + changement + gestion
+- [[ReloadCompleteHandler]] : rechargement + terminé + gestion
+- [[ReloadStateChangeHandler]] : rechargement + état + changement + gestion
+- [[RemoveDecorateItemInSlot]] : retirer + « decorate » + objet + dans + « slot »
+- [[RemoveRagdollHandler]] : retirer + « ragdoll » + gestion
+- [[ReputationDeltaConsumedEvent]] : « reputation » + écart + « consumed » + événement
+- [[requestExit]] : demande + sortie
+- [[RequestInputMappings]] : demande + entrée + correspondance
+- [[requestSkipDialogue]] : demande + passer + dialogue
+- [[Reset3DMobIterator]] : remise à zéro + « mob » + « iterator »
+- [[Reset_ConfirmCallback]] : remise à zéro + confirmation + rappel
+- [[ResuscitateListener]] : « resuscitate » + écoute
+- [[RetryEditDescription]] : réessayer + « edit » + description
+- [[RetryEditName]] : réessayer + « edit » + nom
+- [[ReviveHandler]] : réanimation + gestion
+- [[RunHandler]] : course + gestion
+- [[RunningQuestTab]] : course + quête + onglet
+- [[SAMPLEOverlay]] : « sample » + superposition
+- [[SandManKillHandler]] : « sand » + « man » + élimination + gestion
+- [[SaveControls]] : sauvegarde + commandes
+- [[SaveFileSerializer]] : sauvegarde + fichier + « serializer »
+- [[SaveSettings]] : sauvegarde + réglages
+- [[SaveStorageWrapper]] : sauvegarde + « storage » + enveloppe
+- [[ScaleformFile.MemoryFile|ScaleformFile::MemoryFile]] : « scaleform » + fichier + mémoire
+- [[SceneGraphOverlay]] : scène + graphe + superposition
+- [[ScrapHeap]] : recyclage/ferraille + « heap »
+- [[ScreenResolutionData]] : écran + résolution + données
+- [[ScreenshotHandler]] : capture d'écran + gestion
+- [[SeasonManager]] : saison + gestion
+- [[secureTradeHighlightItem]] : sécurisé + échange + surbrillance + objet
+- [[secureTradeSortList]] : sécurisé + échange + tri + liste
+- [[SeenData]] : vu + données
+- [[Setting]] : « setting »
+- [[SettingDataProvider]] : « setting » + données + « provider »
+- [[SettingsCategoryDataProvider]] : réglages + catégorie + données + « provider »
+- [[ShapeMemoryUsage]] : forme + mémoire + usage
+- [[ShowDialogueHistoryEvent]] : afficher + dialogue + historique + événement
+- [[ShowError_ItemTooHeavy]] : afficher + erreur + objet + trop + lourd
+- [[SightedStateChangeHandler]] : au viseur + état + changement + gestion
+- [[SIM_Close]] : « sim » + proche/fermer
+- [[SIM_InviteToTeam]] : « sim » + invitation + vers + équipe
+- [[SimpleAnimationGraphManagerHolder]] : « simple » + animation + graphe + gestion + support
+- [[SimpleAnimationGraphManagerLoadingTask]] : « simple » + animation + graphe + gestion + chargement + tâche
+- [[Sky]] : ciel
+- [[SkyNetworkEntity]] : ciel + réseau + « entity »
+- [[SkyObject]] : ciel + objet
+- [[SkyStaticFindFunctor]] : ciel + fixe + trouver + petite fonction
+- [[SlotItemPayload]] : « slot » + objet + « payload »
+- [[SneakHandler]] : discrétion + gestion
+- [[SneakStateChangeHandler]] : discrétion + état + changement + gestion
+- [[SocialData_ChangePublicTeamType]] : social + données + changement + public + équipe + type
+- [[SocialData_CreatePublicTeam]] : social + données + créer + public + équipe
+- [[SocialData_FriendRequestResponse]] : social + données + ami + demande + réponse
+- [[SocialData_FriendSearchSubmit]] : social + données + ami + recherche + « submit »
+- [[SocialData_JoinPublicTeam]] : social + données + rejoindre + public + équipe
+- [[SocialData_RemoveFriend]] : social + données + retirer + ami
+- [[SocialData_SendFriendRequest]] : social + données + « send » + ami + demande
+- [[SocialData_TabChanged]] : social + données + onglet + « changed »
+- [[SocialNotification_Hidden]] : social + notification + « hidden »
+- [[SocialNotification_PlatformChange]] : social + notification + plateforme + changement
+- [[SocialNotification_Shown]] : social + notification + « shown »
+- [[SocialNotificationModel]] : social + notification + modèle
+- [[SocialNotificationModel.NotificationEvent|SocialNotificationModel::NotificationEvent]] : social + notification + modèle + événement
+- [[SpeakerNameBillboardPosData]] : « speaker » + nom + « billboard » + position + données
+- [[SpecialBuildsLoadBuildEvent]] : spécial + construction + chargement + événement
+- [[SpecialBuildsRenameBuildEvent]] : spécial + construction + « rename » + événement
+- [[SpecialBuildsResetBuildEvent]] : spécial + construction + remise à zéro + événement
+- [[SpecialBuildsRespecSpecialEvent]] : spécial + construction + redistribution + événement
+- [[SpecialBuildsSaveBuildEvent]] : spécial + construction + sauvegarde + événement
+- [[SpecialBuildsUnlockSlotEvent]] : spécial + construction + déverrouiller + « slot » + événement
+- [[SpecificItemCollector]] : « specific » + objet + collecte
+- [[SpeedSampledAnimationSpeedContour]] : vitesse + « sampled » + animation + « contour »
+- [[SplashGotoBroswer]] : éclaboussure + « goto » + « broswer »
+- [[SplashGotoFO1Purchase]] : éclaboussure + « goto » + « fo » + achat
+- [[SplashGotoStore]] : éclaboussure + « goto » + boutique
+- [[SplashTileInspected]] : éclaboussure + « tile » + « inspected »
+- [[SprintHandler]] : sprint + gestion
+- [[StackTrace.StackTraceTranslate|StackTrace::StackTraceTranslate]] : pile + « trace » + déplacement
+- [[StaggeredStopHandler]] : « staggered » + arrêt + gestion
+- [[StallDetectionThread]] : « stall » + détection + fil d'exécution
+- [[Stars]] : « stars »
+- [[StartFloatingHandler]] : début + flottant + gestion
+- [[startMouseLook]] : début + souris + regard
+- [[StartRemapMode]] : début + « remap » + mode
+- [[StaticAvoidNodeManager]] : fixe + éviter + nœud + gestion
+- [[StaticGraphViewer]] : fixe + graphe + « viewer »
+- [[StatsData]] : statistiques + données
+- [[std._Future_error_category|std::_Future_error_category]] : « std » + « future » + erreur + catégorie
+- [[std._Generic_error_category|std::_Generic_error_category]] : « std » + « generic » + erreur + catégorie
+- [[std._Node_assert|std::_Node_assert]] : « std » + nœud + contrôle interne
+- [[std._Node_back|std::_Node_back]] : « std » + nœud + arrière
+- [[std._Node_base|std::_Node_base]] : « std » + nœud + base
+- [[std._Node_capture|std::_Node_capture]] : « std » + nœud + « capture »
+- [[std._Node_end_group|std::_Node_end_group]] : « std » + nœud + fin + groupe
+- [[std._Node_end_rep|std::_Node_end_rep]] : « std » + nœud + fin + « rep »
+- [[std._Node_endif|std::_Node_endif]] : « std » + nœud + « endif »
+- [[std._Node_if|std::_Node_if]] : « std » + nœud + si
+- [[std._Node_rep|std::_Node_rep]] : « std » + nœud + « rep »
+- [[std._Root_node|std::_Root_node]] : « std » + « root » + nœud
+- [[std._System_error|std::_System_error]] : « std » + système + erreur
+- [[std.bad_cast|std::bad_cast]] : « std » + « bad » + lancer
+- [[std.bad_function_call|std::bad_function_call]] : « std » + « bad » + fonction + « call »
+- [[std.bad_weak_ptr|std::bad_weak_ptr]] : « std » + « bad » + « weak » + « ptr »
+- [[std.domain_error|std::domain_error]] : « std » + « domain » + erreur
+- [[std.exception|std::exception]] : « std » + « exception »
+- [[std.future_error|std::future_error]] : « std » + « future » + erreur
+- [[std.invalid_argument|std::invalid_argument]] : « std » + non valable + « argument »
+- [[std.logic_error|std::logic_error]] : « std » + « logic » + erreur
+- [[std.out_of_range|std::out_of_range]] : « std » + sortie + de + portée
+- [[std.overflow_error|std::overflow_error]] : « std » + « overflow » + erreur
+- [[std.range_error|std::range_error]] : « std » + portée + erreur
+- [[std.runtime_error|std::runtime_error]] : « std » + « runtime » + erreur
+- [[std.system_error|std::system_error]] : « std » + système + erreur
+- [[std.underflow_error|std::underflow_error]] : « std » + « underflow » + erreur
+- [[StickyInitializationParam]] : « sticky » + « initialization » + paramètre
+- [[StimpakExitHandler]] : « stimpak » + sortie + gestion
+- [[stl.bad_optional_access|stl::bad_optional_access]] : « stl » + « bad » + « optional » + accès
+- [[stl.default_thread_pool_worker_collection|stl::default_thread_pool_worker_collection]] : « stl » + par défaut + fil d'exécution + « pool » + « worker » + « collection »
+- [[stl.thread_pool|stl::thread_pool]] : « stl » + fil d'exécution + « pool »
+- [[stl.thread_pool_worker_collection|stl::thread_pool_worker_collection]] : « stl » + fil d'exécution + « pool » + « worker » + « collection »
+- [[StopFloatingHandler]] : arrêt + flottant + gestion
+- [[StoreCategoryChanged]] : boutique + catégorie + « changed »
+- [[StoreCategoryPayload]] : boutique + catégorie + « payload »
+- [[StoreEquipUnequipPayload]] : boutique + équiper + déséquiper + « payload »
+- [[StoreGotoMarketplace]] : boutique + « goto » + « marketplace »
+- [[StoreItemInspectedBeginEvent]] : boutique + objet + « inspected » + début + événement
+- [[StoreItemInspectedBeginPayload]] : boutique + objet + « inspected » + début + « payload »
+- [[StoreItemInspectedEndEvent]] : boutique + objet + « inspected » + fin + événement
+- [[StoreItemInspectedEndPayload]] : boutique + objet + « inspected » + fin + « payload »
+- [[StoreManager]] : boutique + gestion
+- [[StorePurchaseAtomPackPayload]] : boutique + achat + « atom » + « pack » + « payload »
+- [[StorePurchaseClosed]] : boutique + achat + « closed »
+- [[StorePurchaseOpened]] : boutique + achat + « opened »
+- [[StorePurchasePayload]] : boutique + achat + « payload »
+- [[StormZoneComponent]] : tempête + zone + composant
+- [[StringUIValue]] : texte + interface + valeur
+- [[SubgraphAndOffsetDBData]] : « subgraph » + et + décalage + « db » + données
+- [[SubtitleManager]] : sous-titre + gestion
+- [[Sun]] : soleil
+- [[SWFToCodeFunctionHandler]] : interface Flash + vers + « code » + fonction + gestion
+- [[SyncEarlyExitHandler]] : synchronisation + « early » + sortie + gestion
+- [[SynchronizedAnimationSingleton]] : « synchronized » + animation + « singleton »
+- [[SyncQueueObj]] : synchronisation + file d'attente + objet
+- [[TaggedSearchManager]] : « tagged » + recherche + gestion
+- [[TargetAdjustableSetting]] : cible + « adjustable » + « setting »
+- [[TargetEntry]] : cible + entrée
+- [[TBO_InstanceData]] : « tbo » + en cours + données
+- [[TeamManager]] : équipe + gestion
+- [[TeleportDoorSearch]] : téléportation + porte + recherche
+- [[TempLoadGameBuffer]] : « temp » + chargement + jeu + mémoire tampon
+- [[TerminalRunResultsCallback]] : terminal + course + résultats + rappel
+- [[ThirdPersonState]] : troisième + personne + état
+- [[ThreadsTab]] : fil d'exécution + onglet
+- [[ThumbstickEvent]] : « thumbstick » + événement
+- [[TimeAdjustableSetting]] : temps + « adjustable » + « setting »
+- [[TimingOverlay]] : durée + superposition
+- [[ToggleMarkerTrackedEvent]] : « toggle » + marqueur + « tracked » + événement
+- [[TogglePOVHandler]] : « toggle » + « pov » + gestion
+- [[ToggleRunHandler]] : « toggle » + course + gestion
+- [[ToggleSavingEvent]] : « toggle » + « saving » + événement
+- [[TrackMarkerExclusivelyEvent]] : suivi + marqueur + « exclusively » + événement
+- [[transferItem]] : « transfer » + objet
+- [[TransitionState]] : transition + état
+- [[TrapEntry]] : « trap » + entrée
+- [[TrapTargetEntry]] : « trap » + cible + entrée
+- [[TurnInvisibleHandler]] : tourner + « invisible » + gestion
+- [[TurnVisibleHandler]] : tourner + visible + gestion
+- [[type_info]] : type + information
+- [[TypeRegistryTest.Ref|TypeRegistryTest::Ref]] : type + « registry » + test + objet placé
+- [[TypeRegistryTest.TypedefChild|TypeRegistryTest::TypedefChild]] : type + « registry » + test + « typedef » + « child »
+- [[UI]] : interface
+- [[UIBlurManager]] : interface + flou + gestion
+- [[UIDataShuttle]] : interface + données + « shuttle »
+- [[UIDataShuttleConnector]] : interface + données + « shuttle » + « connector »
+- [[UIDataShuttleContainer]] : interface + données + « shuttle » + conteneur
+- [[UIDataShuttleManager_ImGui.Visitor|UIDataShuttleManager_ImGui::Visitor]] : interface + données + « shuttle » + gestion + « im » + parcours
+- [[UIDataShuttleManager_Json.Visitor|UIDataShuttleManager_Json::Visitor]] : interface + données + « shuttle » + gestion + « json » + parcours
+- [[UIDataToFlash]] : interface + données + vers + flash
+- [[UIDebug.AryVisitFunc|UIDebug::AryVisitFunc]] : interface + test/débogage + « ary » + « visit » + « func »
+- [[UIDebug.ObjVisitFunc|UIDebug::ObjVisitFunc]] : interface + test/débogage + objet + « visit » + « func »
+- [[UIEventDispatcher]] : interface + événement + « dispatcher »
+- [[UiFlashBool]] : interface + flash + « bool »
+- [[UiFlashContainer]] : interface + flash + conteneur
+- [[UiFlashData]] : interface + flash + données
+- [[UiFlashFixedString]] : interface + flash + « fixed » + texte
+- [[UiFlashFixedStringCS]] : interface + flash + « fixed » + texte + « cs »
+- [[UiFlashFloat]] : interface + flash + « float »
+- [[UiFlashInt_32]] : interface + flash + « int » + « 32 »
+- [[UiFlashInt_u32]] : interface + flash + « int » + « 32 »
+- [[UiFlashInt_u64]] : interface + flash + « int » + « 64 »
+- [[UiFlashString]] : interface + flash + texte
+- [[UiFlashValue]] : interface + flash + valeur
+- [[UiFlashVisitor]] : interface + flash + parcours
+- [[UIMessage]] : interface + message
+- [[UIntAdjustableSetting]] : « int » + « adjustable » + « setting »
+- [[Umbra.Allocator|Umbra::Allocator]] : « umbra » + « allocator »
+- [[UmbraScrapAllocator]] : « umbra » + recyclage/ferraille + « allocator »
+- [[UncullBoneHandler]] : « uncull » + os + gestion
+- [[UncullFurnitureBoneHandler]] : « uncull » + meuble + os + gestion
+- [[UnitTest.ArrayOfRefPtrs|UnitTest::ArrayOfRefPtrs]] : « unit » + test + tableau + de + objet placé + « ptrs »
+- [[UnitTest.CArrayOfhkArray|UnitTest::CArrayOfhkArray]] : « unit » + test + tableau + « ofhk »
+- [[UnitTest.ClassTest2|UnitTest::ClassTest2]] : « unit » + test + classe
+- [[UnitTest.ClassTest3|UnitTest::ClassTest3]] : « unit » + test + classe
+- [[UnitTest.ClassWithArrayOfClassWithClassWithHashMap|UnitTest::ClassWithArrayOfClassWithClassWithHashMap]] : « unit » + test + classe + avec + tableau + de + « hash » + carte
+- [[UnitTest.ClassWithClassWithHashMap|UnitTest::ClassWithClassWithHashMap]] : « unit » + test + classe + avec + « hash » + carte
+- [[UnitTest.Cloning.CloneFuncWrapper|UnitTest::Cloning::CloneFuncWrapper]] : « unit » + test + « cloning » + « clone » + « func » + enveloppe
+- [[UnitTest.Cloning.Cloner|UnitTest::Cloning::Cloner]] : « unit » + test + « cloning » + « cloner »
+- [[UnitTest.Cloning.SerializeFuncWrapper|UnitTest::Cloning::SerializeFuncWrapper]] : « unit » + test + « cloning » + « serialize » + « func » + enveloppe
+- [[UnitTest.Cloning.Serializer|UnitTest::Cloning::Serializer]] : « unit » + test + « cloning » + « serializer »
+- [[UnitTest.CustomArrayType_Impl|UnitTest::CustomArrayType_Impl]] : « unit » + test + personnalisé + tableau + type + « impl »
+- [[UnitTest.EmbedWithVtable|UnitTest::EmbedWithVtable]] : « unit » + test + « embed » + avec + « vtable »
+- [[UnitTest.EmptyClass0|UnitTest::EmptyClass0]] : « unit » + test + « empty » + classe
+- [[UnitTest.EmptyClass1|UnitTest::EmptyClass1]] : « unit » + test + « empty » + classe
+- [[UnitTest.hkTestRelArray|UnitTest::hkTestRelArray]] : « unit » + test + « hk » + « rel » + tableau
+- [[UnitTest.Interface|UnitTest::Interface]] : « unit » + test + « interface »
+- [[UnitTest.Interface0|UnitTest::Interface0]] : « unit » + test + « interface »
+- [[UnitTest.Interface1|UnitTest::Interface1]] : « unit » + test + « interface »
+- [[UnitTest.InterfaceImpl0|UnitTest::InterfaceImpl0]] : « unit » + test + « interface » + « impl »
+- [[UnitTest.InterfaceImpl1|UnitTest::InterfaceImpl1]] : « unit » + test + « interface » + « impl »
+- [[UnitTest.InterfaceSynthetic|UnitTest::InterfaceSynthetic]] : « unit » + test + « interface » + « synthetic »
+- [[UnitTest.InterfaceUnregistered0|UnitTest::InterfaceUnregistered0]] : « unit » + test + « interface » + « unregistered »
+- [[UnitTest.InterfaceUnregistered1|UnitTest::InterfaceUnregistered1]] : « unit » + test + « interface » + « unregistered »
+- [[UnitTest.MultipleInheritance|UnitTest::MultipleInheritance]] : « unit » + test + plusieurs + « inheritance »
+- [[UnitTest.ObjKey|UnitTest::ObjKey]] : « unit » + test + objet + touche/clé
+- [[UnitTest.Ref0|UnitTest::Ref0]] : « unit » + test + objet placé
+- [[UnitTest.Ref1|UnitTest::Ref1]] : « unit » + test + objet placé
+- [[UnitTest.TestComplicated.NestedRef|UnitTest::TestComplicated::NestedRef]] : « unit » + test + « complicated » + « nested » + objet placé
+- [[UnitTest.TypeVm.Record|UnitTest::TypeVm::Record]] : « unit » + test + type + « vm » + « record »
+- [[UnitTest.UrlObject.Shape|UnitTest::UrlObject::Shape]] : « unit » + test + « url » + objet + forme
+- [[UnitTest.UrlObject.TestGraph|UnitTest::UrlObject::TestGraph]] : « unit » + test + « url » + objet + graphe
+- [[UnitTest.WithEmpty|UnitTest::WithEmpty]] : « unit » + test + avec + « empty »
+- [[UnitTestClang.AfterReflect.BaseVtable|UnitTestClang::AfterReflect::BaseVtable]] : « unit » + test + « clang » + après + « reflect » + base + « vtable »
+- [[UnitTestClang.AfterReflect.Derived2|UnitTestClang::AfterReflect::Derived2]] : « unit » + test + « clang » + après + « reflect » + « derived »
+- [[UnitTestClang.AfterReflect.Interface1|UnitTestClang::AfterReflect::Interface1]] : « unit » + test + « clang » + après + « reflect » + « interface »
+- [[UnitTestClang.AfterReflect.Interface2|UnitTestClang::AfterReflect::Interface2]] : « unit » + test + « clang » + après + « reflect » + « interface »
+- [[UnitTestMemoryHeap]] : « unit » + test + mémoire + « heap »
+- [[UnitTestZeroOverheadHeap]] : « unit » + test + « zero » + « overhead » + « heap »
+- [[UpdateInventory3DModel]] : mise à jour + inventaire + modèle
+- [[UpdateInvSelectionEvent]] : mise à jour + « inv » + sélection + événement
+- [[UpdateSightedHandler]] : mise à jour + au viseur + gestion
+- [[UseItemAnimCompleteHandler]] : utilisation + objet + animation + terminé + gestion
+- [[UserPlacedItem]] : « user » + « placed » + objet
+- [[UseStimpakHandler]] : utilisation + « stimpak » + gestion
+- [[ValidateRaceStanceDataFunctor]] : « validate » + race + posture + données + petite fonction
+- [[VarTest.Bar|VarTest::Bar]] : « var » + test + barre
+- [[VarTest.Foo|VarTest::Foo]] : « var » + test + « foo »
+- [[VDBOverlay]] : « vdb » + superposition
+- [[VelocityObstacle.Utilities.BuildOpenEdgeListsVisitor|VelocityObstacle::Utilities::BuildOpenEdgeListsVisitor]] : vitesse + obstacle + « utilities » + construction + ouvrir + bord + liste + parcours
+- [[WarnAboutInvalidNameCallback]] : avertissement + « about » + non valable + nom + rappel
+- [[WarningsHandler.WarningsSink|WarningsHandler::WarningsSink]] : avertissements + gestion + « sink »
+- [[WarningsOverlay]] : avertissements + superposition
+- [[Win32FileSystemWatcher]] : « win » + « 32 » + fichier + système + « watcher »
+- [[WorkbenchListener]] : établi + écoute
+- [[WorkbenchUtils.RecipeConditionsProxy|WorkbenchUtils::RecipeConditionsProxy]] : établi + outils + « recipe » + état + remplaçant
+- [[WorldData_JoinNormalWorld]] : monde + données + rejoindre + normal
+- [[WorldData_JoinPrivateNormal]] : monde + données + rejoindre + « private » + normal
+- [[WorldData_JoinPublicCustom]] : monde + données + rejoindre + public + personnalisé
+- [[WorldData_JoinSurvivalWorld]] : monde + données + rejoindre + survie
+- [[WorldData_JoinWorld]] : monde + données + rejoindre
+- [[WorldData_OpenAtomicShop]] : monde + données + ouvrir + « atomic » + « shop »
+- [[WorldData_OpenPhotoGallery]] : monde + données + ouvrir + photo + « gallery »
+- [[WorldData_PlayPressed]] : monde + données + jouer + « pressed »
+- [[WorldData_QuickConnect]] : monde + données + rapide + connexion
+- [[WorldData_QuickConnectBabylon]] : monde + données + rapide + connexion + Babylon (mode de jeu)
+- [[WorldData_QuickConnectPvE]] : monde + données + rapide + connexion + « pv »
+- [[WorldData_QuickConnectRaider]] : monde + données + rapide + connexion + « raider »
+- [[WorldData_QuickConnectTDM]] : monde + données + rapide + connexion + « tdm »
+- [[WorldData_Resume]] : monde + données + « resume »
+- [[WorldData_SetAccessType]] : monde + données + définir + accès + type
+- [[WorldData_SetAutoFill]] : monde + données + définir + automatique + « fill »
+- [[WorldData_StartPopulate]] : monde + données + début + « populate »
+- [[WorldData_StopPopulate]] : monde + données + arrêt + « populate »
+- [[WorldData_ToggleWorldInvite]] : monde + données + « toggle » + invitation
+- [[WorldDetailsModalDataProvider]] : monde + « details » + « modal » + données + « provider »
+- [[ZeroOverheadHeap]] : « zero » + « overhead » + « heap »
+- [[ZeroPitchHandler]] : « zero » + inclinaison/hauteur du son + gestion
+- [[ZoneEntry]] : zone + entrée

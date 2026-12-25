@@ -1,0 +1,513 @@
+---
+type: "catégorie"
+elements: 503
+---
+# Classes - Réseau et serveur
+
+Système : [[Réseau et serveur]]
+
+503 éléments.
+
+- [[AbortTransportToInstancedCellMsg]] : « abort » + transport + vers + « instanced » + cellule du monde + message
+- [[AcmReportMsg]] : « acm » + « report » + message
+- [[ActiveDuelClientMsg]] : actif + duel + client + message
+- [[ActiveDuelMessage]] : actif + duel + message
+- [[ActiveDuelServerMsg]] : actif + duel + serveur + message
+- [[ActiveEffectScriptObjectSnapshotComponent]] : actif + effet + script + objet + état envoyé au réseau + composant
+- [[ActiveEffectSnapshotComponent]] : actif + effet + état envoyé au réseau + composant
+- [[ActorCoreSnapshotComponent]] : personnage + « core » + état envoyé au réseau + composant
+- [[ActorPerksSnapshotComponent]] : personnage + atouts + état envoyé au réseau + composant
+- [[ActorProjectileSnapshotComponent]] : personnage + projectile + état envoyé au réseau + composant
+- [[ActorServerAuthSnapshotData]] : personnage + serveur + « auth » + état envoyé au réseau + données
+- [[ActorValuesSnapshotComponent]] : personnage + valeur + état envoyé au réseau + composant
+- [[ActorValuesSnapshotComponent.ActorValuesSnapshotData|ActorValuesSnapshotComponent::ActorValuesSnapshotData]] : personnage + valeur + état envoyé au réseau + composant + données
+- [[AddInstantEffectMessage]] : ajouter + « instant » + effet + message
+- [[AddMusicTypeOnClient]] : ajouter + musique + type + actif/sur + client
+- [[AddRadioStationMessage]] : ajouter + radio + « station » + message
+- [[AnimationDrivenSnapshotTweenerAgent]] : animation + « driven » + état envoyé au réseau + « tweener » + « agent »
+- [[AnimProgressSnapshotData]] : animation + progression + état envoyé au réseau + données
+- [[ApplyCategorySnapshotOnClient]] : « apply » + catégorie + état envoyé au réseau + actif/sur + client
+- [[ApplyIMODMsg]] : « apply » + « imod » + message
+- [[ArchiveValidation.ChallengeMsg|ArchiveValidation::ChallengeMsg]] : archive + validation + défi + message
+- [[ArchiveValidation.ChallengeRequestMsg|ArchiveValidation::ChallengeRequestMsg]] : archive + validation + défi + demande + message
+- [[ArchiveValidation.ChallengeResponseMsg|ArchiveValidation::ChallengeResponseMsg]] : archive + validation + défi + réponse + message
+- [[AtomUpdateNotificationMsg]] : « atom » + mise à jour + notification + message
+- [[AuditClientSharedTitleStorageSettingsMessage]] : « audit » + client + partagé + titre + « storage » + réglages + message
+- [[AutomatedTesting.ExecuteBatchedConsoleCommands|AutomatedTesting::ExecuteBatchedConsoleCommands]] : « automated » + « testing » + « execute » + « batched » + console + commande
+- [[AutomatedTesting.ExecutionIndexResponse|AutomatedTesting::ExecutionIndexResponse]] : « automated » + « testing » + « execution » + indice + réponse
+- [[AutomatedTesting.QuestAliasResponse|AutomatedTesting::QuestAliasResponse]] : « automated » + « testing » + quête + rôle dans une quête + réponse
+- [[AutomatedTesting.QueueBatchedConsoleCommand|AutomatedTesting::QueueBatchedConsoleCommand]] : « automated » + « testing » + file d'attente + « batched » + console + commande
+- [[AutomatedTesting.RequestExecutionIndex|AutomatedTesting::RequestExecutionIndex]] : « automated » + « testing » + demande + « execution » + indice
+- [[AutomatedTesting.RequestQuestAlias|AutomatedTesting::RequestQuestAlias]] : « automated » + « testing » + demande + quête + rôle dans une quête
+- [[AvatarChangedMsg]] : « avatar » + « changed » + message
+- [[AwardAchievementMsg]] : « award » + « achievement » + message
+- [[BabylonBriefcasePickupMsg]] : Babylon (mode de jeu) + « briefcase » + ramassage + message
+- [[BabylonCombatFeedbackMsg]] : Babylon (mode de jeu) + combat + retour + message
+- [[BabylonEndMatchForPlayerMsg]] : Babylon (mode de jeu) + fin + partie + pour + joueur + message
+- [[BabylonRequestReviveTarget]] : Babylon (mode de jeu) + demande + réanimation + cible
+- [[BabylonStalemateMsg]] : Babylon (mode de jeu) + « stalemate » + message
+- [[BabylonTeamLossMsg]] : Babylon (mode de jeu) + équipe + perte + message
+- [[BaseGameNetworkMessage]] : Base des messages échangés avec le serveur
+- [[BaseRequestEquipUnequipItemsMsg]] : base + demande + équiper + déséquiper + objets + message
+- [[BehaviorSnapshotData]] : comportement + état envoyé au réseau + données
+- [[BGSBendableSpline.SnapshotComponent|BGSBendableSpline::SnapshotComponent]] : « bendable » + courbe + état envoyé au réseau + composant
+- [[BGSQuestObjectiveInstanceEvent.BatchedEventMsg|BGSQuestObjectiveInstanceEvent::BatchedEventMsg]] : quête + « objective » + en cours + événement + « batched » + message
+- [[BGSQuestObjectiveTimingsMsg]] : quête + « objective » + durée + message
+- [[BGSSaveGameServer.ILoadSerializer|BGSSaveGameServer::ILoadSerializer]] : sauvegarde + jeu + serveur + chargement + « serializer »
+- [[BGSSaveGameServer.Impl.MyThreadType|BGSSaveGameServer::Impl::MyThreadType]] : sauvegarde + jeu + serveur + « impl » + « my » + fil d'exécution + type
+- [[BGSSaveGameServer.ISaveSerializer|BGSSaveGameServer::ISaveSerializer]] : sauvegarde + jeu + serveur + « serializer »
+- [[BGSSaveGameServer.LoadState|BGSSaveGameServer::LoadState]] : sauvegarde + jeu + serveur + chargement + état
+- [[BGSSaveGameServer.SaveState|BGSSaveGameServer::SaveState]] : sauvegarde + jeu + serveur + état
+- [[BGSSaveGameServer.StateBase|BGSSaveGameServer::StateBase]] : sauvegarde + jeu + serveur + état + base
+- [[BGSSoundCategorySnapshot]] : son + catégorie + état envoyé au réseau
+- [[Blueprints.BlueprintReceiptMessage|Blueprints::BlueprintReceiptMessage]] : plan + « receipt » + message
+- [[Blueprints.CreateBlueprintMessage|Blueprints::CreateBlueprintMessage]] : plan + créer + message
+- [[Blueprints.DeleteBlueprintMessage|Blueprints::DeleteBlueprintMessage]] : plan + supprimer + message
+- [[Blueprints.ExportBlueprintMessage|Blueprints::ExportBlueprintMessage]] : plan + « export » + message
+- [[Blueprints.PlaceBlueprintMessage|Blueprints::PlaceBlueprintMessage]] : plan + placer + message
+- [[Blueprints.RemoveBlueprintMessage|Blueprints::RemoveBlueprintMessage]] : plan + retirer + message
+- [[BreakLockpickMsg]] : casser + crochetage + message
+- [[BroadcastDisplayedSharedQuestsMsg]] : « broadcast » + « displayed » + partagé + quête + message
+- [[BSGeometryConstructorServer]] : géométrie + construction + serveur
+- [[BSSocketServer]] : « socket » + serveur
+- [[BSWebSocketServer]] : « web » + « socket » + serveur
+- [[BuildPathForGuideEffect]] : construction + chemin + pour + « guide » + effet
+- [[CameraWeaponFireMsg]] : caméra + arme + tir/feu + message
+- [[CampCreationResultMsg]] : C.A.M.P. + création + résultat + message
+- [[CampLoadResultMsg]] : C.A.M.P. + chargement + résultat + message
+- [[CampMarkerChangeMsg]] : C.A.M.P. + marqueur + changement + message
+- [[ChallengePassXPIncrementedMsg]] : défi + passe + expérience + « incremented » + message
+- [[CharacterNameChangeMsg]] : personnage + nom + changement + message
+- [[ChargenCompleteEventMsg]] : « chargen » + terminé + événement + message
+- [[ChargenMessage]] : « chargen » + message
+- [[CivetServer]] : « civet » + serveur
+- [[ClientPlayerCoreSnapshotComponent]] : client + joueur + « core » + état envoyé au réseau + composant
+- [[ClientQuestActionRequestMsg]] : client + quête + action + demande + message
+- [[ClientSNREventUpdated]] : client + « snr » + événement + « updated »
+- [[ClientSpecificCollisionChangeMsg]] : client + « specific » + collision + changement + message
+- [[CloseMaintenanceTimerMsg]] : proche/fermer + « maintenance » + minuteur + message
+- [[ClosestMapMarkerMsg]] : « closest » + carte + marqueur + message
+- [[CommitLoadoutMsg]] : « commit » + « loadout » + message
+- [[CommitPendingDropsAndTransfersMsg]] : « commit » + en attente + lâcher + et + « transfers » + message
+- [[CompanionNameUpdateMsg]] : compagnon + nom + mise à jour + message
+- [[ContainerInteractionMsg]] : conteneur + interaction + message
+- [[CreateChainExplosionMessageServer]] : créer + « chain » + explosion + message + serveur
+- [[CreateInputEnableLayerMsg]] : créer + entrée + activer + « layer » + message
+- [[CreateInstancedCellInLocationMsg]] : créer + « instanced » + cellule du monde + dans + lieu + message
+- [[CreateProjectileMessageClient]] : créer + projectile + message + client
+- [[CreateProjectileMessageServer]] : créer + projectile + message + serveur
+- [[CustomMarkerChangeMsg]] : personnalisé + marqueur + changement + message
+- [[DailyContentResetMsg]] : « daily » + contenu + remise à zéro + message
+- [[DebugConnectionClientCommandMsg]] : test/débogage + connexion + client + commande + message
+- [[DebugConnectionCommandMsg]] : test/débogage + connexion + commande + message
+- [[DebugGameplayAutoTestComplete]] : test/débogage + jeu + automatique + test + terminé
+- [[DebugPrintClientConsoleMessage]] : test/débogage + « print » + client + console + message
+- [[DebugSetClientConsoleTarget]] : test/débogage + définir + client + console + cible
+- [[DebugSetServerConsoleTarget]] : test/débogage + définir + serveur + console + cible
+- [[DebugTextServer]] : test/débogage + texte + serveur
+- [[DestroyInputEnableLayerMsg]] : détruire + entrée + activer + « layer » + message
+- [[DestructibleObjectServerAuthSnapshotData]] : destructible + objet + serveur + « auth » + état envoyé au réseau + données
+- [[DestructibleObjectSnapshotComponent]] : destructible + objet + état envoyé au réseau + composant
+- [[DialogueNetworkRM.AckHolotapeMessage|DialogueNetworkRM::AckHolotapeMessage]] : dialogue + réseau + « rm » + « ack » + holobande + message
+- [[DialogueNetworkRM.DialogueCameraMovementMsg|DialogueNetworkRM::DialogueCameraMovementMsg]] : dialogue + réseau + « rm » + caméra + mouvement + message
+- [[DialogueNetworkRM.EndPlayerDialogueMessage|DialogueNetworkRM::EndPlayerDialogueMessage]] : dialogue + réseau + « rm » + fin + joueur + message
+- [[DialogueNetworkRM.PartyViewBulkConversationEventMsg|DialogueNetworkRM::PartyViewBulkConversationEventMsg]] : dialogue + réseau + « rm » + « party » + vue + « bulk » + conversation + événement + message
+- [[DialogueNetworkRM.PartyViewConversationEventMsg|DialogueNetworkRM::PartyViewConversationEventMsg]] : dialogue + réseau + « rm » + « party » + vue + conversation + événement + message
+- [[DialogueNetworkRM.PlayerRequestDialogueSkip|DialogueNetworkRM::PlayerRequestDialogueSkip]] : dialogue + réseau + « rm » + joueur + demande + passer
+- [[DialogueNetworkRM.PlayStopHolotapeMessage|DialogueNetworkRM::PlayStopHolotapeMessage]] : dialogue + réseau + « rm » + jouer + arrêt + holobande + message
+- [[DialogueNetworkRM.RequestExitPlayerDialogueScene|DialogueNetworkRM::RequestExitPlayerDialogueScene]] : dialogue + réseau + « rm » + demande + sortie + joueur + scène
+- [[DialogueNetworkRM.RequestPlayerDialogueSceneHistoryMsg|DialogueNetworkRM::RequestPlayerDialogueSceneHistoryMsg]] : dialogue + réseau + « rm » + demande + joueur + scène + historique + message
+- [[DialogueNetworkRM.SayInPlayersHeadMessage|DialogueNetworkRM::SayInPlayersHeadMessage]] : dialogue + réseau + « rm » + « say » + dans + joueurs + tête + message
+- [[DialogueNetworkRM.SayTopicInfoMessage|DialogueNetworkRM::SayTopicInfoMessage]] : dialogue + réseau + « rm » + « say » + « topic » + information + message
+- [[DialogueNetworkRM.SendPlayerDialogueChoiceMessage|DialogueNetworkRM::SendPlayerDialogueChoiceMessage]] : dialogue + réseau + « rm » + « send » + joueur + « choice » + message
+- [[DialogueNetworkRM.SetActorInPrivateSceneDialogueMessage|DialogueNetworkRM::SetActorInPrivateSceneDialogueMessage]] : dialogue + réseau + « rm » + définir + personnage + dans + « private » + scène + message
+- [[DialogueNetworkRM.SetScriptHeadTrackTargetDialogueMessage|DialogueNetworkRM::SetScriptHeadTrackTargetDialogueMessage]] : dialogue + réseau + « rm » + définir + script + tête + suivi + cible + message
+- [[DialogueNetworkRM.SkipDialogueMsg|DialogueNetworkRM::SkipDialogueMsg]] : dialogue + réseau + « rm » + passer + message
+- [[DialogueNetworkRM.StartPlayerDialogueActionMessage|DialogueNetworkRM::StartPlayerDialogueActionMessage]] : dialogue + réseau + « rm » + début + joueur + action + message
+- [[DisconnectClientRequestMessage]] : déconnexion + client + demande + message
+- [[DiscoveredRegionMsg]] : « discovered » + région + message
+- [[DisplayPopupOnLoadReasonsMsg]] : affichage + « popup » + actif/sur + chargement + raison + message
+- [[DoPerkFanFareMessage]] : « do » + atout + « fan » + « fare » + message
+- [[DrawNPCSpawningDebugGeoMsg]] : affichage/dégainer + PNJ + « spawning » + test/débogage + « geo » + message
+- [[DumpActorInfoToLog]] : « dump » + personnage + information + vers + journal
+- [[EnableClientToSpendVATSCrit]] : activer + client + vers + dépenser + VATS + critique
+- [[EnableEventMsg]] : activer + événement + message
+- [[EnablePlayerPipboyRequest]] : activer + joueur + Pip-Boy + demande
+- [[EntitlementMappingsRefreshReceiptMsg]] : droit d'accès (boutique) + correspondance + actualiser + « receipt » + message
+- [[EvaluatePlayerActivationMsg]] : « evaluate » + joueur + « activation » + message
+- [[EvaluatePlayerActivationResultMsg]] : « evaluate » + joueur + « activation » + résultat + message
+- [[EventQuestSnapshotComponent]] : événement + quête + état envoyé au réseau + composant
+- [[ExitReviveMsg]] : sortie + réanimation + message
+- [[ExtraAdjustableSettings.SnapshotComponent|ExtraAdjustableSettings::SnapshotComponent]] : donnée ajoutée + « adjustable » + réglages + état envoyé au réseau + composant
+- [[ExtraDataCoreSnapshotComponent]] : donnée ajoutée + données + « core » + état envoyé au réseau + composant
+- [[ExtraKeypadDataSnapshotComponent]] : donnée ajoutée + clavier + données + état envoyé au réseau + composant
+- [[ExtraPlayerStorage.SnapshotComponent|ExtraPlayerStorage::SnapshotComponent]] : donnée ajoutée + joueur + « storage » + état envoyé au réseau + composant
+- [[ExtraPowerArmor.SnapshotComponent|ExtraPowerArmor::SnapshotComponent]] : donnée ajoutée + puissance + armure + état envoyé au réseau + composant
+- [[ExtraPowerArmorOwnership.SnapshotComponent|ExtraPowerArmorOwnership::SnapshotComponent]] : donnée ajoutée + puissance + armure + « ownership » + état envoyé au réseau + composant
+- [[ExtraPowerLinksSnapshotComponent]] : donnée ajoutée + puissance + « links » + état envoyé au réseau + composant
+- [[FailedToStartQuest]] : échoué + vers + début + quête
+- [[FastTravel.DenyFastTravelToMapMarkerMsg|FastTravel::DenyFastTravelToMapMarkerMsg]] : rapide + voyage + « deny » + vers + carte + marqueur + message
+- [[FastTravel.FastTravelStartedMsg|FastTravel::FastTravelStartedMsg]] : rapide + voyage + « started » + message
+- [[FastTravel.PendingFastTravelCanceledMsg|FastTravel::PendingFastTravelCanceledMsg]] : rapide + voyage + en attente + « canceled » + message
+- [[FastTravel.RequestCancelPendingFastTravelMsg|FastTravel::RequestCancelPendingFastTravelMsg]] : rapide + voyage + demande + annuler + en attente + message
+- [[FastTravel.RequestFastTravelToMapMarkerMsg|FastTravel::RequestFastTravelToMapMarkerMsg]] : rapide + voyage + demande + vers + carte + marqueur + message
+- [[ForceClientActionMsg]] : force + client + action + message
+- [[ForceGetPerkCardChangesFromServerMsg]] : force + obtenir + atout + carte (atout) + changement + depuis + serveur + message
+- [[ForceUnequipItemMsg]] : force + déséquiper + objet + message
+- [[GameStatePrompt_SearchingForServer]] : jeu + état + invite + « searching » + pour + serveur
+- [[GameStatePrompt_ServerFound]] : jeu + état + invite + serveur + trouvé
+- [[GameStatePrompt_ServerUnresponsive]] : jeu + état + invite + serveur + « unresponsive »
+- [[GameStatePrompt_WaitingForServerOnInteraction]] : jeu + état + invite + attente + pour + serveur + actif/sur + interaction
+- [[GameValidationInfractionNotify]] : jeu + validation + « infraction » + « notify »
+- [[GetFullyEnabledActorCountOnServerMsg]] : obtenir + « fully » + activé + personnage + nombre + actif/sur + serveur + message
+- [[GetFullyEnabledActorResponseMsg]] : obtenir + « fully » + activé + personnage + réponse + message
+- [[GracefulShutdownMsg]] : « graceful » + arrêt + message
+- [[HackingGameNet.BonusGuessMessage|HackingGameNet::BonusGuessMessage]] : piratage + jeu + réseau + bonus + « guess » + message
+- [[HackingGameNet.CorrectWordResultMessage|HackingGameNet::CorrectWordResultMessage]] : piratage + jeu + réseau + « correct » + « word » + résultat + message
+- [[HackingGameNet.GameStateMessage|HackingGameNet::GameStateMessage]] : piratage + jeu + réseau + état + message
+- [[HackingGameNet.RemoveDudResultMessage|HackingGameNet::RemoveDudResultMessage]] : piratage + jeu + réseau + retirer + « dud » + résultat + message
+- [[HackingGameNet.ResetGuessesResultMessage|HackingGameNet::ResetGuessesResultMessage]] : piratage + jeu + réseau + remise à zéro + « guesses » + résultat + message
+- [[HackingGameNet.WordGuessMessage|HackingGameNet::WordGuessMessage]] : piratage + jeu + réseau + « word » + « guess » + message
+- [[HackingGameNet.WrongWordResultMessage|HackingGameNet::WrongWordResultMessage]] : piratage + jeu + réseau + « wrong » + « word » + résultat + message
+- [[HotloadPluginCompleteMessage]] : « hotload » + « plugin » + terminé + message
+- [[HUDExperienceUpdateEventMsg]] : affichage tête haute + expérience + mise à jour + événement + message
+- [[HUDItemUpdateEventMsg]] : affichage tête haute + objet + mise à jour + événement + message
+- [[HUDShowHitIndicatorMsg]] : affichage tête haute + afficher + coup reçu/donné + « indicator » + message
+- [[idNetNetworkDiagnostics]] : « id » + réseau + « diagnostics »
+- [[InitialClientInfoMsg]] : initial + client + information + message
+- [[ISnapshotData]] : état envoyé au réseau + données
+- [[KeycodeEvaluatedMsg]] : « keycode » + « evaluated » + message
+- [[KillClientPipboySounds]] : élimination + client + Pip-Boy + son
+- [[KillFeedMessage]] : élimination + « feed » + message
+- [[LegendaryPerkCardRequest]] : légendaire + atout + carte (atout) + demande
+- [[ListFormScriptChangeMsg]] : liste + fiche + script + changement + message
+- [[LoadedModulesMsg]] : chargé + « modules » + message
+- [[LoadingScreenTimeMsg]] : chargement + écran + temps + message
+- [[LockpickingCrimeCheckedMsg]] : « lockpicking » + crime + « checked » + message
+- [[LowPriorityActorValueSnapshotComponent]] : bas + priorité + personnage + valeur + état envoyé au réseau + composant
+- [[MessageBoxNetwork.ClearHelpMessagesOnClient|MessageBoxNetwork::ClearHelpMessagesOnClient]] : message + boîte + réseau + « clear » + aide + actif/sur + client
+- [[MessageBoxNetwork.DisplayHelpMessageOnClient|MessageBoxNetwork::DisplayHelpMessageOnClient]] : message + boîte + réseau + affichage + aide + actif/sur + client
+- [[MessageBoxNetwork.ResetHelpMessageOnClient|MessageBoxNetwork::ResetHelpMessageOnClient]] : message + boîte + réseau + remise à zéro + aide + actif/sur + client
+- [[MessageBoxNetwork.UnshowHelpMessageOnClient|MessageBoxNetwork::UnshowHelpMessageOnClient]] : message + boîte + réseau + « unshow » + aide + actif/sur + client
+- [[ModifyStatChallengeMsg]] : « modify » + statistique + défi + message
+- [[MovementSnapshotData]] : mouvement + état envoyé au réseau + données
+- [[MysteriousSaviorMsg]] : mystérieux + « savior » + message
+- [[MysteriousStrangerMsg]] : mystérieux + étranger + message
+- [[net.NormalSnapshotReader|net::NormalSnapshotReader]] : réseau + normal + état envoyé au réseau + « reader »
+- [[net.NormalSnapshotWriter|net::NormalSnapshotWriter]] : réseau + normal + état envoyé au réseau + « writer »
+- [[net.SnapshotReader|net::SnapshotReader]] : réseau + état envoyé au réseau + « reader »
+- [[net.SnapshotWriter|net::SnapshotWriter]] : réseau + état envoyé au réseau + « writer »
+- [[NetPlayerDownMsg]] : réseau + joueur + bas + message
+- [[NetworkPathManagerHelpers.RequestShortPathBuild|NetworkPathManagerHelpers::RequestShortPathBuild]] : réseau + chemin + gestion + aide + demande + court + construction
+- [[NetworkQuestSnapshotComponent]] : réseau + quête + état envoyé au réseau + composant
+- [[NotifyBabylonPerkCardDeckReset]] : « notify » + Babylon (mode de jeu) + atout + carte (atout) + « deck » + remise à zéro
+- [[NotifyClientOfWaypoints]] : « notify » + client + de + « waypoints »
+- [[NotifyPlayerAddictionMsg]] : « notify » + joueur + « addiction » + message
+- [[NotifyPlayerOnCharacterSaveFailureMsg]] : « notify » + joueur + actif/sur + personnage + sauvegarde + échec + message
+- [[NotifySheltersAtMaxCellInstanceCount]] : « notify » + abris + à + maximum + cellule du monde + en cours + nombre
+- [[NotifySheltersPlayerEnterExit]] : « notify » + abris + joueur + entrée + sortie
+- [[NotifySheltersRemovedInvalidItem]] : « notify » + abris + « removed » + non valable + objet
+- [[NukeEMPStartMessage]] : bombe nucléaire + « emp » + début + message
+- [[NukeLaunchResultMsg]] : bombe nucléaire + « launch » + résultat + message
+- [[OnBabylonNukeConfirmationMsg]] : actif/sur + Babylon (mode de jeu) + bombe nucléaire + « confirmation » + message
+- [[OnBabylonTargetingMapDoneMsg]] : actif/sur + Babylon (mode de jeu) + « targeting » + carte + « done » + message
+- [[OnTargetingMapDoneMsg]] : actif/sur + « targeting » + carte + « done » + message
+- [[PathSnapshotData]] : chemin + état envoyé au réseau + données
+- [[PerformHitsOnActors]] : « perform » + coup reçu/donné + actif/sur + personnages
+- [[PerkCardChangesMsg]] : atout + carte (atout) + changement + message
+- [[PhysicsSnapshotComponent]] : physique + état envoyé au réseau + composant
+- [[PickIdealSpawnPointWithinStormZoneMsg]] : choix + « ideal » + apparition + point + « within » + tempête + zone + message
+- [[PlaceMapWaypointResultMsg]] : placer + carte + « waypoint » + résultat + message
+- [[PlayDistantLoopingSoundMsg]] : jouer + lointain + « looping » + son + message
+- [[PlayDistantSoundMsg]] : jouer + lointain + son + message
+- [[PlayerActivatedExplosionTimerMsg]] : joueur + « activated » + explosion + minuteur + message
+- [[PlayerCheatingEventToServer]] : joueur + « cheating » + événement + vers + serveur
+- [[PlayerCoreSnapshotComponent]] : joueur + « core » + état envoyé au réseau + composant
+- [[PlayerCurrencyUpdateNotificationMsg]] : joueur + monnaie + mise à jour + notification + message
+- [[PlayerDecorating.RequestDisplayDecorateItemInSlot|PlayerDecorating::RequestDisplayDecorateItemInSlot]] : joueur + « decorating » + demande + affichage + « decorate » + objet + dans + « slot »
+- [[PlayerDecorating.ShowDisplayAdditionsDisabledMsg|PlayerDecorating::ShowDisplayAdditionsDisabledMsg]] : joueur + « decorating » + afficher + affichage + « additions » + désactivé + message
+- [[PlayerEmoteCancelUIEventToClient]] : joueur + « emote » + annuler + interface + événement + vers + client
+- [[PlayerEmoteUIEventToClient]] : joueur + « emote » + interface + événement + vers + client
+- [[PlayerEmoteUIEventToServer]] : joueur + « emote » + interface + événement + vers + serveur
+- [[PlayerEnteredKeycodeMsg]] : joueur + « entered » + « keycode » + message
+- [[PlayerLobbyMembershipChangedMsg]] : joueur + « lobby » + « membership » + « changed » + message
+- [[PlayerMurderMsg]] : joueur + « murder » + message
+- [[PlayerPickedLockMsg]] : joueur + « picked » + verrouillage/serrure + message
+- [[PlayerPlacedBountyMsg]] : joueur + « placed » + prime + message
+- [[PlayerPrivateCoreSnapshotComponent]] : joueur + « private » + « core » + état envoyé au réseau + composant
+- [[PlayerPrivatePositionListSnapshotComponent]] : joueur + « private » + position + liste + état envoyé au réseau + composant
+- [[PlayerQuestAutoTrackMsg]] : joueur + quête + automatique + suivi + message
+- [[PlayerSendBabylonLoadoutToServer]] : joueur + « send » + Babylon (mode de jeu) + « loadout » + vers + serveur
+- [[PlayerStartPickingLockMsg]] : joueur + début + « picking » + verrouillage/serrure + message
+- [[PlayerStatusMsg]] : joueur + état + message
+- [[PlayerStorageContainer.ScrapItemToStorageContainerMsg|PlayerStorageContainer::ScrapItemToStorageContainerMsg]] : joueur + « storage » + conteneur + recyclage/ferraille + objet + vers + message
+- [[PlayerStorageContainer.TransferAllItemsToStorageContainerMsg|PlayerStorageContainer::TransferAllItemsToStorageContainerMsg]] : joueur + « storage » + conteneur + « transfer » + tout + objets + vers + message
+- [[PlayerUnlockedWithKeyMsg]] : joueur + « unlocked » + avec + touche/clé + message
+- [[PlayQuestRadioFile]] : jouer + quête + radio + fichier
+- [[PlayQuestRadioSound]] : jouer + quête + radio + son
+- [[PlaySoundAtLocationMsg]] : jouer + son + à + lieu + message
+- [[PlaySoundMsg]] : jouer + son + message
+- [[PowerArmorBatteryTransferResult]] : puissance + armure + batterie + « transfer » + résultat
+- [[PowerArmorEntryExitComplete]] : puissance + armure + entrée + sortie + terminé
+- [[PowerArmorRequestBatteryTransfer]] : puissance + armure + demande + batterie + « transfer »
+- [[PowerArmorRequestExitOnServer]] : puissance + armure + demande + sortie + actif/sur + serveur
+- [[PowerArmorRequestExitResult]] : puissance + armure + demande + sortie + résultat
+- [[PredictKillDeniedMsg]] : « predict » + élimination + « denied » + message
+- [[ProjectilePhysicsSnapshotComponent]] : projectile + physique + état envoyé au réseau + composant
+- [[PrototypeNetworkedUIEvent]] : « prototype » + « networked » + interface + événement
+- [[QuestFailedToStartMsg]] : quête + échoué + vers + début + message
+- [[QuickplayAnnounceMsg]] : partie rapide + « announce » + message
+- [[QuickPlayMapVotingCastVoteMsg]] : rapide + jouer + carte + « voting » + lancer + « vote » + message
+- [[QuickPlayMapVotingVoteCastedMsg]] : rapide + jouer + carte + « voting » + « vote » + « casted » + message
+- [[QuickplayNukeLaunchedAnnounceMsg]] : partie rapide + bombe nucléaire + « launched » + « announce » + message
+- [[QuickplayPlayerEndMatchResults]] : partie rapide + joueur + fin + partie + résultats
+- [[QuickPlaySetSpawnPointMsg]] : rapide + jouer + définir + apparition + point + message
+- [[QuickplayUpdateScoreChange]] : partie rapide + mise à jour + score + changement
+- [[QuickplayWaitForQuestToExitMsg]] : partie rapide + attente + pour + quête + vers + sortie + message
+- [[RadioSignalTrackerStartMessage]] : radio + « signal » + « tracker » + début + message
+- [[RadioSignalTrackerStopMessage]] : radio + « signal » + « tracker » + arrêt + message
+- [[ReadBookEventMessage]] : « read » + livre + événement + message
+- [[RefreshDistantLoopingSoundMsg]] : actualiser + lointain + « looping » + son + message
+- [[RefreshEntitlementMappingsMsg]] : actualiser + droit d'accès (boutique) + correspondance + message
+- [[RefrMovedMessage]] : objet placé + déplacé + message
+- [[RemoteServerActorBehaviorComponent]] : distant + serveur + personnage + comportement + composant
+- [[RemoteServerActorMotionComponent]] : distant + serveur + personnage + mouvement + composant
+- [[RemoteServerActorProjectileComponent]] : distant + serveur + personnage + projectile + composant
+- [[RemoveBlockLinkMsg]] : retirer + blocage + « link » + message
+- [[RemoveCategorySnapshotOnClient]] : retirer + catégorie + état envoyé au réseau + actif/sur + client
+- [[RemoveFriendshipLinkMsg]] : retirer + « friendship » + « link » + message
+- [[RemoveMusicTypeOnClient]] : retirer + musique + type + actif/sur + client
+- [[RequestActivateInstancedLoadDoorMsg]] : demande + activer + « instanced » + chargement + porte + message
+- [[RequestActivateRefMsg]] : demande + activer + objet placé + message
+- [[RequestActivateRefResultMsg]] : demande + activer + objet placé + résultat + message
+- [[RequestAddPerksMsg]] : demande + ajouter + atouts + message
+- [[RequestBabylonRedeemCardMsg]] : demande + Babylon (mode de jeu) + « redeem » + carte (atout) + message
+- [[RequestBabylonRedeemFoilCardMsg]] : demande + Babylon (mode de jeu) + « redeem » + « foil » + carte (atout) + message
+- [[RequestBackCreditChallengesMsg]] : demande + arrière + « credit » + défi + message
+- [[RequestButtonPressOnServer]] : demande + bouton + appui + actif/sur + serveur
+- [[RequestCampSlotActivationMsg]] : demande + C.A.M.P. + « slot » + « activation » + message
+- [[RequestCampSlotUpdateMsg]] : demande + C.A.M.P. + « slot » + mise à jour + message
+- [[RequestClearFavoriteItemsMsg]] : demande + « clear » + « favorite » + objets + message
+- [[RequestCompanionNameMsg]] : demande + compagnon + nom + message
+- [[RequestConsoleCommandMsg]] : demande + console + commande + message
+- [[RequestCreateCampOnServerMsg]] : demande + créer + C.A.M.P. + actif/sur + serveur + message
+- [[RequestCriticalVATSMsg]] : demande + critique + VATS + message
+- [[RequestDamageDestructibleObject]] : demande + dégâts + destructible + objet
+- [[RequestDisplayMessageBoxOnClient]] : demande + affichage + message + boîte + actif/sur + client
+- [[RequestDropItemMsg]] : demande + lâcher + objet + message
+- [[RequestEquipItemsMsg]] : demande + équiper + objets + message
+- [[RequestExitFurnitureDirectOnServerMsg]] : demande + sortie + meuble + « direct » + actif/sur + serveur + message
+- [[RequestFriendlyHit]] : demande + allié + coup reçu/donné
+- [[RequestGrantItem]] : demande + « grant » + objet
+- [[RequestHavokImpulses]] : demande + physique (Havok) + impulsion
+- [[RequestHitEvent]] : demande + coup reçu/donné + événement
+- [[RequestHitsOnActors]] : demande + coup reçu/donné + actif/sur + personnages
+- [[RequestInventorySyncMsg]] : demande + inventaire + synchronisation + message
+- [[RequestNewSpectatorTargetMsg]] : demande + nouveau + spectateur + cible + message
+- [[RequestNextSpectatorTargetMsg]] : demande + « next » + spectateur + cible + message
+- [[RequestOpenBabylonPerkCardPackMsg]] : demande + ouvrir + Babylon (mode de jeu) + atout + carte (atout) + « pack » + message
+- [[RequestOpenPerkCardPackMsg]] : demande + ouvrir + atout + carte (atout) + « pack » + message
+- [[RequestOpenPowerArmorChassis]] : demande + ouvrir + puissance + armure + « chassis »
+- [[RequestPerkCardChangesMsg]] : demande + atout + carte (atout) + changement + message
+- [[RequestPerkCardRewardMsg]] : demande + atout + carte (atout) + récompense + message
+- [[RequestPickUpItemMsg]] : demande + choix + haut + objet + message
+- [[RequestPlaceBountyMsg]] : demande + placer + prime + message
+- [[RequestPlaceMapWaypointOnServerMsg]] : demande + placer + carte + « waypoint » + actif/sur + serveur + message
+- [[RequestPlaceQuickCampMsg]] : demande + placer + rapide + C.A.M.P. + message
+- [[RequestPlaySoundForNearbyPlayersMsg]] : demande + jouer + son + pour + « nearby » + joueurs + message
+- [[RequestPowerArmorModMenuEquipState]] : demande + puissance + armure + modification + menu + équiper + état
+- [[RequestQuickplayExitMsg]] : demande + partie rapide + sortie + message
+- [[RequestQuickplayStayOnWorld]] : demande + partie rapide + rester + actif/sur + monde
+- [[RequestReconMarkMessage]] : demande + « recon » + « mark » + message
+- [[RequestReloadWeapon]] : demande + rechargement + arme
+- [[RequestRemovePerksMsg]] : demande + retirer + atouts + message
+- [[RequestRenameCompanionMsg]] : demande + « rename » + compagnon + message
+- [[RequestReturnToPreviousLocation]] : demande + retour + vers + « previous » + lieu
+- [[RequestSetBabylonTutorialViewedMsg]] : demande + définir + Babylon (mode de jeu) + tutoriel + « viewed » + message
+- [[RequestSetFavoriteItemsMsg]] : demande + définir + « favorite » + objets + message
+- [[RequestSetTutorialViewedMsg]] : demande + définir + tutoriel + « viewed » + message
+- [[RequestSharePerkCardMsg]] : demande + « share » + atout + carte (atout) + message
+- [[RequestShowPipboyLightFromServerMsg]] : demande + afficher + Pip-Boy + lumière/léger + depuis + serveur + message
+- [[RequestSpecialBuildActiveBuildChange]] : demande + spécial + construction + actif + changement
+- [[RequestSpecialBuildNameChange]] : demande + spécial + construction + nom + changement
+- [[RequestSpecialBuildReset]] : demande + spécial + construction + remise à zéro
+- [[RequestSpecialBuildRespec]] : demande + spécial + construction + redistribution
+- [[RequestSpecialChanges]] : demande + spécial + changement
+- [[RequestSPECIALLevelUp]] : demande + spécial + niveau + haut
+- [[RequestSpecialRespec]] : demande + spécial + redistribution
+- [[RequestStartDailyContentMsg]] : demande + début + « daily » + contenu + message
+- [[RequestStartExpeditionMsg]] : demande + début + « expedition » + message
+- [[RequestStartExpeditionResponseMsg]] : demande + début + « expedition » + réponse + message
+- [[RequestTextReplacementDataMsg]] : demande + texte + « replacement » + données + message
+- [[RequestToggleTagForSearchMsg]] : demande + « toggle » + « tag » + pour + recherche + message
+- [[RequestTransferItemBatchMsg]] : demande + « transfer » + objet + « batch » + message
+- [[RequestTransferItemMsg]] : demande + « transfer » + objet + message
+- [[RequestTransferItemResultMsg]] : demande + « transfer » + objet + résultat + message
+- [[RequestUnequipItemsMsg]] : demande + déséquiper + objets + message
+- [[RequestUsePowerArmorBeacon]] : demande + utilisation + puissance + armure + « beacon »
+- [[RequestUseUtilityItemMsg]] : demande + utilisation + « utility » + objet + message
+- [[RequestVATSOpen]] : Demande d'ouverture du VATS envoyée au serveur
+- [[RequestVivoxToken]] : demande + chat vocal (Vivox) + « token »
+- [[ResetPlayerAFKTimerMsg]] : remise à zéro + joueur + joueur inactif + minuteur + message
+- [[ResetVendorMsg]] : remise à zéro + vendeur + message
+- [[ReviveTargetMsg]] : réanimation + cible + message
+- [[ScriptObjectSnapshotComponent]] : script + objet + état envoyé au réseau + composant
+- [[ScriptObjectSnapshotComponent.ScriptObjectServerAuthSnapshotData|ScriptObjectSnapshotComponent::ScriptObjectServerAuthSnapshotData]] : script + objet + état envoyé au réseau + composant + serveur + « auth » + données
+- [[ScriptOverflowMessage]] : script + « overflow » + message
+- [[ScriptRMIMsg]] : script + « rmi » + message
+- [[ScriptRMIMsgToClient]] : script + « rmi » + message + vers + client
+- [[ScriptRMIMsgToServer]] : script + « rmi » + message + vers + serveur
+- [[SeasonRankUpPurchasedMsg]] : saison + rang + haut + « purchased » + message
+- [[SecureTrading.PlayerTradeAcceptFail|SecureTrading::PlayerTradeAcceptFail]] : sécurisé + échange + joueur + accepter + échec
+- [[SecureTrading.PlayerTradeAcceptOffer|SecureTrading::PlayerTradeAcceptOffer]] : sécurisé + échange + joueur + accepter + « offer »
+- [[SecureTrading.PlayerTradeBegin|SecureTrading::PlayerTradeBegin]] : sécurisé + échange + joueur + début
+- [[SecureTrading.PlayerTradeCancelRequestItem|SecureTrading::PlayerTradeCancelRequestItem]] : sécurisé + échange + joueur + annuler + demande + objet
+- [[SecureTrading.PlayerTradeCreateOffer|SecureTrading::PlayerTradeCreateOffer]] : sécurisé + échange + joueur + créer + « offer »
+- [[SecureTrading.PlayerTradeDeleteOffer|SecureTrading::PlayerTradeDeleteOffer]] : sécurisé + échange + joueur + supprimer + « offer »
+- [[SecureTrading.PlayerTradeEnd|SecureTrading::PlayerTradeEnd]] : sécurisé + échange + joueur + fin
+- [[SecureTrading.PlayerTradeInviteTimeout|SecureTrading::PlayerTradeInviteTimeout]] : sécurisé + échange + joueur + invitation + délai dépassé
+- [[SecureTrading.PlayerTradeRejectOffer|SecureTrading::PlayerTradeRejectOffer]] : sécurisé + échange + joueur + refus + « offer »
+- [[SecureTrading.PlayerTradeRequestItem|SecureTrading::PlayerTradeRequestItem]] : sécurisé + échange + joueur + demande + objet
+- [[SecureTrading.PlayerTradeSyncOffers|SecureTrading::PlayerTradeSyncOffers]] : sécurisé + échange + joueur + synchronisation + « offers »
+- [[SecureTrading.RequestPlayerTradeAcceptOffer|SecureTrading::RequestPlayerTradeAcceptOffer]] : sécurisé + échange + demande + joueur + accepter + « offer »
+- [[SecureTrading.RequestPlayerTradeBegin|SecureTrading::RequestPlayerTradeBegin]] : sécurisé + échange + demande + joueur + début
+- [[SecureTrading.RequestPlayerTradeCancelRequestItem|SecureTrading::RequestPlayerTradeCancelRequestItem]] : sécurisé + échange + demande + joueur + annuler + objet
+- [[SecureTrading.RequestPlayerTradeCreateOffer|SecureTrading::RequestPlayerTradeCreateOffer]] : sécurisé + échange + demande + joueur + créer + « offer »
+- [[SecureTrading.RequestPlayerTradeDeleteOffer|SecureTrading::RequestPlayerTradeDeleteOffer]] : sécurisé + échange + demande + joueur + supprimer + « offer »
+- [[SecureTrading.RequestPlayerTradeEnd|SecureTrading::RequestPlayerTradeEnd]] : sécurisé + échange + demande + joueur + fin
+- [[SecureTrading.RequestPlayerTradeRejectOffer|SecureTrading::RequestPlayerTradeRejectOffer]] : sécurisé + échange + demande + joueur + refus + « offer »
+- [[SecureTrading.RequestPlayerTradeRequestItem|SecureTrading::RequestPlayerTradeRequestItem]] : sécurisé + échange + demande + joueur + objet
+- [[SecureTrading.RequestPlayerTradeSyncOffers|SecureTrading::RequestPlayerTradeSyncOffers]] : sécurisé + échange + demande + joueur + synchronisation + « offers »
+- [[SecureTradingCampVending.PlayerVendingAcceptFail|SecureTradingCampVending::PlayerVendingAcceptFail]] : sécurisé + échange + C.A.M.P. + distributeur + joueur + accepter + échec
+- [[SecureTradingCampVending.PlayerVendingAcceptOffer|SecureTradingCampVending::PlayerVendingAcceptOffer]] : sécurisé + échange + C.A.M.P. + distributeur + joueur + accepter + « offer »
+- [[SecureTradingCampVending.PlayerVendingBegin|SecureTradingCampVending::PlayerVendingBegin]] : sécurisé + échange + C.A.M.P. + distributeur + joueur + début
+- [[SecureTradingCampVending.PlayerVendingCreateOffer|SecureTradingCampVending::PlayerVendingCreateOffer]] : sécurisé + échange + C.A.M.P. + distributeur + joueur + créer + « offer »
+- [[SecureTradingCampVending.PlayerVendingRemoveOffer|SecureTradingCampVending::PlayerVendingRemoveOffer]] : sécurisé + échange + C.A.M.P. + distributeur + joueur + retirer + « offer »
+- [[SecureTradingCampVending.RequestCampVendingMachineInventory|SecureTradingCampVending::RequestCampVendingMachineInventory]] : sécurisé + échange + C.A.M.P. + distributeur + demande + machine + inventaire
+- [[SecureTradingCampVending.RequestPlayerVendingAcceptOffer|SecureTradingCampVending::RequestPlayerVendingAcceptOffer]] : sécurisé + échange + C.A.M.P. + distributeur + demande + joueur + accepter + « offer »
+- [[SecureTradingCampVending.RequestPlayerVendingBegin|SecureTradingCampVending::RequestPlayerVendingBegin]] : sécurisé + échange + C.A.M.P. + distributeur + demande + joueur + début
+- [[SecureTradingCampVending.RequestPlayerVendingCreateOffer|SecureTradingCampVending::RequestPlayerVendingCreateOffer]] : sécurisé + échange + C.A.M.P. + distributeur + demande + joueur + créer + « offer »
+- [[SecureTradingCampVending.RequestPlayerVendingEnd|SecureTradingCampVending::RequestPlayerVendingEnd]] : sécurisé + échange + C.A.M.P. + distributeur + demande + joueur + fin
+- [[SecureTradingCampVending.ShowCampDispenserResultMsg|SecureTradingCampVending::ShowCampDispenserResultMsg]] : sécurisé + échange + C.A.M.P. + distributeur + afficher + « dispenser » + résultat + message
+- [[SecureTradingCampVending.ShowItemSoldHudMessage|SecureTradingCampVending::ShowItemSoldHudMessage]] : sécurisé + échange + C.A.M.P. + distributeur + afficher + objet + « sold » + affichage tête haute + message
+- [[SecureTradingCampVending.ShowVendingDisabledMsg|SecureTradingCampVending::ShowVendingDisabledMsg]] : sécurisé + échange + C.A.M.P. + distributeur + afficher + désactivé + message
+- [[SeenLootMsg]] : vu + butin + message
+- [[SendOnScreenMsg]] : « send » + actif/sur + écran + message
+- [[ServerFailToAutoEquipDueToPowerArmorMessage]] : serveur + échec + vers + automatique + équiper + « due » + puissance + armure + message
+- [[ServerForceCloseOpenMenu]] : serveur + force + proche/fermer + ouvrir + menu
+- [[ServerPromptDataModel]] : serveur + invite + données + modèle
+- [[ServerPromptDataModel.ServerPromptUIData|ServerPromptDataModel::ServerPromptUIData]] : serveur + invite + données + modèle + interface
+- [[ServerSetPipboyTuningMessage]] : serveur + définir + Pip-Boy + « tuning » + message
+- [[SetReceiversActive]] : définir + « receivers » + actif
+- [[SetupBlockLinksMsg]] : « setup » + blocage + « links » + message
+- [[SetupFriendshipLinksMsg]] : « setup » + « friendship » + « links » + message
+- [[ShowHitFeedbackMsg]] : afficher + coup reçu/donné + retour + message
+- [[ShowHUDMessageMsg]] : afficher + affichage tête haute + message
+- [[ShowInsufficientOveerseerRankMsg]] : afficher + insuffisant + « oveerseer » + rang + message
+- [[ShowItemRemovedFromStashMsg]] : afficher + objet + « removed » + depuis + réserve + message
+- [[ShowTargetingMapRequestMsg]] : afficher + « targeting » + carte + demande + message
+- [[SkyWeathersSnapshotComponent]] : ciel + météo + état envoyé au réseau + composant
+- [[SnapshotFollowingPlannerHandlerAgent]] : état envoyé au réseau + « following » + « planner » + gestion + « agent »
+- [[SnapshotInterpolator]] : état envoyé au réseau + « interpolator »
+- [[SnapshotPlannerAgent]] : état envoyé au réseau + « planner » + « agent »
+- [[SnapshotTweenerAgent]] : état envoyé au réseau + « tweener » + « agent »
+- [[StartLargeDataTransferMsg]] : début + grand + données + « transfer » + message
+- [[StashActivatorInteraction.RequestUnassignItem|StashActivatorInteraction::RequestUnassignItem]] : réserve + « activator » + interaction + demande + « unassign » + objet
+- [[StopDialogueMsg]] : arrêt + dialogue + message
+- [[StopDistantLoopingMsg]] : arrêt + lointain + « looping » + message
+- [[StreamLargeDataTransferMsg]] : flux + grand + données + « transfer » + message
+- [[Sync3rdPersonCameraStateMsg]] : synchronisation + « rd » + personne + caméra + état + message
+- [[SyncAllRecipesMessage]] : synchronisation + tout + « recipes » + message
+- [[SyncBooksReadMessage]] : synchronisation + livre + « read » + message
+- [[SyncGameSecondsPlayed]] : synchronisation + jeu + secondes + « played »
+- [[SyncGameTime]] : synchronisation + jeu + temps
+- [[SyncLearnedRecipesMsg]] : synchronisation + « learned » + « recipes » + message
+- [[SyncTaggedForSearchComponentsMsg]] : synchronisation + « tagged » + pour + recherche + composants + message
+- [[TeamHealthSnapshotComponent]] : équipe + vie + état envoyé au réseau + composant
+- [[TeamLeaderLeftInstanceCancelMsg]] : équipe + « leader » + gauche + en cours + annuler + message
+- [[TeamLeaderLeftInstanceMsg]] : équipe + « leader » + gauche + en cours + message
+- [[TeammateStartedDailyContentMsg]] : coéquipier + « started » + « daily » + contenu + message
+- [[TeamSnapshotComponent]] : équipe + état envoyé au réseau + composant
+- [[TeamVoiceChatDataSnapshotComponent]] : équipe + voix + « chat » + données + état envoyé au réseau + composant
+- [[TerminalNet.NotifyTerminalCloseMessage|TerminalNet::NotifyTerminalCloseMessage]] : terminal + réseau + « notify » + proche/fermer + message
+- [[TerminalNet.RequestLoadHolotapeMessage|TerminalNet::RequestLoadHolotapeMessage]] : terminal + réseau + demande + chargement + holobande + message
+- [[TerminalNet.RequestServerEvalMessage|TerminalNet::RequestServerEvalMessage]] : terminal + réseau + demande + serveur + « eval » + message
+- [[TerminalNet.RequestServerResultsAction|TerminalNet::RequestServerResultsAction]] : terminal + réseau + demande + serveur + résultats + action
+- [[TerminalNet.RequestTakePreloadedHolotapeMessage|TerminalNet::RequestTakePreloadedHolotapeMessage]] : terminal + réseau + demande + prendre + « preloaded » + holobande + message
+- [[TerminalNet.ServerEvalResultsMessage|TerminalNet::ServerEvalResultsMessage]] : terminal + réseau + serveur + « eval » + résultats + message
+- [[TerminalNet.ServerFragmentDoneMessage|TerminalNet::ServerFragmentDoneMessage]] : terminal + réseau + serveur + « fragment » + « done » + message
+- [[TogglePerkCardReqsMsg]] : « toggle » + atout + carte (atout) + « reqs » + message
+- [[TransmitterDetectionMessage]] : « transmitter » + détection + message
+- [[Transporting.ActivateClientTeleportDoorMsg|Transporting::ActivateClientTeleportDoorMsg]] : « transporting » + activer + client + téléportation + porte + message
+- [[Transporting.ApproveResurrectMsg|Transporting::ApproveResurrectMsg]] : « transporting » + « approve » + « resurrect » + message
+- [[Transporting.CenterOnCellMsg|Transporting::CenterOnCellMsg]] : « transporting » + centre + actif/sur + cellule du monde + message
+- [[Transporting.CenterOnWorldMsg|Transporting::CenterOnWorldMsg]] : « transporting » + centre + actif/sur + monde + message
+- [[Transporting.ClientStateMsg|Transporting::ClientStateMsg]] : « transporting » + client + état + message
+- [[Transporting.DenyResurrectRequestMsg|Transporting::DenyResurrectRequestMsg]] : « transporting » + « deny » + « resurrect » + demande + message
+- [[Transporting.DenyTeleportToLocationMsg|Transporting::DenyTeleportToLocationMsg]] : « transporting » + « deny » + téléportation + vers + lieu + message
+- [[Transporting.ForceMoveToTransformMsg|Transporting::ForceMoveToTransformMsg]] : « transporting » + force + déplacer + vers + « transform » + message
+- [[Transporting.ForceTeleportToLocationMsg|Transporting::ForceTeleportToLocationMsg]] : « transporting » + force + téléportation + vers + lieu + message
+- [[Transporting.ForceTeleportToREFRMsg|Transporting::ForceTeleportToREFRMsg]] : « transporting » + force + téléportation + vers + objet placé + message
+- [[Transporting.NotifyClientAreaLoadedMsg|Transporting::NotifyClientAreaLoadedMsg]] : « transporting » + « notify » + client + zone + chargé + message
+- [[Transporting.NotifyClientTransportPositionFinalizedMsg|Transporting::NotifyClientTransportPositionFinalizedMsg]] : « transporting » + « notify » + client + transport + position + « finalized » + message
+- [[Transporting.PendingQuickplayTeleportMsg|Transporting::PendingQuickplayTeleportMsg]] : « transporting » + en attente + partie rapide + téléportation + message
+- [[Transporting.PinToLocationMsg|Transporting::PinToLocationMsg]] : « transporting » + « pin » + vers + lieu + message
+- [[Transporting.RequestResurrectFromServerMsg|Transporting::RequestResurrectFromServerMsg]] : « transporting » + demande + « resurrect » + depuis + serveur + message
+- [[Transporting.RequestTeleportToLocationMsg|Transporting::RequestTeleportToLocationMsg]] : « transporting » + demande + téléportation + vers + lieu + message
+- [[TravelMarkerChangeMsg]] : voyage + marqueur + changement + message
+- [[TunePipboyReceiverRequest]] : « tune » + Pip-Boy + « receiver » + demande
+- [[UpdateClientPipboyStatic]] : mise à jour + client + Pip-Boy + fixe
+- [[UpdateDispenserRefMsg]] : mise à jour + « dispenser » + objet placé + message
+- [[UpdateEntitlementRequests]] : mise à jour + droit d'accès (boutique) + demandes
+- [[UpdateLobbyLeaderMsg]] : mise à jour + « lobby » + « leader » + message
+- [[UpdatePipboyActivityMsg]] : mise à jour + Pip-Boy + « activity » + message
+- [[UpdatePipboyStatus]] : mise à jour + Pip-Boy + état
+- [[UpdateQuickCampLocationMsg]] : mise à jour + rapide + C.A.M.P. + lieu + message
+- [[ValidateEntitlementsHashMismatchMsg]] : « validate » + droit d'accès (boutique) + « hash » + « mismatch » + message
+- [[ValidateEntitlementsMsg]] : « validate » + droit d'accès (boutique) + message
+- [[VendorBusyClientMsg]] : vendeur + « busy » + client + message
+- [[VivoxConnectionReportMsg]] : chat vocal (Vivox) + connexion + « report » + message
+- [[VoiceChatDataMsg]] : voix + « chat » + données + message
+- [[VoiceChatStatusMsg]] : voix + « chat » + état + message
+- [[WarnPlayerBeforeAFKDisconnectMsg]] : avertissement + joueur + avant + joueur inactif + déconnexion + message
+- [[WorkbenchNet.CreateConstructibleObjectResponseMessage|WorkbenchNet::CreateConstructibleObjectResponseMessage]] : établi + réseau + créer + « constructible » + objet + réponse + message
+- [[WorkbenchNet.CreateRenameResponseMsg|WorkbenchNet::CreateRenameResponseMsg]] : établi + réseau + créer + « rename » + réponse + message
+- [[WorkbenchNet.RequestCreateConstructibleObjectMessage|WorkbenchNet::RequestCreateConstructibleObjectMessage]] : établi + réseau + demande + créer + « constructible » + objet + message
+- [[WorkbenchNet.RequestRenameItemMsg|WorkbenchNet::RequestRenameItemMsg]] : établi + réseau + demande + « rename » + objet + message
+- [[WorkbenchNet.RequestScrapItemBatchMessage|WorkbenchNet::RequestScrapItemBatchMessage]] : établi + réseau + demande + recyclage/ferraille + objet + « batch » + message
+- [[WorkbenchNet.RequestScrapItemMessage|WorkbenchNet::RequestScrapItemMessage]] : établi + réseau + demande + recyclage/ferraille + objet + message
+- [[WorkshopNetwork.CampCollisionMsg|WorkshopNetwork::CampCollisionMsg]] : atelier + réseau + C.A.M.P. + collision + message
+- [[WorkshopNetwork.CampPlacedSendPowered|WorkshopNetwork::CampPlacedSendPowered]] : atelier + réseau + C.A.M.P. + « placed » + « send » + « powered »
+- [[WorkshopNetwork.ContestWorkshopMessage|WorkshopNetwork::ContestWorkshopMessage]] : atelier + réseau + « contest » + message
+- [[WorkshopNetwork.EditItemInPlaceMessage|WorkshopNetwork::EditItemInPlaceMessage]] : atelier + réseau + « edit » + objet + dans + placer + message
+- [[WorkshopNetwork.EditItemMessage|WorkshopNetwork::EditItemMessage]] : atelier + réseau + « edit » + objet + message
+- [[WorkshopNetwork.ForceExitMessage|WorkshopNetwork::ForceExitMessage]] : atelier + réseau + force + sortie + message
+- [[WorkshopNetwork.LockItemMessage|WorkshopNetwork::LockItemMessage]] : atelier + réseau + verrouillage/serrure + objet + message
+- [[WorkshopNetwork.NewWireMessage|WorkshopNetwork::NewWireMessage]] : atelier + réseau + nouveau + « wire » + message
+- [[WorkshopNetwork.PermissionsForWorkbenchReceiptMsg|WorkshopNetwork::PermissionsForWorkbenchReceiptMsg]] : atelier + réseau + permission + pour + établi + « receipt » + message
+- [[WorkshopNetwork.PlaceItemMessage|WorkshopNetwork::PlaceItemMessage]] : atelier + réseau + placer + objet + message
+- [[WorkshopNetwork.PlacePackinMessage|WorkshopNetwork::PlacePackinMessage]] : atelier + réseau + placer + « packin » + message
+- [[WorkshopNetwork.ReceiptMessage|WorkshopNetwork::ReceiptMessage]] : atelier + réseau + « receipt » + message
+- [[WorkshopNetwork.ReconnectWireMessage|WorkshopNetwork::ReconnectWireMessage]] : atelier + réseau + « reconnect » + « wire » + message
+- [[WorkshopNetwork.RemoveItemMessage|WorkshopNetwork::RemoveItemMessage]] : atelier + réseau + retirer + objet + message
+- [[WorkshopNetwork.RepairAllMessage|WorkshopNetwork::RepairAllMessage]] : atelier + réseau + réparation + tout + message
+- [[WorkshopNetwork.RepairItemMessage|WorkshopNetwork::RepairItemMessage]] : atelier + réseau + réparation + objet + message
+- [[WorkshopNetwork.ReplaceItemMessage|WorkshopNetwork::ReplaceItemMessage]] : atelier + réseau + « replace » + objet + message
+- [[WorkshopNetwork.RequestAdjustableSettingUpdate|WorkshopNetwork::RequestAdjustableSettingUpdate]] : atelier + réseau + demande + « adjustable » + « setting » + mise à jour
+- [[WorkshopNetwork.RequestCampPackUpMsg|WorkshopNetwork::RequestCampPackUpMsg]] : atelier + réseau + demande + C.A.M.P. + « pack » + haut + message
+- [[WorkshopNetwork.RequestPermissionsForWorkbenchMsg|WorkshopNetwork::RequestPermissionsForWorkbenchMsg]] : atelier + réseau + demande + permission + pour + établi + message
+- [[WorkshopNetwork.RequestRecipeConditionsMessage|WorkshopNetwork::RequestRecipeConditionsMessage]] : atelier + réseau + demande + « recipe » + état + message
+- [[WorkshopNetwork.RequestWorkshopBudgetReportMessage|WorkshopNetwork::RequestWorkshopBudgetReportMessage]] : atelier + réseau + demande + budget + « report » + message
+- [[WorkshopNetwork.ReserveForRepairAllMessage|WorkshopNetwork::ReserveForRepairAllMessage]] : atelier + réseau + « reserve » + pour + réparation + tout + message
+- [[WorkshopNetwork.ReserveForSheltersScrapAllMessage|WorkshopNetwork::ReserveForSheltersScrapAllMessage]] : atelier + réseau + « reserve » + pour + abris + recyclage/ferraille + tout + message
+- [[WorkshopNetwork.ReserveItemMessage|WorkshopNetwork::ReserveItemMessage]] : atelier + réseau + « reserve » + objet + message
+- [[WorkshopNetwork.ReserveItemMessageCancel|WorkshopNetwork::ReserveItemMessageCancel]] : atelier + réseau + « reserve » + objet + message + annuler
+- [[WorkshopNetwork.ScrapItemMessage|WorkshopNetwork::ScrapItemMessage]] : atelier + réseau + recyclage/ferraille + objet + message
+- [[WorkshopNetwork.ScrapStoredItemMessage|WorkshopNetwork::ScrapStoredItemMessage]] : atelier + réseau + recyclage/ferraille + « stored » + objet + message
+- [[WorkshopNetwork.SelectItemMessage|WorkshopNetwork::SelectItemMessage]] : atelier + réseau + sélection + objet + message
+- [[WorkshopNetwork.ShelterScrapAllMessage|WorkshopNetwork::ShelterScrapAllMessage]] : atelier + réseau + abri + recyclage/ferraille + tout + message
+- [[WorkshopNetwork.SnapshotComponent|WorkshopNetwork::SnapshotComponent]] : atelier + réseau + état envoyé au réseau + composant
+- [[WorkshopNetwork.StoredItemTransactionMessage|WorkshopNetwork::StoredItemTransactionMessage]] : atelier + réseau + « stored » + objet + « transaction » + message
+- [[WorkshopNetwork.StoreItemMessage|WorkshopNetwork::StoreItemMessage]] : atelier + réseau + boutique + objet + message
+- [[WorkshopNetwork.WorkshopModeMessage|WorkshopNetwork::WorkshopModeMessage]] : atelier + réseau + mode + message
+- [[WorkshopNetwork.WorkshopModeReceiptMessage|WorkshopNetwork::WorkshopModeReceiptMessage]] : atelier + réseau + mode + « receipt » + message

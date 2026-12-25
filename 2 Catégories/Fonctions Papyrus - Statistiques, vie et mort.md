@@ -1,0 +1,84 @@
+---
+type: "catégorie"
+elements: 74
+---
+# Fonctions Papyrus - Statistiques, vie et mort
+
+Système : [[Joueur]]
+
+74 éléments.
+
+- [[player.AdvanceSkill]] : Fait progresser une compétence (reste de Skyrim)
+- [[actor.AllowBleedoutDialogue]] : Autorise ou non les dialogues quand il est à terre
+- [[actor.AttachAshPile]] : Remplace le corps par un tas de cendres
+- [[objectreference.CalculateEncounterLevel]] : Calcule le niveau d'un ennemi selon la difficulté
+- [[objectreference.ClearDestruction]] : Enlève les dégâts de destruction
+- [[objectreference.DamageObject]] : Abîme l'objet
+- [[objectreference.DamageValue]] : Baisse une statistique (vie, etc.)
+- [[actor.Dismember]] : Arrache ou fait exploser une partie du corps
+- [[game.GetAggressionAV]] : Donne la statistique Agressivité
+- [[game.GetAgilityAV]] : Donne la statistique Agilité
+- [[objectreference.GetArrayOfDamagingActors]] : Donne les personnages qui l'ont blessé
+- [[objectreference.GetBaseValue]] : Donne la valeur de base d'une statistique
+- [[actor.GetCanBeResuscitated]] : Dit s'il peut être ranimé
+- [[game.GetCharismaAV]] : Donne la statistique Charisme
+- [[game.GetConfidenceAV]] : Donne la statistique Confiance
+- [[objectreference.GetCurrentDestructionStage]] : Donne son étape de destruction
+- [[actorbase.GetDeadCount]] : Donne le nombre de morts pour cette fiche
+- [[objectreference.GetDestructibleHealthPercent]] : Donne son pourcentage de solidité
+- [[game.GetEnduranceAV]] : Donne la statistique Endurance
+- [[game.GetHealthAV]] : Donne la statistique Santé
+- [[player.GetHighestLevelAchieved]] : Donne le plus haut niveau atteint
+- [[objectreference.GetIgnorePlayerDamage]] : Dit s'il ignore les dégâts du joueur
+- [[game.GetIntelligenceAV]] : Donne la statistique Intelligence
+- [[objectreference.GetItemHealthPercent]] : Donne l'état de l'objet en pourcentage
+- [[actor.GetKiller]] : Donne le personnage qui l'a tué
+- [[actor.GetLevel]] : Donne son niveau
+- [[actorbase.GetLevel]] : Donne le niveau de la fiche
+- [[actorbase.GetLevelExact]] : Donne le niveau exact inscrit dans la fiche
+- [[game.GetLuckAV]] : Donne la statistique Chance
+- [[actor.GetNoBleedoutRecovery]] : Dit s'il ne peut pas se relever quand il est à terre
+- [[actorvalue.GetPairedKeyword]] : Donne le mot-clé lié à cette statistique
+- [[game.GetPerceptionAV]] : Donne la statistique Perception
+- [[game.GetStrengthAV]] : Donne la statistique Force
+- [[game.GetSuspiciousAV]] : Donne la statistique Méfiance
+- [[objectreference.GetValue]] : Donne la valeur actuelle d'une statistique
+- [[objectreference.GetValuePercentage]] : Donne une statistique en pourcentage
+- [[game.GetXPForLevel]] : Donne l'expérience nécessaire pour un niveau
+- [[objectreference.IgnoreFriendlyHits]] : Lui fait ignorer ou non les coups des alliés
+- [[player.IncrementSkill]] : Augmente une compétence
+- [[player.IncrementStat]] : Augmente une statistique de suivi (ennemis tués, etc.)
+- [[actor.IsBleedingOut]] : Dit s'il est à terre, blessé
+- [[actor.IsDead]] : Dit s'il est mort
+- [[objectreference.IsDestroyed]] : Dit s'il est détruit
+- [[actor.IsDismembered]] : Dit si cette partie du corps est arrachée
+- [[actor.IsEssential]] : Dit s'il est essentiel (ne peut pas mourir)
+- [[actorbase.IsEssential]] : Dit si la fiche est essentielle
+- [[actor.IsGhost]] : Dit s'il est en mode fantôme (aucun dégât)
+- [[objectreference.IsIgnoringFriendlyHits]] : Dit s'il ignore les coups des alliés
+- [[actor.IsInvulnerable]] : Dit s'il est invulnérable
+- [[actorbase.IsInvulnerable]] : Dit si la fiche est invulnérable
+- [[actorbase.IsProtected]] : Dit si la fiche est protégée (seul le joueur peut le tuer)
+- [[actor.Kill]] : Tue le personnage (on peut indiquer le tueur)
+- [[actor.KillSilent]] : Le tue sans déclencher d'alarme ni de crime
+- [[objectreference.ModValue]] : Ajoute ou enlève une valeur à une statistique
+- [[player.QueryStat]] : Lit une statistique de suivi (ennemis tués, etc.)
+- [[objectreference.Repair]] : Répare l'objet
+- [[actor.ResetHealthAndLimbs]] : Remet sa vie et ses membres au maximum
+- [[objectreference.RestoreValue]] : Rend des points à une statistique (soigne, etc.)
+- [[actor.Resurrect]] : Le ressuscite
+- [[player.Revive]] : Ranime un autre joueur
+- [[objectreference.SetDestroyed]] : Marque l'objet comme détruit ou non
+- [[actorbase.SetEssential]] : Rend la fiche essentielle ou non
+- [[actor.SetGhost]] : Active le mode fantôme : il ne prend plus de dégâts
+- [[actor.SetGhostedToTeammates]] : Le rend fantôme seulement pour ses coéquipiers
+- [[actorbase.SetGhostedToTeammates]] : Rend ces personnages fantômes pour leurs coéquipiers
+- [[actor.SetInvulnerable]] : Le rend invulnérable ou non
+- [[actorbase.SetInvulnerable]] : Rend la fiche invulnérable ou non
+- [[actor.SetNoBleedoutRecovery]] : Empêche ou non qu'il se relève quand il est à terre
+- [[actorbase.SetProtected]] : Rend la fiche protégée ou non
+- [[objectreference.SetValue]] : Change la valeur d'une statistique
+- [[actor.StartCannibal]] : Lui fait manger un corps (cannibalisme)
+- [[actor.StartVampireFeed]] : Lui fait boire le sang d'une cible (vampire)
+- [[actor.TrapSoul]] : Capture l'âme d'une cible (reste de Skyrim)
+- [[actor.TriggerCriticalEffect]] : Lance l'effet visuel d'une mort critique (cendres, gel, etc.)

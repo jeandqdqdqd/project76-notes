@@ -1,0 +1,68 @@
+filters:
+  and:
+    - 'note.type == "message"'
+properties:
+  file.name:
+    displayName: Nom
+  note.role:
+    displayName: "À quoi ça sert"
+  note.sens:
+    displayName: "Sens"
+  note.numero:
+    displayName: "Numéro"
+  note.categorie:
+    displayName: "Catégorie"
+views:
+  - type: table
+    name: "Tout"
+    order:
+      - file.name
+      - note.role
+      - note.sens
+      - note.numero
+      - note.categorie
+    columnSize:
+      file.name: 280
+      note.role: 420
+  - type: table
+    name: "Objets et inventaire"
+    filters:
+      and:
+        - 'note.categorie == "Objets et inventaire"'
+    order:
+      - file.name
+      - note.role
+      - note.sens
+      - note.numero
+      - note.categorie
+    columnSize:
+      file.name: 280
+      note.role: 420
+  - type: table
+    name: "Combat et VATS"
+    filters:
+      and:
+        - 'note.categorie == "Combat et VATS"'
+    order:
+      - file.name
+      - note.role
+      - note.sens
+      - note.numero
+      - note.categorie
+    columnSize:
+      file.name: 280
+      note.role: 420
+  - type: table
+    name: "CAMP et atelier"
+    filters:
+      and:
+        - 'note.categorie == "CAMP et atelier"'
+    order:
+      - file.name
+      - note.role
+      - note.sens
+      - note.numero
+      - note.categorie
+    columnSize:
+      file.name: 280
+      note.role: 420

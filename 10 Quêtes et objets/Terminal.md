@@ -1,0 +1,100 @@
+---
+type: "quête ou objet"
+scripts: 92
+---
+# Terminal
+
+92 scripts y sont liés.
+
+- [[WorkshopTerminalActorValueScript (script)|WorkshopTerminalActorValueScript]] : Terminal qui règle les objets liés
+- [[CharGenPlayerTerminalScript (script)|CharGenPlayerTerminalScript]] : Gère le terminal « Terminal ». Dans son code : joue une animation
+- [[V63TerminalTextReplacementScript (script)|V63TerminalTextReplacementScript]] : Change les textes des terminaux de l'abri 63
+- [[DefaultSendStoryEventOnMenuItemRun (script)|DefaultSendStoryEventOnMenuItemRun]] : Gère le terminal « Terminal »
+- [[GenerateKeypadCombination (script)|GenerateKeypadCombination]] : Crée un code au hasard pour les claviers liés
+- [[SFS01_Brew_RecipeUnlocks (script)|SFS01_Brew_RecipeUnlocks]] : Gère le terminal « Terminal ». Dans son code : change une valeur
+- [[Fragments.Terminals.TERM_BMO_BunkerKey02_Cabin_T_00377F2D (script)|Fragments:Terminals:TERM_BMO_BunkerKey02_Cabin_T_00377F2D]] : Actions du terminal BMO\_BunkerKey02\_Cabin\_Terminal
+- [[Fragments.Terminals.TERM_BMO_BunkerKey07_Ingram__003F1BD3 (script)|Fragments:Terminals:TERM_BMO_BunkerKey07_Ingram__003F1BD3]] : Actions du terminal BMO\_BunkerKey07\_Ingram\_Terminal
+- [[Fragments.Terminals.TERM_BS01_MQ06_Settlers_SubT_005DB4FE (script)|Fragments:Terminals:TERM_BS01_MQ06_Settlers_SubT_005DB4FE]] : Actions du terminal BS01\_MQ06\_Settlers\_SubTerminal
+- [[Fragments.Terminals.TERM_BS01_MQ06_Settlers_Term_005DB4FD (script)|Fragments:Terminals:TERM_BS01_MQ06_Settlers_Term_005DB4FD]] : Actions du terminal BS01\_MQ06\_Settlers\_Terminal
+- [[Fragments.Terminals.TERM_CB02_Vending_Terminal_M_0051AA04 (script)|Fragments:Terminals:TERM_CB02_Vending_Terminal_M_0051AA04]] : Actions du terminal CB02\_Vending\_Terminal\_MainPage
+- [[Fragments.Terminals.TERM_CB02_Vending_Terminal_T_0051AA03 (script)|Fragments:Terminals:TERM_CB02_Vending_Terminal_T_0051AA03]] : Actions du terminal CB02\_Vending\_Terminal\_Toys
+- [[Fragments.Terminals.TERM_CB04_SaboteurTerminal_H_0033CE9D (script)|Fragments:Terminals:TERM_CB04_SaboteurTerminal_H_0033CE9D]] : Actions du terminal CB04\_SaboteurTerminal\_Home
+- [[Fragments.Terminals.TERM_CB04_TowerTerminal_002AAB37 (script)|Fragments:Terminals:TERM_CB04_TowerTerminal_002AAB37]] : Actions du terminal CB04\_TowerTerminal
+- [[Fragments.Terminals.TERM_DebugSteveCTerminal4_003C2CC8 (script)|Fragments:Terminals:TERM_DebugSteveCTerminal4_003C2CC8]] : Actions du terminal DebugSteveCTerminal4
+- [[Fragments.Terminals.TERM_DefaultTerminalDesk_000F616A (script)|Fragments:Terminals:TERM_DefaultTerminalDesk_000F616A]] : Actions du terminal DefaultTerminalDesk
+- [[Fragments.Terminals.TERM_FS03_MQ_Fruition_Armory_00002CD5 (script)|Fragments:Terminals:TERM_FS03_MQ_Fruition_Armory_00002CD5]] : Actions du terminal FS03\_MQ\_Fruition\_ArmoryAccessHolotapeTerminal
+- [[Fragments.Terminals.TERM_LC101ControlTerminal_0014E6F0 (script)|Fragments:Terminals:TERM_LC101ControlTerminal_0014E6F0]] : Actions du terminal LC101ControlTerminal
+- [[Fragments.Terminals.TERM_MTR04_RedeemSubTerminal_00324E11 (script)|Fragments:Terminals:TERM_MTR04_RedeemSubTerminal_00324E11]] : Actions du terminal MTR04\_RedeemSubTerminal
+- [[Fragments.Terminals.TERM_MTR11_Terminal_A_003D00E2 (script)|Fragments:Terminals:TERM_MTR11_Terminal_A_003D00E2]] : Actions du terminal MTR11\_Terminal\_A
+- [[Fragments.Terminals.TERM_MTR11_Terminal_B_003D00E3 (script)|Fragments:Terminals:TERM_MTR11_Terminal_B_003D00E3]] : Actions du terminal MTR11\_Terminal\_B
+- [[Fragments.Terminals.TERM_MTR11_Terminal_C_003D00E4 (script)|Fragments:Terminals:TERM_MTR11_Terminal_C_003D00E4]] : Actions du terminal MTR11\_Terminal\_C
+- [[Fragments.Terminals.TERM_P01B_Lying_Office_Perso_00403348 (script)|Fragments:Terminals:TERM_P01B_Lying_Office_Perso_00403348]] : Actions du terminal P01B\_Lying\_Office\_PersonalNotes\_Reminder
+- [[Fragments.Terminals.TERM_P01B_Lying_OfficeTerm_00477F9D_1 (script)|Fragments:Terminals:TERM_P01B_Lying_OfficeTerm_00477F9D_1]] : Actions du terminal P01B\_Lying\_OfficeTerminal
+- [[Fragments.Terminals.TERM_P01B_Lying_OfficeTermin_00477F9D (script)|Fragments:Terminals:TERM_P01B_Lying_OfficeTermin_00477F9D]] : Actions du terminal P01B\_Lying\_OfficeTerminal
+- [[Fragments.Terminals.TERM_P01B_Lying_PersonalNote_003EC395 (script)|Fragments:Terminals:TERM_P01B_Lying_PersonalNote_003EC395]] : Actions du terminal P01B\_Lying\_OfficeTerminal\_PersonalNotes
+- [[Fragments.Terminals.TERM_P01B_Mini_Random01_Scoo_003F25F7 (script)|Fragments:Terminals:TERM_P01B_Mini_Random01_Scoo_003F25F7]] : Actions du terminal P01B\_Mini\_Random01\_ScootsTerminal
+- [[Fragments.Terminals.TERM_P01B_Mini_Random01_Scoo_003F25F8 (script)|Fragments:Terminals:TERM_P01B_Mini_Random01_Scoo_003F25F8]] : Actions du terminal P01B\_Mini\_Random01\_ScootsTerminal\_Docs
+- [[Fragments.Terminals.TERM_P01B_Mini_Random01_Scoo_003F25FE (script)|Fragments:Terminals:TERM_P01B_Mini_Random01_Scoo_003F25FE]] : Actions du terminal P01B\_Mini\_Random01\_ScootsTerminal\_PW5\_Correct
+- [[Fragments.Terminals.TERM_P01B_Mini_Random01_Scoo_003F2606 (script)|Fragments:Terminals:TERM_P01B_Mini_Random01_Scoo_003F2606]] : Actions du terminal P01B\_Mini\_Random01\_ScootsTerminal\_Ghosts
+- [[Fragments.Terminals.TERM_P01B_Mini_Random01_Scoo_003F2607 (script)|Fragments:Terminals:TERM_P01B_Mini_Random01_Scoo_003F2607]] : Actions du terminal P01B\_Mini\_Random01\_ScootsTerminal\_Sheepsquatch
+- [[Fragments.Terminals.TERM_P01B_Mini_Robot01_Sal_004036EE_1 (script)|Fragments:Terminals:TERM_P01B_Mini_Robot01_Sal_004036EE_1]] : Actions du terminal P01B\_Mini\_Robot01\_SalsGrindersTerminal\_Wolf02
+- [[Fragments.Terminals.TERM_P01B_Mini_Robot01_SalsG_004032AB (script)|Fragments:Terminals:TERM_P01B_Mini_Robot01_SalsG_004032AB]] : Actions du terminal P01B\_Mini\_Robot01\_SalsGrindersTerminal\_Wolf
+- [[Fragments.Terminals.TERM_P01B_Mini_Robot01_SalsG_004036EE (script)|Fragments:Terminals:TERM_P01B_Mini_Robot01_SalsG_004036EE]] : Actions du terminal P01B\_Mini\_Robot01\_SalsGrindersTerminal\_Wolf02
+- [[Fragments.Terminals.TERM_P01B_Mini_Robot01_SalsG_00404427 (script)|Fragments:Terminals:TERM_P01B_Mini_Robot01_SalsG_00404427]] : Actions du terminal P01B\_Mini\_Robot01\_SalsGrindersTerminal\_Wolf03
+- [[Fragments.Terminals.TERM_P01B_Wolf_EstateTermina_003FBF30 (script)|Fragments:Terminals:TERM_P01B_Wolf_EstateTermina_003FBF30]] : Actions du terminal P01B\_Wolf\_EstateTerminal
+- [[Fragments.Terminals.TERM_SCORE_Vending_Terminal__005C8B3F (script)|Fragments:Terminals:TERM_SCORE_Vending_Terminal__005C8B3F]] : Actions du terminal V1\_SCORE\_Vending\_Terminal\_AmmoConverter\_Sub\_Sell\_Energy
+- [[Fragments.Terminals.TERM_SCORE_Vending_Terminal__005C8B42 (script)|Fragments:Terminals:TERM_SCORE_Vending_Terminal__005C8B42]] : Actions du terminal V1\_SCORE\_Vending\_Terminal\_AmmoConverter\_Sub\_Sell\_OtherHigh
+- [[Fragments.Terminals.TERM_SCORE_Vending_Terminal__005C8B43 (script)|Fragments:Terminals:TERM_SCORE_Vending_Terminal__005C8B43]] : Actions du terminal V1\_SCORE\_Vending\_Terminal\_AmmoConverter\_Sub\_Sell\_BallisticHigh
+- [[Fragments.Terminals.TERM_SCORE_Vending_Terminal__005C8B45 (script)|Fragments:Terminals:TERM_SCORE_Vending_Terminal__005C8B45]] : Actions du terminal V1\_SCORE\_Vending\_Terminal\_AmmoConverter\_Sub\_Sell\_BallisticLow
+- [[Fragments.Terminals.TERM_SCORE_Vending_Terminal__005C8B46 (script)|Fragments:Terminals:TERM_SCORE_Vending_Terminal__005C8B46]] : Actions du terminal V1\_SCORE\_Vending\_Terminal\_AmmoConverter\_Sub\_Sell\_Explosive
+- [[Fragments.Terminals.TERM_SCORE_Vending_Terminal__005C8B47 (script)|Fragments:Terminals:TERM_SCORE_Vending_Terminal__005C8B47]] : Actions du terminal SCORE\_Vending\_Terminal\_AmmoConverter\_Sub\_Type\_BallisticHigh
+- [[Fragments.Terminals.TERM_SCORE_Vending_Terminal__005C8B48 (script)|Fragments:Terminals:TERM_SCORE_Vending_Terminal__005C8B48]] : Actions du terminal SCORE\_Vending\_Terminal\_AmmoConverter\_Sub\_Type\_BallisticLow
+- [[Fragments.Terminals.TERM_SCORE_Vending_Terminal__005C8B49 (script)|Fragments:Terminals:TERM_SCORE_Vending_Terminal__005C8B49]] : Actions du terminal SCORE\_Vending\_Terminal\_AmmoConverter\_Sub\_Type\_Energy
+- [[Fragments.Terminals.TERM_SCORE_Vending_Terminal__005C8B4A (script)|Fragments:Terminals:TERM_SCORE_Vending_Terminal__005C8B4A]] : Actions du terminal SCORE\_Vending\_Terminal\_AmmoConverter\_Sub\_Type\_Explosive
+- [[Fragments.Terminals.TERM_SCORE_Vending_Terminal__005C8B4C (script)|Fragments:Terminals:TERM_SCORE_Vending_Terminal__005C8B4C]] : Actions du terminal V1\_SCORE\_Vending\_Terminal\_AmmoConverter\_Sub\_Sell\_OtherLow
+- [[Fragments.Terminals.TERM_SCORE_Vending_Terminal__005D2ADB (script)|Fragments:Terminals:TERM_SCORE_Vending_Terminal__005D2ADB]] : Actions du terminal SCORE\_Vending\_Terminal\_AmmoConverter\_Ammo\_50Caliber
+- [[Fragments.Terminals.TERM_SCORE_Vending_Terminal__005D2ADC (script)|Fragments:Terminals:TERM_SCORE_Vending_Terminal__005D2ADC]] : Actions du terminal SCORE\_Vending\_Terminal\_AmmoConverter\_Ammo\_5mm
+- [[Fragments.Terminals.TERM_SCORE_Vending_Terminal__005D2ADD (script)|Fragments:Terminals:TERM_SCORE_Vending_Terminal__005D2ADD]] : Actions du terminal SCORE\_Vending\_Terminal\_AmmoConverter\_Ammo\_556
+- [[Fragments.Terminals.TERM_SCORE_Vending_Terminal__005D2ADE (script)|Fragments:Terminals:TERM_SCORE_Vending_Terminal__005D2ADE]] : Actions du terminal SCORE\_Vending\_Terminal\_AmmoConverter\_Ammo\_44
+- [[Fragments.Terminals.TERM_SCORE_Vending_Terminal__005D2ADF (script)|Fragments:Terminals:TERM_SCORE_Vending_Terminal__005D2ADF]] : Actions du terminal SCORE\_Vending\_Terminal\_AmmoConverter\_Ammo\_10mm
+- [[Fragments.Terminals.TERM_SCORE_Vending_Terminal__005D2AE0 (script)|Fragments:Terminals:TERM_SCORE_Vending_Terminal__005D2AE0]] : Actions du terminal SCORE\_Vending\_Terminal\_AmmoConverter\_Ammo\_308Caliber
+- [[Fragments.Terminals.TERM_SCORE_Vending_Terminal__005D2AE1 (script)|Fragments:Terminals:TERM_SCORE_Vending_Terminal__005D2AE1]] : Actions du terminal SCORE\_Vending\_Terminal\_AmmoConverter\_Ammo\_45Caliber
+- [[Fragments.Terminals.TERM_SCORE_Vending_Terminal__005D2AE2 (script)|Fragments:Terminals:TERM_SCORE_Vending_Terminal__005D2AE2]] : Actions du terminal SCORE\_Vending\_Terminal\_AmmoConverter\_Ammo\_38Caliber
+- [[Fragments.Terminals.TERM_SCORE_Vending_Terminal__005D2AE3 (script)|Fragments:Terminals:TERM_SCORE_Vending_Terminal__005D2AE3]] : Actions du terminal SCORE\_Vending\_Terminal\_AmmoConverter\_Ammo\_50CaliberBall
+- [[Fragments.Terminals.TERM_SCORE_Vending_Terminal__005D2AE4 (script)|Fragments:Terminals:TERM_SCORE_Vending_Terminal__005D2AE4]] : Actions du terminal SCORE\_Vending\_Terminal\_AmmoConverter\_Ammo\_ShotgunShell
+- [[Fragments.Terminals.TERM_SCORE_Vending_Terminal__005D2AE5 (script)|Fragments:Terminals:TERM_SCORE_Vending_Terminal__005D2AE5]] : Actions du terminal SCORE\_Vending\_Terminal\_AmmoConverter\_Ammo\_CryoCell
+- [[Fragments.Terminals.TERM_SCORE_Vending_Terminal__005D2AE6 (script)|Fragments:Terminals:TERM_SCORE_Vending_Terminal__005D2AE6]] : Actions du terminal SCORE\_Vending\_Terminal\_AmmoConverter\_Ammo\_2mmEC
+- [[Fragments.Terminals.TERM_SCORE_Vending_Terminal__005D2AE7 (script)|Fragments:Terminals:TERM_SCORE_Vending_Terminal__005D2AE7]] : Actions du terminal SCORE\_Vending\_Terminal\_AmmoConverter\_Ammo\_PlasmaCartridge
+- [[Fragments.Terminals.TERM_SCORE_Vending_Terminal__005D2AE8 (script)|Fragments:Terminals:TERM_SCORE_Vending_Terminal__005D2AE8]] : Actions du terminal SCORE\_Vending\_Terminal\_AmmoConverter\_Ammo\_FusionCell
+- [[Fragments.Terminals.TERM_SCORE_Vending_Terminal__005D2AE9 (script)|Fragments:Terminals:TERM_SCORE_Vending_Terminal__005D2AE9]] : Actions du terminal SCORE\_Vending\_Terminal\_AmmoConverter\_Ammo\_FlamerFuel
+- [[Fragments.Terminals.TERM_SCORE_Vending_Terminal__005D2AEA (script)|Fragments:Terminals:TERM_SCORE_Vending_Terminal__005D2AEA]] : Actions du terminal SCORE\_Vending\_Terminal\_AmmoConverter\_Ammo\_FatManMiniNuke
+- [[Fragments.Terminals.TERM_SCORE_Vending_Terminal__005D2AEB (script)|Fragments:Terminals:TERM_SCORE_Vending_Terminal__005D2AEB]] : Actions du terminal SCORE\_Vending\_Terminal\_AmmoConverter\_Ammo\_GrenadeLauncher
+- [[Fragments.Terminals.TERM_SCORE_Vending_Terminal__005D2AEC (script)|Fragments:Terminals:TERM_SCORE_Vending_Terminal__005D2AEC]] : Actions du terminal SCORE\_Vending\_Terminal\_AmmoConverter\_Ammo\_Missile
+- [[Fragments.Terminals.TERM_SCORE_Vending_Terminal__005D2AED (script)|Fragments:Terminals:TERM_SCORE_Vending_Terminal__005D2AED]] : Actions du terminal SCORE\_Vending\_Terminal\_AmmoConverter\_Ammo\_GammaCell
+- [[Fragments.Terminals.TERM_SCORE_Vending_Terminal__005D2AEE (script)|Fragments:Terminals:TERM_SCORE_Vending_Terminal__005D2AEE]] : Actions du terminal SCORE\_Vending\_Terminal\_AmmoConverter\_Ammo\_Arrow
+- [[Fragments.Terminals.TERM_SCORE_Vending_Terminal__005D2AEF (script)|Fragments:Terminals:TERM_SCORE_Vending_Terminal__005D2AEF]] : Actions du terminal SCORE\_Vending\_Terminal\_AmmoConverter\_Ammo\_Crossbow
+- [[Fragments.Terminals.TERM_SCORE_Vending_Terminal__005D2AF0 (script)|Fragments:Terminals:TERM_SCORE_Vending_Terminal__005D2AF0]] : Actions du terminal SCORE\_Vending\_Terminal\_AmmoConverter\_Ammo\_CannonBall
+- [[Fragments.Terminals.TERM_SCORE_Vending_Terminal__005D2AF1 (script)|Fragments:Terminals:TERM_SCORE_Vending_Terminal__005D2AF1]] : Actions du terminal SCORE\_Vending\_Terminal\_AmmoConverter\_Ammo\_FlareGun
+- [[Fragments.Terminals.TERM_SCORE_Vending_Terminal__005D2AF2 (script)|Fragments:Terminals:TERM_SCORE_Vending_Terminal__005D2AF2]] : Actions du terminal SCORE\_Vending\_Terminal\_AmmoConverter\_Ammo\_Harpoon
+- [[Fragments.Terminals.TERM_SCORE_Vending_Terminal__005D2AF3 (script)|Fragments:Terminals:TERM_SCORE_Vending_Terminal__005D2AF3]] : Actions du terminal SCORE\_Vending\_Terminal\_AmmoConverter\_Ammo\_RRSpike
+- [[Fragments.Terminals.TERM_SCORE_Vending_Terminal__005D2AF4 (script)|Fragments:Terminals:TERM_SCORE_Vending_Terminal__005D2AF4]] : Actions du terminal SCORE\_Vending\_Terminal\_AmmoConverter\_Ammo\_Syringer
+- [[Fragments.Terminals.TERM_SFM04_Organic_MiscNotes_0037FEEE (script)|Fragments:Terminals:TERM_SFM04_Organic_MiscNotes_0037FEEE]] : Actions du terminal SFM04\_Organic\_MiscSTCNotesSubTerminal
+- [[Fragments.Terminals.TERM_SFM04_Organic_MiscWTSub_00380B01 (script)|Fragments:Terminals:TERM_SFM04_Organic_MiscWTSub_00380B01]] : Actions du terminal SFM04\_Organic\_MiscWTSubTerminal
+- [[Fragments.Terminals.TERM_SFS01_Brew_Terminal_000115DD (script)|Fragments:Terminals:TERM_SFS01_Brew_Terminal_000115DD]] : Actions du terminal SFS01\_Brew\_Terminal
+- [[Fragments.Terminals.TERM_SFS02_Play_MiscRobCoHol_00389A82 (script)|Fragments:Terminals:TERM_SFS02_Play_MiscRobCoHol_00389A82]] : Actions du terminal SFS02\_Play\_MiscRobCoHolotapeTerminal
+- [[Fragments.Terminals.TERM_TestTerminalTextReplace_0009A011 (script)|Fragments:Terminals:TERM_TestTerminalTextReplace_0009A011]] : Actions du terminal DebugSteveCTerminal3
+- [[Fragments.Terminals.TERM_TWL01TerminalStanding_001190A6 (script)|Fragments:Terminals:TERM_TWL01TerminalStanding_001190A6]] : Actions du terminal TWL01TerminalStanding
+- [[Fragments.Terminals.TERM_UD002QuestHolotapeTermi_003ECC16 (script)|Fragments:Terminals:TERM_UD002QuestHolotapeTermi_003ECC16]] : Actions du terminal UD002QuestHolotapeTerminal
+- [[Fragments.Terminals.TERM_V63_MaintenanceTerminal_0033555D (script)|Fragments:Terminals:TERM_V63_MaintenanceTerminal_0033555D]] : Actions du terminal V63\_MaintenanceTerminal
+- [[Fragments.Terminals.TERM_v63_ReactorControlTermi_0033550D (script)|Fragments:Terminals:TERM_v63_ReactorControlTermi_0033550D]] : Actions du terminal v63\_ReactorControlTerminal
+- [[Fragments.Terminals.TERM_v63CertificationEnginee_00335479 (script)|Fragments:Terminals:TERM_v63CertificationEnginee_00335479]] : Actions du terminal v63CertificationEngineeringTerminal
+- [[Fragments.Terminals.TERM_v63CertificationFireman_0033549D (script)|Fragments:Terminals:TERM_v63CertificationFireman_0033549D]] : Actions du terminal v63CertificationFiremanTerminal
+- [[Fragments.Terminals.TERM_v63CertificationMilitar_003354A1 (script)|Fragments:Terminals:TERM_v63CertificationMilitar_003354A1]] : Actions du terminal v63CertificationMilitaryTerminal
+- [[Fragments.Terminals.TERM_v96_FinalTerminal_0032CDE3 (script)|Fragments:Terminals:TERM_v96_FinalTerminal_0032CDE3]] : Actions du terminal CUT\_v96\_FinalTerminal
+- [[Fragments.Terminals.TERM_VTecAgCenterTerminal_0037FA7C (script)|Fragments:Terminals:TERM_VTecAgCenterTerminal_0037FA7C]] : Actions du terminal VTecAgCenterTerminal
+- [[Fragments.Terminals.TERM_WL006_TurretSecurityTer_005A010E (script)|Fragments:Terminals:TERM_WL006_TurretSecurityTer_005A010E]] : Actions du terminal WL006\_TurretSecurityTerminal
+- [[Fragments.Terminals.TERM_X01X_PlayerTerminal_Ale_00417C32 (script)|Fragments:Terminals:TERM_X01X_PlayerTerminal_Ale_00417C32]] : Actions du terminal X01X\_PlayerTerminal\_Alerts\_Habitat
+- [[Fragments.Terminals.TERM_X01X_PlayerTerminal_Ale_00537EC0 (script)|Fragments:Terminals:TERM_X01X_PlayerTerminal_Ale_00537EC0]] : Actions du terminal X01X\_PlayerTerminal\_Alerts\_LGVendor
+- [[Fragments.Terminals.TERM_X01X_PlayerTerminal_Ale_00537EC1 (script)|Fragments:Terminals:TERM_X01X_PlayerTerminal_Ale_00537EC1]] : Actions du terminal X01X\_PlayerTerminal\_Alerts\_Hopper
+- [[Fragments.Terminals.TERM_X01X_PlayerTerminal_Ale_00566191 (script)|Fragments:Terminals:TERM_X01X_PlayerTerminal_Ale_00566191]] : Actions du terminal X01X\_PlayerTerminal\_Alerts\_TouristCorpse
+- [[DebugSteveCTerminalScript (script)|DebugSteveCTerminalScript]] : Test : gère le terminal « Terminal »

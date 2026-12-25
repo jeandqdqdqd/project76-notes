@@ -1,0 +1,21 @@
+---
+type: "réglage"
+role: "combat + attaque + quand + « incapacitated » + temps + limite"
+valeur: "1"
+type_ce: "Float"
+cheat_engine: "Project76Profile.exe+8001000"
+formules: 0
+categorie: "Combat"
+---
+# fCombatAttackWhenIncapacitatedTimeLimit
+
+Système : [[Combat et armes]] · Catégorie : [[Réglages - Combat]]
+
+combat + attaque + quand + « incapacitated » + temps + limite
+
+- Nom complet : `fCombatAttackWhenIncapacitatedTimeLimit`
+- Valeur dans le jeu : **1**
+- Type Cheat Engine : Float
+- Adresse IDA de la valeur : `0x148001000`
+- Adresse Cheat Engine : `Project76Profile.exe+8001000`
+- Lu par : [[sub_142E495A0]]

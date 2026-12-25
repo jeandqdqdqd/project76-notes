@@ -1,0 +1,21 @@
+---
+type: "réglage"
+role: "visée + modèle + recul + souplesse + force"
+valeur: "3000"
+type_ce: "Float"
+cheat_engine: "Project76Profile.exe+8036320"
+formules: 0
+categorie: "Armes"
+---
+# fAimModelRecoilSpringForce
+
+Système : [[Combat et armes]] · Catégorie : [[Réglages - Armes]]
+
+visée + modèle + recul + souplesse + force
+
+- Nom complet : `fAimModelRecoilSpringForce`
+- Valeur dans le jeu : **3000**
+- Type Cheat Engine : Float
+- Adresse IDA de la valeur : `0x148036320`
+- Adresse Cheat Engine : `Project76Profile.exe+8036320`
+- Lu par : [[sub_1418CE9C0]]

@@ -1,0 +1,188 @@
+---
+type: "catégorie"
+elements: 178
+---
+# Scripts - Effets magiques et visuels
+
+Système : [[Perks, magie et effets]]
+
+178 éléments.
+
+- [[abAddKeywordForOrganTrailPerk (script)|abAddKeywordForOrganTrailPerk]] : Gère l'effet « Keyword on Death for Butcher's Bounty »
+- [[AbCourserSpeedScript (script)|AbCourserSpeedScript]] : Gère l'effet « Courser Speed ». Dans son code : lance ou donne un sort
+- [[abDeathclawClawsSCRIPT (script)|abDeathclawClawsSCRIPT]] : Gère l'effet « Deathclaw Claw Dismember »
+- [[AbRaceRadstagScript (script)|AbRaceRadstagScript]] : Gère l'effet « Radstag Racial Abilities ». Dans son code : change une valeur, lance un combat
+- [[ActiveMagicEffect (script)|ActiveMagicEffect]] : Objet à activer : Active Magic Effect
+- [[AddSpellOnEffectScript (script)|AddSpellOnEffectScript]] : Lance un sort sur la cible un peu après un autre effet
+- [[ApplyFXToLocalPlayer (script)|ApplyFXToLocalPlayer]] : Suit le joueur pour l'effet « Test Imod application Spell »
+- [[ApplyVisualEffectToTarget (script)|ApplyVisualEffectToTarget]] : Applique un effet visuel au joueur pendant la durée du sort
+- [[AssaultronRaceScript (script)|AssaultronRaceScript]] : Gère l'effet « Assaultron Abilities ». Dans son code : déplace quelque chose
+- [[AssaultronShockHandScript (script)|AssaultronShockHandScript]] : Ajoute un effet électrique à la main de l'Assaultron
+- [[BloodyMessNearbyScript (script)|BloodyMessNearbyScript]] : Gère l'effet « Confetti Mess »
+- [[BugSwarmFXScript (script)|BugSwarmFXScript]] : Gère un nuage de mouches
+- [[CameraAttachScriptFX (script)|CameraAttachScriptFX]] : Attache un effet visuel à la caméra
+- [[CastSpellOnEffectScript (script)|CastSpellOnEffectScript]] : Lance un sort sur la cible un peu après un autre effet
+- [[ChemEffectDialogueScript (script)|ChemEffectDialogueScript]] : Gère une scène ou un dialogue pour l'effet « Daytripper: Fortify Luck »
+- [[CreatureCombatStyle (script)|CreatureCombatStyle]] : Gère l'effet « Scorched Abilities »
+- [[Creatures._Default.AddToFaction (script)|Creatures:_Default:AddToFaction]] : Ajoute la cible à des factions
+- [[Creatures._Default.ExplodeOnDeath (script)|Creatures:_Default:ExplodeOnDeath]] : Fait exploser le personnage quand il meurt
+- [[Creatures._Default.FrenzyScript (script)|Creatures:_Default:FrenzyScript]] : Rend le personnage enragé quand sa tête est détruite
+- [[Creatures._Default.SelfDestructScript (script)|Creatures:_Default:SelfDestructScript]] : Gère l'autodestruction d'un robot
+- [[Creatures._Default.TunnelingScript (script)|Creatures:_Default:TunnelingScript]] : Gère les effets d'une créature qui creuse et ressort du sol
+- [[Creatures.AssaultronHeadLaserScript (script)|Creatures:AssaultronHeadLaserScript]] : Gère le laser de tête de l'Assaultron
+- [[Creatures.AssaultronStealthScript (script)|Creatures:AssaultronStealthScript]] : Gère l'invisibilité de l'Assaultron
+- [[Creatures.BloodbugRaceScript (script)|Creatures:BloodbugRaceScript]] : Capacités de la race Bloodbug
+- [[Creatures.BrahminRaceHerdingScript (script)|Creatures:BrahminRaceHerdingScript]] : Gère l'effet « Brahmin Abilities »
+- [[Creatures.BrahminRaceMilkingScript (script)|Creatures:BrahminRaceMilkingScript]] : Gère l'effet « Brahmin Abilities »
+- [[Creatures.E3Video_ScorchbeastRaceScript (script)|Creatures:E3Video_ScorchbeastRaceScript]] : Effet magique : E3 Video Scorchbeast Race
+- [[Creatures.FlatwoodsMonsterRaceScript (script)|Creatures:FlatwoodsMonsterRaceScript]] : Gère l'effet « Flatwoods Monster Abilities »
+- [[Creatures.FlatwoodsMonsterWatcherScript (script)|Creatures:FlatwoodsMonsterWatcherScript]] : Gère l'effet « Flatwoods Monster Watcher ». Dans son code : joue un son ou un effet, joue une animation
+- [[Creatures.FloaterGnasherBiteScript (script)|Creatures:FloaterGnasherBiteScript]] : Morsure du Floater qui lui rend de la vie
+- [[Creatures.FloaterRaceScript (script)|Creatures:FloaterRaceScript]] : Capacités du Floater
+- [[Creatures.GraftonRaceScript (script)|Creatures:GraftonRaceScript]] : Gère l'effet « Grafton Abilities »
+- [[Creatures.HoneyBeastBeeSwarmRaceScript (script)|Creatures:HoneyBeastBeeSwarmRaceScript]] : Gère l'effet « Bee Swarm Abilities ». Dans son code : joue une animation
+- [[Creatures.LiberatorRaceScript (script)|Creatures:LiberatorRaceScript]] : Effet magique : Liberator Race
+- [[Creatures.MirelurkQueenRaceScript (script)|Creatures:MirelurkQueenRaceScript]] : Capacités de la reine fangeux (Mirelurk Queen)
+- [[Creatures.MothmanCombatantScript (script)|Creatures:MothmanCombatantScript]] : Gère l'effet « Mothman Combatant ». Dans son code : joue une animation
+- [[Creatures.MothmanDefenderScript (script)|Creatures:MothmanDefenderScript]] : Gère l'effet « Mothman Defender ». Dans son code : joue une animation
+- [[Creatures.MothmanInvisibilityEffect (script)|Creatures:MothmanInvisibilityEffect]] : Gère l'effet « Mothman Sonic Attack Invisibility Effect ». Dans son code : utilise un minuteur
+- [[Creatures.MothmanWatcherScript (script)|Creatures:MothmanWatcherScript]] : Gère l'effet « Mothman Watcher ». Dans son code : joue une animation
+- [[Creatures.MrHandySelfDestructScript (script)|Creatures:MrHandySelfDestructScript]] : Autodestruction de Mister Handy
+- [[Creatures.RadscorpionRaceScript (script)|Creatures:RadscorpionRaceScript]] : Capacités du radscorpion
+- [[Creatures.RadtoadRaceScript (script)|Creatures:RadtoadRaceScript]] : Capacités du radcrapaud
+- [[Creatures.RobotSelfDestructScript (script)|Creatures:RobotSelfDestructScript]] : Autodestruction d'un robot
+- [[Creatures.ScorchbeastRaceScript (script)|Creatures:ScorchbeastRaceScript]] : Gère l'effet « Scorchbeast Abilities ». Dans son code : joue une animation, utilise un minuteur
+- [[Creatures.SentryBotFaceLightScript (script)|Creatures:SentryBotFaceLightScript]] : Éteint la lampe du robot sentinelle quand il est inconscient
+- [[Creatures.SentryBotOverheatScript (script)|Creatures:SentryBotOverheatScript]] : Fait chauffer le robot sentinelle quand il bouge
+- [[Creatures.SentryBotShoulderClusterScript (script)|Creatures:SentryBotShoulderClusterScript]] : Active les missiles d'épaule du robot sentinelle selon s'il est dehors
+- [[Creatures.SheepsquatchRaceScript (script)|Creatures:SheepsquatchRaceScript]] : Gère l'effet « Sheepsquatch Abilities »
+- [[Creatures.SMBehemothRaceScript (script)|Creatures:SMBehemothRaceScript]] : Capacités du Béhémoth super mutant
+- [[Creatures.SuperMutantRaceScript (script)|Creatures:SuperMutantRaceScript]] : Capacités du super mutant
+- [[Creatures.TickRaceScript (script)|Creatures:TickRaceScript]] : Gère l'effet « Tick Abilities ». Dans son code : joue une animation
+- [[Creatures.VertibirdRaceScript (script)|Creatures:VertibirdRaceScript]] : Gère l'effet « Vertibird Abilities ». Dans son code : joue une animation, utilise un minuteur
+- [[Creatures.WendigoColossusRaceScript (script)|Creatures:WendigoColossusRaceScript]] : Capacités du Wendigo colossal
+- [[Creatures.WendigoRaceScript (script)|Creatures:WendigoRaceScript]] : Gère l'effet « Wendigo Abilities »
+- [[critCryoFreezeSCRIPT (script)|critCryoFreezeSCRIPT]] : Gère l'effet « Crit Cryo Freeze ». Dans son code : change une valeur, fait des dégâts
+- [[cryoFreezeSCRIPT (script)|cryoFreezeSCRIPT]] : Gèle peu à peu la cible, puis la fait éclater
+- [[CryoGrenadeFXScript (script)|CryoGrenadeFXScript]] : Fait rebondir la grenade cryogénique dans la pièce
+- [[damageBloatflyLarvaPoisonSCRIPT (script)|damageBloatflyLarvaPoisonSCRIPT]] : Gère des dégâts pour l'effet « Spawn Bloatfly On Death ». Dans son code : fait apparaître quelque chose
+- [[deathclawRaceScript (script)|deathclawRaceScript]] : Capacités de l'écorcheur (Deathclaw)
+- [[dismemberOnDeathSCRIPT (script)|dismemberOnDeathSCRIPT]] : Gère l'effet « Dismember on death »
+- [[EN04_DistillationEffectScript (script)|EN04_DistillationEffectScript]] : Effet magique : EN04 Distillation Effect. Dans son code : donne un objet
+- [[ExplodeOnContactScript (script)|ExplodeOnContactScript]] : Fait exploser le torse au contact
+- [[eyebotActorScript (script)|eyebotActorScript]] : Gère l'effet « Eyebot VFX ». Dans son code : fait apparaître quelque chose, joue un son ou un effet
+- [[FeralGhoulGlowingFXSCRIPT (script)|FeralGhoulGlowingFXSCRIPT]] : Effets de la goule luminescente
+- [[FortuneFinderCapsScript (script)|FortuneFinderCapsScript]] : Gère l'effet « Explosion of Caps »
+- [[FSS02_Vigilant_EyebotVFXScript (script)|FSS02_Vigilant_EyebotVFXScript]] : Effets visuels pour l'effet « Eyebot VFX ». Dans son code : joue un son ou un effet
+- [[FXaddItemOnEffectScript (script)|FXaddItemOnEffectScript]] : Ajoute un objet au corps à la mort
+- [[FXArtObjectMAgicAttachSCRIPT (script)|FXArtObjectMAgicAttachSCRIPT]] : Effets visuels : FXArt Object MAgic Attach SCRIPT. Dans son code : joue un son ou un effet, arrête une quête ou un effet
+- [[FXCastSpellOnDeath (script)|FXCastSpellOnDeath]] : Lance un sort à la mort
+- [[FXCriticalPlasmaScript (script)|FXCriticalPlasmaScript]] : Fait un tas de cendres après un critique au plasma
+- [[FXDeleteSelfAfterTimer (script)|FXDeleteSelfAfterTimer]] : Se supprime tout seul après un délai
+- [[FXEquipItemOnEffectScript (script)|FXEquipItemOnEffectScript]] : Équipe un objet sur la cible
+- [[FXScatterImpactEffectsOnDeath (script)|FXScatterImpactEffectsOnDeath]] : Projette des éclaboussures à la mort par plasma
+- [[FXSetGraphVariable (script)|FXSetGraphVariable]] : Règle une variable d'animation au chargement
+- [[FXShaderOnDeath (script)|FXShaderOnDeath]] : Joue un effet visuel de surface à la mort
+- [[hackerTurretSabotageScript (script)|hackerTurretSabotageScript]] : Fait exploser une tourelle sabotée
+- [[holdupDispelEffectScript (script)|holdupDispelEffectScript]] : Effet magique : holdup Dispel Effect. Dans son code : change une valeur, utilise un minuteur
+- [[ImprovingSwordSCRIPT (script)|ImprovingSwordSCRIPT]] : Gère l'effet « Decapitate on Death ». Dans son code : change une valeur
+- [[IncendiaryBurnSCRIPT (script)|IncendiaryBurnSCRIPT]] : Met la cible en feu après assez de tirs incendiaires
+- [[JetSlowTimeScript (script)|JetSlowTimeScript]] : Gère l'effet « Jet: Slow Time »
+- [[LegendaryArmorMagicEffectDisarmScript (script)|LegendaryArmorMagicEffectDisarmScript]] : Gère l'effet « Disarm Melee Attackers ». Dans son code : lance ou donne un sort
+- [[LegendaryCryoFreezeScript (script)|LegendaryCryoFreezeScript]] : Gère l'effet « Cryo Freeze 01 LGND ». Dans son code : lance ou donne un sort
+- [[LegendaryMagicEffectEventListenScript (script)|LegendaryMagicEffectEventListenScript]] : Écoute les événements des effets légendaires
+- [[LegendaryMagicEffectEventSenderScript (script)|LegendaryMagicEffectEventSenderScript]] : Prévient quand un effet légendaire commence ou finit
+- [[LegendaryMagicEffectSlowTimeScript (script)|LegendaryMagicEffectSlowTimeScript]] : Gère l'effet « dlc03\_mod\_Legendary\_Weapon\_SlowTimeBreiflyEffect ». Dans son code : lance ou donne un sort
+- [[LegendaryOnHitCrippleScript (script)|LegendaryOnHitCrippleScript]] : Effet magique : Legendary On Hit Cripple. Dans son code : fait des dégâts
+- [[LibertyPrimeRaceFXScript (script)|LibertyPrimeRaceFXScript]] : Ajoute des effets visuels à Liberty Prime
+- [[MirelurkHunterSpitScript (script)|MirelurkHunterSpitScript]] : Gère l'effet « Mirelurk Hunter Spit ». Dans son code : fait des dégâts
+- [[MirelurkKingBlurScript (script)|MirelurkKingBlurScript]] : Gère l'effet « Mirelurk King Blur Cloak »
+- [[MirelurkKingBlurTimer (script)|MirelurkKingBlurTimer]] : Gère un minuteur pour l'effet « Mirelurk King BC Timer ». Dans son code : change une valeur, utilise un minuteur
+- [[MirelurkKingSonicEffectScript (script)|MirelurkKingSonicEffectScript]] : Gère l'effet « Mirelurk King Sonic ». Dans son code : fait des dégâts
+- [[ModLegendaryConsecutiveHitsScript (script)|ModLegendaryConsecutiveHitsScript]] : Gère l'effet « ModLegendaryOnHitEffect\_ConsecutiveHits\_Listener ». Dans son code : change une valeur
+- [[ModLegendaryOnCritHitRefillAPScript (script)|ModLegendaryOnCritHitRefillAPScript]] : Gère l'effet « ModLegendaryOnCritHitEffect\_RefillAP\_Listener ». Dans son code : rend des points
+- [[MTNS04_NightstalkerArriveEffectScript (script)|MTNS04_NightstalkerArriveEffectScript]] : Gère l'effet « Radar Blast Effect »
+- [[MTR03_HazmatEffectSpell (script)|MTR03_HazmatEffectSpell]] : Effet magique de la quête « Mine Games ». Dans son code : joue un son ou un effet
+- [[NukaShineBlackout (script)|NukaShineBlackout]] : Nukashine : fait perdre connaissance et téléporte au hasard
+- [[NukashineFX (script)|NukashineFX]] : Effets d'ivresse du Nukashine
+- [[p76_DLC01.DLC01_ApplyBabylonVaporizeImod (script)|p76_DLC01:DLC01_ApplyBabylonVaporizeImod]] : Applique un effet d'écran après un délai
+- [[p76_DLC01.DLC01_ImodEffect (script)|p76_DLC01:DLC01_ImodEffect]] : Rejoue un effet d'écran tant que l'effet est actif
+- [[p76_DLC01.DLC01_LoopImodEffect (script)|p76_DLC01:DLC01_LoopImodEffect]] : Rejoue un effet d'écran tant que l'effet est actif
+- [[p76_DLC01.DLC01_TriggerCameraShakeOnEffectStart (script)|p76_DLC01:DLC01_TriggerCameraShakeOnEffectStart]] : Fait trembler la caméra du joueur touché
+- [[PA_MedicPumpScript (script)|PA_MedicPumpScript]] : Gère l'effet « Power Armor Medic Pump Effect ». Dans son code : utilise un minuteur
+- [[PA_StealthScript (script)|PA_StealthScript]] : Gère l'effet « Power Armor Stealth Effect ». Dans son code : lance ou donne un sort
+- [[Player.PowerArmor.LibertyPrimeVoiceModuleScript (script)|Player:PowerArmor:LibertyPrimeVoiceModuleScript]] : Gère l'effet « Power Armor: Liberty Prime Voice Module »
+- [[PlayerDeathMessageScript (script)|PlayerDeathMessageScript]] : Suit le joueur pour l'effet « Death Message ». Dans son code : change une valeur
+- [[PotionExpireScript (script)|PotionExpireScript]] : Gère l'effet « MtnM01 Fortify Health ». Dans son code : lance ou donne un sort
+- [[PowerArmorFXScript (script)|PowerArmorFXScript]] : Effets visuels de l'armure assistée
+- [[PsychoMagicEffectScript (script)|PsychoMagicEffectScript]] : Gère l'effet « Fury: Reduce Perception »
+- [[PushActorAwayScript (script)|PushActorAwayScript]] : Gère l'effet « Knockback »
+- [[ReconScopeEquippedEffectScript (script)|ReconScopeEquippedEffectScript]] : Gère l'effet « Recon Scope Equipped Effect ». Dans son code : utilise un minuteur
+- [[ReduceActionPointsOnEffectScript (script)|ReduceActionPointsOnEffectScript]] : Gère l'effet « Pain Train Stagger ». Dans son code : fait des dégâts
+- [[RoboticsExpertFrenzy (script)|RoboticsExpertFrenzy]] : Gère un robot pour l'effet « RoboticsExpertFrenzy ». Dans son code : change une valeur
+- [[SetActorValueOnSpellTargetScript (script)|SetActorValueOnSpellTargetScript]] : Change des statistiques de la cible d'un sort
+- [[SFS03_Past_BunkerGasFXScript (script)|SFS03_Past_BunkerGasFXScript]] : Joue des sons : SFS03 Past Bunker Gas FX
+- [[SpellApplyCameraAttachedFXScript (script)|SpellApplyCameraAttachedFXScript]] : Attache un effet visuel à la caméra
+- [[SpellApplyFollowStaticsScript (script)|SpellApplyFollowStaticsScript]] : Attache un effet visuel à la caméra
+- [[SpellEffectImodPlayerOnly (script)|SpellEffectImodPlayerOnly]] : Joue un effet d'écran seulement pour le joueur
+- [[StingwingRaceFXScript (script)|StingwingRaceFXScript]] : Effets visuels du dard-ailé (Stingwing)
+- [[TickBloodTequilaScript (script)|TickBloodTequilaScript]] : Rend de la vie quand on frappe au corps à corps
+- [[tpMotorHitEffectSCRIPT (script)|tpMotorHitEffectSCRIPT]] : Gère l'effet « Gun Butt Knockback »
+- [[tpShogunDecapitatorSCRIPT (script)|tpShogunDecapitatorSCRIPT]] : Gère l'effet « Decapitate on Death »
+- [[TriggerCameraShakeOnEffectStart (script)|TriggerCameraShakeOnEffectStart]] : Fait trembler la caméra du joueur touché
+- [[Weapons.CriticalEffectScript (script)|Weapons:CriticalEffectScript]] : Joue un effet visuel à la mort par coup critique
+- [[Weapons.FreezeEffectScript (script)|Weapons:FreezeEffectScript]] : Mutation : ralentit et gèle la cible au contact
+- [[WellRestedScript (script)|WellRestedScript]] : Gère l'effet « Fortify Perception »
+- [[WendigoEffectScript (script)|WendigoEffectScript]] : Augmente le bonus du Wendigo
+- [[WindingPathCreatureEffects (script)|WindingPathCreatureEffects]] : Effets des créatures hallucinées (Winding Path)
+- [[AbLegendaryExplodeScript (script)|AbLegendaryExplodeScript]] : Explosion pour l'effet « Epic Explode » (sans code ici)
+- [[AbLegendaryScript (script)|AbLegendaryScript]] : Effet magique : Ab Legendary (sans code ici)
+- [[abProtectronRaceScript (script)|abProtectronRaceScript]] : Gère le Protectron et sa capsule (sans code ici)
+- [[ACDuctEnterFXScript (script)|ACDuctEnterFXScript]] : Joue des effets visuels et sonores quand on utilise le meuble (sans code ici)
+- [[ACDuctExitFXScript (script)|ACDuctExitFXScript]] : Joue des effets visuels et sonores quand on utilise le meuble (sans code ici)
+- [[AddSpellOnBlockScript (script)|AddSpellOnBlockScript]] : Gère l'effet « Successful Block Irradiates Enemies » (sans code ici)
+- [[AddSpellOnEffectFinish (script)|AddSpellOnEffectFinish]] : Ajoute un sort à la cible quand l'effet se termine (sans code ici)
+- [[AutoReviveEffectScript (script)|AutoReviveEffectScript]] : Relève le joueur tout seul avec un stimpak quand il tombe (sans code ici)
+- [[CBWatogaRobotAbilityEffectScript (script)|CBWatogaRobotAbilityEffectScript]] : Baisse le compteur de population du panneau quand un robot meurt (sans code ici)
+- [[ClearActiveEffectOnRespawn (script)|ClearActiveEffectOnRespawn]] : Enlève un effet actif quand le joueur réapparaît (script temporaire) (sans code ici)
+- [[Creatures._Default.CreatureVariantScript (script)|Creatures:_Default:CreatureVariantScript]] : Transforme une créature en une variante (sans code ici)
+- [[Creatures._Default.GlowingLootDrop (script)|Creatures:_Default:GlowingLootDrop]] : Ajoute du butin luminescent à la mort de la créature (sans code ici)
+- [[Creatures._Default.SetOnFireScript (script)|Creatures:_Default:SetOnFireScript]] : Met le personnage en feu quand un membre est estropié (sans code ici)
+- [[Creatures.BossLootDrop (script)|Creatures:BossLootDrop]] : Ajoute du butin de boss à la mort de la créature (sans code ici)
+- [[Creatures.Festive_LegendaryScorched (script)|Creatures:Festive_LegendaryScorched]] : Gère l'effet « Festive Scorched Legendary Chance » (sans code ici)
+- [[Creatures.FestiveGiftAddItem (script)|Creatures:FestiveGiftAddItem]] : Donne des objets d'une liste quand l'effet touche la cible (sans code ici)
+- [[Creatures.HoneyBeastRaceScript (script)|Creatures:HoneyBeastRaceScript]] : Gère l'effet « Honey Beast Abilities » (sans code ici)
+- [[Creatures.MegaSlothRaceScript (script)|Creatures:MegaSlothRaceScript]] : Gère l'effet « Mega Sloth Abilities » (sans code ici)
+- [[Creatures.MoleMinerRaceScript (script)|Creatures:MoleMinerRaceScript]] : Gère l'effet « Mole Miner Abilities » (sans code ici)
+- [[Creatures.ScorchbeastSummonAlliesEffectScript (script)|Creatures:ScorchbeastSummonAlliesEffectScript]] : Gère l'effet « Summon Allies » (sans code ici)
+- [[Creatures.ScorchedRaceScript (script)|Creatures:ScorchedRaceScript]] : Gère l'effet « Scorched Abilities » (sans code ici)
+- [[Creatures.ScorchedStatueVariantScript (script)|Creatures:ScorchedStatueVariantScript]] : Gère l'effet « Scorched Statue Skin » (sans code ici)
+- [[Creatures.SnallygasterRaceScript (script)|Creatures:SnallygasterRaceScript]] : Gère l'effet « Snallygaster Abilities » (sans code ici)
+- [[damageHoldUpPoisonSCRIPT (script)|damageHoldUpPoisonSCRIPT]] : Gère des dégâts : damage Hold Up Poison SCRIPT (sans code ici)
+- [[DenizenEffectScript (script)|DenizenEffectScript]] : Gère l'effet « W05\_CompanionLiteAllyInitialSpellEffect\_Beggar » (sans code ici)
+- [[EN02_ImmunoboosterEffectScript (script)|EN02_ImmunoboosterEffectScript]] : Effet magique : EN02 Immunobooster Effect (sans code ici)
+- [[EpicCreatureEffectScript (script)|EpicCreatureEffectScript]] : Rend une créature légendaire quand elle apparaît (sans code ici)
+- [[EpicCreatureRestoreHealthEffectScript (script)|EpicCreatureRestoreHealthEffectScript]] : Gère l'effet « AbEpicCreature\_RestoreHealth\_Trigger\_Effect » (sans code ici)
+- [[ExplodeOnDeathFX (script)|ExplodeOnDeathFX]] : Fait exploser le personnage à sa mort, avec effets (sans code ici)
+- [[FirecrackerWhiskey_BurnAttackerScript (script)|FirecrackerWhiskey_BurnAttackerScript]] : Brûle les attaquants au corps à corps (sans code ici)
+- [[FXDeleteSelfAfterGameTimer (script)|FXDeleteSelfAfterGameTimer]] : Gère un minuteur pour l'objet SmokeGrenadeSmoke (sans code ici)
+- [[LoadIntoNukeZoneEffect (script)|LoadIntoNukeZoneEffect]] : Gère l'effet « Fortify Radiation Resist » (sans code ici)
+- [[MagicEffectCastSpellOnApply (script)|MagicEffectCastSpellOnApply]] : Lance un sort quand l'effet s'applique (sans code ici)
+- [[MeatSweatsScript (script)|MeatSweatsScript]] : Gère l'effet « Create Explosion On Contact » (sans code ici)
+- [[ModActorValueOnSpellTargetScript (script)|ModActorValueOnSpellTargetScript]] : Modifie des statistiques de la cible d'un sort (sans code ici)
+- [[ModLegendaryOnCritHealPlayerTeamScript (script)|ModLegendaryOnCritHealPlayerTeamScript]] : Suit le joueur pour l'effet « Heal Player Team » (sans code ici)
+- [[MTNM01_ChemDartEffectScript (script)|MTNM01_ChemDartEffectScript]] : Gère l'effet « MtnM01 Fortify Health » (sans code ici)
+- [[MTNS05_VoxScript (script)|MTNS05_VoxScript]] : Gère l'effet « Vox Magic Effect » (sans code ici)
+- [[NukaColaBottleCapAdderSCRIPT (script)|NukaColaBottleCapAdderSCRIPT]] : Donne une capsule quand on boit un Nuka-Cola (sans code ici)
+- [[OnEffectCastPlayerTeamSpell (script)|OnEffectCastPlayerTeamSpell]] : Suit le joueur pour l'effet « Armor\_Set\_V94\_StealthScriptlEffect » (sans code ici)
+- [[OnHitByMeleeCastSpell (script)|OnHitByMeleeCastSpell]] : Gère l'effet « Cloak When Hit By Melee » (sans code ici)
+- [[p76_DLC01.DLC01_BabylonDispelPotion (script)|p76_DLC01:DLC01_BabylonDispelPotion]] : Gère l'effet « Babylon Dispel Potion » (sans code ici)
+- [[p76_DLC01.DLC01_BabylonGhostModeEffect (script)|p76_DLC01:DLC01_BabylonGhostModeEffect]] : Gère l'effet « Babylon Ghost Mode Effect » (sans code ici)
+- [[p76_DLC01.DLC01_BabylonStealthBoyEffect (script)|p76_DLC01:DLC01_BabylonStealthBoyEffect]] : Gère l'effet « Prototype Stealth Boy Field » (sans code ici)
+- [[PlayExplosionOnEffectStartScript (script)|PlayExplosionOnEffectStartScript]] : Explosion pour l'effet « Heal Player Team » (sans code ici)
+- [[PlayExplosionOnEffectStartTarget (script)|PlayExplosionOnEffectStartTarget]] : Explosion pour l'effet « crV96\_ExplosiveHitEffect » (sans code ici)
+- [[ReconScopeScript (script)|ReconScopeScript]] : Gère l'effet « DLC01BotReconScopeEffect » (sans code ici)
+- [[ScorchedConversionMagicEffect (script)|ScorchedConversionMagicEffect]] : Transforme une créature en version calcinée (Scorched) (sans code ici)
+- [[ScorchedConvertActorEffect (script)|ScorchedConvertActorEffect]] : Ajoute ou retire le mot-clé « calciné » (sans code ici)
+- [[TrackingDartEffectScript (script)|TrackingDartEffectScript]] : Prévient quand une fléchette de suivi touche (sans code ici)
+- [[TurretTripodRaceFXScript (script)|TurretTripodRaceFXScript]] : Ajoute des effets visuels à une race (sans code ici)

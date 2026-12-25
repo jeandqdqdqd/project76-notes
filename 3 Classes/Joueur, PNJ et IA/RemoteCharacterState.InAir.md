@@ -1,0 +1,23 @@
+---
+type: "classe"
+role: "distant + personnage + état + dans + « air »"
+parent: "RemoteCharacterState::bhkRemoteCharacterState"
+categorie: "Joueur, PNJ et IA"
+vtable: "0x146976F80"
+aliases: ["RemoteCharacterState::InAir"]
+---
+# RemoteCharacterState::InAir
+
+Système : [[PNJ et IA]] · Catégorie : [[Classes - Joueur, PNJ et IA]]
+
+distant + personnage + état + dans + « air »
+
+- Vtable IDA : `0x146976F80`
+- Vtable Cheat Engine : `Project76Profile.exe+6976F80`
+- Fonctions dans la vtable : environ 10
+- Sûreté de l’explication : Mot à mot, incomplet
+
+## Famille
+
+- Parent : [[RemoteCharacterState.bhkRemoteCharacterState|RemoteCharacterState::bhkRemoteCharacterState]]
+- Tous les parents : [[RemoteCharacterState.bhkRemoteCharacterState|RemoteCharacterState::bhkRemoteCharacterState]], `bhkCharacterState`, `hknpCharacterState`, `hkReferencedObject`, `hkBaseObject`

@@ -1,0 +1,22 @@
+---
+type: "classe"
+role: "soleil"
+parent: "SkyObject"
+categorie: "Autres"
+vtable: "0x14607C060"
+---
+# Sun
+
+Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
+
+soleil
+
+- Vtable IDA : `0x14607C060`
+- Vtable Cheat Engine : `Project76Profile.exe+607C060`
+- Fonctions dans la vtable : environ 3
+- Sûreté de l’explication : Mot à mot
+
+## Famille
+
+- Parent : [[SkyObject]]
+- Tous les parents : [[SkyObject]]

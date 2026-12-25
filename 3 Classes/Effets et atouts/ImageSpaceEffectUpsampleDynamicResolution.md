@@ -1,0 +1,22 @@
+---
+type: "classe"
+role: "image + espace + effet + « upsample » + dynamique + résolution"
+parent: "ImageSpaceEffectLegacy"
+categorie: "Effets et atouts"
+vtable: "0x146CA3528"
+---
+# ImageSpaceEffectUpsampleDynamicResolution
+
+Système : [[Perks, magie et effets]] · Catégorie : [[Classes - Effets et atouts]]
+
+image + espace + effet + « upsample » + dynamique + résolution
+
+- Vtable IDA : `0x146CA3528`
+- Vtable Cheat Engine : `Project76Profile.exe+6CA3528`
+- Fonctions dans la vtable : environ 15
+- Sûreté de l’explication : Mot à mot, incomplet
+
+## Famille
+
+- Parent : [[ImageSpaceEffectLegacy]]
+- Tous les parents : [[ImageSpaceEffectLegacy]]

@@ -1,0 +1,23 @@
+---
+type: "classe"
+role: "combat + cible + choix"
+parent: "CombatObject"
+categorie: "Combat et armes"
+vtable: "0x146526BE0"
+---
+# CombatTargetSelector
+
+Système : [[Combat et armes]] · Catégorie : [[Classes - Combat et armes]]
+
+combat + cible + choix
+
+- Vtable IDA : `0x146526BE0`
+- Vtable Cheat Engine : `Project76Profile.exe+6526BE0`
+- Fonctions dans la vtable : environ 11
+- Sûreté de l’explication : Mot à mot
+
+## Famille
+
+- Parent : [[CombatObject]]
+- Tous les parents : [[CombatObject]], `CombatObjectT<CombatObject>`, [[CombatObjectBase]], [[NiRefObject]]
+- Enfants (5) : [[CombatTargetSelectorAttackableObject]], [[CombatTargetSelectorFixed]], [[CombatTargetSelectorRandom]], [[CombatTargetSelectorStandard]], [[CombatTargetSelectorWorkshopObject]]

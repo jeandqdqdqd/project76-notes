@@ -1,0 +1,22 @@
+---
+type: "classe"
+role: "discrétion + gestion"
+parent: "PlayerInputHandler"
+categorie: "Autres"
+vtable: "0x1464D9308"
+---
+# SneakHandler
+
+Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
+
+discrétion + gestion
+
+- Vtable IDA : `0x1464D9308`
+- Vtable Cheat Engine : `Project76Profile.exe+64D9308`
+- Fonctions dans la vtable : environ 10
+- Sûreté de l’explication : Mot à mot
+
+## Famille
+
+- Parent : [[PlayerInputHandler]]
+- Tous les parents : [[PlayerInputHandler]], [[BSInputEventUser]]

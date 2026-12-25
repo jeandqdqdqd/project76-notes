@@ -1,0 +1,187 @@
+---
+type: "catégorie"
+elements: 177
+---
+# Scripts - Portes, boutons et objets
+
+Système : [[Terminaux, portes et activation]]
+
+177 éléments.
+
+- [[AirdropSmokePlumeScript (script)|AirdropSmokePlumeScript]] : Objet placé dans le monde : Airdrop Smoke Plume. Dans son code : joue une animation
+- [[Archeology_MoundActivator (script)|Archeology_MoundActivator]] : Monticule à fouiller : donne des objets quand on l'active
+- [[AutoDocAnimScript (script)|AutoDocAnimScript]] : Gère le meuble « Sympto-matic ». Dans son code : active un autre objet
+- [[BHIntCombatSetup (script)|BHIntCombatSetup]] : Objet placé dans le monde : BHInt Combat Setup. Dans son code : change une valeur, rend visible
+- [[BobbleheadSkillScript (script)|BobbleheadSkillScript]] : Gère l'objet « Speech Bobblehead - DEPRECATED ». Dans son code : donne un atout
+- [[BobbleheadSPECIALscrip (script)|BobbleheadSPECIALscrip]] : Objet placé dans le monde : Bobblehead SPECIALscrip
+- [[BountyCollectionSystemRefScript (script)|BountyCollectionSystemRefScript]] : Transforme un objet en point de collecte pour un type d'objet
+- [[BucketWheelActivatorScript (script)|BucketWheelActivatorScript]] : Gère l'excavatrice géante (Bucket Wheel)
+- [[BunkerHil_UnlockGateScript (script)|BunkerHil_UnlockGateScript]] : Porte pour l'objet BH\_onplayerenterunlock. Dans son code : déverrouille, supprime
+- [[CampObjectScript (script)|CampObjectScript]] : Gère le meuble « Katherine's Research Desk »
+- [[capsStashScript (script)|capsStashScript]] : Cachette de capsules : en donne un nombre au hasard
+- [[ChainedDoor (script)|ChainedDoor]] : Porte bloquée par une chaîne
+- [[containerOpenIfEmpty (script)|containerOpenIfEmpty]] : Conteneur pour le conteneur « Bottle ». Dans son code : joue une animation
+- [[CoolingTowerHazardTriggerScript (script)|CoolingTowerHazardTriggerScript]] : Zone dangereuse : lance un sort sur ceux qui y entrent
+- [[CorpseflowerScript (script)|CorpseflowerScript]] : Plante cadavre (Corpseflower)
+- [[CranberrySundewScript (script)|CranberrySundewScript]] : Plante Cranberry Sundew
+- [[CyclicElectricalHazard (script)|CyclicElectricalHazard]] : Danger électrique qui tire des éclairs en boucle
+- [[DomeKeycardPuzzle (script)|DomeKeycardPuzzle]] : Objet placé dans le monde : Dome Keycard Puzzle
+- [[DoorChain (script)|DoorChain]] : Chaîne d'une porte
+- [[DrillRotateHelper (script)|DrillRotateHelper]] : Objet placé dans le monde : Drill Rotate Helper
+- [[ElevatorDoorAutoOpenTriggerScript (script)|ElevatorDoorAutoOpenTriggerScript]] : Zone qui réagit quand on y entre pour l'objet 76ElevatorDoorAutoOpenTrigger. Dans son code : joue un son ou un effet
+- [[EmergencyLightLightScript (script)|EmergencyLightLightScript]] : Lampe synchronisée avec un éclairage de secours
+- [[FaceGenBarberChairScript (script)|FaceGenBarberChairScript]] : Gère le meuble « Chair »
+- [[FaceGenFullSurgeryScript (script)|FaceGenFullSurgeryScript]] : Objet placé dans le monde : Face Gen Full Surgery
+- [[FlipCardSignCounterContainerScript (script)|FlipCardSignCounterContainerScript]] : Panneau à lettres qui tournent
+- [[FlipCardSignCounterScript (script)|FlipCardSignCounterScript]] : Panneau à lettres qui tournent
+- [[FlipCardSignMessageScript (script)|FlipCardSignMessageScript]] : Change le message du panneau à lettres
+- [[FlipCardSignScript (script)|FlipCardSignScript]] : Panneau à lettres qui tournent
+- [[FusionGeneratorSCRIPT (script)|FusionGeneratorSCRIPT]] : Générateur dont on peut prendre le réacteur à fusion
+- [[GunTurretScript (script)|GunTurretScript]] : Tourelle à balles
+- [[HabitatSpawnController (script)|HabitatSpawnController]] : Fait sortir des créatures de leur nid quand on approche
+- [[HandScannerScript (script)|HandScannerScript]] : Lecteur de main
+- [[HeavyActorPushOnImpact (script)|HeavyActorPushOnImpact]] : Fait pousser les objets par les gros personnages
+- [[HostileFactionClutterHandlerScript (script)|HostileFactionClutterHandlerScript]] : Objet placé dans le monde : Hostile Faction Clutter Handler. Dans son code : rend visible
+- [[IDCardReaderScript (script)|IDCardReaderScript]] : Lecteur de carte d'accès
+- [[InvisibleDoorBlockActivationScript (script)|InvisibleDoorBlockActivationScript]] : Porte pour la porte « Sliding Door »
+- [[KeycardPrinterScript (script)|KeycardPrinterScript]] : Objet placé dans le monde : Keycard Printer. Dans son code : joue un son ou un effet
+- [[LaserGridScript (script)|LaserGridScript]] : Grille laser
+- [[LightbulbOnOffScript (script)|LightbulbOnOffScript]] : Ampoule qui s'allume avec le courant
+- [[LookoutTowerSurveyTriggerScript (script)|LookoutTowerSurveyTriggerScript]] : Zone qui réagit quand on y entre pour l'objet « Survey Area ». Dans son code : joue un son ou un effet
+- [[MemoryLoungerActivationScript (script)|MemoryLoungerActivationScript]] : Objet à activer : Memory Lounger Activation
+- [[MineDefenderSpawner (script)|MineDefenderSpawner]] : Gère les ennemis qui apparaissent pour l'objet CB\_Mine\_DefenderSpawner. Dans son code : fait apparaître quelque chose
+- [[MissionQuestActivatorScript (script)|MissionQuestActivatorScript]] : Objet commun à activer dans les missions
+- [[ModelBotKitScript (script)|ModelBotKitScript]] : Gère l'objet « Mr. Handy Model Kit ». Dans son code : cache, supprime
+- [[MTR_TEMPFireSystemStateScript (script)|MTR_TEMPFireSystemStateScript]] : Objet placé dans le monde : MTR TEMPFire System State
+- [[NewCharGenTrailerActivatorScript (script)|NewCharGenTrailerActivatorScript]] : Objet à activer : New Char Gen Trailer Activator. Dans son code : joue une animation
+- [[Objects.BeehiveContainerScript (script)|Objects:BeehiveContainerScript]] : Conteneur pour le conteneur « Beehive »
+- [[Objects.LGVAnimController (script)|Objects:LGVAnimController]] : Animation du vendeur légendaire
+- [[Objects.WorkshopConveyor (script)|Objects:WorkshopConveyor]] : Objet placé dans le monde : Workshop Conveyor. Dans son code : joue une animation
+- [[OxygenTankScript (script)|OxygenTankScript]] : Objet placé dans le monde : Oxygen Tank. Dans son code : joue un son ou un effet, joue une animation
+- [[PhysicalTrapHit (script)|PhysicalTrapHit]] : Gère l'objet « Spike Trap »
+- [[PlankHingeMoveableScript (script)|PlankHingeMoveableScript]] : Gère l'objet PlankHingeMovableStatic02. Dans son code : déplace quelque chose, utilise un minuteur
+- [[PlatformHelperFreeScript (script)|PlatformHelperFreeScript]] : Repère animé qui sert de plateforme
+- [[PlayBinkOverLoadScript (script)|PlayBinkOverLoadScript]] : Gère l'objet PlayBinkMarker. Dans son code : active un autre objet
+- [[PortaDinerScript (script)|PortaDinerScript]] : Distributeur Port-A-Diner
+- [[PowerBoxScript (script)|PowerBoxScript]] : Boîtier électrique
+- [[Quests.P01B_Lying.Bone (script)|Quests:P01B_Lying:Bone]] : Objet placé dans le monde : Bone. Dans son code : rend visible, cache
+- [[Quests.P01B_Lying.WolfPlatformHelper (script)|Quests:P01B_Lying:WolfPlatformHelper]] : Plateforme animée du loup
+- [[Quests.U01A_Brewing.FlashFermenterRef (script)|Quests:U01A_Brewing:FlashFermenterRef]] : Fait exploser le fermenteur sur ton écran
+- [[QuestToggleActivatorScript (script)|QuestToggleActivatorScript]] : Objet de quête qui s'allume ou s'éteint
+- [[RaidHackMasterScript (script)|RaidHackMasterScript]] : Gère l'objet « Default Dummy ». Dans son code : joue un son ou un effet, arrête une quête ou un effet
+- [[RelayTowerMaster (script)|RelayTowerMaster]] : Script principal : Relay Tower Master. Dans son code : rend visible, cache
+- [[ResourceGeneratorButtonScript (script)|ResourceGeneratorButtonScript]] : Générateur à défendre pendant qu'il tourne
+- [[RestrictedAccessScript (script)|RestrictedAccessScript]] : Base des zones à accès limité
+- [[RoachScareScript (script)|RoachScareScript]] : Fait fuir un groupe de cafards
+- [[securityBarScript (script)|securityBarScript]] : Barre de sécurité d'une porte
+- [[SettlementFallTriggerScript (script)|SettlementFallTriggerScript]] : Gère le joueur qui tombe dans une zone interdite
+- [[SpecialLoadoutsMenuActivatorScript (script)|SpecialLoadoutsMenuActivatorScript]] : Ouvre le menu des panoplies spéciales
+- [[SpectacleIslandCircuitBreakerScript (script)|SpectacleIslandCircuitBreakerScript]] : Change une valeur quand le courant est allumé ou coupé
+- [[SQ_MineScript (script)|SQ_MineScript]] : Explosion pour l'objet Mine\_Controller. Dans son code : rend visible, cache
+- [[StringHitScript (script)|StringHitScript]] : Gère l'objet « stringHitActivator ». Dans son code : joue un son ou un effet
+- [[SubwayPAscript (script)|SubwayPAscript]] : Gère l'objet BoSr01\_SonicPARadio
+- [[ThistleScript (script)|ThistleScript]] : Chardon qui blesse quand on entre
+- [[ToggleButtonScript (script)|ToggleButtonScript]] : Bouton marche/arrêt
+- [[TreasureMap_MoundActivator (script)|TreasureMap_MoundActivator]] : Monticule d'une carte au trésor
+- [[WaterSourceActivatorScript (script)|WaterSourceActivatorScript]] : Source d'eau où le joueur peut boire
+- [[WaterSourceFurnitureScript (script)|WaterSourceFurnitureScript]] : Source d'eau où le joueur peut boire
+- [[WindingPathEnergyObjectScript (script)|WindingPathEnergyObjectScript]] : Énergie à ramasser (Winding Path)
+- [[WindingPathPillarHealScript (script)|WindingPathPillarHealScript]] : Zone qui soigne les piliers (Winding Path)
+- [[WindingPathPillarScript (script)|WindingPathPillarScript]] : Piliers à protéger (Winding Path)
+- [[YoureSPECIALscript (script)|YoureSPECIALscript]] : Objet placé dans le monde : Youre SPECIALscript. Dans son code : change une valeur
+- [[AddSpellOnFurnitureEnter (script)|AddSpellOnFurnitureEnter]] : Donne un sort à celui qui utilise ce meuble (sans code ici)
+- [[AddToGroupQuestOnMenuItemRun (script)|AddToGroupQuestOnMenuItemRun]] : Gère le terminal « Live Fire Exercise Terminal » (sans code ici)
+- [[BloodEagleSpotterAlarmActivatorScript (script)|BloodEagleSpotterAlarmActivatorScript]] : Gère l'objet « Default Dummy » (sans code ici)
+- [[bobbyPinBoxSCRIPT (script)|bobbyPinBoxSCRIPT]] : Boîte d'épingles à cheveux : en donne un nombre au hasard (sans code ici)
+- [[CB_Mine_DropSiteContainerScript (script)|CB_Mine_DropSiteContainerScript]] : Conteneur pour l'objet « Drop Site 03 » (sans code ici)
+- [[CB_WatogaObjective_OnReadScript (script)|CB_WatogaObjective_OnReadScript]] : Gère le livre « Generals » (sans code ici)
+- [[CircuitBreakerScript (script)|CircuitBreakerScript]] : Disjoncteur (sans code ici)
+- [[CrashedSpaceStationKeypadScript (script)|CrashedSpaceStationKeypadScript]] : Contrôle un accès : Crashed Space Station Keypad (sans code ici)
+- [[DangerRoomTerminalScript (script)|DangerRoomTerminalScript]] : Terminal de test qui lance une vague d'ennemis (sans code ici)
+- [[DeconArchScript (script)|DeconArchScript]] : Arche de décontamination (sans code ici)
+- [[DenizenEnableMarkerScript (script)|DenizenEnableMarkerScript]] : Repère pour l'objet DenizenEnableMarker (sans code ici)
+- [[DenizenSendStoryEvent (script)|DenizenSendStoryEvent]] : Envoie un événement quand un joueur est assez près (sans code ici)
+- [[DomeKeycardFinal (script)|DomeKeycardFinal]] : Objet placé dans le monde : Dome Keycard Final (sans code ici)
+- [[DomeKeycardReader (script)|DomeKeycardReader]] : Objet placé dans le monde : Dome Keycard Reader (sans code ici)
+- [[DotMatrixPrinterScript (script)|DotMatrixPrinterScript]] : Imprimante matricielle (sans code ici)
+- [[DoubleArrayIndexValuesScript (script)|DoubleArrayIndexValuesScript]] : Objet placé dans le monde : Double Array Index Values (sans code ici)
+- [[DoubleArrayValuesScript (script)|DoubleArrayValuesScript]] : Objet placé dans le monde : Double Array Values (sans code ici)
+- [[DropGovtFlareShooterScript (script)|DropGovtFlareShooterScript]] : Faux projectile de fusée pour un largage (script temporaire) (sans code ici)
+- [[EggClusterContainerScript (script)|EggClusterContainerScript]] : Conteneur pour le conteneur « Egg Cluster » (sans code ici)
+- [[ElevatorDoorAutoCloseScript (script)|ElevatorDoorAutoCloseScript]] : Porte : Elevator Door Auto Close (sans code ici)
+- [[EnableDisableOnActivationScript (script)|EnableDisableOnActivationScript]] : Objet à activer pour BS01\_MQ08\_Defense\_TunnelRocksActivator\_Ref (sans code ici)
+- [[EnableLinkedRefOnLoad (script)|EnableLinkedRefOnLoad]] : Objet placé dans le monde : Enable Linked Ref On Load (sans code ici)
+- [[Factory_IgnitionCoreTriggerScript (script)|Factory_IgnitionCoreTriggerScript]] : Zone qui réagit quand on y entre pour l'objet « Ignition Core Port » (sans code ici)
+- [[FlipCardSignCounterLocationScript (script)|FlipCardSignCounterLocationScript]] : Gère un compteur pour l'objet FlipCardSignManager\_WatogaHumanPop (sans code ici)
+- [[FlipCardSignCounterTriggerScript (script)|FlipCardSignCounterTriggerScript]] : Gère un compteur pour l'objet TestJPFlipCardCounterTrigger (sans code ici)
+- [[FS_OnTriggerSendEventScript (script)|FS_OnTriggerSendEventScript]] : Zone qui réagit quand on y entre : FS On Trigger Send Event (sans code ici)
+- [[FSDoorScript (script)|FSDoorScript]] : Porte pour FSDoorREF (sans code ici)
+- [[FuseBox_BoxScript (script)|FuseBox_BoxScript]] : Gère l'objet « Fuse Box » (sans code ici)
+- [[FuseBox_Properties (script)|FuseBox_Properties]] : Objet placé dans le monde : Fuse Box Properties (sans code ici)
+- [[GearSetPiece (script)|GearSetPiece]] : Gère le bonus d'une panoplie d'équipement (sans code ici)
+- [[GenerateKeypadCombination (script)|GenerateKeypadCombination]] : Crée un code au hasard pour les claviers liés (sans code ici)
+- [[GPUBenchmarkActivatorScript (script)|GPUBenchmarkActivatorScript]] : Gère l'objet « GPU Benchmark Activator » (sans code ici)
+- [[GraftonMachineActive2SAScript (script)|GraftonMachineActive2SAScript]] : État allumé ou éteint des machines de Grafton Steel (sans code ici)
+- [[GraftonMachineTemperature2SAScript (script)|GraftonMachineTemperature2SAScript]] : État chaud ou froid des machines de Grafton Steel (sans code ici)
+- [[HandScannerDestructibleScript (script)|HandScannerDestructibleScript]] : Lecteur de main destructible (sans code ici)
+- [[HazardTriggerScript (script)|HazardTriggerScript]] : Zone dangereuse : lance un sort sur ceux qui y entrent (sans code ici)
+- [[HelvetiaDecorationManager (script)|HelvetiaDecorationManager]] : Objet placé dans le monde : Helvetia Decoration Manager (sans code ici)
+- [[HighTechBBQGrillScript (script)|HighTechBBQGrillScript]] : Gère la destruction de la cuve de l'abri sur ton écran (sans code ici)
+- [[HunterHuntedTerminalScript (script)|HunterHuntedTerminalScript]] : Gère le terminal « The Hunt Terminal » (sans code ici)
+- [[InvertArrayScript (script)|InvertArrayScript]] : Objet placé dans le monde : Invert Array (sans code ici)
+- [[LaserGridTurrets (script)|LaserGridTurrets]] : Tourelle : Laser Grid Turrets (sans code ici)
+- [[LaserGridTurretsSleepOnInit (script)|LaserGridTurretsSleepOnInit]] : Tourelle : Laser Grid Turrets Sleep On Init (sans code ici)
+- [[LearnRecipeOnMenuItemRun (script)|LearnRecipeOnMenuItemRun]] : Apprend une recette depuis un terminal (sans code ici)
+- [[LimitedTimeDoorScript (script)|LimitedTimeDoorScript]] : Porte : Limited Time Door (sans code ici)
+- [[LinkKeypadToUnlock (script)|LinkKeypadToUnlock]] : Déverrouille les objets liés quand le code est bon (sans code ici)
+- [[LoadElevatorDoorScript (script)|LoadElevatorDoorScript]] : Porte pour la porte DELETED\_LoadElevatorDoorHiTech\_MinUse (sans code ici)
+- [[MagStageScript (script)|MagStageScript]] : Gère le livre « La Coiffe » (sans code ici)
+- [[MineEntranceClosed (script)|MineEntranceClosed]] : Explosion pour l'objet « Collapsed Tunnel » (sans code ici)
+- [[MQ_Overseer_CacheRefScript (script)|MQ_Overseer_CacheRefScript]] : Lance la quête quand le joueur fouille une cache de la Superviseure (sans code ici)
+- [[MQ_Overseer_HolotapeScript (script)|MQ_Overseer_HolotapeScript]] : Apprend une recette avec l'holobande de la Superviseure (sans code ici)
+- [[MTN_MQ_3rdFloorTriggerScript (script)|MTN_MQ_3rdFloorTriggerScript]] : Zone qui réagit quand on y entre pour l'objet MTN\_MQ\_3rdFloorTrigger (sans code ici)
+- [[MTR_ToggleOnMineFireScript (script)|MTR_ToggleOnMineFireScript]] : Explosion : MTR Toggle On Mine Fire (sans code ici)
+- [[MultiIDCardReaderScript (script)|MultiIDCardReaderScript]] : Lecteur qui accepte plusieurs cartes d'accès (sans code ici)
+- [[NewRiverGorgeBridgeDestructionScript (script)|NewRiverGorgeBridgeDestructionScript]] : Gère les dégâts du pont de New River Gorge (sans code ici)
+- [[Nukacade_PrizeTerminalClaimChecker (script)|Nukacade_PrizeTerminalClaimChecker]] : Terminal : Nukacade Prize Terminal Claim Checker (sans code ici)
+- [[OnEnterTriggerCastSpell (script)|OnEnterTriggerCastSpell]] : Zone qui réagit quand on y entre pour l'objet Test\_Tut05\_ToxicVent\_Activator (sans code ici)
+- [[OverseersCampToolboxScript (script)|OverseersCampToolboxScript]] : Gère le conteneur « Toolbox » (sans code ici)
+- [[P01B_Mini_Random03_Script_Activator (script)|P01B_Mini_Random03_Script_Activator]] : Objet à activer de la quête « Unsolved: Death and Taxidermy » (sans code ici)
+- [[PhysicalExamTerminalRefScript (script)|PhysicalExamTerminalRefScript]] : Gère le terminal « Live Fire Exercise Terminal » (sans code ici)
+- [[PlayerReadTerminalCustomEventScript (script)|PlayerReadTerminalCustomEventScript]] : Terminal : Player Read Terminal Custom Event (sans code ici)
+- [[PlayerVoiceTriggerScript (script)|PlayerVoiceTriggerScript]] : Gère les commentaires du joueur (sans code ici)
+- [[PowerArmorBatteryInsertScript (script)|PowerArmorBatteryInsertScript]] : Objet placé dans le monde : Power Armor Battery Insert (sans code ici)
+- [[PowerArmorWorkbench (script)|PowerArmorWorkbench]] : Établi d'armure assistée (sans code ici)
+- [[QP_PVE_Enable (script)|QP_PVE_Enable]] : Objet placé dans le monde pour E08B\_EventRootMain (sans code ici)
+- [[QP_TDM_Enable (script)|QP_TDM_Enable]] : Objet placé dans le monde pour QP\_Marker\_BeckleyExt (sans code ici)
+- [[Quests.FF12.TreasureScript (script)|Quests:FF12:TreasureScript]] : Gère le conteneur « Disturbed Dirt » (sans code ici)
+- [[Quests.U01C_Scouts.ExamTerminalMain (script)|Quests:U01C_Scouts:ExamTerminalMain]] : Terminal d'examen (sans code ici)
+- [[RelayTowerActivationScript (script)|RelayTowerActivationScript]] : Gère l'objet « Button » (sans code ici)
+- [[RestrictedAreaTriggerScript (script)|RestrictedAreaTriggerScript]] : Zone à accès limité (sans code ici)
+- [[ReturnToPreviousLocOnActivate (script)|ReturnToPreviousLocOnActivate]] : Renvoie le joueur à son lieu précédent (sans code ici)
+- [[SendCourseEventOnMenuItemRun (script)|SendCourseEventOnMenuItemRun]] : Objet placé dans le monde : Send Course Event On Menu Item Run (sans code ici)
+- [[SendStoryEventOnTriggerEnter (script)|SendStoryEventOnTriggerEnter]] : Zone qui réagit quand on y entre pour EN05\_OfficerIntroTriggerREF (sans code ici)
+- [[SetAVBoolOnActivateScript (script)|SetAVBoolOnActivateScript]] : Gère le conteneur « Steamer Trunk » (sans code ici)
+- [[ShipmentScript (script)|ShipmentScript]] : Objet placé dans le monde : Shipment (sans code ici)
+- [[SixCircuitPuzzle (script)|SixCircuitPuzzle]] : Objet placé dans le monde : Six Circuit Puzzle (sans code ici)
+- [[SixCircuitPuzzleExit (script)|SixCircuitPuzzleExit]] : Objet placé dans le monde : Six Circuit Puzzle Exit (sans code ici)
+- [[SlabMarkerScript (script)|SlabMarkerScript]] : Repère pour l'objet SlabMarkerSmall (sans code ici)
+- [[SPECIALActivator (script)|SPECIALActivator]] : Gère l'objet « Damaged Assaultron Head » (sans code ici)
+- [[SQ_FissureSpawnTriggerScript (script)|SQ_FissureSpawnTriggerScript]] : Gère les ennemis qui apparaissent pour l'objet SQ\_SmallFissureSpawnTrigger (sans code ici)
+- [[TalesFromWV_OnActivateAddItem (script)|TalesFromWV_OnActivateAddItem]] : Donne les holobandes Tales from the West Virginia Hills (sans code ici)
+- [[TEMP_EN05_StartOnTriggerEnterScript (script)|TEMP_EN05_StartOnTriggerEnterScript]] : Lance la quête quand on entre (script temporaire) (sans code ici)
+- [[TempCampsiteTriggerboxScript (script)|TempCampsiteTriggerboxScript]] : Zone qui réagit quand on y entre pour l'objet TempCampsiteTriggerBox (sans code ici)
+- [[ThirstZapperRefillScript (script)|ThirstZapperRefillScript]] : Gère l'arme « Thirst Zapper » (sans code ici)
+- [[ThousandWattDoorScript (script)|ThousandWattDoorScript]] : Porte qui se verrouille après la quête (sans code ici)
+- [[ToggleEnableOnActivateRef (script)|ToggleEnableOnActivateRef]] : Objet à activer pour BS001\_FtAtlas\_Recruits\_EnableMarker (sans code ici)
+- [[TopOfTheWorldFloor3ButtonScript (script)|TopOfTheWorldFloor3ButtonScript]] : Bouton ou interrupteur pour l'objet « Observation Level » (sans code ici)
+- [[ToyFireworkGunScript (script)|ToyFireworkGunScript]] : Gère l'arme « Nuka Launcher (Green) » (sans code ici)
+- [[tpSmelterXMarkerSCRIPT (script)|tpSmelterXMarkerSCRIPT]] : Repère : tp Smelter XMarker SCRIPT (sans code ici)
+- [[UltraciteVeinScript (script)|UltraciteVeinScript]] : Objet placé dans le monde : Ultracite Vein (sans code ici)
+- [[UnlockOnLoadScript (script)|UnlockOnLoadScript]] : Déverrouille l'objet selon le propriétaire de l'instance (sans code ici)
+- [[VitaleCodeButtonScript (script)|VitaleCodeButtonScript]] : Bouton ou interrupteur : Vitale Code Button (sans code ici)
+- [[VitaleCodeMaster (script)|VitaleCodeMaster]] : Gère l'objet NumberPuzzleMaster (sans code ici)
+- [[VSTempResourceCollectorScript (script)|VSTempResourceCollectorScript]] : Test : crée des ressources dans le conteneur (sans code ici)
+- [[VSTempResourceCollectorTurretScript (script)|VSTempResourceCollectorTurretScript]] : Tourelle : VSTemp Resource Collector Turret (sans code ici)
+- [[WindChimesActivatorScript (script)|WindChimesActivatorScript]] : Gère l'objet « Wind Chimes » (sans code ici)
+- [[WorldMapActivatorScript (script)|WorldMapActivatorScript]] : Repères et lampes des cartes du monde (sans code ici)

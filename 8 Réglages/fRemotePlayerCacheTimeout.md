@@ -1,0 +1,21 @@
+---
+type: "réglage"
+role: "Général : distant + joueur + cache + délai dépassé"
+valeur: "60"
+type_ce: "Float"
+cheat_engine: "Project76Profile.exe+8037778"
+formules: 0
+categorie: "Joueur"
+---
+# fRemotePlayerCacheTimeout
+
+Système : [[Joueur]] · Catégorie : [[Réglages - Joueur]]
+
+Général : distant + joueur + cache + délai dépassé
+
+- Nom complet : `fRemotePlayerCacheTimeout:General`
+- Valeur dans le jeu : **60**
+- Type Cheat Engine : Float
+- Adresse IDA de la valeur : `0x148037778`
+- Adresse Cheat Engine : `Project76Profile.exe+8037778`
+- Lu par : [[sub_141B31650]]

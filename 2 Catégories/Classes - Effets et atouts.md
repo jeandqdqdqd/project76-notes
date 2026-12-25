@@ -1,0 +1,167 @@
+---
+type: "catégorie"
+elements: 157
+---
+# Classes - Effets et atouts
+
+Système : [[Perks, magie et effets]]
+
+157 éléments.
+
+- [[AbsorbEffect]] : « absorb » + effet
+- [[AccumulatingValueModifierEffect]] : « accumulating » + valeur + modificateur + effet
+- [[ActiveEffect]] : actif + effet
+- [[ActiveEffect.ForEachHitEffectVisitor|ActiveEffect::ForEachHitEffectVisitor]] : actif + effet + pour + « each » + coup reçu/donné + parcours
+- [[ActiveEffectManager]] : actif + effet + gestion
+- [[ActiveEffectNetworkEntity]] : actif + effet + réseau + « entity »
+- [[ActiveEffectReferenceEffectController]] : actif + effet + référence + contrôleur
+- [[Actor.ForEachSpellVisitor|Actor::ForEachSpellVisitor]] : personnage + pour + « each » + sort/effet + parcours
+- [[ActorMagicCaster]] : personnage + magie/effets + lanceur
+- [[BanishEffect]] : « banish » + effet
+- [[BSAudioEffects.BSDelayEffectParams|BSAudioEffects::BSDelayEffectParams]] : son + effets + délai + effet + paramètre
+- [[BSAudioEffects.BSOverdriveParams|BSAudioEffects::BSOverdriveParams]] : son + effets + « overdrive » + paramètre
+- [[BSAudioEffects.BSStateVariableFilterParams|BSAudioEffects::BSStateVariableFilterParams]] : son + effets + état + « variable » + filtre + paramètre
+- [[BSIAudioEffectChain]] : son + effet + « chain »
+- [[BSIAudioEffectParameters]] : son + effet + « parameters »
+- [[BSIAudioEffectVisitorBase]] : son + effet + parcours + base
+- [[BSTempEffect]] : « emp » + effet
+- [[BSTempEffectDebris]] : « emp » + effet + « debris »
+- [[BSTempEffectGeometryDecal]] : « emp » + effet + géométrie + trace au mur/sol
+- [[BSTempEffectParticle]] : « emp » + effet + particule
+- [[BSTempEffectSPG]] : « emp » + effet + « spg »
+- [[BSTerrainEffect]] : « errain » + effet
+- [[CalmEffect]] : « calm » + effet
+- [[CloakEffect]] : « cloak » + effet
+- [[CommandEffect]] : commande + effet
+- [[CommandSummonedEffect]] : commande + « summoned » + effet
+- [[CorpseHighlightEffect]] : cadavre + surbrillance + effet
+- [[CureEffect]] : « cure » + effet
+- [[DamageEffect]] : dégâts + effet
+- [[DamageItemEffect]] : dégâts + objet + effet
+- [[DarknessEffect]] : obscurité + effet
+- [[DBNotify.NotifyPerksOnLoad|DBNotify::NotifyPerksOnLoad]] : « db » + « notify » + atouts + actif/sur + chargement
+- [[DebugTextMagic]] : test/débogage + texte + magie/effets
+- [[DebugTextPerkCard]] : test/débogage + texte + atout + carte (atout)
+- [[DemoralizeEffect]] : « demoralize » + effet
+- [[DetectLifeEffect]] : détection + « life » + effet
+- [[DisarmEffect]] : « disarm » + effet
+- [[DisguiseEffect]] : « disguise » + effet
+- [[DisguiseEffect.DetectionChecker|DisguiseEffect::DetectionChecker]] : « disguise » + effet + détection + « checker »
+- [[DispelEffect]] : « dispel » + effet
+- [[DualValueModifierEffect]] : double + valeur + modificateur + effet
+- [[EffectArchetypes.MainStatusHandler|EffectArchetypes::MainStatusHandler]] : effet + « archetypes » + principal + état + gestion
+- [[EtherealizationEffect]] : « etherealization » + effet
+- [[ExtraMagicCaster]] : donnée ajoutée + magie/effets + lanceur
+- [[FindEffectKeywordOnTargetFunctor]] : trouver + effet + mot-clé + actif/sur + cible + petite fonction
+- [[FrenzyEffect]] : « frenzy » + effet
+- [[GetCostliestEffectFunctor]] : obtenir + « costliest » + effet + petite fonction
+- [[GetMagicItemDescriptionFunctor]] : obtenir + magie/effets + objet + description + petite fonction
+- [[GrowFloraEffect]] : « grow » + « flora » + effet
+- [[GuideEffect]] : « guide » + effet
+- [[HasSpellVisitor]] : a + sort/effet + parcours
+- [[ImageSpaceEffect]] : image + espace + effet
+- [[ImageSpaceEffectApplyVolumetricLighting]] : image + espace + effet + « apply » + volumétrique + éclairage
+- [[ImageSpaceEffectBlur]] : image + espace + effet + flou
+- [[ImageSpaceEffectClusterOperations]] : image + espace + effet + groupe + opérations
+- [[ImageSpaceEffectCopy]] : image + espace + effet + copie
+- [[ImageSpaceEffectCopyBuffer]] : image + espace + effet + copie + mémoire tampon
+- [[ImageSpaceEffectCopyCubemapFace]] : image + espace + effet + copie + « cubemap » + visage
+- [[ImageSpaceEffectCopyDepthToDepth]] : image + espace + effet + copie + profondeur + vers
+- [[ImageSpaceEffectCopySubRegion]] : image + espace + effet + copie + « sub » + région
+- [[ImageSpaceEffectCopyUpsample]] : image + espace + effet + copie + « upsample »
+- [[ImageSpaceEffectDepthOfField]] : image + espace + effet + profondeur + de + « field »
+- [[ImageSpaceEffectDepthOfFieldSplitScreen]] : image + espace + effet + profondeur + de + « field » + division + écran
+- [[ImageSpaceEffectDilateEnlightenMap]] : image + espace + effet + « dilate » + éclairage (Enlighten) + carte
+- [[ImageSpaceEffectDisplayMapping]] : image + espace + effet + affichage + correspondance
+- [[ImageSpaceEffectDOF]] : image + espace + effet + flou d'arrière-plan
+- [[ImageSpaceEffectDownsampleDepth]] : image + espace + effet + « downsample » + profondeur
+- [[ImageSpaceEffectFullScreenBlur]] : image + espace + effet + plein + écran + flou
+- [[ImageSpaceEffectFullScreenColor]] : image + espace + effet + plein + écran + couleur
+- [[ImageSpaceEffectGenerateBoundingSphere]] : image + espace + effet + « generate » + « bounding » + sphère
+- [[ImageSpaceEffectGetHit]] : image + espace + effet + obtenir + coup reçu/donné
+- [[ImageSpaceEffectHDR]] : image + espace + effet + « hdr »
+- [[ImageSpaceEffectHDRCS]] : image + espace + effet + « hdrcs »
+- [[ImageSpaceEffectIBLensFlares]] : image + espace + effet + « ib » + objectif + reflets
+- [[ImageSpaceEffectISClearSubRegionCS]] : image + espace + effet + est + « clear » + « sub » + région + « cs »
+- [[ImageSpaceEffectISHistogram]] : image + espace + effet + est + « histogram »
+- [[ImageSpaceEffectISHistogramVisualize]] : image + espace + effet + est + « histogram » + « visualize »
+- [[ImageSpaceEffectISWaterVisualize]] : image + espace + effet + est + eau + « visualize »
+- [[ImageSpaceEffectLegacy]] : image + espace + effet + « legacy »
+- [[ImageSpaceEffectLowProbeLightingVoxels]] : image + espace + effet + bas + sonde + éclairage + « voxels »
+- [[ImageSpaceEffectLUT]] : image + espace + effet + « lut »
+- [[ImageSpaceEffectMergeVLandLensFlares]] : image + espace + effet + « merge » + atterrissage/terrain + objectif + reflets
+- [[ImageSpaceEffectMotionBlur]] : image + espace + effet + mouvement + flou
+- [[ImageSpaceEffectOffscreenComposite]] : image + espace + effet + hors écran + « composite »
+- [[ImageSpaceEffectOption]] : image + espace + effet + « option »
+- [[ImageSpaceEffectParam]] : image + espace + effet + paramètre
+- [[ImageSpaceEffectRadialBlur]] : image + espace + effet + « radial » + flou
+- [[ImageSpaceEffectReconstructHDRSignal]] : image + espace + effet + « reconstruct » + « hdr » + « signal »
+- [[ImageSpaceEffectReflections]] : image + espace + effet + reflets
+- [[ImageSpaceEffectRefraction]] : image + espace + effet + « refraction »
+- [[ImageSpaceEffectScalableAmbientObscuranceCS]] : image + espace + effet + « scalable » + « ambient » + « obscurance » + « cs »
+- [[ImageSpaceEffectShadowAtlasDebug]] : image + espace + effet + ombre + « atlas » + test/débogage
+- [[ImageSpaceEffectTemporalAA]] : image + espace + effet + « temporal » + « aa »
+- [[ImageSpaceEffectUnpackGBufferMotionVectors]] : image + espace + effet + « unpack » + mémoire tampon + mouvement + « vectors »
+- [[ImageSpaceEffectUpsampleDynamicResolution]] : image + espace + effet + « upsample » + dynamique + résolution
+- [[ImageSpaceEffectVisualizeBuffer]] : image + espace + effet + « visualize » + mémoire tampon
+- [[ImageSpaceEffectWaterDisplacement]] : image + espace + effet + eau + « displacement »
+- [[ImmunityEffect]] : « immunity » + effet
+- [[InvisibilityEffect]] : « invisibility » + effet
+- [[ITempEffectFactory]] : « temp » + effet + fabrique
+- [[JetpackEffect]] : jetpack + effet
+- [[LeftHandSpellCastHandler]] : gauche + main + sort/effet + lancer + gestion
+- [[LeftHandSpellFireHandler]] : gauche + main + sort/effet + tir/feu + gestion
+- [[LegendaryPerkSlotCardPayload]] : légendaire + atout + « slot » + carte (atout) + « payload »
+- [[LegendaryPerkUpgradeCardPayload]] : légendaire + atout + « upgrade » + carte (atout) + « payload »
+- [[LightEffect]] : lumière/léger + effet
+- [[LockEffect]] : verrouillage/serrure + effet
+- [[MagicCaster]] : magie/effets + lanceur
+- [[MagicCaster.PostCreationCallback|MagicCaster::PostCreationCallback]] : magie/effets + lanceur + après + création + rappel
+- [[MagicItem.PreloadableVisitor|MagicItem::PreloadableVisitor]] : magie/effets + objet + « preloadable » + parcours
+- [[MagicItemDataCollector]] : magie/effets + objet + données + collecte
+- [[MagicItemFindFunctor]] : magie/effets + objet + trouver + petite fonction
+- [[MagicItemFindKeywordFunctor]] : magie/effets + objet + trouver + mot-clé + petite fonction
+- [[MagicItemTraversalFunctor]] : magie/effets + objet + « traversal » + petite fonction
+- [[MagicTarget]] : magie/effets + cible
+- [[MagicTarget.IPostCreationModification|MagicTarget::IPostCreationModification]] : magie/effets + cible + après + création + « modification »
+- [[ModelReferenceEffect]] : modèle + référence + effet
+- [[NightEyeEffect]] : nuit + œil + effet
+- [[NonActorMagicCaster]] : non + personnage + magie/effets + lanceur
+- [[NonActorMagicTarget]] : non + personnage + magie/effets + cible
+- [[OpenEffect]] : ouvrir + effet
+- [[OwnedCameraEffectController]] : possédé + caméra + effet + contrôleur
+- [[ParalysisEffect]] : « paralysis » + effet
+- [[PeakValueModifierEffect]] : « peak » + valeur + modificateur + effet
+- [[PerkEntryVisitor]] : atout + entrée + parcours
+- [[PerkValidatorVisitor]] : atout + « validator » + parcours
+- [[PerkVaultBoyAnimComplete]] : atout + Abri (Vault) + Boy + animation + terminé
+- [[PerkVisitor]] : atout + parcours
+- [[PlayerFearEffect]] : joueur + « fear » + effet
+- [[RallyEffect]] : « rally » + effet
+- [[ReanimateEffect]] : « reanimate » + effet
+- [[ReferenceEffect]] : référence + effet
+- [[ReferenceEffectController]] : référence + effet + contrôleur
+- [[RenderInventorySpellVisitor]] : rendu graphique + inventaire + sort/effet + parcours
+- [[RevertSelectedSpellFunctor]] : « revert » + sélectionné + sort/effet + petite fonction
+- [[RightHandSpellCastHandler]] : droite + main + sort/effet + lancer + gestion
+- [[RightHandSpellFireHandler]] : droite + main + sort/effet + tir/feu + gestion
+- [[SaveLoadMagicCasterVisitor]] : sauvegarde + chargement + magie/effets + lanceur + parcours
+- [[ScriptedRefEffect]] : « scripted » + objet placé + effet
+- [[ScriptEffect]] : script + effet
+- [[ShaderReferenceEffect]] : shader graphique + référence + effet
+- [[SkyEffectController]] : ciel + effet + contrôleur
+- [[SlowTimeEffect]] : lent + temps + effet
+- [[SoulTrapEffect]] : âme (Skyrim) + « trap » + effet
+- [[SpawnHazardEffect]] : apparition + danger + effet
+- [[SpecialBuildsEditActivePerksEvent]] : spécial + construction + « edit » + actif + atouts + événement
+- [[SpellContraptionBehavior]] : sort/effet + « contraption » + comportement
+- [[StaggerEffect]] : déséquilibre + effet
+- [[StimpakEffect]] : « stimpak » + effet
+- [[StunnedEffect]] : « stunned » + effet
+- [[SummonCreatureEffect]] : « summon » + créature + effet
+- [[SummonPlacementEffect]] : « summon » + placement + effet
+- [[TargetValueModifierEffect]] : cible + valeur + modificateur + effet
+- [[TurnUndeadEffect]] : tourner + « undead » + effet
+- [[ValueModifierEffect]] : valeur + modificateur + effet
+- [[VoiceSpellCastHandler]] : voix + sort/effet + lancer + gestion
+- [[VoiceSpellFireHandler]] : voix + sort/effet + tir/feu + gestion

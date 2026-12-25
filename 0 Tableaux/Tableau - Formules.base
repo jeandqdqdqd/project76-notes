@@ -1,0 +1,80 @@
+filters:
+  and:
+    - 'note.type == "formule"'
+properties:
+  file.name:
+    displayName: Nom
+  note.calcul:
+    displayName: "Calcul"
+  note.role:
+    displayName: "À quoi ça sert"
+  note.certitude:
+    displayName: "Certitude"
+views:
+  - type: table
+    name: "Tout"
+    order:
+      - file.name
+      - note.calcul
+      - note.role
+      - note.certitude
+    columnSize:
+      file.name: 280
+      note.role: 420
+      note.calcul: 460
+  - type: table
+    name: "VATS"
+    filters:
+      and:
+        - 'note.categorie == "VATS"'
+    order:
+      - file.name
+      - note.calcul
+      - note.role
+      - note.certitude
+    columnSize:
+      file.name: 280
+      note.role: 420
+      note.calcul: 460
+  - type: table
+    name: "Armes"
+    filters:
+      and:
+        - 'note.categorie == "Armes"'
+    order:
+      - file.name
+      - note.calcul
+      - note.role
+      - note.certitude
+    columnSize:
+      file.name: 280
+      note.role: 420
+      note.calcul: 460
+  - type: table
+    name: "Joueur"
+    filters:
+      and:
+        - 'note.categorie == "Joueur"'
+    order:
+      - file.name
+      - note.calcul
+      - note.role
+      - note.certitude
+    columnSize:
+      file.name: 280
+      note.role: 420
+      note.calcul: 460
+  - type: table
+    name: "Armure et dégâts"
+    filters:
+      and:
+        - 'note.categorie == "Armure et dégâts"'
+    order:
+      - file.name
+      - note.calcul
+      - note.role
+      - note.certitude
+    columnSize:
+      file.name: 280
+      note.role: 420
+      note.calcul: 460

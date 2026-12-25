@@ -1,0 +1,22 @@
+---
+type: "classe"
+role: "combat + cible + objet + remplaçant"
+parent: "CombatTargetProxy"
+categorie: "Personnages et objets placés"
+vtable: "0x1461DE0D8"
+---
+# CombatTargetObjectProxy
+
+Système : [[PNJ et IA]] · Catégorie : [[Classes - Personnages et objets placés]]
+
+combat + cible + objet + remplaçant
+
+- Vtable IDA : `0x1461DE0D8`
+- Vtable Cheat Engine : `Project76Profile.exe+61DE0D8`
+- Fonctions dans la vtable : environ 415
+- Sûreté de l’explication : Mot à mot
+
+## Famille
+
+- Parent : [[CombatTargetProxy]]
+- Tous les parents : [[CombatTargetProxy]], [[Actor]], [[TESObjectREFR]], [[TESForm]], [[BaseFormComponent]], [[BSHandleRefObject]], [[NiRefObject]], [[IAnimationGraphManagerHolder]], [[IKeywordFormBase]], [[ActorValueOwner]], `BSCountedInstance<TESObjectREFR>`, [[MagicTarget]], [[ActorState]], [[IMovementState]], [[IMovementInterface]], `BSTEventSource<ActorStateChangedEvent>`, [[BSTEventDetail.SourceBase|BSTEventDetail::SourceBase]], `BSCountedInstance<Actor>`, `BSTEventSink<BSMovementDataChangedEvent>`, [[BSTEventDetail.SinkBase|BSTEventDetail::SinkBase]], `BSTEventSink<BSTransformDeltaEvent>`, `BSTEventSink<BSSubGraphActivationUpdate>`, `BSTEventSink<bhkCharacterMoveFinishEvent>`, `BSTEventSink<bhkNonSupportContactEvent>`, `BSTEventSink<bhkCharacterStateChangeEvent>`, [[IPostAnimationChannelUpdateFunctor]], `BSTEventSource<MovementMessageUpdateRequestImmediate>`, `BSTEventSource<ActorCPMEvent>`, `BSTEventSource<ActorChangedEvent>`, `BSTEventSource<PathUpdateEvent>`, `BSTEventSource<PathSetEvent>`, `BSTEventSource<Acto`

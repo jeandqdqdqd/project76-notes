@@ -1,0 +1,21 @@
+---
+type: "classe"
+role: "image + espace + effet"
+categorie: "Effets et atouts"
+vtable: "0x146C79D00"
+---
+# ImageSpaceEffect
+
+Système : [[Perks, magie et effets]] · Catégorie : [[Classes - Effets et atouts]]
+
+image + espace + effet
+
+- Vtable IDA : `0x146C79D00`
+- Vtable Cheat Engine : `Project76Profile.exe+6C79D00`
+- Fonctions dans la vtable : environ 6
+- Sûreté de l’explication : Mot à mot
+
+## Famille
+
+- Pas de parent connu
+- Enfants (28) : [[ImageSpaceEffectApplyVolumetricLighting]], [[ImageSpaceEffectClusterOperations]], [[ImageSpaceEffectCopy]], [[ImageSpaceEffectCopyBuffer]], [[ImageSpaceEffectCopyCubemapFace]], [[ImageSpaceEffectCopyDepthToDepth]], [[ImageSpaceEffectCopySubRegion]], [[ImageSpaceEffectCopyUpsample]], [[ImageSpaceEffectDOF]], [[ImageSpaceEffectDilateEnlightenMap]], [[ImageSpaceEffectDisplayMapping]], [[ImageSpaceEffectDownsampleDepth]], [[ImageSpaceEffectGenerateBoundingSphere]], [[ImageSpaceEffectIBLensFlares]], [[ImageSpaceEffectISClearSubRegionCS]], [[ImageSpaceEffectISHistogram]], [[ImageSpaceEffectISHistogramVisualize]], [[ImageSpaceEffectISWaterVisualize]], [[ImageSpaceEffectLUT]], [[ImageSpaceEffectLowProbeLightingVoxels]], [[ImageSpaceEffectMergeVLandLensFlares]], [[ImageSpaceEffectOffscreenComposite]], [[ImageSpaceEffectReconstructHDRSignal]], [[ImageSpaceEffectReflections]], [[ImageSpaceEffectShadowAtlasDebug]], [[ImageSpaceEffectUnpackGBufferMotionVectors]], [[ImageSpaceEffectVATS]], [[ImageSpaceEffectVisualizeBuffer]]

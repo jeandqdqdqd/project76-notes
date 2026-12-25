@@ -1,0 +1,147 @@
+---
+type: "catégorie"
+elements: 137
+---
+# Classes - TES
+
+Système : [[Fiches du jeu]]
+
+137 éléments.
+
+- [[TES]] : Point central du jeu (The Elder Scrolls) : le monde chargé autour du joueur
+- [[TESActionData]] : Données d'une action d'animation
+- [[TESActorBase]] : Base de la fiche d'un personnage (PNJ ou créature)
+- [[TESActorBaseData]] : Données de la fiche d'un personnage : niveau, options
+- [[TESAIForm]] : Partie d'une fiche : réglages d'IA (agressivité, courage...)
+- [[TESAmmo]] : Fiche d'une munition (AMMO)
+- [[TESAsyncConditionEvaluator]] : Vérifie des conditions en arrière-plan
+- [[TESAttackDamageForm]] : Partie d'une fiche : dégâts d'attaque
+- [[TESAudio.DuckingMgmt.AttenInstancedIni|TESAudio::DuckingMgmt::AttenInstancedIni]] : son + « ducking » + « mgmt » + « atten » + « instanced » + « ini »
+- [[TESAudio.DuckingMgmt.InstancedIni|TESAudio::DuckingMgmt::InstancedIni]] : son + « ducking » + « mgmt » + « instanced » + « ini »
+- [[TESAudio.ScriptedMusicState|TESAudio::ScriptedMusicState]] : son + « scripted » + musique + état
+- [[TESBipedModelForm]] : Partie d'une fiche : modèle 3D porté par un personnage
+- [[TESBoundAnimObject]] : Base des objets animés
+- [[TESBoundObject]] : Base des objets qu'on peut placer dans le monde ou l'inventaire
+- [[TESCamera]] : Base des caméras
+- [[TESCameraState]] : Un mode de caméra (première personne, troisième personne...)
+- [[TESCellTester.TACStreaming.Reference3DLoadedHandler|TESCellTester::TACStreaming::Reference3DLoadedHandler]] : cellule du monde + « tester » + « tac » + chargement progressif + référence + chargé + gestion
+- [[TESChildCell]] : Lien vers une cellule du monde
+- [[TESClass]] : Classe d'un personnage (CLAS)
+- [[TESClimate]] : Climat d'une zone (CLMT)
+- [[TESCombatStyle]] : Style de combat d'un PNJ (CSTY)
+- [[TESContainer]] : Partie d'une fiche : contenu de base (objets portés ou rangés)
+- [[TESCustomPackageData]] : Données d'un comportement d'IA personnalisé
+- [[TESDataHandler]] : Charge et garde toutes les fiches du jeu (.esm). Très utile pour retrouver une fiche
+- [[TESDataHandler.ArchiveRegistrationListener|TESDataHandler::ArchiveRegistrationListener]] : données + gestion + archive + « registration » + écoute
+- [[TESDataHandler.PSGRegistrationListener|TESDataHandler::PSGRegistrationListener]] : données + gestion + « psg » + « registration » + écoute
+- [[TESDataHandlerPostBuildFileListSource]] : Prévient quand la liste des fichiers de données est prête
+- [[TESDescription]] : Partie d'une fiche : description
+- [[TESDialoguePackageData]] : Données d'un comportement d'IA de dialogue
+- [[TESEffectShader]] : Effet visuel sur un objet ou un personnage (EFSH)
+- [[TESEnchantableForm]] : Partie d'une fiche : peut recevoir un enchantement
+- [[TESEvaluationCacheBase]] : Garde en mémoire des résultats de conditions
+- [[TESEyes]] : Yeux d'un personnage (EYES)
+- [[TESFaction]] : Faction (FACT) : sert à savoir qui est ami ou ennemi
+- [[TESFlora]] : Plante qu'on peut récolter (FLOR)
+- [[TESFollowPackageData]] : Données d'un comportement d'IA pour suivre quelqu'un
+- [[TESForm]] : Base de toutes les fiches du jeu (arme, PNJ, quête...), avec un identifiant (FormID)
+- [[TESFormUIData]] : Informations d'une fiche pour l'affichage
+- [[TESFullName]] : Partie d'une fiche : nom affiché en jeu
+- [[TESFurniture]] : Meuble ou établi (FURN)
+- [[TESGlobal]] : Variable globale du jeu (GLOB)
+- [[TESGrass]] : Herbe (GRAS)
+- [[TESHealthForm]] : Partie d'une fiche : vie ou solidité
+- [[TESIcon]] : Partie d'une fiche : icône
+- [[TESIdleForm]] : Animation d'attente ou d'action (IDLE)
+- [[TESImageSpace]] : Rendu de l'image : couleurs, contraste (IMGS)
+- [[TESImageSpace.ImageSpaceSerializer|TESImageSpace::ImageSpaceSerializer]] : image + espace + « serializer »
+- [[TESImageSpaceModifiableForm]] : Partie d'une fiche : effet d'image
+- [[TESImageSpaceModifier]] : Effet d'image temporaire (IMAD), comme un flash ou un flou
+- [[TESKey]] : Clé (KEYM)
+- [[TESLandTexture]] : Texture de sol (LTEX)
+- [[TESLevCharacter]] : Liste de PNJ selon le niveau (LVLN)
+- [[TESLeveledList]] : Base des listes selon le niveau
+- [[TESLevItem]] : Liste d'objets selon le niveau (LVLI) : sert au butin
+- [[TESLevSpell]] : Liste de sorts selon le niveau (LVSP)
+- [[TESLoadScreen]] : Écran de chargement (LSCR)
+- [[TESModel]] : Partie d'une fiche : chemin du modèle 3D
+- [[TESModelDB.TESQueuedHandles|TESModelDB::TESQueuedHandles]] : modèle + « db » + en attente + référence
+- [[TESModelTri]] : Partie d'une fiche : modèle avec déformation du visage
+- [[TESNPC]] : Fiche d'un PNJ ou d'une créature (le modèle, pas le personnage présent dans le monde)
+- [[TESNPC.InstanceData|TESNPC::InstanceData]] : PNJ + en cours + données
+- [[TESObject]] : Base des objets du jeu
+- [[TESObjectACTI]] : Objet qu'on peut activer (ACTI) : bouton, machine
+- [[TESObjectANIO]] : Objet animé (ANIO)
+- [[TESObjectARMA]] : Partie visible d'une armure (ARMA)
+- [[TESObjectARMO]] : Armure ou vêtement (ARMO)
+- [[TESObjectARMO.InstanceData|TESObjectARMO::InstanceData]] : objet + armure + en cours + données
+- [[TESObjectBOOK]] : Livre, note ou plan (BOOK)
+- [[TESObjectCELL]] : Cellule du monde (CELL) : un morceau du monde ou un intérieur
+- [[TESObjectCELL.IDecalRefFunctor|TESObjectCELL::IDecalRefFunctor]] : objet + cellule du monde + trace au mur/sol + objet placé + petite fonction
+- [[TESObjectCELLWeakPtr]] : Lien vers une cellule du monde
+- [[TESObjectCONT]] : Conteneur (CONT) : coffre, casier
+- [[TESObjectDOOR]] : Porte (DOOR)
+- [[TESObjectLIGH]] : Lumière (LIGH)
+- [[TESObjectMISC]] : Objet divers (MISC)
+- [[TESObjectREFR]] : Un objet placé dans le monde : position, rotation, taille. Parent des personnages
+- [[TESObjectREFR_EventsWrapper]] : Événements d'un objet placé
+- [[TESObjectREFRCoreSnapshotComponent]] : Réseau : état principal d'un objet placé
+- [[TESObjectREFRDef.IAliasFunctor|TESObjectREFRDef::IAliasFunctor]] : objet + objet placé + définition + rôle dans une quête + petite fonction
+- [[TESObjectREFRDef.ILinkedReferenceFunctor|TESObjectREFRDef::ILinkedReferenceFunctor]] : objet + objet placé + définition + « linked » + référence + petite fonction
+- [[TESObjectREFRPhysicsSnapshotComponent]] : Réseau : état physique d'un objet placé
+- [[TESObjectREFRQuestItemSnapshotComponent]] : Réseau : état d'un objet de quête
+- [[TESObjectREFRScriptObjectSnapshotComponent]] : Réseau : état des scripts d'un objet placé
+- [[TESObjectREFRServerAuthSnapshotData]] : Réseau : données d'un objet placé décidées par le serveur
+- [[TESObjectREFRSync.REFRSyncController|TESObjectREFRSync::REFRSyncController]] : objet + objet placé + synchronisation + contrôleur
+- [[TESObjectREFRTransformSnapshotComponent]] : Réseau : position et rotation d'un objet placé
+- [[TESObjectREFRTransformSnapshotComponent.SnapshotData|TESObjectREFRTransformSnapshotComponent::SnapshotData]] : objet + objet placé + « transform » + état envoyé au réseau + composant + données
+- [[TESObjectSTAT]] : Décor fixe (STAT)
+- [[TESObjectTREE]] : Arbre (TREE)
+- [[TESObjectWEAP]] : Fiche d'une arme (WEAP) : dégâts, portée, cadence
+- [[TESObjectWEAP.Data|TESObjectWEAP::Data]] : objet + arme + données
+- [[TESObjectWEAP.InstanceData|TESObjectWEAP::InstanceData]] : objet + arme + en cours + données
+- [[TESPackage]] : Comportement d'IA d'un PNJ (PACK)
+- [[TESPackageData]] : Données d'un comportement d'IA
+- [[TESProduceForm]] : Partie d'une fiche : ce qu'on récolte
+- [[TESQuest]] : Quête (QUST)
+- [[TESQuestEvent.EventMsg|TESQuestEvent::EventMsg]] : quête + événement + message
+- [[TESQuestInstance]] : Une quête en cours
+- [[TESQuestInstanceEvent.EventMsg|TESQuestInstanceEvent::EventMsg]] : quête + en cours + événement + message
+- [[TESRace]] : Race ou espèce (RACE) : humain, goule, créature
+- [[TESRaceForm]] : Partie d'une fiche : race
+- [[TESReactionForm]] : Partie d'une fiche : relations avec les autres factions
+- [[TESRegion]] : Région du monde (REGN)
+- [[TESRegionData]] : Données d'une région
+- [[TESRegionDataManager]] : Gestion des données de région
+- [[TESRegionDataMap]] : Région : nom sur la carte
+- [[TESRegionDataObjects]] : Région : objets placés
+- [[TESRegionDataSound]] : Région : sons
+- [[TESRegionDataWeather]] : Région : météo
+- [[TESRegionDataWorkshop]] : Région : règles de l'atelier
+- [[TESRegionList]] : Liste de régions
+- [[TESRegionNoiseFunction]] : Région : hasard pour placer les objets
+- [[TESRegionObject]] : Région : un objet à placer
+- [[TESRegionObjectBase]] : Base des objets de région
+- [[TESRegionObjectList]] : Liste des objets d'une région
+- [[TESShout]] : Cri (SHOU), reste de Skyrim
+- [[TESSoulGem]] : Gemme spirituelle (SLGM), reste de Skyrim
+- [[TESSound]] : Son (SOUN)
+- [[TESSpellList]] : Partie d'une fiche : liste de sorts et d'effets
+- [[TESTexture]] : Partie d'une fiche : texture
+- [[TESTopic]] : Sujet de dialogue (DIAL)
+- [[TESTopicInfo]] : Une réplique de dialogue (INFO)
+- [[TESTrapListener]] : Écoute les collisions des pièges
+- [[TESUtilityItem]] : Objet utilitaire
+- [[TESValueForm]] : Partie d'une fiche : prix
+- [[TESWaterDisplacement]] : Eau : vagues
+- [[TESWaterForm]] : Type d'eau (WATR)
+- [[TESWaterNormals]] : Eau : relief de la surface
+- [[TESWaterObject]] : Une surface d'eau dans le monde
+- [[TESWaterReflections]] : Eau : reflets
+- [[TESWeather]] : Météo (WTHR)
+- [[TESWeather.SkyStaticFunctor|TESWeather::SkyStaticFunctor]] : météo + ciel + fixe + petite fonction
+- [[TESWeather.WeatherSerializer|TESWeather::WeatherSerializer]] : météo + « serializer »
+- [[TESWeightForm]] : Partie d'une fiche : poids
+- [[TESWordOfPower]] : Mot de pouvoir (WOOP), reste de Skyrim
+- [[TESWorldSpace]] : Monde extérieur (WRLD), comme les Appalaches
+- [[TESWorldSpace.ICreateCellCommand|TESWorldSpace::ICreateCellCommand]] : monde + espace + créer + cellule du monde + commande

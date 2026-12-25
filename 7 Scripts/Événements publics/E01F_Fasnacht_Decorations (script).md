@@ -1,0 +1,19 @@
+---
+type: "script"
+role: "Fasnacht : laisse le joueur choisir les décorations"
+categorie: "Événements publics"
+code: "Non"
+---
+# E01F\_Fasnacht\_Decorations (script)
+
+Système : [[Événements et modes de jeu]] · Catégorie : [[Scripts - Événements publics]]
+
+Fasnacht : laisse le joueur choisir les décorations
+
+- Contient du code : **Non**
+- Certitude : note du développeur
+- Quête ou objet lié : [[Event. Fasnacht Day|Event: Fasnacht Day]]
+- Nom interne : `E01F_Fasnacht` (numéro `0049886E`)
+- Fichier : `papyrus/e01f_fasnacht_decorations.psc`
+
+> Script on the activator that gives players the choice if which decorations to setup

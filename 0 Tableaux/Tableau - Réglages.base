@@ -1,0 +1,119 @@
+filters:
+  and:
+    - 'note.type == "réglage"'
+properties:
+  file.name:
+    displayName: Nom
+  note.valeur:
+    displayName: "Valeur"
+  note.role:
+    displayName: "À quoi ça sert"
+  note.type_ce:
+    displayName: "Type"
+  note.cheat_engine:
+    displayName: "Cheat Engine"
+  note.serveur:
+    displayName: "Serveur ?"
+views:
+  - type: table
+    name: "Tout"
+    order:
+      - file.name
+      - note.valeur
+      - note.role
+      - note.type_ce
+      - note.cheat_engine
+      - note.serveur
+    columnSize:
+      file.name: 280
+      note.role: 420
+  - type: table
+    name: "VATS"
+    filters:
+      and:
+        - 'note.categorie == "VATS"'
+    order:
+      - file.name
+      - note.valeur
+      - note.role
+      - note.type_ce
+      - note.cheat_engine
+      - note.serveur
+    columnSize:
+      file.name: 280
+      note.role: 420
+  - type: table
+    name: "Combat"
+    filters:
+      and:
+        - 'note.categorie == "Combat"'
+    order:
+      - file.name
+      - note.valeur
+      - note.role
+      - note.type_ce
+      - note.cheat_engine
+      - note.serveur
+    columnSize:
+      file.name: 280
+      note.role: 420
+  - type: table
+    name: "Armes"
+    filters:
+      and:
+        - 'note.categorie == "Armes"'
+    order:
+      - file.name
+      - note.valeur
+      - note.role
+      - note.type_ce
+      - note.cheat_engine
+      - note.serveur
+    columnSize:
+      file.name: 280
+      note.role: 420
+  - type: table
+    name: "Joueur"
+    filters:
+      and:
+        - 'note.categorie == "Joueur"'
+    order:
+      - file.name
+      - note.valeur
+      - note.role
+      - note.type_ce
+      - note.cheat_engine
+      - note.serveur
+    columnSize:
+      file.name: 280
+      note.role: 420
+  - type: table
+    name: "Déplacement des PNJ"
+    filters:
+      and:
+        - 'note.categorie == "Déplacement des PNJ"'
+    order:
+      - file.name
+      - note.valeur
+      - note.role
+      - note.type_ce
+      - note.cheat_engine
+      - note.serveur
+    columnSize:
+      file.name: 280
+      note.role: 420
+  - type: table
+    name: "Atelier et CAMP"
+    filters:
+      and:
+        - 'note.categorie == "Atelier et CAMP"'
+    order:
+      - file.name
+      - note.valeur
+      - note.role
+      - note.type_ce
+      - note.cheat_engine
+      - note.serveur
+    columnSize:
+      file.name: 280
+      note.role: 420

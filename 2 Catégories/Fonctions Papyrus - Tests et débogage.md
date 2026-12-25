@@ -1,0 +1,95 @@
+---
+type: "catégorie"
+elements: 85
+---
+# Fonctions Papyrus - Tests et débogage
+
+Système : [[Scripts et moteur]]
+
+85 éléments.
+
+- [[debug.AutoTestFire]] : Tire avec l'arme pendant un test automatique
+- [[debug.AutoTestFireOnTarget]] : Tire sur une cible pendant un test automatique
+- [[debug.AutoTestFireWeapon]] : Tire avec l'arme pendant un test automatique
+- [[debug.AutoTestLootContainer]] : Prend le contenu d'un conteneur pendant un test
+- [[debug.AutoTestReadFile]] : Lit les lignes d'un fichier pour un test
+- [[debug.BabylonBotShouldLoot]] : Dit si le robot de test « Babylon » doit ramasser
+- [[debug.BabylonBotShouldMove]] : Dit si le robot de test « Babylon » doit bouger
+- [[debug.BabylonBotShouldShoot]] : Dit si le robot de test « Babylon » doit tirer
+- [[utility.CaptureFrameRate]] : Mesure les images par seconde sur N images
+- [[debug.DBSendPlayerPosition]] : Envoie la position du joueur à une base de données
+- [[utility.EndFrameRateCapture]] : Termine la mesure des images par seconde
+- [[utility.EnterTestData]] : Enregistre le résultat d'un test
+- [[debug.FindRandomReferenceWithFormTypeId]] : Trouve au hasard un objet d'un type dans un rayon
+- [[utility.GetAverageFrameRate]] : Donne la moyenne d'images par seconde
+- [[utility.GetBudgetCount]] : Donne le nombre de budgets de performance
+- [[utility.GetBudgetLimit]] : Donne la limite d'un budget
+- [[utility.GetBudgetName]] : Donne le nom d'un budget
+- [[debug.GetConfigName]] : Donne le nom de la version compilée (debug, release, etc.)
+- [[utility.GetCurrentBudget]] : Donne la valeur actuelle d'un budget
+- [[utility.GetCurrentMemory]] : Donne la mémoire utilisée
+- [[debug.GetFormsByType]] : Donne toutes les fiches d'un type
+- [[utility.GetMaxFrameRate]] : Donne le maximum d'images par seconde
+- [[utility.GetMinFrameRate]] : Donne le minimum d'images par seconde
+- [[debug.GetPlatformName]] : Donne le nom de la plateforme
+- [[debug.GetVersionNumber]] : Donne le numéro de version du jeu
+- [[utility.OverBudget]] : Dit si un budget est dépassé
+- [[utility.PostStartUpTimes]] : Envoie ou écrit les temps de démarrage
+- [[debug.QuestGetInstanceIDs]] : Donne les numéros des copies en cours d'une quête
+- [[debug.QuestRequestAlias]] : Demande ce que contient un alias de la quête
+- [[game.RequestModel]] : Charge un modèle 3D à l'avance
+- [[debug.ShowRefPosition]] : Écrit la position d'un objet
+- [[utility.StartFrameRateCapture]] : Commence la mesure des images par seconde
+- [[debug.AutoTestComplete]] : Termine le test automatique (réussi ou raté) (**Vide**)
+- [[debug.AutoTestDebugLog]] : Écrit un message de débogage du test (**Vide**)
+- [[debug.AutoTestExpectEqBool]] : Test automatique : vérifie que deux valeurs vrai/faux sont égales (**Vide**)
+- [[debug.AutoTestExpectEqFloat]] : Test automatique : vérifie que deux nombres à virgule sont égaux (**Vide**)
+- [[debug.AutoTestExpectEqInt]] : Test automatique : vérifie que deux entiers sont égaux (**Vide**)
+- [[debug.AutoTestExpectEqObject]] : Test automatique : vérifie que deux objets sont égaux (**Vide**)
+- [[debug.AutoTestExpectEqString]] : Test automatique : vérifie que deux textes sont égaux (**Vide**)
+- [[debug.AutoTestExpectFalse]] : Test automatique : vérifie que la condition est fausse (**Vide**)
+- [[debug.AutoTestExpectGreaterEqFloat]] : Test automatique : compare deux nombres à virgule (attendu et reçu), plus grand ou égal (**Vide**)
+- [[debug.AutoTestExpectGreaterEqInt]] : Test automatique : compare deux entiers (attendu et reçu), plus grand ou égal (**Vide**)
+- [[debug.AutoTestExpectGreaterFloat]] : Test automatique : compare deux nombres à virgule (attendu et reçu), plus grand (**Vide**)
+- [[debug.AutoTestExpectGreaterInt]] : Test automatique : compare deux entiers (attendu et reçu), plus grand (**Vide**)
+- [[debug.AutoTestExpectLessEqFloat]] : Test automatique : compare deux nombres à virgule (attendu et reçu), plus petit ou égal (**Vide**)
+- [[debug.AutoTestExpectLessEqInt]] : Test automatique : compare deux entiers (attendu et reçu), plus petit ou égal (**Vide**)
+- [[debug.AutoTestExpectLessFloat]] : Test automatique : compare deux nombres à virgule (attendu et reçu), plus petit (**Vide**)
+- [[debug.AutoTestExpectLessInt]] : Test automatique : compare deux entiers (attendu et reçu), plus petit (**Vide**)
+- [[debug.AutoTestExpectNotEqBool]] : Test automatique : vérifie que deux valeurs vrai/faux sont différentes (**Vide**)
+- [[debug.AutoTestExpectNotEqFloat]] : Test automatique : vérifie que deux nombres à virgule sont différents (**Vide**)
+- [[debug.AutoTestExpectNotEqInt]] : Test automatique : vérifie que deux entiers sont différents (**Vide**)
+- [[debug.AutoTestExpectNotEqObject]] : Test automatique : vérifie que deux objets sont différents (**Vide**)
+- [[debug.AutoTestExpectNotEqString]] : Test automatique : vérifie que deux textes sont différents (**Vide**)
+- [[debug.AutoTestExpectTrue]] : Test automatique : vérifie que la condition est vraie (**Vide**)
+- [[debug.AutoTestGetExecutionDuration]] : Donne la durée du test (**Vide**)
+- [[debug.AutoTestGetExecutionIndex]] : Donne le numéro du passage de test en cours (**Vide**)
+- [[debug.AutoTestLog]] : Écrit un message dans le journal du test (**Vide**)
+- [[debug.AutoTestRandRangeFloat]] : Donne un nombre à virgule au hasard pour un test (**Vide**)
+- [[debug.AutoTestRandRangeInt]] : Donne un nombre entier au hasard pour un test (**Vide**)
+- [[debug.CloseUserLog]] : Ferme un journal personnalisé (**Vide**)
+- [[debug.DumpAliasData]] : Écrit les alias d'une quête dans le journal (**Vide**)
+- [[debug.DumpEventRegistrations]] : Écrit les événements suivis par un script (**Vide**)
+- [[game.error]] : Écrit une erreur dans le journal (**Vide**)
+- [[utility.GetCurrentStackID]] : Donne le numéro de la pile d'appels en cours (**Vide**)
+- [[debug.GetMapMarkerByIndex]] : Donne le repère de carte numéro N (**Vide**)
+- [[debug.GetNumMapMarkers]] : Donne le nombre de repères de la carte (**Vide**)
+- [[debug.OpenUserLog]] : Ouvre un journal personnalisé (**Vide**)
+- [[debug.QuestGetCompleted]] : Dit si la quête est terminée (**Vide**)
+- [[debug.QuestGetFailed]] : Dit si la quête a échoué (**Vide**)
+- [[debug.QuestGetStage]] : Donne l'étape de la quête (**Vide**)
+- [[debug.QuitGame]] : Quitte le jeu (**Vide**)
+- [[debug.StartScriptProfiling]] : Commence à mesurer un script (**Vide**)
+- [[debug.StartStackProfiling]] : Commence à mesurer la pile d'appels en cours (**Vide**)
+- [[debug.StartStackRootProfiling]] : Commence à mesurer les piles lancées par un script (**Vide**)
+- [[debug.StopScriptProfiling]] : Arrête la mesure d'un script (**Vide**)
+- [[debug.StopStackProfiling]] : Arrête la mesure de la pile (**Vide**)
+- [[debug.StopStackRootProfiling]] : Arrête la mesure des piles d'un script (**Vide**)
+- [[debug.TestAllCells]] : Teste toutes les cellules du jeu (**Vide**)
+- [[debug.Trace]] : Écrit un message dans le journal Papyrus (**Vide**)
+- [[debug.TraceFunction]] : Écrit un message avec le nom de la fonction (**Vide**)
+- [[debug.TraceStack]] : Écrit un message avec la liste des appels (**Vide**)
+- [[debug.TraceTransaction]] : Écrit un message sur une transaction (**Vide**)
+- [[debug.TraceUser]] : Écrit un message dans un journal personnalisé (**Vide**)
+- [[game.warning]] : Écrit un avertissement dans le journal (**Vide**)
+- [[debug.SetFootIK]] : Active ou coupe l'adaptation des pieds au sol (**Absente**)

@@ -1,0 +1,17 @@
+---
+type: "script"
+role: "Script principal de la quête « Event: Battle Bot »"
+categorie: "Événements publics"
+code: "Non"
+---
+# MTR10\_MiscQuestScript (script)
+
+Système : [[Événements et modes de jeu]] · Catégorie : [[Scripts - Événements publics]]
+
+Script principal de la quête « Event: Battle Bot »
+
+- Contient du code : **Non**
+- Certitude : supposé
+- Quête ou objet lié : [[Event. Battle Bot|Event: Battle Bot]]
+- Nom interne : `MTR10_Battle` (numéro `00331AB2`)
+- Fichier : `papyrus/mtr10_miscquestscript.psc`

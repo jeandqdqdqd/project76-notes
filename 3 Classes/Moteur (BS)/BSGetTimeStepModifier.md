@@ -1,0 +1,22 @@
+---
+type: "classe"
+role: "obtenir + temps + pas/étape + modificateur"
+parent: "hkbModifier"
+categorie: "Moteur (BS)"
+vtable: "0x14685B5D8"
+---
+# BSGetTimeStepModifier
+
+Système : [[Scripts et moteur]] · Catégorie : [[Classes - Moteur (BS)]]
+
+obtenir + temps + pas/étape + modificateur
+
+- Vtable IDA : `0x14685B5D8`
+- Vtable Cheat Engine : `Project76Profile.exe+685B5D8`
+- Fonctions dans la vtable : environ 25
+- Sûreté de l’explication : Mot à mot
+
+## Famille
+
+- Parent : `hkbModifier`
+- Tous les parents : `hkbModifier`, `hkbNode`, `hkbBindable`, `hkReferencedObject`, `hkBaseObject`, `hkbVerifiable`

@@ -1,0 +1,255 @@
+---
+type: "catégorie"
+elements: 245
+---
+# Classes - Déplacements
+
+Système : [[Déplacements et téléportation]]
+
+245 éléments.
+
+- [[ActorPathComponent]] : personnage + chemin + composant
+- [[BSNavmeshPathManager]] : zone de marche + chemin + gestion
+- [[BSPathBuilder]] : chemin + construction
+- [[BSPathConstructor]] : chemin + construction
+- [[BSPathEventManager]] : chemin + événement + gestion
+- [[BSPathing]] : déplacement
+- [[BSPathing.CheckLineOfSightFilter|BSPathing::CheckLineOfSightFilter]] : déplacement + vérification + ligne + de + vue/viseur + filtre
+- [[BSPathing.EdgeFoundVisitor|BSPathing::EdgeFoundVisitor]] : déplacement + bord + trouvé + parcours
+- [[BSPathingCell]] : déplacement + cellule du monde
+- [[BSPathingCellManager]] : déplacement + cellule du monde + gestion
+- [[BSPathingDoor]] : déplacement + porte
+- [[BSPathingLockData]] : déplacement + verrouillage/serrure + données
+- [[BSPathingLOSGrid]] : déplacement + ligne de vue + grille
+- [[BSPathingLOSGridCell]] : déplacement + ligne de vue + grille + cellule du monde
+- [[BSPathingLOSGridMap]] : déplacement + ligne de vue + grille + carte
+- [[BSPathingNumericIDVisitor]] : déplacement + « numeric » + « id » + parcours
+- [[BSPathingRequest]] : déplacement + demande
+- [[BSPathingSearchRayCast]] : déplacement + recherche + rayon + lancer
+- [[BSPathingSolution]] : déplacement + « solution »
+- [[BSPathingSpace]] : déplacement + espace
+- [[BSPathingStreamRead]] : déplacement + flux + « read »
+- [[BSPathingStreamSimpleBufferRead]] : déplacement + flux + « simple » + mémoire tampon + « read »
+- [[BSPathingStreamSimpleBufferWrite]] : déplacement + flux + « simple » + mémoire tampon + « write »
+- [[BSPathingStreamWrite]] : déplacement + flux + « write »
+- [[BSPathManager]] : chemin + gestion
+- [[BSPathSmootherPOVSearch]] : chemin + « smoother » + « pov » + recherche
+- [[BSSearchPath]] : recherche + chemin
+- [[CheckQuestTargetPath]] : vérification + quête + cible + chemin
+- [[DebugTextPathing]] : test/débogage + texte + déplacement
+- [[DiveBombPathController]] : « dive » + « bomb » + chemin + contrôleur
+- [[ExtraCreatureMovementSound]] : donnée ajoutée + créature + mouvement + son
+- [[ExtraNavMeshPortal]] : donnée ajoutée + navigation + modèle 3D + « portal »
+- [[ExtraRefrPath]] : donnée ajoutée + objet placé + chemin
+- [[FlightActionEndHandler]] : vol + action + fin + gestion
+- [[FlightActionHandler]] : vol + action + gestion
+- [[FlightCrashLandStartHandler]] : vol + « crash » + atterrissage/terrain + début + gestion
+- [[FlightCruisingHandler]] : vol + « cruising » + gestion
+- [[FlightHoveringHandler]] : vol + « hovering » + gestion
+- [[FlightLandHandler]] : vol + atterrissage/terrain + gestion
+- [[FlightLandingHandler]] : vol + atterrissage + gestion
+- [[FlightPerchingHandler]] : vol + « perching » + gestion
+- [[FlightTakeOffHandler]] : vol + prendre + arrêt + gestion
+- [[GameScript.PathingCallbackMgr|GameScript::PathingCallbackMgr]] : jeu + script + déplacement + rappel + « mgr »
+- [[GroundPathPathingNodeGenerator]] : sol + chemin + déplacement + nœud + « generator »
+- [[GroundPathRayValidator]] : sol + chemin + rayon + « validator »
+- [[IMovementAvoidanceManager]] : mouvement + évitement + gestion
+- [[IMovementControllerDataTracker]] : mouvement + contrôleur + données + « tracker »
+- [[IMovementControllerFunctor]] : mouvement + contrôleur + petite fonction
+- [[IMovementControllerNPCFunctor]] : mouvement + contrôleur + PNJ + petite fonction
+- [[IMovementControllerRegisterInterface]] : mouvement + contrôleur + « register » + « interface »
+- [[IMovementDebugRenderingInterface]] : mouvement + test/débogage + « rendering » + « interface »
+- [[IMovementDeltaStore]] : mouvement + écart + boutique
+- [[IMovementDirectControl]] : mouvement + « direct » + contrôle
+- [[IMovementFormIDManager]] : mouvement + fiche + « id » + gestion
+- [[IMovementHandlerAgent]] : mouvement + gestion + « agent »
+- [[IMovementInterface]] : mouvement + « interface »
+- [[IMovementMessageInterface]] : mouvement + message + « interface »
+- [[IMovementMotionDrivenControl]] : mouvement + « driven » + contrôle
+- [[IMovementParameters]] : mouvement + « parameters »
+- [[IMovementPathManagerAgent]] : mouvement + chemin + gestion + « agent »
+- [[IMovementPathManagerDataTracker]] : mouvement + chemin + gestion + données + « tracker »
+- [[IMovementPlannerAgent]] : mouvement + « planner » + « agent »
+- [[IMovementPlannerDirectControl]] : mouvement + « planner » + « direct » + contrôle
+- [[IMovementPlannerSetArbitration]] : mouvement + « planner » + définir + « arbitration »
+- [[IMovementPlayerControls]] : mouvement + joueur + commandes
+- [[IMovementPlayerControlsFilter]] : mouvement + joueur + commandes + filtre
+- [[IMovementPlayIdleResult]] : mouvement + jouer + inactivité + résultat
+- [[IMovementQueryActorAvoidance]] : mouvement + requête + personnage + évitement
+- [[IMovementQueryAnimDeltas]] : mouvement + requête + animation + écart
+- [[IMovementQueryDeltas]] : mouvement + requête + écart
+- [[IMovementQueryDesiredDeltas]] : mouvement + requête + voulu + écart
+- [[IMovementQueryFlight]] : mouvement + requête + vol
+- [[IMovementQueryPathFollowing]] : mouvement + requête + chemin + « following »
+- [[IMovementQueryPathFollowing.INodeVisitor|IMovementQueryPathFollowing::INodeVisitor]] : mouvement + requête + chemin + « following » + nœud + parcours
+- [[IMovementQueryPathingState]] : mouvement + requête + déplacement + état
+- [[IMovementQueryState]] : mouvement + requête + état
+- [[IMovementQueryStaticAvoider]] : mouvement + requête + fixe + « avoider »
+- [[IMovementQueryTweener]] : mouvement + requête + « tweener »
+- [[IMovementQueryTweenerState]] : mouvement + requête + « tweener » + état
+- [[IMovementSelectIdle]] : mouvement + sélection + inactivité
+- [[IMovementSetCorrectionData]] : mouvement + définir + « correction » + données
+- [[IMovementSetGoal]] : mouvement + définir + but
+- [[IMovementSetPathFollowing]] : mouvement + définir + chemin + « following »
+- [[IMovementSetPlayerControls]] : mouvement + définir + joueur + commandes
+- [[IMovementSetSprinting]] : mouvement + définir + « sprinting »
+- [[IMovementSetState]] : mouvement + définir + état
+- [[IMovementSetStaticAvoider]] : mouvement + définir + fixe + « avoider »
+- [[IMovementSetTweener]] : mouvement + définir + « tweener »
+- [[IMovementSetWarp]] : mouvement + définir + téléportation
+- [[IMovementState]] : mouvement + état
+- [[IMovementTweenerAgent]] : mouvement + « tweener » + « agent »
+- [[IPathBuilder]] : chemin + construction
+- [[IPathBuilderFactoryBase]] : chemin + construction + fabrique + base
+- [[IPathBuilderTracker]] : chemin + construction + « tracker »
+- [[IPathFollowerAction]] : chemin + compagnon + action
+- [[IPathFollowerState]] : chemin + compagnon + état
+- [[IPathingNodeGenerator]] : déplacement + nœud + « generator »
+- [[IPathSmootherRayCast]] : chemin + « smoother » + rayon + lancer
+- [[ITrianglePathSplitter]] : triangle + chemin + « splitter »
+- [[MainSinks.MovementAvoidBoxEventAdapter|MainSinks::MovementAvoidBoxEventAdapter]] : principal + « sinks » + mouvement + éviter + boîte + événement + « adapter »
+- [[MainSinks.PlayerSleepWaitMovementControllerAdapter|MainSinks::PlayerSleepWaitMovementControllerAdapter]] : principal + « sinks » + joueur + sommeil + attente + mouvement + contrôleur + « adapter »
+- [[MainSinks.PlayerSleepWaitMovementControllerAdapter.SwitchToLoadedSetControllerFunctor|MainSinks::PlayerSleepWaitMovementControllerAdapter::SwitchToLoadedSetControllerFunctor]] : principal + « sinks » + joueur + sommeil + attente + mouvement + contrôleur + « adapter » + changer + vers + chargé + définir + petite fonction
+- [[MainSinks.PlayerSleepWaitMovementControllerAdapter.SwitchToUnloadedSetControllerFunctor|MainSinks::PlayerSleepWaitMovementControllerAdapter::SwitchToUnloadedSetControllerFunctor]] : principal + « sinks » + joueur + sommeil + attente + mouvement + contrôleur + « adapter » + changer + vers + « unloaded » + définir + petite fonction
+- [[MovementAgent]] : mouvement + « agent »
+- [[MovementAgentActorAvoider]] : mouvement + « agent » + personnage + « avoider »
+- [[MovementAgentActorState]] : mouvement + « agent » + personnage + état
+- [[MovementAgentPathFollowerFlight]] : mouvement + « agent » + chemin + compagnon + vol
+- [[MovementAgentPathFollowerStandard]] : mouvement + « agent » + chemin + compagnon + standard
+- [[MovementAgentPathFollowerVirtual]] : mouvement + « agent » + chemin + compagnon + virtuelle
+- [[MovementArbiter]] : mouvement + « arbiter »
+- [[MovementArbitrationAverageFloat]] : mouvement + « arbitration » + moyenne + « float »
+- [[MovementArbitrationMaxWeightParameters]] : mouvement + « arbitration » + maximum + poids + « parameters »
+- [[MovementArbitrationMaxWeightPoint]] : mouvement + « arbitration » + maximum + poids + point
+- [[MovementArbitrationVectorAdd]] : mouvement + « arbitration » + « vector » + ajouter
+- [[MovementAvoidanceManager]] : mouvement + évitement + gestion
+- [[MovementControllerAI]] : mouvement + contrôleur + IA
+- [[MovementControllerNPC]] : mouvement + contrôleur + PNJ
+- [[MovementControllerNullDataTracker]] : mouvement + contrôleur + « null » + données + « tracker »
+- [[MovementDebugManager]] : mouvement + test/débogage + gestion
+- [[MovementDebugManagerImpl.MovementControllerDataTracker|MovementDebugManagerImpl::MovementControllerDataTracker]] : mouvement + test/débogage + gestion + « impl » + contrôleur + données + « tracker »
+- [[MovementDebugManagerImpl.MovementPathManagerDataTracker|MovementDebugManagerImpl::MovementPathManagerDataTracker]] : mouvement + test/débogage + gestion + « impl » + chemin + données + « tracker »
+- [[MovementHandler]] : mouvement + gestion
+- [[MovementHandlerAgent]] : mouvement + gestion + « agent »
+- [[MovementHandlerAgentAngleGain]] : mouvement + gestion + « agent » + angle + gain
+- [[MovementHandlerAgentAnglePassThrough]] : mouvement + gestion + « agent » + angle + passe + « through »
+- [[MovementHandlerAgentDirectControl]] : mouvement + gestion + « agent » + « direct » + contrôle
+- [[MovementHandlerAgentDirectionPassThrough]] : mouvement + gestion + « agent » + direction + passe + « through »
+- [[MovementHandlerAgentGraphDrivenAnimationDriven]] : mouvement + gestion + « agent » + graphe + « driven » + animation
+- [[MovementHandlerAgentPlayerControls]] : mouvement + gestion + « agent » + joueur + commandes
+- [[MovementHandlerAgentPlayerControlsActionTrigger]] : mouvement + gestion + « agent » + joueur + commandes + action + déclencheur/gâchette
+- [[MovementHandlerAgentSpeedPassThrough]] : mouvement + gestion + « agent » + vitesse + passe + « through »
+- [[MovementHandlerAgentSprintActionTrigger]] : mouvement + gestion + « agent » + sprint + action + déclencheur/gâchette
+- [[MovementHandlerAgentStairsHelper]] : mouvement + gestion + « agent » + « stairs » + aide
+- [[MovementHandlerAgentStandard]] : mouvement + gestion + « agent » + standard
+- [[MovementHandlerAgentStorePlannerOutput]] : mouvement + gestion + « agent » + boutique + « planner » + sortie
+- [[MovementHandlerArbiter]] : mouvement + gestion + « arbiter »
+- [[MovementLargeDelta.IEnumVisitor|MovementLargeDelta::IEnumVisitor]] : mouvement + grand + écart + « enum » + parcours
+- [[MovementMessage]] : mouvement + message
+- [[MovementMessageActivateDoor]] : mouvement + message + activer + porte
+- [[MovementMessageActorCollision]] : mouvement + message + personnage + collision
+- [[MovementMessageApproachingDoor]] : mouvement + message + « approaching » + porte
+- [[MovementMessageBlocked]] : mouvement + message + bloqué
+- [[MovementMessageDoor]] : mouvement + message + porte
+- [[MovementMessageFreezeDirection]] : mouvement + message + « freeze » + direction
+- [[MovementMessageJump]] : mouvement + message + saut
+- [[MovementMessageNewPath]] : mouvement + message + nouveau + chemin
+- [[MovementMessagePathCleared]] : mouvement + message + chemin + « cleared »
+- [[MovementMessagePathComplete]] : mouvement + message + chemin + terminé
+- [[MovementMessagePathEvent]] : mouvement + message + chemin + événement
+- [[MovementMessagePathFailed]] : mouvement + message + chemin + échoué
+- [[MovementMessagePlayIdle]] : mouvement + message + jouer + inactivité
+- [[MovementMessageSetStaticPath]] : mouvement + message + définir + fixe + chemin
+- [[MovementMessageUpdateRequestImmediate]] : mouvement + message + mise à jour + demande + immédiat
+- [[MovementMessageWarpToLocation]] : mouvement + message + téléportation + vers + lieu
+- [[MovementMessageWarpToMultiple]] : mouvement + message + téléportation + vers + plusieurs
+- [[MovementParameters]] : mouvement + « parameters »
+- [[MovementParametersFixed]] : mouvement + « parameters » + « fixed »
+- [[MovementPathManagerAgent]] : mouvement + chemin + gestion + « agent »
+- [[MovementPathManagerAgentAvoidBox]] : mouvement + chemin + gestion + « agent » + éviter + boîte
+- [[MovementPathManagerAgentLoadedAreaMonitor]] : mouvement + chemin + gestion + « agent » + chargé + zone + « monitor »
+- [[MovementPathManagerAgentStaticAvoider]] : mouvement + chemin + gestion + « agent » + fixe + « avoider »
+- [[MovementPathManagerArbiter]] : mouvement + chemin + gestion + « arbiter »
+- [[MovementPathManagerNullTracker]] : mouvement + chemin + gestion + « null » + « tracker »
+- [[MovementPlannerAgent]] : mouvement + « planner » + « agent »
+- [[MovementPlannerAgentDirectControl]] : mouvement + « planner » + « agent » + « direct » + contrôle
+- [[MovementPlannerAgentNavmeshBounds]] : mouvement + « planner » + « agent » + zone de marche + limites
+- [[MovementPlannerAgentWarp]] : mouvement + « planner » + « agent » + téléportation
+- [[MovementPlannerArbiter]] : mouvement + « planner » + « arbiter »
+- [[MovementPostUpdateArbiter]] : mouvement + après + mise à jour + « arbiter »
+- [[MovementSelectIdleUtils.SelectClosestIdleToMovementSelectionData|MovementSelectIdleUtils::SelectClosestIdleToMovementSelectionData]] : mouvement + sélection + inactivité + outils + « closest » + vers + données
+- [[MovementSelectIdleUtils.SelectClosestIdleToPath|MovementSelectIdleUtils::SelectClosestIdleToPath]] : mouvement + sélection + inactivité + outils + « closest » + vers + chemin
+- [[MovementStateFollowPath]] : mouvement + état + suivre + chemin
+- [[MovementStateTransformOverride]] : mouvement + état + « transform » + remplacer
+- [[MovementStateTweener]] : mouvement + état + « tweener »
+- [[MovementTweenerAgent]] : mouvement + « tweener » + « agent »
+- [[MovementTweenerAgentFixedDelta]] : mouvement + « tweener » + « agent » + « fixed » + écart
+- [[MovementTweenerAgentNodeFollower]] : mouvement + « tweener » + « agent » + nœud + compagnon
+- [[MovementTweenerAgentTargetPosAndVel]] : mouvement + « tweener » + « agent » + cible + position + et + « vel »
+- [[MovementTweenerArbiter]] : mouvement + « tweener » + « arbiter »
+- [[NavMeshInfo]] : navigation + modèle 3D + information
+- [[NavMeshRender]] : navigation + modèle 3D + rendu graphique
+- [[NavMeshSearchClosePoint]] : navigation + modèle 3D + recherche + proche/fermer + point
+- [[NavMeshSearchFitSphere]] : navigation + modèle 3D + recherche + « fit » + sphère
+- [[NavMeshSearchFlee]] : navigation + modèle 3D + recherche + fuite
+- [[NavMeshSearchHide]] : navigation + modèle 3D + recherche + cacher
+- [[NavMeshSearchLargestSpaceNearLocation]] : navigation + modèle 3D + recherche + « largest » + espace + proche + lieu
+- [[NavMeshSearchLOS]] : navigation + modèle 3D + recherche + ligne de vue
+- [[NavMeshSearchMaxCost]] : navigation + modèle 3D + recherche + maximum + coût
+- [[NavMeshSearchMultipleGoals]] : navigation + modèle 3D + recherche + plusieurs + but
+- [[NavMeshSearchSLPoint]] : navigation + modèle 3D + recherche + « sl » + point
+- [[NavMeshSearchSpawnPointMap]] : navigation + modèle 3D + recherche + apparition + point + carte
+- [[NetworkPathManager]] : réseau + chemin + gestion
+- [[NiPathController]] : chemin + contrôleur
+- [[NiPathInterpolator]] : chemin + « interpolator »
+- [[NiSearchPath]] : recherche + chemin
+- [[NullMovementSelectIdleResult]] : « null » + mouvement + sélection + inactivité + résultat
+- [[NullMovementState]] : « null » + mouvement + état
+- [[NullPathBuilderTracker]] : « null » + chemin + construction + « tracker »
+- [[PathFollowerStateFollowPathToParameter]] : chemin + compagnon + état + suivre + vers + « parameter »
+- [[PathFollowerStateKeepLastDirection]] : chemin + compagnon + état + garder + dernier + direction
+- [[PathFollowerStatePlayIdle]] : chemin + compagnon + état + jouer + inactivité
+- [[PathFollowerStateShortcut]] : chemin + compagnon + état + « shortcut »
+- [[PathFollowerStateTurnToAngle]] : chemin + compagnon + état + tourner + vers + angle
+- [[Pathing]] : déplacement
+- [[PathingCell]] : déplacement + cellule du monde
+- [[PathingCoverLocation]] : déplacement + couverture + lieu
+- [[PathingDebugGeometry]] : déplacement + test/débogage + géométrie
+- [[PathingDebugGeometryData]] : déplacement + test/débogage + géométrie + données
+- [[PathingDoor]] : déplacement + porte
+- [[PathingLockData]] : déplacement + verrouillage/serrure + données
+- [[PathingNumericIDVisitor]] : déplacement + « numeric » + « id » + parcours
+- [[PathingRequest]] : déplacement + demande
+- [[PathingRequestClosePoint]] : déplacement + demande + proche/fermer + point
+- [[PathingRequestClosestGoal]] : déplacement + demande + « closest » + but
+- [[PathingRequestCover]] : déplacement + demande + couverture
+- [[PathingRequestFlee]] : déplacement + demande + fuite
+- [[PathingRequestFly]] : déplacement + demande + vol
+- [[PathingRequestFlyAction]] : déplacement + demande + vol + action
+- [[PathingRequestFlyHover]] : déplacement + demande + vol + survol
+- [[PathingRequestFlyLand]] : déplacement + demande + vol + atterrissage/terrain
+- [[PathingRequestFlyOrbit]] : déplacement + demande + vol + « orbit »
+- [[PathingRequestFlyTakeOff]] : déplacement + demande + vol + prendre + arrêt
+- [[PathingRequestHide]] : déplacement + demande + cacher
+- [[PathingRequestLOS]] : déplacement + demande + ligne de vue
+- [[PathingRequestOptimalLocation]] : déplacement + demande + idéal + lieu
+- [[PathingRequestRotate]] : déplacement + demande + rotation
+- [[PathingRequestSafeStraightLine]] : déplacement + demande + sûr + droit + ligne
+- [[PathingRequestSpawnPointMap]] : déplacement + demande + apparition + point + carte
+- [[PathingRequestStopMoving]] : déplacement + demande + arrêt + en mouvement
+- [[PathingRequestStraightLineNoNavmesh]] : déplacement + demande + droit + ligne + sans + zone de marche
+- [[PathingSolutionSpawnPointMap]] : déplacement + « solution » + apparition + point + carte
+- [[PathingSpace]] : déplacement + espace
+- [[PathingStreamLoadGame]] : déplacement + flux + chargement + jeu
+- [[PathingStreamMasterFileRead]] : déplacement + flux + maître + fichier + « read »
+- [[PathingStreamSaveGame]] : déplacement + flux + sauvegarde + jeu
+- [[PathSmootherRayCastUsePreferredTris]] : chemin + « smoother » + rayon + lancer + utilisation + préféré + triangle
+- [[PathSmootherRayCastUseTrianglePath]] : chemin + « smoother » + rayon + lancer + utilisation + triangle
+- [[ProcessListMovementInterface]] : traitement + liste + mouvement + « interface »
+- [[QuestPathingRequest]] : quête + déplacement + demande
+- [[RobotMemoryPath.PlayerAtCell|RobotMemoryPath::PlayerAtCell]] : robot + mémoire + chemin + joueur + à + cellule du monde
+- [[RobotMemoryPath.PlayerFinishedPath|RobotMemoryPath::PlayerFinishedPath]] : robot + mémoire + chemin + joueur + « finished »
+- [[RobotMemoryPath.PlayerPathEvent|RobotMemoryPath::PlayerPathEvent]] : robot + mémoire + chemin + joueur + événement
+- [[TrianglePathWaterAndLedgeSplitter]] : triangle + chemin + eau + et + rebord + « splitter »
+- [[WaterPathPathingNodeGenerator]] : eau + chemin + déplacement + nœud + « generator »
+- [[WaterPathRayValidator]] : eau + chemin + rayon + « validator »

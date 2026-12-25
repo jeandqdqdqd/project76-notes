@@ -1,0 +1,68 @@
+filters:
+  and:
+    - 'note.type == "fonction Papyrus"'
+properties:
+  file.name:
+    displayName: Nom
+  note.role:
+    displayName: "À quoi ça sert"
+  note.dans_exe:
+    displayName: "Dans ton exe"
+  note.cheat_engine:
+    displayName: "Cheat Engine"
+  note.categorie:
+    displayName: "Catégorie"
+views:
+  - type: table
+    name: "Tout"
+    order:
+      - file.name
+      - note.role
+      - note.dans_exe
+      - note.cheat_engine
+      - note.categorie
+    columnSize:
+      file.name: 280
+      note.role: 420
+  - type: table
+    name: "Joueur"
+    filters:
+      and:
+        - 'note.categorie == "Joueur"'
+    order:
+      - file.name
+      - note.role
+      - note.dans_exe
+      - note.cheat_engine
+      - note.categorie
+    columnSize:
+      file.name: 280
+      note.role: 420
+  - type: table
+    name: "Combat"
+    filters:
+      and:
+        - 'note.categorie == "Combat"'
+    order:
+      - file.name
+      - note.role
+      - note.dans_exe
+      - note.cheat_engine
+      - note.categorie
+    columnSize:
+      file.name: 280
+      note.role: 420
+  - type: table
+    name: "Inventaire et fabrication"
+    filters:
+      and:
+        - 'note.categorie == "Inventaire et fabrication"'
+    order:
+      - file.name
+      - note.role
+      - note.dans_exe
+      - note.cheat_engine
+      - note.categorie
+    columnSize:
+      file.name: 280
+      note.role: 420

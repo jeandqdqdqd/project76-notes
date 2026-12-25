@@ -1,0 +1,98 @@
+---
+type: "catégorie"
+elements: 88
+---
+# Scripts - Rencontres au hasard
+
+Système : [[PNJ et IA]]
+
+88 éléments.
+
+- [[RE_Camp_Zetan_02_Actor (script)|RE_Camp_Zetan_02_Actor]] : Démembre le corps au début de la rencontre
+- [[RE_Object_Zetan_02_Actor (script)|RE_Object_Zetan_02_Actor]] : Démembre les corps de la rencontre
+- [[RE_Object_Zetan_02_ObjectEffect (script)|RE_Object_Zetan_02_ObjectEffect]] : Effets visuels de l'objet zétan
+- [[RE_ObjectTS05_BombActivatorScript (script)|RE_ObjectTS05_BombActivatorScript]] : Bombe de la rencontre au hasard
+- [[RE_ObjectZW04_ActiviatorScript (script)|RE_ObjectZW04_ActiviatorScript]] : Relie deux portes comme une vraie porte de chargement
+- [[REObject02FakeDoorScript (script)|REObject02FakeDoorScript]] : Relie deux portes comme une vraie porte de chargement
+- [[REObjectKMK02SatelliteCrashScript (script)|REObjectKMK02SatelliteCrashScript]] : Gère l'objet REObjectKMK02SatelliteCrashShooter. Dans son code : joue un son ou un effet
+- [[RETriggerSecondaryScript (script)|RETriggerSecondaryScript]] : Zone secondaire d'une rencontre au hasard
+- [[W05_RE_ObjectAF01_SelfDestruct_Script (script)|W05_RE_ObjectAF01_SelfDestruct_Script]] : Gère l'effet « Protectron Self Destruct ». Dans son code : joue un son ou un effet, arrête une quête ou un effet
+- [[Quests.BS_RE_CampJN01.BS_RE_CampJN01 (script)|Quests:BS_RE_CampJN01:BS_RE_CampJN01]] : Script propre à cette rencontre au hasard (sans code ici)
+- [[Quests.BS_RE_SceneJN01.BS_RE_SceneJN01 (script)|Quests:BS_RE_SceneJN01:BS_RE_SceneJN01]] : Script propre à cette rencontre au hasard (sans code ici)
+- [[Quests.BS_RE_TravelJN01.BS_RE_TravelJN01 (script)|Quests:BS_RE_TravelJN01:BS_RE_TravelJN01]] : Script propre à cette rencontre au hasard (sans code ici)
+- [[RE_CrashedSatellitePlacementScript (script)|RE_CrashedSatellitePlacementScript]] : Script principal de la quête « Satellite Crash » (sans code ici)
+- [[RE_CreatePlayerInstanceChildScript (script)|RE_CreatePlayerInstanceChildScript]] : Quête créée pour chaque joueur proche (sans code ici)
+- [[RE_CreatePlayerInstancesAliasScript (script)|RE_CreatePlayerInstancesAliasScript]] : Quête personnelle du joueur de la quête « Government Air Drop » (sans code ici)
+- [[RE_CreatePlayerInstancesScript (script)|RE_CreatePlayerInstancesScript]] : Donne un objectif secondaire aux joueurs proches (sans code ici)
+- [[RE_CryptidStories_FWM (script)|RE_CryptidStories_FWM]] : Script lié de la quête « Cryptid Stories Sheepsquatch » (sans code ici)
+- [[RE_Object_Zetan_02_QuestInstance (script)|RE_Object_Zetan_02_QuestInstance]] : Script principal de la quête « Monkey Mind Probing » (sans code ici)
+- [[RE_ObjectAF01_ShowMessageAlias (script)|RE_ObjectAF01_ShowMessageAlias]] : N'affiche le message que si la quête est à la bonne étape (sans code ici)
+- [[RE_ObjectDRE05GQScript (script)|RE_ObjectDRE05GQScript]] : Script principal de la quête « First Date » (sans code ici)
+- [[RE_ObjectDRE05PlayerScript (script)|RE_ObjectDRE05PlayerScript]] : Suit le joueur : RE Object DRE05 Player (sans code ici)
+- [[RE_ObjectDRE05Script (script)|RE_ObjectDRE05Script]] : Script principal de la quête « First Date » (sans code ici)
+- [[RE_ObjectOB01Script (script)|RE_ObjectOB01Script]] : Script principal de la quête « Raider. Trap » (sans code ici)
+- [[RE_SceneCMB01QuestScript (script)|RE_SceneCMB01QuestScript]] : Gère une scène ou un dialogue de la quête « Bee Keeper Fiasco! » (sans code ici)
+- [[RE_SceneDRE02Script (script)|RE_SceneDRE02Script]] : Gère une scène ou un dialogue de la quête « Mechanical Blues » (sans code ici)
+- [[RE_SceneKMK01Script (script)|RE_SceneKMK01Script]] : Gère une scène ou un dialogue de la quête « Note to dungeon » (sans code ici)
+- [[RE_SceneKMK03Script (script)|RE_SceneKMK03Script]] : Gère une scène ou un dialogue de la quête « Follow the Trail » (sans code ici)
+- [[RE_sceneKMK06Script (script)|RE_sceneKMK06Script]] : Gère une scène ou un dialogue de la quête « Vertibird sweep » (sans code ici)
+- [[RE_SceneKMK07PlayerInstanceScript (script)|RE_SceneKMK07PlayerInstanceScript]] : Quête de chaque joueur pour cette rencontre (sans code ici)
+- [[RE_SceneKMK07Script (script)|RE_SceneKMK07Script]] : Gère une scène ou un dialogue de la quête « Critter Tracking » (sans code ici)
+- [[RE_SceneOB01Script (script)|RE_SceneOB01Script]] : Gère une scène ou un dialogue : RE Scene OB01 (sans code ici)
+- [[RE_ScenePS01_HandyScript (script)|RE_ScenePS01_HandyScript]] : Gère un robot de la quête « Paranoid robot about to explode » (sans code ici)
+- [[RE_ScenePS01_QuestScript (script)|RE_ScenePS01_QuestScript]] : Gère une scène ou un dialogue de la quête « Paranoid robot about to explode » (sans code ici)
+- [[RE_SceneSM04Script (script)|RE_SceneSM04Script]] : Gère une scène ou un dialogue de la quête « Insult Bot » (sans code ici)
+- [[RE_SceneTS01Script (script)|RE_SceneTS01Script]] : Gère une scène ou un dialogue de la quête « Dead Responder » (sans code ici)
+- [[RE_SceneTS07_AliasOnItemRemoved (script)|RE_SceneTS07_AliasOnItemRemoved]] : Suit le conteneur d'où on retire un objet (sans code ici)
+- [[RE_TextReplacementScript (script)|RE_TextReplacementScript]] : Script principal : RE Text Replacement (sans code ici)
+- [[RE_TravelCT01_GutsyScript (script)|RE_TravelCT01_GutsyScript]] : Gère un déplacement de la quête « Free Roaming Gutsy » (sans code ici)
+- [[RE_TravelCT01_QuestScript (script)|RE_TravelCT01_QuestScript]] : Gère un déplacement de la quête « Free Roaming Gutsy » (sans code ici)
+- [[RE_TravelCT02_QuestScript (script)|RE_TravelCT02_QuestScript]] : Gère un déplacement de la quête « Eyebot Evangelist » (sans code ici)
+- [[RE_TravelTS02QuestScript (script)|RE_TravelTS02QuestScript]] : Trace un chemin entre deux points (sans code ici)
+- [[REAddMapMarkerQuestScript (script)|REAddMapMarkerQuestScript]] : Repère de la quête « Morse Code Eyebot » (sans code ici)
+- [[REAliasScript (script)|REAliasScript]] : Base des personnages des rencontres au hasard (sans code ici)
+- [[REAssaultParticipationScript (script)|REAssaultParticipationScript]] : Gère un groupe d'objets ou de personnages de la quête « Assault - Raiders attacking Settlers » (sans code ici)
+- [[REAssaultQuestScript (script)|REAssaultQuestScript]] : Base des attaques des rencontres au hasard (sans code ici)
+- [[RECollectionAliasScript (script)|RECollectionAliasScript]] : Base des groupes des rencontres au hasard (sans code ici)
+- [[REObjectKMK02CrashAliasScript (script)|REObjectKMK02CrashAliasScript]] : Gère un objet ou un personnage : REObject KMK02 Crash Alias (sans code ici)
+- [[REParentScript (script)|REParentScript]] : Script principal de la quête RE\_Parent (sans code ici)
+- [[REScenePS02Script (script)|REScenePS02Script]] : Gère une scène ou un dialogue de la quête « Story time with Miss Nanny » (sans code ici)
+- [[REScenePS03QuestScript (script)|REScenePS03QuestScript]] : Gère une scène ou un dialogue de la quête « Prizewinner - Mr. Handy delivers a player a prize » (sans code ici)
+- [[REScenePS04QuestScript (script)|REScenePS04QuestScript]] : Gère une scène ou un dialogue de la quête « Mistaken Identity » (sans code ici)
+- [[REScript (script)|REScript]] : Base des rencontres au hasard (sans code ici)
+- [[RETriggerScript (script)|RETriggerScript]] : Zone qui lance une rencontre au hasard (sans code ici)
+- [[REWhitespringAssaultQuestScript (script)|REWhitespringAssaultQuestScript]] : Attaque au hasard du Whitespring (sans code ici)
+- [[W05_RE_AddToRefCollection (script)|W05_RE_AddToRefCollection]] : Script lié de la quête « Scene - Nuclear Scientists » (sans code ici)
+- [[W05_RE_AssaultAF01_QuestScript (script)|W05_RE_AssaultAF01_QuestScript]] : Script principal de la quête « Assault - Raiders attacking Settlers » (sans code ici)
+- [[W05_RE_BlacklightActivatorScript (script)|W05_RE_BlacklightActivatorScript]] : Éclairage pour l'objet « Blacklight » (sans code ici)
+- [[W05_RE_CampAF01_Quest_Script (script)|W05_RE_CampAF01_Quest_Script]] : Script principal de la quête « Camp - Chem Dealer » (sans code ici)
+- [[W05_RE_CampAF02_Quest_Script (script)|W05_RE_CampAF02_Quest_Script]] : Script principal de la quête « Camp - Doctor helping raiders/settlers » (sans code ici)
+- [[W05_RE_ClueBoardActivatorScript (script)|W05_RE_ClueBoardActivatorScript]] : Gère l'objet « Investigation Board » (sans code ici)
+- [[W05_RE_CryptidStories_Master (script)|W05_RE_CryptidStories_Master]] : Script principal de la quête « Cryptid Campfire Stories » (sans code ici)
+- [[W05_RE_FakeKeypadActivatorScript (script)|W05_RE_FakeKeypadActivatorScript]] : Contrôle un accès pour l'objet « Keypad » (sans code ici)
+- [[W05_RE_FlaviaSkeletonTrigScript (script)|W05_RE_FlaviaSkeletonTrigScript]] : Gère l'objet « Skeleton » (sans code ici)
+- [[W05_RE_GraftonPawnShopLoadDoorScript (script)|W05_RE_GraftonPawnShopLoadDoorScript]] : Porte de la quête « Camp - Undecided Newcomers » (sans code ici)
+- [[W05_RE_MapBoardActivatorScript (script)|W05_RE_MapBoardActivatorScript]] : Objet à activer pour W05\_RE\_MapBoardActivatorRef (sans code ici)
+- [[W05_RE_MapMasterDummyScript (script)|W05_RE_MapMasterDummyScript]] : Gère l'objet W05\_RE\_MapMasterDummy (sans code ici)
+- [[W05_RE_MapSegmentDummyScript (script)|W05_RE_MapSegmentDummyScript]] : Gère l'objet W05\_RE\_MapSegmentDummy (sans code ici)
+- [[W05_RE_ObjectAF01_Quest_Script (script)|W05_RE_ObjectAF01_Quest_Script]] : Script principal de la quête « Object - Rusted Protectron » (sans code ici)
+- [[W05_RE_ObjectBB01_ToyAliasScript (script)|W05_RE_ObjectBB01_ToyAliasScript]] : Gère un objet ou un personnage de la quête « Lucy's Memorial » (sans code ici)
+- [[W05_RE_ObjectBB01_ToyNudgeScript (script)|W05_RE_ObjectBB01_ToyNudgeScript]] : Gère un objet ou un personnage de la quête « Lucy's Memorial » (sans code ici)
+- [[W05_RE_ObjectBB01QuestScript (script)|W05_RE_ObjectBB01QuestScript]] : Gère un objet ou un personnage de la quête « Camp - Undecided Newcomers » (sans code ici)
+- [[W05_RE_ObjectBB02_CheckStashScript (script)|W05_RE_ObjectBB02_CheckStashScript]] : Gère un objet ou un personnage de la quête « Object - Sniper Game » (sans code ici)
+- [[W05_RE_ObjectBB02_ItemAddedScript (script)|W05_RE_ObjectBB02_ItemAddedScript]] : Gère un objet ou un personnage de la quête « Object - Sniper Game » (sans code ici)
+- [[W05_RE_ObjectBB02_ItemRemovedScript (script)|W05_RE_ObjectBB02_ItemRemovedScript]] : Gère un objet ou un personnage de la quête « Object - Sniper Game » (sans code ici)
+- [[W05_RE_ObjectBB02_ObjectMoveScript (script)|W05_RE_ObjectBB02_ObjectMoveScript]] : Script principal de la quête « Object - Sniper Game » (sans code ici)
+- [[W05_RE_ObjectBB02_TimerScript (script)|W05_RE_ObjectBB02_TimerScript]] : Gère un minuteur de la quête « Object - Sniper Game » (sans code ici)
+- [[W05_RE_ObjJP01_DistanceCheckStageSet (script)|W05_RE_ObjJP01_DistanceCheckStageSet]] : Script lié de la quête « Blood Eagle Settler Execution and Ambush » (sans code ici)
+- [[W05_RE_PositionAndRotationCorrection (script)|W05_RE_PositionAndRotationCorrection]] : Script lié de la quête « Settler Captive (Rescue) » (sans code ici)
+- [[W05_RE_Scene_JP03_DialogueTracker (script)|W05_RE_Scene_JP03_DialogueTracker]] : Gère une scène ou un dialogue de la quête « TEMPLATE - duplicate to use » (sans code ici)
+- [[W05_RE_Scene_TravelersJM01_Script (script)|W05_RE_Scene_TravelersJM01_Script]] : Gère une scène ou un dialogue de la quête « Settlers going to Foundation » (sans code ici)
+- [[W05_RE_Scene_TravelersJM02_Script (script)|W05_RE_Scene_TravelersJM02_Script]] : Gère une scène ou un dialogue de la quête « Raiders going to The Crater » (sans code ici)
+- [[W05_RE_SceneZW01_TriggerScript (script)|W05_RE_SceneZW01_TriggerScript]] : Zone qui réagit quand on y entre pour l'objet W05\_RE\_SceneZW01\_Trigger (sans code ici)
+- [[W05_RE_TravelAF01_Quest_Script (script)|W05_RE_TravelAF01_Quest_Script]] : Gère un déplacement de la quête « Memento - Take my picture » (sans code ici)
+- [[W05_RE_TravelBB01_SoundtrackBotScript (script)|W05_RE_TravelBB01_SoundtrackBotScript]] : Joue des sons de la quête « Travel - Soundtrack EyeBot » (sans code ici)
+- [[W05_RE_TravelBB02_ChickenScript (script)|W05_RE_TravelBB02_ChickenScript]] : Gère un déplacement de la quête « Travel - Chased by Chickens » (sans code ici)
+- [[W05_RE_TravelBB02RunnerScript (script)|W05_RE_TravelBB02RunnerScript]] : Gère un déplacement de la quête « Travel - Chased by Chickens » (sans code ici)
+- [[W05_RE_TravelBB03_SquirrelScript (script)|W05_RE_TravelBB03_SquirrelScript]] : Gère un déplacement de la quête « Travel - Chasing Dinner » (sans code ici)
+- [[W05_RE_V79KeypadActivatorScript (script)|W05_RE_V79KeypadActivatorScript]] : Contrôle un accès pour l'objet « Keypad » (sans code ici)

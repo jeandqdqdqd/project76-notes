@@ -1,0 +1,77 @@
+filters:
+  and:
+    - 'note.type == "fonction IDA"'
+properties:
+  file.name:
+    displayName: Nom
+  note.categorie:
+    displayName: "Catégorie"
+  note.reglages:
+    displayName: "Réglages lus"
+  note.explique:
+    displayName: "Formule expliquée"
+  note.cheat_engine:
+    displayName: "Cheat Engine"
+views:
+  - type: table
+    name: "Tout"
+    order:
+      - file.name
+      - note.categorie
+      - note.reglages
+      - note.explique
+      - note.cheat_engine
+    columnSize:
+      file.name: 280
+  - type: table
+    name: "VATS"
+    filters:
+      and:
+        - 'note.categorie == "VATS"'
+    order:
+      - file.name
+      - note.categorie
+      - note.reglages
+      - note.explique
+      - note.cheat_engine
+    columnSize:
+      file.name: 280
+  - type: table
+    name: "Combat"
+    filters:
+      and:
+        - 'note.categorie == "Combat"'
+    order:
+      - file.name
+      - note.categorie
+      - note.reglages
+      - note.explique
+      - note.cheat_engine
+    columnSize:
+      file.name: 280
+  - type: table
+    name: "Armes"
+    filters:
+      and:
+        - 'note.categorie == "Armes"'
+    order:
+      - file.name
+      - note.categorie
+      - note.reglages
+      - note.explique
+      - note.cheat_engine
+    columnSize:
+      file.name: 280
+  - type: table
+    name: "Joueur"
+    filters:
+      and:
+        - 'note.categorie == "Joueur"'
+    order:
+      - file.name
+      - note.categorie
+      - note.reglages
+      - note.explique
+      - note.cheat_engine
+    columnSize:
+      file.name: 280

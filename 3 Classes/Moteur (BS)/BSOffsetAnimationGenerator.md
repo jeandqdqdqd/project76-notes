@@ -1,0 +1,22 @@
+---
+type: "classe"
+role: "décalage + animation + « generator »"
+parent: "hkbGenerator"
+categorie: "Moteur (BS)"
+vtable: "0x14685A000"
+---
+# BSOffsetAnimationGenerator
+
+Système : [[Scripts et moteur]] · Catégorie : [[Classes - Moteur (BS)]]
+
+décalage + animation + « generator »
+
+- Vtable IDA : `0x14685A000`
+- Vtable Cheat Engine : `Project76Profile.exe+685A000`
+- Fonctions dans la vtable : environ 28
+- Sûreté de l’explication : Mot à mot, incomplet
+
+## Famille
+
+- Parent : `hkbGenerator`
+- Tous les parents : `hkbGenerator`, `hkbNode`, `hkbBindable`, `hkReferencedObject`, `hkBaseObject`, `hkbVerifiable`

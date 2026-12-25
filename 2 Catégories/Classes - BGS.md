@@ -1,0 +1,431 @@
+---
+type: "catégorie"
+elements: 421
+---
+# Classes - BGS
+
+Système : [[Fiches du jeu]]
+
+421 éléments.
+
+- [[BGSAbilityPerkEntry]] : « ability » + atout + entrée
+- [[BGSAcousticSpace]] : « acoustic » + espace
+- [[BGSAction]] : action
+- [[BGSActionData]] : action + données
+- [[BGSAddonNode]] : « addon » + nœud
+- [[BGSAddonNodeSoundHandleExtra]] : « addon » + nœud + son + référence + donnée ajoutée
+- [[BGSAimAssistModel]] : Aide à la visée
+- [[BGSAimAssistPoseData]] : visée + aide + « pose » + données
+- [[BGSAimModel]] : Précision et recul d'une arme (AMDL)
+- [[BGSAIWorldLocation]] : IA + monde + lieu
+- [[BGSAIWorldLocationInteriorCell]] : IA + monde + lieu + intérieur + cellule du monde
+- [[BGSAIWorldLocationPointRadius]] : IA + monde + lieu + point + rayon
+- [[BGSAIWorldLocationPrimitive]] : IA + monde + lieu + forme simple
+- [[BGSAIWorldLocationRefRadius]] : IA + monde + lieu + objet placé + rayon
+- [[BGSArtObject]] : « art » + objet
+- [[BGSArtObjectCloneTask]] : « art » + objet + « clone » + tâche
+- [[BGSAssociationType]] : « association » + type
+- [[BGSAttachParentArray]] : attacher + « parent » + tableau
+- [[BGSAttachTechniquesUtil.AttachTechniquesFunctor|BGSAttachTechniquesUtil::AttachTechniquesFunctor]] : attacher + « techniques » + « util » + petite fonction
+- [[BGSAttachTechniquesUtil.DetachTechniquesFunctor|BGSAttachTechniquesUtil::DetachTechniquesFunctor]] : attacher + « techniques » + « util » + détacher + petite fonction
+- [[BGSAttachTechniquesUtil.ProcessTechniquesFunctor|BGSAttachTechniquesUtil::ProcessTechniquesFunctor]] : attacher + « techniques » + « util » + traitement + petite fonction
+- [[BGSAttackData]] : attaque + données
+- [[BGSAttackDataForm]] : attaque + données + fiche
+- [[BGSAttackDataMap]] : attaque + données + carte
+- [[BGSAttractionRule]] : « attraction » + « rule »
+- [[BGSATXDefaultObject]] : « atx » + par défaut + objet
+- [[BGSAudioEffectChain]] : son + effet + « chain »
+- [[BGSAutoWeaponSoundDef]] : automatique + arme + son + définition
+- [[BGSAvatar]] : « avatar »
+- [[BGSBaseAlias]] : base + rôle dans une quête
+- [[BGSBehaviorGraphModel]] : comportement + graphe + modèle
+- [[BGSBendableSpline]] : « bendable » + courbe
+- [[BGSBipedObjectForm]] : « biped » + objet + fiche
+- [[BGSBlockBashData]] : blocage + coup de crosse + données
+- [[BGSBody]] : corps
+- [[BGSBodyPartData]] : Parties du corps d'une race (BPTD) : utiles au VATS
+- [[BGSBtoDB.DistantObjectCreationTask|BGSBtoDB::DistantObjectCreationTask]] : « bto » + « db » + lointain + objet + création + tâche
+- [[BGSBtoDB.QueuedDistantObjectCreate|BGSBtoDB::QueuedDistantObjectCreate]] : « bto » + « db » + en attente + lointain + objet + créer
+- [[BGSCameraPath]] : caméra + chemin
+- [[BGSCameraShot]] : caméra + tir
+- [[BGSChallenge]] : défi
+- [[BGSChallengePassRewardData]] : défi + passe + récompense + données
+- [[BGSCharacterTint.Entry|BGSCharacterTint::Entry]] : personnage + « tint » + entrée
+- [[BGSCharacterTint.MaskEntry|BGSCharacterTint::MaskEntry]] : personnage + « tint » + « mask » + entrée
+- [[BGSCharacterTint.PaletteEntry|BGSCharacterTint::PaletteEntry]] : personnage + « tint » + « palette » + entrée
+- [[BGSCharacterTint.Template.Entry|BGSCharacterTint::Template::Entry]] : personnage + « tint » + « template » + entrée
+- [[BGSCharacterTint.Template.Mask|BGSCharacterTint::Template::Mask]] : personnage + « tint » + « template » + « mask »
+- [[BGSCharacterTint.Template.Palette|BGSCharacterTint::Template::Palette]] : personnage + « tint » + « template » + « palette »
+- [[BGSCharacterTint.Template.TextureSet|BGSCharacterTint::Template::TextureSet]] : personnage + « tint » + « template » + texture + définir
+- [[BGSCharacterTint.TextureSetEntry|BGSCharacterTint::TextureSetEntry]] : personnage + « tint » + texture + définir + entrée
+- [[BGSChargenUtils]] : « chargen » + outils
+- [[BGSCollisionLayer]] : collision + « layer »
+- [[BGSColorForm]] : couleur + fiche
+- [[BGSCombinedCellGeometryDB.LoadTask|BGSCombinedCellGeometryDB::LoadTask]] : combiné + cellule du monde + géométrie + « db » + chargement + tâche
+- [[BGSCombinedCellGeometryDB.ModelDB.QueuedHandles|BGSCombinedCellGeometryDB::ModelDB::QueuedHandles]] : combiné + cellule du monde + géométrie + « db » + modèle + en attente + référence
+- [[BGSCombinedCellGeometryDB.PreloadTask|BGSCombinedCellGeometryDB::PreloadTask]] : combiné + cellule du monde + géométrie + « db » + préchargement + tâche
+- [[BGSCombinedCellGeometryDB.Unpacker.Thread|BGSCombinedCellGeometryDB::Unpacker::Thread]] : combiné + cellule du monde + géométrie + « db » + « unpacker » + fil d'exécution
+- [[BGSComponent]] : composant
+- [[BGSCompoundSoundDef]] : « compound » + son + définition
+- [[BGSConditionForm]] : état + fiche
+- [[BGSConstructibleObject]] : Recette de fabrication ou de construction (COBJ)
+- [[BGSConsumableEntitlement]] : « consumable » + droit d'accès (boutique)
+- [[BGSConveyorBelt.ConveyorBelt|BGSConveyorBelt::ConveyorBelt]] : « conveyor » + « belt »
+- [[BGSCraftingUseSound]] : fabrication + utilisation + son
+- [[BGSCrateServiceEntitlement]] : « crate » + « service » + droit d'accès (boutique)
+- [[BGSCurveTableForm]] : courbe + « table » + fiche
+- [[BGSDailyContentGroup]] : « daily » + contenu + groupe
+- [[BGSDamageType]] : Type de dégâts (DMGT)
+- [[BGSDebris]] : « debris »
+- [[BGSDecalNode]] : trace au mur/sol + nœud
+- [[BGSDefaultObject]] : par défaut + objet
+- [[BGSDefaultObjectManager]] : Liste des objets par défaut du jeu
+- [[BGSDestructibleObjectForm]] : destructible + objet + fiche
+- [[BGSDialogueBranch]] : dialogue + « branch »
+- [[BGSDualCastData]] : double + lancer + données
+- [[BGSEchoListener]] : « echo » + écoute
+- [[BGSEmote]] : « emote »
+- [[BGSEmoteCategory]] : « emote » + catégorie
+- [[BGSEntitlement]] : droit d'accès (boutique)
+- [[BGSEntryPointFunctionData]] : entrée + point + fonction + données
+- [[BGSEntryPointFunctionDataActivateChoice]] : entrée + point + fonction + données + activer + « choice »
+- [[BGSEntryPointFunctionDataAVAndValue]] : entrée + point + fonction + données + « av » + et + valeur
+- [[BGSEntryPointFunctionDataBooleanGraphVariable]] : entrée + point + fonction + données + « boolean » + graphe + « variable »
+- [[BGSEntryPointFunctionDataItem]] : entrée + point + fonction + données + objet
+- [[BGSEntryPointFunctionDataLeveledList]] : entrée + point + fonction + données + selon le niveau + liste
+- [[BGSEntryPointFunctionDataOneValue]] : entrée + point + fonction + données + « one » + valeur
+- [[BGSEntryPointFunctionDataSpellItem]] : entrée + point + fonction + données + sort/effet + objet
+- [[BGSEntryPointFunctionDataText]] : entrée + point + fonction + données + texte
+- [[BGSEntryPointFunctionDataTwoValue]] : entrée + point + fonction + données + « two » + valeur
+- [[BGSEntryPointPerkEntry]] : Atout : change une valeur précise du jeu (coût, dégâts, chance...)
+- [[BGSEquipSlot]] : Emplacement d'équipement (EQUP)
+- [[BGSEquipType]] : équiper + type
+- [[BGSEventPlaylist]] : événement + « playlist »
+- [[BGSEventQuestWidget]] : événement + quête + « widget »
+- [[BGSExplosion]] : Explosion (EXPL)
+- [[BGSFeaturedItemMessage]] : « featured » + objet + message
+- [[BGSFootIkRaycastInterfaceDB]] : pied + « ik » + test de ligne de vue + « interface » + « db »
+- [[BGSFootstep]] : « footstep »
+- [[BGSFootstepManager]] : « footstep » + gestion
+- [[BGSFootstepSet]] : « footstep » + définir
+- [[BGSForcedLocRefType]] : « forced » + « loc » + objet placé + type
+- [[BGSGamebryoSequenceGenerator]] : « gamebryo » + « sequence » + « generator »
+- [[BGSGamebryoSequenceGeneratorHolderSingleton]] : « gamebryo » + « sequence » + « generator » + support + « singleton »
+- [[BGSGameplayReward]] : jeu + récompense
+- [[BGSGameWarningsHandler.GameWarningsSink|BGSGameWarningsHandler::GameWarningsSink]] : jeu + avertissements + gestion + « sink »
+- [[BGSGrassManager.AddCellGrassTask|BGSGrassManager::AddCellGrassTask]] : herbe + gestion + ajouter + cellule du monde + tâche
+- [[BGSGrassManager.CellGrass|BGSGrassManager::CellGrass]] : herbe + gestion + cellule du monde
+- [[BGSGroundCover]] : sol + couverture
+- [[BGSHavokGeometryAttach]] : physique (Havok) + géométrie + attacher
+- [[BGSHavokGeometryAttach.ActionPolicy|BGSHavokGeometryAttach::ActionPolicy]] : physique (Havok) + géométrie + attacher + action + « policy »
+- [[BGSHavokGeometryAttach.AttachPolicy|BGSHavokGeometryAttach::AttachPolicy]] : physique (Havok) + géométrie + attacher + « policy »
+- [[BGSHavokGeometryAttach.DetachPolicy|BGSHavokGeometryAttach::DetachPolicy]] : physique (Havok) + géométrie + attacher + détacher + « policy »
+- [[BGSHazard]] : Zone de danger (HAZD) : feu, radiations
+- [[BGSHeadPart]] : tête + partie
+- [[BGShkMatFadeController]] : « hk » + « mat » + fondu + contrôleur
+- [[BGShkPhonemeController]] : « hk » + « phoneme » + contrôleur
+- [[BGSIdleCollection]] : inactivité + « collection »
+- [[BGSIdleMarker]] : inactivité + marqueur
+- [[BGSImpactData]] : impact + données
+- [[BGSImpactDataSet]] : impact + données + définir
+- [[BGSImpactManager]] : impact + gestion
+- [[BGSInstanceNamingRules]] : en cours + « naming » + règles
+- [[BGSInstanceNamingRulesForm]] : en cours + « naming » + règles + fiche
+- [[BGSInventoryInterface]] : inventaire + « interface »
+- [[BGSInventoryList]] : Inventaire d'un objet ou d'un personnage
+- [[BGSInventoryList.InventoryWeightFunctor|BGSInventoryList::InventoryWeightFunctor]] : inventaire + liste + poids + petite fonction
+- [[BGSItemBreakageSound]] : objet + « breakage » + son
+- [[BGSJSONFileForm]] : « json » + fichier + fiche
+- [[BGSKeyword]] : Mot-clé (KYWD) : étiquette posée sur les fiches
+- [[BGSKeywordForm]] : mot-clé + fiche
+- [[BGSLegendaryItem]] : légendaire + objet
+- [[BGSLensFlare]] : objectif + « flare »
+- [[BGSLensFlareSprite]] : objectif + « flare » + « sprite »
+- [[BGSLevPackIn]] : « lev » + « pack » + dans
+- [[BGSLevPerkCard]] : « lev » + atout + carte (atout)
+- [[BGSLevPerkCard.LeveledCardData|BGSLevPerkCard::LeveledCardData]] : « lev » + atout + carte (atout) + selon le niveau + données
+- [[BGSLightingTemplate]] : éclairage + « template »
+- [[BGSListForm]] : Liste de fiches (FLST)
+- [[BGSLoadFormBuffer]] : chargement + fiche + mémoire tampon
+- [[BGSLoadGameBuffer]] : chargement + jeu + mémoire tampon
+- [[BGSLocAlias]] : « loc » + rôle dans une quête
+- [[BGSLocation]] : Lieu (LCTN)
+- [[BGSLocationRefType]] : lieu + objet placé + type
+- [[BGSLodOwnerComponent]] : détail à distance + « owner » + composant
+- [[BGSLODTerrain.DB.CBDecompressPipeline|BGSLODTerrain::DB::CBDecompressPipeline]] : détail à distance + terrain + « db » + « cb » + « decompress » + « pipeline »
+- [[BGSLOSData]] : ligne de vue + données
+- [[BGSLOSGenParallelTask]] : ligne de vue + génération + « parallel » + tâche
+- [[BGSLOSGenParallelTaskThread]] : ligne de vue + génération + « parallel » + tâche + fil d'exécution
+- [[BGSLOSGenQuadBoxConstructor]] : ligne de vue + génération + « quad » + boîte + construction
+- [[BGSLOSQuadGrid]] : ligne de vue + « quad » + grille
+- [[BGSMaterialObject]] : matériau + objet
+- [[BGSMaterialSwap]] : matériau + échange
+- [[BGSMaterialType]] : matériau + type
+- [[BGSMenuDisplayObject]] : menu + affichage + objet
+- [[BGSMenuIcon]] : menu + icône
+- [[BGSMessage]] : Message affiché (MESG)
+- [[BGSMessageHandler.MessageFileSink|BGSMessageHandler::MessageFileSink]] : message + gestion + fichier + « sink »
+- [[BGSMessageIcon]] : message + icône
+- [[BGSMod.Attachment.Mod|BGSMod::Attachment::Mod]] : modification + « attachment »
+- [[BGSMod.Property.BridgeI|BGSMod::Property::BridgeI]] : modification + « property » + « bridge »
+- [[BGSMod.Template.Item|BGSMod::Template::Item]] : modification + « template » + objet
+- [[BGSMod.Template.Items|BGSMod::Template::Items]] : modification + « template » + objets
+- [[BGSMod.Template.Utility.OutputModsFunctor|BGSMod::Template::Utility::OutputModsFunctor]] : modification + « template » + « utility » + sortie + modifications + petite fonction
+- [[BGSModelMaterialSwap]] : modèle + matériau + échange
+- [[BGSModelSwap]] : modèle + échange
+- [[BGSMotorAction.Action|BGSMotorAction::Action]] : moteur + action
+- [[BGSMotorAction.FanMotor|BGSMotorAction::FanMotor]] : moteur + action + « fan »
+- [[BGSMovableStatic]] : « movable » + fixe
+- [[BGSMovementType]] : Vitesses de déplacement (MOVT)
+- [[BGSMoviePlayer]] : « movie » + joueur
+- [[BGSMultiTechniqueAttach]] : « multi » + « technique » + attacher
+- [[BGSMultiTechniqueAttach.ActionPolicy|BGSMultiTechniqueAttach::ActionPolicy]] : « multi » + « technique » + attacher + action + « policy »
+- [[BGSMultiTechniqueAttach.AttachPolicy|BGSMultiTechniqueAttach::AttachPolicy]] : « multi » + « technique » + attacher + « policy »
+- [[BGSMultiTechniqueAttach.DetachPolicy|BGSMultiTechniqueAttach::DetachPolicy]] : « multi » + « technique » + attacher + détacher + « policy »
+- [[BGSMusicPaletteTrack]] : musique + « palette » + suivi
+- [[BGSMusicSilenceTrack]] : musique + « silence » + suivi
+- [[BGSMusicSingleTrack]] : musique + un seul + suivi
+- [[BGSMusicTrack]] : musique + suivi
+- [[BGSMusicTrackFormWrapper]] : musique + suivi + fiche + enveloppe
+- [[BGSMusicType]] : musique + type
+- [[BGSNamedNodeAttach]] : « named » + nœud + attacher
+- [[BGSNamedNodeAttach.ActionPolicy|BGSNamedNodeAttach::ActionPolicy]] : « named » + nœud + attacher + action + « policy »
+- [[BGSNamedNodeAttach.AttachPolicy|BGSNamedNodeAttach::AttachPolicy]] : « named » + nœud + attacher + « policy »
+- [[BGSNamedNodeAttach.DetachPolicy|BGSNamedNodeAttach::DetachPolicy]] : « named » + nœud + attacher + détacher + « policy »
+- [[BGSNativeTerminalForm]] : « native » + terminal + fiche
+- [[BGSNote]] : Note ou holobande (NOTE)
+- [[BGSObjectInstanceExtra]] : objet + en cours + donnée ajoutée
+- [[BGSObjectPlacementDefaults]] : objet + placement + par défaut
+- [[BGSObjectVisibilityManager]] : objet + visibilité + gestion
+- [[BGSOpenCloseForm]] : ouvrir + proche/fermer + fiche
+- [[BGSOutfit]] : Tenue d'un PNJ (OTFT)
+- [[BGSOverridePackCollection]] : remplacer + « pack » + « collection »
+- [[BGSOwnerAwarenessComponent]] : « owner » + « awareness » + composant
+- [[BGSPackageDataBool]] : comportement d'IA + données + « bool »
+- [[BGSPackageDataFloat]] : comportement d'IA + données + « float »
+- [[BGSPackageDataInt]] : comportement d'IA + données + « int »
+- [[BGSPackageDataLocation]] : comportement d'IA + données + lieu
+- [[BGSPackageDataLocationWrapper]] : comportement d'IA + données + lieu + enveloppe
+- [[BGSPackageDataObjectList]] : comportement d'IA + données + objet + liste
+- [[BGSPackageDataRef]] : comportement d'IA + données + objet placé
+- [[BGSPackageDataRefOLD]] : comportement d'IA + données + objet placé + « old »
+- [[BGSPackageDataTargetSelector]] : comportement d'IA + données + cible + choix
+- [[BGSPackageDataTopic]] : comportement d'IA + données + « topic »
+- [[BGSPackIn]] : Groupe d'objets prêt à placer (PKIN)
+- [[BGSPairedPrimitive]] : à deux + forme simple
+- [[BGSParticleArrayAttach]] : particule + tableau + attacher
+- [[BGSParticleArrayAttach.ClearEmitterPolicy|BGSParticleArrayAttach::ClearEmitterPolicy]] : particule + tableau + attacher + « clear » + « emitter » + « policy »
+- [[BGSParticleArrayAttach.CollectEmitterPolicy|BGSParticleArrayAttach::CollectEmitterPolicy]] : particule + tableau + attacher + « collect » + « emitter » + « policy »
+- [[BGSParticleArrayAttach.EmitterPolicy|BGSParticleArrayAttach::EmitterPolicy]] : particule + tableau + attacher + « emitter » + « policy »
+- [[BGSParticleObjectCloneTask]] : particule + objet + « clone » + tâche
+- [[BGSPerk]] : Atout ou capacité (PERK)
+- [[BGSPerk.ApplyPerksVisitor|BGSPerk::ApplyPerksVisitor]] : atout + « apply » + atouts + parcours
+- [[BGSPerkCard]] : Carte d'atout
+- [[BGSPerkCardPack]] : atout + carte (atout) + « pack »
+- [[BGSPerkEntry]] : atout + entrée
+- [[BGSPerkRankArray]] : atout + rang + tableau
+- [[BGSPhotoModeFeature]] : photo + mode + « feature »
+- [[BGSPickupPutdownSounds]] : ramassage + « putdown » + son
+- [[BGSPlayerMusicChanger]] : joueur + musique + « changer »
+- [[BGSPowerArmorChassis]] : puissance + armure + « chassis »
+- [[BGSPreloadable]] : « preloadable »
+- [[BGSPreviewTransform]] : « preview » + « transform »
+- [[BGSPrimitive]] : forme simple
+- [[BGSPrimitiveBox]] : forme simple + boîte
+- [[BGSPrimitiveEllipsoid]] : forme simple + « ellipsoid »
+- [[BGSPrimitiveLine]] : forme simple + ligne
+- [[BGSPrimitivePlane]] : forme simple + « plane »
+- [[BGSPrimitiveSphere]] : forme simple + sphère
+- [[BGSPriorityAttackableObject]] : priorité + « attackable » + objet
+- [[BGSProcedureAcquire]] : comportement d'IA + acquisition
+- [[BGSProcedureAcquireExecState]] : comportement d'IA + acquisition + en cours + état
+- [[BGSProcedureActivate]] : comportement d'IA + activer
+- [[BGSProcedureActivateExecState]] : comportement d'IA + activer + en cours + état
+- [[BGSProcedureBase]] : comportement d'IA + base
+- [[BGSProcedureDialogue]] : comportement d'IA + dialogue
+- [[BGSProcedureDialogueActivate]] : comportement d'IA + dialogue + activer
+- [[BGSProcedureDialogueActivateExecState]] : comportement d'IA + dialogue + activer + en cours + état
+- [[BGSProcedureDialogueExecState]] : comportement d'IA + dialogue + en cours + état
+- [[BGSProcedureDone]] : comportement d'IA + « done »
+- [[BGSProcedureDoneExecState]] : comportement d'IA + « done » + en cours + état
+- [[BGSProcedureEat]] : comportement d'IA + manger
+- [[BGSProcedureEatExecState]] : comportement d'IA + manger + en cours + état
+- [[BGSProcedureEscort]] : comportement d'IA + escorter
+- [[BGSProcedureEscortExecState]] : comportement d'IA + escorter + en cours + état
+- [[BGSProcedureFind]] : comportement d'IA + trouver
+- [[BGSProcedureFindByLinkChain]] : comportement d'IA + trouver + par + « link » + « chain »
+- [[BGSProcedureFindByLinkChainExecState]] : comportement d'IA + trouver + par + « link » + « chain » + en cours + état
+- [[BGSProcedureFindExecState]] : comportement d'IA + trouver + en cours + état
+- [[BGSProcedureFlee]] : comportement d'IA + fuite
+- [[BGSProcedureFleeExecState]] : comportement d'IA + fuite + en cours + état
+- [[BGSProcedureFlightGrab]] : comportement d'IA + vol + « grab »
+- [[BGSProcedureFlightGrabExecState]] : comportement d'IA + vol + « grab » + en cours + état
+- [[BGSProcedureFollow]] : comportement d'IA + suivre
+- [[BGSProcedureFollowExecState]] : comportement d'IA + suivre + en cours + état
+- [[BGSProcedureFollowTo]] : comportement d'IA + suivre + vers
+- [[BGSProcedureForceGreet]] : comportement d'IA + force + « greet »
+- [[BGSProcedureGuard]] : comportement d'IA + garde
+- [[BGSProcedureGuardArea]] : comportement d'IA + garde + zone
+- [[BGSProcedureGuardExecState]] : comportement d'IA + garde + en cours + état
+- [[BGSProcedureHeadtrack]] : comportement d'IA + « headtrack »
+- [[BGSProcedureHeadtrackExecState]] : comportement d'IA + « headtrack » + en cours + état
+- [[BGSProcedureHoldPosition]] : comportement d'IA + maintenir + position
+- [[BGSProcedureHoldPositionExecState]] : comportement d'IA + maintenir + position + en cours + état
+- [[BGSProcedureHover]] : comportement d'IA + survol
+- [[BGSProcedureHoverExecState]] : comportement d'IA + survol + en cours + état
+- [[BGSProcedureKeepAnEyeOn]] : comportement d'IA + garder + « an » + œil + actif/sur
+- [[BGSProcedureKeepAnEyeOnExecState]] : comportement d'IA + garder + « an » + œil + actif/sur + en cours + état
+- [[BGSProcedureLock]] : comportement d'IA + verrouillage/serrure
+- [[BGSProcedureLockUnlockExecState]] : comportement d'IA + verrouillage/serrure + déverrouiller + en cours + état
+- [[BGSProcedureOrbit]] : comportement d'IA + « orbit »
+- [[BGSProcedureOrbitExecState]] : comportement d'IA + « orbit » + en cours + état
+- [[BGSProcedurePatrol]] : comportement d'IA + patrouille
+- [[BGSProcedurePatrolExecState]] : comportement d'IA + patrouille + en cours + état
+- [[BGSProcedurePlayIdle]] : comportement d'IA + jouer + inactivité
+- [[BGSProcedurePlayIdleExecState]] : comportement d'IA + jouer + inactivité + en cours + état
+- [[BGSProcedurePursue]] : comportement d'IA + « pursue »
+- [[BGSProcedureRange]] : comportement d'IA + portée
+- [[BGSProcedureRangeExecState]] : comportement d'IA + portée + en cours + état
+- [[BGSProcedureSandbox]] : comportement d'IA + vie libre des PNJ
+- [[BGSProcedureSandboxExecState]] : comportement d'IA + vie libre des PNJ + en cours + état
+- [[BGSProcedureSay]] : comportement d'IA + « say »
+- [[BGSProcedureSayExecState]] : comportement d'IA + « say » + en cours + état
+- [[BGSProcedureSit]] : comportement d'IA + s'asseoir
+- [[BGSProcedureSitSleepExecState]] : comportement d'IA + s'asseoir + sommeil + en cours + état
+- [[BGSProcedureSleep]] : comportement d'IA + sommeil
+- [[BGSProcedureStayAway]] : comportement d'IA + rester + loin
+- [[BGSProcedureStayAwayExecState]] : comportement d'IA + rester + loin + en cours + état
+- [[BGSProcedureTravel]] : comportement d'IA + voyage
+- [[BGSProcedureTravelExecState]] : comportement d'IA + voyage + en cours + état
+- [[BGSProcedureTreeBranch]] : comportement d'IA + arbre + « branch »
+- [[BGSProcedureTreeConditionalItem]] : comportement d'IA + arbre + « conditional » + objet
+- [[BGSProcedureTreeFallback]] : comportement d'IA + arbre + repli
+- [[BGSProcedureTreeFallbackExecState]] : comportement d'IA + arbre + repli + en cours + état
+- [[BGSProcedureTreeOneChildExecState]] : comportement d'IA + arbre + « one » + « child » + en cours + état
+- [[BGSProcedureTreeProcedure]] : comportement d'IA + arbre
+- [[BGSProcedureTreeRandom]] : comportement d'IA + arbre + hasard
+- [[BGSProcedureTreeRandomExecState]] : comportement d'IA + arbre + hasard + en cours + état
+- [[BGSProcedureTreeSequence]] : comportement d'IA + arbre + « sequence »
+- [[BGSProcedureTreeSequenceExecState]] : comportement d'IA + arbre + « sequence » + en cours + état
+- [[BGSProcedureTreeSimultaneous]] : comportement d'IA + arbre + « simultaneous »
+- [[BGSProcedureTreeSimultaneousExecState]] : comportement d'IA + arbre + « simultaneous » + en cours + état
+- [[BGSProcedureTreeStacked]] : comportement d'IA + arbre + « stacked »
+- [[BGSProcedureTreeStackedExecState]] : comportement d'IA + arbre + « stacked » + en cours + état
+- [[BGSProcedureUnlock]] : comportement d'IA + déverrouiller
+- [[BGSProcedureUseIdleMarker]] : comportement d'IA + utilisation + inactivité + marqueur
+- [[BGSProcedureUseIdleMarkerExecState]] : comportement d'IA + utilisation + inactivité + marqueur + en cours + état
+- [[BGSProcedureUseMagic]] : comportement d'IA + utilisation + magie/effets
+- [[BGSProcedureUseMagicExecState]] : comportement d'IA + utilisation + magie/effets + en cours + état
+- [[BGSProcedureUseWeapon]] : comportement d'IA + utilisation + arme
+- [[BGSProcedureUseWeaponExecState]] : comportement d'IA + utilisation + arme + en cours + état
+- [[BGSProcedureWait]] : comportement d'IA + attente
+- [[BGSProcedureWaitExecState]] : comportement d'IA + attente + en cours + état
+- [[BGSProcedureWander]] : comportement d'IA + errer
+- [[BGSProcedureWanderExecState]] : comportement d'IA + errer + en cours + état
+- [[BGSProjectile]] : Fiche d'un type de projectile (PROJ) : vitesse, gravité, portée
+- [[BGSPropertySheet]] : « property » + « sheet »
+- [[BGSQuestModule]] : quête + « module »
+- [[BGSQuestText]] : quête + texte
+- [[BGSQueuedGrassModelHandles]] : en attente + herbe + modèle + référence
+- [[BGSQueuedObjectDowngrade]] : en attente + objet + « downgrade »
+- [[BGSQueuedObjectInitialLoad]] : en attente + objet + initial + chargement
+- [[BGSQueuedObjectUpgrade]] : en attente + objet + « upgrade »
+- [[BGSQueuedTerrainDowngrade]] : en attente + terrain + « downgrade »
+- [[BGSQueuedTerrainInitialLoad]] : en attente + terrain + initial + chargement
+- [[BGSQueuedTerrainUpdate]] : en attente + terrain + mise à jour
+- [[BGSQueuedTerrainUpgrade]] : en attente + terrain + « upgrade »
+- [[BGSRefAlias]] : objet placé + rôle dans une quête
+- [[BGSRefCollectionAlias]] : objet placé + « collection » + rôle dans une quête
+- [[BGSReferenceEffect]] : référence + effet
+- [[BGSReferenceGroup]] : référence + groupe
+- [[BGSRelationship]] : relation
+- [[BGSRequiredEntitlementForm]] : requis + droit d'accès (boutique) + fiche
+- [[BGSResource]] : ressource
+- [[BGSResourceDependencyHash.PreloadTask|BGSResourceDependencyHash::PreloadTask]] : ressource + « dependency » + « hash » + préchargement + tâche
+- [[BGSRetargetOnDeleteExtraData]] : « retarget » + actif/sur + supprimer + donnée ajoutée + données
+- [[BGSReverbParameters]] : « reverb » + « parameters »
+- [[BGSSaveFormBuffer]] : sauvegarde + fiche + mémoire tampon
+- [[BGSSaveGameBuffer]] : sauvegarde + jeu + mémoire tampon
+- [[BGSSaveLoadManager]] : Gestion des sauvegardes
+- [[BGSSaveLoadStatsMap]] : sauvegarde + chargement + statistiques + carte
+- [[BGSSaveLoadThread]] : sauvegarde + chargement + fil d'exécution
+- [[BGSScene]] : Scène jouée par des PNJ (SCEN)
+- [[BGSSceneAction]] : scène + action
+- [[BGSSceneActionConversationBase]] : scène + action + conversation + base
+- [[BGSSceneActionConversationBaseInstance]] : scène + action + conversation + base + en cours
+- [[BGSSceneActionDialogue]] : scène + action + dialogue
+- [[BGSSceneActionDialogueInstance]] : scène + action + dialogue + en cours
+- [[BGSSceneActionInstance]] : scène + action + en cours
+- [[BGSSceneActionNPCResponseDialogue]] : scène + action + PNJ + réponse + dialogue
+- [[BGSSceneActionNPCResponseDialogueInstance]] : scène + action + PNJ + réponse + dialogue + en cours
+- [[BGSSceneActionPackage]] : scène + action + comportement d'IA
+- [[BGSSceneActionPackageInstance]] : scène + action + comportement d'IA + en cours
+- [[BGSSceneActionPlayerDialogue]] : scène + action + joueur + dialogue
+- [[BGSSceneActionPlayerDialogueInstance]] : scène + action + joueur + dialogue + en cours
+- [[BGSSceneActionRadio]] : scène + action + radio
+- [[BGSSceneActionRadioInstance]] : scène + action + radio + en cours
+- [[BGSSceneActionStartScene]] : scène + action + début
+- [[BGSSceneActionStartSceneInstance]] : scène + action + début + en cours
+- [[BGSSceneActionTimer]] : scène + action + minuteur
+- [[BGSSceneActionTimerInstance]] : scène + action + minuteur + en cours
+- [[BGSSceneInfo]] : scène + information
+- [[BGSSceneInfo.TextureUse|BGSSceneInfo::TextureUse]] : scène + information + texture + utilisation
+- [[BGSShaderParticleGeometryData]] : shader graphique + particule + géométrie + données
+- [[BGSSkinForm]] : « skin » + fiche
+- [[BGSSnapTemplate]] : accrochage + « template »
+- [[BGSSnapTemplateComponent]] : accrochage + « template » + composant
+- [[BGSSnapTemplateNode]] : accrochage + « template » + nœud
+- [[BGSSoundCategory]] : son + catégorie
+- [[BGSSoundDescriptor]] : son + description
+- [[BGSSoundDescriptorForm]] : son + description + fiche
+- [[BGSSoundEcho]] : son + « echo »
+- [[BGSSoundKeywordMapping]] : son + mot-clé + correspondance
+- [[BGSSoundOutput]] : son + sortie
+- [[BGSSoundOutput.DynamicAttenuationCharacteristics|BGSSoundOutput::DynamicAttenuationCharacteristics]] : son + sortie + dynamique + « attenuation » + « characteristics »
+- [[BGSSoundTagComponent]] : son + « tag » + composant
+- [[BGSSoundTagSet]] : son + « tag » + définir
+- [[BGSSpellThresholdData]] : sort/effet + seuil + données
+- [[BGSStandardSoundDef]] : standard + son + définition
+- [[BGSStandardSoundDef.SoundPlaybackCharacteristics|BGSStandardSoundDef::SoundPlaybackCharacteristics]] : standard + son + définition + « playback » + « characteristics »
+- [[BGSStaticCollection]] : fixe + « collection »
+- [[BGSStaticCollection.RootFacade|BGSStaticCollection::RootFacade]] : fixe + « collection » + « root » + « facade »
+- [[BGSStoryHelper]] : histoire + aide
+- [[BGSStoryManager]] : histoire + gestion
+- [[BGSStoryManagerBranchNode]] : histoire + gestion + « branch » + nœud
+- [[BGSStoryManagerEventNode]] : histoire + gestion + événement + nœud
+- [[BGSStoryManagerNodeBase]] : histoire + gestion + nœud + base
+- [[BGSStoryManagerQuestFinder]] : histoire + gestion + quête + « finder »
+- [[BGSStoryManagerQuestNode]] : histoire + gestion + quête + nœud
+- [[BGSStoryManagerTreeForm]] : histoire + gestion + arbre + fiche
+- [[BGSStoryManagerTreeVisitor]] : histoire + gestion + arbre + parcours
+- [[BGSStoryTeller]] : histoire + « teller »
+- [[BGSStoryTeller.QuestInstanceEventPayload|BGSStoryTeller::QuestInstanceEventPayload]] : histoire + « teller » + quête + en cours + événement + « payload »
+- [[BGSStoryTeller.QuestObjectiveEventPayload|BGSStoryTeller::QuestObjectiveEventPayload]] : histoire + « teller » + quête + « objective » + événement + « payload »
+- [[BGSSWFImageForm]] : interface Flash + image + fiche
+- [[BGSSynchronizedAnimationInstance]] : « synchronized » + animation + en cours
+- [[BGSSynchronizedAnimationManager]] : « synchronized » + animation + gestion
+- [[BGSTalkingActivator]] : « talking » + « activator »
+- [[BGSTerminal]] : Terminal (TERM)
+- [[BGSTextureModel]] : texture + modèle
+- [[BGSTextureSearch]] : texture + recherche
+- [[BGSTextureSearch.ForEachRefVisitor|BGSTextureSearch::ForEachRefVisitor]] : texture + recherche + pour + « each » + objet placé + parcours
+- [[BGSTextureSet]] : texture + définir
+- [[BGSTextureSet.BGSTextureSetImpl|BGSTextureSet::BGSTextureSetImpl]] : texture + définir + « impl »
+- [[BGSTextureUseMap.TextureUse|BGSTextureUseMap::TextureUse]] : texture + utilisation + carte
+- [[BGSTransform]] : « transform »
+- [[BGSVisitProceduresCheckGuardWarnTarget]] : « visit » + comportement d'IA + vérification + garde + avertissement + cible
+- [[BGSVisitProceduresGetSandboxExecState]] : « visit » + comportement d'IA + obtenir + vie libre des PNJ + en cours + état
+- [[BGSVisitProceduresInitActorLocation]] : « visit » + comportement d'IA + « init » + personnage + lieu
+- [[BGSVisitProceduresProcess]] : « visit » + comportement d'IA + traitement
+- [[BGSVivoxVoiceChat]] : chat vocal (Vivox) + voix + « chat »
+- [[BGSVoiceChat]] : voix + « chat »
+- [[BGSVoiceType]] : voix + type
+- [[BGSVolumetricLighting]] : volumétrique + éclairage
+- [[BGSVolumetricLighting.VolumetricLightingSerializer|BGSVolumetricLighting::VolumetricLightingSerializer]] : volumétrique + éclairage + « serializer »
+- [[BGSWaterCollisionManager.AutoWater|BGSWaterCollisionManager::AutoWater]] : eau + collision + gestion + automatique
+- [[BGSWaterCollisionManager.BGSWaterUpdateI|BGSWaterCollisionManager::BGSWaterUpdateI]] : eau + collision + gestion + mise à jour
+- [[BGSWaterCollisionManager.bhkPlaceableWater|BGSWaterCollisionManager::bhkPlaceableWater]] : eau + collision + gestion + « bhk » + « placeable »
+- [[BGSWaterCollisionManager.bhkWaterfall|BGSWaterCollisionManager::bhkWaterfall]] : eau + collision + gestion + « bhk » + « waterfall »
+- [[BGSWorkshopPermissions]] : atelier + permission
+- [[BGSZoneTargetListener]] : zone + cible + écoute
+- [[BGSZoomData]] : zoom + données

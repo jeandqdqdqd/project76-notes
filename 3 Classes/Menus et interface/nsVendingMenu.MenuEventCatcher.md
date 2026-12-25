@@ -1,0 +1,23 @@
+---
+type: "classe"
+role: "« ns » + distributeur + menu + événement + « catcher »"
+parent: "BSTEventSink<secureTradeExitMenu>"
+categorie: "Menus et interface"
+vtable: "0x14634E2B8"
+aliases: ["nsVendingMenu::MenuEventCatcher"]
+---
+# nsVendingMenu::MenuEventCatcher
+
+Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Menus et interface]]
+
+« ns » + distributeur + menu + événement + « catcher »
+
+- Vtable IDA : `0x14634E2B8`
+- Vtable Cheat Engine : `Project76Profile.exe+634E2B8`
+- Fonctions dans la vtable : environ 2
+- Sûreté de l’explication : Mot à mot, incomplet
+
+## Famille
+
+- Pas de parent connu
+- Tous les parents : `BSTEventSink<secureTradeExitMenu>`, [[BSTEventDetail.SinkBase|BSTEventDetail::SinkBase]], `BSTEventSink<secureTradeSortList>`, `BSTEventSink<secureTradeHighlightItem>`, `BSTEventSink<inspectItem>`

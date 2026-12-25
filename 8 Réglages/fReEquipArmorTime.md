@@ -1,0 +1,21 @@
+---
+type: "réglage"
+role: "« re » + équiper + armure + temps"
+valeur: "1"
+type_ce: "Float"
+cheat_engine: "Project76Profile.exe+7FFDAA8"
+formules: 0
+categorie: "Armure et dégâts"
+---
+# fReEquipArmorTime
+
+Système : [[Combat et armes]] · Catégorie : [[Réglages - Armure et dégâts]]
+
+« re » + équiper + armure + temps
+
+- Nom complet : `fReEquipArmorTime`
+- Valeur dans le jeu : **1**
+- Type Cheat Engine : Float
+- Adresse IDA de la valeur : `0x147FFDAA8`
+- Adresse Cheat Engine : `Project76Profile.exe+7FFDAA8`
+- Lu par : [[sub_1429C9040]]

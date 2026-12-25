@@ -1,0 +1,233 @@
+---
+type: "catégorie"
+elements: 223
+---
+# Classes - Données ajoutées (Extra)
+
+Système : [[Fiches du jeu]]
+
+223 éléments.
+
+- [[BSExtraData]] : donnée ajoutée + données
+- [[ExtraAcousticParent]] : donnée ajoutée + « acoustic » + « parent »
+- [[ExtraAction]] : donnée ajoutée + action
+- [[ExtraActivateLoopSound]] : donnée ajoutée + activer + en boucle + son
+- [[ExtraActivateRef]] : donnée ajoutée + activer + objet placé
+- [[ExtraActivateRefChildren]] : donnée ajoutée + activer + objet placé + « children »
+- [[ExtraActivateText]] : donnée ajoutée + activer + texte
+- [[ExtraActorCause]] : donnée ajoutée + personnage + « cause »
+- [[ExtraActorFlagOverrides]] : donnée ajoutée + personnage + « flag » + remplacer
+- [[ExtraActorValueStorage]] : donnée ajoutée + personnage + valeur + « storage »
+- [[ExtraAdjustableSettings]] : donnée ajoutée + « adjustable » + réglages
+- [[ExtraAliasInstanceArray]] : donnée ajoutée + rôle dans une quête + en cours + tableau
+- [[ExtraAlphaCutoff]] : donnée ajoutée + transparence + « cutoff »
+- [[ExtraAmmo]] : donnée ajoutée + munitions
+- [[ExtraAnimationProgress]] : donnée ajoutée + animation + progression
+- [[ExtraAnimationSequencer]] : donnée ajoutée + animation + « sequencer »
+- [[ExtraAnimGraphManager]] : donnée ajoutée + animation + graphe + gestion
+- [[ExtraAnimGraphPreload]] : donnée ajoutée + animation + graphe + préchargement
+- [[ExtraAnimSounds]] : donnée ajoutée + animation + son
+- [[ExtraAshPileRef]] : donnée ajoutée + « ash » + « pile » + objet placé
+- [[ExtraAttachedArrows3D]] : donnée ajoutée + « attached » + flèche
+- [[ExtraAttachRef]] : donnée ajoutée + attacher + objet placé
+- [[ExtraAttachRefChildren]] : donnée ajoutée + attacher + objet placé + « children »
+- [[ExtraBadPosition]] : donnée ajoutée + « bad » + position
+- [[ExtraBendableSplineParams]] : donnée ajoutée + « bendable » + courbe + paramètre
+- [[ExtraBody]] : donnée ajoutée + corps
+- [[ExtraBoneAttachedVolumeList]] : donnée ajoutée + os + « attached » + volume + liste
+- [[ExtraBoneScaleMap]] : donnée ajoutée + os + échelle + carte
+- [[ExtraBuiltBy]] : donnée ajoutée + « built » + par
+- [[ExtraCachedScale]] : donnée ajoutée + « cached » + échelle
+- [[ExtraCalcedPackIn]] : donnée ajoutée + « calced » + « pack » + dans
+- [[ExtraCannotWear]] : donnée ajoutée + impossible + « wear »
+- [[ExtraCell3D]] : donnée ajoutée + cellule du monde
+- [[ExtraCellAcousticSpace]] : donnée ajoutée + cellule du monde + « acoustic » + espace
+- [[ExtraCellImageSpace]] : donnée ajoutée + cellule du monde + image + espace
+- [[ExtraCellMusicType]] : donnée ajoutée + cellule du monde + musique + type
+- [[ExtraCellSkyRegion]] : donnée ajoutée + cellule du monde + ciel + région
+- [[ExtraCellWaterEnvMap]] : donnée ajoutée + cellule du monde + eau + « env » + carte
+- [[ExtraCellWaterType]] : donnée ajoutée + cellule du monde + eau + type
+- [[ExtraCharge]] : donnée ajoutée + charge
+- [[ExtraClientQuestInventoryItem]] : donnée ajoutée + client + quête + inventaire + objet
+- [[ExtraClonedModelPreload]] : donnée ajoutée + « cloned » + modèle + préchargement
+- [[ExtraCollisionData]] : donnée ajoutée + collision + données
+- [[ExtraCombinedPhysics]] : donnée ajoutée + combiné + physique
+- [[ExtraCombinedRefs]] : donnée ajoutée + combiné + objet placé
+- [[ExtraContainerStashScrap]] : donnée ajoutée + conteneur + réserve + recyclage/ferraille
+- [[ExtraCount]] : donnée ajoutée + nombre
+- [[ExtraCreatureAwakeSound]] : donnée ajoutée + créature + « awake » + son
+- [[ExtraCubeMapVolumeData]] : donnée ajoutée + « cube » + carte + volume + données
+- [[ExtraCulledBone]] : donnée ajoutée + « culled » + os
+- [[ExtraDamageDealer]] : donnée ajoutée + dégâts + « dealer »
+- [[ExtraDecalGroup]] : donnée ajoutée + trace au mur/sol + groupe
+- [[ExtraDirectAtTarget]] : donnée ajoutée + « direct » + à + cible
+- [[ExtraDismemberedLimbs]] : donnée ajoutée + « dismembered » + membre
+- [[ExtraDroppedItemList]] : donnée ajoutée + « dropped » + objet + liste
+- [[ExtraEditorID]] : donnée ajoutée + « editor » + « id »
+- [[ExtraEditorRef3DData]] : donnée ajoutée + « editor » + objet placé + données
+- [[ExtraEditorRefMoveData]] : donnée ajoutée + « editor » + objet placé + déplacer + données
+- [[ExtraEmittanceSource]] : donnée ajoutée + « emittance » + source
+- [[ExtraEnableStateChildren]] : donnée ajoutée + activer + état + « children »
+- [[ExtraEnableStateParent]] : donnée ajoutée + activer + état + « parent »
+- [[ExtraEnchantment]] : donnée ajoutée + enchantement
+- [[ExtraEncounterZone]] : donnée ajoutée + « encounter » + zone
+- [[ExtraFactionChanges]] : donnée ajoutée + « faction » + changement
+- [[ExtraFavorCost]] : donnée ajoutée + faveur + coût
+- [[ExtraFavorite]] : donnée ajoutée + « favorite »
+- [[ExtraFlags]] : donnée ajoutée + « flags »
+- [[ExtraFollower]] : donnée ajoutée + compagnon
+- [[ExtraFollowerSwimBreadcrumbs]] : donnée ajoutée + compagnon + nage + « breadcrumbs »
+- [[ExtraFoodHealth]] : donnée ajoutée + nourriture + vie
+- [[ExtraForcedLandingMarker]] : donnée ajoutée + « forced » + atterrissage + marqueur
+- [[ExtraForcedTarget]] : donnée ajoutée + « forced » + cible
+- [[ExtraFriendHits]] : donnée ajoutée + ami + coup reçu/donné
+- [[ExtraFromAlias]] : donnée ajoutée + depuis + rôle dans une quête
+- [[ExtraFurnitureEntryData]] : donnée ajoutée + meuble + entrée + données
+- [[ExtraFXPickNodes]] : donnée ajoutée + « fx » + choix + nœud
+- [[ExtraGhost]] : donnée ajoutée + « ghost »
+- [[ExtraGlobal]] : donnée ajoutée + global
+- [[ExtraGroupConstraint]] : donnée ajoutée + groupe + contrainte
+- [[ExtraGuardedRefData]] : donnée ajoutée + « guarded » + objet placé + données
+- [[ExtraGUID]] : donnée ajoutée + « guid »
+- [[ExtraHasNoRumors]] : donnée ajoutée + a + sans + « rumors »
+- [[ExtraHavok]] : donnée ajoutée + physique (Havok)
+- [[ExtraHeadingTarget]] : donnée ajoutée + cap + cible
+- [[ExtraHeadTrackingWeight]] : donnée ajoutée + tête + suivi + poids
+- [[ExtraHealth]] : donnée ajoutée + vie
+- [[ExtraHiddenBodySlots]] : donnée ajoutée + « hidden » + corps + « slots »
+- [[ExtraHorse]] : donnée ajoutée + cheval
+- [[ExtraIgnoredAttractKeywords]] : donnée ajoutée + « ignored » + « attract » + mot-clé
+- [[ExtraIgnoredBySandbox]] : donnée ajoutée + « ignored » + par + vie libre des PNJ
+- [[ExtraInitActions]] : donnée ajoutée + « init » + action
+- [[ExtraInputEnableLayer]] : donnée ajoutée + entrée + activer + « layer »
+- [[ExtraInstanceData]] : donnée ajoutée + en cours + données
+- [[ExtraInstancedInventory]] : donnée ajoutée + « instanced » + inventaire
+- [[ExtraInteraction]] : donnée ajoutée + interaction
+- [[ExtraInteriorLODWorldspace]] : donnée ajoutée + intérieur + détail à distance + « worldspace »
+- [[ExtraInteriorSkyOverrides]] : donnée ajoutée + intérieur + ciel + remplacer
+- [[ExtraInvestedGold]] : donnée ajoutée + « invested » + or
+- [[ExtraItemConditionData]] : donnée ajoutée + objet + état + données
+- [[ExtraItemDispenserInfo]] : donnée ajoutée + objet + « dispenser » + information
+- [[ExtraItemDropper]] : donnée ajoutée + objet + « dropper »
+- [[ExtraKeypadData]] : donnée ajoutée + clavier + données
+- [[ExtraKeywords]] : donnée ajoutée + mot-clé
+- [[ExtraLargeRefOwnerCells]] : donnée ajoutée + grand + objet placé + « owner » + cellules du monde
+- [[ExtraLastFinishedSequence]] : donnée ajoutée + dernier + « finished » + « sequence »
+- [[ExtraLevCreaModifier]] : donnée ajoutée + « lev » + « crea » + modificateur
+- [[ExtraLeveledCreature]] : donnée ajoutée + selon le niveau + créature
+- [[ExtraLeveledItem]] : donnée ajoutée + selon le niveau + objet
+- [[ExtraLeveledItemBase]] : donnée ajoutée + selon le niveau + objet + base
+- [[ExtraLight]] : donnée ajoutée + lumière/léger
+- [[ExtraLightData]] : donnée ajoutée + lumière/léger + données
+- [[ExtraLinkedRef]] : donnée ajoutée + « linked » + objet placé
+- [[ExtraLinkedRefChildren]] : donnée ajoutée + « linked » + objet placé + « children »
+- [[ExtraLitWaterRefs]] : donnée ajoutée + « lit » + eau + objet placé
+- [[ExtraLocation]] : donnée ajoutée + lieu
+- [[ExtraLocationRefType]] : donnée ajoutée + lieu + objet placé + type
+- [[ExtraLock]] : donnée ajoutée + verrouillage/serrure
+- [[ExtraLockList]] : donnée ajoutée + verrouillage/serrure + liste
+- [[ExtraLootBag]] : donnée ajoutée + butin + « bag »
+- [[ExtraMapMarker]] : donnée ajoutée + carte + marqueur
+- [[ExtraMasterFileCell]] : donnée ajoutée + maître + fichier + cellule du monde
+- [[ExtraMasterLocation]] : donnée ajoutée + maître + lieu
+- [[ExtraMaterialSwap]] : donnée ajoutée + matériau + échange
+- [[ExtraModelSwap]] : donnée ajoutée + modèle + échange
+- [[ExtraModRank]] : donnée ajoutée + modification + rang
+- [[ExtraMultiBound]] : donnée ajoutée + « multi » + « bound »
+- [[ExtraMultiBoundData]] : donnée ajoutée + « multi » + « bound » + données
+- [[ExtraMultiBoundRef]] : donnée ajoutée + « multi » + « bound » + objet placé
+- [[ExtraNonGlobalRadioSceneData]] : donnée ajoutée + non + global + radio + scène + données
+- [[ExtraNorthRotation]] : donnée ajoutée + « north » + rotation
+- [[ExtraObjectBreakable]] : donnée ajoutée + objet + « breakable »
+- [[ExtraObjectHealth]] : donnée ajoutée + objet + vie
+- [[ExtraObjectSavedDynamicIdles]] : donnée ajoutée + objet + « saved » + dynamique + inactivité
+- [[ExtraObjectSavedUnrecoverableSubgraphs]] : donnée ajoutée + objet + « saved » + « unrecoverable » + « subgraphs »
+- [[ExtraOcclusionPlaneRefData]] : donnée ajoutée + objet caché + « plane » + objet placé + données
+- [[ExtraOcclusionShape]] : donnée ajoutée + objet caché + forme
+- [[ExtraOpenCloseActivateRef]] : donnée ajoutée + ouvrir + proche/fermer + activer + objet placé
+- [[ExtraOriginalReference]] : donnée ajoutée + « original » + référence
+- [[ExtraOutfitItem]] : donnée ajoutée + « outfit » + objet
+- [[ExtraOverrideOutfit]] : donnée ajoutée + remplacer + « outfit »
+- [[ExtraOwnership]] : donnée ajoutée + « ownership »
+- [[ExtraPackage]] : donnée ajoutée + comportement d'IA
+- [[ExtraPackageData]] : donnée ajoutée + comportement d'IA + données
+- [[ExtraPackageStartLocation]] : donnée ajoutée + comportement d'IA + début + lieu
+- [[ExtraPatrolRefData]] : donnée ajoutée + patrouille + objet placé + données
+- [[ExtraPatrolRefInUseData]] : donnée ajoutée + patrouille + objet placé + dans + utilisation + données
+- [[ExtraPersistentCell]] : donnée ajoutée + « persistent » + cellule du monde
+- [[ExtraPlayerCrimeList]] : donnée ajoutée + joueur + crime + liste
+- [[ExtraPlayerPrivateSceneInfo]] : donnée ajoutée + joueur + « private » + scène + information
+- [[ExtraPlayerStorage]] : donnée ajoutée + joueur + « storage »
+- [[ExtraPortal]] : donnée ajoutée + « portal »
+- [[ExtraPortalRefData]] : donnée ajoutée + « portal » + objet placé + données
+- [[ExtraPowerArmor]] : donnée ajoutée + puissance + armure
+- [[ExtraPowerArmorBeacon]] : donnée ajoutée + puissance + armure + « beacon »
+- [[ExtraPowerArmorInventoryItem]] : donnée ajoutée + puissance + armure + inventaire + objet
+- [[ExtraPowerArmorOwnership]] : donnée ajoutée + puissance + armure + « ownership »
+- [[ExtraPowerArmorPreload]] : donnée ajoutée + puissance + armure + préchargement
+- [[ExtraPowerArmorWorkBench]] : donnée ajoutée + puissance + armure + « work » + « bench »
+- [[ExtraPowerLinks]] : donnée ajoutée + puissance + « links »
+- [[ExtraPredictedHealth]] : donnée ajoutée + « predicted » + vie
+- [[ExtraPreVisRefs]] : donnée ajoutée + avant + « vis » + objet placé
+- [[ExtraPrimitive]] : donnée ajoutée + forme simple
+- [[ExtraProcessMiddleLow]] : donnée ajoutée + traitement + « middle » + bas
+- [[ExtraProjectedDecalData]] : donnée ajoutée + « projected » + trace au mur/sol + données
+- [[ExtraPromotedRef]] : donnée ajoutée + « promoted » + objet placé
+- [[ExtraPropertySheet]] : donnée ajoutée + « property » + « sheet »
+- [[ExtraRaceData]] : donnée ajoutée + race + données
+- [[ExtraRadioData]] : donnée ajoutée + radio + données
+- [[ExtraRadioReceiver]] : donnée ajoutée + radio + « receiver »
+- [[ExtraRadioRepeater]] : donnée ajoutée + radio + « repeater »
+- [[ExtraRadius]] : donnée ajoutée + rayon
+- [[ExtraRagDollData]] : donnée ajoutée + « rag » + « doll » + données
+- [[ExtraRandomTeleportMarker]] : donnée ajoutée + hasard + téléportation + marqueur
+- [[ExtraRangedDistOverride]] : donnée ajoutée + à distance + distance + remplacer
+- [[ExtraRank]] : donnée ajoutée + rang
+- [[ExtraReferenceHandles]] : donnée ajoutée + référence
+- [[ExtraReflectedRefs]] : donnée ajoutée + « reflected » + objet placé
+- [[ExtraReflectorRefs]] : donnée ajoutée + « reflector » + objet placé
+- [[ExtraRefractionProperty]] : donnée ajoutée + « refraction » + « property »
+- [[ExtraRegionList]] : donnée ajoutée + région + liste
+- [[ExtraReservedMarkers]] : donnée ajoutée + « reserved » + marqueurs
+- [[ExtraRoom]] : donnée ajoutée + « room »
+- [[ExtraRoomRefData]] : donnée ajoutée + « room » + objet placé + données
+- [[ExtraRunOncePacks]] : donnée ajoutée + course + « once » + « packs »
+- [[ExtraSavedAnimation]] : donnée ajoutée + « saved » + animation
+- [[ExtraSavedHavokData]] : donnée ajoutée + « saved » + physique (Havok) + données
+- [[ExtraSavedQuestObject]] : donnée ajoutée + « saved » + quête + objet
+- [[ExtraSayDialogueQueue]] : donnée ajoutée + « say » + dialogue + file d'attente
+- [[ExtraSayTopicInfoOnceADay]] : donnée ajoutée + « say » + « topic » + information + « once » + jour
+- [[ExtraSayToTopicInfo]] : donnée ajoutée + « say » + vers + « topic » + information
+- [[ExtraScale]] : donnée ajoutée + échelle
+- [[ExtraSceneData]] : donnée ajoutée + scène + données
+- [[ExtraScriptedAnimDependence]] : donnée ajoutée + « scripted » + animation + « dependence »
+- [[ExtraSeed]] : donnée ajoutée + « seed »
+- [[ExtraSeenData]] : donnée ajoutée + vu + données
+- [[ExtraShelter]] : donnée ajoutée + abri
+- [[ExtraShouldWear]] : donnée ajoutée + doit + « wear »
+- [[ExtraSoul]] : donnée ajoutée + âme (Skyrim)
+- [[ExtraSound]] : donnée ajoutée + son
+- [[ExtraSoundOutputOverride]] : donnée ajoutée + son + sortie + remplacer
+- [[ExtraSpawnContainer]] : donnée ajoutée + apparition + conteneur
+- [[ExtraStartingPosition]] : donnée ajoutée + départ + position
+- [[ExtraStartingWorldOrCell]] : donnée ajoutée + départ + monde + ou + cellule du monde
+- [[ExtraStashActivatorItemData]] : donnée ajoutée + réserve + « activator » + objet + données
+- [[ExtraStashActivatorItems]] : donnée ajoutée + réserve + « activator » + objets
+- [[ExtraTeleport]] : donnée ajoutée + téléportation
+- [[ExtraTeleportName]] : donnée ajoutée + téléportation + nom
+- [[ExtraTextDisplayData]] : donnée ajoutée + texte + affichage + données
+- [[ExtraTimeLeft]] : donnée ajoutée + temps + gauche
+- [[ExtraTransitionCellCount]] : donnée ajoutée + transition + cellule du monde + nombre
+- [[ExtraTresPassPackage]] : donnée ajoutée + « tres » + passe + comportement d'IA
+- [[ExtraUniqueID]] : donnée ajoutée + « unique » + « id »
+- [[ExtraUsedMarkers]] : donnée ajoutée + « used » + marqueurs
+- [[ExtraVendorFactionContainerInfo]] : donnée ajoutée + vendeur + « faction » + conteneur + information
+- [[ExtraVendorFactionIDs]] : donnée ajoutée + vendeur + « faction » + « ds »
+- [[ExtraVoiceType]] : donnée ajoutée + voix + type
+- [[ExtraWaterCurrentZoneData]] : donnée ajoutée + eau + actuel + zone + données
+- [[ExtraWaterData]] : donnée ajoutée + eau + données
+- [[ExtraWaterLightRefs]] : donnée ajoutée + eau + lumière/léger + objet placé
+- [[ExtraWorkshopResourceCapacities]] : donnée ajoutée + atelier + ressource + « capacities »
+- [[ExtraWorkshopSnapping]] : donnée ajoutée + atelier + « snapping »
+- [[Workshop.ExtraData|Workshop::ExtraData]] : atelier + donnée ajoutée + données
+- [[Workshop.ExtraWorkshopPackin|Workshop::ExtraWorkshopPackin]] : atelier + donnée ajoutée + « packin »

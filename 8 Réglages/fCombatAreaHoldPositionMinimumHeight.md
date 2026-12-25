@@ -1,0 +1,21 @@
+---
+type: "réglage"
+role: "combat + zone + maintenir + position + minimum + hauteur"
+valeur: "128"
+type_ce: "Float"
+cheat_engine: "Project76Profile.exe+800B4A0"
+formules: 0
+categorie: "Combat"
+---
+# fCombatAreaHoldPositionMinimumHeight
+
+Système : [[Combat et armes]] · Catégorie : [[Réglages - Combat]]
+
+combat + zone + maintenir + position + minimum + hauteur
+
+- Nom complet : `fCombatAreaHoldPositionMinimumHeight`
+- Valeur dans le jeu : **128**
+- Type Cheat Engine : Float
+- Adresse IDA de la valeur : `0x14800B4A0`
+- Adresse Cheat Engine : `Project76Profile.exe+800B4A0`
+- Lu par : [[sub_142BA2440]]

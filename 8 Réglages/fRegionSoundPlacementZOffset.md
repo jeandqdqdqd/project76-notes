@@ -1,0 +1,21 @@
+---
+type: "réglage"
+role: "Son : région + son + placement + Z + décalage"
+valeur: "256"
+type_ce: "Float"
+cheat_engine: "Project76Profile.exe+804BC30"
+formules: 0
+categorie: "Son et voix"
+---
+# fRegionSoundPlacementZOffset
+
+Système : [[Son et voix]] · Catégorie : [[Réglages - Son et voix]]
+
+Son : région + son + placement + Z + décalage
+
+- Nom complet : `fRegionSoundPlacementZOffset:Audio`
+- Valeur dans le jeu : **256**
+- Type Cheat Engine : Float
+- Adresse IDA de la valeur : `0x14804BC30`
+- Adresse Cheat Engine : `Project76Profile.exe+804BC30`
+- Lu par : [[sub_14250EFA0]]

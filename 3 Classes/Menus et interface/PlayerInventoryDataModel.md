@@ -1,0 +1,22 @@
+---
+type: "classe"
+role: "joueur + inventaire + données + modèle"
+parent: "IUIDataModel"
+categorie: "Menus et interface"
+vtable: "0x1462C5718"
+---
+# PlayerInventoryDataModel
+
+Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Menus et interface]]
+
+joueur + inventaire + données + modèle
+
+- Vtable IDA : `0x1462C5718`
+- Vtable Cheat Engine : `Project76Profile.exe+62C5718`
+- Fonctions dans la vtable : environ 5
+- Sûreté de l’explication : Mot à mot
+
+## Famille
+
+- Parent : [[IUIDataModel]]
+- Tous les parents : [[IUIDataModel]], `BSTSingletonExplicit<PlayerInventoryDataModel>`, `BSTEventSink<MenuOpenCloseEvent>`, [[BSTEventDetail.SinkBase|BSTEventDetail::SinkBase]]

@@ -1,0 +1,22 @@
+---
+type: "classe"
+role: "social + données + créer + public + équipe"
+parent: "TUIEventDispatcher<SocialData_CreatePublicTeam>"
+categorie: "Autres"
+vtable: "0x1462D0A68"
+---
+# SocialData\_CreatePublicTeam
+
+Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
+
+social + données + créer + public + équipe
+
+- Vtable IDA : `0x1462D0A68`
+- Vtable Cheat Engine : `Project76Profile.exe+62D0A68`
+- Fonctions dans la vtable : environ 3
+- Sûreté de l’explication : Mot à mot
+
+## Famille
+
+- Pas de parent connu
+- Tous les parents : `TUIEventDispatcher<SocialData_CreatePublicTeam>`, [[UIEventDispatcher]]

@@ -1,0 +1,21 @@
+---
+type: "réglage"
+role: "combat + « bound » + arme + dégâts par seconde + bonus"
+valeur: "100000"
+type_ce: "Float"
+cheat_engine: "Project76Profile.exe+8013270"
+formules: 0
+categorie: "Armes"
+---
+# fCombatBoundWeaponDPSBonus
+
+Système : [[Combat et armes]] · Catégorie : [[Réglages - Armes]]
+
+combat + « bound » + arme + dégâts par seconde + bonus
+
+- Nom complet : `fCombatBoundWeaponDPSBonus`
+- Valeur dans le jeu : **100000**
+- Type Cheat Engine : Float
+- Adresse IDA de la valeur : `0x148013270`
+- Adresse Cheat Engine : `Project76Profile.exe+8013270`
+- Lu par : [[sub_141577640]] [[sub_142C45CA0]]
