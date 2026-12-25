@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Combat entre joueurs : multiplicateur en plus de la vie"
+role: "Joueur contre joueur : hausse des dégâts quand la cible a plus de vie que la référence (0,5 = la moitié de l'écart)"
 valeur: "0.5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8013B50"
@@ -11,7 +11,9 @@ categorie: "Modes de jeu"
 
 Système : [[Événements et modes de jeu]] · Catégorie : [[Réglages - Modes de jeu]]
 
-Combat entre joueurs : multiplicateur en plus de la vie
+Joueur contre joueur : hausse des dégâts quand la cible a plus de vie que la référence (0,5 = la moitié de l'écart)
+
+> **Vu dans le code** : lu dans [[sub_14157AD00]], à `0x14157AD00` dans IDA (touche **G**).
 
 - Nom complet : `fPVPHealthExtraMult`
 - Valeur dans le jeu : **0.5**

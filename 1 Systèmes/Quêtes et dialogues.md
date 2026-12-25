@@ -9,6 +9,8 @@ Les quêtes, leurs étapes, les scènes et les dialogues.
 
 - [[TESQuest]]
 
+**Le calcul expliqué, avec un exemple :** [[Comment marche la persuasion]]
+
 ## Contenu
 
 - **Réglages** : [[Réglages - Dialogues et quêtes|Dialogues et quêtes]] (245)

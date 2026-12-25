@@ -114,12 +114,12 @@ Système : [[Événements et modes de jeu]]
 | `fLootRefrWorldSize:Babylon` | Mode Babylon, butin, objets placés : taille du monde | 800 | `Project76Profile.exe+7FCF690` | Peut-être |
 | `fOffsetFromIdealSpawnPointWithinStormZone:TAC` | Test de toutes les zones, points dans la tempête : décalage depuis apparition idéale | 500 | `Project76Profile.exe+7FD0070` |  |
 | `fPlayerWorldSize:Babylon` | Mode Babylon, joueur : taille du monde | 800 | `Project76Profile.exe+7FCF670` | Peut-être |
-| [[fPVPBaseWeapDmgMult]] | Combat entre joueurs, armes : multiplicateur de dégâts de base | 0 | `Project76Profile.exe+8013AD0` |  |
-| [[fPVPDamageBase]] | Dégâts de base du combat entre joueurs | 0 | `Project76Profile.exe+8013A70` |  |
-| [[fPVPDamageFactor]] | Combat entre joueurs : coefficient de dégâts | 1.5 | `Project76Profile.exe+8013A90` |  |
-| [[fPVPHealthBase]] | Combat entre joueurs : la vie de base | 250 | `Project76Profile.exe+8013B30` |  |
-| [[fPVPHealthExtraMult]] | Combat entre joueurs : multiplicateur en plus de la vie | 0.5 | `Project76Profile.exe+8013B50` |  |
-| [[fPVPWeaponExtraMult]] | Combat entre joueurs : multiplicateur en plus des armes | 1 | `Project76Profile.exe+8013AB0` |  |
+| [[fPVPBaseWeapDmgMult]] | Joueur contre joueur : part des dégâts de base de l'arme traitée à part (0 = aucune) | 0 | `Project76Profile.exe+8013AD0` |  |
+| [[fPVPDamageBase]] | Joueur contre joueur : dégâts fixes ajoutés | 0 | `Project76Profile.exe+8013A70` |  |
+| [[fPVPDamageFactor]] | Joueur contre joueur : multiplie les dégâts à la fin du calcul | 1.5 | `Project76Profile.exe+8013A90` |  |
+| [[fPVPHealthBase]] | Joueur contre joueur : vie de référence de la cible, celle où les dégâts ne changent pas | 250 | `Project76Profile.exe+8013B30` |  |
+| [[fPVPHealthExtraMult]] | Joueur contre joueur : hausse des dégâts quand la cible a plus de vie que la référence (0,5 = la moitié de l'écart) | 0.5 | `Project76Profile.exe+8013B50` |  |
+| [[fPVPWeaponExtraMult]] | Joueur contre joueur : multiplie les dégâts au-dessus de cette part | 1 | `Project76Profile.exe+8013AB0` |  |
 | `fSpawnPlayerRadius:Babylon` | Mode Babylon, apparition : rayon du joueur | 100 | `Project76Profile.exe+7FCF6D0` | Peut-être |
 | `fSpectatorCamOffsetX` | Mode spectateur : décalage de la caméra, axe X | 0 | `Project76Profile.exe+8028D00` |  |
 | `fSpectatorCamOffsetY` | Mode spectateur : décalage de la caméra, axe Y | 0 | `Project76Profile.exe+8028D20` |  |

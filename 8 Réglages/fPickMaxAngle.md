@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Angle maximum de choix"
+role: "Crochetage : angle maximum de l'épingle de chaque côté, en degrés ; la bonne zone est tirée au hasard dedans"
 valeur: "90"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8067EA0"
@@ -11,7 +11,9 @@ categorie: "Autres"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Autres]]
 
-Angle maximum de choix
+Crochetage : angle maximum de l'épingle de chaque côté, en degrés ; la bonne zone est tirée au hasard dedans
+
+> **Vu dans le code** : lu dans [[sub_142EC9830]], à `0x142EC9830` dans IDA (touche **G**).
 
 - Nom complet : `fPickMaxAngle`
 - Valeur dans le jeu : **90**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Crochetage : valeur de casse de l'épingle avec 0 en compétence"
+role: "Crochetage : durée de vie de l'épingle avec 0 en compétence, avant le multiplicateur de la serrure"
 valeur: "1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+801B9D8"
@@ -11,7 +11,7 @@ categorie: "Joueur"
 
 Système : [[Joueur]] · Catégorie : [[Réglages - Joueur]]
 
-Crochetage : valeur de casse de l'épingle avec 0 en compétence
+Crochetage : durée de vie de l'épingle avec 0 en compétence, avant le multiplicateur de la serrure
 
 > **Vu dans le code** : lu dans [[sub_141586960]], à `0x141586960` dans IDA (touche **G**).
 

@@ -19,7 +19,7 @@ Retour : [[Réglages - Combat]]
 | `bCombatPathSprinting:Combat` | Combat des PNJ, chemin. Option : sprint (1 = oui, 0 = non) | 1 | `Project76Profile.exe+8065438` |  |
 | `bCombatUseAdditiveMeleeAttackBonus` | Combat des PNJ, utilisation, au corps à corps. Option : bonus en plus d'attaque (1 = oui, 0 = non) | 1 | `Project76Profile.exe+8012510` |  |
 | `bCombatUseAdditiveStealthAttack` | Combat des PNJ, utilisation, discrétion. Option : attaque en plus (1 = oui, 0 = non) | 1 | `Project76Profile.exe+8012490` |  |
-| `bCombatUseAdditiveStrengthAttackBonus` | Combat des PNJ, utilisation, force. Option : bonus en plus d'attaque (1 = oui, 0 = non) | 1 | `Project76Profile.exe+80124F0` |  |
+| `bCombatUseAdditiveStrengthAttackBonus` | Mains nues : ajoute le bonus de Force aux autres bonus au lieu de multiplier les dégâts (1 = oui, 0 = non) | 1 | `Project76Profile.exe+80124F0` |  |
 | `bDebugCombat:Combat` | Combat. Teste : en combat (1 = oui, 0 = non) | 0 | `Project76Profile.exe+80645A8` |  |
 | `bDebugCombatAcquireSearch:Combat` | Combat des PNJ, acquisition. Teste : recherche (1 = oui, 0 = non) | 0 | `Project76Profile.exe+8062488` |  |
 | `bDebugCombatAcquireSystem:Combat` | Combat des PNJ, acquisition. Teste : la gestion (1 = oui, 0 = non) | 0 | `Project76Profile.exe+8062468` | Peut-être |

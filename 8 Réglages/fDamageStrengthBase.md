@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Force de base de dégâts"
+role: "Mains nues : dégâts fixes ajoutés (joueur seulement)"
 valeur: "1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8012650"
@@ -11,7 +11,9 @@ categorie: "Armure et dégâts"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armure et dégâts]]
 
-Force de base de dégâts
+Mains nues : dégâts fixes ajoutés (joueur seulement)
+
+> **Vu dans le code** : lu dans [[sub_1415766C0]], à `0x1415766C0` dans IDA (touche **G**).
 
 - Nom complet : `fDamageStrengthBase`
 - Valeur dans le jeu : **1**

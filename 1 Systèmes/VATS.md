@@ -13,6 +13,8 @@ Le système de visée assistée : ouverture, cible, chance de toucher et coups c
 - [[RequestCriticalVATSMsg]]
 - [[fVATSMaxChance]]
 
+**Le calcul expliqué, avec un exemple :** [[Comment marche le VATS]]
+
 ## Contenu
 
 - **Réglages** : [[Réglages - VATS|VATS]] (183)

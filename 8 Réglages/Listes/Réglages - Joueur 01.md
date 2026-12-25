@@ -159,12 +159,12 @@ Retour : [[Réglages - Joueur]]
 | `fLightRecalcTimerPlayer` | Lumière, joueur : minuteur de mise à jour | 0.5 | `Project76Profile.exe+7FFB028` | Peut-être |
 | `fLockLevelBase` | Niveau de base de verrouillage | 0 | `Project76Profile.exe+7FFCCA8` | Peut-être |
 | `fLockLevelMult` | Verrouillage : multiplicateur de niveau | -1 | `Project76Profile.exe+7FFCCC8` | Peut-être |
-| `fLockpickBreakAdept` | Crochetage, serrure Adepte : multiplie la valeur de casse de l'épingle | 2 | `Project76Profile.exe+801BA38` |  |
-| [[fLockpickBreakApprentice]] | Crochetage, serrure Apprenti : multiplie la valeur de casse de l'épingle | 2 | `Project76Profile.exe+801BA18` |  |
-| `fLockpickBreakExpert` | Crochetage, serrure Expert : multiplie la valeur de casse de l'épingle | 2 | `Project76Profile.exe+801BA58` |  |
-| `fLockpickBreakMaster` | Crochetage, serrure Maître : multiplie la valeur de casse de l'épingle | 2 | `Project76Profile.exe+801BA78` |  |
-| [[fLockpickBreakSkillBase]] | Crochetage : valeur de casse de l'épingle avec 0 en compétence | 1 | `Project76Profile.exe+801B9D8` |  |
-| [[fLockpickBreakSkillMult]] | Crochetage : effet de chaque point de compétence sur la casse de l'épingle (plus solide, supposé) | 0.005 | `Project76Profile.exe+801B9F8` |  |
+| `fLockpickBreakAdept` | Crochetage, serrure Adepte : durée de vie de l'épingle quand on force, en secondes (avant la compétence) | 2 | `Project76Profile.exe+801BA38` |  |
+| [[fLockpickBreakApprentice]] | Crochetage, serrure Apprenti : durée de vie de l'épingle quand on force, en secondes (avant la compétence) | 2 | `Project76Profile.exe+801BA18` |  |
+| `fLockpickBreakExpert` | Crochetage, serrure Expert : durée de vie de l'épingle quand on force, en secondes (avant la compétence) | 2 | `Project76Profile.exe+801BA58` |  |
+| `fLockpickBreakMaster` | Crochetage, serrure Maître : durée de vie de l'épingle quand on force, en secondes (avant la compétence) | 2 | `Project76Profile.exe+801BA78` |  |
+| [[fLockpickBreakSkillBase]] | Crochetage : durée de vie de l'épingle avec 0 en compétence, avant le multiplicateur de la serrure | 1 | `Project76Profile.exe+801B9D8` |  |
+| [[fLockpickBreakSkillMult]] | Crochetage : durée de vie de l'épingle ajoutée par point de compétence, avant le multiplicateur de la serrure | 0.005 | `Project76Profile.exe+801B9F8` |  |
 | [[fLockpickBrokenPicksMult]] | Crochetage : bonne zone agrandie à chaque épingle cassée (0 = non) | 0 | `Project76Profile.exe+801B838` |  |
 | [[fLockpickSkillPartialPickBase]] | Crochetage : zone où la serrure tourne un peu, avec 0 en compétence | 1 | `Project76Profile.exe+801B918` |  |
 | [[fLockpickSkillPartialPickMult]] | Crochetage : zone où la serrure tourne un peu, agrandie par point de compétence | 0.015 | `Project76Profile.exe+801B938` |  |

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Combat entre joueurs : la vie de base"
+role: "Joueur contre joueur : vie de référence de la cible, celle où les dégâts ne changent pas"
 valeur: "250"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8013B30"
@@ -11,7 +11,9 @@ categorie: "Modes de jeu"
 
 Système : [[Événements et modes de jeu]] · Catégorie : [[Réglages - Modes de jeu]]
 
-Combat entre joueurs : la vie de base
+Joueur contre joueur : vie de référence de la cible, celle où les dégâts ne changent pas
+
+> **Vu dans le code** : lu dans [[sub_14157AD00]], à `0x14157AD00` dans IDA (touche **G**).
 
 - Nom complet : `fPVPHealthBase`
 - Valeur dans le jeu : **250**

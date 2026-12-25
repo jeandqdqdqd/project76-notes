@@ -136,7 +136,7 @@ Retour : [[Réglages - Armes]]
 | `fDamageGunWeapCondMult` | Dégâts, armes à feu : multiplicateur d'état | 0.34 | `Project76Profile.exe+80125F0` | Peut-être |
 | `fDamageMeleeWeapCondBase` | Dégâts, au corps à corps : état de base des armes | 0.5 | `Project76Profile.exe+8012610` | Peut-être |
 | `fDamageMeleeWeapCondMult` | Dégâts, au corps à corps, armes : multiplicateur d'état | 0.5 | `Project76Profile.exe+8012630` | Peut-être |
-| `fDamageWeaponMult` | Dégâts : multiplicateur des armes | 1 | `Project76Profile.exe+8012530` |  |
+| `fDamageWeaponMult` | Multiplie les dégâts de base de toutes les armes | 1 | `Project76Profile.exe+8012530` |  |
 | `fDangerousObjectExplosionDamage` | Menace, objets : dégâts des explosions | 25 | `Project76Profile.exe+800EFD0` |  |
 | [[fDangerousObjectExplosionRadius]] | Menace, objets : rayon des explosions | 100 | `Project76Profile.exe+800EFF0` |  |
 | `fDangerousProjectileExplosionDamage` | Menace, projectiles : dégâts des explosions | 5 | `Project76Profile.exe+800EF90` |  |

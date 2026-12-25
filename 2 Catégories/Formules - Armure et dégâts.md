@@ -8,7 +8,7 @@ Système : [[Combat et armes]]
 
 10 éléments.
 
-- [[Dégâts après armure]] : Réduction = 1 − ((A × dégâts + B) ÷ (C × armure + D)) puissance E, bornée. A à E viennent des données du jeu, donc ils ne sont pas dans l'exe.
+- [[Dégâts après armure]] : Réduction = 1 − ((A × dégâts + B) ÷ (C × armure + D)) puissance E, bornée. A à E sont des réglages, choisis selon le type de dégâts.
 - [[Efficacité d'une armure, joueur]] : Multiplicateur d'armure selon la compétence.
 - [[Efficacité d'une armure, PNJ]] : Même calcul pour les PNJ.
 - [[Blocage avec une arme]] : Multiplié par fBlockPowerAttackMult contre une attaque puissante.

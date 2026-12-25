@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Angle maximum de verrouillage"
+role: "Crochetage : angle à atteindre pour ouvrir la serrure, en degrés"
 valeur: "90"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8067EE0"
@@ -11,7 +11,9 @@ categorie: "Autres"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Autres]]
 
-Angle maximum de verrouillage
+Crochetage : angle à atteindre pour ouvrir la serrure, en degrés
+
+> **Vu dans le code** : lu dans [[sub_142ECB260]], à `0x142ECB260` dans IDA (touche **G**).
 
 - Nom complet : `fLockMaxAngle`
 - Valeur dans le jeu : **90**

@@ -29,7 +29,7 @@ Ne lis pas tout : il y a plus de 16 000 notes. Cherche d'abord dans `IA/index.js
 |---|---|
 | `n` | Nom de la note |
 | `k` | Nom exact écrit dans l'exe, à chercher dans un autre exe |
-| `t` | Type : system, class, structure, setting, formula, message, papyrus, script, function, quest |
+| `t` | Type : fiche (un calcul expliqué en entier), system, class, structure, setting, formula, message, papyrus, script, function, quest |
 | `c` | Catégorie |
 | `r` | À quoi ça sert, en français |
 | `d` | Calcul (formules) |

@@ -16,7 +16,7 @@ Retour : [[Réglages - Armure et dégâts]]
 | `bHealthRegenFromRacePlayerOnly:General` | Général, vie, joueur, uniquement. Option : récupération depuis la race (1 = oui, 0 = non) | 1 | `Project76Profile.exe+7FFF218` |  |
 | `bShowDamageNumbers:Adventure` | Adventure. Affiche : nombre de dégâts (1 = oui, 0 = non) | 0 | `Project76Profile.exe+8042E50` |  |
 | `bShowDamageNumbers:Survival` | Survival. Affiche : nombre de dégâts (1 = oui, 0 = non) | 0 | `Project76Profile.exe+8042E70` |  |
-| `bUseNormalizedDamageResistFormula` | Résistance, « Formula ». Utilise : dégâts de mise à l'échelle (1 = oui, 0 = non) | 0 | `Project76Profile.exe+8014450` |  |
+| `bUseNormalizedDamageResistFormula` | Choisit le calcul de résistance « normalisé », qui ignore la force du coup (1 = oui, 0 = non) | 0 | `Project76Profile.exe+8014450` |  |
 | [[fActionPointsBlockDmgMult]] | Points d'action (PA), parade : multiplicateur de dégâts | 0 | `Project76Profile.exe+80131D0` |  |
 | [[fActionPointsPowerAttackMult]] | Multiplie le coût en PA d'une attaque puissante au corps à corps | 1.5 | `Project76Profile.exe+802C688` |  |
 | [[fActionPointsPowerBashBase]] | PA de base dépensés par un coup de crosse puissant | 10 | `Project76Profile.exe+8013250` |  |
@@ -58,8 +58,8 @@ Retour : [[Réglages - Armure et dégâts]]
 | [[fDamagePCSkillMin]] | Joueur : multiplicateur de dégâts avec une compétence d'arme de 0 | 1 | `Project76Profile.exe+8012590` |  |
 | [[fDamageSkillMax]] | PNJ : multiplicateur de dégâts avec une compétence d'arme de 100 | 3 | `Project76Profile.exe+8012570` |  |
 | [[fDamageSkillMin]] | PNJ : multiplicateur de dégâts avec une compétence d'arme de 0 | 1 | `Project76Profile.exe+8012550` |  |
-| [[fDamageStrengthBase]] | Force de base de dégâts | 1 | `Project76Profile.exe+8012650` |  |
-| `fDamageStrengthMult` | Dégâts : multiplicateur de force | 0.1 | `Project76Profile.exe+8012670` |  |
+| [[fDamageStrengthBase]] | Mains nues : dégâts fixes ajoutés (joueur seulement) | 1 | `Project76Profile.exe+8012650` |  |
+| `fDamageStrengthMult` | Mains nues : bonus de dégâts par point de Force (0,1 = +10 %, joueur seulement) | 0.1 | `Project76Profile.exe+8012670` |  |
 | `fDamageToArmorPercentage` | Dégâts avant armure, en pourcentage | 0.35 | `Project76Profile.exe+8012690` | Peut-être |
 | `fDamageUnarmedPenalty` | Dégâts : pénalité au corps à corps | 0.2 | `Project76Profile.exe+80126D0` |  |
 | `fDeathForceDamageMax` | Mort : dégâts maximum de force | 40 | `Project76Profile.exe+8012CF0` |  |
@@ -70,48 +70,48 @@ Retour : [[Réglages - Armure et dégâts]]
 | `fDestructionMassHealthMult` | Objets destructibles, masse : multiplicateur de la vie | 0.5 | `Project76Profile.exe+7FD3698` |  |
 | `fDirectionalFogPower` | Brouillard, énergie : direction | 8 | `Project76Profile.exe+7FFB908` |  |
 | `fEnemyHealthBarTimer` | Ennemis, vie : minuteur de la jauge | 5.5 | `Project76Profile.exe+80116D0` | Peut-être |
-| `fEnergyArmorBase` | Énergie : armure de base | 0 | `Project76Profile.exe+8014130` |  |
-| `fEnergyArmorBase_NORM` | Énergie : armure de base normal | 51 | `Project76Profile.exe+8014670` |  |
-| `fEnergyArmorDmgReductionExp` | Énergie, armure, dégâts : expérience de baisse | 0.365 | `Project76Profile.exe+8014150` |  |
-| `fEnergyArmorDmgReductionExp_NORM` | Énergie, armure, dégâts : expérience normale de baisse | 0.6377 | `Project76Profile.exe+8014690` |  |
-| `fEnergyArmorFactor` | Énergie : coefficient d'armure | 1 | `Project76Profile.exe+8014110` |  |
-| `fEnergyArmorFactor_NORM` | Énergie : coefficient normal d'armure | 1 | `Project76Profile.exe+8014650` |  |
-| `fEnergyDamageBase` | Dégâts de base de l'énergie | 0 | `Project76Profile.exe+80140F0` |  |
-| `fEnergyDamageFactor` | Énergie : coefficient de dégâts | 0.15 | `Project76Profile.exe+80140D0` |  |
-| `fEnergyMaxDamageReduction` | Énergie : baisse maximum de dégâts | 0.99 | `Project76Profile.exe+8014170` |  |
-| `fEnergyMaxDamageReduction_NORM` | Énergie : baisse maximum normale de dégâts | 0.8 | `Project76Profile.exe+80146B0` |  |
-| `fEnergyMinDamageReduction` | Énergie : baisse minimum de dégâts | 0.01 | `Project76Profile.exe+8014190` |  |
-| `fEnergyMinDamageReduction_NORM` | Énergie : baisse minimum normale de dégâts | 0.01 | `Project76Profile.exe+80146D0` |  |
+| `fEnergyArmorBase` | Dégâts d'énergie contre la résistance : résistance fixe ajoutée pour tous | 0 | `Project76Profile.exe+8014130` |  |
+| `fEnergyArmorBase_NORM` | Dégâts d'énergie, calcul « normalisé » (coupé par défaut) : résistance fixe ajoutée pour tous | 51 | `Project76Profile.exe+8014670` |  |
+| `fEnergyArmorDmgReductionExp` | Dégâts d'énergie contre la résistance : puissance du calcul dégâts ÷ résistance | 0.365 | `Project76Profile.exe+8014150` |  |
+| `fEnergyArmorDmgReductionExp_NORM` | Dégâts d'énergie, calcul « normalisé » (coupé par défaut) : puissance appliquée à la résistance | 0.6377 | `Project76Profile.exe+8014690` |  |
+| `fEnergyArmorFactor` | Dégâts d'énergie contre la résistance : importance de la résistance (plus grand = mieux protégé) | 1 | `Project76Profile.exe+8014110` |  |
+| `fEnergyArmorFactor_NORM` | Dégâts d'énergie, calcul « normalisé » (coupé par défaut) : importance de la résistance | 1 | `Project76Profile.exe+8014650` |  |
+| `fEnergyDamageBase` | Dégâts d'énergie contre la résistance : valeur fixe ajoutée aux dégâts | 0 | `Project76Profile.exe+80140F0` |  |
+| `fEnergyDamageFactor` | Dégâts d'énergie contre la résistance : importance des dégâts (plus grand = la résistance protège moins) | 0.15 | `Project76Profile.exe+80140D0` |  |
+| `fEnergyMaxDamageReduction` | Dégâts d'énergie contre la résistance : réduction maximum (0,99 = 99 %) | 0.99 | `Project76Profile.exe+8014170` |  |
+| `fEnergyMaxDamageReduction_NORM` | Dégâts d'énergie, calcul « normalisé » (coupé par défaut) : réduction maximum | 0.8 | `Project76Profile.exe+80146B0` |  |
+| `fEnergyMinDamageReduction` | Dégâts d'énergie contre la résistance : réduction minimum (0,01 = 1 %) | 0.01 | `Project76Profile.exe+8014190` |  |
+| `fEnergyMinDamageReduction_NORM` | Dégâts d'énergie, calcul « normalisé » (coupé par défaut) : réduction minimum | 0.01 | `Project76Profile.exe+80146D0` |  |
 | `fEssentialHealthPercentReGain` | Vie indispensable : hausse de « Re », en pourcentage | 0.3 | `Project76Profile.exe+8018F70` | Peut-être |
 | [[fEssentialNPCMinimumHealth]] | PNJ indispensable : la vie minimum | -30 | `Project76Profile.exe+7FFEB68` |  |
 | `fExplodeLimbRemovalDelay` | Explosions, membres : délai de suppression | 0.03 | `Project76Profile.exe+8011F50` | Peut-être |
 | `fFallLegDamageMult` | Chute, membres : multiplicateur de dégâts | 0.5 | `Project76Profile.exe+8017AD0` |  |
-| `fFireArmorBase` | Tir : armure de base | 0 | `Project76Profile.exe+8013F70` |  |
-| `fFireArmorBase_NORM` | Tir : armure de base normal | 51 | `Project76Profile.exe+8014530` |  |
-| `fFireArmorDmgReductionExp` | Tir, armure, dégâts : expérience de baisse | 0.365 | `Project76Profile.exe+8013F90` |  |
-| `fFireArmorDmgReductionExp_NORM` | Tir, armure, dégâts : expérience normale de baisse | 0.6377 | `Project76Profile.exe+8014550` |  |
-| `fFireArmorFactor` | Tir : coefficient d'armure | 1 | `Project76Profile.exe+8013F50` |  |
-| `fFireArmorFactor_NORM` | Tir : coefficient normal d'armure | 1 | `Project76Profile.exe+8014510` |  |
-| `fFireDamageBase` | Dégâts de base de tir | 0 | `Project76Profile.exe+8013F30` |  |
-| `fFireDamageFactor` | Tir : coefficient de dégâts | 0.15 | `Project76Profile.exe+8013F10` |  |
-| `fFireMaxDamageReduction` | Tir : baisse maximum de dégâts | 0.99 | `Project76Profile.exe+8013FB0` |  |
-| `fFireMaxDamageReduction_NORM` | Tir : baisse maximum normale de dégâts | 0.8 | `Project76Profile.exe+8014570` |  |
-| `fFireMinDamageReduction` | Tir : baisse minimum de dégâts | 0.01 | `Project76Profile.exe+8013FD0` |  |
-| `fFireMinDamageReduction_NORM` | Tir : baisse minimum normale de dégâts | 0.01 | `Project76Profile.exe+8014590` |  |
+| `fFireArmorBase` | Dégâts de feu contre la résistance : résistance fixe ajoutée pour tous | 0 | `Project76Profile.exe+8013F70` |  |
+| `fFireArmorBase_NORM` | Dégâts de feu, calcul « normalisé » (coupé par défaut) : résistance fixe ajoutée pour tous | 51 | `Project76Profile.exe+8014530` |  |
+| `fFireArmorDmgReductionExp` | Dégâts de feu contre la résistance : puissance du calcul dégâts ÷ résistance | 0.365 | `Project76Profile.exe+8013F90` |  |
+| `fFireArmorDmgReductionExp_NORM` | Dégâts de feu, calcul « normalisé » (coupé par défaut) : puissance appliquée à la résistance | 0.6377 | `Project76Profile.exe+8014550` |  |
+| `fFireArmorFactor` | Dégâts de feu contre la résistance : importance de la résistance (plus grand = mieux protégé) | 1 | `Project76Profile.exe+8013F50` |  |
+| `fFireArmorFactor_NORM` | Dégâts de feu, calcul « normalisé » (coupé par défaut) : importance de la résistance | 1 | `Project76Profile.exe+8014510` |  |
+| `fFireDamageBase` | Dégâts de feu contre la résistance : valeur fixe ajoutée aux dégâts | 0 | `Project76Profile.exe+8013F30` |  |
+| `fFireDamageFactor` | Dégâts de feu contre la résistance : importance des dégâts (plus grand = la résistance protège moins) | 0.15 | `Project76Profile.exe+8013F10` |  |
+| `fFireMaxDamageReduction` | Dégâts de feu contre la résistance : réduction maximum (0,99 = 99 %) | 0.99 | `Project76Profile.exe+8013FB0` |  |
+| `fFireMaxDamageReduction_NORM` | Dégâts de feu, calcul « normalisé » (coupé par défaut) : réduction maximum | 0.8 | `Project76Profile.exe+8014570` |  |
+| `fFireMinDamageReduction` | Dégâts de feu contre la résistance : réduction minimum (0,01 = 1 %) | 0.01 | `Project76Profile.exe+8013FD0` |  |
+| `fFireMinDamageReduction_NORM` | Dégâts de feu, calcul « normalisé » (coupé par défaut) : réduction minimum | 0.01 | `Project76Profile.exe+8014590` |  |
 | `fFoodHealthDegradationRatePerMinute` | Nourriture et la boisson, vie : rythme d'atténuation, en minutes | 1 | `Project76Profile.exe+801AC10` | Peut-être |
 | `fFOWDeathForceDefaultDamage` | Mondes personnalisés, mort : dégâts par défaut de force | 20 | `Project76Profile.exe+8012E70` |  |
-| `fFrostArmorBase` | Froid : armure de base | 0 | `Project76Profile.exe+8014050` |  |
-| `fFrostArmorBase_NORM` | Froid : armure de base normal | 51 | `Project76Profile.exe+80145D0` |  |
-| `fFrostArmorDmgReductionExp` | Froid, armure, dégâts : expérience de baisse | 0.365 | `Project76Profile.exe+8014070` |  |
-| `fFrostArmorDmgReductionExp_NORM` | Froid, armure, dégâts : expérience normale de baisse | 0.6377 | `Project76Profile.exe+80145F0` |  |
-| `fFrostArmorFactor` | Froid : coefficient d'armure | 1 | `Project76Profile.exe+8014030` |  |
-| `fFrostArmorFactor_NORM` | Froid : coefficient normal d'armure | 1 | `Project76Profile.exe+80145B0` |  |
-| `fFrostDamageBase` | Dégâts de base du froid | 0 | `Project76Profile.exe+8014010` |  |
-| `fFrostDamageFactor` | Froid : coefficient de dégâts | 0.15 | `Project76Profile.exe+8013FF0` |  |
-| `fFrostMaxDamageReduction` | Froid : baisse maximum de dégâts | 0.99 | `Project76Profile.exe+8014090` |  |
-| `fFrostMaxDamageReduction_NORM` | Froid : baisse maximum normale de dégâts | 0.8 | `Project76Profile.exe+8014610` |  |
-| `fFrostMinDamageReduction` | Froid : baisse minimum de dégâts | 0.01 | `Project76Profile.exe+80140B0` |  |
-| `fFrostMinDamageReduction_NORM` | Froid : baisse minimum normale de dégâts | 0.01 | `Project76Profile.exe+8014630` |  |
+| `fFrostArmorBase` | Dégâts de froid contre la résistance : résistance fixe ajoutée pour tous | 0 | `Project76Profile.exe+8014050` |  |
+| `fFrostArmorBase_NORM` | Dégâts de froid, calcul « normalisé » (coupé par défaut) : résistance fixe ajoutée pour tous | 51 | `Project76Profile.exe+80145D0` |  |
+| `fFrostArmorDmgReductionExp` | Dégâts de froid contre la résistance : puissance du calcul dégâts ÷ résistance | 0.365 | `Project76Profile.exe+8014070` |  |
+| `fFrostArmorDmgReductionExp_NORM` | Dégâts de froid, calcul « normalisé » (coupé par défaut) : puissance appliquée à la résistance | 0.6377 | `Project76Profile.exe+80145F0` |  |
+| `fFrostArmorFactor` | Dégâts de froid contre la résistance : importance de la résistance (plus grand = mieux protégé) | 1 | `Project76Profile.exe+8014030` |  |
+| `fFrostArmorFactor_NORM` | Dégâts de froid, calcul « normalisé » (coupé par défaut) : importance de la résistance | 1 | `Project76Profile.exe+80145B0` |  |
+| `fFrostDamageBase` | Dégâts de froid contre la résistance : valeur fixe ajoutée aux dégâts | 0 | `Project76Profile.exe+8014010` |  |
+| `fFrostDamageFactor` | Dégâts de froid contre la résistance : importance des dégâts (plus grand = la résistance protège moins) | 0.15 | `Project76Profile.exe+8013FF0` |  |
+| `fFrostMaxDamageReduction` | Dégâts de froid contre la résistance : réduction maximum (0,99 = 99 %) | 0.99 | `Project76Profile.exe+8014090` |  |
+| `fFrostMaxDamageReduction_NORM` | Dégâts de froid, calcul « normalisé » (coupé par défaut) : réduction maximum | 0.8 | `Project76Profile.exe+8014610` |  |
+| `fFrostMinDamageReduction` | Dégâts de froid contre la résistance : réduction minimum (0,01 = 1 %) | 0.01 | `Project76Profile.exe+80140B0` |  |
+| `fFrostMinDamageReduction_NORM` | Dégâts de froid, calcul « normalisé » (coupé par défaut) : réduction minimum | 0.01 | `Project76Profile.exe+8014630` |  |
 | `fHandDamageSkillBase` | Compétences : dégâts de base des mains | 0 | `Project76Profile.exe+8010A50` | Peut-être |
 | `fHandDamageSkillMult` | Mains, dégâts : multiplicateur des compétences | 1 | `Project76Profile.exe+8010A70` | Peut-être |
 | `fHandDamageStrengthBase` | Mains : force de base de dégâts | 0 | `Project76Profile.exe+8010A90` | Peut-être |
@@ -171,18 +171,18 @@ Retour : [[Réglages - Armure et dégâts]]
 | `fPerkLightArmorJourneymanDamageMult` | Atouts, armure légère : multiplicateur de dégâts moyens | 0.5 | `Project76Profile.exe+8017A10` | Peut-être |
 | `fPerkLightArmorMasterRatingMult` | Atouts, armure légère, difficulté : multiplicateur de niveau de qualité | 1.5 | `Project76Profile.exe+8011A10` | Peut-être |
 | `fPerkLightArmorNoviceDamageMult` | Atouts, armure légère, difficulté : multiplicateur de dégâts | 1.5 | `Project76Profile.exe+80179B0` | Peut-être |
-| `fPhysicalArmorBase` | Physique : armure de base | 0 | `Project76Profile.exe+8013E90` |  |
-| `fPhysicalArmorBase_NORM` | Physique : armure de base normal | 51 | `Project76Profile.exe+8014490` |  |
-| `fPhysicalArmorDmgReductionExp` | Physique, armure, dégâts : expérience de baisse | 0.365 | `Project76Profile.exe+8013EB0` |  |
-| `fPhysicalArmorDmgReductionExp_NORM` | Physique, armure, dégâts : expérience normale de baisse | 0.6377 | `Project76Profile.exe+80144B0` |  |
-| `fPhysicalArmorFactor` | Physique : coefficient d'armure | 1 | `Project76Profile.exe+8013E70` |  |
-| `fPhysicalArmorFactor_NORM` | Physique : coefficient normal d'armure | 1 | `Project76Profile.exe+8014470` |  |
-| `fPhysicalDamageBase` | Dégâts de base de la physique | 0 | `Project76Profile.exe+8013E50` |  |
-| `fPhysicalDamageFactor` | Physique : coefficient de dégâts | 0.15 | `Project76Profile.exe+8013E30` |  |
-| `fPhysicalMaxDamageReduction` | Physique : baisse maximum de dégâts | 0.99 | `Project76Profile.exe+8013ED0` |  |
-| `fPhysicalMaxDamageReduction_NORM` | Physique : baisse maximum normale de dégâts | 0.8 | `Project76Profile.exe+80144D0` |  |
-| `fPhysicalMinDamageReduction` | Physique : baisse minimum de dégâts | 0.01 | `Project76Profile.exe+8013EF0` |  |
-| `fPhysicalMinDamageReduction_NORM` | Physique : baisse minimum normale de dégâts | 0.01 | `Project76Profile.exe+80144F0` |  |
+| `fPhysicalArmorBase` | Dégâts physiques contre la résistance : résistance fixe ajoutée pour tous | 0 | `Project76Profile.exe+8013E90` |  |
+| `fPhysicalArmorBase_NORM` | Dégâts physiques, calcul « normalisé » (coupé par défaut) : résistance fixe ajoutée pour tous | 51 | `Project76Profile.exe+8014490` |  |
+| `fPhysicalArmorDmgReductionExp` | Dégâts physiques contre la résistance : puissance du calcul dégâts ÷ résistance | 0.365 | `Project76Profile.exe+8013EB0` |  |
+| `fPhysicalArmorDmgReductionExp_NORM` | Dégâts physiques, calcul « normalisé » (coupé par défaut) : puissance appliquée à la résistance | 0.6377 | `Project76Profile.exe+80144B0` |  |
+| `fPhysicalArmorFactor` | Dégâts physiques contre la résistance : importance de la résistance (plus grand = mieux protégé) | 1 | `Project76Profile.exe+8013E70` |  |
+| `fPhysicalArmorFactor_NORM` | Dégâts physiques, calcul « normalisé » (coupé par défaut) : importance de la résistance | 1 | `Project76Profile.exe+8014470` |  |
+| `fPhysicalDamageBase` | Dégâts physiques contre la résistance : valeur fixe ajoutée aux dégâts | 0 | `Project76Profile.exe+8013E50` |  |
+| `fPhysicalDamageFactor` | Dégâts physiques contre la résistance : importance des dégâts (plus grand = la résistance protège moins) | 0.15 | `Project76Profile.exe+8013E30` |  |
+| `fPhysicalMaxDamageReduction` | Dégâts physiques contre la résistance : réduction maximum (0,99 = 99 %) | 0.99 | `Project76Profile.exe+8013ED0` |  |
+| `fPhysicalMaxDamageReduction_NORM` | Dégâts physiques, calcul « normalisé » (coupé par défaut) : réduction maximum | 0.8 | `Project76Profile.exe+80144D0` |  |
+| `fPhysicalMinDamageReduction` | Dégâts physiques contre la résistance : réduction minimum (0,01 = 1 %) | 0.01 | `Project76Profile.exe+8013EF0` |  |
+| `fPhysicalMinDamageReduction_NORM` | Dégâts physiques, calcul « normalisé » (coupé par défaut) : réduction minimum | 0.01 | `Project76Profile.exe+80144F0` |  |
 | [[fPhysicsDamage1Damage]] | Objet lancé : dégâts de base d'un petit objet | 1 | `Project76Profile.exe+8011D90` |  |
 | `fPhysicsDamage1Mass` | Objet lancé : poids minimum pour faire des dégâts (petit objet) | 20 | `Project76Profile.exe+8011D30` |  |
 | [[fPhysicsDamage2Damage]] | Objet lancé : dégâts de base d'un objet moyen | 5 | `Project76Profile.exe+8011DB0` |  |
@@ -198,12 +198,12 @@ Retour : [[Réglages - Armure et dégâts]]
 | `fPlayerHealthSaveOnPauseLimit:GamePlay` | Jeu, joueur, vie : limite des sauvegardes sur pause | 0.25 | `Project76Profile.exe+805DD08` |  |
 | `fPlayerLowHealthSnapshotFadeInTime` | Joueur, vie basse, états envoyés par le réseau : durée d'apparition progressive | 0.5 | `Project76Profile.exe+8018910` |  |
 | [[fPlayerLowHealthSnapshotFadeOutTime]] | Joueur, vie basse, états envoyés par le réseau : durée de disparition progressive | 8 | `Project76Profile.exe+8018950` |  |
-| `fPlayerMaxBlockResistance` | Joueur, parade : la résistance maximum | 100 | `Project76Profile.exe+8019010` |  |
+| `fPlayerMaxBlockResistance` | Part maximum des dégâts qu'un blocage peut arrêter, en % | 100 | `Project76Profile.exe+8019010` |  |
 | `fPlayerMobilityBothLegsCrippledSpeedMult` | Joueur, déplacement, deux, « Legs », membres blessés : multiplicateur de vitesse | 0.4 | `Project76Profile.exe+7FFDA48` |  |
 | `fPlayerMobilityOneLegCrippledSpeedMult` | Joueur, déplacement, membres seuls, membres blessés : multiplicateur de vitesse | 0.5 | `Project76Profile.exe+7FFDA28` |  |
-| `fPoisonArmorBase` | Poison : armure de base | 0 | `Project76Profile.exe+80143D0` |  |
-| `fPoisonArmorBase_NORM` | Poison : armure de base normal | 51 | `Project76Profile.exe+8014850` |  |
-| `fPoisonArmorDmgReductionExp` | Poison, armure, dégâts : expérience de baisse | 0.365 | `Project76Profile.exe+80143F0` |  |
-| `fPoisonArmorDmgReductionExp_NORM` | Poison, armure, dégâts : expérience normale de baisse | 0.6377 | `Project76Profile.exe+8014870` |  |
-| `fPoisonArmorFactor` | Poison : coefficient d'armure | 1 | `Project76Profile.exe+80143B0` |  |
-| `fPoisonArmorFactor_NORM` | Poison : coefficient normal d'armure | 1 | `Project76Profile.exe+8014830` |  |
+| `fPoisonArmorBase` | Dégâts de poison contre la résistance : résistance fixe ajoutée pour tous | 0 | `Project76Profile.exe+80143D0` |  |
+| `fPoisonArmorBase_NORM` | Dégâts de poison, calcul « normalisé » (coupé par défaut) : résistance fixe ajoutée pour tous | 51 | `Project76Profile.exe+8014850` |  |
+| `fPoisonArmorDmgReductionExp` | Dégâts de poison contre la résistance : puissance du calcul dégâts ÷ résistance | 0.365 | `Project76Profile.exe+80143F0` |  |
+| `fPoisonArmorDmgReductionExp_NORM` | Dégâts de poison, calcul « normalisé » (coupé par défaut) : puissance appliquée à la résistance | 0.6377 | `Project76Profile.exe+8014870` |  |
+| `fPoisonArmorFactor` | Dégâts de poison contre la résistance : importance de la résistance (plus grand = mieux protégé) | 1 | `Project76Profile.exe+80143B0` |  |
+| `fPoisonArmorFactor_NORM` | Dégâts de poison, calcul « normalisé » (coupé par défaut) : importance de la résistance | 1 | `Project76Profile.exe+8014830` |  |

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Crochetage, serrure Apprenti : multiplie la valeur de casse de l'épingle"
+role: "Crochetage, serrure Apprenti : durée de vie de l'épingle quand on force, en secondes (avant la compétence)"
 valeur: "2"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+801BA18"
@@ -11,7 +11,7 @@ categorie: "Joueur"
 
 Système : [[Joueur]] · Catégorie : [[Réglages - Joueur]]
 
-Crochetage, serrure Apprenti : multiplie la valeur de casse de l'épingle
+Crochetage, serrure Apprenti : durée de vie de l'épingle quand on force, en secondes (avant la compétence)
 
 > **Vu dans le code** : lu dans [[sub_141586960]], à `0x141586960` dans IDA (touche **G**).
 

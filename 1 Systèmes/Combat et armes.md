@@ -15,6 +15,8 @@ Les armes, les munitions, les projectiles, les dégâts et les armures.
 - [[RequestEquipItemsMsg]]
 - [[RequestHitEvent]]
 
+**Le calcul expliqué, avec un exemple :** [[Comment marchent les dégâts]]
+
 ## Contenu
 
 - **Classes** : [[Classes - Combat et armes|Combat et armes]] (220)

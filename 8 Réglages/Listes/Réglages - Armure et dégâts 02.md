@@ -7,12 +7,12 @@ Retour : [[Réglages - Armure et dégâts]]
 
 | Nom | À quoi ça sert | Valeur | Adresse Cheat Engine | Serveur ? |
 |---|---|---|---|---|
-| `fPoisonDamageBase` | Dégâts de base du poison | 0 | `Project76Profile.exe+8014390` |  |
-| `fPoisonDamageFactor` | Poison : coefficient de dégâts | 0.15 | `Project76Profile.exe+8014370` |  |
-| `fPoisonMaxDamageReduction` | Poison : baisse maximum de dégâts | 0.99 | `Project76Profile.exe+8014410` |  |
-| `fPoisonMaxDamageReduction_NORM` | Poison : baisse maximum normale de dégâts | 0.8 | `Project76Profile.exe+8014890` |  |
-| `fPoisonMinDamageReduction` | Poison : baisse minimum de dégâts | 0.01 | `Project76Profile.exe+8014430` |  |
-| `fPoisonMinDamageReduction_NORM` | Poison : baisse minimum normale de dégâts | 0.01 | `Project76Profile.exe+80148B0` |  |
+| `fPoisonDamageBase` | Dégâts de poison contre la résistance : valeur fixe ajoutée aux dégâts | 0 | `Project76Profile.exe+8014390` |  |
+| `fPoisonDamageFactor` | Dégâts de poison contre la résistance : importance des dégâts (plus grand = la résistance protège moins) | 0.15 | `Project76Profile.exe+8014370` |  |
+| `fPoisonMaxDamageReduction` | Dégâts de poison contre la résistance : réduction maximum (0,99 = 99 %) | 0.99 | `Project76Profile.exe+8014410` |  |
+| `fPoisonMaxDamageReduction_NORM` | Dégâts de poison, calcul « normalisé » (coupé par défaut) : réduction maximum | 0.8 | `Project76Profile.exe+8014890` |  |
+| `fPoisonMinDamageReduction` | Dégâts de poison contre la résistance : réduction minimum (0,01 = 1 %) | 0.01 | `Project76Profile.exe+8014430` |  |
+| `fPoisonMinDamageReduction_NORM` | Dégâts de poison, calcul « normalisé » (coupé par défaut) : réduction minimum | 0.01 | `Project76Profile.exe+80148B0` |  |
 | `fPowerArmorBeaconCooldownMs` | Armure assistée : temps de repos des repères, en millisecondes | 120 | `Project76Profile.exe+8019DB0` |  |
 | `fPowerArmorBrokenWeight` | Armure assistée : poids d'usure et réparation | 1 | `Project76Profile.exe+8019EF0` |  |
 | `fPowerArmorDamageOnDeathPenalty` | Armure assistée, dégâts : pénalité sur la mort | 0 | `Project76Profile.exe+8019DD0` | Peut-être |
@@ -31,33 +31,33 @@ Retour : [[Réglages - Armure et dégâts]]
 | `fPropModScaleWeapusAttackDamage` | Modification d'objet, facteur, armes : dégâts d'attaque | 1 | `Project76Profile.exe+7FE4E48` | Peut-être |
 | [[fRadiationHealthCurve]] | Forme de la perte de vie due aux radiations : 1 = régulière, plus grand = plus forte dès le début | 1 | `Project76Profile.exe+7FFF398` |  |
 | [[fRadiationHealthMin]] | Part de la vie maximum que les radiations ne peuvent pas retirer (0 = aucune) | 0 | `Project76Profile.exe+7FFF378` |  |
-| `fRadsArmorBase` | Radiations : armure de base | 0 | `Project76Profile.exe+80142F0` |  |
-| `fRadsArmorBase_NORM` | Radiations : armure de base normal | 51 | `Project76Profile.exe+80147B0` |  |
-| `fRadsArmorDmgReductionExp` | Radiations, armure, dégâts : expérience de baisse | 0.365 | `Project76Profile.exe+8014310` |  |
-| `fRadsArmorDmgReductionExp_NORM` | Radiations, armure, dégâts : expérience normale de baisse | 0.6377 | `Project76Profile.exe+80147D0` |  |
-| `fRadsArmorFactor` | Radiations : coefficient d'armure | 1 | `Project76Profile.exe+80142D0` |  |
-| `fRadsArmorFactor_NORM` | Radiations : coefficient normal d'armure | 1 | `Project76Profile.exe+8014790` |  |
-| `fRadsDamageBase` | Dégâts de base des radiations | 0 | `Project76Profile.exe+80142B0` |  |
-| `fRadsDamageFactor` | Radiations : coefficient de dégâts | 0.15 | `Project76Profile.exe+8014290` |  |
-| `fRadsMaxDamageReduction` | Radiations : baisse maximum de dégâts | 0.99 | `Project76Profile.exe+8014330` |  |
-| `fRadsMaxDamageReduction_NORM` | Radiations : baisse maximum normale de dégâts | 0.8 | `Project76Profile.exe+80147F0` |  |
-| `fRadsMinDamageReduction` | Radiations : baisse minimum de dégâts | 0.01 | `Project76Profile.exe+8014350` |  |
-| `fRadsMinDamageReduction_NORM` | Radiations : baisse minimum normale de dégâts | 0.01 | `Project76Profile.exe+8014810` |  |
+| `fRadsArmorBase` | Dégâts de radiations contre la résistance : résistance fixe ajoutée pour tous | 0 | `Project76Profile.exe+80142F0` |  |
+| `fRadsArmorBase_NORM` | Dégâts de radiations, calcul « normalisé » (coupé par défaut) : résistance fixe ajoutée pour tous | 51 | `Project76Profile.exe+80147B0` |  |
+| `fRadsArmorDmgReductionExp` | Dégâts de radiations contre la résistance : puissance du calcul dégâts ÷ résistance | 0.365 | `Project76Profile.exe+8014310` |  |
+| `fRadsArmorDmgReductionExp_NORM` | Dégâts de radiations, calcul « normalisé » (coupé par défaut) : puissance appliquée à la résistance | 0.6377 | `Project76Profile.exe+80147D0` |  |
+| `fRadsArmorFactor` | Dégâts de radiations contre la résistance : importance de la résistance (plus grand = mieux protégé) | 1 | `Project76Profile.exe+80142D0` |  |
+| `fRadsArmorFactor_NORM` | Dégâts de radiations, calcul « normalisé » (coupé par défaut) : importance de la résistance | 1 | `Project76Profile.exe+8014790` |  |
+| `fRadsDamageBase` | Dégâts de radiations contre la résistance : valeur fixe ajoutée aux dégâts | 0 | `Project76Profile.exe+80142B0` |  |
+| `fRadsDamageFactor` | Dégâts de radiations contre la résistance : importance des dégâts (plus grand = la résistance protège moins) | 0.15 | `Project76Profile.exe+8014290` |  |
+| `fRadsMaxDamageReduction` | Dégâts de radiations contre la résistance : réduction maximum (0,99 = 99 %) | 0.99 | `Project76Profile.exe+8014330` |  |
+| `fRadsMaxDamageReduction_NORM` | Dégâts de radiations, calcul « normalisé » (coupé par défaut) : réduction maximum | 0.8 | `Project76Profile.exe+80147F0` |  |
+| `fRadsMinDamageReduction` | Dégâts de radiations contre la résistance : réduction minimum (0,01 = 1 %) | 0.01 | `Project76Profile.exe+8014350` |  |
+| `fRadsMinDamageReduction_NORM` | Dégâts de radiations, calcul « normalisé » (coupé par défaut) : réduction minimum | 0.01 | `Project76Profile.exe+8014810` |  |
 | [[fReEquipArmorTime]] | « Re », équipement : durée d'armure | 1 | `Project76Profile.exe+7FFDAA8` |  |
 | `fRockitDamageBonusWeightMin` | Rockit Launcher, dégâts : poids minimum de bonus | 0 | `Project76Profile.exe+8011630` | Peut-être |
 | `fRockitDamageBonusWeightMult` | Rockit Launcher, dégâts, bonus : multiplicateur de poids | 0 | `Project76Profile.exe+8011610` | Peut-être |
-| `fShockArmorBase` | Électricité : armure de base | 0 | `Project76Profile.exe+8014210` |  |
-| `fShockArmorBase_NORM` | Électricité : armure de base normal | 51 | `Project76Profile.exe+8014710` |  |
-| `fShockArmorDmgReductionExp` | Électricité, armure, dégâts : expérience de baisse | 0.365 | `Project76Profile.exe+8014230` |  |
-| `fShockArmorDmgReductionExp_NORM` | Électricité, armure, dégâts : expérience normale de baisse | 0.6848 | `Project76Profile.exe+8014730` |  |
-| `fShockArmorFactor` | Électricité : coefficient d'armure | 1 | `Project76Profile.exe+80141F0` |  |
-| `fShockArmorFactor_NORM` | Électricité : coefficient normal d'armure | 1 | `Project76Profile.exe+80146F0` |  |
-| `fShockDamageBase` | Dégâts de base de l'électricité | 0 | `Project76Profile.exe+80141D0` |  |
-| `fShockDamageFactor` | Électricité : coefficient de dégâts | 0.15 | `Project76Profile.exe+80141B0` |  |
-| `fShockMaxDamageReduction` | Électricité : baisse maximum de dégâts | 0.99 | `Project76Profile.exe+8014250` |  |
-| `fShockMaxDamageReduction_NORM` | Électricité : baisse maximum normale de dégâts | 0.8 | `Project76Profile.exe+8014750` |  |
-| `fShockMinDamageReduction` | Électricité : baisse minimum de dégâts | 0.01 | `Project76Profile.exe+8014270` |  |
-| `fShockMinDamageReduction_NORM` | Électricité : baisse minimum normale de dégâts | 0.01 | `Project76Profile.exe+8014770` |  |
+| `fShockArmorBase` | Dégâts électriques contre la résistance : résistance fixe ajoutée pour tous | 0 | `Project76Profile.exe+8014210` |  |
+| `fShockArmorBase_NORM` | Dégâts électriques, calcul « normalisé » (coupé par défaut) : résistance fixe ajoutée pour tous | 51 | `Project76Profile.exe+8014710` |  |
+| `fShockArmorDmgReductionExp` | Dégâts électriques contre la résistance : puissance du calcul dégâts ÷ résistance | 0.365 | `Project76Profile.exe+8014230` |  |
+| `fShockArmorDmgReductionExp_NORM` | Dégâts électriques, calcul « normalisé » (coupé par défaut) : puissance appliquée à la résistance | 0.6848 | `Project76Profile.exe+8014730` |  |
+| `fShockArmorFactor` | Dégâts électriques contre la résistance : importance de la résistance (plus grand = mieux protégé) | 1 | `Project76Profile.exe+80141F0` |  |
+| `fShockArmorFactor_NORM` | Dégâts électriques, calcul « normalisé » (coupé par défaut) : importance de la résistance | 1 | `Project76Profile.exe+80146F0` |  |
+| `fShockDamageBase` | Dégâts électriques contre la résistance : valeur fixe ajoutée aux dégâts | 0 | `Project76Profile.exe+80141D0` |  |
+| `fShockDamageFactor` | Dégâts électriques contre la résistance : importance des dégâts (plus grand = la résistance protège moins) | 0.15 | `Project76Profile.exe+80141B0` |  |
+| `fShockMaxDamageReduction` | Dégâts électriques contre la résistance : réduction maximum (0,99 = 99 %) | 0.99 | `Project76Profile.exe+8014250` |  |
+| `fShockMaxDamageReduction_NORM` | Dégâts électriques, calcul « normalisé » (coupé par défaut) : réduction maximum | 0.8 | `Project76Profile.exe+8014750` |  |
+| `fShockMinDamageReduction` | Dégâts électriques contre la résistance : réduction minimum (0,01 = 1 %) | 0.01 | `Project76Profile.exe+8014270` |  |
+| `fShockMinDamageReduction_NORM` | Dégâts électriques, calcul « normalisé » (coupé par défaut) : réduction minimum | 0.01 | `Project76Profile.exe+8014770` |  |
 | `fStatsHealthLevelMult` | Statistiques, vie : multiplicateur de niveau | 0 | `Project76Profile.exe+8017EB0` | Peut-être |
 | `fStatsHealthStartMult` | Statistiques, vie : multiplicateur de début | 0 | `Project76Profile.exe+8017E90` | Peut-être |
 | `fSubsequentPowerAttackDelay` | « Subsequent » : délai d'attaque puissante | 2 | `Project76Profile.exe+805FCC0` | Peut-être |

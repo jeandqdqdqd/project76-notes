@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Crochetage : effet de chaque point de compétence sur la casse de l'épingle (plus solide, supposé)"
+role: "Crochetage : durée de vie de l'épingle ajoutée par point de compétence, avant le multiplicateur de la serrure"
 valeur: "0.005"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+801B9F8"
@@ -11,7 +11,7 @@ categorie: "Joueur"
 
 Système : [[Joueur]] · Catégorie : [[Réglages - Joueur]]
 
-Crochetage : effet de chaque point de compétence sur la casse de l'épingle (plus solide, supposé)
+Crochetage : durée de vie de l'épingle ajoutée par point de compétence, avant le multiplicateur de la serrure
 
 > **Vu dans le code** : lu dans [[sub_141586960]], à `0x141586960` dans IDA (touche **G**).
 

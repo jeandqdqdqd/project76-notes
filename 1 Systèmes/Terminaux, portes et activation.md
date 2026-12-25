@@ -9,6 +9,8 @@ Activer un objet, ouvrir une porte, crocheter et pirater.
 
 - [[RequestActivateRefMsg]]
 
+**Le calcul expliqué, avec un exemple :** [[Comment marche le crochetage]]
+
 ## Contenu
 
 - **Fonctions Papyrus** : [[Fonctions Papyrus - Meubles et activation|Meubles et activation]] (18), [[Fonctions Papyrus - Serrures et propriétaires|Serrures et propriétaires]] (17)

@@ -1,6 +1,6 @@
 ---
 type: "formule"
-role: "Réduction = 1 − ((A × dégâts + B) ÷ (C × armure + D)) puissance E, bornée. A à E viennent des données du jeu, donc ils ne sont pas dans l'exe."
+role: "Réduction = 1 − ((A × dégâts + B) ÷ (C × armure + D)) puissance E, bornée. A à E sont des réglages, choisis selon le type de dégâts."
 calcul: "Dégâts × (1 - Réduction)"
 categorie: "Armure et dégâts"
 certitude: "noms supposés"
@@ -9,7 +9,7 @@ certitude: "noms supposés"
 
 Système : [[Combat et armes]] · Catégorie : [[Formules - Armure et dégâts]]
 
-Réduction = 1 − ((A × dégâts + B) ÷ (C × armure + D)) puissance E, bornée. A à E viennent des données du jeu, donc ils ne sont pas dans l'exe.
+Réduction = 1 − ((A × dégâts + B) ÷ (C × armure + D)) puissance E, bornée. A à E sont des réglages, choisis selon le type de dégâts.
 
 ```text
 Dégâts × (1 - Réduction)
@@ -24,4 +24,15 @@ Dégâts × (1 - Réduction)
 
 ## Réglages utilisés
 
-- 
+Pour les dégâts physiques :
+
+- A : `fPhysicalDamageFactor` = 0,15
+- B : `fPhysicalDamageBase` = 0
+- C : `fPhysicalArmorFactor` = 1
+- D : `fPhysicalArmorBase` = 0
+- E : `fPhysicalArmorDmgReductionExp` = 0,365
+- Limites : `fPhysicalMinDamageReduction` = 0,01 et `fPhysicalMaxDamageReduction` = 0,99
+
+Les autres types ont les mêmes réglages, avec `Fire`, `Frost`, `Energy`, `Shock`, `Rads` ou `Poison` à la place de `Physical`. Le choix se fait dans `sub_14157C7A0`.
+
+Tout le trajet d'un coup : [[Comment marchent les dégâts]].

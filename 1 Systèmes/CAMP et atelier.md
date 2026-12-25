@@ -9,6 +9,8 @@ Construire, réparer, câbler et gérer son CAMP.
 
 - [[WorkshopNetwork.PlaceItemMessage|WorkshopNetwork::PlaceItemMessage]]
 
+**Le calcul expliqué, avec un exemple :** [[Comment marche le CAMP]]
+
 ## Contenu
 
 - **Classes** : [[Classes - Atelier et CAMP|Atelier et CAMP]] (67)

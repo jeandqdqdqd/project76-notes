@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Combat entre joueurs : multiplicateur en plus des armes"
+role: "Joueur contre joueur : multiplie les dégâts au-dessus de cette part"
 valeur: "1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8013AB0"
@@ -11,7 +11,9 @@ categorie: "Modes de jeu"
 
 Système : [[Événements et modes de jeu]] · Catégorie : [[Réglages - Modes de jeu]]
 
-Combat entre joueurs : multiplicateur en plus des armes
+Joueur contre joueur : multiplie les dégâts au-dessus de cette part
+
+> **Vu dans le code** : lu dans [[sub_14157AD00]], à `0x14157AD00` dans IDA (touche **G**).
 
 - Nom complet : `fPVPWeaponExtraMult`
 - Valeur dans le jeu : **1**

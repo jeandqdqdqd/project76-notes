@@ -7,6 +7,17 @@ Tout concerne `Project76Profile.exe`. Les adresses ne valent que pour cet exe.
 
 **Un mot inconnu ?** Structure, Papyrus, vtable… : tout est expliqué dans le [[Lexique]].
 
+## Comment ça marche ?
+
+Une fiche par sujet : tout le calcul, du début à la fin, avec un exemple chiffré.
+
+- **[[Comment marche la discrétion]]** : Pourquoi un PNJ te voit, t'entend, ou passe à côté de toi.
+- **[[Comment marche le VATS]]** : D'où vient le pourcentage affiché, et comment se charge un critique.
+- **[[Comment marchent les dégâts]]** : Le trajet d'un coup, de l'arme jusqu'à la barre de vie.
+- **[[Comment marche la persuasion]]** : La chance de réussir un choix de dialogue avec le Charisme.
+- **[[Comment marche le crochetage]]** : La bonne zone, la zone où la serrure tourne un peu, et la casse de l'épingle.
+- **[[Comment marche le CAMP]]** : Le prix du déplacement, la zone, le budget et les fils électriques.
+
 ## Chercher dans un tableau
 
 Le tableau des réglages contient ceux du VATS et ceux qu’un calcul utilise. Les autres sont dans [[Réglages - Combat|les listes par catégorie]].
@@ -61,6 +72,7 @@ Trie en cliquant sur une colonne, et change de catégorie avec le menu en haut �
 
 | Dossier | Contenu | Notes |
 |---|---|---|
+| 0 Comment ça marche | Les grands calculs expliqués, avec des exemples | 6 |
 | 0 Tableaux | Les tableaux à trier et à filtrer | 6 |
 | Mes notes | Tes propres découvertes | |
 | IA | Un index pour chercher vite, lisible par une IA | |

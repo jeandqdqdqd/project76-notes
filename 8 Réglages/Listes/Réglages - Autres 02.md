@@ -63,7 +63,7 @@ Retour : [[Réglages - Autres]]
 | [[fLeveledLockMult]] | Niveau : multiplicateur de verrouillage | 1.5 | `Project76Profile.exe+7FD3078` |  |
 | `fLidsFollowingEyesScale` | « Lids », suivi : échelle des yeux | -3 | `Project76Profile.exe+802BBF0` |  |
 | `fLoadingWheelScale` | Chargement : échelle de la roue | 2 | `Project76Profile.exe+8021460` | Peut-être |
-| [[fLockMaxAngle]] | Angle maximum de verrouillage | 90 | `Project76Profile.exe+8067EE0` |  |
+| [[fLockMaxAngle]] | Crochetage : angle à atteindre pour ouvrir la serrure, en degrés | 90 | `Project76Profile.exe+8067EE0` |  |
 | `fLockPickBreakBase` | Crochetage : usure et réparation de base | 0.05 | `Project76Profile.exe+7FFCD28` | Peut-être |
 | `fLockPickBreakMult` | Crochetage : multiplicateur d'usure et réparation | -0.001 | `Project76Profile.exe+7FFCD48` | Peut-être |
 | `fLockPickQualityBase` | Crochetage : la qualité d'image de base | 2 | `Project76Profile.exe+7FFCCE8` | Peut-être |
@@ -147,7 +147,7 @@ Retour : [[Réglages - Autres]]
 | `fPersJokeResp` | Personne, discours pour convaincre : réaction | -2 | `Project76Profile.exe+8016930` | Peut-être |
 | `fPersJokeStre` | Personne, discours pour convaincre : la force (S.P.E.C.I.A.L.) | 1 | `Project76Profile.exe+8016950` | Peut-être |
 | `fPersJokeWillp` | Personne, discours pour convaincre : la volonté | 2 | `Project76Profile.exe+8016990` | Peut-être |
-| [[fPickMaxAngle]] | Angle maximum de choix | 90 | `Project76Profile.exe+8067EA0` |  |
+| [[fPickMaxAngle]] | Crochetage : angle maximum de l'épingle de chaque côté, en degrés ; la bonne zone est tirée au hasard dedans | 90 | `Project76Profile.exe+8067EA0` |  |
 | `fPickNumBase` | Nombre de base de choix | 1 | `Project76Profile.exe+7FFCB88` | Peut-être |
 | `fPickNumMult` | Choix : multiplicateur de nombre | 0.1 | `Project76Profile.exe+7FFCBA8` | Peut-être |
 | `fPickSpring1` | Effet ressort de choix (n° 1) | 5 | `Project76Profile.exe+7FFCBC8` | Peut-être |

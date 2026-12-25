@@ -49,6 +49,7 @@ Il y a plus de 16 000 notes : la première ouverture peut être longue.
 
 | Dossier | Contenu | Notes |
 |---|---|---|
+| `0 Comment ça marche` | Discrétion, VATS, dégâts, persuasion, crochetage, C.A.M.P. : le calcul complet et un exemple | 6 |
 | `0 Tableaux` | Tableaux à trier et à filtrer | 6 |
 | `1 Systèmes` | Les grandes parties du jeu | 22 |
 | `2 Catégories` | Les listes par thème | 153 |
