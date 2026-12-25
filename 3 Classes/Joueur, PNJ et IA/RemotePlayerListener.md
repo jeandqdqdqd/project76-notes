@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "distant + joueur + écoute"
+role: "Est prévenu de ce que fait un autre joueur"
 parent: "IMultiActivateUser"
 categorie: "Joueur, PNJ et IA"
 vtable: "0x14633EDB0"
@@ -9,12 +9,12 @@ vtable: "0x14633EDB0"
 
 Système : [[PNJ et IA]] · Catégorie : [[Classes - Joueur, PNJ et IA]]
 
-distant + joueur + écoute
+Est prévenu de ce que fait un autre joueur.
 
 - Vtable IDA : `0x14633EDB0`
 - Vtable Cheat Engine : `Project76Profile.exe+633EDB0`
 - Fonctions dans la vtable : environ 6
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

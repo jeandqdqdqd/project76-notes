@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "petit + blocage + « allocator »"
+role: "Gère la mémoire du jeu"
 parent: "IMemoryStore"
 categorie: "Moteur (BS)"
 vtable: "0x146890E48"
@@ -9,12 +9,12 @@ vtable: "0x146890E48"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Moteur (BS)]]
 
-petit + blocage + « allocator »
+Gère la mémoire du jeu.
 
 - Vtable IDA : `0x146890E48`
 - Vtable Cheat Engine : `Project76Profile.exe+6890E48`
 - Fonctions dans la vtable : environ 7
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

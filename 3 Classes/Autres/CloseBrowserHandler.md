@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "proche/fermer + navigateur + gestion"
+role: "Réagit à : la fermeture du navigateur"
 parent: "CefV8Handler"
 categorie: "Autres"
 vtable: "0x146960030"
@@ -9,12 +9,12 @@ vtable: "0x146960030"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-proche/fermer + navigateur + gestion
+Réagit à : la fermeture du navigateur.
 
 - Vtable IDA : `0x146960030`
 - Vtable Cheat Engine : `Project76Profile.exe+6960030`
 - Fonctions dans la vtable : environ 1
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

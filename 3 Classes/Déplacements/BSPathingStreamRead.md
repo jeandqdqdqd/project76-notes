@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "déplacement + flux + « read »"
+role: "Lit ou enregistre un chemin"
 categorie: "Déplacements"
 vtable: "0x1461674B8"
 ---
@@ -8,12 +8,12 @@ vtable: "0x1461674B8"
 
 Système : [[Déplacements et téléportation]] · Catégorie : [[Classes - Déplacements]]
 
-déplacement + flux + « read »
+Lit ou enregistre un chemin.
 
 - Vtable IDA : `0x1461674B8`
 - Vtable Cheat Engine : `Project76Profile.exe+61674B8`
 - Fonctions dans la vtable : environ 20
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

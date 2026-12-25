@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« ragdoll » + « contact » + écoute + modificateur + « singleton »"
+role: "Gère le passage en ragdoll"
 categorie: "Moteur (BS)"
 vtable: "0x146847498"
 ---
@@ -8,12 +8,12 @@ vtable: "0x146847498"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Moteur (BS)]]
 
-« ragdoll » + « contact » + écoute + modificateur + « singleton »
+Gère le passage en ragdoll.
 
 - Vtable IDA : `0x146847498`
 - Vtable Cheat Engine : `Project76Profile.exe+6847498`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

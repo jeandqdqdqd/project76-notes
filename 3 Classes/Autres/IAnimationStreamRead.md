@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "animation + flux + « read »"
+role: "Une partie du système d'animation"
 categorie: "Autres"
 vtable: "0x145FB0F98"
 ---
@@ -8,12 +8,12 @@ vtable: "0x145FB0F98"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-animation + flux + « read »
+Une partie du système d'animation.
 
 - Vtable IDA : `0x145FB0F98`
 - Vtable Cheat Engine : `Project76Profile.exe+5FB0F98`
 - Fonctions dans la vtable : environ 16
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

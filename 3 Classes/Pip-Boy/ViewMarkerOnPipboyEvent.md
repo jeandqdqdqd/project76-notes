@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "vue + marqueur + actif/sur + Pip-Boy + événement"
+role: "Action de l'interface : choisir ou suivre un repère"
 parent: "TUIEventDispatcher<ViewMarkerOnPipboyEvent>"
 categorie: "Pip-Boy"
 vtable: "0x14633CFD8"
@@ -9,12 +9,12 @@ vtable: "0x14633CFD8"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Pip-Boy]]
 
-vue + marqueur + actif/sur + Pip-Boy + événement
+Action de l'interface : choisir ou suivre un repère.
 
 - Vtable IDA : `0x14633CFD8`
 - Vtable Cheat Engine : `Project76Profile.exe+633CFD8`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

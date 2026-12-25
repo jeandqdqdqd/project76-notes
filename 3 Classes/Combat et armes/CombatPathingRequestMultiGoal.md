@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "combat + déplacement + demande + « multi » + but"
+role: "Cherche ou suit un chemin pendant un combat"
 parent: "CombatPathingRequest"
 categorie: "Combat et armes"
 vtable: "0x146559C08"
@@ -9,12 +9,12 @@ vtable: "0x146559C08"
 
 Système : [[Combat et armes]] · Catégorie : [[Classes - Combat et armes]]
 
-combat + déplacement + demande + « multi » + but
+Cherche ou suit un chemin pendant un combat.
 
 - Vtable IDA : `0x146559C08`
 - Vtable Cheat Engine : `Project76Profile.exe+6559C08`
 - Fonctions dans la vtable : environ 23
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

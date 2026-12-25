@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "traitement + liste + obtenir + personnages + filtre"
+role: "Choisit quels personnages garder dans une recherche"
 categorie: "Joueur, PNJ et IA"
 vtable: "0x146375C58"
 aliases: ["ProcessLists::GetActorsFilter"]
@@ -9,12 +9,12 @@ aliases: ["ProcessLists::GetActorsFilter"]
 
 Système : [[PNJ et IA]] · Catégorie : [[Classes - Joueur, PNJ et IA]]
 
-traitement + liste + obtenir + personnages + filtre
+Choisit quels personnages garder dans une recherche.
 
 - Vtable IDA : `0x146375C58`
 - Vtable Cheat Engine : `Project76Profile.exe+6375C58`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

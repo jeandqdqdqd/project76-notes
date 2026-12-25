@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« gamebryo » + « sequence » + « generator »"
+role: "Joue une ancienne animation de modèle dans le graphe"
 parent: "hkbGenerator"
 categorie: "BGS"
 vtable: "0x146847210"
@@ -9,12 +9,12 @@ vtable: "0x146847210"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-« gamebryo » + « sequence » + « generator »
+Joue une ancienne animation de modèle dans le graphe.
 
 - Vtable IDA : `0x146847210`
 - Vtable Cheat Engine : `Project76Profile.exe+6847210`
 - Fonctions dans la vtable : environ 28
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

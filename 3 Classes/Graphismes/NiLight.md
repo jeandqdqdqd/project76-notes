@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "lumière/léger"
+role: "Moteur graphique : la base des lumières"
 parent: "NiAVObject"
 categorie: "Graphismes"
 vtable: "0x146CCED40"
@@ -9,12 +9,12 @@ vtable: "0x146CCED40"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-lumière/léger
+Moteur graphique : la base des lumières.
 
 - Vtable IDA : `0x146CCED40`
 - Vtable Cheat Engine : `Project76Profile.exe+6CCED40`
 - Fonctions dans la vtable : environ 65
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

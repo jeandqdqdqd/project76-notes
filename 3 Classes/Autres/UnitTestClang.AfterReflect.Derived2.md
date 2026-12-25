@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« unit » + test + « clang » + après + « reflect » + « derived »"
+role: "Une classe de test : elle ne sert pas au jeu"
 parent: "UnitTestClang::AfterReflect::BaseVtable"
 categorie: "Autres"
 vtable: "0x1467E0700"
@@ -10,12 +10,12 @@ aliases: ["UnitTestClang::AfterReflect::Derived2"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« unit » + test + « clang » + après + « reflect » + « derived »
+Une classe de test : elle ne sert pas au jeu.
 
 - Vtable IDA : `0x1467E0700`
 - Vtable Cheat Engine : `Project76Profile.exe+67E0700`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

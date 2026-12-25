@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "monture + « dismount » + fin + gestion"
+role: "Réagit à : la fin de montée ou de descente d'une monture"
 parent: "IHandlerFunctor<Actor>"
 categorie: "Autres"
 vtable: "0x1464E2D68"
@@ -9,12 +9,12 @@ vtable: "0x1464E2D68"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-monture + « dismount » + fin + gestion
+Réagit à : la fin de montée ou de descente d'une monture.
 
 - Vtable IDA : `0x1464E2D68`
 - Vtable Cheat Engine : `Project76Profile.exe+64E2D68`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

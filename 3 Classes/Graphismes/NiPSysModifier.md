@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« sys » + modificateur"
+role: "Met à jour les particules à chaque image"
 parent: "NiObject"
 categorie: "Graphismes"
 vtable: "0x146CDBDE0"
@@ -9,12 +9,12 @@ vtable: "0x146CDBDE0"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-« sys » + modificateur
+Met à jour les particules à chaque image.
 
 - Vtable IDA : `0x146CDBDE0`
 - Vtable Cheat Engine : `Project76Profile.exe+6CDBDE0`
 - Fonctions dans la vtable : environ 51
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

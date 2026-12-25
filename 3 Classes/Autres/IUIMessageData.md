@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« iui » + message + données"
+role: "Transporte des données entre le jeu et les menus"
 parent: "UIMessage"
 categorie: "Autres"
 vtable: "0x145FF9D70"
@@ -9,12 +9,12 @@ vtable: "0x145FF9D70"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« iui » + message + données
+Transporte des données entre le jeu et les menus.
 
 - Vtable IDA : `0x145FF9D70`
 - Vtable Cheat Engine : `Project76Profile.exe+5FF9D70`
 - Fonctions dans la vtable : environ 4
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

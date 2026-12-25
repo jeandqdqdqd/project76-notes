@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "IA + monde + lieu + point + rayon"
+role: "Un lieu utilisé par l'IA : point, zone ou intérieur"
 parent: "BGSTypedItem<BGSAIWorldLocationPointRadius>"
 categorie: "BGS"
 vtable: "0x145E47BE0"
@@ -9,12 +9,12 @@ vtable: "0x145E47BE0"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-IA + monde + lieu + point + rayon
+Un lieu utilisé par l'IA : point, zone ou intérieur.
 
 - Vtable IDA : `0x145E47BE0`
 - Vtable Cheat Engine : `Project76Profile.exe+5E47BE0`
 - Fonctions dans la vtable : environ 28
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

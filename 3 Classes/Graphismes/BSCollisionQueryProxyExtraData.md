@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "collision + requête + remplaçant + donnée ajoutée + données"
+role: "Garde les objets touchés par un rayon ou un test de contact"
 parent: "NiExtraData"
 categorie: "Graphismes"
 vtable: "0x1469727E8"
@@ -9,12 +9,12 @@ vtable: "0x1469727E8"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-collision + requête + remplaçant + donnée ajoutée + données
+Garde les objets touchés par un rayon ou un test de contact.
 
 - Vtable IDA : `0x1469727E8`
 - Vtable Cheat Engine : `Project76Profile.exe+69727E8`
 - Fonctions dans la vtable : environ 50
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

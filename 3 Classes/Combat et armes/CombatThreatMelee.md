@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "combat + menace + corps à corps"
+role: "Un danger à éviter : explosion, tir, mêlée"
 parent: "CombatThreat"
 categorie: "Combat et armes"
 vtable: "0x146527920"
@@ -9,12 +9,12 @@ vtable: "0x146527920"
 
 Système : [[Combat et armes]] · Catégorie : [[Classes - Combat et armes]]
 
-combat + menace + corps à corps
+Un danger à éviter : explosion, tir, mêlée.
 
 - Vtable IDA : `0x146527920`
 - Vtable Cheat Engine : `Project76Profile.exe+6527920`
 - Fonctions dans la vtable : environ 11
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "Pip-Boy + atouts + données"
+role: "Données envoyées au Pip-Boy : les atouts"
 parent: "PipboyDataGroup"
 categorie: "Pip-Boy"
 vtable: "0x14636A2D0"
@@ -9,12 +9,12 @@ vtable: "0x14636A2D0"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Pip-Boy]]
 
-Pip-Boy + atouts + données
+Données envoyées au Pip-Boy : les atouts.
 
 - Vtable IDA : `0x14636A2D0`
 - Vtable Cheat Engine : `Project76Profile.exe+636A2D0`
 - Fonctions dans la vtable : environ 5
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "donnée ajoutée + « reflected » + objet placé"
+role: "Donnée ajoutée à un objet : ses reflets ou sa déformation d'image"
 parent: "BSExtraData"
 categorie: "Données ajoutées (Extra)"
 vtable: "0x145E9ABE0"
@@ -9,12 +9,12 @@ vtable: "0x145E9ABE0"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - Données ajoutées (Extra)]]
 
-donnée ajoutée + « reflected » + objet placé
+Donnée ajoutée à un objet : ses reflets ou sa déformation d'image.
 
 - Vtable IDA : `0x145E9ABE0`
 - Vtable Cheat Engine : `Project76Profile.exe+5E9ABE0`
 - Fonctions dans la vtable : environ 8
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

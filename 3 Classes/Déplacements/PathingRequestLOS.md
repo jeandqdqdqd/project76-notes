@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "déplacement + demande + ligne de vue"
+role: "Cherche un endroit d'où voir la cible"
 parent: "PathingRequest"
 categorie: "Déplacements"
 vtable: "0x146175738"
@@ -9,12 +9,12 @@ vtable: "0x146175738"
 
 Système : [[Déplacements et téléportation]] · Catégorie : [[Classes - Déplacements]]
 
-déplacement + demande + ligne de vue
+Cherche un endroit d'où voir la cible.
 
 - Vtable IDA : `0x146175738`
 - Vtable Cheat Engine : `Project76Profile.exe+6175738`
 - Fonctions dans la vtable : environ 13
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

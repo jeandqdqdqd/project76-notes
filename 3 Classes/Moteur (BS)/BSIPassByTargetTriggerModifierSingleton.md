@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "passe + par + cible + déclencheur/gâchette + modificateur + « singleton »"
+role: "Corrige une animation dans le graphe de comportement"
 categorie: "Moteur (BS)"
 vtable: "0x146847468"
 ---
@@ -8,12 +8,12 @@ vtable: "0x146847468"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Moteur (BS)]]
 
-passe + par + cible + déclencheur/gâchette + modificateur + « singleton »
+Corrige une animation dans le graphe de comportement.
 
 - Vtable IDA : `0x146847468`
 - Vtable Cheat Engine : `Project76Profile.exe+6847468`
 - Fonctions dans la vtable : environ 4
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

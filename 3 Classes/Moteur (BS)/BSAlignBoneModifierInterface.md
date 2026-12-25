@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "aligner + os + modificateur + « interface »"
+role: "Ajuste des os : pieds, mains, regard"
 parent: "BSIAlignBoneModifierSingleton"
 categorie: "Moteur (BS)"
 vtable: "0x1461ADD30"
@@ -9,12 +9,12 @@ vtable: "0x1461ADD30"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Moteur (BS)]]
 
-aligner + os + modificateur + « interface »
+Ajuste des os : pieds, mains, regard.
 
 - Vtable IDA : `0x1461ADD30`
 - Vtable Cheat Engine : `Project76Profile.exe+61ADD30`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "magie/effets + objet"
+role: "La base de tout ce qui porte des effets : sort, chem, enchantement"
 parent: "TESBoundObject"
 categorie: "Autres fiches du jeu"
 vtable: "0x145E7D878"
@@ -9,12 +9,12 @@ vtable: "0x145E7D878"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - Autres fiches du jeu]]
 
-magie/effets + objet
+La base de tout ce qui porte des effets : sort, chem, enchantement.
 
 - Vtable IDA : `0x145E7D878`
 - Vtable Cheat Engine : `Project76Profile.exe+5E7D878`
 - Fonctions dans la vtable : environ 161
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

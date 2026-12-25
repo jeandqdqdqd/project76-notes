@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "bouton + « hint » + données + avec + « clone »"
+role: "Les touches montrées en bas des menus"
 parent: "ButtonHintData"
 categorie: "Autres"
 vtable: "0x1463238B8"
@@ -9,12 +9,12 @@ vtable: "0x1463238B8"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-bouton + « hint » + données + avec + « clone »
+Les touches montrées en bas des menus.
 
 - Vtable IDA : `0x1463238B8`
 - Vtable Cheat Engine : `Project76Profile.exe+63238B8`
 - Fonctions dans la vtable : environ 1
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

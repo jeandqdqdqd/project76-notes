@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« precipitation »"
+role: "Un élément du ciel : soleil, lune, étoiles, nuages, air ou pluie"
 categorie: "Autres"
 vtable: "0x1460772A8"
 ---
@@ -8,12 +8,12 @@ vtable: "0x1460772A8"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« precipitation »
+Un élément du ciel : soleil, lune, étoiles, nuages, air ou pluie.
 
 - Vtable IDA : `0x1460772A8`
 - Vtable Cheat Engine : `Project76Profile.exe+60772A8`
 - Fonctions dans la vtable : environ 1
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

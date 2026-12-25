@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "navigation + modèle 3D + recherche + apparition + point + carte"
+role: "Cherche des points d'apparition"
 parent: "modèle C++"
 categorie: "Déplacements"
 vtable: "0x145F25D28"
@@ -9,12 +9,12 @@ vtable: "0x145F25D28"
 
 Système : [[Déplacements et téléportation]] · Catégorie : [[Classes - Déplacements]]
 
-navigation + modèle 3D + recherche + apparition + point + carte
+Cherche des points d'apparition.
 
 - Vtable IDA : `0x145F25D28`
 - Vtable Cheat Engine : `Project76Profile.exe+5F25D28`
 - Fonctions dans la vtable : environ 1
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

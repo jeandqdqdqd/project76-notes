@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "arme + enchantement + contrôleur"
+role: "Anime une partie d'un modèle"
 parent: "ReferenceEffectController"
 categorie: "Combat et armes"
 vtable: "0x14637AD38"
@@ -9,12 +9,12 @@ vtable: "0x14637AD38"
 
 Système : [[Combat et armes]] · Catégorie : [[Classes - Combat et armes]]
 
-arme + enchantement + contrôleur
+Anime une partie d'un modèle.
 
 - Vtable IDA : `0x14637AD38`
 - Vtable Cheat Engine : `Project76Profile.exe+637AD38`
 - Fonctions dans la vtable : environ 36
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

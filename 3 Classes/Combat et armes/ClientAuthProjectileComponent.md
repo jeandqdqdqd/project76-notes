@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "client + « auth » + projectile + composant"
+role: "Une partie des données d'un objet, partagée ou mise à jour par le réseau"
 parent: "ActorProjectileSnapshotComponent"
 categorie: "Combat et armes"
 vtable: "0x1463BB760"
@@ -9,12 +9,12 @@ vtable: "0x1463BB760"
 
 Système : [[Combat et armes]] · Catégorie : [[Classes - Combat et armes]]
 
-client + « auth » + projectile + composant
+Une partie des données d'un objet, partagée ou mise à jour par le réseau.
 
 - Vtable IDA : `0x1463BB760`
 - Vtable Cheat Engine : `Project76Profile.exe+63BB760`
 - Fonctions dans la vtable : environ 19
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "chemin + état envoyé au réseau + données"
+role: "Réseau : une partie de l'état d'un objet, envoyée par le serveur"
 parent: "MovementPathSnapshot"
 categorie: "Réseau et serveur"
 vtable: "0x1463A4400"
@@ -9,12 +9,12 @@ vtable: "0x1463A4400"
 
 Système : [[Réseau et serveur]] · Catégorie : [[Classes - Réseau et serveur]]
 
-chemin + état envoyé au réseau + données
+Réseau : une partie de l'état d'un objet, envoyée par le serveur.
 
 - Vtable IDA : `0x1463A4400`
 - Vtable Cheat Engine : `Project76Profile.exe+63A4400`
 - Fonctions dans la vtable : environ 1
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

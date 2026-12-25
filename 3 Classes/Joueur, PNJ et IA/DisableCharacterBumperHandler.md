@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "désactiver + personnage + « bumper » + gestion"
+role: "Réagit à : la zone qui pousse les autres personnages"
 parent: "IHandlerFunctor<Actor>"
 categorie: "Joueur, PNJ et IA"
 vtable: "0x1464E2DE8"
@@ -9,12 +9,12 @@ vtable: "0x1464E2DE8"
 
 Système : [[PNJ et IA]] · Catégorie : [[Classes - Joueur, PNJ et IA]]
 
-désactiver + personnage + « bumper » + gestion
+Réagit à : la zone qui pousse les autres personnages.
 
 - Vtable IDA : `0x1464E2DE8`
 - Vtable Cheat Engine : `Project76Profile.exe+64E2DE8`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

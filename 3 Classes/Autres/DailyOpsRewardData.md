@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« daily » + « ops » + récompense + données"
+role: "Le résultat d'une opération quotidienne : rang et récompenses"
 parent: "IUIDataPayload"
 categorie: "Autres"
 vtable: "0x14625D220"
@@ -9,12 +9,12 @@ vtable: "0x14625D220"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« daily » + « ops » + récompense + données
+Le résultat d'une opération quotidienne : rang et récompenses.
 
 - Vtable IDA : `0x14625D220`
 - Vtable Cheat Engine : `Project76Profile.exe+625D220`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

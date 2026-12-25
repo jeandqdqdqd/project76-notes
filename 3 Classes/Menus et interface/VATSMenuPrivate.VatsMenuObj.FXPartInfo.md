@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "VATS + menu + « private » + objet + « fx » + partie + information"
+role: "Relie le VATS à son affichage : parties du corps et chances de toucher"
 parent: "BSGFxDisplayObject"
 categorie: "Menus et interface"
 vtable: "0x14635AFF0"
@@ -10,12 +10,12 @@ aliases: ["VATSMenuPrivate::VatsMenuObj::FXPartInfo"]
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Menus et interface]]
 
-VATS + menu + « private » + objet + « fx » + partie + information
+Relie le VATS à son affichage : parties du corps et chances de toucher.
 
 - Vtable IDA : `0x14635AFF0`
 - Vtable Cheat Engine : `Project76Profile.exe+635AFF0`
 - Fonctions dans la vtable : environ 1
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

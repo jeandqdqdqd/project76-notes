@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« intersector »"
+role: "Moteur graphique : un test de contact entre deux formes simples"
 categorie: "Graphismes"
 vtable: "0x146CC7548"
 ---
@@ -8,12 +8,12 @@ vtable: "0x146CC7548"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-« intersector »
+Moteur graphique : un test de contact entre deux formes simples.
 
 - Vtable IDA : `0x146CC7548`
 - Vtable Cheat Engine : `Project76Profile.exe+6CC7548`
 - Fonctions dans la vtable : environ 5
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

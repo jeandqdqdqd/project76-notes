@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« gamebryo » + « sequence » + « generator » + support + « singleton »"
+role: "Produit ou choisit une animation dans le graphe de comportement"
 categorie: "Autres"
 vtable: "0x146196390"
 ---
@@ -8,12 +8,12 @@ vtable: "0x146196390"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« gamebryo » + « sequence » + « generator » + support + « singleton »
+Produit ou choisit une animation dans le graphe de comportement.
 
 - Vtable IDA : `0x146196390`
 - Vtable Cheat Engine : `Project76Profile.exe+6196390`
 - Fonctions dans la vtable : environ 4
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

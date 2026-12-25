@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "double + lancer + données"
+role: "Les effets d'un sort à deux mains (reste de Skyrim)"
 parent: "TESBoundObject"
 categorie: "BGS"
 vtable: "0x145E795F8"
@@ -9,12 +9,12 @@ vtable: "0x145E795F8"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-double + lancer + données
+Les effets d'un sort à deux mains (reste de Skyrim).
 
 - Vtable IDA : `0x145E795F8`
 - Vtable Cheat Engine : `Project76Profile.exe+5E795F8`
 - Fonctions dans la vtable : environ 132
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "sauvegarde + chargement + magie/effets + lanceur + parcours"
+role: "Cherche ou parcourt des effets magiques"
 categorie: "Effets et atouts"
 vtable: "0x1464A8A10"
 ---
@@ -8,12 +8,12 @@ vtable: "0x1464A8A10"
 
 Système : [[Perks, magie et effets]] · Catégorie : [[Classes - Effets et atouts]]
 
-sauvegarde + chargement + magie/effets + lanceur + parcours
+Cherche ou parcourt des effets magiques.
 
 - Vtable IDA : `0x1464A8A10`
 - Vtable Cheat Engine : `Project76Profile.exe+64A8A10`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

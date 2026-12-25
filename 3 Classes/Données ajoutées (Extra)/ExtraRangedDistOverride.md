@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "donnée ajoutée + à distance + distance + remplacer"
+role: "Donnée ajoutée à un objet : la distance de tir remplacée"
 parent: "BSExtraData"
 categorie: "Données ajoutées (Extra)"
 vtable: "0x145E9BAA8"
@@ -9,12 +9,12 @@ vtable: "0x145E9BAA8"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - Données ajoutées (Extra)]]
 
-donnée ajoutée + à distance + distance + remplacer
+Donnée ajoutée à un objet : la distance de tir remplacée.
 
 - Vtable IDA : `0x145E9BAA8`
 - Vtable Cheat Engine : `Project76Profile.exe+5E9BAA8`
 - Fonctions dans la vtable : environ 8
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

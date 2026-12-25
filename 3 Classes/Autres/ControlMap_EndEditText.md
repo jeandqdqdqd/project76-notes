@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "contrôle + carte + fin + « edit » + texte"
+role: "Action de l'interface : commencer ou finir la saisie d'un texte"
 parent: "TUIEventDispatcher<ControlMap_EndEditText>"
 categorie: "Autres"
 vtable: "0x1462ED648"
@@ -9,12 +9,12 @@ vtable: "0x1462ED648"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-contrôle + carte + fin + « edit » + texte
+Action de l'interface : commencer ou finir la saisie d'un texte.
 
 - Vtable IDA : `0x1462ED648`
 - Vtable Cheat Engine : `Project76Profile.exe+62ED648`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

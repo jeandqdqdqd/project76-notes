@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« lobby » + membre + message + « send » + « revoke » + permission + touche/clé + résultat"
+role: "Gère le salon : invitations, équipe et permissions"
 parent: "LobbyMemberMessages::LobbyMessage"
 categorie: "Autres"
 vtable: "0x146234118"
@@ -10,12 +10,12 @@ aliases: ["LobbyMemberMessages::SendRevokePermissionsKeyResultLobbyMessage"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« lobby » + membre + message + « send » + « revoke » + permission + touche/clé + résultat
+Gère le salon : invitations, équipe et permissions.
 
 - Vtable IDA : `0x146234118`
 - Vtable Cheat Engine : `Project76Profile.exe+6234118`
 - Fonctions dans la vtable : environ 4
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

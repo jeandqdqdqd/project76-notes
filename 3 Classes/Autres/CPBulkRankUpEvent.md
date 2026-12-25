@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« cp » + « bulk » + rang + haut + événement"
+role: "Action de l'interface : acheter des rangs de saison"
 parent: "TUIEventDispatcher<CPBulkRankUpEvent>"
 categorie: "Autres"
 vtable: "0x14624CE70"
@@ -9,12 +9,12 @@ vtable: "0x14624CE70"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« cp » + « bulk » + rang + haut + événement
+Action de l'interface : acheter des rangs de saison.
 
 - Vtable IDA : `0x14624CE70`
 - Vtable Cheat Engine : `Project76Profile.exe+624CE70`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

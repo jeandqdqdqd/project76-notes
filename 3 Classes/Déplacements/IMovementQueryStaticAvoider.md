@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "mouvement + requête + fixe + « avoider »"
+role: "Évite les personnages ou les obstacles pendant le déplacement"
 parent: "IMovementInterface"
 categorie: "Déplacements"
 vtable: "0x146C11F68"
@@ -9,12 +9,12 @@ vtable: "0x146C11F68"
 
 Système : [[Déplacements et téléportation]] · Catégorie : [[Classes - Déplacements]]
 
-mouvement + requête + fixe + « avoider »
+Évite les personnages ou les obstacles pendant le déplacement.
 
 - Vtable IDA : `0x146C11F68`
 - Vtable Cheat Engine : `Project76Profile.exe+6C11F68`
 - Fonctions dans la vtable : environ 4
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

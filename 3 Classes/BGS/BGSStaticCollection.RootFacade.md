@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "fixe + « collection » + « root » + « facade »"
+role: "Plusieurs décors réunis en un seul (SCOL)"
 parent: "BSFadeNode"
 categorie: "BGS"
 vtable: "0x145F66150"
@@ -10,12 +10,12 @@ aliases: ["BGSStaticCollection::RootFacade"]
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-fixe + « collection » + « root » + « facade »
+Plusieurs décors réunis en un seul (SCOL).
 
 - Vtable IDA : `0x145F66150`
 - Vtable Cheat Engine : `Project76Profile.exe+5F66150`
 - Fonctions dans la vtable : environ 78
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

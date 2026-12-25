@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "plateforme + réseau + « async » + demande + base"
+role: "Une demande au compte Bethesda.net, ou sa réponse"
 categorie: "Moteur (BS)"
 vtable: "0x146893DD0"
 aliases: ["BSPlatform::BNetAsyncRequestBase"]
@@ -9,12 +9,12 @@ aliases: ["BSPlatform::BNetAsyncRequestBase"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Moteur (BS)]]
 
-plateforme + réseau + « async » + demande + base
+Une demande au compte Bethesda.net, ou sa réponse.
 
 - Vtable IDA : `0x146893DD0`
 - Vtable Cheat Engine : `Project76Profile.exe+6893DD0`
 - Fonctions dans la vtable : environ 1
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

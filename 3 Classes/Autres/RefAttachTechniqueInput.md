@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "objet placé + attacher + « technique » + entrée"
+role: "Fixe un élément sur un modèle : pièce d'arme, effet, objet"
 parent: "BSAttachTechniques::AttachTechniqueInput"
 categorie: "Autres"
 vtable: "0x1463715F8"
@@ -9,12 +9,12 @@ vtable: "0x1463715F8"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-objet placé + attacher + « technique » + entrée
+Fixe un élément sur un modèle : pièce d'arme, effet, objet.
 
 - Vtable IDA : `0x1463715F8`
 - Vtable Cheat Engine : `Project76Profile.exe+63715F8`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "arme + « swing » + gestion"
+role: "Réagit à : le coup de mêlée"
 parent: "IHandlerFunctor<Actor>"
 categorie: "Combat et armes"
 vtable: "0x1464E2488"
@@ -9,12 +9,12 @@ vtable: "0x1464E2488"
 
 Système : [[Combat et armes]] · Catégorie : [[Classes - Combat et armes]]
 
-arme + « swing » + gestion
+Réagit à : le coup de mêlée.
 
 - Vtable IDA : `0x1464E2488`
 - Vtable Cheat Engine : `Project76Profile.exe+64E2488`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

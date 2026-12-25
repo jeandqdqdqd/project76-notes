@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "objectif + « flare » + « sprite » + rendu graphique + données"
+role: "Une image de l'éblouissement de l'objectif"
 parent: "NiRefObject"
 categorie: "Graphismes"
 vtable: "0x145F5A790"
@@ -9,12 +9,12 @@ vtable: "0x145F5A790"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-objectif + « flare » + « sprite » + rendu graphique + données
+Une image de l'éblouissement de l'objectif.
 
 - Vtable IDA : `0x145F5A790`
 - Vtable Cheat Engine : `Project76Profile.exe+5F5A790`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

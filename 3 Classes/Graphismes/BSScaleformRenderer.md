@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« scaleform » + « renderer »"
+role: "Dessine les menus Scaleform"
 parent: "BSTEventSource<SFRendererInitializedEvent>"
 categorie: "Graphismes"
 vtable: "0x146A54C28"
@@ -9,12 +9,12 @@ vtable: "0x146A54C28"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-« scaleform » + « renderer »
+Dessine les menus Scaleform.
 
 - Vtable IDA : `0x146A54C28`
 - Vtable Cheat Engine : `Project76Profile.exe+6A54C28`
 - Fonctions dans la vtable : environ 1
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

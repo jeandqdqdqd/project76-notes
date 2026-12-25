@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "comportement d'IA + garde + en cours + état"
+role: "Comportement de PNJ : garde un endroit (état en cours)"
 parent: "BGSTypedItem<BGSProcedureGuardExecState>"
 categorie: "BGS"
 vtable: "0x146154AD0"
@@ -9,12 +9,12 @@ vtable: "0x146154AD0"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-comportement d'IA + garde + en cours + état
+Comportement de PNJ : garde un endroit (état en cours).
 
 - Vtable IDA : `0x146154AD0`
 - Vtable Cheat Engine : `Project76Profile.exe+6154AD0`
 - Fonctions dans la vtable : environ 9
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

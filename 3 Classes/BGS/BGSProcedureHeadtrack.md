@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "comportement d'IA + « headtrack »"
+role: "Comportement de PNJ : suit une cible du regard"
 parent: "BGSProcedureTyped<BGSProcedureBase>"
 categorie: "BGS"
 vtable: "0x145E49D98"
@@ -9,12 +9,12 @@ vtable: "0x145E49D98"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-comportement d'IA + « headtrack »
+Comportement de PNJ : suit une cible du regard.
 
 - Vtable IDA : `0x145E49D98`
 - Vtable Cheat Engine : `Project76Profile.exe+5E49D98`
 - Fonctions dans la vtable : environ 36
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "mouvement + requête + chemin + « following » + nœud + parcours"
+role: "Fait suivre son chemin à un personnage"
 categorie: "Déplacements"
 vtable: "0x146C0E7A8"
 aliases: ["IMovementQueryPathFollowing::INodeVisitor"]
@@ -9,12 +9,12 @@ aliases: ["IMovementQueryPathFollowing::INodeVisitor"]
 
 Système : [[Déplacements et téléportation]] · Catégorie : [[Classes - Déplacements]]
 
-mouvement + requête + chemin + « following » + nœud + parcours
+Fait suivre son chemin à un personnage.
 
 - Vtable IDA : `0x146C0E7A8`
 - Vtable Cheat Engine : `Project76Profile.exe+6C0E7A8`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

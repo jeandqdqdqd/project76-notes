@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "légendaire + objet"
+role: "Un objet légendaire à créer (LGDI)"
 parent: "TESBoundObject"
 categorie: "BGS"
 vtable: "0x145F59898"
@@ -9,12 +9,12 @@ vtable: "0x145F59898"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-légendaire + objet
+Un objet légendaire à créer (LGDI).
 
 - Vtable IDA : `0x145F59898`
 - Vtable Cheat Engine : `Project76Profile.exe+5F59898`
 - Fonctions dans la vtable : environ 132
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

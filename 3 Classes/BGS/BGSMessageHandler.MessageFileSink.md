@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "message + gestion + fichier + « sink »"
+role: "Reçoit les avertissements du jeu"
 parent: "modèle C++"
 categorie: "BGS"
 vtable: "0x145E61C30"
@@ -10,12 +10,12 @@ aliases: ["BGSMessageHandler::MessageFileSink"]
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-message + gestion + fichier + « sink »
+Reçoit les avertissements du jeu.
 
 - Vtable IDA : `0x145E61C30`
 - Vtable Cheat Engine : `Project76Profile.exe+5E61C30`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

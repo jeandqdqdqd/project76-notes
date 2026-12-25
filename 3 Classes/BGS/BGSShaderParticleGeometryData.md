@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "shader graphique + particule + géométrie + données"
+role: "La pluie ou la neige (SPGD)"
 parent: "TESForm"
 categorie: "BGS"
 vtable: "0x145F95D48"
@@ -9,12 +9,12 @@ vtable: "0x145F95D48"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-shader graphique + particule + géométrie + données
+La pluie ou la neige (SPGD).
 
 - Vtable IDA : `0x145F95D48`
 - Vtable Cheat Engine : `Project76Profile.exe+5F95D48`
 - Fonctions dans la vtable : environ 90
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

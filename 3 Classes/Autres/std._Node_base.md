@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« std » + nœud + base"
+role: "Un morceau d'expression régulière (recherche de texte), de la bibliothèque C++"
 categorie: "Autres"
 vtable: "0x145FF9C60"
 aliases: ["std::_Node_base"]
@@ -9,12 +9,12 @@ aliases: ["std::_Node_base"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« std » + nœud + base
+Un morceau d'expression régulière (recherche de texte), de la bibliothèque C++.
 
 - Vtable IDA : `0x145FF9C60`
 - Vtable Cheat Engine : `Project76Profile.exe+5FF9C60`
 - Fonctions dans la vtable : environ 1
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

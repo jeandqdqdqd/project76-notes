@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "image + espace + modificateur + en cours + flou d'arrière-plan"
+role: "Effet d'image : le flou de profondeur (arrière-plan flou)"
 parent: "ImageSpaceModifierInstanceTemp"
 categorie: "Graphismes"
 vtable: "0x145F97ED8"
@@ -9,12 +9,12 @@ vtable: "0x145F97ED8"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-image + espace + modificateur + en cours + flou d'arrière-plan
+Effet d'image : le flou de profondeur (arrière-plan flou).
 
 - Vtable IDA : `0x145F97ED8`
 - Vtable Cheat Engine : `Project76Profile.exe+5F97ED8`
 - Fonctions dans la vtable : environ 50
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

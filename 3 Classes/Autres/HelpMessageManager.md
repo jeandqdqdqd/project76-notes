@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "aide + message + gestion"
+role: "Gère les messages d'aide"
 parent: "BSTSingletonSDM<HelpMessageManager>"
 categorie: "Autres"
 vtable: "0x146398D88"
@@ -9,12 +9,12 @@ vtable: "0x146398D88"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-aide + message + gestion
+Gère les messages d'aide.
 
 - Vtable IDA : `0x146398D88`
 - Vtable Cheat Engine : `Project76Profile.exe+6398D88`
 - Fonctions dans la vtable : environ 1
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "test/débogage + traitement + mémoire + « problem » + superposition"
+role: "Affiche des informations de test à l'écran"
 parent: "BSGUIOverlay"
 categorie: "Joueur, PNJ et IA"
 vtable: "0x14621CF10"
@@ -9,12 +9,12 @@ vtable: "0x14621CF10"
 
 Système : [[PNJ et IA]] · Catégorie : [[Classes - Joueur, PNJ et IA]]
 
-test/débogage + traitement + mémoire + « problem » + superposition
+Affiche des informations de test à l'écran.
 
 - Vtable IDA : `0x14621CF10`
 - Vtable Cheat Engine : `Project76Profile.exe+621CF10`
 - Fonctions dans la vtable : environ 10
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

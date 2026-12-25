@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "flèche + projectile"
+role: "Une flèche ou un carreau en vol"
 parent: "MissileProjectile"
 categorie: "Personnages et objets placés"
 vtable: "0x1464EAE10"
@@ -9,12 +9,12 @@ vtable: "0x1464EAE10"
 
 Système : [[PNJ et IA]] · Catégorie : [[Classes - Personnages et objets placés]]
 
-flèche + projectile
+Une flèche ou un carreau en vol.
 
 - Vtable IDA : `0x1464EAE10`
 - Vtable Cheat Engine : `Project76Profile.exe+64EAE10`
 - Fonctions dans la vtable : environ 305
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

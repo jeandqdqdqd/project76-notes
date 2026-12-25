@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "donnée ajoutée + compagnon + nage + « breadcrumbs »"
+role: "Donnée ajoutée à un objet : la trace à suivre à la nage pour un compagnon"
 parent: "BSExtraData"
 categorie: "Données ajoutées (Extra)"
 vtable: "0x145EA6880"
@@ -9,12 +9,12 @@ vtable: "0x145EA6880"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - Données ajoutées (Extra)]]
 
-donnée ajoutée + compagnon + nage + « breadcrumbs »
+Donnée ajoutée à un objet : la trace à suivre à la nage pour un compagnon.
 
 - Vtable IDA : `0x145EA6880`
 - Vtable Cheat Engine : `Project76Profile.exe+5EA6880`
 - Fonctions dans la vtable : environ 8
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

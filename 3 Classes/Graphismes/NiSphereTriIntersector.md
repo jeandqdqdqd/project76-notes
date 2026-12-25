@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "sphère + triangle + « intersector »"
+role: "Moteur graphique : un test de contact entre deux formes simples"
 parent: "NiIntersector"
 categorie: "Graphismes"
 vtable: "0x146CC7738"
@@ -9,12 +9,12 @@ vtable: "0x146CC7738"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-sphère + triangle + « intersector »
+Moteur graphique : un test de contact entre deux formes simples.
 
 - Vtable IDA : `0x146CC7738`
 - Vtable Cheat Engine : `Project76Profile.exe+6CC7738`
 - Fonctions dans la vtable : environ 5
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

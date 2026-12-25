@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "actif + effet + gestion"
+role: "Gère les effets en cours"
 parent: "BSTSingletonSDM<ActiveEffectManager>"
 categorie: "Effets et atouts"
 vtable: "0x146370A88"
@@ -9,12 +9,12 @@ vtable: "0x146370A88"
 
 Système : [[Perks, magie et effets]] · Catégorie : [[Classes - Effets et atouts]]
 
-actif + effet + gestion
+Gère les effets en cours.
 
 - Vtable IDA : `0x146370A88`
 - Vtable Cheat Engine : `Project76Profile.exe+6370A88`
 - Fonctions dans la vtable : environ 1
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

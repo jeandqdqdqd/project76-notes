@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "PNJ + détacher + gestion"
+role: "Réagit à : un PNJ attaché à un autre"
 parent: "IHandlerFunctor<Actor>"
 categorie: "Autres"
 vtable: "0x1464E2DA8"
@@ -9,12 +9,12 @@ vtable: "0x1464E2DA8"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-PNJ + détacher + gestion
+Réagit à : un PNJ attaché à un autre.
 
 - Vtable IDA : `0x1464E2DA8`
 - Vtable Cheat Engine : `Project76Profile.exe+64E2DA8`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

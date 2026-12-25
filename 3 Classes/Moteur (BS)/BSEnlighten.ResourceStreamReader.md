@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "éclairage (Enlighten) + ressource + flux + « reader »"
+role: "Une partie d'Enlighten, qui calcule la lumière indirecte"
 parent: "BSEnlighten::Serializer::BufferStream"
 categorie: "Moteur (BS)"
 vtable: "0x146C95DA0"
@@ -10,12 +10,12 @@ aliases: ["BSEnlighten::ResourceStreamReader"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Moteur (BS)]]
 
-éclairage (Enlighten) + ressource + flux + « reader »
+Une partie d'Enlighten, qui calcule la lumière indirecte.
 
 - Vtable IDA : `0x146C95DA0`
 - Vtable Cheat Engine : `Project76Profile.exe+6C95DA0`
 - Fonctions dans la vtable : environ 16
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

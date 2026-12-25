@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "magie/effets + objet + trouver + mot-clé + petite fonction"
+role: "Cherche ou parcourt des effets magiques"
 parent: "MagicItemFindFunctor"
 categorie: "Effets et atouts"
 vtable: "0x145E7DFE8"
@@ -9,12 +9,12 @@ vtable: "0x145E7DFE8"
 
 Système : [[Perks, magie et effets]] · Catégorie : [[Classes - Effets et atouts]]
 
-magie/effets + objet + trouver + mot-clé + petite fonction
+Cherche ou parcourt des effets magiques.
 
 - Vtable IDA : `0x145E7DFE8`
 - Vtable Cheat Engine : `Project76Profile.exe+5E7DFE8`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« scaleform » + fil d'exécution + commande + file d'attente"
+role: "Relie un menu Scaleform au jeu"
 parent: "Scaleform::Render::ThreadCommandQueue"
 categorie: "Moteur (BS)"
 vtable: "0x146A54CB8"
@@ -9,12 +9,12 @@ vtable: "0x146A54CB8"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Moteur (BS)]]
 
-« scaleform » + fil d'exécution + commande + file d'attente
+Relie un menu Scaleform au jeu.
 
 - Vtable IDA : `0x146A54CB8`
 - Vtable Cheat Engine : `Project76Profile.exe+6A54CB8`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

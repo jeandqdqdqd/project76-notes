@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« im » + interface + « renderer »"
+role: "Une fenêtre de test des développeurs (ImGui)"
 categorie: "Graphismes"
 vtable: "0x14648C370"
 aliases: ["BSImGui::Renderer"]
@@ -9,12 +9,12 @@ aliases: ["BSImGui::Renderer"]
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-« im » + interface + « renderer »
+Une fenêtre de test des développeurs (ImGui).
 
 - Vtable IDA : `0x14648C370`
 - Vtable Cheat Engine : `Project76Profile.exe+648C370`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

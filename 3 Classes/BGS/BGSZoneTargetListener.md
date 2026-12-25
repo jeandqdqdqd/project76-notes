@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "zone + cible + écoute"
+role: "Est prévenu quand une cible entre dans une zone"
 categorie: "BGS"
 vtable: "0x146072FE0"
 ---
@@ -8,12 +8,12 @@ vtable: "0x146072FE0"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-zone + cible + écoute
+Est prévenu quand une cible entre dans une zone.
 
 - Vtable IDA : `0x146072FE0`
 - Vtable Cheat Engine : `Project76Profile.exe+6072FE0`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

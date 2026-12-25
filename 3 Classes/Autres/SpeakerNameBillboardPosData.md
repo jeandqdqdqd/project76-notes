@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« speaker » + nom + « billboard » + position + données"
+role: "La position du nom de celui qui parle"
 parent: "IUIDataPayload"
 categorie: "Autres"
 vtable: "0x1462601D0"
@@ -9,12 +9,12 @@ vtable: "0x1462601D0"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« speaker » + nom + « billboard » + position + données
+La position du nom de celui qui parle.
 
 - Vtable IDA : `0x1462601D0`
 - Vtable Cheat Engine : `Project76Profile.exe+62601D0`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

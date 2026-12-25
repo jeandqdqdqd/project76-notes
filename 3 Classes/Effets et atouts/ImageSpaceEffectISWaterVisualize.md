@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "image + espace + effet + est + eau + « visualize »"
+role: "Effet d'image : l'eau : vagues, courant et pluie"
 parent: "ImageSpaceEffect"
 categorie: "Effets et atouts"
 vtable: "0x146CA1998"
@@ -9,12 +9,12 @@ vtable: "0x146CA1998"
 
 Système : [[Perks, magie et effets]] · Catégorie : [[Classes - Effets et atouts]]
 
-image + espace + effet + est + eau + « visualize »
+Effet d'image : l'eau : vagues, courant et pluie.
 
 - Vtable IDA : `0x146CA1998`
 - Vtable Cheat Engine : `Project76Profile.exe+6CA1998`
 - Fonctions dans la vtable : environ 6
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« acoustic » + espace"
+role: "Une ambiance sonore (ASPC)"
 parent: "TESBoundObject"
 categorie: "BGS"
 vtable: "0x145FD14A8"
@@ -9,12 +9,12 @@ vtable: "0x145FD14A8"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-« acoustic » + espace
+Une ambiance sonore (ASPC).
 
 - Vtable IDA : `0x145FD14A8`
 - Vtable Cheat Engine : `Project76Profile.exe+5FD14A8`
 - Fonctions dans la vtable : environ 132
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

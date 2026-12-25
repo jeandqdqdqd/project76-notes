@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« zero » + « overhead » + « heap »"
+role: "Gère la mémoire du jeu"
 parent: "IMemoryHeap"
 categorie: "Autres"
 vtable: "0x1468907B0"
@@ -9,12 +9,12 @@ vtable: "0x1468907B0"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« zero » + « overhead » + « heap »
+Gère la mémoire du jeu.
 
 - Vtable IDA : `0x1468907B0`
 - Vtable Cheat Engine : `Project76Profile.exe+68907B0`
 - Fonctions dans la vtable : environ 15
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

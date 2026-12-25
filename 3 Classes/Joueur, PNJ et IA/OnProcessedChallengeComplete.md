@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "actif/sur + « processed » + défi + terminé"
+role: "Action de l'interface : suivre un défi ou signaler sa réussite"
 parent: "TUIEventDispatcher<OnProcessedChallengeComplete>"
 categorie: "Joueur, PNJ et IA"
 vtable: "0x146256690"
@@ -9,12 +9,12 @@ vtable: "0x146256690"
 
 Système : [[PNJ et IA]] · Catégorie : [[Classes - Joueur, PNJ et IA]]
 
-actif/sur + « processed » + défi + terminé
+Action de l'interface : suivre un défi ou signaler sa réussite.
 
 - Vtable IDA : `0x146256690`
 - Vtable Cheat Engine : `Project76Profile.exe+6256690`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

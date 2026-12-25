@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "jeu + superposition + menu"
+role: "Menu : les éléments au-dessus du jeu"
 parent: "GameMenuBase"
 categorie: "Menus et interface"
 vtable: "0x146340DC8"
@@ -9,12 +9,12 @@ vtable: "0x146340DC8"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Menus et interface]]
 
-jeu + superposition + menu
+Menu : les éléments au-dessus du jeu.
 
 - Vtable IDA : `0x146340DC8`
 - Vtable Cheat Engine : `Project76Profile.exe+6340DC8`
 - Fonctions dans la vtable : environ 23
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

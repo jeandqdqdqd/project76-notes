@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« reflect » + texte"
+role: "Lit ou écrit des fichiers"
 parent: "hkReferencedObject"
 categorie: "Autres"
 vtable: "0x1467FDC08"
@@ -9,12 +9,12 @@ vtable: "0x1467FDC08"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« reflect » + texte
+Lit ou écrit des fichiers.
 
 - Vtable IDA : `0x1467FDC08`
 - Vtable Cheat Engine : `Project76Profile.exe+67FDC08`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

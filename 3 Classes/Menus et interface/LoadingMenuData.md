@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "chargement + menu + données"
+role: "Le contenu de l'écran de chargement"
 parent: "IUIMessageData"
 categorie: "Menus et interface"
 vtable: "0x14658B428"
@@ -9,12 +9,12 @@ vtable: "0x14658B428"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Menus et interface]]
 
-chargement + menu + données
+Le contenu de l'écran de chargement.
 
 - Vtable IDA : `0x14658B428`
 - Vtable Cheat Engine : `Project76Profile.exe+658B428`
 - Fonctions dans la vtable : environ 4
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

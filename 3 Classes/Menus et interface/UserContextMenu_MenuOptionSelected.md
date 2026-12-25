@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« user » + contexte + menu + « option » + sélectionné"
+role: "Action de l'interface : choisir une action sur un joueur"
 parent: "TUIEventDispatcher<UserContextMenu_MenuOptionSelected>"
 categorie: "Menus et interface"
 vtable: "0x1462B8410"
@@ -9,12 +9,12 @@ vtable: "0x1462B8410"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Menus et interface]]
 
-« user » + contexte + menu + « option » + sélectionné
+Action de l'interface : choisir une action sur un joueur.
 
 - Vtable IDA : `0x1462B8410`
 - Vtable Cheat Engine : `Project76Profile.exe+62B8410`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

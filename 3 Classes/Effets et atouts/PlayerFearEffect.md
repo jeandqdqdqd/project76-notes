@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "joueur + « fear » + effet"
+role: "Effet magique : fait peur au joueur"
 parent: "ActiveEffect"
 categorie: "Effets et atouts"
 vtable: "0x146379C20"
@@ -9,12 +9,12 @@ vtable: "0x146379C20"
 
 Système : [[Perks, magie et effets]] · Catégorie : [[Classes - Effets et atouts]]
 
-joueur + « fear » + effet
+Effet magique : fait peur au joueur.
 
 - Vtable IDA : `0x146379C20`
 - Vtable Cheat Engine : `Project76Profile.exe+6379C20`
 - Fonctions dans la vtable : environ 30
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "défi"
+role: "Un défi et ses récompenses"
 parent: "TESForm"
 categorie: "BGS"
 vtable: "0x145F44BE8"
@@ -9,12 +9,12 @@ vtable: "0x145F44BE8"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-défi
+Un défi et ses récompenses.
 
 - Vtable IDA : `0x145F44BE8`
 - Vtable Cheat Engine : `Project76Profile.exe+5F44BE8`
 - Fonctions dans la vtable : environ 90
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« visit » + comportement d'IA + traitement"
+role: "Une partie des comportements automatiques des PNJ"
 parent: "IVisitProcedures"
 categorie: "BGS"
 vtable: "0x1464B2138"
@@ -9,12 +9,12 @@ vtable: "0x1464B2138"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-« visit » + comportement d'IA + traitement
+Une partie des comportements automatiques des PNJ.
 
 - Vtable IDA : `0x1464B2138`
 - Vtable Cheat Engine : `Project76Profile.exe+64B2138`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

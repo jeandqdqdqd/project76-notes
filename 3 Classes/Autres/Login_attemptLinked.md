@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "connexion + « attempt » + « linked »"
+role: "Action de l'interface : se connecter au compte"
 parent: "TUIEventDispatcher<Login_attemptLinked>"
 categorie: "Autres"
 vtable: "0x1462A35E8"
@@ -9,12 +9,12 @@ vtable: "0x1462A35E8"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-connexion + « attempt » + « linked »
+Action de l'interface : se connecter au compte.
 
 - Vtable IDA : `0x1462A35E8`
 - Vtable Cheat Engine : `Project76Profile.exe+62A35E8`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

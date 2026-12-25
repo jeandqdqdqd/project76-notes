@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "inactivité + marqueur"
+role: "Des animations d'attente, et le point où les jouer (IDLM)"
 parent: "TESBoundObject"
 categorie: "BGS"
 vtable: "0x14602A188"
@@ -9,12 +9,12 @@ vtable: "0x14602A188"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-inactivité + marqueur
+Des animations d'attente, et le point où les jouer (IDLM).
 
 - Vtable IDA : `0x14602A188`
 - Vtable Cheat Engine : `Project76Profile.exe+602A188`
 - Fonctions dans la vtable : environ 132
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

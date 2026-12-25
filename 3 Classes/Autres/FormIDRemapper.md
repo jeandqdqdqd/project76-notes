@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "fiche + « id » + « remapper »"
+role: "Traduit les identifiants de fiches entre deux fichiers"
 parent: "BSTSingletonSDM<FormIDRemapper>"
 categorie: "Autres"
 vtable: "0x1463C0118"
@@ -9,12 +9,12 @@ vtable: "0x1463C0118"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-fiche + « id » + « remapper »
+Traduit les identifiants de fiches entre deux fichiers.
 
 - Vtable IDA : `0x1463C0118`
 - Vtable Cheat Engine : `Project76Profile.exe+63C0118`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

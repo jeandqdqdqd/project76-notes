@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "objet + objet placé + définition + rôle dans une quête + petite fonction"
+role: "Parcourt les rôles de quête d'un objet"
 categorie: "TES"
 vtable: "0x145E99E48"
 aliases: ["TESObjectREFRDef::IAliasFunctor"]
@@ -9,12 +9,12 @@ aliases: ["TESObjectREFRDef::IAliasFunctor"]
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - TES]]
 
-objet + objet placé + définition + rôle dans une quête + petite fonction
+Parcourt les rôles de quête d'un objet.
 
 - Vtable IDA : `0x145E99E48`
 - Vtable Cheat Engine : `Project76Profile.exe+5E99E48`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

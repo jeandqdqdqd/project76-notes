@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« strip » + particule + système"
+role: "Affiche les particules en ruban"
 parent: "NiParticleSystem"
 categorie: "Graphismes"
 vtable: "0x146CDE030"
@@ -9,12 +9,12 @@ vtable: "0x146CDE030"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-« strip » + particule + système
+Affiche les particules en ruban.
 
 - Vtable IDA : `0x146CDE030`
 - Vtable Cheat Engine : `Project76Profile.exe+6CDE030`
 - Fonctions dans la vtable : environ 76
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

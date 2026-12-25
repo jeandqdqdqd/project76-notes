@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "élimination + déplacer + fin + gestion"
+role: "Réagit à : une mise à mort spéciale"
 parent: "IHandlerFunctor<Actor>"
 categorie: "Autres"
 vtable: "0x1464E2C08"
@@ -9,12 +9,12 @@ vtable: "0x1464E2C08"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-élimination + déplacer + fin + gestion
+Réagit à : une mise à mort spéciale.
 
 - Vtable IDA : `0x1464E2C08`
 - Vtable Cheat Engine : `Project76Profile.exe+64E2C08`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

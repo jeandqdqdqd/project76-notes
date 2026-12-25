@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "image + espace + effet + est + « clear » + « sub » + région + « cs »"
+role: "Effet d'image : l'effacement d'une zone"
 parent: "ImageSpaceEffect"
 categorie: "Effets et atouts"
 vtable: "0x146CA4560"
@@ -9,12 +9,12 @@ vtable: "0x146CA4560"
 
 Système : [[Perks, magie et effets]] · Catégorie : [[Classes - Effets et atouts]]
 
-image + espace + effet + est + « clear » + « sub » + région + « cs »
+Effet d'image : l'effacement d'une zone.
 
 - Vtable IDA : `0x146CA4560`
 - Vtable Cheat Engine : `Project76Profile.exe+6CA4560`
 - Fonctions dans la vtable : environ 6
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

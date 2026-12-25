@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "console + données"
+role: "Le texte de la console"
 parent: "IUIMessageData"
 categorie: "Autres"
 vtable: "0x145FF9DA0"
@@ -9,12 +9,12 @@ vtable: "0x145FF9DA0"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-console + données
+Le texte de la console.
 
 - Vtable IDA : `0x145FF9DA0`
 - Vtable Cheat Engine : `Project76Profile.exe+5FF9DA0`
 - Fonctions dans la vtable : environ 4
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

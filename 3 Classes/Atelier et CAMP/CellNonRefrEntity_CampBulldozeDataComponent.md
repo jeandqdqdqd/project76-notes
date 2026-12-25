@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "cellule du monde + non + objet placé + « entity » + C.A.M.P. + « bulldoze » + données + composant"
+role: "Une partie des données d'un objet, partagée ou mise à jour par le réseau"
 parent: "NetworkComponent"
 categorie: "Atelier et CAMP"
 vtable: "0x1463B20E0"
@@ -9,12 +9,12 @@ vtable: "0x1463B20E0"
 
 Système : [[CAMP et atelier]] · Catégorie : [[Classes - Atelier et CAMP]]
 
-cellule du monde + non + objet placé + « entity » + C.A.M.P. + « bulldoze » + données + composant
+Une partie des données d'un objet, partagée ou mise à jour par le réseau.
 
 - Vtable IDA : `0x1463B20E0`
 - Vtable Cheat Engine : `Project76Profile.exe+63B20E0`
 - Fonctions dans la vtable : environ 15
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

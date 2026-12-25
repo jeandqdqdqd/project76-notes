@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "référence"
+role: "Garde des liens vers des objets du jeu dans un modèle 3D"
 parent: "NiObject"
 categorie: "Graphismes"
 vtable: "0x146A3F938"
@@ -9,12 +9,12 @@ vtable: "0x146A3F938"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-référence
+Garde des liens vers des objets du jeu dans un modèle 3D.
 
 - Vtable IDA : `0x146A3F938`
 - Vtable Cheat Engine : `Project76Profile.exe+6A3F938`
 - Fonctions dans la vtable : environ 46
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

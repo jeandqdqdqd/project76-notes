@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "lâcher + « linked » + objet placé + gestion"
+role: "Réagit à : un objet lié lâché"
 parent: "IHandlerFunctor<Actor>"
 categorie: "Autres"
 vtable: "0x1464E36A8"
@@ -9,12 +9,12 @@ vtable: "0x1464E36A8"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-lâcher + « linked » + objet placé + gestion
+Réagit à : un objet lié lâché.
 
 - Vtable IDA : `0x1464E36A8`
 - Vtable Cheat Engine : `Project76Profile.exe+64E36A8`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

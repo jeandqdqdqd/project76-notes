@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "quête + « tracker » + données + modèle"
+role: "Données envoyées au menu : les quêtes suivies"
 parent: "IUIDataModel"
 categorie: "Menus et interface"
 vtable: "0x1461ABF00"
@@ -9,12 +9,12 @@ vtable: "0x1461ABF00"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Menus et interface]]
 
-quête + « tracker » + données + modèle
+Données envoyées au menu : les quêtes suivies.
 
 - Vtable IDA : `0x1461ABF00`
 - Vtable Cheat Engine : `Project76Profile.exe+61ABF00`
 - Fonctions dans la vtable : environ 5
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

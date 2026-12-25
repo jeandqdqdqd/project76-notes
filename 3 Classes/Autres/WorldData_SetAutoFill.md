@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "monde + données + définir + automatique + « fill »"
+role: "Action de l'interface : remplir l'équipe automatiquement"
 parent: "TUIEventDispatcher<WorldData_SetAutoFill>"
 categorie: "Autres"
 vtable: "0x1462DE360"
@@ -9,12 +9,12 @@ vtable: "0x1462DE360"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-monde + données + définir + automatique + « fill »
+Action de l'interface : remplir l'équipe automatiquement.
 
 - Vtable IDA : `0x1462DE360`
 - Vtable Cheat Engine : `Project76Profile.exe+62DE360`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

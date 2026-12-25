@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "premier + personne + état"
+role: "La caméra à la première personne"
 parent: "TESCameraState"
 categorie: "Autres"
 vtable: "0x146570CF8"
@@ -9,12 +9,12 @@ vtable: "0x146570CF8"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-premier + personne + état
+La caméra à la première personne.
 
 - Vtable IDA : `0x146570CF8`
 - Vtable Cheat Engine : `Project76Profile.exe+6570CF8`
 - Fonctions dans la vtable : environ 17
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

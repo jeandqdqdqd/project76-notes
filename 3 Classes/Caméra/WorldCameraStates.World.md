@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "monde + caméra + état"
+role: "Une caméra du jeu"
 parent: "TESCameraState"
 categorie: "Caméra"
 vtable: "0x1461BAC90"
@@ -10,12 +10,12 @@ aliases: ["WorldCameraStates::World"]
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Caméra]]
 
-monde + caméra + état
+Une caméra du jeu.
 
 - Vtable IDA : `0x1461BAC90`
 - Vtable Cheat Engine : `Project76Profile.exe+61BAC90`
 - Fonctions dans la vtable : environ 17
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

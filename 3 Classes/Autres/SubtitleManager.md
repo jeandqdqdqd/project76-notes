@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "sous-titre + gestion"
+role: "Gère les sous-titres"
 parent: "BSTSingletonSDM<SubtitleManager>"
 categorie: "Autres"
 vtable: "0x146398E30"
@@ -9,12 +9,12 @@ vtable: "0x146398E30"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-sous-titre + gestion
+Gère les sous-titres.
 
 - Vtable IDA : `0x146398E30`
 - Vtable Cheat Engine : `Project76Profile.exe+6398E30`
 - Fonctions dans la vtable : environ 1
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

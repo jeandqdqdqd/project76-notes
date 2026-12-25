@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "en attente + terrain + mise à jour"
+role: "Charge un élément du monde sans bloquer le jeu"
 categorie: "BGS"
 vtable: "0x14617C0A8"
 ---
@@ -8,12 +8,12 @@ vtable: "0x14617C0A8"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-en attente + terrain + mise à jour
+Charge un élément du monde sans bloquer le jeu.
 
 - Vtable IDA : `0x14617C0A8`
 - Vtable Cheat Engine : `Project76Profile.exe+617C0A8`
 - Fonctions dans la vtable : environ 6
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

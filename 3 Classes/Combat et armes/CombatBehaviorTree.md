@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "combat + comportement + arbre"
+role: "IA de combat : l'arbre de décisions du PNJ"
 categorie: "Combat et armes"
 vtable: "0x14652A8A8"
 ---
@@ -8,12 +8,12 @@ vtable: "0x14652A8A8"
 
 Système : [[Combat et armes]] · Catégorie : [[Classes - Combat et armes]]
 
-combat + comportement + arbre
+IA de combat : l'arbre de décisions du PNJ.
 
 - Vtable IDA : `0x14652A8A8`
 - Vtable Cheat Engine : `Project76Profile.exe+652A8A8`
 - Fonctions dans la vtable : environ 1
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

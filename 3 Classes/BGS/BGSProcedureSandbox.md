@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "comportement d'IA + vie libre des PNJ"
+role: "Comportement de PNJ : vit sa vie : s'assoit, mange, se promène"
 parent: "BGSProcedureTyped<BGSProcedureBase>"
 categorie: "BGS"
 vtable: "0x1461595D0"
@@ -9,12 +9,12 @@ vtable: "0x1461595D0"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-comportement d'IA + vie libre des PNJ
+Comportement de PNJ : vit sa vie : s'assoit, mange, se promène.
 
 - Vtable IDA : `0x1461595D0`
 - Vtable Cheat Engine : `Project76Profile.exe+61595D0`
 - Fonctions dans la vtable : environ 36
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

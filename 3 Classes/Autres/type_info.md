@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "type + information"
+role: "La description d'un type C++, ajoutée par le compilateur"
 categorie: "Autres"
 vtable: "0x146D08E50"
 ---
@@ -8,12 +8,12 @@ vtable: "0x146D08E50"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-type + information
+La description d'un type C++, ajoutée par le compilateur.
 
 - Vtable IDA : `0x146D08E50`
 - Vtable Cheat Engine : `Project76Profile.exe+6D08E50`
 - Fonctions dans la vtable : environ 1
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

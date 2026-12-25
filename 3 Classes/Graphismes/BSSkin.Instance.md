@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« skin » + en cours"
+role: "Un maillage à afficher, ou ses données"
 parent: "NiObject"
 categorie: "Graphismes"
 vtable: "0x146CCF838"
@@ -10,12 +10,12 @@ aliases: ["BSSkin::Instance"]
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-« skin » + en cours
+Un maillage à afficher, ou ses données.
 
 - Vtable IDA : `0x146CCF838`
 - Vtable Cheat Engine : `Project76Profile.exe+6CCF838`
 - Fonctions dans la vtable : environ 46
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

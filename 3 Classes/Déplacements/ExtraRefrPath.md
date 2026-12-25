@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "donnée ajoutée + objet placé + chemin"
+role: "Donnée ajoutée à un objet : le chemin suivi par l'objet"
 parent: "BSExtraData"
 categorie: "Déplacements"
 vtable: "0x145EA6B80"
@@ -9,12 +9,12 @@ vtable: "0x145EA6B80"
 
 Système : [[Déplacements et téléportation]] · Catégorie : [[Classes - Déplacements]]
 
-donnée ajoutée + objet placé + chemin
+Donnée ajoutée à un objet : le chemin suivi par l'objet.
 
 - Vtable IDA : `0x145EA6B80`
 - Vtable Cheat Engine : `Project76Profile.exe+5EA6B80`
 - Fonctions dans la vtable : environ 8
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

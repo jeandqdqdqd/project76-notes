@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "temps + « adjustable » + « setting »"
+role: "Un groupe de réglages, ou un réglage modifiable"
 parent: "AdjustableSetting"
 categorie: "Autres"
 vtable: "0x145E425E8"
@@ -9,12 +9,12 @@ vtable: "0x145E425E8"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-temps + « adjustable » + « setting »
+Un groupe de réglages, ou un réglage modifiable.
 
 - Vtable IDA : `0x145E425E8`
 - Vtable Cheat Engine : `Project76Profile.exe+5E425E8`
 - Fonctions dans la vtable : environ 5
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "menu + commandes"
+role: "Lit les touches quand un menu est ouvert"
 parent: "BSInputEventReceiver"
 categorie: "Menus et interface"
 vtable: "0x146586FD8"
@@ -9,12 +9,12 @@ vtable: "0x146586FD8"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Menus et interface]]
 
-menu + commandes
+Lit les touches quand un menu est ouvert.
 
 - Vtable IDA : `0x146586FD8`
 - Vtable Cheat Engine : `Project76Profile.exe+6586FD8`
 - Fonctions dans la vtable : environ 1
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

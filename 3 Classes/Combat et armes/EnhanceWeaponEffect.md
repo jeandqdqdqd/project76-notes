@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« enhance » + arme + effet"
+role: "Effet magique : renforce une arme"
 parent: "DualValueModifierEffect"
 categorie: "Combat et armes"
 vtable: "0x146484180"
@@ -9,12 +9,12 @@ vtable: "0x146484180"
 
 Système : [[Combat et armes]] · Catégorie : [[Classes - Combat et armes]]
 
-« enhance » + arme + effet
+Effet magique : renforce une arme.
 
 - Vtable IDA : `0x146484180`
 - Vtable Cheat Engine : `Project76Profile.exe+6484180`
 - Fonctions dans la vtable : environ 39
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

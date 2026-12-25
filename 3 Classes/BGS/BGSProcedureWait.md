@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "comportement d'IA + attente"
+role: "Comportement de PNJ : attend"
 parent: "BGSProcedureTyped<BGSProcedureBase>"
 categorie: "BGS"
 vtable: "0x14615E4D8"
@@ -9,12 +9,12 @@ vtable: "0x14615E4D8"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-comportement d'IA + attente
+Comportement de PNJ : attend.
 
 - Vtable IDA : `0x14615E4D8`
 - Vtable Cheat Engine : `Project76Profile.exe+615E4D8`
 - Fonctions dans la vtable : environ 36
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

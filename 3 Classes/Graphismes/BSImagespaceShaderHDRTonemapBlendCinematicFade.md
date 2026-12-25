@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« imagespace » + shader graphique + « hdr » + « tonemap » + mélange + cinématique + fondu"
+role: "Effet d'image : l'adaptation des couleurs très lumineuses à l'écran"
 parent: "BSImagespaceShaderLegacy"
 categorie: "Graphismes"
 vtable: "0x146C5E488"
@@ -9,12 +9,12 @@ vtable: "0x146C5E488"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-« imagespace » + shader graphique + « hdr » + « tonemap » + mélange + cinématique + fondu
+Effet d'image : l'adaptation des couleurs très lumineuses à l'écran.
 
 - Vtable IDA : `0x146C5E488`
 - Vtable Cheat Engine : `Project76Profile.exe+6C5E488`
 - Fonctions dans la vtable : environ 20
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

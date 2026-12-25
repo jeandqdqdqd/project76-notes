@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« batch » + demande + « iter »"
+role: "Parcourt un lot de fichiers à charger"
 categorie: "Moteur (BS)"
 vtable: "0x145F8F5F0"
 ---
@@ -8,12 +8,12 @@ vtable: "0x145F8F5F0"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Moteur (BS)]]
 
-« batch » + demande + « iter »
+Parcourt un lot de fichiers à charger.
 
 - Vtable IDA : `0x145F8F5F0`
 - Vtable Cheat Engine : `Project76Profile.exe+5F8F5F0`
 - Fonctions dans la vtable : environ 1
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

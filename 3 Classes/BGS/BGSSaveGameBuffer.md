@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "sauvegarde + jeu + mémoire tampon"
+role: "L'écriture d'une sauvegarde"
 categorie: "BGS"
 vtable: "0x146477600"
 ---
@@ -8,12 +8,12 @@ vtable: "0x146477600"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-sauvegarde + jeu + mémoire tampon
+L'écriture d'une sauvegarde.
 
 - Vtable IDA : `0x146477600`
 - Vtable Cheat Engine : `Project76Profile.exe+6477600`
 - Fonctions dans la vtable : environ 4
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

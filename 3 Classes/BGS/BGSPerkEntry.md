@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "atout + entrée"
+role: "Un effet ou un rang d'atout"
 categorie: "BGS"
 vtable: "0x14602D620"
 ---
@@ -8,12 +8,12 @@ vtable: "0x14602D620"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-atout + entrée
+Un effet ou un rang d'atout.
 
 - Vtable IDA : `0x14602D620`
 - Vtable Cheat Engine : `Project76Profile.exe+602D620`
 - Fonctions dans la vtable : environ 16
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

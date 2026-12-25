@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "chargement + fichier + « serializer »"
+role: "Lit ou écrit des fichiers"
 parent: "BGSSaveGameServer::ILoadSerializer"
 categorie: "Autres"
 vtable: "0x14658E890"
@@ -9,12 +9,12 @@ vtable: "0x14658E890"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-chargement + fichier + « serializer »
+Lit ou écrit des fichiers.
 
 - Vtable IDA : `0x14658E890`
 - Vtable Cheat Engine : `Project76Profile.exe+658E890`
 - Fonctions dans la vtable : environ 24
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

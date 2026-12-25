@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "interface + « scaleform » + données"
+role: "Transporte des données entre le jeu et les menus"
 parent: "IUIMessageData"
 categorie: "Moteur (BS)"
 vtable: "0x146A50BB0"
@@ -9,12 +9,12 @@ vtable: "0x146A50BB0"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Moteur (BS)]]
 
-interface + « scaleform » + données
+Transporte des données entre le jeu et les menus.
 
 - Vtable IDA : `0x146A50BB0`
 - Vtable Cheat Engine : `Project76Profile.exe+6A50BB0`
 - Fonctions dans la vtable : environ 4
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

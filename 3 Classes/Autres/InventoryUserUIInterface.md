@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "inventaire + « user » + interface + « interface »"
+role: "Relie un inventaire à son menu"
 parent: "BSTEventSource<InvInterfaceStateChangeEvent>"
 categorie: "Autres"
 vtable: "0x146313E60"
@@ -9,12 +9,12 @@ vtable: "0x146313E60"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-inventaire + « user » + interface + « interface »
+Relie un inventaire à son menu.
 
 - Vtable IDA : `0x146313E60`
 - Vtable Cheat Engine : `Project76Profile.exe+6313E60`
 - Fonctions dans la vtable : environ 1
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

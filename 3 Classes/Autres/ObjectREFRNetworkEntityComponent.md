@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "objet + objet placé + réseau + « entity » + composant"
+role: "Une partie des données partagées d'un objet"
 parent: "NetworkComponent"
 categorie: "Autres"
 vtable: "0x1463DEDA0"
@@ -9,12 +9,12 @@ vtable: "0x1463DEDA0"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-objet + objet placé + réseau + « entity » + composant
+Une partie des données partagées d'un objet.
 
 - Vtable IDA : `0x1463DEDA0`
 - Vtable Cheat Engine : `Project76Profile.exe+63DEDA0`
 - Fonctions dans la vtable : environ 19
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

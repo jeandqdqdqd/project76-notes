@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« vertibird » + menu"
+role: "Menu : le voyage en Vertibird"
 parent: "GameMenuBase"
 categorie: "Menus et interface"
 vtable: "0x14635B9C8"
@@ -9,12 +9,12 @@ vtable: "0x14635B9C8"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Menus et interface]]
 
-« vertibird » + menu
+Menu : le voyage en Vertibird.
 
 - Vtable IDA : `0x14635B9C8`
 - Vtable Cheat Engine : `Project76Profile.exe+635B9C8`
 - Fonctions dans la vtable : environ 23
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

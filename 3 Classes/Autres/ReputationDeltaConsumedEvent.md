@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« reputation » + écart + « consumed » + événement"
+role: "Action de l'interface : retenir qu'un gain de réputation a été montré"
 parent: "TUIEventDispatcher<ReputationDeltaConsumedEvent>"
 categorie: "Autres"
 vtable: "0x14628B650"
@@ -9,12 +9,12 @@ vtable: "0x14628B650"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« reputation » + écart + « consumed » + événement
+Action de l'interface : retenir qu'un gain de réputation a été montré.
 
 - Vtable IDA : `0x14628B650`
 - Vtable Cheat Engine : `Project76Profile.exe+628B650`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

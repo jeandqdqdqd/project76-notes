@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "radio + « receiver » + composant"
+role: "La radio : réception, piste en cours ou source"
 parent: "modèle C++"
 categorie: "Autres"
 vtable: "0x1463F1AC0"
@@ -9,12 +9,12 @@ vtable: "0x1463F1AC0"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-radio + « receiver » + composant
+La radio : réception, piste en cours ou source.
 
 - Vtable IDA : `0x1463F1AC0`
 - Vtable Cheat Engine : `Project76Profile.exe+63F1AC0`
 - Fonctions dans la vtable : environ 24
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

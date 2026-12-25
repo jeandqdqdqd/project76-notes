@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "animation + progression + composant"
+role: "Une partie des données d'un objet, partagée ou mise à jour par le réseau"
 parent: "NonAuthObjectREFRNetworkEntityComponent<AnimProgressSnapshotData>"
 categorie: "Autres"
 vtable: "0x1463AF6E8"
@@ -9,12 +9,12 @@ vtable: "0x1463AF6E8"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-animation + progression + composant
+Une partie des données d'un objet, partagée ou mise à jour par le réseau.
 
 - Vtable IDA : `0x1463AF6E8`
 - Vtable Cheat Engine : `Project76Profile.exe+63AF6E8`
 - Fonctions dans la vtable : environ 26
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

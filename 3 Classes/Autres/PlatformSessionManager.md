@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "plateforme + session + gestion"
+role: "Gère le salon : invitations, équipe et permissions"
 parent: "BSTEventSink<FO1EntitlementChangedEvent>"
 categorie: "Autres"
 vtable: "0x1463E5260"
@@ -9,12 +9,12 @@ vtable: "0x1463E5260"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-plateforme + session + gestion
+Gère le salon : invitations, équipe et permissions.
 
 - Vtable IDA : `0x1463E5260`
 - Vtable Cheat Engine : `Project76Profile.exe+63E5260`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

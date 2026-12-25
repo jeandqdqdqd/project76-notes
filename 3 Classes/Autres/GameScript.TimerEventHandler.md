@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "jeu + script + minuteur + événement + gestion"
+role: "Prévient les scripts Papyrus de la fin d'un minuteur"
 parent: "modèle C++"
 categorie: "Autres"
 vtable: "0x146611200"
@@ -10,12 +10,12 @@ aliases: ["GameScript::TimerEventHandler"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-jeu + script + minuteur + événement + gestion
+Prévient les scripts Papyrus de la fin d'un minuteur.
 
 - Vtable IDA : `0x146611200`
 - Vtable Cheat Engine : `Project76Profile.exe+6611200`
 - Fonctions dans la vtable : environ 1
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

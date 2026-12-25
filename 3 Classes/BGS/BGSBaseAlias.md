@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "base + rôle dans une quête"
+role: "La base des rôles d'une quête"
 categorie: "BGS"
 vtable: "0x145F3EBF0"
 ---
@@ -8,12 +8,12 @@ vtable: "0x145F3EBF0"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-base + rôle dans une quête
+La base des rôles d'une quête.
 
 - Vtable IDA : `0x145F3EBF0`
 - Vtable Cheat Engine : `Project76Profile.exe+5F3EBF0`
 - Fonctions dans la vtable : environ 12
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

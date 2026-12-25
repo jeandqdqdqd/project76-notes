@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "demande + entrée + correspondance"
+role: "Action de l'interface : changer les touches"
 parent: "TUIEventDispatcher<RequestInputMappings>"
 categorie: "Autres"
 vtable: "0x1462C84F0"
@@ -9,12 +9,12 @@ vtable: "0x1462C84F0"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-demande + entrée + correspondance
+Action de l'interface : changer les touches.
 
 - Vtable IDA : `0x1462C84F0`
 - Vtable Cheat Engine : `Project76Profile.exe+62C84F0`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

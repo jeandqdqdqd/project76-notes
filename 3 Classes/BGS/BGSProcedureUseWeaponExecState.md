@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "comportement d'IA + utilisation + arme + en cours + état"
+role: "Comportement de PNJ : utilise une arme (état en cours)"
 parent: "BGSTypedItem<BGSProcedureUseWeaponExecState>"
 categorie: "BGS"
 vtable: "0x14615E078"
@@ -9,12 +9,12 @@ vtable: "0x14615E078"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-comportement d'IA + utilisation + arme + en cours + état
+Comportement de PNJ : utilise une arme (état en cours).
 
 - Vtable IDA : `0x14615E078`
 - Vtable Cheat Engine : `Project76Profile.exe+615E078`
 - Fonctions dans la vtable : environ 9
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "flash + directionnel + coup reçu/donné + « indicators »"
+role: "Affichage en jeu : d'où viennent les coups reçus"
 parent: "HUDComponentBase"
 categorie: "Autres"
 vtable: "0x146334B80"
@@ -9,12 +9,12 @@ vtable: "0x146334B80"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-flash + directionnel + coup reçu/donné + « indicators »
+Affichage en jeu : d'où viennent les coups reçus.
 
 - Vtable IDA : `0x146334B80`
 - Vtable Cheat Engine : `Project76Profile.exe+6334B80`
 - Fonctions dans la vtable : environ 8
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "console + « native » + interface + menu"
+role: "Menu : la console"
 parent: "GameMenuBase"
 categorie: "Menus et interface"
 vtable: "0x1465754C8"
@@ -9,12 +9,12 @@ vtable: "0x1465754C8"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Menus et interface]]
 
-console + « native » + interface + menu
+Menu : la console.
 
 - Vtable IDA : `0x1465754C8`
 - Vtable Cheat Engine : `Project76Profile.exe+65754C8`
 - Fonctions dans la vtable : environ 23
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« networked » + interface + événement + modèle"
+role: "Les événements d'interface venus du réseau"
 parent: "IUIDataModel"
 categorie: "Autres"
 vtable: "0x1462A9EF8"
@@ -9,12 +9,12 @@ vtable: "0x1462A9EF8"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« networked » + interface + événement + modèle
+Les événements d'interface venus du réseau.
 
 - Vtable IDA : `0x1462A9EF8`
 - Vtable Cheat Engine : `Project76Profile.exe+62A9EF8`
 - Fonctions dans la vtable : environ 5
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

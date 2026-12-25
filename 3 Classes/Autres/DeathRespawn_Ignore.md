@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "mort + réapparition + ignorer"
+role: "Action de l'interface : ignorer la demande de réapparition"
 parent: "TUIEventDispatcher<DeathRespawn_Ignore>"
 categorie: "Autres"
 vtable: "0x146328F18"
@@ -9,12 +9,12 @@ vtable: "0x146328F18"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-mort + réapparition + ignorer
+Action de l'interface : ignorer la demande de réapparition.
 
 - Vtable IDA : `0x146328F18`
 - Vtable Cheat Engine : `Project76Profile.exe+6328F18`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

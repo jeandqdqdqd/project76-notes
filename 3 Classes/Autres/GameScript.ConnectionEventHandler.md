@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "jeu + script + connexion + événement + gestion"
+role: "Prévient les scripts Papyrus d'une connexion ou d'un départ de joueur"
 parent: "modèle C++"
 categorie: "Autres"
 vtable: "0x1465A05D0"
@@ -10,12 +10,12 @@ aliases: ["GameScript::ConnectionEventHandler"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-jeu + script + connexion + événement + gestion
+Prévient les scripts Papyrus d'une connexion ou d'un départ de joueur.
 
 - Vtable IDA : `0x1465A05D0`
 - Vtable Cheat Engine : `Project76Profile.exe+65A05D0`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

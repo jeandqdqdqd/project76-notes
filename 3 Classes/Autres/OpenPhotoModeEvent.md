@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "ouvrir + photo + mode + événement"
+role: "Action de l'interface : ouvrir le mode photo"
 parent: "TUIEventDispatcher<OpenPhotoModeEvent>"
 categorie: "Autres"
 vtable: "0x14657CC40"
@@ -9,12 +9,12 @@ vtable: "0x14657CC40"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-ouvrir + photo + mode + événement
+Action de l'interface : ouvrir le mode photo.
 
 - Vtable IDA : `0x14657CC40`
 - Vtable Cheat Engine : `Project76Profile.exe+657CC40`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

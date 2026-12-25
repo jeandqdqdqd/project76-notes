@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "mouvement + gestion + « agent » + joueur + commandes + action + déclencheur/gâchette"
+role: "Transforme les commandes du joueur en mouvement"
 parent: "MovementHandlerAgent"
 categorie: "Déplacements"
 vtable: "0x1464D36F0"
@@ -9,12 +9,12 @@ vtable: "0x1464D36F0"
 
 Système : [[Déplacements et téléportation]] · Catégorie : [[Classes - Déplacements]]
 
-mouvement + gestion + « agent » + joueur + commandes + action + déclencheur/gâchette
+Transforme les commandes du joueur en mouvement.
 
 - Vtable IDA : `0x1464D36F0`
 - Vtable Cheat Engine : `Project76Profile.exe+64D36F0`
 - Fonctions dans la vtable : environ 15
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

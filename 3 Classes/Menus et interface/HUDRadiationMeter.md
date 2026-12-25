@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "affichage tête haute + « radiation » + « meter »"
+role: "Affichage en jeu : les radiations"
 parent: "HUDComponentBase"
 categorie: "Menus et interface"
 vtable: "0x146317800"
@@ -9,12 +9,12 @@ vtable: "0x146317800"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Menus et interface]]
 
-affichage tête haute + « radiation » + « meter »
+Affichage en jeu : les radiations.
 
 - Vtable IDA : `0x146317800`
 - Vtable Cheat Engine : `Project76Profile.exe+6317800`
 - Fonctions dans la vtable : environ 8
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

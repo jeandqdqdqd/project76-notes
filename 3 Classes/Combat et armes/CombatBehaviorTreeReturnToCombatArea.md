@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "combat + comportement + arbre + retour + vers + zone"
+role: "IA de combat : revenir dans la zone de combat"
 parent: "CombatBehaviorTree"
 categorie: "Combat et armes"
 vtable: "0x146545F08"
@@ -9,12 +9,12 @@ vtable: "0x146545F08"
 
 Système : [[Combat et armes]] · Catégorie : [[Classes - Combat et armes]]
 
-combat + comportement + arbre + retour + vers + zone
+IA de combat : revenir dans la zone de combat.
 
 - Vtable IDA : `0x146545F08`
 - Vtable Cheat Engine : `Project76Profile.exe+6545F08`
 - Fonctions dans la vtable : environ 1
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

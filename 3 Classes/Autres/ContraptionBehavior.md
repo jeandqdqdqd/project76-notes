@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« contraption » + comportement"
+role: "Une machine de C.A.M.P. qui agit sur des objets"
 categorie: "Autres"
 vtable: "0x145EDAE38"
 ---
@@ -8,12 +8,12 @@ vtable: "0x145EDAE38"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« contraption » + comportement
+Une machine de C.A.M.P. qui agit sur des objets.
 
 - Vtable IDA : `0x145EDAE38`
 - Vtable Cheat Engine : `Project76Profile.exe+5EDAE38`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« emote » + catégorie"
+role: "Une émote et sa catégorie"
 parent: "TESForm"
 categorie: "BGS"
 vtable: "0x145F49900"
@@ -9,12 +9,12 @@ vtable: "0x145F49900"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-« emote » + catégorie
+Une émote et sa catégorie.
 
 - Vtable IDA : `0x145F49900`
 - Vtable Cheat Engine : `Project76Profile.exe+5F49900`
 - Fonctions dans la vtable : environ 90
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "spectateur + comportement d'IA"
+role: "Un comportement automatique de PNJ : alerte, dialogue, fuite, spectateur ou intrusion"
 parent: "TESPackage"
 categorie: "Autres fiches du jeu"
 vtable: "0x1464DEE20"
@@ -9,12 +9,12 @@ vtable: "0x1464DEE20"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - Autres fiches du jeu]]
 
-spectateur + comportement d'IA
+Un comportement automatique de PNJ : alerte, dialogue, fuite, spectateur ou intrusion.
 
 - Vtable IDA : `0x1464DEE20`
 - Vtable Cheat Engine : `Project76Profile.exe+64DEE20`
 - Fonctions dans la vtable : environ 97
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

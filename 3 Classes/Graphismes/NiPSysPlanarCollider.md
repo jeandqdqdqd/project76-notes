@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« sys » + « planar » + « collider »"
+role: "Fait rebondir les particules"
 parent: "NiPSysCollider"
 categorie: "Graphismes"
 vtable: "0x146CE90A8"
@@ -9,12 +9,12 @@ vtable: "0x146CE90A8"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-« sys » + « planar » + « collider »
+Fait rebondir les particules.
 
 - Vtable IDA : `0x146CE90A8`
 - Vtable Cheat Engine : `Project76Profile.exe+6CE90A8`
 - Fonctions dans la vtable : environ 49
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

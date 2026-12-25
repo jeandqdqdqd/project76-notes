@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« shade » + « property »"
+role: "Moteur graphique : l'ombrage d'un objet"
 parent: "NiProperty"
 categorie: "Graphismes"
 vtable: "0x146C53D20"
@@ -9,12 +9,12 @@ vtable: "0x146C53D20"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-« shade » + « property »
+Moteur graphique : l'ombrage d'un objet.
 
 - Vtable IDA : `0x146C53D20`
 - Vtable Cheat Engine : `Project76Profile.exe+6C53D20`
 - Fonctions dans la vtable : environ 49
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

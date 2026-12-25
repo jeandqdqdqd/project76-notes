@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "éclairage + « template »"
+role: "Un éclairage réutilisable (LGTM)"
 parent: "TESForm"
 categorie: "BGS"
 vtable: "0x145F91170"
@@ -9,12 +9,12 @@ vtable: "0x145F91170"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-éclairage + « template »
+Un éclairage réutilisable (LGTM).
 
 - Vtable IDA : `0x145F91170`
 - Vtable Cheat Engine : `Project76Profile.exe+5F91170`
 - Fonctions dans la vtable : environ 90
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

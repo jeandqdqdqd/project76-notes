@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "éclairage (Enlighten) + « flush » + commande"
+role: "Une partie d'Enlighten, qui calcule la lumière indirecte"
 parent: "Enlighten::Command"
 categorie: "Autres"
 vtable: "0x146D34748"
@@ -10,12 +10,12 @@ aliases: ["Enlighten::FlushCommand"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-éclairage (Enlighten) + « flush » + commande
+Une partie d'Enlighten, qui calcule la lumière indirecte.
 
 - Vtable IDA : `0x146D34748`
 - Vtable Cheat Engine : `Project76Profile.exe+6D34748`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

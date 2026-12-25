@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "réseau + « overflow » + erreur"
+role: "Une erreur du réseau"
 parent: "net::Exception"
 categorie: "Autres"
 vtable: "0x146CEE458"
@@ -10,12 +10,12 @@ aliases: ["net::OverflowError"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-réseau + « overflow » + erreur
+Une erreur du réseau.
 
 - Vtable IDA : `0x146CEE458`
 - Vtable Cheat Engine : `Project76Profile.exe+6CEE458`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

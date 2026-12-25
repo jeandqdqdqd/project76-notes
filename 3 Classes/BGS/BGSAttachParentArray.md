@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "attacher + « parent » + tableau"
+role: "Les emplacements où fixer des modifications"
 parent: "BaseFormComponent"
 categorie: "BGS"
 vtable: "0x145E71F48"
@@ -9,12 +9,12 @@ vtable: "0x145E71F48"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-attacher + « parent » + tableau
+Les emplacements où fixer des modifications.
 
 - Vtable IDA : `0x145E71F48`
 - Vtable Cheat Engine : `Project76Profile.exe+5E71F48`
 - Fonctions dans la vtable : environ 9
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

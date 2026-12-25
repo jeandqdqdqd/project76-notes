@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« fx » + « convert » + gestion"
+role: "Transporte des données entre le jeu et les menus"
 parent: "BSInputEventUser"
 categorie: "Autres"
 vtable: "0x146587018"
@@ -9,12 +9,12 @@ vtable: "0x146587018"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« fx » + « convert » + gestion
+Transporte des données entre le jeu et les menus.
 
 - Vtable IDA : `0x146587018`
 - Vtable Cheat Engine : `Project76Profile.exe+6587018`
 - Fonctions dans la vtable : environ 9
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

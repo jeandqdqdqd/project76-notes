@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "éclairage (Enlighten) + « geo » + flux + « adapter »"
+role: "Une partie d'Enlighten, qui calcule la lumière indirecte"
 parent: "Geo::IGeoInputStream"
 categorie: "Moteur (BS)"
 vtable: "0x146C4E2B0"
@@ -10,12 +10,12 @@ aliases: ["BSEnlighten::GeoStreamAdapter"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Moteur (BS)]]
 
-éclairage (Enlighten) + « geo » + flux + « adapter »
+Une partie d'Enlighten, qui calcule la lumière indirecte.
 
 - Vtable IDA : `0x146C4E2B0`
 - Vtable Cheat Engine : `Project76Profile.exe+6C4E2B0`
 - Fonctions dans la vtable : environ 7
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

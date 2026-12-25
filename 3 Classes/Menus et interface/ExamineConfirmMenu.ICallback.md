@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« examine » + confirmation + menu + rappel"
+role: "Réagit au choix fait à l'établi"
 categorie: "Menus et interface"
 vtable: "0x145F1DEE0"
 aliases: ["ExamineConfirmMenu::ICallback"]
@@ -9,12 +9,12 @@ aliases: ["ExamineConfirmMenu::ICallback"]
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Menus et interface]]
 
-« examine » + confirmation + menu + rappel
+Réagit au choix fait à l'établi.
 
 - Vtable IDA : `0x145F1DEE0`
 - Vtable Cheat Engine : `Project76Profile.exe+5F1DEE0`
 - Fonctions dans la vtable : environ 5
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

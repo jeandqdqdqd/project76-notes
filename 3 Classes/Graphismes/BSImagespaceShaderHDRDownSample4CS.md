@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« imagespace » + shader graphique + « hdr » + bas + « sample » + « cs »"
+role: "Effet d'image : la gestion des fortes lumières (HDR)"
 parent: "BSImagespaceComputeShader"
 categorie: "Graphismes"
 vtable: "0x146C58060"
@@ -9,12 +9,12 @@ vtable: "0x146C58060"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-« imagespace » + shader graphique + « hdr » + bas + « sample » + « cs »
+Effet d'image : la gestion des fortes lumières (HDR).
 
 - Vtable IDA : `0x146C58060`
 - Vtable Cheat Engine : `Project76Profile.exe+6C58060`
 - Fonctions dans la vtable : environ 20
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

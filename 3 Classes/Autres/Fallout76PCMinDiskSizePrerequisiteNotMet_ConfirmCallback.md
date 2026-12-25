@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« fallout » + « 76 » + joueur + minimum + « disk » + taille + « prerequisite » + pas + « met » + confirmation + rappel"
+role: "Réponse du joueur à une question : continuer sans assez de place disque"
 parent: "IMessageBoxCallback"
 categorie: "Autres"
 vtable: "0x146247100"
@@ -9,12 +9,12 @@ vtable: "0x146247100"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« fallout » + « 76 » + joueur + minimum + « disk » + taille + « prerequisite » + pas + « met » + confirmation + rappel
+Réponse du joueur à une question : continuer sans assez de place disque.
 
 - Vtable IDA : `0x146247100`
 - Vtable Cheat Engine : `Project76Profile.exe+6247100`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "global + événement + élimination + « sdm » + source"
+role: "Transmet des événements, ou gère des listes, dans le moteur"
 parent: "modèle C++"
 categorie: "Moteur (BS)"
 vtable: "0x146890998"
@@ -10,12 +10,12 @@ aliases: ["BSTGlobalEvent::KillSDMEventSource"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Moteur (BS)]]
 
-global + événement + élimination + « sdm » + source
+Transmet des événements, ou gère des listes, dans le moteur.
 
 - Vtable IDA : `0x146890998`
 - Vtable Cheat Engine : `Project76Profile.exe+6890998`
 - Fonctions dans la vtable : environ 1
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

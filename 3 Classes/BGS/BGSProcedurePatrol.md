@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "comportement d'IA + patrouille"
+role: "Comportement de PNJ : patrouille"
 parent: "BGSProcedureTyped<BGSProcedureBase>"
 categorie: "BGS"
 vtable: "0x146157B18"
@@ -9,12 +9,12 @@ vtable: "0x146157B18"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-comportement d'IA + patrouille
+Comportement de PNJ : patrouille.
 
 - Vtable IDA : `0x146157B18`
 - Vtable Cheat Engine : `Project76Profile.exe+6157B18`
 - Fonctions dans la vtable : environ 36
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

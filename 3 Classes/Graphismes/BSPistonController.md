@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« piston » + contrôleur"
+role: "Anime une partie d'un modèle"
 parent: "NiCollisionObject"
 categorie: "Graphismes"
 vtable: "0x146A22BB8"
@@ -9,12 +9,12 @@ vtable: "0x146A22BB8"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-« piston » + contrôleur
+Anime une partie d'un modèle.
 
 - Vtable IDA : `0x146A22BB8`
 - Vtable Cheat Engine : `Project76Profile.exe+6A22BB8`
 - Fonctions dans la vtable : environ 50
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« ragdoll » + début + gestion"
+role: "Réagit à : le passage en ragdoll"
 parent: "IHandlerFunctor<Actor>"
 categorie: "Autres"
 vtable: "0x1464E2CE8"
@@ -9,12 +9,12 @@ vtable: "0x1464E2CE8"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« ragdoll » + début + gestion
+Réagit à : le passage en ragdoll.
 
 - Vtable IDA : `0x1464E2CE8`
 - Vtable Cheat Engine : `Project76Profile.exe+64E2CE8`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

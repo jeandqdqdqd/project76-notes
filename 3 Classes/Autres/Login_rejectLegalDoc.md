@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "connexion + refus + « legal » + « doc »"
+role: "Action de l'interface : accepter ou refuser les conditions"
 parent: "TUIEventDispatcher<Login_rejectLegalDoc>"
 categorie: "Autres"
 vtable: "0x1462A3528"
@@ -9,12 +9,12 @@ vtable: "0x1462A3528"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-connexion + refus + « legal » + « doc »
+Action de l'interface : accepter ou refuser les conditions.
 
 - Vtable IDA : `0x1462A3528`
 - Vtable Cheat Engine : `Project76Profile.exe+62A3528`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

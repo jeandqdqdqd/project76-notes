@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "combat + comportement + arbre + vérification + inaccessible + cible"
+role: "IA de combat : vérifier si la cible est inaccessible"
 parent: "CombatBehaviorTree"
 categorie: "Combat et armes"
 vtable: "0x146545E30"
@@ -9,12 +9,12 @@ vtable: "0x146545E30"
 
 Système : [[Combat et armes]] · Catégorie : [[Classes - Combat et armes]]
 
-combat + comportement + arbre + vérification + inaccessible + cible
+IA de combat : vérifier si la cible est inaccessible.
 
 - Vtable IDA : `0x146545E30`
 - Vtable Cheat Engine : `Project76Profile.exe+6545E30`
 - Fonctions dans la vtable : environ 1
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

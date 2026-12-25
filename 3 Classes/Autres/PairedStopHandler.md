@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "à deux + arrêt + gestion"
+role: "Réagit à : la fin d'une animation à deux"
 parent: "IHandlerFunctor<Actor>"
 categorie: "Autres"
 vtable: "0x1464E2BA8"
@@ -9,12 +9,12 @@ vtable: "0x1464E2BA8"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-à deux + arrêt + gestion
+Réagit à : la fin d'une animation à deux.
 
 - Vtable IDA : `0x1464E2BA8`
 - Vtable Cheat Engine : `Project76Profile.exe+64E2BA8`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

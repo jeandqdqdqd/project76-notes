@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« fallout » + monde + ouvrir + personnage + menu"
+role: "Action de l'interface : ouvrir ou fermer le choix du personnage de Fallout Worlds"
 parent: "TUIEventDispatcher<FalloutWorlds_OpenFalloutWorldsCharacterMenu>"
 categorie: "Menus et interface"
 vtable: "0x14626B840"
@@ -9,12 +9,12 @@ vtable: "0x14626B840"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Menus et interface]]
 
-« fallout » + monde + ouvrir + personnage + menu
+Action de l'interface : ouvrir ou fermer le choix du personnage de Fallout Worlds.
 
 - Vtable IDA : `0x14626B840`
 - Vtable Cheat Engine : `Project76Profile.exe+626B840`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

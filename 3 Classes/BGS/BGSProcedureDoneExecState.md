@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "comportement d'IA + « done » + en cours + état"
+role: "Comportement de PNJ : a terminé (état en cours)"
 parent: "BGSTypedItem<BGSProcedureDoneExecState>"
 categorie: "BGS"
 vtable: "0x14614A9B0"
@@ -9,12 +9,12 @@ vtable: "0x14614A9B0"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-comportement d'IA + « done » + en cours + état
+Comportement de PNJ : a terminé (état en cours).
 
 - Vtable IDA : `0x14614A9B0`
 - Vtable Cheat Engine : `Project76Profile.exe+614A9B0`
 - Fonctions dans la vtable : environ 9
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

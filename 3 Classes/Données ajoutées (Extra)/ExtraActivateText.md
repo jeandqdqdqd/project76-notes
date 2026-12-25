@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "donnée ajoutée + activer + texte"
+role: "Donnée ajoutée à un objet : le texte affiché pour l'activer"
 parent: "BSExtraData"
 categorie: "Données ajoutées (Extra)"
 vtable: "0x145E9BB58"
@@ -9,12 +9,12 @@ vtable: "0x145E9BB58"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - Données ajoutées (Extra)]]
 
-donnée ajoutée + activer + texte
+Donnée ajoutée à un objet : le texte affiché pour l'activer.
 
 - Vtable IDA : `0x145E9BB58`
 - Vtable Cheat Engine : `Project76Profile.exe+5E9BB58`
 - Fonctions dans la vtable : environ 8
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

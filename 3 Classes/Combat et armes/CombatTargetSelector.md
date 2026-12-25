@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "combat + cible + choix"
+role: "Choisit la cible d'un PNJ"
 parent: "CombatObject"
 categorie: "Combat et armes"
 vtable: "0x146526BE0"
@@ -9,12 +9,12 @@ vtable: "0x146526BE0"
 
 Système : [[Combat et armes]] · Catégorie : [[Classes - Combat et armes]]
 
-combat + cible + choix
+Choisit la cible d'un PNJ.
 
 - Vtable IDA : `0x146526BE0`
 - Vtable Cheat Engine : `Project76Profile.exe+6526BE0`
 - Fonctions dans la vtable : environ 11
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

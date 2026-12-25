@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« parent » + vitesse + modificateur"
+role: "Pousse ou freine les particules"
 parent: "NiPSysModifier"
 categorie: "Graphismes"
 vtable: "0x146A48EC0"
@@ -9,12 +9,12 @@ vtable: "0x146A48EC0"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-« parent » + vitesse + modificateur
+Pousse ou freine les particules.
 
 - Vtable IDA : `0x146A48EC0`
 - Vtable Cheat Engine : `Project76Profile.exe+6A48EC0`
 - Fonctions dans la vtable : environ 51
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "lointain + objet + « instanced » + nœud"
+role: "Des données ajoutées à un modèle 3D"
 parent: "BSMultiBoundNode"
 categorie: "Graphismes"
 vtable: "0x146C9CEF8"
@@ -9,12 +9,12 @@ vtable: "0x146C9CEF8"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-lointain + objet + « instanced » + nœud
+Des données ajoutées à un modèle 3D.
 
 - Vtable IDA : `0x146C9CEF8`
 - Vtable Cheat Engine : `Project76Profile.exe+6C9CEF8`
 - Fonctions dans la vtable : environ 80
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

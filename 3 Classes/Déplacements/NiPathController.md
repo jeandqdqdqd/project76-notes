@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "chemin + contrôleur"
+role: "Moteur graphique : un objet qui suit un chemin"
 parent: "NiTimeController"
 categorie: "Déplacements"
 vtable: "0x146CBFD60"
@@ -9,12 +9,12 @@ vtable: "0x146CBFD60"
 
 Système : [[Déplacements et téléportation]] · Catégorie : [[Classes - Déplacements]]
 
-chemin + contrôleur
+Moteur graphique : un objet qui suit un chemin.
 
 - Vtable IDA : `0x146CBFD60`
 - Vtable Cheat Engine : `Project76Profile.exe+6CBFD60`
 - Fonctions dans la vtable : environ 56
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

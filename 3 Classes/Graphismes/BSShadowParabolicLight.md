@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "ombre + « parabolic » + lumière/léger"
+role: "Une lumière qui peut faire des ombres"
 parent: "BSShadowLight"
 categorie: "Graphismes"
 vtable: "0x146C99328"
@@ -9,12 +9,12 @@ vtable: "0x146C99328"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-ombre + « parabolic » + lumière/léger
+Une lumière qui peut faire des ombres.
 
 - Vtable IDA : `0x146C99328`
 - Vtable Cheat Engine : `Project76Profile.exe+6C99328`
 - Fonctions dans la vtable : environ 15
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

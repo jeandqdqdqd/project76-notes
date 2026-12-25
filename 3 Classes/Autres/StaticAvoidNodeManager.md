@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "fixe + éviter + nœud + gestion"
+role: "Évite un obstacle ou un personnage"
 parent: "IStaticAvoidNodeManager"
 categorie: "Autres"
 vtable: "0x1464D9AB8"
@@ -9,12 +9,12 @@ vtable: "0x1464D9AB8"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-fixe + éviter + nœud + gestion
+Évite un obstacle ou un personnage.
 
 - Vtable IDA : `0x1464D9AB8`
 - Vtable Cheat Engine : `Project76Profile.exe+64D9AB8`
 - Fonctions dans la vtable : environ 4
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

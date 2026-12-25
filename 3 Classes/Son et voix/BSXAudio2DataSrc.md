@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "son + données + « src »"
+role: "Une partie du système de son"
 parent: "BSAudioDataSrc<BSXAudio2DataSrc>"
 categorie: "Son et voix"
 vtable: "0x146943230"
@@ -9,12 +9,12 @@ vtable: "0x146943230"
 
 Système : [[Son et voix]] · Catégorie : [[Classes - Son et voix]]
 
-son + données + « src »
+Une partie du système de son.
 
 - Vtable IDA : `0x146943230`
 - Vtable Cheat Engine : `Project76Profile.exe+6943230`
 - Fonctions dans la vtable : environ 4
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

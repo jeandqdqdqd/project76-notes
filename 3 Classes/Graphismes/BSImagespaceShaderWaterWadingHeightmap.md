@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« imagespace » + shader graphique + eau + « wading » + « heightmap »"
+role: "Effet d'image : l'eau : vagues, courant et pluie"
 parent: "BSImagespaceShaderLegacy"
 categorie: "Graphismes"
 vtable: "0x146C61568"
@@ -9,12 +9,12 @@ vtable: "0x146C61568"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-« imagespace » + shader graphique + eau + « wading » + « heightmap »
+Effet d'image : l'eau : vagues, courant et pluie.
 
 - Vtable IDA : `0x146C61568`
 - Vtable Cheat Engine : `Project76Profile.exe+6C61568`
 - Fonctions dans la vtable : environ 20
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

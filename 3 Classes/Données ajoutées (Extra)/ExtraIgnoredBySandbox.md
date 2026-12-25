@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "donnée ajoutée + « ignored » + par + vie libre des PNJ"
+role: "Donnée ajoutée à un objet : ce que les PNJ doivent ignorer"
 parent: "BSExtraData"
 categorie: "Données ajoutées (Extra)"
 vtable: "0x145EA6828"
@@ -9,12 +9,12 @@ vtable: "0x145EA6828"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - Données ajoutées (Extra)]]
 
-donnée ajoutée + « ignored » + par + vie libre des PNJ
+Donnée ajoutée à un objet : ce que les PNJ doivent ignorer.
 
 - Vtable IDA : `0x145EA6828`
 - Vtable Cheat Engine : `Project76Profile.exe+5EA6828`
 - Fonctions dans la vtable : environ 8
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

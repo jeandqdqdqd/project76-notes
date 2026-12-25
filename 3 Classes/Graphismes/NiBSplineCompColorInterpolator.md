@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "courbe + « comp » + couleur + « interpolator »"
+role: "Moteur graphique : le calcul d'une valeur animée entre deux images clés"
 parent: "NiBSplineColorInterpolator"
 categorie: "Graphismes"
 vtable: "0x146CBAF00"
@@ -9,12 +9,12 @@ vtable: "0x146CBAF00"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-courbe + « comp » + couleur + « interpolator »
+Moteur graphique : le calcul d'une valeur animée entre deux images clés.
 
 - Vtable IDA : `0x146CBAF00`
 - Vtable Cheat Engine : `Project76Profile.exe+6CBAF00`
 - Fonctions dans la vtable : environ 76
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

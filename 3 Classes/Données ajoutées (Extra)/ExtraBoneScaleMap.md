@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "donnée ajoutée + os + échelle + carte"
+role: "Donnée ajoutée à un objet : la taille de certains os"
 parent: "BSExtraData"
 categorie: "Données ajoutées (Extra)"
 vtable: "0x145E9BF78"
@@ -9,12 +9,12 @@ vtable: "0x145E9BF78"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - Données ajoutées (Extra)]]
 
-donnée ajoutée + os + échelle + carte
+Donnée ajoutée à un objet : la taille de certains os.
 
 - Vtable IDA : `0x145E9BF78`
 - Vtable Cheat Engine : `Project76Profile.exe+5E9BF78`
 - Fonctions dans la vtable : environ 8
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "personnages + superposition"
+role: "Affiche des informations de test à l'écran"
 parent: "BasicOverlay"
 categorie: "Joueur, PNJ et IA"
 vtable: "0x14621A3D0"
@@ -9,12 +9,12 @@ vtable: "0x14621A3D0"
 
 Système : [[PNJ et IA]] · Catégorie : [[Classes - Joueur, PNJ et IA]]
 
-personnages + superposition
+Affiche des informations de test à l'écran.
 
 - Vtable IDA : `0x14621A3D0`
 - Vtable Cheat Engine : `Project76Profile.exe+621A3D0`
 - Fonctions dans la vtable : environ 15
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

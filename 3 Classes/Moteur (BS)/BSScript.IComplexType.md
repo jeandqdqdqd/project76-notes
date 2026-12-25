@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "script + complexe + type"
+role: "La description d'un type de script Papyrus"
 parent: "BSIntrusiveRefCounted"
 categorie: "Moteur (BS)"
 vtable: "0x146C24DB8"
@@ -10,12 +10,12 @@ aliases: ["BSScript::IComplexType"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Moteur (BS)]]
 
-script + complexe + type
+La description d'un type de script Papyrus.
 
 - Vtable IDA : `0x146C24DB8`
 - Vtable Cheat Engine : `Project76Profile.exe+6C24DB8`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

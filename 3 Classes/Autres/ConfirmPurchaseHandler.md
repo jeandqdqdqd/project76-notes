@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "confirmation + achat + gestion"
+role: "Confirme un achat"
 parent: "CefV8Handler"
 categorie: "Autres"
 vtable: "0x1469600C0"
@@ -9,12 +9,12 @@ vtable: "0x1469600C0"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-confirmation + achat + gestion
+Confirme un achat.
 
 - Vtable IDA : `0x1469600C0`
 - Vtable Cheat Engine : `Project76Profile.exe+69600C0`
 - Fonctions dans la vtable : environ 1
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

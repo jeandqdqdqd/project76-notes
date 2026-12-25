@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "jeu + commentaire + « beta » + vers + fichier + « msgr »"
+role: "Envoie un commentaire de testeur"
 parent: "modèle C++"
 categorie: "Moteur (BS)"
 vtable: "0x1464814F8"
@@ -10,12 +10,12 @@ aliases: ["BSGameComment::BetaCommentToFileMsgr"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Moteur (BS)]]
 
-jeu + commentaire + « beta » + vers + fichier + « msgr »
+Envoie un commentaire de testeur.
 
 - Vtable IDA : `0x1464814F8`
 - Vtable Cheat Engine : `Project76Profile.exe+64814F8`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

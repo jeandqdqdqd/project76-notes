@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« cp » + vue + tutoriel + événement"
+role: "Action de l'interface : retenir qu'une aide a été vue"
 parent: "TUIEventDispatcher<CPViewTutorialEvent>"
 categorie: "Autres"
 vtable: "0x14624D568"
@@ -9,12 +9,12 @@ vtable: "0x14624D568"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« cp » + vue + tutoriel + événement
+Action de l'interface : retenir qu'une aide a été vue.
 
 - Vtable IDA : `0x14624D568`
 - Vtable Cheat Engine : `Project76Profile.exe+624D568`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« fallout » + monde + actif/sur + « setting » + « changed » + échoué"
+role: "Action de l'interface : signaler un réglage refusé"
 parent: "TUIEventDispatcher<FalloutWorlds_OnSettingChangedFailed>"
 categorie: "Autres"
 vtable: "0x146261600"
@@ -9,12 +9,12 @@ vtable: "0x146261600"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« fallout » + monde + actif/sur + « setting » + « changed » + échoué
+Action de l'interface : signaler un réglage refusé.
 
 - Vtable IDA : `0x146261600`
 - Vtable Cheat Engine : `Project76Profile.exe+6261600`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

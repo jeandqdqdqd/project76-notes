@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« fmt » + « format » + erreur"
+role: "Un type d'erreur de la bibliothèque C++"
 parent: "std::runtime_error"
 categorie: "Autres"
 vtable: "0x145E410E8"
@@ -10,12 +10,12 @@ aliases: ["fmt::v6::format_error"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« fmt » + « format » + erreur
+Un type d'erreur de la bibliothèque C++.
 
 - Vtable IDA : `0x145E410E8`
 - Vtable Cheat Engine : `Project76Profile.exe+5E410E8`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« compacting » + boutique + déplacer + rappel"
+role: "Gère la mémoire du jeu"
 categorie: "Autres"
 vtable: "0x14688FDC8"
 aliases: ["CompactingStore::MoveCallback"]
@@ -9,12 +9,12 @@ aliases: ["CompactingStore::MoveCallback"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« compacting » + boutique + déplacer + rappel
+Gère la mémoire du jeu.
 
 - Vtable IDA : `0x14688FDC8`
 - Vtable Cheat Engine : `Project76Profile.exe+688FDC8`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "actif/sur + « setting » + « changed »"
+role: "Action de l'interface : signaler un réglage changé"
 parent: "TUIEventDispatcher<OnSettingChanged>"
 categorie: "Autres"
 vtable: "0x1462C87C8"
@@ -9,12 +9,12 @@ vtable: "0x1462C87C8"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-actif/sur + « setting » + « changed »
+Action de l'interface : signaler un réglage changé.
 
 - Vtable IDA : `0x1462C87C8`
 - Vtable Cheat Engine : `Project76Profile.exe+62C87C8`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

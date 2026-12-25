@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« sys » + gravité + « field » + modificateur"
+role: "Attire les particules"
 parent: "NiPSysFieldModifier"
 categorie: "Graphismes"
 vtable: "0x146CE6E10"
@@ -9,12 +9,12 @@ vtable: "0x146CE6E10"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-« sys » + gravité + « field » + modificateur
+Attire les particules.
 
 - Vtable IDA : `0x146CE6E10`
 - Vtable Cheat Engine : `Project76Profile.exe+6CE6E10`
 - Fonctions dans la vtable : environ 51
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

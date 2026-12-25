@@ -8,319 +8,319 @@ Système : [[Scripts et moteur]]
 
 316 éléments.
 
-- [[BSAlignBoneModifier]] : aligner + os + modificateur
-- [[BSAlignBoneModifierInterface]] : aligner + os + modificateur + « interface »
-- [[BSAnimationDBData]] : animation + « db » + données
-- [[BSAnimationGraphChannel]] : animation + graphe + canal
-- [[BSAnimationGraphLoadScrapper]] : animation + graphe + chargement + « scrapper »
-- [[BSAnimationGraphManager]] : animation + graphe + gestion
-- [[BSAnimGraphVisit.BShkbVisitor|BSAnimGraphVisit::BShkbVisitor]] : animation + graphe + « visit » + « shkb » + parcours
-- [[BSArrowConstructor]] : flèche + construction
-- [[BSAssignBoneWeightsModifier]] : « assign » + os + poids + modificateur
-- [[BSAssignVariablesModifier]] : « assign » + « variables » + modificateur
-- [[BSAttachTechniques.AttachTechniqueInput|BSAttachTechniques::AttachTechniqueInput]] : attacher + « techniques » + « technique » + entrée
-- [[BSAttachTechniques.BSAttachTechnique|BSAttachTechniques::BSAttachTechnique]] : attacher + « techniques » + « technique »
-- [[BSAwardsSystemUtility]] : « awards » + système + « utility »
-- [[BSBehaviorGraphSwapGenerator]] : comportement + graphe + échange + « generator »
-- [[BSBehaviorGraphSwapSingleton]] : comportement + graphe + échange + « singleton »
-- [[BSBoneSwitchGenerator]] : os + changer + « generator »
-- [[BSBoneSwitchGeneratorBoneData]] : os + changer + « generator » + données
-- [[BSBoxConstructor]] : boîte + construction
-- [[BSByteBuffer]] : « byte » + mémoire tampon
-- [[BSCacheDriveSystemUtility]] : cache + « drive » + système + « utility »
-- [[BSCapsuleConstructor]] : « capsule » + construction
-- [[BSChromiumBrowserThread]] : « chromium » + navigateur + fil d'exécution
-- [[BSChromiumClient]] : « chromium » + client
-- [[BSCircleConstructor]] : cercle + construction
-- [[BSCloneReserver]] : « clone » + « reserver »
-- [[BSClothUtils.BSInstantiationUtil|BSClothUtils::BSInstantiationUtil]] : tissu + outils + « instantiation » + « util »
-- [[BSClothUtils.BSTransformSet|BSClothUtils::BSTransformSet]] : tissu + outils + « transform » + définir
-- [[BSClothUtils.BSTriShapeBuffer|BSClothUtils::BSTriShapeBuffer]] : tissu + outils + triangle + forme + mémoire tampon
-- [[BSComputeAddBoneAnimModifier]] : « compute » + ajouter + os + animation + modificateur
-- [[BSCooperativePool.Contributor|BSCooperativePool::Contributor]] : « cooperative » + « pool » + « contributor »
-- [[BSCoreMessage.MessageSource|BSCoreMessage::MessageSource]] : « core » + message + source
-- [[BSCounterStorage]] : « counter » + « storage »
-- [[BSCXAPOWrapper]] : « cxapo » + enveloppe
-- [[BSCyclicBlendTransitionGenerator]] : « cyclic » + mélange + transition + « generator »
-- [[BSCylinderConstructor]] : « cylinder » + construction
-- [[BSD3DResourceCreator]] : ressource + « creator »
-- [[BSDecomposeVectorModifier]] : « decompose » + « vector » + modificateur
-- [[BSDeferredDecal.BSDFDecal|BSDeferredDecal::BSDFDecal]] : « deferred » + trace au mur/sol + « bsdf »
-- [[BSDirectAtCapturePoseModifier]] : « direct » + à + « capture » + « pose » + modificateur
-- [[BSDirectAtModifier]] : « direct » + à + modificateur
-- [[BSDirectAtModifierInterface]] : « direct » + à + modificateur + « interface »
-- [[BSDirectoryMonitor.NotificationReceiver|BSDirectoryMonitor::NotificationReceiver]] : dossier + « monitor » + notification + « receiver »
-- [[BSDirectoryMonitorThread]] : dossier + « monitor » + fil d'exécution
-- [[BSDiscBootSystemUtility]] : « disc » + « boot » + système + « utility »
-- [[BSDiskConstructor]] : « disk » + construction
-- [[BSDistTriggerModifier]] : distance + déclencheur/gâchette + modificateur
-- [[BSEnlighten.BSMergedUvs|BSEnlighten::BSMergedUvs]] : éclairage (Enlighten) + « merged » + « uvs »
-- [[BSEnlighten.EnlightenSceneDataDesc|BSEnlighten::EnlightenSceneDataDesc]] : éclairage (Enlighten) + scène + données + « desc »
-- [[BSEnlighten.GeoStreamAdapter|BSEnlighten::GeoStreamAdapter]] : éclairage (Enlighten) + « geo » + flux + « adapter »
-- [[BSEnlighten.ResourceStreamReader|BSEnlighten::ResourceStreamReader]] : éclairage (Enlighten) + ressource + flux + « reader »
-- [[BSEnlighten.Serializer.ArrayBufferReader|BSEnlighten::Serializer::ArrayBufferReader]] : éclairage (Enlighten) + « serializer » + tableau + mémoire tampon + « reader »
-- [[BSEnlighten.Serializer.ArrayWriter|BSEnlighten::Serializer::ArrayWriter]] : éclairage (Enlighten) + « serializer » + tableau + « writer »
-- [[BSEnlighten.Serializer.BufferStream|BSEnlighten::Serializer::BufferStream]] : éclairage (Enlighten) + « serializer » + mémoire tampon + flux
-- [[BSEnlighten.Serializer.Stream|BSEnlighten::Serializer::Stream]] : éclairage (Enlighten) + « serializer » + flux
-- [[BSEventEveryNEventsModifier]] : événement + « every » + modificateur
-- [[BSEventOnDeactivateModifier]] : événement + actif/sur + « deactivate » + modificateur
-- [[BSEventOnFalseToTrueModifier]] : événement + actif/sur + « false » + vers + « true » + modificateur
-- [[BSExceptionHandler]] : « exception » + gestion
-- [[BSExceptionHandlerCommandLineHandler]] : « exception » + gestion + commande + ligne
-- [[BSFaceGenDB.TRI.QueuedHandles|BSFaceGenDB::TRI::QueuedHandles]] : visage + génération + « db » + triangle + en attente + référence
-- [[BSFaceGenModel]] : visage + génération + modèle
-- [[BSFaceGenModelMap.Entry|BSFaceGenModelMap::Entry]] : visage + génération + modèle + carte + entrée
-- [[BSFaceGenMorphData]] : visage + génération + déformation + données
-- [[BSFaceGenMorphDataHair]] : visage + génération + déformation + données + cheveux
-- [[BSFaceGenMorphDataHead]] : visage + génération + déformation + données + tête
-- [[BSFaceGenPendingHeadData]] : visage + génération + en attente + tête + données
-- [[BSFadeNodeCuller]] : fondu + nœud + « culler »
-- [[BSFile]] : fichier
-- [[BSFile.PageCache.PhysReadType|BSFile::PageCache::PhysReadType]] : fichier + page + cache + « phys » + « read » + type
-- [[BSFlatArrowConstructor]] : plat + flèche + construction
-- [[BSFlatBuffersScrapAllocator]] : plat + mémoire tampon + recyclage/ferraille + « allocator »
-- [[BSFlatQuadConstructor]] : plat + « quad » + construction
-- [[BSGameComment.BetaCommentToFileMsgr|BSGameComment::BetaCommentToFileMsgr]] : jeu + commentaire + « beta » + vers + fichier + « msgr »
-- [[BSGameComment.BetaCommentToWebMsgr|BSGameComment::BetaCommentToWebMsgr]] : jeu + commentaire + « beta » + vers + « web » + « msgr »
-- [[BSGameDataSystemUtility]] : jeu + données + système + « utility »
-- [[BSGamepadDevice]] : manette + « device »
-- [[BSGameStreamUtility]] : jeu + flux + « utility »
-- [[BSGetTimeStepModifier]] : obtenir + temps + pas/étape + modificateur
-- [[BSGFxDisplayObject]] : « fx » + affichage + objet
-- [[BSGFxFunctionBase]] : « fx » + fonction + base
-- [[BSGFxFunctionHandler]] : « fx » + fonction + gestion
-- [[BSGFxObject]] : « fx » + objet
-- [[BSGraphics.CommandsExecutor|BSGraphics::CommandsExecutor]] : « graphics » + commande + « executor »
-- [[BSGraphics.ScreenShotWriterThread|BSGraphics::ScreenShotWriterThread]] : « graphics » + écran + tir + « writer » + fil d'exécution
-- [[BSGUIOverlay]] : interface + superposition
-- [[BSHandleRefObject]] : référence + objet placé + objet
-- [[BSIAlignBoneModifierSingleton]] : aligner + os + modificateur + « singleton »
-- [[BSIBatchRequestIter]] : « batch » + demande + « iter »
-- [[BSIDirectAtModifierSingleton]] : « direct » + à + modificateur + « singleton »
-- [[BSIdleInputWatcher]] : inactivité + entrée + « watcher »
-- [[BSIFootIkRaycastInterfaceDB]] : pied + « ik » + test de ligne de vue + « interface » + « db »
-- [[BSILimbIKModifierSingleton]] : membre + « ik » + modificateur + « singleton »
-- [[BSILookAtModifierSingleton]] : regard + à + modificateur + « singleton »
-- [[BSImagespaceOverdraw]] : « imagespace » + « overdraw »
-- [[BSImGui]] : « im » + interface
-- [[BSImGui.Impl|BSImGui::Impl]] : « im » + interface + « impl »
-- [[BSImGuiChallengePass]] : « im » + interface + défi + passe
-- [[BSImGuiChallenges]] : « im » + interface + défi
-- [[BSImGuiConsole]] : « im » + interface + console
-- [[BSImGuiDailyContentManager]] : « im » + interface + « daily » + contenu + gestion
-- [[BSImGuiDebugText]] : « im » + interface + test/débogage + texte
-- [[BSImGuiEvents]] : « im » + interface + événement
-- [[BSImGuiExpeditions]] : « im » + interface + « expeditions »
-- [[BSImGuiManagedWork]] : « im » + interface + « managed » + « work »
-- [[BSImGuiStreaming.MemoryInfo|BSImGuiStreaming::MemoryInfo]] : « im » + interface + chargement progressif + mémoire + information
-- [[BSInputDevice]] : entrée + « device »
-- [[BSInputEnableManager]] : entrée + activer + gestion
-- [[BSInputEnableManager.IDebugNameFunctor|BSInputEnableManager::IDebugNameFunctor]] : entrée + activer + gestion + test/débogage + nom + petite fonction
-- [[BSInputEventReceiver]] : entrée + événement + « receiver »
-- [[BSInputEventSingleUser]] : entrée + événement + un seul + « user »
-- [[BSInputEventUser]] : entrée + événement + « user »
-- [[BSInterpValueModifier]] : interpolation + valeur + modificateur
-- [[BSIPassByTargetTriggerModifierSingleton]] : passe + par + cible + déclencheur/gâchette + modificateur + « singleton »
-- [[BSIRagdollContactListenerModifierSingleton]] : « ragdoll » + « contact » + écoute + modificateur + « singleton »
-- [[BSIRagdollDriver]] : « ragdoll » + « driver »
-- [[BSIRagdollDriverSingleton]] : « ragdoll » + « driver » + « singleton »
-- [[BSIReverbType]] : « reverb » + type
-- [[BSIsActiveModifier]] : est + actif + modificateur
-- [[BSiStateTaggingGenerator]] : état + « tagging » + « generator »
-- [[BSiStateTaggingListenerSingleton]] : état + « tagging » + écoute + « singleton »
-- [[BSiStateTaggingStateListener]] : état + « tagging » + écoute
-- [[BSJobs.JobThread|BSJobs::JobThread]] : tâche + fil d'exécution
-- [[BSKeyboardDevice]] : « keyboard » + « device »
-- [[BSLimbCycleModifier]] : membre + « cycle » + modificateur
-- [[BSLimbIKModifier]] : membre + « ik » + modificateur
-- [[BSLimbIKModifierCastInfo]] : membre + « ik » + modificateur + lancer + information
-- [[BSLimbIKModifierUtility]] : membre + « ik » + modificateur + « utility »
-- [[BSLimbIKModifierUtilityCastInfo]] : membre + « ik » + modificateur + « utility » + lancer + information
-- [[BSLinearTaskThread]] : linéaire + tâche + fil d'exécution
-- [[BSLocomotionBlendGenerator]] : « locomotion » + mélange + « generator »
-- [[BSLookAtCapturePoseModifier]] : regard + à + « capture » + « pose » + modificateur
-- [[BSLookAtModifier]] : regard + à + modificateur
-- [[BSLookAtModifierInterface]] : regard + à + modificateur + « interface »
-- [[BSMaterialDB.QueuedHandles|BSMaterialDB::QueuedHandles]] : matériau + « db » + en attente + référence
-- [[BSMaterialObject]] : matériau + objet
-- [[BSMemStorage]] : « mem » + « storage »
-- [[BSModelDB.QueuedHandles|BSModelDB::QueuedHandles]] : modèle + « db » + en attente + référence
-- [[BSModifyOnceModifier]] : « modify » + « once » + modificateur
-- [[BSMouseDevice]] : souris + « device »
-- [[BSMsgDialogSystemUtility]] : message + dialogue + système + « utility »
-- [[BSNavmesh]] : zone de marche
-- [[BSNavmeshInfo]] : zone de marche + information
-- [[BSNavmeshInfoMap]] : zone de marche + information + carte
-- [[BSNavmeshInfoMap.IMutableVisitor|BSNavmeshInfoMap::IMutableVisitor]] : zone de marche + information + carte + « mutable » + parcours
-- [[BSNavmeshInfoMap.IRecursiveVisitor|BSNavmeshInfoMap::IRecursiveVisitor]] : zone de marche + information + carte + « recursive » + parcours
-- [[BSNavmeshInfoMap.IVisitor|BSNavmeshInfoMap::IVisitor]] : zone de marche + information + carte + parcours
-- [[BSNavmeshInfoSearch]] : zone de marche + information + recherche
-- [[BSNavmeshObstacleCoverData]] : zone de marche + obstacle + couverture + données
-- [[BSNavmeshObstacleData]] : zone de marche + obstacle + données
-- [[BSNavmeshObstacleUndoData]] : zone de marche + obstacle + « undo » + données
-- [[BSNavmeshReferenceObstacleArray]] : zone de marche + référence + obstacle + tableau
-- [[BSNavmeshSearch]] : zone de marche + recherche
-- [[BSNavmeshSearchFilters]] : zone de marche + recherche + filtre
-- [[BSNavmeshSearchHideFilter]] : zone de marche + recherche + cacher + filtre
-- [[BSNavmeshSearchMaxCostFilters]] : zone de marche + recherche + maximum + coût + filtre
-- [[BSNiAllocator]] : « allocator »
-- [[BSNodeVisualization.AllBoneVisualizer|BSNodeVisualization::AllBoneVisualizer]] : nœud + « visualization » + tout + os + « visualizer »
-- [[BSNodeVisualization.AllNodeVisualizer|BSNodeVisualization::AllNodeVisualizer]] : nœud + « visualization » + tout + « visualizer »
-- [[BSNodeVisualization.MatchingNodeVisualizer|BSNodeVisualization::MatchingNodeVisualizer]] : nœud + « visualization » + « matching » + « visualizer »
-- [[BSNodeVisualization.Visualizer|BSNodeVisualization::Visualizer]] : nœud + « visualization » + « visualizer »
-- [[BSOffsetAnimationGenerator]] : décalage + animation + « generator »
-- [[BSOrientedBoxConstructor]] : « oriented » + boîte + construction
-- [[BSOverlayManager]] : superposition + gestion
-- [[BSPassByTargetTriggerModifier]] : passe + par + cible + déclencheur/gâchette + modificateur
-- [[BSPassByTargetTriggerModifierInterface]] : passe + par + cible + déclencheur/gâchette + modificateur + « interface »
-- [[BSPCGamepadDevice]] : joueur + manette + « device »
-- [[BSPCGamepadDeviceDelegate]] : joueur + manette + « device » + « delegate »
-- [[BSPCGamepadDeviceHandler]] : joueur + manette + « device » + gestion
-- [[BSPCKeyboardDevice]] : joueur + « keyboard » + « device »
-- [[BSPCMouseDevice]] : joueur + souris + « device »
-- [[BSPCOrbisGamepadDevice]] : joueur + « orbis » + manette + « device »
-- [[BSPCVirtualKeyboardDevice]] : joueur + virtuelle + « keyboard » + « device »
-- [[BSPlatform.BNetAsyncRequestBase|BSPlatform::BNetAsyncRequestBase]] : plateforme + réseau + « async » + demande + base
-- [[BSPlatform.BNetWebSocket|BSPlatform::BNetWebSocket]] : plateforme + réseau + « web » + « socket »
-- [[BSPlatform.BSBethesdaPlatform|BSPlatform::BSBethesdaPlatform]] : plateforme + « bethesda »
-- [[BSPortalGraph]] : « portal » + graphe
-- [[BSPortalGraphEntry]] : « portal » + graphe + entrée
-- [[BSPrecomputedNavmeshInfoSearch]] : « precomputed » + zone de marche + information + recherche
-- [[BSPrecomputedVisibility.MultiCellVisibilityData.TomeCollectionBuildTask|BSPrecomputedVisibility::MultiCellVisibilityData::TomeCollectionBuildTask]] : « precomputed » + visibilité + « multi » + cellule du monde + données + « tome » + « collection » + construction + tâche
-- [[BSPSysHavokUpdateModifier.ICollisionObjectHandler|BSPSysHavokUpdateModifier::ICollisionObjectHandler]] : « sys » + physique (Havok) + mise à jour + modificateur + collision + objet + gestion
-- [[BSQueuedResourceCollectionBase]] : en attente + ressource + « collection » + base
-- [[BSRagdollContactListenerModifier]] : « ragdoll » + « contact » + écoute + modificateur
-- [[BSRagdollContactListenerModifierInterface]] : « ragdoll » + « contact » + écoute + modificateur + « interface »
-- [[BSRandomAlarmModifier]] : hasard + alarme + modificateur
-- [[BSResource.Archive2.AsyncReaderStream|BSResource::Archive2::AsyncReaderStream]] : ressource + archive + « async » + « reader » + flux
-- [[BSResource.Archive2.Index|BSResource::Archive2::Index]] : ressource + archive + indice
-- [[BSResource.Archive2.Manager.MemoryCacheLocation|BSResource::Archive2::Manager::MemoryCacheLocation]] : ressource + archive + gestion + mémoire + cache + lieu
-- [[BSResource.Archive2.ReaderStream|BSResource::Archive2::ReaderStream]] : ressource + archive + « reader » + flux
-- [[BSResource.ArchiveFoundStreamCB|BSResource::ArchiveFoundStreamCB]] : ressource + archive + trouvé + flux + « cb »
-- [[BSResource.AsyncStream|BSResource::AsyncStream]] : ressource + « async » + flux
-- [[BSResource.CacheDrive|BSResource::CacheDrive]] : ressource + cache + « drive »
-- [[BSResource.CacheDrive.Impl|BSResource::CacheDrive::Impl]] : ressource + cache + « drive » + « impl »
-- [[BSResource.CacheDrive.Op|BSResource::CacheDrive::Op]] : ressource + cache + « drive » + « op »
-- [[BSResource.CacheDrive.Task|BSResource::CacheDrive::Task]] : ressource + cache + « drive » + tâche
-- [[BSResource.ICacheDriveOp|BSResource::ICacheDriveOp]] : ressource + cache + « drive » + « op »
-- [[BSResource.IEntryDB|BSResource::IEntryDB]] : ressource + entrée + « db »
-- [[BSResource.IEntryDB.PostFlushNotify|BSResource::IEntryDB::PostFlushNotify]] : ressource + entrée + « db » + après + « flush » + « notify »
-- [[BSResource.Location|BSResource::Location]] : ressource + lieu
-- [[BSResource.LocationTraverser|BSResource::LocationTraverser]] : ressource + lieu + « traverser »
-- [[BSResource.LooseFileLocation|BSResource::LooseFileLocation]] : ressource + « loose » + fichier + lieu
-- [[BSResource.MemoryFileLocation|BSResource::MemoryFileLocation]] : ressource + mémoire + fichier + lieu
-- [[BSResource.MemoryFileStream|BSResource::MemoryFileStream]] : ressource + mémoire + fichier + flux
-- [[BSResource.SDirectory2.ThreadCursor|BSResource::SDirectory2::ThreadCursor]] : ressource + dossier + fil d'exécution + curseur
-- [[BSResource.Stream|BSResource::Stream]] : ressource + flux
-- [[BSResource.StreamBase|BSResource::StreamBase]] : ressource + flux + base
-- [[BSResourceFaceGenBinaryFile]] : ressource + visage + génération + « binary » + fichier
-- [[BSResourceNiBinaryStream]] : ressource + « binary » + flux
-- [[BSResourceStreamParser]] : ressource + flux + « parser »
-- [[BSRetargetBodyBlend]] : « retarget » + corps + mélange
-- [[BSReverseSpineTwistModifier]] : « reverse » + « spine » + « twist » + modificateur
-- [[BSRingConstructor]] : « ring » + construction
-- [[BSRootTwistModifier]] : « root » + « twist » + modificateur
-- [[BSSaveDataSystemUtility]] : sauvegarde + données + système + « utility »
-- [[BSScaleformButtonBar]] : « scaleform » + bouton + barre
-- [[BSScaleformButtonBar.GFx_FunctionHandler|BSScaleformButtonBar::GFx_FunctionHandler]] : « scaleform » + bouton + barre + « fx » + fonction + gestion
-- [[BSScaleformFileOpener]] : « scaleform » + fichier + « opener »
-- [[BSScaleformImageLoader]] : « scaleform » + image + « loader »
-- [[BSScaleformManager]] : « scaleform » + gestion
-- [[BSScaleformMovieLoadTask]] : « scaleform » + « movie » + chargement + tâche
-- [[BSScaleformThreadCommandQueue]] : « scaleform » + fil d'exécution + commande + file d'attente
-- [[BSScaleformTranslator]] : « scaleform » + « translator »
-- [[BSScrapCommandQueue.IRecordedCommand|BSScrapCommandQueue::IRecordedCommand]] : recyclage/ferraille + commande + file d'attente + « recorded »
-- [[BSScript.ByteCode.PackedInstructionStream.InstructionFunctor|BSScript::ByteCode::PackedInstructionStream::InstructionFunctor]] : script + « byte » + « code » + « packed » + « instruction » + flux + petite fonction
-- [[BSScript.CompiledScriptLoader|BSScript::CompiledScriptLoader]] : script + « compiled » + « loader »
-- [[BSScript.ErrorLogger|BSScript::ErrorLogger]] : script + erreur + « logger »
-- [[BSScript.ICachedErrorMessage|BSScript::ICachedErrorMessage]] : script + « cached » + erreur + message
-- [[BSScript.IClientVM|BSScript::IClientVM]] : script + client + « vm »
-- [[BSScript.IComplexType|BSScript::IComplexType]] : script + complexe + type
-- [[BSScript.IFindBoundObjectFunctor|BSScript::IFindBoundObjectFunctor]] : script + trouver + « bound » + objet + petite fonction
-- [[BSScript.IFunction|BSScript::IFunction]] : script + fonction
-- [[BSScript.IHandleReaderWriter|BSScript::IHandleReaderWriter]] : script + référence + « reader » + « writer »
-- [[BSScript.ILoader|BSScript::ILoader]] : script + « loader »
-- [[BSScript.IMemoryPagePolicy|BSScript::IMemoryPagePolicy]] : script + mémoire + page + « policy »
-- [[BSScript.Internal.AutoPropGetFunction|BSScript::Internal::AutoPropGetFunction]] : script + interne + automatique + accessoire + obtenir + fonction
-- [[BSScript.Internal.AutoPropSetFunction|BSScript::Internal::AutoPropSetFunction]] : script + interne + automatique + accessoire + définir + fonction
-- [[BSScript.Internal.CodeTasklet|BSScript::Internal::CodeTasklet]] : script + interne + « code » + « tasklet »
-- [[BSScript.Internal.IFuncCallQuery|BSScript::Internal::IFuncCallQuery]] : script + interne + « func » + « call » + requête
-- [[BSScript.Internal.NativeFunctionStub|BSScript::Internal::NativeFunctionStub]] : script + interne + « native » + fonction + « stub »
-- [[BSScript.Internal.RawFuncCallQuery|BSScript::Internal::RawFuncCallQuery]] : script + interne + « raw » + « func » + « call » + requête
-- [[BSScript.Internal.ScriptFunction|BSScript::Internal::ScriptFunction]] : script + interne + fonction
-- [[BSScript.Internal.VirtualMachine|BSScript::Internal::VirtualMachine]] : script + interne + virtuelle + machine
-- [[BSScript.IObjectHandlePolicy|BSScript::IObjectHandlePolicy]] : script + objet + référence + « policy »
-- [[BSScript.IProfilePolicy|BSScript::IProfilePolicy]] : script + profil + « policy »
-- [[BSScript.ISavePatcherInterface|BSScript::ISavePatcherInterface]] : script + sauvegarde + « patcher » + « interface »
-- [[BSScript.IStackCallbackFunctor|BSScript::IStackCallbackFunctor]] : script + pile + rappel + petite fonction
-- [[BSScript.IStackCallbackSaveInterface|BSScript::IStackCallbackSaveInterface]] : script + pile + rappel + sauvegarde + « interface »
-- [[BSScript.IStore|BSScript::IStore]] : script + boutique
-- [[BSScript.ITypeLinkedCallback|BSScript::ITypeLinkedCallback]] : script + type + « linked » + rappel
-- [[BSScript.IVirtualMachine|BSScript::IVirtualMachine]] : script + virtuelle + machine
-- [[BSScript.IVMDebugInterface|BSScript::IVMDebugInterface]] : script + « ivm » + test/débogage + « interface »
-- [[BSScript.IVMObjectBindInterface|BSScript::IVMObjectBindInterface]] : script + « ivm » + objet + « bind » + « interface »
-- [[BSScript.IVMRemoteDebuggerInterface|BSScript::IVMRemoteDebuggerInterface]] : script + « ivm » + distant + « debugger » + « interface »
-- [[BSScript.IVMSaveLoadInterface|BSScript::IVMSaveLoadInterface]] : script + « ivm » + sauvegarde + chargement + « interface »
-- [[BSScript.IVMTransactionInterface|BSScript::IVMTransactionInterface]] : script + « ivm » + « transaction » + « interface »
-- [[BSScript.NF_util.NativeFunctionBase|BSScript::NF_util::NativeFunctionBase]] : script + « nf » + « util » + « native » + fonction + base
-- [[BSScript.ObjectBindPolicy|BSScript::ObjectBindPolicy]] : script + objet + « bind » + « policy »
-- [[BSScript.ObjectTypeInfo|BSScript::ObjectTypeInfo]] : script + objet + type + information
-- [[BSScript.ParallelSaveContext.Reader|BSScript::ParallelSaveContext::Reader]] : script + « parallel » + sauvegarde + contexte + « reader »
-- [[BSScript.ParallelSaveContext.Storage|BSScript::ParallelSaveContext::Storage]] : script + « parallel » + sauvegarde + contexte + « storage »
-- [[BSScript.SimpleAllocMemoryPagePolicy|BSScript::SimpleAllocMemoryPagePolicy]] : script + « simple » + « alloc » + mémoire + page + « policy »
-- [[BSScript.StructTypeInfo|BSScript::StructTypeInfo]] : script + « struct » + type + information
-- [[BSScript.UnlinkedTypes.InstructionStream.InstructionFunctor|BSScript::UnlinkedTypes::InstructionStream::InstructionFunctor]] : script + « unlinked » + type + « instruction » + flux + petite fonction
-- [[BSShapeConstructor]] : forme + construction
-- [[BSSmallBlockAllocator]] : petit + blocage + « allocator »
-- [[BSSmallBlockAllocatorUtil.UserPoolBase|BSSmallBlockAllocatorUtil::UserPoolBase]] : petit + blocage + « allocator » + « util » + « user » + « pool » + base
-- [[BSSocket]] : « socket »
-- [[BSSpeedSamplerModifier]] : vitesse + « sampler » + modificateur
-- [[BSSphereConstructor]] : sphère + construction
-- [[BSStateMachineCallbackSingleton]] : état + machine + rappel + « singleton »
-- [[BSStaticTriShapeDB.Builder|BSStaticTriShapeDB::Builder]] : fixe + triangle + forme + « db » + construction
-- [[BSStaticTriShapeDB.CsgStream|BSStaticTriShapeDB::CsgStream]] : fixe + triangle + forme + « db » + « csg » + flux
-- [[BSStaticTriShapeDB.Manager|BSStaticTriShapeDB::Manager]] : fixe + triangle + forme + « db » + gestion
-- [[BSStaticTriShapeDB.QueuedHandles|BSStaticTriShapeDB::QueuedHandles]] : fixe + triangle + forme + « db » + en attente + référence
-- [[BSSteamAwardsSystemUtility]] : « steam » + « awards » + système + « utility »
-- [[BSSteamSystemUtility]] : « steam » + système + « utility »
-- [[BSStorage]] : « storage »
-- [[BSStream]] : flux
-- [[BSStreamParserData]] : flux + « parser » + données
-- [[BSStringPool.IterationCallback|BSStringPool::IterationCallback]] : texte + « pool » + « iteration » + rappel
-- [[BSSubBehaviorGraphSingletonData]] : « sub » + comportement + graphe + « singleton » + données
-- [[BSSubBehaviorGraphSingletonDataAddToDeferredDeleterTask]] : « sub » + comportement + graphe + « singleton » + données + ajouter + vers + « deferred » + « deleter » + tâche
-- [[BSSysInfoSystemUtility]] : « sys » + information + système + « utility »
-- [[BSSystemFileAsyncFunctor]] : système + fichier + « async » + petite fonction
-- [[BSSystemFileStorage]] : système + fichier + « storage »
-- [[BSSystemFileStreamer.Streamer|BSSystemFileStreamer::Streamer]] : système + fichier + « streamer »
-- [[BSSystemFileStreamer.Streamer.ControlThread|BSSystemFileStreamer::Streamer::ControlThread]] : système + fichier + « streamer » + contrôle + fil d'exécution
-- [[BSSystemFileStreamer.Streamer.PhysicalReadThread|BSSystemFileStreamer::Streamer::PhysicalReadThread]] : système + fichier + « streamer » + physique + « read » + fil d'exécution
-- [[BSSystemFileStreamer.Streamer.StreamerThread|BSSystemFileStreamer::Streamer::StreamerThread]] : système + fichier + « streamer » + fil d'exécution
-- [[BSSystemMonitor.MemOpsThread|BSSystemMonitor::MemOpsThread]] : système + « monitor » + « mem » + « ops » + fil d'exécution
-- [[BSSystemMonitor.SocketThread|BSSystemMonitor::SocketThread]] : système + « monitor » + « socket » + fil d'exécution
-- [[BSSystemUtilitiesStrings]] : système + « utilities » + texte
-- [[BSSystemUtility]] : système + « utility »
-- [[BSTableCurve]] : « able » + courbe
-- [[BSTArrayBase.IAllocatorFunctor|BSTArrayBase::IAllocatorFunctor]] : tableau + base + « allocator » + petite fonction
-- [[BSTaskJobber]] : « ask » + « jobber »
-- [[BSTaskJobber.Task|BSTaskJobber::Task]] : « ask » + « jobber » + tâche
-- [[BSTaskThread]] : « ask » + fil d'exécution
-- [[BSTEventDetail.SinkBase|BSTEventDetail::SinkBase]] : événement + « detail » + « sink » + base
-- [[BSTEventDetail.SourceBase|BSTEventDetail::SourceBase]] : événement + « detail » + source + base
-- [[BSTGlobalEvent]] : global + événement
-- [[BSTGlobalEvent.KillSDMEventSource|BSTGlobalEvent::KillSDMEventSource]] : global + événement + élimination + « sdm » + source
-- [[BSThread]] : « hread »
-- [[BSTimerModifier]] : « imer » + modificateur
-- [[BSTweenerModifier]] : « weener » + modificateur
-- [[BSUIMessageData]] : interface + message + données
-- [[BSUIPtrUIntData]] : interface + « ptr » + « int » + données
-- [[BSUIScaleformData]] : interface + « scaleform » + données
-- [[BSVirtualKeyboardDevice]] : virtuelle + « keyboard » + « device »
-- [[BSVM.Lua.Bridge|BSVM::Lua::Bridge]] : « vm » + « lua » + « bridge »
-- [[BSVM.Lua.LuaMemory|BSVM::Lua::LuaMemory]] : « vm » + « lua » + mémoire
-- [[BSVM.Lua.LuaThread|BSVM::Lua::LuaThread]] : « vm » + « lua » + fil d'exécution
-- [[BSVM.VMBase|BSVM::VMBase]] : « vm » + base
-- [[BSVMLoadTask]] : « vm » + chargement + tâche
-- [[BSWebSocketBase]] : « web » + « socket » + base
-- [[BSWin32ExceptionHandler]] : « win » + « 32 » + « exception » + gestion
-- [[BSWin32GameDataSystemUtility]] : « win » + « 32 » + jeu + données + système + « utility »
+- [[BSAlignBoneModifier]] : Ajuste des os : pieds, mains, regard
+- [[BSAlignBoneModifierInterface]] : Ajuste des os : pieds, mains, regard
+- [[BSAnimationDBData]] : Une partie du système d'animation
+- [[BSAnimationGraphChannel]] : Une partie du système d'animation
+- [[BSAnimationGraphLoadScrapper]] : Une partie du système d'animation
+- [[BSAnimationGraphManager]] : Fait jouer les animations d'un personnage
+- [[BSAnimGraphVisit.BShkbVisitor|BSAnimGraphVisit::BShkbVisitor]] : Une partie du système d'animation
+- [[BSArrowConstructor]] : Crée une forme simple à afficher : boîte, sphère, flèche
+- [[BSAssignBoneWeightsModifier]] : Corrige une animation dans le graphe de comportement
+- [[BSAssignVariablesModifier]] : Corrige une animation dans le graphe de comportement
+- [[BSAttachTechniques.AttachTechniqueInput|BSAttachTechniques::AttachTechniqueInput]] : Fixe un élément sur un modèle : pièce d'arme, effet, objet
+- [[BSAttachTechniques.BSAttachTechnique|BSAttachTechniques::BSAttachTechnique]] : Fixe un élément sur un modèle : pièce d'arme, effet, objet
+- [[BSAwardsSystemUtility]] : Relie le jeu à Windows ou Steam : sauvegardes, messages, succès
+- [[BSBehaviorGraphSwapGenerator]] : Produit ou choisit une animation dans le graphe de comportement
+- [[BSBehaviorGraphSwapSingleton]] : Une partie du système d'animation
+- [[BSBoneSwitchGenerator]] : Produit ou choisit une animation dans le graphe de comportement
+- [[BSBoneSwitchGeneratorBoneData]] : Produit ou choisit une animation dans le graphe de comportement
+- [[BSBoxConstructor]] : Crée une forme simple à afficher : boîte, sphère, flèche
+- [[BSByteBuffer]] : Lit ou écrit des fichiers
+- [[BSCacheDriveSystemUtility]] : Lit ou écrit des fichiers
+- [[BSCapsuleConstructor]] : Crée une forme simple à afficher : boîte, sphère, flèche
+- [[BSChromiumBrowserThread]] : Gère le navigateur web intégré
+- [[BSChromiumClient]] : Gère le navigateur web intégré
+- [[BSCircleConstructor]] : Crée une forme simple à afficher : boîte, sphère, flèche
+- [[BSCloneReserver]] : Prépare la mémoire avant de copier un modèle
+- [[BSClothUtils.BSInstantiationUtil|BSClothUtils::BSInstantiationUtil]] : Gère les tissus en jeu
+- [[BSClothUtils.BSTransformSet|BSClothUtils::BSTransformSet]] : Gère les tissus en jeu
+- [[BSClothUtils.BSTriShapeBuffer|BSClothUtils::BSTriShapeBuffer]] : Gère les tissus en jeu
+- [[BSComputeAddBoneAnimModifier]] : Corrige une animation dans le graphe de comportement
+- [[BSCooperativePool.Contributor|BSCooperativePool::Contributor]] : Fait tourner des calculs en parallèle
+- [[BSCoreMessage.MessageSource|BSCoreMessage::MessageSource]] : L'origine d'un message technique
+- [[BSCounterStorage]] : Gère la mémoire du jeu
+- [[BSCXAPOWrapper]] : Une partie du système de son
+- [[BSCyclicBlendTransitionGenerator]] : Produit ou choisit une animation dans le graphe de comportement
+- [[BSCylinderConstructor]] : Crée une forme simple à afficher : boîte, sphère, flèche
+- [[BSD3DResourceCreator]] : Dessine l'image du jeu
+- [[BSDecomposeVectorModifier]] : Corrige une animation dans le graphe de comportement
+- [[BSDeferredDecal.BSDFDecal|BSDeferredDecal::BSDFDecal]] : Un shader : il calcule l'aspect d'une surface
+- [[BSDirectAtCapturePoseModifier]] : Ajuste des os : pieds, mains, regard
+- [[BSDirectAtModifier]] : Ajuste des os : pieds, mains, regard
+- [[BSDirectAtModifierInterface]] : Ajuste des os : pieds, mains, regard
+- [[BSDirectoryMonitor.NotificationReceiver|BSDirectoryMonitor::NotificationReceiver]] : Lit ou écrit des fichiers
+- [[BSDirectoryMonitorThread]] : Lit ou écrit des fichiers
+- [[BSDiscBootSystemUtility]] : Relie le jeu à Windows ou Steam : sauvegardes, messages, succès
+- [[BSDiskConstructor]] : Crée une forme simple à afficher : boîte, sphère, flèche
+- [[BSDistTriggerModifier]] : Corrige une animation dans le graphe de comportement
+- [[BSEnlighten.BSMergedUvs|BSEnlighten::BSMergedUvs]] : Une partie d'Enlighten, qui calcule la lumière indirecte
+- [[BSEnlighten.EnlightenSceneDataDesc|BSEnlighten::EnlightenSceneDataDesc]] : Une partie d'Enlighten, qui calcule la lumière indirecte
+- [[BSEnlighten.GeoStreamAdapter|BSEnlighten::GeoStreamAdapter]] : Une partie d'Enlighten, qui calcule la lumière indirecte
+- [[BSEnlighten.ResourceStreamReader|BSEnlighten::ResourceStreamReader]] : Une partie d'Enlighten, qui calcule la lumière indirecte
+- [[BSEnlighten.Serializer.ArrayBufferReader|BSEnlighten::Serializer::ArrayBufferReader]] : Une partie d'Enlighten, qui calcule la lumière indirecte
+- [[BSEnlighten.Serializer.ArrayWriter|BSEnlighten::Serializer::ArrayWriter]] : Une partie d'Enlighten, qui calcule la lumière indirecte
+- [[BSEnlighten.Serializer.BufferStream|BSEnlighten::Serializer::BufferStream]] : Une partie d'Enlighten, qui calcule la lumière indirecte
+- [[BSEnlighten.Serializer.Stream|BSEnlighten::Serializer::Stream]] : Une partie d'Enlighten, qui calcule la lumière indirecte
+- [[BSEventEveryNEventsModifier]] : Corrige une animation dans le graphe de comportement
+- [[BSEventOnDeactivateModifier]] : Corrige une animation dans le graphe de comportement
+- [[BSEventOnFalseToTrueModifier]] : Corrige une animation dans le graphe de comportement
+- [[BSExceptionHandler]] : Réagit à un plantage et écrit un rapport
+- [[BSExceptionHandlerCommandLineHandler]] : Réagit à un plantage et écrit un rapport
+- [[BSFaceGenDB.TRI.QueuedHandles|BSFaceGenDB::TRI::QueuedHandles]] : Construit ou anime le visage d'un personnage
+- [[BSFaceGenModel]] : Construit ou anime le visage d'un personnage
+- [[BSFaceGenModelMap.Entry|BSFaceGenModelMap::Entry]] : Construit ou anime le visage d'un personnage
+- [[BSFaceGenMorphData]] : Construit ou anime le visage d'un personnage
+- [[BSFaceGenMorphDataHair]] : Construit ou anime le visage d'un personnage
+- [[BSFaceGenMorphDataHead]] : Construit ou anime le visage d'un personnage
+- [[BSFaceGenPendingHeadData]] : Construit ou anime le visage d'un personnage
+- [[BSFadeNodeCuller]] : Évite de dessiner ce qui n'est pas visible
+- [[BSFile]] : Lit ou écrit des fichiers
+- [[BSFile.PageCache.PhysReadType|BSFile::PageCache::PhysReadType]] : Lit ou écrit des fichiers
+- [[BSFlatArrowConstructor]] : Crée une forme simple à afficher : boîte, sphère, flèche
+- [[BSFlatBuffersScrapAllocator]] : Lit ou écrit des fichiers
+- [[BSFlatQuadConstructor]] : Crée une forme simple à afficher : boîte, sphère, flèche
+- [[BSGameComment.BetaCommentToFileMsgr|BSGameComment::BetaCommentToFileMsgr]] : Envoie un commentaire de testeur
+- [[BSGameComment.BetaCommentToWebMsgr|BSGameComment::BetaCommentToWebMsgr]] : Envoie un commentaire de testeur
+- [[BSGameDataSystemUtility]] : Relie le jeu à Windows ou Steam : sauvegardes, messages, succès
+- [[BSGamepadDevice]] : Lit les commandes : clavier, souris ou manette
+- [[BSGameStreamUtility]] : Aide pour la diffusion du jeu en direct (supposé)
+- [[BSGetTimeStepModifier]] : Corrige une animation dans le graphe de comportement
+- [[BSGFxDisplayObject]] : Relie un menu Scaleform au jeu
+- [[BSGFxFunctionBase]] : Relie un menu Scaleform au jeu
+- [[BSGFxFunctionHandler]] : Relie un menu Scaleform au jeu
+- [[BSGFxObject]] : Relie un menu Scaleform au jeu
+- [[BSGraphics.CommandsExecutor|BSGraphics::CommandsExecutor]] : Une partie du système d'animation
+- [[BSGraphics.ScreenShotWriterThread|BSGraphics::ScreenShotWriterThread]] : Une partie du système d'animation
+- [[BSGUIOverlay]] : Relie un menu Scaleform au jeu
+- [[BSHandleRefObject]] : La base des objets suivis par un numéro (« handle »)
+- [[BSIAlignBoneModifierSingleton]] : Ajuste des os : pieds, mains, regard
+- [[BSIBatchRequestIter]] : Parcourt un lot de fichiers à charger
+- [[BSIDirectAtModifierSingleton]] : Ajuste des os : pieds, mains, regard
+- [[BSIdleInputWatcher]] : Voit si le joueur ne touche plus à rien
+- [[BSIFootIkRaycastInterfaceDB]] : Aide à poser les pieds sur le sol
+- [[BSILimbIKModifierSingleton]] : Ajuste des os : pieds, mains, regard
+- [[BSILookAtModifierSingleton]] : Ajuste des os : pieds, mains, regard
+- [[BSImagespaceOverdraw]] : Effet d'image : la base des traitements de l'image
+- [[BSImGui]] : Une fenêtre de test des développeurs (ImGui)
+- [[BSImGui.Impl|BSImGui::Impl]] : Une fenêtre de test des développeurs (ImGui)
+- [[BSImGuiChallengePass]] : Une fenêtre de test des développeurs (ImGui)
+- [[BSImGuiChallenges]] : Une fenêtre de test des développeurs (ImGui)
+- [[BSImGuiConsole]] : Une fenêtre de test des développeurs (ImGui)
+- [[BSImGuiDailyContentManager]] : Une fenêtre de test des développeurs (ImGui)
+- [[BSImGuiDebugText]] : Une fenêtre de test des développeurs (ImGui)
+- [[BSImGuiEvents]] : Une fenêtre de test des développeurs (ImGui)
+- [[BSImGuiExpeditions]] : Une fenêtre de test des développeurs (ImGui)
+- [[BSImGuiManagedWork]] : Une fenêtre de test des développeurs (ImGui)
+- [[BSImGuiStreaming.MemoryInfo|BSImGuiStreaming::MemoryInfo]] : Une fenêtre de test des développeurs (ImGui)
+- [[BSInputDevice]] : Lit les commandes : clavier, souris ou manette
+- [[BSInputEnableManager]] : Lit les commandes : clavier, souris ou manette
+- [[BSInputEnableManager.IDebugNameFunctor|BSInputEnableManager::IDebugNameFunctor]] : Affiche des informations de test à l'écran
+- [[BSInputEventReceiver]] : Lit les commandes : clavier, souris ou manette
+- [[BSInputEventSingleUser]] : Lit les commandes : clavier, souris ou manette
+- [[BSInputEventUser]] : Lit les commandes : clavier, souris ou manette
+- [[BSInterpValueModifier]] : Corrige une animation dans le graphe de comportement
+- [[BSIPassByTargetTriggerModifierSingleton]] : Corrige une animation dans le graphe de comportement
+- [[BSIRagdollContactListenerModifierSingleton]] : Gère le passage en ragdoll
+- [[BSIRagdollDriver]] : Gère le passage en ragdoll
+- [[BSIRagdollDriverSingleton]] : Gère le passage en ragdoll
+- [[BSIReverbType]] : Une partie du système de son
+- [[BSIsActiveModifier]] : Corrige une animation dans le graphe de comportement
+- [[BSiStateTaggingGenerator]] : Produit ou choisit une animation dans le graphe de comportement
+- [[BSiStateTaggingListenerSingleton]] : Une partie du système d'animation
+- [[BSiStateTaggingStateListener]] : Une partie du système d'animation
+- [[BSJobs.JobThread|BSJobs::JobThread]] : Fait tourner des calculs en parallèle
+- [[BSKeyboardDevice]] : Lit les commandes : clavier, souris ou manette
+- [[BSLimbCycleModifier]] : Corrige une animation dans le graphe de comportement
+- [[BSLimbIKModifier]] : Ajuste des os : pieds, mains, regard
+- [[BSLimbIKModifierCastInfo]] : Ajuste des os : pieds, mains, regard
+- [[BSLimbIKModifierUtility]] : Ajuste des os : pieds, mains, regard
+- [[BSLimbIKModifierUtilityCastInfo]] : Ajuste des os : pieds, mains, regard
+- [[BSLinearTaskThread]] : Fait tourner des calculs en parallèle
+- [[BSLocomotionBlendGenerator]] : Produit ou choisit une animation dans le graphe de comportement
+- [[BSLookAtCapturePoseModifier]] : Ajuste des os : pieds, mains, regard
+- [[BSLookAtModifier]] : Ajuste des os : pieds, mains, regard
+- [[BSLookAtModifierInterface]] : Ajuste des os : pieds, mains, regard
+- [[BSMaterialDB.QueuedHandles|BSMaterialDB::QueuedHandles]] : Charge des modèles 3D
+- [[BSMaterialObject]] : Une matière ajoutée sur un modèle, comme la neige (MATO)
+- [[BSMemStorage]] : Gère la mémoire du jeu
+- [[BSModelDB.QueuedHandles|BSModelDB::QueuedHandles]] : Charge des modèles 3D
+- [[BSModifyOnceModifier]] : Corrige une animation dans le graphe de comportement
+- [[BSMouseDevice]] : Lit les commandes : clavier, souris ou manette
+- [[BSMsgDialogSystemUtility]] : Relie le jeu à Windows ou Steam : sauvegardes, messages, succès
+- [[BSNavmesh]] : La base des surfaces de déplacement
+- [[BSNavmeshInfo]] : Les liens entre les surfaces de déplacement
+- [[BSNavmeshInfoMap]] : Les liens entre les surfaces de déplacement
+- [[BSNavmeshInfoMap.IMutableVisitor|BSNavmeshInfoMap::IMutableVisitor]] : Les liens entre les surfaces de déplacement
+- [[BSNavmeshInfoMap.IRecursiveVisitor|BSNavmeshInfoMap::IRecursiveVisitor]] : Les liens entre les surfaces de déplacement
+- [[BSNavmeshInfoMap.IVisitor|BSNavmeshInfoMap::IVisitor]] : Les liens entre les surfaces de déplacement
+- [[BSNavmeshInfoSearch]] : Construit ou cherche un chemin
+- [[BSNavmeshObstacleCoverData]] : Cherche ou décrit un abri
+- [[BSNavmeshObstacleData]] : Une partie des surfaces de déplacement des PNJ
+- [[BSNavmeshObstacleUndoData]] : Une partie des surfaces de déplacement des PNJ
+- [[BSNavmeshReferenceObstacleArray]] : Une partie des surfaces de déplacement des PNJ
+- [[BSNavmeshSearch]] : Construit ou cherche un chemin
+- [[BSNavmeshSearchFilters]] : Construit ou cherche un chemin
+- [[BSNavmeshSearchHideFilter]] : Cherche un endroit où se cacher
+- [[BSNavmeshSearchMaxCostFilters]] : Cherche le meilleur endroit atteignable
+- [[BSNiAllocator]] : Gère la mémoire du jeu
+- [[BSNodeVisualization.AllBoneVisualizer|BSNodeVisualization::AllBoneVisualizer]] : Aide les développeurs à tester le jeu
+- [[BSNodeVisualization.AllNodeVisualizer|BSNodeVisualization::AllNodeVisualizer]] : Aide les développeurs à tester le jeu
+- [[BSNodeVisualization.MatchingNodeVisualizer|BSNodeVisualization::MatchingNodeVisualizer]] : Aide les développeurs à tester le jeu
+- [[BSNodeVisualization.Visualizer|BSNodeVisualization::Visualizer]] : Aide les développeurs à tester le jeu
+- [[BSOffsetAnimationGenerator]] : Produit ou choisit une animation dans le graphe de comportement
+- [[BSOrientedBoxConstructor]] : Crée une forme simple à afficher : boîte, sphère, flèche
+- [[BSOverlayManager]] : Affiche des informations de test à l'écran
+- [[BSPassByTargetTriggerModifier]] : Corrige une animation dans le graphe de comportement
+- [[BSPassByTargetTriggerModifierInterface]] : Corrige une animation dans le graphe de comportement
+- [[BSPCGamepadDevice]] : Lit les commandes : clavier, souris ou manette
+- [[BSPCGamepadDeviceDelegate]] : Lit les commandes : clavier, souris ou manette
+- [[BSPCGamepadDeviceHandler]] : Lit les commandes : clavier, souris ou manette
+- [[BSPCKeyboardDevice]] : Lit les commandes : clavier, souris ou manette
+- [[BSPCMouseDevice]] : Lit les commandes : clavier, souris ou manette
+- [[BSPCOrbisGamepadDevice]] : Lit les commandes : clavier, souris ou manette
+- [[BSPCVirtualKeyboardDevice]] : Lit les commandes : clavier, souris ou manette
+- [[BSPlatform.BNetAsyncRequestBase|BSPlatform::BNetAsyncRequestBase]] : Une demande au compte Bethesda.net, ou sa réponse
+- [[BSPlatform.BNetWebSocket|BSPlatform::BNetWebSocket]] : Une demande au compte Bethesda.net, ou sa réponse
+- [[BSPlatform.BSBethesdaPlatform|BSPlatform::BSBethesdaPlatform]] : Relie le jeu aux services Bethesda
+- [[BSPortalGraph]] : Le lien entre pièces et portes, pour ne dessiner que ce qu'on voit
+- [[BSPortalGraphEntry]] : Le lien entre pièces et portes, pour ne dessiner que ce qu'on voit
+- [[BSPrecomputedNavmeshInfoSearch]] : Les liens entre les surfaces de déplacement
+- [[BSPrecomputedVisibility.MultiCellVisibilityData.TomeCollectionBuildTask|BSPrecomputedVisibility::MultiCellVisibilityData::TomeCollectionBuildTask]] : Évite de dessiner ce qui n'est pas visible
+- [[BSPSysHavokUpdateModifier.ICollisionObjectHandler|BSPSysHavokUpdateModifier::ICollisionObjectHandler]] : Met à jour les particules à chaque image
+- [[BSQueuedResourceCollectionBase]] : Une liste de fichiers en attente de chargement
+- [[BSRagdollContactListenerModifier]] : Gère le passage en ragdoll
+- [[BSRagdollContactListenerModifierInterface]] : Gère le passage en ragdoll
+- [[BSRandomAlarmModifier]] : Corrige une animation dans le graphe de comportement
+- [[BSResource.Archive2.AsyncReaderStream|BSResource::Archive2::AsyncReaderStream]] : Lit ou écrit des fichiers
+- [[BSResource.Archive2.Index|BSResource::Archive2::Index]] : Lit ou écrit des fichiers
+- [[BSResource.Archive2.Manager.MemoryCacheLocation|BSResource::Archive2::Manager::MemoryCacheLocation]] : Lit ou écrit des fichiers
+- [[BSResource.Archive2.ReaderStream|BSResource::Archive2::ReaderStream]] : Lit ou écrit des fichiers
+- [[BSResource.ArchiveFoundStreamCB|BSResource::ArchiveFoundStreamCB]] : Lit ou écrit des fichiers
+- [[BSResource.AsyncStream|BSResource::AsyncStream]] : Lit ou écrit des fichiers
+- [[BSResource.CacheDrive|BSResource::CacheDrive]] : Lit ou écrit des fichiers
+- [[BSResource.CacheDrive.Impl|BSResource::CacheDrive::Impl]] : Lit ou écrit des fichiers
+- [[BSResource.CacheDrive.Op|BSResource::CacheDrive::Op]] : Lit ou écrit des fichiers
+- [[BSResource.CacheDrive.Task|BSResource::CacheDrive::Task]] : Lit ou écrit des fichiers
+- [[BSResource.ICacheDriveOp|BSResource::ICacheDriveOp]] : Lit ou écrit des fichiers
+- [[BSResource.IEntryDB|BSResource::IEntryDB]] : Lit ou écrit des fichiers
+- [[BSResource.IEntryDB.PostFlushNotify|BSResource::IEntryDB::PostFlushNotify]] : Lit ou écrit des fichiers
+- [[BSResource.Location|BSResource::Location]] : Lit ou écrit des fichiers
+- [[BSResource.LocationTraverser|BSResource::LocationTraverser]] : Lit ou écrit des fichiers
+- [[BSResource.LooseFileLocation|BSResource::LooseFileLocation]] : Lit ou écrit des fichiers
+- [[BSResource.MemoryFileLocation|BSResource::MemoryFileLocation]] : Lit ou écrit des fichiers
+- [[BSResource.MemoryFileStream|BSResource::MemoryFileStream]] : Lit ou écrit des fichiers
+- [[BSResource.SDirectory2.ThreadCursor|BSResource::SDirectory2::ThreadCursor]] : Lit ou écrit des fichiers
+- [[BSResource.Stream|BSResource::Stream]] : Lit ou écrit des fichiers
+- [[BSResource.StreamBase|BSResource::StreamBase]] : Lit ou écrit des fichiers
+- [[BSResourceFaceGenBinaryFile]] : Construit ou anime le visage d'un personnage
+- [[BSResourceNiBinaryStream]] : Lit ou écrit des fichiers
+- [[BSResourceStreamParser]] : Lit ou écrit des fichiers
+- [[BSRetargetBodyBlend]] : Adapte une animation à un autre corps
+- [[BSReverseSpineTwistModifier]] : Corrige une animation dans le graphe de comportement
+- [[BSRingConstructor]] : Crée une forme simple à afficher : boîte, sphère, flèche
+- [[BSRootTwistModifier]] : Corrige une animation dans le graphe de comportement
+- [[BSSaveDataSystemUtility]] : Relie le jeu à Windows ou Steam : sauvegardes, messages, succès
+- [[BSScaleformButtonBar]] : Relie un menu Scaleform au jeu
+- [[BSScaleformButtonBar.GFx_FunctionHandler|BSScaleformButtonBar::GFx_FunctionHandler]] : Relie un menu Scaleform au jeu
+- [[BSScaleformFileOpener]] : Relie un menu Scaleform au jeu
+- [[BSScaleformImageLoader]] : Relie un menu Scaleform au jeu
+- [[BSScaleformManager]] : Fait tourner les menus Scaleform dans le jeu
+- [[BSScaleformMovieLoadTask]] : Relie un menu Scaleform au jeu
+- [[BSScaleformThreadCommandQueue]] : Relie un menu Scaleform au jeu
+- [[BSScaleformTranslator]] : Traduit les textes des menus
+- [[BSScrapCommandQueue.IRecordedCommand|BSScrapCommandQueue::IRecordedCommand]] : Gère la mémoire du jeu
+- [[BSScript.ByteCode.PackedInstructionStream.InstructionFunctor|BSScript::ByteCode::PackedInstructionStream::InstructionFunctor]] : Une partie de la machine qui exécute les scripts Papyrus
+- [[BSScript.CompiledScriptLoader|BSScript::CompiledScriptLoader]] : Charge ou enregistre les scripts Papyrus
+- [[BSScript.ErrorLogger|BSScript::ErrorLogger]] : Une partie de la machine qui exécute les scripts Papyrus
+- [[BSScript.ICachedErrorMessage|BSScript::ICachedErrorMessage]] : Une partie de la machine qui exécute les scripts Papyrus
+- [[BSScript.IClientVM|BSScript::IClientVM]] : Une partie de la machine qui exécute les scripts Papyrus
+- [[BSScript.IComplexType|BSScript::IComplexType]] : La description d'un type de script Papyrus
+- [[BSScript.IFindBoundObjectFunctor|BSScript::IFindBoundObjectFunctor]] : Une partie de la machine qui exécute les scripts Papyrus
+- [[BSScript.IFunction|BSScript::IFunction]] : Une fonction ou une propriété de script Papyrus
+- [[BSScript.IHandleReaderWriter|BSScript::IHandleReaderWriter]] : Charge ou enregistre les scripts Papyrus
+- [[BSScript.ILoader|BSScript::ILoader]] : Charge ou enregistre les scripts Papyrus
+- [[BSScript.IMemoryPagePolicy|BSScript::IMemoryPagePolicy]] : Gère la mémoire des scripts Papyrus
+- [[BSScript.Internal.AutoPropGetFunction|BSScript::Internal::AutoPropGetFunction]] : Une fonction ou une propriété de script Papyrus
+- [[BSScript.Internal.AutoPropSetFunction|BSScript::Internal::AutoPropSetFunction]] : Une fonction ou une propriété de script Papyrus
+- [[BSScript.Internal.CodeTasklet|BSScript::Internal::CodeTasklet]] : Une partie de la machine qui exécute les scripts Papyrus
+- [[BSScript.Internal.IFuncCallQuery|BSScript::Internal::IFuncCallQuery]] : Une partie de la machine qui exécute les scripts Papyrus
+- [[BSScript.Internal.NativeFunctionStub|BSScript::Internal::NativeFunctionStub]] : Une fonction ou une propriété de script Papyrus
+- [[BSScript.Internal.RawFuncCallQuery|BSScript::Internal::RawFuncCallQuery]] : Une partie de la machine qui exécute les scripts Papyrus
+- [[BSScript.Internal.ScriptFunction|BSScript::Internal::ScriptFunction]] : Une fonction ou une propriété de script Papyrus
+- [[BSScript.Internal.VirtualMachine|BSScript::Internal::VirtualMachine]] : Une partie de la machine qui exécute les scripts Papyrus
+- [[BSScript.IObjectHandlePolicy|BSScript::IObjectHandlePolicy]] : Une partie de la machine qui exécute les scripts Papyrus
+- [[BSScript.IProfilePolicy|BSScript::IProfilePolicy]] : Une partie de la machine qui exécute les scripts Papyrus
+- [[BSScript.ISavePatcherInterface|BSScript::ISavePatcherInterface]] : Charge ou enregistre les scripts Papyrus
+- [[BSScript.IStackCallbackFunctor|BSScript::IStackCallbackFunctor]] : Une partie de la machine qui exécute les scripts Papyrus
+- [[BSScript.IStackCallbackSaveInterface|BSScript::IStackCallbackSaveInterface]] : Charge ou enregistre les scripts Papyrus
+- [[BSScript.IStore|BSScript::IStore]] : Charge ou enregistre les scripts Papyrus
+- [[BSScript.ITypeLinkedCallback|BSScript::ITypeLinkedCallback]] : Une partie de la machine qui exécute les scripts Papyrus
+- [[BSScript.IVirtualMachine|BSScript::IVirtualMachine]] : Une partie de la machine qui exécute les scripts Papyrus
+- [[BSScript.IVMDebugInterface|BSScript::IVMDebugInterface]] : Une partie de la machine qui exécute les scripts Papyrus
+- [[BSScript.IVMObjectBindInterface|BSScript::IVMObjectBindInterface]] : Une partie de la machine qui exécute les scripts Papyrus
+- [[BSScript.IVMRemoteDebuggerInterface|BSScript::IVMRemoteDebuggerInterface]] : Une partie de la machine qui exécute les scripts Papyrus
+- [[BSScript.IVMSaveLoadInterface|BSScript::IVMSaveLoadInterface]] : Charge ou enregistre les scripts Papyrus
+- [[BSScript.IVMTransactionInterface|BSScript::IVMTransactionInterface]] : Une partie de la machine qui exécute les scripts Papyrus
+- [[BSScript.NF_util.NativeFunctionBase|BSScript::NF_util::NativeFunctionBase]] : Une fonction ou une propriété de script Papyrus
+- [[BSScript.ObjectBindPolicy|BSScript::ObjectBindPolicy]] : Une partie de la machine qui exécute les scripts Papyrus
+- [[BSScript.ObjectTypeInfo|BSScript::ObjectTypeInfo]] : La description d'un type de script Papyrus
+- [[BSScript.ParallelSaveContext.Reader|BSScript::ParallelSaveContext::Reader]] : Charge ou enregistre les scripts Papyrus
+- [[BSScript.ParallelSaveContext.Storage|BSScript::ParallelSaveContext::Storage]] : Charge ou enregistre les scripts Papyrus
+- [[BSScript.SimpleAllocMemoryPagePolicy|BSScript::SimpleAllocMemoryPagePolicy]] : Gère la mémoire des scripts Papyrus
+- [[BSScript.StructTypeInfo|BSScript::StructTypeInfo]] : La description d'un type de script Papyrus
+- [[BSScript.UnlinkedTypes.InstructionStream.InstructionFunctor|BSScript::UnlinkedTypes::InstructionStream::InstructionFunctor]] : La description d'un type de script Papyrus
+- [[BSShapeConstructor]] : Crée une forme simple à afficher : boîte, sphère, flèche
+- [[BSSmallBlockAllocator]] : Gère la mémoire du jeu
+- [[BSSmallBlockAllocatorUtil.UserPoolBase|BSSmallBlockAllocatorUtil::UserPoolBase]] : Gère la mémoire du jeu
+- [[BSSocket]] : Une connexion réseau
+- [[BSSpeedSamplerModifier]] : Corrige une animation dans le graphe de comportement
+- [[BSSphereConstructor]] : Crée une forme simple à afficher : boîte, sphère, flèche
+- [[BSStateMachineCallbackSingleton]] : Une partie du système d'animation
+- [[BSStaticTriShapeDB.Builder|BSStaticTriShapeDB::Builder]] : Charge des modèles 3D
+- [[BSStaticTriShapeDB.CsgStream|BSStaticTriShapeDB::CsgStream]] : Charge des modèles 3D
+- [[BSStaticTriShapeDB.Manager|BSStaticTriShapeDB::Manager]] : Charge des modèles 3D
+- [[BSStaticTriShapeDB.QueuedHandles|BSStaticTriShapeDB::QueuedHandles]] : Charge des modèles 3D
+- [[BSSteamAwardsSystemUtility]] : Relie le jeu à Windows ou Steam : sauvegardes, messages, succès
+- [[BSSteamSystemUtility]] : Relie le jeu à Windows ou Steam : sauvegardes, messages, succès
+- [[BSStorage]] : Un espace de lecture ou d'écriture de données
+- [[BSStream]] : Lit ou écrit des fichiers
+- [[BSStreamParserData]] : Lit ou écrit des fichiers
+- [[BSStringPool.IterationCallback|BSStringPool::IterationCallback]] : Parcourt les textes partagés du moteur
+- [[BSSubBehaviorGraphSingletonData]] : Une partie du système d'animation
+- [[BSSubBehaviorGraphSingletonDataAddToDeferredDeleterTask]] : Une partie du système d'animation
+- [[BSSysInfoSystemUtility]] : Relie le jeu à Windows ou Steam : sauvegardes, messages, succès
+- [[BSSystemFileAsyncFunctor]] : Lit ou écrit des fichiers
+- [[BSSystemFileStorage]] : Lit ou écrit des fichiers
+- [[BSSystemFileStreamer.Streamer|BSSystemFileStreamer::Streamer]] : Lit ou écrit des fichiers
+- [[BSSystemFileStreamer.Streamer.ControlThread|BSSystemFileStreamer::Streamer::ControlThread]] : Lit ou écrit des fichiers
+- [[BSSystemFileStreamer.Streamer.PhysicalReadThread|BSSystemFileStreamer::Streamer::PhysicalReadThread]] : Lit ou écrit des fichiers
+- [[BSSystemFileStreamer.Streamer.StreamerThread|BSSystemFileStreamer::Streamer::StreamerThread]] : Lit ou écrit des fichiers
+- [[BSSystemMonitor.MemOpsThread|BSSystemMonitor::MemOpsThread]] : Fait tourner des calculs en parallèle
+- [[BSSystemMonitor.SocketThread|BSSystemMonitor::SocketThread]] : Fait tourner des calculs en parallèle
+- [[BSSystemUtilitiesStrings]] : Relie le jeu à Windows ou Steam : sauvegardes, messages, succès
+- [[BSSystemUtility]] : Relie le jeu à Windows ou Steam : sauvegardes, messages, succès
+- [[BSTableCurve]] : Une courbe de valeurs : elle donne un résultat selon le niveau, par exemple
+- [[BSTArrayBase.IAllocatorFunctor|BSTArrayBase::IAllocatorFunctor]] : Gère la mémoire du jeu
+- [[BSTaskJobber]] : Fait tourner des calculs en parallèle
+- [[BSTaskJobber.Task|BSTaskJobber::Task]] : Fait tourner des calculs en parallèle
+- [[BSTaskThread]] : Fait tourner des calculs en parallèle
+- [[BSTEventDetail.SinkBase|BSTEventDetail::SinkBase]] : Transmet des événements, ou gère des listes, dans le moteur
+- [[BSTEventDetail.SourceBase|BSTEventDetail::SourceBase]] : Transmet des événements, ou gère des listes, dans le moteur
+- [[BSTGlobalEvent]] : Transmet des événements, ou gère des listes, dans le moteur
+- [[BSTGlobalEvent.KillSDMEventSource|BSTGlobalEvent::KillSDMEventSource]] : Transmet des événements, ou gère des listes, dans le moteur
+- [[BSThread]] : La base des fils d'exécution du jeu
+- [[BSTimerModifier]] : Corrige une animation dans le graphe de comportement
+- [[BSTweenerModifier]] : Corrige une animation dans le graphe de comportement
+- [[BSUIMessageData]] : Transporte des données entre le jeu et les menus
+- [[BSUIPtrUIntData]] : Transporte des données entre le jeu et les menus
+- [[BSUIScaleformData]] : Transporte des données entre le jeu et les menus
+- [[BSVirtualKeyboardDevice]] : Lit les commandes : clavier, souris ou manette
+- [[BSVM.Lua.Bridge|BSVM::Lua::Bridge]] : Une partie de la machine qui exécute les scripts Lua
+- [[BSVM.Lua.LuaMemory|BSVM::Lua::LuaMemory]] : Une partie de la machine qui exécute les scripts Lua
+- [[BSVM.Lua.LuaThread|BSVM::Lua::LuaThread]] : Une partie de la machine qui exécute les scripts Lua
+- [[BSVM.VMBase|BSVM::VMBase]] : Une partie de la machine qui exécute les scripts Lua
+- [[BSVMLoadTask]] : Charge un script en arrière-plan
+- [[BSWebSocketBase]] : Une connexion réseau
+- [[BSWin32ExceptionHandler]] : Réagit à un plantage et écrit un rapport
+- [[BSWin32GameDataSystemUtility]] : Relie le jeu à Windows ou Steam : sauvegardes, messages, succès

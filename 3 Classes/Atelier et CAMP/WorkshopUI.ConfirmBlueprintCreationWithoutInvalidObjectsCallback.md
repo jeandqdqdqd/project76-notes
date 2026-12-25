@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "atelier + interface + confirmation + plan + création + « without » + non valable + objets + rappel"
+role: "Réponse du joueur à une question : enregistrer un plan"
 parent: "IMessageBoxCallback"
 categorie: "Atelier et CAMP"
 vtable: "0x145F1E310"
@@ -10,12 +10,12 @@ aliases: ["WorkshopUI::ConfirmBlueprintCreationWithoutInvalidObjectsCallback"]
 
 Système : [[CAMP et atelier]] · Catégorie : [[Classes - Atelier et CAMP]]
 
-atelier + interface + confirmation + plan + création + « without » + non valable + objets + rappel
+Réponse du joueur à une question : enregistrer un plan.
 
 - Vtable IDA : `0x145F1E310`
 - Vtable Cheat Engine : `Project76Profile.exe+5F1E310`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

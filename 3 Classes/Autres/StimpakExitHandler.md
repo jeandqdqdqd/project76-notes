@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« stimpak » + sortie + gestion"
+role: "Réagit à : l'utilisation d'un stimpak"
 parent: "IHandlerFunctor<Actor>"
 categorie: "Autres"
 vtable: "0x1464E3408"
@@ -9,12 +9,12 @@ vtable: "0x1464E3408"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« stimpak » + sortie + gestion
+Réagit à : l'utilisation d'un stimpak.
 
 - Vtable IDA : `0x1464E3408`
 - Vtable Cheat Engine : `Project76Profile.exe+64E3408`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

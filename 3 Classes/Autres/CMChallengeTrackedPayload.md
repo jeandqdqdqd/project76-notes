@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« cm » + défi + « tracked » + « payload »"
+role: "Les données jointes à une action de l'interface"
 parent: "IUIDataPayload"
 categorie: "Autres"
 vtable: "0x146258AE0"
@@ -9,12 +9,12 @@ vtable: "0x146258AE0"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« cm » + défi + « tracked » + « payload »
+Les données jointes à une action de l'interface.
 
 - Vtable IDA : `0x146258AE0`
 - Vtable Cheat Engine : `Project76Profile.exe+6258AE0`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

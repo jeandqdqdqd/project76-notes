@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "mouvement + contrôleur + données + « tracker »"
+role: "Version vide ou de suivi, utilisée pour les tests ou par défaut"
 categorie: "Déplacements"
 vtable: "0x1464DB790"
 ---
@@ -8,12 +8,12 @@ vtable: "0x1464DB790"
 
 Système : [[Déplacements et téléportation]] · Catégorie : [[Classes - Déplacements]]
 
-mouvement + contrôleur + données + « tracker »
+Version vide ou de suivi, utilisée pour les tests ou par défaut.
 
 - Vtable IDA : `0x1464DB790`
 - Vtable Cheat Engine : `Project76Profile.exe+64DB790`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "journal + « json » + « formatter »"
+role: "Écrit les messages du jeu dans un fichier, la console ou le réseau"
 parent: "logging::LogFormatter"
 categorie: "Autres"
 vtable: "0x146D08A48"
@@ -10,12 +10,12 @@ aliases: ["logging::JsonLogFormatter"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-journal + « json » + « formatter »
+Écrit les messages du jeu dans un fichier, la console ou le réseau.
 
 - Vtable IDA : `0x146D08A48`
 - Vtable Cheat Engine : `Project76Profile.exe+6D08A48`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

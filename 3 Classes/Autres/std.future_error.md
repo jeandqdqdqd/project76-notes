@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« std » + « future » + erreur"
+role: "Un type d'erreur de la bibliothèque C++"
 parent: "std::logic_error"
 categorie: "Autres"
 vtable: "0x146D3AA50"
@@ -10,12 +10,12 @@ aliases: ["std::future_error"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« std » + « future » + erreur
+Un type d'erreur de la bibliothèque C++.
 
 - Vtable IDA : `0x146D3AA50`
 - Vtable Cheat Engine : `Project76Profile.exe+6D3AA50`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

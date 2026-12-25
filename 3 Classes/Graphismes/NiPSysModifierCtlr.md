@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« sys » + modificateur + « ctlr »"
+role: "Met à jour les particules à chaque image"
 parent: "NiSingleInterpController"
 categorie: "Graphismes"
 vtable: "0x146CDEB98"
@@ -9,12 +9,12 @@ vtable: "0x146CDEB98"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-« sys » + modificateur + « ctlr »
+Met à jour les particules à chaque image.
 
 - Vtable IDA : `0x146CDEB98`
 - Vtable Cheat Engine : `Project76Profile.exe+6CDEB98`
 - Fonctions dans la vtable : environ 71
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

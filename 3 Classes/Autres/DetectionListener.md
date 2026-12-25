@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "détection + écoute"
+role: "Suit qui a détecté qui"
 parent: "NiRefObject"
 categorie: "Autres"
 vtable: "0x1464B5018"
@@ -9,12 +9,12 @@ vtable: "0x1464B5018"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-détection + écoute
+Suit qui a détecté qui.
 
 - Vtable IDA : `0x1464B5018`
 - Vtable Cheat Engine : `Project76Profile.exe+64B5018`
 - Fonctions dans la vtable : environ 5
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "personnage + collision + gestion"
+role: "Réagit à : le choc avec un personnage"
 parent: "bhkCharacterCollisionHandler"
 categorie: "Joueur, PNJ et IA"
 vtable: "0x1464D17A0"
@@ -9,12 +9,12 @@ vtable: "0x1464D17A0"
 
 Système : [[PNJ et IA]] · Catégorie : [[Classes - Joueur, PNJ et IA]]
 
-personnage + collision + gestion
+Réagit à : le choc avec un personnage.
 
 - Vtable IDA : `0x1464D17A0`
 - Vtable Cheat Engine : `Project76Profile.exe+64D17A0`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "combat + inventaire + objet + « one » + « handed » + blocage"
+role: "Un objet que le PNJ peut choisir en combat : arme, grenade, soin"
 parent: "CombatInventoryItemShield"
 categorie: "Combat et armes"
 vtable: "0x146512640"
@@ -9,12 +9,12 @@ vtable: "0x146512640"
 
 Système : [[Combat et armes]] · Catégorie : [[Classes - Combat et armes]]
 
-combat + inventaire + objet + « one » + « handed » + blocage
+Un objet que le PNJ peut choisir en combat : arme, grenade, soin.
 
 - Vtable IDA : `0x146512640`
 - Vtable Cheat Engine : `Project76Profile.exe+6512640`
 - Fonctions dans la vtable : environ 22
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

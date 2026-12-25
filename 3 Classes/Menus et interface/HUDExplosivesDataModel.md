@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "affichage tête haute + explosif + données + modèle"
+role: "Données envoyées au menu : les grenades proches"
 parent: "BSTEventSink<HUDModeEvent>"
 categorie: "Menus et interface"
 vtable: "0x1462FD2C0"
@@ -9,12 +9,12 @@ vtable: "0x1462FD2C0"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Menus et interface]]
 
-affichage tête haute + explosif + données + modèle
+Données envoyées au menu : les grenades proches.
 
 - Vtable IDA : `0x1462FD2C0`
 - Vtable Cheat Engine : `Project76Profile.exe+62FD2C0`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

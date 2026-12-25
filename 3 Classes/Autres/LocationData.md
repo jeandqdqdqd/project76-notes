@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "lieu + données"
+role: "Les données d'un lieu"
 parent: "iSelectedActorData"
 categorie: "Autres"
 vtable: "0x14621A6B0"
@@ -9,12 +9,12 @@ vtable: "0x14621A6B0"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-lieu + données
+Les données d'un lieu.
 
 - Vtable IDA : `0x14621A6B0`
 - Vtable Cheat Engine : `Project76Profile.exe+621A6B0`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

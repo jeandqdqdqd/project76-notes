@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« art » + objet + « clone » + tâche"
+role: "Un modèle d'effet visuel (ARTO)"
 parent: "modèle C++"
 categorie: "BGS"
 vtable: "0x145F54628"
@@ -9,12 +9,12 @@ vtable: "0x145F54628"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-« art » + objet + « clone » + tâche
+Un modèle d'effet visuel (ARTO).
 
 - Vtable IDA : `0x145F54628`
 - Vtable Cheat Engine : `Project76Profile.exe+5F54628`
 - Fonctions dans la vtable : environ 23
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

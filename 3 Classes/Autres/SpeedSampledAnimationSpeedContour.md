@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "vitesse + « sampled » + animation + « contour »"
+role: "Une partie du système d'animation"
 parent: "AnimationSpeedContour"
 categorie: "Autres"
 vtable: "0x1469251E8"
@@ -9,12 +9,12 @@ vtable: "0x1469251E8"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-vitesse + « sampled » + animation + « contour »
+Une partie du système d'animation.
 
 - Vtable IDA : `0x1469251E8`
 - Vtable Cheat Engine : `Project76Profile.exe+69251E8`
 - Fonctions dans la vtable : environ 9
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

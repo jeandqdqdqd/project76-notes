@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "état + fiche"
+role: "Une condition réutilisable (CNDF)"
 parent: "TESForm"
 categorie: "BGS"
 vtable: "0x145F46170"
@@ -9,12 +9,12 @@ vtable: "0x145F46170"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-état + fiche
+Une condition réutilisable (CNDF).
 
 - Vtable IDA : `0x145F46170`
 - Vtable Cheat Engine : `Project76Profile.exe+5F46170`
 - Fonctions dans la vtable : environ 90
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

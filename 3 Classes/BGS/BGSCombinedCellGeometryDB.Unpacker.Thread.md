@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "combiné + cellule du monde + géométrie + « db » + « unpacker » + fil d'exécution"
+role: "Charge des modèles 3D"
 parent: "BSThread"
 categorie: "BGS"
 vtable: "0x145F8FDE0"
@@ -10,12 +10,12 @@ aliases: ["BGSCombinedCellGeometryDB::Unpacker::Thread"]
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-combiné + cellule du monde + géométrie + « db » + « unpacker » + fil d'exécution
+Charge des modèles 3D.
 
 - Vtable IDA : `0x145F8FDE0`
 - Vtable Cheat Engine : `Project76Profile.exe+5F8FDE0`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

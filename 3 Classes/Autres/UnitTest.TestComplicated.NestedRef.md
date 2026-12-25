@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« unit » + test + « complicated » + « nested » + objet placé"
+role: "Une classe de test : elle ne sert pas au jeu"
 parent: "hkReferencedObject"
 categorie: "Autres"
 vtable: "0x1467EC530"
@@ -10,12 +10,12 @@ aliases: ["UnitTest::TestComplicated::NestedRef"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« unit » + test + « complicated » + « nested » + objet placé
+Une classe de test : elle ne sert pas au jeu.
 
 - Vtable IDA : `0x1467EC530`
 - Vtable Cheat Engine : `Project76Profile.exe+67EC530`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

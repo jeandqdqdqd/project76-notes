@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "membre + « ik » + modificateur"
+role: "Ajuste des os : pieds, mains, regard"
 parent: "hkbModifier"
 categorie: "Moteur (BS)"
 vtable: "0x14685BB90"
@@ -9,12 +9,12 @@ vtable: "0x14685BB90"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Moteur (BS)]]
 
-membre + « ik » + modificateur
+Ajuste des os : pieds, mains, regard.
 
 - Vtable IDA : `0x14685BB90`
 - Vtable Cheat Engine : `Project76Profile.exe+685BB90`
 - Fonctions dans la vtable : environ 25
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

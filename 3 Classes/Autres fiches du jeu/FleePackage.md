@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "fuite + comportement d'IA"
+role: "Un comportement automatique de PNJ : alerte, dialogue, fuite, spectateur ou intrusion"
 parent: "TESPackage"
 categorie: "Autres fiches du jeu"
 vtable: "0x1464DE3A0"
@@ -9,12 +9,12 @@ vtable: "0x1464DE3A0"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - Autres fiches du jeu]]
 
-fuite + comportement d'IA
+Un comportement automatique de PNJ : alerte, dialogue, fuite, spectateur ou intrusion.
 
 - Vtable IDA : `0x1464DE3A0`
 - Vtable Cheat Engine : `Project76Profile.exe+64DE3A0`
 - Fonctions dans la vtable : environ 97
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

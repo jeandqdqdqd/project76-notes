@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "trace au mur/sol + nœud"
+role: "Une trace sur un modèle"
 parent: "NiNode"
 categorie: "BGS"
 vtable: "0x145ECA590"
@@ -9,12 +9,12 @@ vtable: "0x145ECA590"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-trace au mur/sol + nœud
+Une trace sur un modèle.
 
 - Vtable IDA : `0x145ECA590`
 - Vtable Cheat Engine : `Project76Profile.exe+5ECA590`
 - Fonctions dans la vtable : environ 75
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

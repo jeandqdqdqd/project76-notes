@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« bps » + client + connexion + « gateway » + résultat"
+role: "Réponse du service de connexion de Bethesda"
 parent: "modèle C++"
 categorie: "Autres"
 vtable: "0x1469167F8"
@@ -10,12 +10,12 @@ aliases: ["bps::client::LoginClient::GatewayLoginResult"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« bps » + client + connexion + « gateway » + résultat
+Réponse du service de connexion de Bethesda.
 
 - Vtable IDA : `0x1469167F8`
 - Vtable Cheat Engine : `Project76Profile.exe+69167F8`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

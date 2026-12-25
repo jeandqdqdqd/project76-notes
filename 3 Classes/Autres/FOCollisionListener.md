@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« fo » + collision + écoute"
+role: "Est prévenu d'une collision"
 parent: "BSTSingletonSDM<FOCollisionListener>"
 categorie: "Autres"
 vtable: "0x1460732E0"
@@ -9,12 +9,12 @@ vtable: "0x1460732E0"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« fo » + collision + écoute
+Est prévenu d'une collision.
 
 - Vtable IDA : `0x1460732E0`
 - Vtable Cheat Engine : `Project76Profile.exe+60732E0`
 - Fonctions dans la vtable : environ 1
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

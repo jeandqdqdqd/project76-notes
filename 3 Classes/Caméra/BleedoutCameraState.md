@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "agonie + caméra + état"
+role: "La caméra quand tu es à terre"
 parent: "ThirdPersonState"
 categorie: "Caméra"
 vtable: "0x146570AE8"
@@ -9,12 +9,12 @@ vtable: "0x146570AE8"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Caméra]]
 
-agonie + caméra + état
+La caméra quand tu es à terre.
 
 - Vtable IDA : `0x146570AE8`
 - Vtable Cheat Engine : `Project76Profile.exe+6570AE8`
 - Fonctions dans la vtable : environ 26
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

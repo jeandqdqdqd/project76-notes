@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« fow » + « setting »"
+role: "Les réglages des mondes personnalisés"
 categorie: "Autres"
 vtable: "0x14638DD40"
 ---
@@ -8,12 +8,12 @@ vtable: "0x14638DD40"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« fow » + « setting »
+Les réglages des mondes personnalisés.
 
 - Vtable IDA : `0x14638DD40`
 - Vtable Cheat Engine : `Project76Profile.exe+638DD40`
 - Fonctions dans la vtable : environ 10
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

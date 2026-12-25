@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« sys » + « radial » + « field » + modificateur"
+role: "Pousse ou freine les particules"
 parent: "NiPSysFieldModifier"
 categorie: "Graphismes"
 vtable: "0x146CE97F0"
@@ -9,12 +9,12 @@ vtable: "0x146CE97F0"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-« sys » + « radial » + « field » + modificateur
+Pousse ou freine les particules.
 
 - Vtable IDA : `0x146CE97F0`
 - Vtable Cheat Engine : `Project76Profile.exe+6CE97F0`
 - Fonctions dans la vtable : environ 51
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

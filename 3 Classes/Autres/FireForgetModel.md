@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "tir/feu + « forget » + modèle"
+role: "Charge des modèles 3D"
 parent: "BSTSingletonImplicit<FireForgetModel>"
 categorie: "Autres"
 vtable: "0x1462736A0"
@@ -9,12 +9,12 @@ vtable: "0x1462736A0"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-tir/feu + « forget » + modèle
+Charge des modèles 3D.
 
 - Vtable IDA : `0x1462736A0`
 - Vtable Cheat Engine : `Project76Profile.exe+62736A0`
 - Fonctions dans la vtable : environ 1
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

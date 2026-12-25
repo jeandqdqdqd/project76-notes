@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "réseau + copie + touche/clé + erreur"
+role: "Une erreur du réseau"
 parent: "net::Exception"
 categorie: "Autres"
 vtable: "0x146D00368"
@@ -10,12 +10,12 @@ aliases: ["net::DuplicateKeyError"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-réseau + copie + touche/clé + erreur
+Une erreur du réseau.
 
 - Vtable IDA : `0x146D00368`
 - Vtable Cheat Engine : `Project76Profile.exe+6D00368`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

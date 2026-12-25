@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "combat + test/débogage + tâche + chemin"
+role: "Affiche le combat des PNJ, pour les tests"
 parent: "CombatDebugTask"
 categorie: "Combat et armes"
 vtable: "0x14650B570"
@@ -9,12 +9,12 @@ vtable: "0x14650B570"
 
 Système : [[Combat et armes]] · Catégorie : [[Classes - Combat et armes]]
 
-combat + test/débogage + tâche + chemin
+Affiche le combat des PNJ, pour les tests.
 
 - Vtable IDA : `0x14650B570`
 - Vtable Cheat Engine : `Project76Profile.exe+650B570`
 - Fonctions dans la vtable : environ 6
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

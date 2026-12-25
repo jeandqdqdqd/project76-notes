@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "modèle 3D + détail à distance + triangle + forme"
+role: "Un maillage à afficher, ou ses données"
 parent: "BSTriShape"
 categorie: "Graphismes"
 vtable: "0x146C9C428"
@@ -9,12 +9,12 @@ vtable: "0x146C9C428"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-modèle 3D + détail à distance + triangle + forme
+Un maillage à afficher, ou ses données.
 
 - Vtable IDA : `0x146C9C428`
 - Vtable Cheat Engine : `Project76Profile.exe+6C9C428`
 - Fonctions dans la vtable : environ 74
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

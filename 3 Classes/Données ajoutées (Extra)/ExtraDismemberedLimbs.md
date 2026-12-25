@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "donnée ajoutée + « dismembered » + membre"
+role: "Donnée ajoutée à un objet : les membres arrachés"
 parent: "BSExtraData"
 categorie: "Données ajoutées (Extra)"
 vtable: "0x145EA5198"
@@ -9,12 +9,12 @@ vtable: "0x145EA5198"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - Données ajoutées (Extra)]]
 
-donnée ajoutée + « dismembered » + membre
+Donnée ajoutée à un objet : les membres arrachés.
 
 - Vtable IDA : `0x145EA5198`
 - Vtable Cheat Engine : `Project76Profile.exe+5EA5198`
 - Fonctions dans la vtable : environ 8
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

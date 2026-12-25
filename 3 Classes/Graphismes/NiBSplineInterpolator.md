@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "courbe + « interpolator »"
+role: "Moteur graphique : le calcul d'une valeur animée entre deux images clés"
 parent: "NiInterpolator"
 categorie: "Graphismes"
 vtable: "0x146CC5930"
@@ -9,12 +9,12 @@ vtable: "0x146CC5930"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-courbe + « interpolator »
+Moteur graphique : le calcul d'une valeur animée entre deux images clés.
 
 - Vtable IDA : `0x146CC5930`
 - Vtable Cheat Engine : `Project76Profile.exe+6CC5930`
 - Fonctions dans la vtable : environ 76
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

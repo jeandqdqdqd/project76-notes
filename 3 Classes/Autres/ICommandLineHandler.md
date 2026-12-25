@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "commande + ligne + gestion"
+role: "Lit les options données au lancement du jeu"
 categorie: "Autres"
 vtable: "0x1462290D0"
 ---
@@ -8,12 +8,12 @@ vtable: "0x1462290D0"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-commande + ligne + gestion
+Lit les options données au lancement du jeu.
 
 - Vtable IDA : `0x1462290D0`
 - Vtable Cheat Engine : `Project76Profile.exe+62290D0`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

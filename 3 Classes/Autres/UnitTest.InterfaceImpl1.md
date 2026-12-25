@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« unit » + test + « interface » + « impl »"
+role: "Une classe de test : elle ne sert pas au jeu"
 parent: "UnitTest::Interface"
 categorie: "Autres"
 vtable: "0x1467ECD38"
@@ -10,12 +10,12 @@ aliases: ["UnitTest::InterfaceImpl1"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« unit » + test + « interface » + « impl »
+Une classe de test : elle ne sert pas au jeu.
 
 - Vtable IDA : `0x1467ECD38`
 - Vtable Cheat Engine : `Project76Profile.exe+67ECD38`
 - Fonctions dans la vtable : environ 4
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

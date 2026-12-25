@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "comportement d'IA + garder + « an » + œil + actif/sur"
+role: "Comportement de PNJ : surveille quelqu'un"
 parent: "BGSProcedureTyped<BGSProcedureBase>"
 categorie: "BGS"
 vtable: "0x146155BF0"
@@ -9,12 +9,12 @@ vtable: "0x146155BF0"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-comportement d'IA + garder + « an » + œil + actif/sur
+Comportement de PNJ : surveille quelqu'un.
 
 - Vtable IDA : `0x146155BF0`
 - Vtable Cheat Engine : `Project76Profile.exe+6155BF0`
 - Fonctions dans la vtable : environ 36
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "fondu + nœud"
+role: "Un groupe d'objets affichés"
 parent: "NiNode"
 categorie: "Graphismes"
 vtable: "0x146C3CEA8"
@@ -9,12 +9,12 @@ vtable: "0x146C3CEA8"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-fondu + nœud
+Un groupe d'objets affichés.
 
 - Vtable IDA : `0x146C3CEA8`
 - Vtable Cheat Engine : `Project76Profile.exe+6C3CEA8`
 - Fonctions dans la vtable : environ 78
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

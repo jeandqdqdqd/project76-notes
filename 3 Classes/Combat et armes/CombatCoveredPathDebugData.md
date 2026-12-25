@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "combat + à couvert + chemin + test/débogage + données"
+role: "Affiche le combat des PNJ, pour les tests"
 parent: "CombatObject"
 categorie: "Combat et armes"
 vtable: "0x1461CDD40"
@@ -9,12 +9,12 @@ vtable: "0x1461CDD40"
 
 Système : [[Combat et armes]] · Catégorie : [[Classes - Combat et armes]]
 
-combat + à couvert + chemin + test/débogage + données
+Affiche le combat des PNJ, pour les tests.
 
 - Vtable IDA : `0x1461CDD40`
 - Vtable Cheat Engine : `Project76Profile.exe+61CDD40`
 - Fonctions dans la vtable : environ 5
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

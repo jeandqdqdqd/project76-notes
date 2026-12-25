@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "équipé + objet + données"
+role: "Un objet équipé"
 categorie: "Autres"
 vtable: "0x1461E1F20"
 ---
@@ -8,12 +8,12 @@ vtable: "0x1461E1F20"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-équipé + objet + données
+Un objet équipé.
 
 - Vtable IDA : `0x1461E1F20`
 - Vtable Cheat Engine : `Project76Profile.exe+61E1F20`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

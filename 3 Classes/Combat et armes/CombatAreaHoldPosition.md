@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "combat + zone + maintenir + position"
+role: "La zone dans laquelle un PNJ combat"
 parent: "CombatAreaReference"
 categorie: "Combat et armes"
 vtable: "0x1464FF4D0"
@@ -9,12 +9,12 @@ vtable: "0x1464FF4D0"
 
 Système : [[Combat et armes]] · Catégorie : [[Classes - Combat et armes]]
 
-combat + zone + maintenir + position
+La zone dans laquelle un PNJ combat.
 
 - Vtable IDA : `0x1464FF4D0`
 - Vtable Cheat Engine : `Project76Profile.exe+64FF4D0`
 - Fonctions dans la vtable : environ 17
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

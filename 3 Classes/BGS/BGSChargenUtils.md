@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« chargen » + outils"
+role: "Aide à créer le visage d'un personnage"
 parent: "BSTEventSource<ChargenCharacterUpdateEvent>"
 categorie: "BGS"
 vtable: "0x146386708"
@@ -9,12 +9,12 @@ vtable: "0x146386708"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-« chargen » + outils
+Aide à créer le visage d'un personnage.
 
 - Vtable IDA : `0x146386708`
 - Vtable Cheat Engine : `Project76Profile.exe+6386708`
 - Fonctions dans la vtable : environ 1
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

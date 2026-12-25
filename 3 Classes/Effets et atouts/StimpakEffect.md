@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« stimpak » + effet"
+role: "Effet magique : soigne comme un stimpak"
 parent: "DualValueModifierEffect"
 categorie: "Effets et atouts"
 vtable: "0x14637C6D0"
@@ -9,12 +9,12 @@ vtable: "0x14637C6D0"
 
 Système : [[Perks, magie et effets]] · Catégorie : [[Classes - Effets et atouts]]
 
-« stimpak » + effet
+Effet magique : soigne comme un stimpak.
 
 - Vtable IDA : `0x14637C6D0`
 - Vtable Cheat Engine : `Project76Profile.exe+637C6D0`
 - Fonctions dans la vtable : environ 39
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

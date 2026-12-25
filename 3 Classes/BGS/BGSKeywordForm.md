@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "mot-clé + fiche"
+role: "Les mots-clés d'une fiche"
 parent: "BaseFormComponent"
 categorie: "BGS"
 vtable: "0x145EBC2B8"
@@ -9,12 +9,12 @@ vtable: "0x145EBC2B8"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-mot-clé + fiche
+Les mots-clés d'une fiche.
 
 - Vtable IDA : `0x145EBC2B8`
 - Vtable Cheat Engine : `Project76Profile.exe+5EBC2B8`
 - Fonctions dans la vtable : environ 10
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

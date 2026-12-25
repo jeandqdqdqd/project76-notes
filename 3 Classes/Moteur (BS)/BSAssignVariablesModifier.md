@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« assign » + « variables » + modificateur"
+role: "Corrige une animation dans le graphe de comportement"
 parent: "hkbModifier"
 categorie: "Moteur (BS)"
 vtable: "0x14685A8A8"
@@ -9,12 +9,12 @@ vtable: "0x14685A8A8"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Moteur (BS)]]
 
-« assign » + « variables » + modificateur
+Corrige une animation dans le graphe de comportement.
 
 - Vtable IDA : `0x14685A8A8`
 - Vtable Cheat Engine : `Project76Profile.exe+685A8A8`
 - Fonctions dans la vtable : environ 25
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

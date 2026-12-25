@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "ajouter + « ragdoll » + gestion"
+role: "Réagit à : l'ajout du ragdoll"
 parent: "IHandlerFunctor<Actor>"
 categorie: "Autres"
 vtable: "0x1464E2C48"
@@ -9,12 +9,12 @@ vtable: "0x1464E2C48"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-ajouter + « ragdoll » + gestion
+Réagit à : l'ajout du ragdoll.
 
 - Vtable IDA : `0x1464E2C48`
 - Vtable Cheat Engine : `Project76Profile.exe+64E2C48`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« imagespace » + shader graphique + traitement + bas + sonde + dans + « voxels » + « cs »"
+role: "Effet d'image : la lumière indirecte"
 parent: "BSImagespaceShaderCompute"
 categorie: "Joueur, PNJ et IA"
 vtable: "0x146C9EE98"
@@ -9,12 +9,12 @@ vtable: "0x146C9EE98"
 
 Système : [[PNJ et IA]] · Catégorie : [[Classes - Joueur, PNJ et IA]]
 
-« imagespace » + shader graphique + traitement + bas + sonde + dans + « voxels » + « cs »
+Effet d'image : la lumière indirecte.
 
 - Vtable IDA : `0x146C9EE98`
 - Vtable Cheat Engine : `Project76Profile.exe+6C9EE98`
 - Fonctions dans la vtable : environ 17
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

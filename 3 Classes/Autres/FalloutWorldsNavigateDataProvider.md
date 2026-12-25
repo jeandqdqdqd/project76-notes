@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« fallout » + monde + « navigate » + données + « provider »"
+role: "Les réglages des mondes personnalisés"
 parent: "IUIDataPayload"
 categorie: "Autres"
 vtable: "0x146270178"
@@ -9,12 +9,12 @@ vtable: "0x146270178"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« fallout » + monde + « navigate » + données + « provider »
+Les réglages des mondes personnalisés.
 
 - Vtable IDA : `0x146270178`
 - Vtable Cheat Engine : `Project76Profile.exe+6270178`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

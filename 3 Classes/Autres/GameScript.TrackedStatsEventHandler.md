@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "jeu + script + « tracked » + statistiques + événement + gestion"
+role: "Prévient les scripts Papyrus d'une statistique qui change"
 parent: "modèle C++"
 categorie: "Autres"
 vtable: "0x1466121D0"
@@ -10,12 +10,12 @@ aliases: ["GameScript::TrackedStatsEventHandler"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-jeu + script + « tracked » + statistiques + événement + gestion
+Prévient les scripts Papyrus d'une statistique qui change.
 
 - Vtable IDA : `0x1466121D0`
 - Vtable Cheat Engine : `Project76Profile.exe+66121D0`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

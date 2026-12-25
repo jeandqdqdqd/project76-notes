@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "selon le niveau + objet + « user » + données"
+role: "Des données pour un tirage selon le niveau"
 categorie: "Autres"
 vtable: "0x145F2FCF0"
 ---
@@ -8,12 +8,12 @@ vtable: "0x145F2FCF0"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-selon le niveau + objet + « user » + données
+Des données pour un tirage selon le niveau.
 
 - Vtable IDA : `0x145F2FCF0`
 - Vtable Cheat Engine : `Project76Profile.exe+5F2FCF0`
 - Fonctions dans la vtable : environ 6
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

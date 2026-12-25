@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "comportement d'IA + utilisation + magie/effets + en cours + état"
+role: "Comportement de PNJ : utilise un sort ou un effet (état en cours)"
 parent: "BGSTypedItem<BGSProcedureUseMagicExecState>"
 categorie: "BGS"
 vtable: "0x14615D2C0"
@@ -9,12 +9,12 @@ vtable: "0x14615D2C0"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-comportement d'IA + utilisation + magie/effets + en cours + état
+Comportement de PNJ : utilise un sort ou un effet (état en cours).
 
 - Vtable IDA : `0x14615D2C0`
 - Vtable Cheat Engine : `Project76Profile.exe+615D2C0`
 - Fonctions dans la vtable : environ 9
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

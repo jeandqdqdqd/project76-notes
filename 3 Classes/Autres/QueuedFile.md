@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "en attente + fichier"
+role: "Charge un élément du monde sans bloquer le jeu"
 parent: "IOTask"
 categorie: "Autres"
 vtable: "0x146A2F788"
@@ -9,12 +9,12 @@ vtable: "0x146A2F788"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-en attente + fichier
+Charge un élément du monde sans bloquer le jeu.
 
 - Vtable IDA : `0x146A2F788`
 - Vtable Cheat Engine : `Project76Profile.exe+6A2F788`
 - Fonctions dans la vtable : environ 13
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "donnée ajoutée + traitement + « middle » + bas"
+role: "Donnée ajoutée à un objet : l'état d'un PNJ éloigné"
 parent: "BSExtraData"
 categorie: "Données ajoutées (Extra)"
 vtable: "0x145E82268"
@@ -9,12 +9,12 @@ vtable: "0x145E82268"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - Données ajoutées (Extra)]]
 
-donnée ajoutée + traitement + « middle » + bas
+Donnée ajoutée à un objet : l'état d'un PNJ éloigné.
 
 - Vtable IDA : `0x145E82268`
 - Vtable Cheat Engine : `Project76Profile.exe+5E82268`
 - Fonctions dans la vtable : environ 8
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

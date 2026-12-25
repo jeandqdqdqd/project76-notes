@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« ahkp » + « breakable » + contrainte + données"
+role: "L'ancienne physique Havok, gardée pour lire de vieux fichiers"
 parent: "hkpBreakableConstraintData"
 categorie: "Autres"
 vtable: "0x1467ACF60"
@@ -9,12 +9,12 @@ vtable: "0x1467ACF60"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« ahkp » + « breakable » + contrainte + données
+L'ancienne physique Havok, gardée pour lire de vieux fichiers.
 
 - Vtable IDA : `0x1467ACF60`
 - Vtable Cheat Engine : `Project76Profile.exe+67ACF60`
 - Fonctions dans la vtable : environ 28
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

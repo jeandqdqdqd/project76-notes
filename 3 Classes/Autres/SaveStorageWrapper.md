@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "sauvegarde + « storage » + enveloppe"
+role: "Lit ou convertit d'anciennes données Havok"
 parent: "BSStorage"
 categorie: "Autres"
 vtable: "0x14647E168"
@@ -9,12 +9,12 @@ vtable: "0x14647E168"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-sauvegarde + « storage » + enveloppe
+Lit ou convertit d'anciennes données Havok.
 
 - Vtable IDA : `0x14647E168`
 - Vtable Cheat Engine : `Project76Profile.exe+647E168`
 - Fonctions dans la vtable : environ 6
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

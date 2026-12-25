@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "déplacement + demande + « closest » + but"
+role: "Cherche le meilleur endroit atteignable"
 parent: "PathingRequest"
 categorie: "Déplacements"
 vtable: "0x146173F10"
@@ -9,12 +9,12 @@ vtable: "0x146173F10"
 
 Système : [[Déplacements et téléportation]] · Catégorie : [[Classes - Déplacements]]
 
-déplacement + demande + « closest » + but
+Cherche le meilleur endroit atteignable.
 
 - Vtable IDA : `0x146173F10`
 - Vtable Cheat Engine : `Project76Profile.exe+6173F10`
 - Fonctions dans la vtable : environ 13
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

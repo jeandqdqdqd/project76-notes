@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "non + personnage + magie/effets + lanceur"
+role: "Lance les effets d'un objet, comme un piège"
 parent: "ExtraMagicCaster"
 categorie: "Effets et atouts"
 vtable: "0x146378C50"
@@ -9,12 +9,12 @@ vtable: "0x146378C50"
 
 Système : [[Perks, magie et effets]] · Catégorie : [[Classes - Effets et atouts]]
 
-non + personnage + magie/effets + lanceur
+Lance les effets d'un objet, comme un piège.
 
 - Vtable IDA : `0x146378C50`
 - Vtable Cheat Engine : `Project76Profile.exe+6378C50`
 - Fonctions dans la vtable : environ 8
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

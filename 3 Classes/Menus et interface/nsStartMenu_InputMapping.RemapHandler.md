@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« ns » + début + menu + entrée + correspondance + « remap » + gestion"
+role: "Change les touches dans le menu"
 parent: "BSInputEventReceiver"
 categorie: "Menus et interface"
 vtable: "0x1463544C8"
@@ -10,12 +10,12 @@ aliases: ["nsStartMenu_InputMapping::RemapHandler"]
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Menus et interface]]
 
-« ns » + début + menu + entrée + correspondance + « remap » + gestion
+Change les touches dans le menu.
 
 - Vtable IDA : `0x1463544C8`
 - Vtable Cheat Engine : `Project76Profile.exe+63544C8`
 - Fonctions dans la vtable : environ 1
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "animation + objet + affichage/dégainer + gestion"
+role: "Réagit à : l'affichage d'un objet d'animation"
 parent: "IHandlerFunctor<Actor>"
 categorie: "Autres"
 vtable: "0x1464E2EA8"
@@ -9,12 +9,12 @@ vtable: "0x1464E2EA8"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-animation + objet + affichage/dégainer + gestion
+Réagit à : l'affichage d'un objet d'animation.
 
 - Vtable IDA : `0x1464E2EA8`
 - Vtable Cheat Engine : `Project76Profile.exe+64E2EA8`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

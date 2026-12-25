@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "changement + apparence + événement"
+role: "Action de l'interface : changer d'apparence"
 parent: "TUIEventDispatcher<ChangeAppearanceEvent>"
 categorie: "Autres"
 vtable: "0x14657CCF8"
@@ -9,12 +9,12 @@ vtable: "0x14657CCF8"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-changement + apparence + événement
+Action de l'interface : changer d'apparence.
 
 - Vtable IDA : `0x14657CCF8`
 - Vtable Cheat Engine : `Project76Profile.exe+657CCF8`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

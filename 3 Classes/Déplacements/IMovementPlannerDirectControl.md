@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "mouvement + « planner » + « direct » + contrôle"
+role: "Permet de diriger un personnage directement, sans chemin"
 parent: "IMovementInterface"
 categorie: "Déplacements"
 vtable: "0x1464D2A60"
@@ -9,12 +9,12 @@ vtable: "0x1464D2A60"
 
 Système : [[Déplacements et téléportation]] · Catégorie : [[Classes - Déplacements]]
 
-mouvement + « planner » + « direct » + contrôle
+Permet de diriger un personnage directement, sans chemin.
 
 - Vtable IDA : `0x1464D2A60`
 - Vtable Cheat Engine : `Project76Profile.exe+64D2A60`
 - Fonctions dans la vtable : environ 6
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

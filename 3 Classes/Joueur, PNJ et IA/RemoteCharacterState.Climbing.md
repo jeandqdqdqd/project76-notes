@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "distant + personnage + état + « climbing »"
+role: "L'état physique d'un autre joueur : au sol, en l'air, nage…"
 parent: "RemoteCharacterState::bhkRemoteCharacterState"
 categorie: "Joueur, PNJ et IA"
 vtable: "0x146976E30"
@@ -10,12 +10,12 @@ aliases: ["RemoteCharacterState::Climbing"]
 
 Système : [[PNJ et IA]] · Catégorie : [[Classes - Joueur, PNJ et IA]]
 
-distant + personnage + état + « climbing »
+L'état physique d'un autre joueur : au sol, en l'air, nage….
 
 - Vtable IDA : `0x146976E30`
 - Vtable Cheat Engine : `Project76Profile.exe+6976E30`
 - Fonctions dans la vtable : environ 10
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

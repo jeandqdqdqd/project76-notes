@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« obb » + « leaf »"
+role: "Moteur graphique : un volume simple autour d'un objet"
 parent: "NiOBBNode"
 categorie: "Graphismes"
 vtable: "0x146CC74C8"
@@ -9,12 +9,12 @@ vtable: "0x146CC74C8"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-« obb » + « leaf »
+Moteur graphique : un volume simple autour d'un objet.
 
 - Vtable IDA : `0x146CC74C8`
 - Vtable Cheat Engine : `Project76Profile.exe+6CC74C8`
 - Fonctions dans la vtable : environ 5
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

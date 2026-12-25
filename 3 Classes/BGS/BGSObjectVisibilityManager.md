@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "objet + visibilité + gestion"
+role: "Gère les objets montrés ou cachés"
 parent: "TESForm"
 categorie: "BGS"
 vtable: "0x145ED4888"
@@ -9,12 +9,12 @@ vtable: "0x145ED4888"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-objet + visibilité + gestion
+Gère les objets montrés ou cachés.
 
 - Vtable IDA : `0x145ED4888`
 - Vtable Cheat Engine : `Project76Profile.exe+5ED4888`
 - Fonctions dans la vtable : environ 90
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

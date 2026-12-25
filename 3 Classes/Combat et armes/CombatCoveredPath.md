@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "combat + à couvert + chemin"
+role: "Cherche ou suit un abri"
 parent: "CombatPath"
 categorie: "Combat et armes"
 vtable: "0x1461CDA98"
@@ -9,12 +9,12 @@ vtable: "0x1461CDA98"
 
 Système : [[Combat et armes]] · Catégorie : [[Classes - Combat et armes]]
 
-combat + à couvert + chemin
+Cherche ou suit un abri.
 
 - Vtable IDA : `0x1461CDA98`
 - Vtable Cheat Engine : `Project76Profile.exe+61CDA98`
 - Fonctions dans la vtable : environ 33
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "externe + achat + objet + données"
+role: "Un achat en argent réel"
 parent: "IUIDataPayload"
 categorie: "Autres"
 vtable: "0x14626A1D8"
@@ -9,12 +9,12 @@ vtable: "0x14626A1D8"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-externe + achat + objet + données
+Un achat en argent réel.
 
 - Vtable IDA : `0x14626A1D8`
 - Vtable Cheat Engine : `Project76Profile.exe+626A1D8`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

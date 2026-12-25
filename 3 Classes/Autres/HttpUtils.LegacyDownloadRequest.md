@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« http » + outils + « legacy » + téléchargement + demande"
+role: "Télécharge ou envoie un fichier par Internet"
 parent: "HttpUtils::HttpFileRequest::Impl"
 categorie: "Autres"
 vtable: "0x1463D2D88"
@@ -10,12 +10,12 @@ aliases: ["HttpUtils::LegacyDownloadRequest"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« http » + outils + « legacy » + téléchargement + demande
+Télécharge ou envoie un fichier par Internet.
 
 - Vtable IDA : `0x1463D2D88`
 - Vtable Cheat Engine : `Project76Profile.exe+63D2D88`
 - Fonctions dans la vtable : environ 10
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "activer + « choice » + écoute"
+role: "Gère l'action proposée sur l'objet visé"
 parent: "IMultiActivateUser"
 categorie: "Autres"
 vtable: "0x14633EFA8"
@@ -9,12 +9,12 @@ vtable: "0x14633EFA8"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-activer + « choice » + écoute
+Gère l'action proposée sur l'objet visé.
 
 - Vtable IDA : `0x14633EFA8`
 - Vtable Cheat Engine : `Project76Profile.exe+633EFA8`
 - Fonctions dans la vtable : environ 6
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

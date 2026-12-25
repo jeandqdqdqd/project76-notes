@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« visit » + comportement d'IA + vérification + garde + avertissement + cible"
+role: "Une partie des comportements automatiques des PNJ"
 parent: "IVisitProcedures"
 categorie: "BGS"
 vtable: "0x14615EF90"
@@ -9,12 +9,12 @@ vtable: "0x14615EF90"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-« visit » + comportement d'IA + vérification + garde + avertissement + cible
+Une partie des comportements automatiques des PNJ.
 
 - Vtable IDA : `0x14615EF90`
 - Vtable Cheat Engine : `Project76Profile.exe+615EF90`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

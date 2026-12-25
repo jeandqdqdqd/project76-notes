@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "image + espace + effet + plein + écran + couleur"
+role: "Effet d'image : une couleur sur tout l'écran"
 parent: "ImageSpaceEffectLegacy"
 categorie: "Effets et atouts"
 vtable: "0x146C7FAB8"
@@ -9,12 +9,12 @@ vtable: "0x146C7FAB8"
 
 Système : [[Perks, magie et effets]] · Catégorie : [[Classes - Effets et atouts]]
 
-image + espace + effet + plein + écran + couleur
+Effet d'image : une couleur sur tout l'écran.
 
 - Vtable IDA : `0x146C7FAB8`
 - Vtable Cheat Engine : `Project76Profile.exe+6C7FAB8`
 - Fonctions dans la vtable : environ 15
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "mort + « emote » + gestion"
+role: "Réagit à : l'expression du visage à la mort"
 parent: "IHandlerFunctor<Actor>"
 categorie: "Autres"
 vtable: "0x1464E2C28"
@@ -9,12 +9,12 @@ vtable: "0x1464E2C28"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-mort + « emote » + gestion
+Réagit à : l'expression du visage à la mort.
 
 - Vtable IDA : `0x1464E2C28`
 - Vtable Cheat Engine : `Project76Profile.exe+64E2C28`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

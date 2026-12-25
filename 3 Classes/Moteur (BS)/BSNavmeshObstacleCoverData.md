@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "zone de marche + obstacle + couverture + données"
+role: "Cherche ou décrit un abri"
 parent: "NiRefObject"
 categorie: "Moteur (BS)"
 vtable: "0x146C08658"
@@ -9,12 +9,12 @@ vtable: "0x146C08658"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Moteur (BS)]]
 
-zone de marche + obstacle + couverture + données
+Cherche ou décrit un abri.
 
 - Vtable IDA : `0x146C08658`
 - Vtable Cheat Engine : `Project76Profile.exe+6C08658`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

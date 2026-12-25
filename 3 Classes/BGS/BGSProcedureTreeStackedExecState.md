@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "comportement d'IA + arbre + « stacked » + en cours + état"
+role: "Comportement de PNJ : garde les actions les unes sur les autres (état en cours)"
 parent: "BGSTypedItem<BGSProcedureTreeStackedExecState>"
 categorie: "BGS"
 vtable: "0x14614B0A0"
@@ -9,12 +9,12 @@ vtable: "0x14614B0A0"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-comportement d'IA + arbre + « stacked » + en cours + état
+Comportement de PNJ : garde les actions les unes sur les autres (état en cours).
 
 - Vtable IDA : `0x14614B0A0`
 - Vtable Cheat Engine : `Project76Profile.exe+614B0A0`
 - Fonctions dans la vtable : environ 10
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

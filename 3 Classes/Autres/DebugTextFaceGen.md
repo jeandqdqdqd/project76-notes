@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "test/débogage + texte + visage + génération"
+role: "Page de test à l'écran : les visages"
 parent: "IDebugTextPage"
 categorie: "Autres"
 vtable: "0x1462074E0"
@@ -9,12 +9,12 @@ vtable: "0x1462074E0"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-test/débogage + texte + visage + génération
+Page de test à l'écran : les visages.
 
 - Vtable IDA : `0x1462074E0`
 - Vtable Cheat Engine : `Project76Profile.exe+62074E0`
 - Fonctions dans la vtable : environ 4
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

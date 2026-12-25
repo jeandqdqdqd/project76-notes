@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "détection + collecte"
+role: "Suit qui a détecté qui"
 parent: "DetectionListener"
 categorie: "Autres"
 vtable: "0x1464E0040"
@@ -9,12 +9,12 @@ vtable: "0x1464E0040"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-détection + collecte
+Suit qui a détecté qui.
 
 - Vtable IDA : `0x1464E0040`
 - Vtable Cheat Engine : `Project76Profile.exe+64E0040`
 - Fonctions dans la vtable : environ 6
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

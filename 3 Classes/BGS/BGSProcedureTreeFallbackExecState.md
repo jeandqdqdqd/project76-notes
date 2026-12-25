@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "comportement d'IA + arbre + repli + en cours + état"
+role: "Comportement de PNJ : essaie chaque choix jusqu'à ce qu'un marche (état en cours)"
 parent: "BGSTypedItem<BGSProcedureTreeFallbackExecState>"
 categorie: "BGS"
 vtable: "0x14614B320"
@@ -9,12 +9,12 @@ vtable: "0x14614B320"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-comportement d'IA + arbre + repli + en cours + état
+Comportement de PNJ : essaie chaque choix jusqu'à ce qu'un marche (état en cours).
 
 - Vtable IDA : `0x14614B320`
 - Vtable Cheat Engine : `Project76Profile.exe+614B320`
 - Fonctions dans la vtable : environ 10
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

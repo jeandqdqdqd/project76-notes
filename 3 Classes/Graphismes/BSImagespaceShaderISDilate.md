@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« imagespace » + shader graphique + est + « dilate »"
+role: "Effet d'image : l'élargissement d'une zone"
 parent: "BSImagespaceShaderPixel"
 categorie: "Graphismes"
 vtable: "0x146C946F0"
@@ -9,12 +9,12 @@ vtable: "0x146C946F0"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-« imagespace » + shader graphique + est + « dilate »
+Effet d'image : l'élargissement d'une zone.
 
 - Vtable IDA : `0x146C946F0`
 - Vtable Cheat Engine : `Project76Profile.exe+6C946F0`
 - Fonctions dans la vtable : environ 17
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

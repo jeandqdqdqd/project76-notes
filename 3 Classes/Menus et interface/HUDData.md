@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "affichage tête haute + données"
+role: "Affichage en jeu : un élément de l'affichage"
 parent: "HUDDataBase"
 categorie: "Menus et interface"
 vtable: "0x1462CBD10"
@@ -9,12 +9,12 @@ vtable: "0x1462CBD10"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Menus et interface]]
 
-affichage tête haute + données
+Affichage en jeu : un élément de l'affichage.
 
 - Vtable IDA : `0x1462CBD10`
 - Vtable Cheat Engine : `Project76Profile.exe+62CBD10`
 - Fonctions dans la vtable : environ 4
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

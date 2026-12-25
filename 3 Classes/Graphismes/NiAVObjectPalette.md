@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« av » + objet + « palette »"
+role: "Moteur graphique : la liste des objets affichés, retrouvés par leur nom"
 parent: "NiObject"
 categorie: "Graphismes"
 vtable: "0x146CB0EF8"
@@ -9,12 +9,12 @@ vtable: "0x146CB0EF8"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-« av » + objet + « palette »
+Moteur graphique : la liste des objets affichés, retrouvés par leur nom.
 
 - Vtable IDA : `0x146CB0EF8`
 - Vtable Cheat Engine : `Project76Profile.exe+6CB0EF8`
 - Fonctions dans la vtable : environ 49
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

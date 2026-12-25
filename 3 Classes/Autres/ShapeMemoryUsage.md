@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "forme + mémoire + usage"
+role: "Gère la mémoire du jeu"
 parent: "BSShaderProperty::ForEachVisitor"
 categorie: "Autres"
 vtable: "0x145E6DFC0"
@@ -9,12 +9,12 @@ vtable: "0x145E6DFC0"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-forme + mémoire + usage
+Gère la mémoire du jeu.
 
 - Vtable IDA : `0x145E6DFC0`
 - Vtable Cheat Engine : `Project76Profile.exe+5E6DFC0`
 - Fonctions dans la vtable : environ 7
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

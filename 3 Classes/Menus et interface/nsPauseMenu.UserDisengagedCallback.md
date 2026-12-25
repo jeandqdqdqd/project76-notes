@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« ns » + pause + menu + « user » + « disengaged » + rappel"
+role: "Réagit quand le joueur quitte la pause (supposé)"
 parent: "IMessageBoxCallback"
 categorie: "Menus et interface"
 vtable: "0x146341838"
@@ -10,12 +10,12 @@ aliases: ["nsPauseMenu::UserDisengagedCallback"]
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Menus et interface]]
 
-« ns » + pause + menu + « user » + « disengaged » + rappel
+Réagit quand le joueur quitte la pause (supposé).
 
 - Vtable IDA : `0x146341838`
 - Vtable Cheat Engine : `Project76Profile.exe+6341838`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

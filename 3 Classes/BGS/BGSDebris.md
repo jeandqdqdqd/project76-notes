@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« debris »"
+role: "Des débris (DEBR)"
 parent: "TESForm"
 categorie: "BGS"
 vtable: "0x145F57600"
@@ -9,12 +9,12 @@ vtable: "0x145F57600"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-« debris »
+Des débris (DEBR).
 
 - Vtable IDA : `0x145F57600`
 - Vtable Cheat Engine : `Project76Profile.exe+5F57600`
 - Fonctions dans la vtable : environ 90
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

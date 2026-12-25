@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "image + espace + effet + hors écran + « composite »"
+role: "Effet d'image : l'assemblage des calques"
 parent: "ImageSpaceEffect"
 categorie: "Effets et atouts"
 vtable: "0x146CA23B0"
@@ -9,12 +9,12 @@ vtable: "0x146CA23B0"
 
 Système : [[Perks, magie et effets]] · Catégorie : [[Classes - Effets et atouts]]
 
-image + espace + effet + hors écran + « composite »
+Effet d'image : l'assemblage des calques.
 
 - Vtable IDA : `0x146CA23B0`
 - Vtable Cheat Engine : `Project76Profile.exe+6CA23B0`
 - Fonctions dans la vtable : environ 6
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

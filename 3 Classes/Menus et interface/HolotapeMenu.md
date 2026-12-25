@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "holobande + menu"
+role: "Menu : une holobande ou un mini-jeu"
 parent: "GameMenuBase"
 categorie: "Menus et interface"
 vtable: "0x1463425B8"
@@ -9,12 +9,12 @@ vtable: "0x1463425B8"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Menus et interface]]
 
-holobande + menu
+Menu : une holobande ou un mini-jeu.
 
 - Vtable IDA : `0x1463425B8`
 - Vtable Cheat Engine : `Project76Profile.exe+63425B8`
 - Fonctions dans la vtable : environ 25
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

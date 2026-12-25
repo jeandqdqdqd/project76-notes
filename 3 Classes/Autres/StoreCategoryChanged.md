@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "boutique + catégorie + « changed »"
+role: "Action de l'interface : changer de catégorie dans la boutique"
 parent: "TUIEventDispatcher<StoreCategoryChanged>"
 categorie: "Autres"
 vtable: "0x1462D7478"
@@ -9,12 +9,12 @@ vtable: "0x1462D7478"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-boutique + catégorie + « changed »
+Action de l'interface : changer de catégorie dans la boutique.
 
 - Vtable IDA : `0x1462D7478`
 - Vtable Cheat Engine : `Project76Profile.exe+62D7478`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

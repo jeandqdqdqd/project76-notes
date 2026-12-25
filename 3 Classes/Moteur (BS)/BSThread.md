@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« hread »"
+role: "La base des fils d'exécution du jeu"
 categorie: "Moteur (BS)"
 vtable: "0x14688FA88"
 ---
@@ -8,12 +8,12 @@ vtable: "0x14688FA88"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Moteur (BS)]]
 
-« hread »
+La base des fils d'exécution du jeu.
 
 - Vtable IDA : `0x14688FA88`
 - Vtable Cheat Engine : `Project76Profile.exe+688FA88`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

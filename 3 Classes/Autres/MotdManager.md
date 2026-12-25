@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« motd » + gestion"
+role: "Le message du jour"
 parent: "BSTSingletonSDM<MotdManager>"
 categorie: "Autres"
 vtable: "0x1462838A0"
@@ -9,12 +9,12 @@ vtable: "0x1462838A0"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« motd » + gestion
+Le message du jour.
 
 - Vtable IDA : `0x1462838A0`
 - Vtable Cheat Engine : `Project76Profile.exe+62838A0`
 - Fonctions dans la vtable : environ 1
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

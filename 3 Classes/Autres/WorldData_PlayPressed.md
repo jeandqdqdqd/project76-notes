@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "monde + données + jouer + « pressed »"
+role: "Action de l'interface : jouer ou reprendre"
 parent: "TUIEventDispatcher<WorldData_PlayPressed>"
 categorie: "Autres"
 vtable: "0x1462DE120"
@@ -9,12 +9,12 @@ vtable: "0x1462DE120"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-monde + données + jouer + « pressed »
+Action de l'interface : jouer ou reprendre.
 
 - Vtable IDA : `0x1462DE120`
 - Vtable Cheat Engine : `Project76Profile.exe+62DE120`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

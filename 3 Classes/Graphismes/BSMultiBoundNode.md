@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« multi » + « bound » + nœud"
+role: "Évite de dessiner ce qui n'est pas visible"
 parent: "BSNiNode"
 categorie: "Graphismes"
 vtable: "0x146A37858"
@@ -9,12 +9,12 @@ vtable: "0x146A37858"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-« multi » + « bound » + nœud
+Évite de dessiner ce qui n'est pas visible.
 
 - Vtable IDA : `0x146A37858`
 - Vtable Cheat Engine : `Project76Profile.exe+6A37858`
 - Fonctions dans la vtable : environ 80
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

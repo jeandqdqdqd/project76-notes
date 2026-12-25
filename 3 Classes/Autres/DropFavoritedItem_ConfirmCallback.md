@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "lâcher + « favorited » + objet + confirmation + rappel"
+role: "Réponse du joueur à une question : lâcher un favori"
 parent: "IMessageBoxCallback"
 categorie: "Autres"
 vtable: "0x1463495B0"
@@ -9,12 +9,12 @@ vtable: "0x1463495B0"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-lâcher + « favorited » + objet + confirmation + rappel
+Réponse du joueur à une question : lâcher un favori.
 
 - Vtable IDA : `0x1463495B0`
 - Vtable Cheat Engine : `Project76Profile.exe+63495B0`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« cpu » + information"
+role: "Les informations du processeur"
 categorie: "Autres"
 vtable: "0x1468909E8"
 ---
@@ -8,12 +8,12 @@ vtable: "0x1468909E8"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« cpu » + information
+Les informations du processeur.
 
 - Vtable IDA : `0x1468909E8`
 - Vtable Cheat Engine : `Project76Profile.exe+68909E8`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

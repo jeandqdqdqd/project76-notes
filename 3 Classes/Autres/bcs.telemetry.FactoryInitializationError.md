@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« bcs » + « telemetry » + fabrique + « initialization » + erreur"
+role: "Compte des mesures techniques envoyées aux développeurs"
 parent: "std::runtime_error"
 categorie: "Autres"
 vtable: "0x1469192D8"
@@ -10,12 +10,12 @@ aliases: ["bcs::telemetry::FactoryInitializationError"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« bcs » + « telemetry » + fabrique + « initialization » + erreur
+Compte des mesures techniques envoyées aux développeurs.
 
 - Vtable IDA : `0x1469192D8`
 - Vtable Cheat Engine : `Project76Profile.exe+69192D8`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

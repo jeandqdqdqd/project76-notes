@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "atouts + menu + « viewed » + Babylon (mode de jeu) + copie + tutoriel"
+role: "Action de l'interface : retenir qu'une aide a été vue"
 parent: "TUIEventDispatcher<PerksMenu_ViewedBabylonDuplicatePerksTutorial>"
 categorie: "Menus et interface"
 vtable: "0x146343720"
@@ -9,12 +9,12 @@ vtable: "0x146343720"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Menus et interface]]
 
-atouts + menu + « viewed » + Babylon (mode de jeu) + copie + tutoriel
+Action de l'interface : retenir qu'une aide a été vue.
 
 - Vtable IDA : `0x146343720`
 - Vtable Cheat Engine : `Project76Profile.exe+6343720`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

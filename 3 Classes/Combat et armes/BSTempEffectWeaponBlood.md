@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« emp » + effet + arme + sang"
+role: "Un effet visuel de courte durée : débris, sang, impact"
 parent: "BSTempEffect"
 categorie: "Combat et armes"
 vtable: "0x146164C90"
@@ -9,12 +9,12 @@ vtable: "0x146164C90"
 
 Système : [[Combat et armes]] · Catégorie : [[Classes - Combat et armes]]
 
-« emp » + effet + arme + sang
+Un effet visuel de courte durée : débris, sang, impact.
 
 - Vtable IDA : `0x146164C90`
 - Vtable Cheat Engine : `Project76Profile.exe+6164C90`
 - Fonctions dans la vtable : environ 64
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

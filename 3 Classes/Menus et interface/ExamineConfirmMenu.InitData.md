@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« examine » + confirmation + menu + « init » + données"
+role: "Le contenu d'une fenêtre de confirmation : fabriquer, recycler, réparer"
 categorie: "Menus et interface"
 vtable: "0x14632BDE0"
 aliases: ["ExamineConfirmMenu::InitData"]
@@ -9,12 +9,12 @@ aliases: ["ExamineConfirmMenu::InitData"]
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Menus et interface]]
 
-« examine » + confirmation + menu + « init » + données
+Le contenu d'une fenêtre de confirmation : fabriquer, recycler, réparer.
 
 - Vtable IDA : `0x14632BDE0`
 - Vtable Cheat Engine : `Project76Profile.exe+632BDE0`
 - Fonctions dans la vtable : environ 1
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

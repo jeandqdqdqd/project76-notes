@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "obscurité + effet"
+role: "Effet magique : crée de l'obscurité"
 parent: "ValueModifierEffect"
 categorie: "Effets et atouts"
 vtable: "0x146372B18"
@@ -9,12 +9,12 @@ vtable: "0x146372B18"
 
 Système : [[Perks, magie et effets]] · Catégorie : [[Classes - Effets et atouts]]
 
-obscurité + effet
+Effet magique : crée de l'obscurité.
 
 - Vtable IDA : `0x146372B18`
 - Vtable Cheat Engine : `Project76Profile.exe+6372B18`
 - Fonctions dans la vtable : environ 37
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

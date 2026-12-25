@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« demoralize » + effet"
+role: "Effet magique : fait fuir la cible"
 parent: "TargetValueModifierEffect"
 categorie: "Effets et atouts"
 vtable: "0x14637DA60"
@@ -9,12 +9,12 @@ vtable: "0x14637DA60"
 
 Système : [[Perks, magie et effets]] · Catégorie : [[Classes - Effets et atouts]]
 
-« demoralize » + effet
+Effet magique : fait fuir la cible.
 
 - Vtable IDA : `0x14637DA60`
 - Vtable Cheat Engine : `Project76Profile.exe+637DA60`
 - Fonctions dans la vtable : environ 38
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

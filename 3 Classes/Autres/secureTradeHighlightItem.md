@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "sécurisé + échange + surbrillance + objet"
+role: "Action de l'interface : survoler un objet ou trier la liste d'échange"
 parent: "TUIEventDispatcher<secureTradeHighlightItem>"
 categorie: "Autres"
 vtable: "0x146576968"
@@ -9,12 +9,12 @@ vtable: "0x146576968"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-sécurisé + échange + surbrillance + objet
+Action de l'interface : survoler un objet ou trier la liste d'échange.
 
 - Vtable IDA : `0x146576968`
 - Vtable Cheat Engine : `Project76Profile.exe+6576968`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« iui » + données + modèle"
+role: "Transporte des données entre le jeu et les menus"
 categorie: "Menus et interface"
 vtable: "0x1461A8668"
 ---
@@ -8,12 +8,12 @@ vtable: "0x1461A8668"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Menus et interface]]
 
-« iui » + données + modèle
+Transporte des données entre le jeu et les menus.
 
 - Vtable IDA : `0x1461A8668`
 - Vtable Cheat Engine : `Project76Profile.exe+61A8668`
 - Fonctions dans la vtable : environ 5
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "mouvement + requête + écart"
+role: "Donne une information sur le déplacement en cours"
 parent: "IMovementInterface"
 categorie: "Déplacements"
 vtable: "0x146C17490"
@@ -9,12 +9,12 @@ vtable: "0x146C17490"
 
 Système : [[Déplacements et téléportation]] · Catégorie : [[Classes - Déplacements]]
 
-mouvement + requête + écart
+Donne une information sur le déplacement en cours.
 
 - Vtable IDA : `0x146C17490`
 - Vtable Cheat Engine : `Project76Profile.exe+6C17490`
 - Fonctions dans la vtable : environ 5
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

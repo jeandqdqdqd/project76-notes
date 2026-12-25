@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "requis + droit d'accès (boutique) + fiche"
+role: "Un contenu débloqué par la boutique ou un achat"
 parent: "BaseFormComponent"
 categorie: "BGS"
 vtable: "0x145F2CDD0"
@@ -9,12 +9,12 @@ vtable: "0x145F2CDD0"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-requis + droit d'accès (boutique) + fiche
+Un contenu débloqué par la boutique ou un achat.
 
 - Vtable IDA : `0x145F2CDD0`
 - Vtable Cheat Engine : `Project76Profile.exe+5F2CDD0`
 - Fonctions dans la vtable : environ 9
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

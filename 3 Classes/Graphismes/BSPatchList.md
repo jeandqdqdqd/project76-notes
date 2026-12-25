@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« patch » + liste"
+role: "Une liste de modifications à appliquer (supposé)"
 parent: "BSGeometry"
 categorie: "Graphismes"
 vtable: "0x146A43698"
@@ -9,12 +9,12 @@ vtable: "0x146A43698"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-« patch » + liste
+Une liste de modifications à appliquer (supposé).
 
 - Vtable IDA : `0x146A43698`
 - Vtable Cheat Engine : `Project76Profile.exe+6A43698`
 - Fonctions dans la vtable : environ 74
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

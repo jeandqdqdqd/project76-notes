@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "objet + objet placé + définition + « linked » + référence + petite fonction"
+role: "Parcourt les objets liés à un autre"
 categorie: "TES"
 vtable: "0x145FADC70"
 aliases: ["TESObjectREFRDef::ILinkedReferenceFunctor"]
@@ -9,12 +9,12 @@ aliases: ["TESObjectREFRDef::ILinkedReferenceFunctor"]
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - TES]]
 
-objet + objet placé + définition + « linked » + référence + petite fonction
+Parcourt les objets liés à un autre.
 
 - Vtable IDA : `0x145FADC70`
 - Vtable Cheat Engine : `Project76Profile.exe+5FADC70`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

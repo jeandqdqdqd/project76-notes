@@ -8,223 +8,223 @@ Système : [[Combat et armes]]
 
 220 éléments.
 
-- [[ActorCombatComponent]] : personnage + combat + composant
-- [[AnticipateAttackHandler]] : anticiper + attaque + gestion
-- [[AttackBlockHandler]] : attaque + blocage + gestion
-- [[AttackStateChangeHandler]] : attaque + état + changement + gestion
-- [[AttackStateChangeHandler0]] : attaque + état + changement + gestion
-- [[AttackStateChangeHandler1]] : attaque + état + changement + gestion
-- [[AttackStateChangeHandler2]] : attaque + état + changement + gestion
-- [[AttackStateChangeHandler3]] : attaque + état + changement + gestion
-- [[AttackStateChangeHandler4]] : attaque + état + changement + gestion
-- [[AttackStopHandler]] : attaque + arrêt + gestion
-- [[AttackWinEndHandler]] : attaque + « win » + fin + gestion
-- [[AttackWinStartHandler]] : attaque + « win » + début + gestion
-- [[BSTempEffectWeaponBlood]] : « emp » + effet + arme + sang
-- [[CameraWeaponReadyHandler]] : caméra + arme + prêt + gestion
-- [[ClientAuthProjectileComponent]] : client + « auth » + projectile + composant
-- [[CombatAcquireSearchDebugData]] : combat + acquisition + recherche + test/débogage + données
-- [[CombatAcquireSearchOverlay]] : combat + acquisition + recherche + superposition
-- [[CombatActorsTab]] : combat + personnages + onglet
-- [[CombatAimController]] : combat + visée + contrôleur
-- [[CombatAimControllerBase]] : combat + visée + contrôleur + base
-- [[CombatAnimatedPath]] : combat + « animated » + chemin
-- [[CombatApproachTargetPathController]] : combat + approche + cible + chemin + contrôleur
-- [[CombatArea]] : combat + zone
-- [[CombatAreaHoldPosition]] : combat + zone + maintenir + position
-- [[CombatAreaReference]] : combat + zone + référence
-- [[CombatAreaShape]] : combat + zone + forme
-- [[CombatAreaStandard]] : combat + zone + standard
-- [[CombatBehaviorMoveInCover]] : combat + comportement + déplacer + dans + couverture
-- [[CombatBehaviorResource]] : combat + comportement + ressource
-- [[CombatBehaviorTree]] : combat + comportement + arbre
-- [[CombatBehaviorTreeAcquireObject]] : combat + comportement + arbre + acquisition + objet
-- [[CombatBehaviorTreeAction]] : combat + comportement + arbre + action
-- [[CombatBehaviorTreeActionEquipmentSelector]] : combat + comportement + arbre + action + « equipment » + choix
-- [[CombatBehaviorTreeAvoidThreat]] : combat + comportement + arbre + éviter + menace
-- [[CombatBehaviorTreeBlock]] : combat + comportement + arbre + blocage
-- [[CombatBehaviorTreeBow]] : combat + comportement + arbre + arc
-- [[CombatBehaviorTreeChargingCloseMovement]] : combat + comportement + arbre + charge/ruée + proche/fermer + mouvement
-- [[CombatBehaviorTreeChargingMovement]] : combat + comportement + arbre + charge/ruée + mouvement
-- [[CombatBehaviorTreeCheckUnreachableTarget]] : combat + comportement + arbre + vérification + inaccessible + cible
-- [[CombatBehaviorTreeCloseMovement]] : combat + comportement + arbre + proche/fermer + mouvement
-- [[CombatBehaviorTreeCombat]] : combat + comportement + arbre
-- [[CombatBehaviorTreeCreateContextNodeBase]] : combat + comportement + arbre + créer + contexte + nœud + base
-- [[CombatBehaviorTreeFindAttackLocation]] : combat + comportement + arbre + trouver + attaque + lieu
-- [[CombatBehaviorTreeFindValidLocation]] : combat + comportement + arbre + trouver + valable + lieu
-- [[CombatBehaviorTreeFlankingMovement]] : combat + comportement + arbre + contournement + mouvement
-- [[CombatBehaviorTreeFlee]] : combat + comportement + arbre + fuite
-- [[CombatBehaviorTreeFlight]] : combat + comportement + arbre + vol
-- [[CombatBehaviorTreeGrenade]] : combat + comportement + arbre + grenade
-- [[CombatBehaviorTreeGun]] : combat + comportement + arbre + arme à feu
-- [[CombatBehaviorTreeHide]] : combat + comportement + arbre + cacher
-- [[CombatBehaviorTreeLinkNode]] : combat + comportement + arbre + « link » + nœud
-- [[CombatBehaviorTreeLowCombat]] : combat + comportement + arbre + bas
-- [[CombatBehaviorTreeMagic]] : combat + comportement + arbre + magie/effets
-- [[CombatBehaviorTreeMelee]] : combat + comportement + arbre + corps à corps
-- [[CombatBehaviorTreeMovement]] : combat + comportement + arbre + mouvement
-- [[CombatBehaviorTreeMovementRequest]] : combat + comportement + arbre + mouvement + demande
-- [[CombatBehaviorTreeNode]] : combat + comportement + arbre + nœud
-- [[CombatBehaviorTreeRangedMovement]] : combat + comportement + arbre + à distance + mouvement
-- [[CombatBehaviorTreeReturnToCombatArea]] : combat + comportement + arbre + retour + vers + zone
-- [[CombatBehaviorTreeRootNode]] : combat + comportement + arbre + « root » + nœud
-- [[CombatBehaviorTreeSearch]] : combat + comportement + arbre + recherche
-- [[CombatBehaviorTreeThrow]] : combat + comportement + arbre + lancer
-- [[CombatBehaviorTreeUseCover]] : combat + comportement + arbre + utilisation + couverture
-- [[CombatBehaviorTreeUsePotion]] : combat + comportement + arbre + utilisation + potion
-- [[CombatBehaviorTreeWrapperNode]] : combat + comportement + arbre + enveloppe + nœud
-- [[CombatBlackboardMemberBase]] : combat + « blackboard » + membre + base
-- [[CombatChangePositionPathController]] : combat + changement + position + chemin + contrôleur
-- [[CombatChargingSearchData]] : combat + charge/ruée + recherche + données
-- [[CombatCluster]] : combat + groupe
-- [[CombatCoveredPath]] : combat + à couvert + chemin
-- [[CombatCoveredPathDebugData]] : combat + à couvert + chemin + test/débogage + données
-- [[CombatCoveredPathOverlay]] : combat + à couvert + chemin + superposition
-- [[CombatCoverLocation]] : combat + couverture + lieu
-- [[CombatCoverSearch]] : combat + couverture + recherche
-- [[CombatCoverSearchDebugData]] : combat + couverture + recherche + test/débogage + données
-- [[CombatCoverSearchOverlay]] : combat + couverture + recherche + superposition
-- [[CombatCoverSearchResult]] : combat + couverture + recherche + résultat
-- [[CombatDebugTask]] : combat + test/débogage + tâche
-- [[CombatDebugTaskArray]] : combat + test/débogage + tâche + tableau
-- [[CombatDebugTaskPath]] : combat + test/débogage + tâche + chemin
-- [[CombatDisableActionController]] : combat + désactiver + action + contrôleur
-- [[CombatDisableAimController]] : combat + désactiver + visée + contrôleur
-- [[CombatEnterCoverPathController]] : combat + entrée + couverture + chemin + contrôleur
-- [[CombatFindCoverPathSpeedController]] : combat + trouver + couverture + chemin + vitesse + contrôleur
-- [[CombatFlankingSearchData]] : combat + contournement + recherche + données
-- [[CombatFollowTargetPathController]] : combat + suivre + cible + chemin + contrôleur
-- [[CombatFormObject]] : combat + fiche + objet
-- [[CombatGroupDetectionListener]] : combat + groupe + détection + écoute
-- [[CombatInventoryItem]] : combat + inventaire + objet
-- [[CombatInventoryItemComposite]] : combat + inventaire + objet + « composite »
-- [[CombatInventoryItemGrenade]] : combat + inventaire + objet + grenade
-- [[CombatInventoryItemMagic]] : combat + inventaire + objet + magie/effets
-- [[CombatInventoryItemMelee]] : combat + inventaire + objet + corps à corps
-- [[CombatInventoryItemOneHandedBlock]] : combat + inventaire + objet + « one » + « handed » + blocage
-- [[CombatInventoryItemPotion]] : combat + inventaire + objet + potion
-- [[CombatInventoryItemRanged]] : combat + inventaire + objet + à distance
-- [[CombatInventoryItemScroll]] : combat + inventaire + objet + « scroll »
-- [[CombatInventoryItemShield]] : combat + inventaire + objet + bouclier
-- [[CombatInventoryItemStaff]] : combat + inventaire + objet + « staff »
-- [[CombatInventoryItemThrown]] : combat + inventaire + objet + « thrown »
-- [[CombatInventoryItemTorch]] : combat + inventaire + objet + torche
-- [[CombatMagicCaster]] : combat + magie/effets + lanceur
-- [[CombatMagicCasterArmor]] : combat + magie/effets + lanceur + armure
-- [[CombatMagicCasterBoundItem]] : combat + magie/effets + lanceur + « bound » + objet
-- [[CombatMagicCasterChameleon]] : combat + magie/effets + lanceur + « chameleon »
-- [[CombatMagicCasterCloak]] : combat + magie/effets + lanceur + « cloak »
-- [[CombatMagicCasterDisarm]] : combat + magie/effets + lanceur + « disarm »
-- [[CombatMagicCasterInvisibility]] : combat + magie/effets + lanceur + « invisibility »
-- [[CombatMagicCasterLight]] : combat + magie/effets + lanceur + lumière/léger
-- [[CombatMagicCasterOffensive]] : combat + magie/effets + lanceur + offensif
-- [[CombatMagicCasterParalyze]] : combat + magie/effets + lanceur + « paralyze »
-- [[CombatMagicCasterReanimate]] : combat + magie/effets + lanceur + « reanimate »
-- [[CombatMagicCasterRestore]] : combat + magie/effets + lanceur + restaurer
-- [[CombatMagicCasterScript]] : combat + magie/effets + lanceur + script
-- [[CombatMagicCasterStagger]] : combat + magie/effets + lanceur + déséquilibre
-- [[CombatMagicCasterSummon]] : combat + magie/effets + lanceur + « summon »
-- [[CombatMagicCasterTargetEffect]] : combat + magie/effets + lanceur + cible + effet
-- [[CombatMagicCasterWard]] : combat + magie/effets + lanceur + protection magique
-- [[CombatMagicItemData]] : combat + magie/effets + objet + données
-- [[CombatMagicItemSkillChecker]] : combat + magie/effets + objet + compétence + « checker »
-- [[CombatMantlePathController]] : combat + escalade + chemin + contrôleur
-- [[CombatMatchTargetAimController]] : combat + partie + cible + visée + contrôleur
-- [[CombatMeleeAimController]] : combat + corps à corps + visée + contrôleur
-- [[CombatMeleeDebugData]] : combat + corps à corps + test/débogage + données
-- [[CombatMeleeOverlay]] : combat + corps à corps + superposition
-- [[CombatMovementRequest]] : combat + mouvement + demande
-- [[CombatMovementRequestFollowActor]] : combat + mouvement + demande + suivre + personnage
-- [[CombatNavmeshSearch]] : combat + zone de marche + recherche
-- [[CombatObject]] : combat + objet
-- [[CombatObjectBase]] : combat + objet + base
-- [[CombatOverlayManager]] : combat + superposition + gestion
-- [[CombatPath]] : combat + chemin
-- [[CombatPathBuilder]] : combat + chemin + construction
-- [[CombatPathBuilderCovered]] : combat + chemin + construction + à couvert
-- [[CombatPathBuilderOpen]] : combat + chemin + construction + ouvrir
-- [[CombatPathBuilderStandard]] : combat + chemin + construction + standard
-- [[CombatPathController]] : combat + chemin + contrôleur
-- [[CombatPathDestinationActor]] : combat + chemin + destination + personnage
-- [[CombatPathDestinationFollowActor]] : combat + chemin + destination + suivre + personnage
-- [[CombatPathDestinationRef]] : combat + chemin + destination + objet placé
-- [[CombatPathDestinationRefs]] : combat + chemin + destination + objet placé
-- [[CombatPathingDebugData]] : combat + déplacement + test/débogage + données
-- [[CombatPathingOverlay]] : combat + déplacement + superposition
-- [[CombatPathingRequest]] : combat + déplacement + demande
-- [[CombatPathingRequestAdapter]] : combat + déplacement + demande + « adapter »
-- [[CombatPathingRequestCovered]] : combat + déplacement + demande + à couvert
-- [[CombatPathingRequestMultiGoal]] : combat + déplacement + demande + « multi » + but
-- [[CombatPathingRequestStandard]] : combat + déplacement + demande + standard
-- [[CombatPathingSearchArea]] : combat + déplacement + recherche + zone
-- [[CombatPathingTweener]] : combat + déplacement + « tweener »
-- [[CombatPathMovementMessage]] : combat + chemin + mouvement + message
-- [[CombatPositionTracker]] : combat + position + « tracker »
-- [[CombatProjectileAimController]] : combat + projectile + visée + contrôleur
-- [[CombatProjectileDebugData]] : combat + projectile + test/débogage + données
-- [[CombatProjectileOverlay]] : combat + projectile + superposition
-- [[CombatQueuedEvent]] : combat + en attente + événement
-- [[CombatSearchLockData]] : combat + recherche + verrouillage/serrure + données
-- [[CombatSharedObject]] : combat + partagé + objet
-- [[CombatStaticBlackboardMemberBase]] : combat + fixe + « blackboard » + membre + base
-- [[CombatSuppressiveFireBehavior]] : combat + tir de couverture + tir/feu + comportement
-- [[CombatTargetLocation]] : combat + cible + lieu
-- [[CombatTargetLocationSearch]] : combat + cible + lieu + recherche
-- [[CombatTargetLocationSearchResult]] : combat + cible + lieu + recherche + résultat
-- [[CombatTargetSelector]] : combat + cible + choix
-- [[CombatTargetSelectorAttackableObject]] : combat + cible + choix + « attackable » + objet
-- [[CombatTargetSelectorFixed]] : combat + cible + choix + « fixed »
-- [[CombatTargetSelectorPreferred]] : combat + cible + choix + préféré
-- [[CombatTargetSelectorPreferredBase]] : combat + cible + choix + préféré + base
-- [[CombatTargetSelectorPrefersPlayers]] : combat + cible + choix + « prefers » + joueurs
-- [[CombatTargetSelectorRandom]] : combat + cible + choix + hasard
-- [[CombatTargetSelectorStandard]] : combat + cible + choix + standard
-- [[CombatTargetSelectorWorkshopObject]] : combat + cible + choix + atelier + objet
-- [[CombatTeleportPathController]] : combat + téléportation + chemin + contrôleur
-- [[CombatThreat]] : combat + menace
-- [[CombatThreatExplosion]] : combat + menace + explosion
-- [[CombatThreatLOF]] : combat + menace + « lof »
-- [[CombatThreatMelee]] : combat + menace + corps à corps
-- [[CombatThreatProjectile]] : combat + menace + projectile
-- [[CombatTrackTargetAimController]] : combat + suivi + cible + visée + contrôleur
-- [[CombatTunnelPathController]] : combat + tunnel + chemin + contrôleur
-- [[CombatViewController]] : combat + vue + contrôleur
-- [[CombatViewControllerGlance]] : combat + vue + contrôleur + coup d'œil
-- [[CombatViewControllerPath]] : combat + vue + contrôleur + chemin
-- [[CombatViewControllerStandard]] : combat + vue + contrôleur + standard
-- [[CullWeaponsHandler]] : « cull » + armes + gestion
-- [[DebugTextCombat]] : test/débogage + texte + combat
-- [[DebugTextCombatStyle]] : test/débogage + texte + combat + « style »
-- [[DebugTextProjectile]] : test/débogage + texte + projectile
-- [[DebugTextVATS]] : test/débogage + texte + VATS
-- [[DebugTextWeapon]] : test/débogage + texte + arme
-- [[EnhanceWeaponEffect]] : « enhance » + arme + effet
-- [[EquippedWeaponData]] : équipé + arme + données
-- [[ExplosionClosestHitCollector]] : explosion + « closest » + coup reçu/donné + collecte
-- [[ExtraCombatStyle]] : donnée ajoutée + combat + « style »
-- [[ExtraRefWeaponSounds]] : donnée ajoutée + objet placé + arme + son
-- [[GameScript.CombatEventHandler|GameScript::CombatEventHandler]] : jeu + script + combat + événement + gestion
-- [[GetBestWeaponFunctor]] : obtenir + « best » + arme + petite fonction
-- [[IExplosionFactory]] : explosion + fabrique
-- [[ImageSpaceEffectVATS]] : image + espace + effet + VATS
-- [[InteractionCombatDataCollectFunctor]] : interaction + combat + données + « collect » + petite fonction
-- [[PairedAttackDialogueHandler]] : à deux + attaque + dialogue + gestion
-- [[ProjectileLOSCollector]] : projectile + ligne de vue + collecte
-- [[PVPCombatComponent]] : joueur contre joueur + combat + composant
-- [[ReadyWeaponHandler]] : prêt + arme + gestion
-- [[SpawnExplosionHandler]] : apparition + explosion + gestion
-- [[SpawnExplosionOnGroundHandler]] : apparition + explosion + actif/sur + sol + gestion
-- [[UncullWeaponsHandler]] : « uncull » + armes + gestion
+- [[ActorCombatComponent]] : Une partie des données d'un objet, partagée ou mise à jour par le réseau
+- [[AnticipateAttackHandler]] : Réagit à : une attaque qui se prépare
+- [[AttackBlockHandler]] : Réagit à : une attaque parée
+- [[AttackStateChangeHandler]] : Réagit quand cet état change : l'attaque
+- [[AttackStateChangeHandler0]] : Réagit quand cet état change : l'attaque
+- [[AttackStateChangeHandler1]] : Réagit quand cet état change : l'attaque
+- [[AttackStateChangeHandler2]] : Réagit quand cet état change : l'attaque
+- [[AttackStateChangeHandler3]] : Réagit quand cet état change : l'attaque
+- [[AttackStateChangeHandler4]] : Réagit quand cet état change : l'attaque
+- [[AttackStopHandler]] : Réagit à : la fin d'une attaque
+- [[AttackWinEndHandler]] : Réagit à : le moment où l'attaque peut s'enchaîner
+- [[AttackWinStartHandler]] : Réagit à : le moment où l'attaque peut s'enchaîner
+- [[BSTempEffectWeaponBlood]] : Un effet visuel de courte durée : débris, sang, impact
+- [[CameraWeaponReadyHandler]] : Réagit à : la caméra quand l'arme est prête
+- [[ClientAuthProjectileComponent]] : Une partie des données d'un objet, partagée ou mise à jour par le réseau
+- [[CombatAcquireSearchDebugData]] : Affiche le combat des PNJ, pour les tests
+- [[CombatAcquireSearchOverlay]] : Affiche des informations de test à l'écran
+- [[CombatActorsTab]] : Affiche des informations de test à l'écran
+- [[CombatAimController]] : Gère la visée d'un PNJ
+- [[CombatAimControllerBase]] : Gère la visée d'un PNJ
+- [[CombatAnimatedPath]] : Cherche ou suit un chemin pendant un combat
+- [[CombatApproachTargetPathController]] : Choisit comment un PNJ se déplace en combat
+- [[CombatArea]] : La zone dans laquelle un PNJ combat
+- [[CombatAreaHoldPosition]] : La zone dans laquelle un PNJ combat
+- [[CombatAreaReference]] : La zone dans laquelle un PNJ combat
+- [[CombatAreaShape]] : La zone dans laquelle un PNJ combat
+- [[CombatAreaStandard]] : La zone dans laquelle un PNJ combat
+- [[CombatBehaviorMoveInCover]] : Cherche ou suit un abri
+- [[CombatBehaviorResource]] : Un comportement de combat
+- [[CombatBehaviorTree]] : IA de combat : l'arbre de décisions du PNJ
+- [[CombatBehaviorTreeAcquireObject]] : IA de combat : ramasser un objet utile
+- [[CombatBehaviorTreeAction]] : IA de combat : faire une action
+- [[CombatBehaviorTreeActionEquipmentSelector]] : IA de combat : choisir l'équipement selon l'action
+- [[CombatBehaviorTreeAvoidThreat]] : IA de combat : éviter un danger, comme une grenade
+- [[CombatBehaviorTreeBlock]] : IA de combat : parer
+- [[CombatBehaviorTreeBow]] : IA de combat : utiliser un arc
+- [[CombatBehaviorTreeChargingCloseMovement]] : IA de combat : charger la cible
+- [[CombatBehaviorTreeChargingMovement]] : IA de combat : charger la cible
+- [[CombatBehaviorTreeCheckUnreachableTarget]] : IA de combat : vérifier si la cible est inaccessible
+- [[CombatBehaviorTreeCloseMovement]] : IA de combat : se déplacer près de la cible
+- [[CombatBehaviorTreeCombat]] : IA de combat : le combat en général
+- [[CombatBehaviorTreeCreateContextNodeBase]] : IA de combat : préparer les données d'une branche
+- [[CombatBehaviorTreeFindAttackLocation]] : IA de combat : trouver d'où attaquer
+- [[CombatBehaviorTreeFindValidLocation]] : IA de combat : trouver une position valable
+- [[CombatBehaviorTreeFlankingMovement]] : IA de combat : contourner la cible
+- [[CombatBehaviorTreeFlee]] : IA de combat : fuir
+- [[CombatBehaviorTreeFlight]] : IA de combat : combattre en volant
+- [[CombatBehaviorTreeGrenade]] : IA de combat : lancer une grenade
+- [[CombatBehaviorTreeGun]] : IA de combat : tirer à l'arme à feu
+- [[CombatBehaviorTreeHide]] : IA de combat : se cacher
+- [[CombatBehaviorTreeLinkNode]] : IA de combat : renvoyer vers une autre branche
+- [[CombatBehaviorTreeLowCombat]] : IA de combat : le combat simplifié d'un PNJ éloigné
+- [[CombatBehaviorTreeMagic]] : IA de combat : utiliser la magie ou un effet
+- [[CombatBehaviorTreeMelee]] : IA de combat : attaquer au corps à corps
+- [[CombatBehaviorTreeMovement]] : IA de combat : se déplacer pendant le combat
+- [[CombatBehaviorTreeMovementRequest]] : IA de combat : se déplacer pendant le combat
+- [[CombatBehaviorTreeNode]] : IA de combat : un point de l'arbre
+- [[CombatBehaviorTreeRangedMovement]] : IA de combat : se déplacer en gardant ses distances
+- [[CombatBehaviorTreeReturnToCombatArea]] : IA de combat : revenir dans la zone de combat
+- [[CombatBehaviorTreeRootNode]] : IA de combat : un point de l'arbre
+- [[CombatBehaviorTreeSearch]] : IA de combat : chercher la cible perdue
+- [[CombatBehaviorTreeThrow]] : IA de combat : lancer une arme
+- [[CombatBehaviorTreeUseCover]] : IA de combat : se mettre à couvert
+- [[CombatBehaviorTreeUsePotion]] : IA de combat : utiliser un objet de soin
+- [[CombatBehaviorTreeWrapperNode]] : IA de combat : un point de l'arbre
+- [[CombatBlackboardMemberBase]] : Les informations partagées par l'IA pendant un combat
+- [[CombatChangePositionPathController]] : Choisit comment un PNJ se déplace en combat
+- [[CombatChargingSearchData]] : Les données d'une recherche de position en combat
+- [[CombatCluster]] : Un groupe de cibles proches
+- [[CombatCoveredPath]] : Cherche ou suit un abri
+- [[CombatCoveredPathDebugData]] : Affiche le combat des PNJ, pour les tests
+- [[CombatCoveredPathOverlay]] : Affiche des informations de test à l'écran
+- [[CombatCoverLocation]] : Cherche ou suit un abri
+- [[CombatCoverSearch]] : Cherche ou suit un abri
+- [[CombatCoverSearchDebugData]] : Affiche le combat des PNJ, pour les tests
+- [[CombatCoverSearchOverlay]] : Affiche des informations de test à l'écran
+- [[CombatCoverSearchResult]] : Cherche ou suit un abri
+- [[CombatDebugTask]] : Affiche le combat des PNJ, pour les tests
+- [[CombatDebugTaskArray]] : Affiche le combat des PNJ, pour les tests
+- [[CombatDebugTaskPath]] : Affiche le combat des PNJ, pour les tests
+- [[CombatDisableActionController]] : Empêche un PNJ de faire une action en combat
+- [[CombatDisableAimController]] : Gère la visée d'un PNJ
+- [[CombatEnterCoverPathController]] : Choisit comment un PNJ se déplace en combat
+- [[CombatFindCoverPathSpeedController]] : Cherche ou suit un abri
+- [[CombatFlankingSearchData]] : Les données d'une recherche de position en combat
+- [[CombatFollowTargetPathController]] : Choisit comment un PNJ se déplace en combat
+- [[CombatFormObject]] : La base des éléments de l'IA de combat
+- [[CombatGroupDetectionListener]] : Prévient le groupe quand un ennemi est détecté
+- [[CombatInventoryItem]] : Un objet que le PNJ peut choisir en combat : arme, grenade, soin
+- [[CombatInventoryItemComposite]] : Un objet que le PNJ peut choisir en combat : arme, grenade, soin
+- [[CombatInventoryItemGrenade]] : Un objet que le PNJ peut choisir en combat : arme, grenade, soin
+- [[CombatInventoryItemMagic]] : Un objet que le PNJ peut choisir en combat : arme, grenade, soin
+- [[CombatInventoryItemMelee]] : Un objet que le PNJ peut choisir en combat : arme, grenade, soin
+- [[CombatInventoryItemOneHandedBlock]] : Un objet que le PNJ peut choisir en combat : arme, grenade, soin
+- [[CombatInventoryItemPotion]] : Un objet que le PNJ peut choisir en combat : arme, grenade, soin
+- [[CombatInventoryItemRanged]] : Un objet que le PNJ peut choisir en combat : arme, grenade, soin
+- [[CombatInventoryItemScroll]] : Un objet que le PNJ peut choisir en combat : arme, grenade, soin
+- [[CombatInventoryItemShield]] : Un objet que le PNJ peut choisir en combat : arme, grenade, soin
+- [[CombatInventoryItemStaff]] : Un objet que le PNJ peut choisir en combat : arme, grenade, soin
+- [[CombatInventoryItemThrown]] : Un objet que le PNJ peut choisir en combat : arme, grenade, soin
+- [[CombatInventoryItemTorch]] : Un objet que le PNJ peut choisir en combat : arme, grenade, soin
+- [[CombatMagicCaster]] : Décide quand un PNJ utilise un effet magique
+- [[CombatMagicCasterArmor]] : Décide quand un PNJ utilise un effet magique
+- [[CombatMagicCasterBoundItem]] : Décide quand un PNJ utilise un effet magique
+- [[CombatMagicCasterChameleon]] : Décide quand un PNJ utilise un effet magique
+- [[CombatMagicCasterCloak]] : Décide quand un PNJ utilise un effet magique
+- [[CombatMagicCasterDisarm]] : Décide quand un PNJ utilise un effet magique
+- [[CombatMagicCasterInvisibility]] : Décide quand un PNJ utilise un effet magique
+- [[CombatMagicCasterLight]] : Décide quand un PNJ utilise un effet magique
+- [[CombatMagicCasterOffensive]] : Décide quand un PNJ utilise un effet magique
+- [[CombatMagicCasterParalyze]] : Décide quand un PNJ utilise un effet magique
+- [[CombatMagicCasterReanimate]] : Décide quand un PNJ utilise un effet magique
+- [[CombatMagicCasterRestore]] : Décide quand un PNJ utilise un effet magique
+- [[CombatMagicCasterScript]] : Décide quand un PNJ utilise un effet magique
+- [[CombatMagicCasterStagger]] : Décide quand un PNJ utilise un effet magique
+- [[CombatMagicCasterSummon]] : Décide quand un PNJ utilise un effet magique
+- [[CombatMagicCasterTargetEffect]] : Décide quand un PNJ utilise un effet magique
+- [[CombatMagicCasterWard]] : Décide quand un PNJ utilise un effet magique
+- [[CombatMagicItemData]] : Les données d'un effet utilisé en combat
+- [[CombatMagicItemSkillChecker]] : Les données d'un effet utilisé en combat
+- [[CombatMantlePathController]] : Choisit comment un PNJ se déplace en combat
+- [[CombatMatchTargetAimController]] : Gère la visée d'un PNJ
+- [[CombatMeleeAimController]] : Gère la visée d'un PNJ
+- [[CombatMeleeDebugData]] : Affiche le combat des PNJ, pour les tests
+- [[CombatMeleeOverlay]] : Affiche des informations de test à l'écran
+- [[CombatMovementRequest]] : Une demande de déplacement en combat
+- [[CombatMovementRequestFollowActor]] : Une demande de déplacement en combat
+- [[CombatNavmeshSearch]] : Cherche une position de combat
+- [[CombatObject]] : La base des éléments de l'IA de combat
+- [[CombatObjectBase]] : La base des éléments de l'IA de combat
+- [[CombatOverlayManager]] : Affiche des informations de test à l'écran
+- [[CombatPath]] : Cherche ou suit un chemin pendant un combat
+- [[CombatPathBuilder]] : Cherche ou suit un chemin pendant un combat
+- [[CombatPathBuilderCovered]] : Cherche ou suit un abri
+- [[CombatPathBuilderOpen]] : Cherche ou suit un chemin pendant un combat
+- [[CombatPathBuilderStandard]] : Cherche ou suit un chemin pendant un combat
+- [[CombatPathController]] : Choisit comment un PNJ se déplace en combat
+- [[CombatPathDestinationActor]] : Cherche ou suit un chemin pendant un combat
+- [[CombatPathDestinationFollowActor]] : Cherche ou suit un chemin pendant un combat
+- [[CombatPathDestinationRef]] : Cherche ou suit un chemin pendant un combat
+- [[CombatPathDestinationRefs]] : Cherche ou suit un chemin pendant un combat
+- [[CombatPathingDebugData]] : Affiche le combat des PNJ, pour les tests
+- [[CombatPathingOverlay]] : Affiche des informations de test à l'écran
+- [[CombatPathingRequest]] : Cherche ou suit un chemin pendant un combat
+- [[CombatPathingRequestAdapter]] : Cherche ou suit un chemin pendant un combat
+- [[CombatPathingRequestCovered]] : Cherche ou suit un abri
+- [[CombatPathingRequestMultiGoal]] : Cherche ou suit un chemin pendant un combat
+- [[CombatPathingRequestStandard]] : Cherche ou suit un chemin pendant un combat
+- [[CombatPathingSearchArea]] : Cherche ou suit un chemin pendant un combat
+- [[CombatPathingTweener]] : Cherche ou suit un chemin pendant un combat
+- [[CombatPathMovementMessage]] : Cherche ou suit un chemin pendant un combat
+- [[CombatPositionTracker]] : Suit la position de la cible
+- [[CombatProjectileAimController]] : Gère la visée d'un PNJ
+- [[CombatProjectileDebugData]] : Affiche le combat des PNJ, pour les tests
+- [[CombatProjectileOverlay]] : Affiche des informations de test à l'écran
+- [[CombatQueuedEvent]] : Un événement de combat
+- [[CombatSearchLockData]] : Les données d'une recherche de position en combat
+- [[CombatSharedObject]] : Les informations partagées par l'IA pendant un combat
+- [[CombatStaticBlackboardMemberBase]] : Les informations partagées par l'IA pendant un combat
+- [[CombatSuppressiveFireBehavior]] : Fait tirer un PNJ pour bloquer la cible
+- [[CombatTargetLocation]] : L'endroit où la cible se trouve ou se trouvait
+- [[CombatTargetLocationSearch]] : L'endroit où la cible se trouve ou se trouvait
+- [[CombatTargetLocationSearchResult]] : L'endroit où la cible se trouve ou se trouvait
+- [[CombatTargetSelector]] : Choisit la cible d'un PNJ
+- [[CombatTargetSelectorAttackableObject]] : Choisit la cible d'un PNJ
+- [[CombatTargetSelectorFixed]] : Choisit la cible d'un PNJ
+- [[CombatTargetSelectorPreferred]] : Choisit la cible d'un PNJ
+- [[CombatTargetSelectorPreferredBase]] : Choisit la cible d'un PNJ
+- [[CombatTargetSelectorPrefersPlayers]] : Choisit la cible d'un PNJ
+- [[CombatTargetSelectorRandom]] : Choisit la cible d'un PNJ
+- [[CombatTargetSelectorStandard]] : Choisit la cible d'un PNJ
+- [[CombatTargetSelectorWorkshopObject]] : Choisit la cible d'un PNJ
+- [[CombatTeleportPathController]] : Choisit comment un PNJ se déplace en combat
+- [[CombatThreat]] : Un danger à éviter : explosion, tir, mêlée
+- [[CombatThreatExplosion]] : Un danger à éviter : explosion, tir, mêlée
+- [[CombatThreatLOF]] : Un danger à éviter : explosion, tir, mêlée
+- [[CombatThreatMelee]] : Un danger à éviter : explosion, tir, mêlée
+- [[CombatThreatProjectile]] : Un danger à éviter : explosion, tir, mêlée
+- [[CombatTrackTargetAimController]] : Gère la visée d'un PNJ
+- [[CombatTunnelPathController]] : Choisit comment un PNJ se déplace en combat
+- [[CombatViewController]] : Gère où regarde un PNJ en combat
+- [[CombatViewControllerGlance]] : Gère où regarde un PNJ en combat
+- [[CombatViewControllerPath]] : Gère où regarde un PNJ en combat
+- [[CombatViewControllerStandard]] : Gère où regarde un PNJ en combat
+- [[CullWeaponsHandler]] : Réagit à : les armes cachées ou montrées
+- [[DebugTextCombat]] : Page de test à l'écran : le combat
+- [[DebugTextCombatStyle]] : Page de test à l'écran : le combat
+- [[DebugTextProjectile]] : Page de test à l'écran : les projectiles
+- [[DebugTextVATS]] : Page de test à l'écran : le VATS
+- [[DebugTextWeapon]] : Page de test à l'écran : les armes
+- [[EnhanceWeaponEffect]] : Effet magique : renforce une arme
+- [[EquippedWeaponData]] : L'arme équipée et son état
+- [[ExplosionClosestHitCollector]] : Garde les objets touchés par un rayon ou un test de contact
+- [[ExtraCombatStyle]] : Donnée ajoutée à un objet : le style de combat remplacé
+- [[ExtraRefWeaponSounds]] : Donnée ajoutée à un objet : les sons de l'arme
+- [[GameScript.CombatEventHandler|GameScript::CombatEventHandler]] : Prévient les scripts Papyrus d'un événement de combat
+- [[GetBestWeaponFunctor]] : Compare des équipements pour choisir le meilleur
+- [[IExplosionFactory]] : Un projectile ou une explosion
+- [[ImageSpaceEffectVATS]] : Effet d'image : la cible du VATS
+- [[InteractionCombatDataCollectFunctor]] : Une partie de l'IA de combat
+- [[PairedAttackDialogueHandler]] : Réagit à : la réplique d'une attaque à deux
+- [[ProjectileLOSCollector]] : Garde les objets touchés par un rayon ou un test de contact
+- [[PVPCombatComponent]] : Le combat entre joueurs
+- [[ReadyWeaponHandler]] : Réagit à : l'arme sortie ou rangée
+- [[SpawnExplosionHandler]] : Réagit à : une explosion créée par l'animation
+- [[SpawnExplosionOnGroundHandler]] : Réagit à : une explosion créée par l'animation
+- [[UncullWeaponsHandler]] : Réagit à : les armes cachées ou montrées
 - [[VATS (classe)|VATS]] : Gestion du VATS
-- [[WeaponAttachHandler]] : arme + attacher + gestion
-- [[WeaponBeginDrawHandler]] : arme + début + affichage/dégainer + gestion
-- [[WeaponBeginSheatheHandler]] : arme + début + « sheathe » + gestion
-- [[WeaponDetachHandler]] : arme + détacher + gestion
-- [[WeaponDrawHandler]] : arme + affichage/dégainer + gestion
-- [[WeaponEnchantmentController]] : arme + enchantement + contrôleur
-- [[WeaponFireHandler]] : arme + tir/feu + gestion
-- [[WeaponFireOverlay]] : arme + tir/feu + superposition
-- [[WeaponSheatheHandler]] : arme + « sheathe » + gestion
-- [[WeaponSweepAttackStartHandler]] : arme + « sweep » + attaque + début + gestion
-- [[WeaponSweepAttackStopHandler]] : arme + « sweep » + attaque + arrêt + gestion
-- [[WeaponSwingHandler]] : arme + « swing » + gestion
+- [[WeaponAttachHandler]] : Réagit à : l'arme attachée à la main ou détachée
+- [[WeaponBeginDrawHandler]] : Réagit à : l'arme sortie
+- [[WeaponBeginSheatheHandler]] : Réagit à : l'arme rangée
+- [[WeaponDetachHandler]] : Réagit à : l'arme attachée à la main ou détachée
+- [[WeaponDrawHandler]] : Réagit à : l'arme sortie
+- [[WeaponEnchantmentController]] : Anime une partie d'un modèle
+- [[WeaponFireHandler]] : Réagit à : le tir
+- [[WeaponFireOverlay]] : Affiche des informations de test à l'écran
+- [[WeaponSheatheHandler]] : Réagit à : l'arme rangée
+- [[WeaponSweepAttackStartHandler]] : Réagit à : une attaque large qui touche plusieurs cibles
+- [[WeaponSweepAttackStopHandler]] : Réagit à : une attaque large qui touche plusieurs cibles
+- [[WeaponSwingHandler]] : Réagit à : le coup de mêlée

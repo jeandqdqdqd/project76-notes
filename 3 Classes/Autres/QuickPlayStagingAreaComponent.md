@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "rapide + jouer + « staging » + zone + composant"
+role: "La zone d'attente avant la partie"
 parent: "NetworkComponent"
 categorie: "Autres"
 vtable: "0x1462326D0"
@@ -9,12 +9,12 @@ vtable: "0x1462326D0"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-rapide + jouer + « staging » + zone + composant
+La zone d'attente avant la partie.
 
 - Vtable IDA : `0x1462326D0`
 - Vtable Cheat Engine : `Project76Profile.exe+62326D0`
 - Fonctions dans la vtable : environ 15
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

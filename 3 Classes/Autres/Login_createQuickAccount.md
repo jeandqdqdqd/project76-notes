@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "connexion + créer + rapide + « account »"
+role: "Action de l'interface : créer un compte rapide"
 parent: "TUIEventDispatcher<Login_createQuickAccount>"
 categorie: "Autres"
 vtable: "0x1462A33A8"
@@ -9,12 +9,12 @@ vtable: "0x1462A33A8"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-connexion + créer + rapide + « account »
+Action de l'interface : créer un compte rapide.
 
 - Vtable IDA : `0x1462A33A8`
 - Vtable Cheat Engine : `Project76Profile.exe+62A33A8`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

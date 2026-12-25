@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "client + joueur + « core » + état envoyé au réseau + composant"
+role: "Réseau : une partie de l'état d'un objet, envoyée par le serveur"
 parent: "ObjectREFRNetworkEntityComponent"
 categorie: "Réseau et serveur"
 vtable: "0x1461B3590"
@@ -9,12 +9,12 @@ vtable: "0x1461B3590"
 
 Système : [[Réseau et serveur]] · Catégorie : [[Classes - Réseau et serveur]]
 
-client + joueur + « core » + état envoyé au réseau + composant
+Réseau : une partie de l'état d'un objet, envoyée par le serveur.
 
 - Vtable IDA : `0x1461B3590`
 - Vtable Cheat Engine : `Project76Profile.exe+61B3590`
 - Fonctions dans la vtable : environ 19
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

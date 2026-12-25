@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "shader graphique + texture + tableau"
+role: "Un shader, ou ses réglages d'affichage"
 parent: "NiObject"
 categorie: "Graphismes"
 vtable: "0x146C3D978"
@@ -9,12 +9,12 @@ vtable: "0x146C3D978"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-shader graphique + texture + tableau
+Un shader, ou ses réglages d'affichage.
 
 - Vtable IDA : `0x146C3D978`
 - Vtable Cheat Engine : `Project76Profile.exe+6C3D978`
 - Fonctions dans la vtable : environ 46
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

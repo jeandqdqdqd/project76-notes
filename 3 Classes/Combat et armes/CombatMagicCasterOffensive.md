@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "combat + magie/effets + lanceur + offensif"
+role: "Décide quand un PNJ utilise un effet magique"
 parent: "CombatMagicCaster"
 categorie: "Combat et armes"
 vtable: "0x146518068"
@@ -9,12 +9,12 @@ vtable: "0x146518068"
 
 Système : [[Combat et armes]] · Catégorie : [[Classes - Combat et armes]]
 
-combat + magie/effets + lanceur + offensif
+Décide quand un PNJ utilise un effet magique.
 
 - Vtable IDA : `0x146518068`
 - Vtable Cheat Engine : `Project76Profile.exe+6518068`
 - Fonctions dans la vtable : environ 14
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

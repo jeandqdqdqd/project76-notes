@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "comportement d'IA + liste + parcours"
+role: "Une partie des comportements automatiques des PNJ"
 categorie: "Autres"
 vtable: "0x146208948"
 aliases: ["PackageList::IPackageVisitor"]
@@ -9,12 +9,12 @@ aliases: ["PackageList::IPackageVisitor"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-comportement d'IA + liste + parcours
+Une partie des comportements automatiques des PNJ.
 
 - Vtable IDA : `0x146208948`
 - Vtable Cheat Engine : `Project76Profile.exe+6208948`
 - Fonctions dans la vtable : environ 1
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

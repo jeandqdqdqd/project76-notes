@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "objet placé + référence + interface + données"
+role: "L'objet affiché par un menu"
 parent: "IUIMessageData"
 categorie: "Autres"
 vtable: "0x14658B3C8"
@@ -9,12 +9,12 @@ vtable: "0x14658B3C8"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-objet placé + référence + interface + données
+L'objet affiché par un menu.
 
 - Vtable IDA : `0x14658B3C8`
 - Vtable Cheat Engine : `Project76Profile.exe+658B3C8`
 - Fonctions dans la vtable : environ 4
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

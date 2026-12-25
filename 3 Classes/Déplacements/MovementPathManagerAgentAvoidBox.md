@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "mouvement + chemin + gestion + « agent » + éviter + boîte"
+role: "Évite les personnages ou les obstacles pendant le déplacement"
 parent: "MovementPathManagerAgent"
 categorie: "Déplacements"
 vtable: "0x146C16768"
@@ -9,12 +9,12 @@ vtable: "0x146C16768"
 
 Système : [[Déplacements et téléportation]] · Catégorie : [[Classes - Déplacements]]
 
-mouvement + chemin + gestion + « agent » + éviter + boîte
+Évite les personnages ou les obstacles pendant le déplacement.
 
 - Vtable IDA : `0x146C16768`
 - Vtable Cheat Engine : `Project76Profile.exe+6C16768`
 - Fonctions dans la vtable : environ 15
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

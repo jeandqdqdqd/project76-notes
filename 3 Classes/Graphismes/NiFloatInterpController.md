@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« float » + interpolation + contrôleur"
+role: "Moteur graphique : le calcul d'une valeur animée entre deux images clés"
 parent: "NiSingleInterpController"
 categorie: "Graphismes"
 vtable: "0x146CB7548"
@@ -9,12 +9,12 @@ vtable: "0x146CB7548"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-« float » + interpolation + contrôleur
+Moteur graphique : le calcul d'une valeur animée entre deux images clés.
 
 - Vtable IDA : `0x146CB7548`
 - Vtable Cheat Engine : `Project76Profile.exe+6CB7548`
 - Fonctions dans la vtable : environ 71
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

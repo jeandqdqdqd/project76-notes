@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "animation + événement + données + pour + « each » + petite fonction"
+role: "Une partie du système d'animation"
 categorie: "Autres"
 vtable: "0x145ECECE8"
 ---
@@ -8,12 +8,12 @@ vtable: "0x145ECECE8"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-animation + événement + données + pour + « each » + petite fonction
+Une partie du système d'animation.
 
 - Vtable IDA : `0x145ECECE8`
 - Vtable Cheat Engine : `Project76Profile.exe+5ECECE8`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

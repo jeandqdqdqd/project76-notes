@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "joueur + manette + « device » + « delegate »"
+role: "Lit les commandes : clavier, souris ou manette"
 parent: "BSGamepadDevice"
 categorie: "Moteur (BS)"
 vtable: "0x14694CF08"
@@ -9,12 +9,12 @@ vtable: "0x14694CF08"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Moteur (BS)]]
 
-joueur + manette + « device » + « delegate »
+Lit les commandes : clavier, souris ou manette.
 
 - Vtable IDA : `0x14694CF08`
 - Vtable Cheat Engine : `Project76Profile.exe+694CF08`
 - Fonctions dans la vtable : environ 17
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

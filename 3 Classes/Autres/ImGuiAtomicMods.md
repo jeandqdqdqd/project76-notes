@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« im » + interface + « atomic » + modifications"
+role: "Une fenêtre de test des développeurs (ImGui)"
 parent: "BSImGuiTabWindow<ImGuiAtomicMods>"
 categorie: "Autres"
 vtable: "0x1461A2A08"
@@ -9,12 +9,12 @@ vtable: "0x1461A2A08"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« im » + interface + « atomic » + modifications
+Une fenêtre de test des développeurs (ImGui).
 
 - Vtable IDA : `0x1461A2A08`
 - Vtable Cheat Engine : `Project76Profile.exe+61A2A08`
 - Fonctions dans la vtable : environ 5
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

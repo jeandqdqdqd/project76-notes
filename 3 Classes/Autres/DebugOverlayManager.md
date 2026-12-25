@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "test/débogage + superposition + gestion"
+role: "Affiche des informations de test à l'écran"
 parent: "IDebugVariableCollectionManager"
 categorie: "Autres"
 vtable: "0x14621CA00"
@@ -9,12 +9,12 @@ vtable: "0x14621CA00"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-test/débogage + superposition + gestion
+Affiche des informations de test à l'écran.
 
 - Vtable IDA : `0x14621CA00`
 - Vtable Cheat Engine : `Project76Profile.exe+621CA00`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« exture » + définir"
+role: "Charge ou garde des textures"
 parent: "NiObject"
 categorie: "Graphismes"
 vtable: "0x145FE0BB8"
@@ -9,12 +9,12 @@ vtable: "0x145FE0BB8"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-« exture » + définir
+Charge ou garde des textures.
 
 - Vtable IDA : `0x145FE0BB8`
 - Vtable Cheat Engine : `Project76Profile.exe+5FE0BB8`
 - Fonctions dans la vtable : environ 53
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

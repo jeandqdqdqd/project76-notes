@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "chemin + « smoother » + rayon + lancer"
+role: "Rend un chemin plus droit et naturel"
 categorie: "Déplacements"
 vtable: "0x146BFE248"
 ---
@@ -8,12 +8,12 @@ vtable: "0x146BFE248"
 
 Système : [[Déplacements et téléportation]] · Catégorie : [[Classes - Déplacements]]
 
-chemin + « smoother » + rayon + lancer
+Rend un chemin plus droit et naturel.
 
 - Vtable IDA : `0x146BFE248`
 - Vtable Cheat Engine : `Project76Profile.exe+6BFE248`
 - Fonctions dans la vtable : environ 4
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

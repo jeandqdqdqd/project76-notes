@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "atout + carte (atout) + « pack »"
+role: "Un paquet de cartes d'atout"
 parent: "TESBoundObject"
 categorie: "BGS"
 vtable: "0x145F60688"
@@ -9,12 +9,12 @@ vtable: "0x145F60688"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-atout + carte (atout) + « pack »
+Un paquet de cartes d'atout.
 
 - Vtable IDA : `0x145F60688`
 - Vtable Cheat Engine : `Project76Profile.exe+5F60688`
 - Fonctions dans la vtable : environ 132
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

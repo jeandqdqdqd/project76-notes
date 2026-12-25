@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "particules"
+role: "Moteur graphique : un système de particules : fumée, étincelles, poussière"
 parent: "BSGeometry"
 categorie: "Graphismes"
 vtable: "0x146CD03D8"
@@ -9,12 +9,12 @@ vtable: "0x146CD03D8"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-particules
+Moteur graphique : un système de particules : fumée, étincelles, poussière.
 
 - Vtable IDA : `0x146CD03D8`
 - Vtable Cheat Engine : `Project76Profile.exe+6CD03D8`
 - Fonctions dans la vtable : environ 74
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

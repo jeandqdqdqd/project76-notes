@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "jeu + récompense"
+role: "Une récompense de jeu"
 parent: "TESForm"
 categorie: "BGS"
 vtable: "0x145F2F530"
@@ -9,12 +9,12 @@ vtable: "0x145F2F530"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-jeu + récompense
+Une récompense de jeu.
 
 - Vtable IDA : `0x145F2F530`
 - Vtable Cheat Engine : `Project76Profile.exe+5F2F530`
 - Fonctions dans la vtable : environ 90
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

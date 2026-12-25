@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "monde + données + ouvrir + saison + menu"
+role: "Action de l'interface : ouvrir le tableau de saison"
 parent: "TUIEventDispatcher<WorldData_OpenSeasonMenu>"
 categorie: "Menus et interface"
 vtable: "0x1462DDD20"
@@ -9,12 +9,12 @@ vtable: "0x1462DDD20"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Menus et interface]]
 
-monde + données + ouvrir + saison + menu
+Action de l'interface : ouvrir le tableau de saison.
 
 - Vtable IDA : `0x1462DDD20`
 - Vtable Cheat Engine : `Project76Profile.exe+62DDD20`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« ns » + « ws » + « caravan » + message + données"
+role: "Le contenu d'un message de caravane"
 parent: "IUIMessageData"
 categorie: "Autres"
 vtable: "0x146364598"
@@ -10,12 +10,12 @@ aliases: ["nsWS_Caravan::MessageData"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« ns » + « ws » + « caravan » + message + données
+Le contenu d'un message de caravane.
 
 - Vtable IDA : `0x146364598`
 - Vtable Cheat Engine : `Project76Profile.exe+6364598`
 - Fonctions dans la vtable : environ 4
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

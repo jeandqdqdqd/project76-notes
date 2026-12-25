@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "image + espace + effet + modification + menu"
+role: "Effet d'image : le menu de modification d'arme"
 parent: "ImageSpaceEffectLegacy"
 categorie: "Menus et interface"
 vtable: "0x146C7A608"
@@ -9,12 +9,12 @@ vtable: "0x146C7A608"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Menus et interface]]
 
-image + espace + effet + modification + menu
+Effet d'image : le menu de modification d'arme.
 
 - Vtable IDA : `0x146C7A608`
 - Vtable Cheat Engine : `Project76Profile.exe+6C7A608`
 - Fonctions dans la vtable : environ 15
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« interpolator » + composant"
+role: "Une partie des données d'un objet, partagée ou mise à jour par le réseau"
 parent: "ObjectREFRNetworkEntityComponent"
 categorie: "Autres"
 vtable: "0x1463D3678"
@@ -9,12 +9,12 @@ vtable: "0x1463D3678"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« interpolator » + composant
+Une partie des données d'un objet, partagée ou mise à jour par le réseau.
 
 - Vtable IDA : `0x1463D3678`
 - Vtable Cheat Engine : `Project76Profile.exe+63D3678`
 - Fonctions dans la vtable : environ 20
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

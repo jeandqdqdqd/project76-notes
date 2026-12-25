@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "jeu + script + délai + petite fonction"
+role: "Exécute plus tard une action demandée par un script"
 parent: "BSIntrusiveRefCounted"
 categorie: "Autres"
 vtable: "0x14659BBA8"
@@ -10,12 +10,12 @@ aliases: ["GameScript::DelayFunctor"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-jeu + script + délai + petite fonction
+Exécute plus tard une action demandée par un script.
 
 - Vtable IDA : `0x14659BBA8`
 - Vtable Cheat Engine : `Project76Profile.exe+659BBA8`
 - Fonctions dans la vtable : environ 7
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

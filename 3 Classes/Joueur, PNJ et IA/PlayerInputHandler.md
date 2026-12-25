@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "joueur + entrée + gestion"
+role: "La base des actions liées à une touche"
 parent: "BSInputEventUser"
 categorie: "Joueur, PNJ et IA"
 vtable: "0x1464D8990"
@@ -9,12 +9,12 @@ vtable: "0x1464D8990"
 
 Système : [[PNJ et IA]] · Catégorie : [[Classes - Joueur, PNJ et IA]]
 
-joueur + entrée + gestion
+La base des actions liées à une touche.
 
 - Vtable IDA : `0x1464D8990`
 - Vtable Cheat Engine : `Project76Profile.exe+64D8990`
 - Fonctions dans la vtable : environ 10
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

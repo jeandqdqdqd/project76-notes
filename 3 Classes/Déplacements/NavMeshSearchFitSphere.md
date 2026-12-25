@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "navigation + modèle 3D + recherche + « fit » + sphère"
+role: "Cherche le meilleur endroit atteignable"
 parent: "NavMeshSearchTriangleCenters<NavMeshSearchFitSphere>"
 categorie: "Déplacements"
 vtable: "0x146172660"
@@ -9,12 +9,12 @@ vtable: "0x146172660"
 
 Système : [[Déplacements et téléportation]] · Catégorie : [[Classes - Déplacements]]
 
-navigation + modèle 3D + recherche + « fit » + sphère
+Cherche le meilleur endroit atteignable.
 
 - Vtable IDA : `0x146172660`
 - Vtable Cheat Engine : `Project76Profile.exe+6172660`
 - Fonctions dans la vtable : environ 1
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

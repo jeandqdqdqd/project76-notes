@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "déplacement + cellule du monde + gestion"
+role: "Une zone du monde où chercher un chemin"
 parent: "BSTSingletonExplicit<BSPathingCellManager>"
 categorie: "Déplacements"
 vtable: "0x14616E568"
@@ -9,12 +9,12 @@ vtable: "0x14616E568"
 
 Système : [[Déplacements et téléportation]] · Catégorie : [[Classes - Déplacements]]
 
-déplacement + cellule du monde + gestion
+Une zone du monde où chercher un chemin.
 
 - Vtable IDA : `0x14616E568`
 - Vtable Cheat Engine : `Project76Profile.exe+616E568`
 - Fonctions dans la vtable : environ 13
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

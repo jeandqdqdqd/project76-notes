@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« sys » + initial + rotation + vitesse + « var » + « ctlr »"
+role: "Fait tourner les particules"
 parent: "NiPSysModifierFloatCtlr"
 categorie: "Graphismes"
 vtable: "0x146CE86F0"
@@ -9,12 +9,12 @@ vtable: "0x146CE86F0"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-« sys » + initial + rotation + vitesse + « var » + « ctlr »
+Fait tourner les particules.
 
 - Vtable IDA : `0x146CE86F0`
 - Vtable Cheat Engine : `Project76Profile.exe+6CE86F0`
 - Fonctions dans la vtable : environ 73
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

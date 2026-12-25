@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "menu rapide + menu + caméra + état"
+role: "La caméra pendant l'ouverture d'un menu"
 parent: "TESCameraState"
 categorie: "Menus et interface"
 vtable: "0x1465726B8"
@@ -9,12 +9,12 @@ vtable: "0x1465726B8"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Menus et interface]]
 
-menu rapide + menu + caméra + état
+La caméra pendant l'ouverture d'un menu.
 
 - Vtable IDA : `0x1465726B8`
 - Vtable Cheat Engine : `Project76Profile.exe+65726B8`
 - Fonctions dans la vtable : environ 17
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

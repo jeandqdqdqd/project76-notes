@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "interface + événement + « dispatcher »"
+role: "Transporte des données entre le jeu et les menus"
 categorie: "Autres"
 vtable: "0x145FAEED8"
 ---
@@ -8,12 +8,12 @@ vtable: "0x145FAEED8"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-interface + événement + « dispatcher »
+Transporte des données entre le jeu et les menus.
 
 - Vtable IDA : `0x145FAEED8`
 - Vtable Cheat Engine : `Project76Profile.exe+5FAEED8`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

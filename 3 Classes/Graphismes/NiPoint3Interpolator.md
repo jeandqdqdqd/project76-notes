@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "point + « interpolator »"
+role: "Moteur graphique : le calcul d'une valeur animée entre deux images clés"
 parent: "NiKeyBasedInterpolator"
 categorie: "Graphismes"
 vtable: "0x146CC0140"
@@ -9,12 +9,12 @@ vtable: "0x146CC0140"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-point + « interpolator »
+Moteur graphique : le calcul d'une valeur animée entre deux images clés.
 
 - Vtable IDA : `0x146CC0140`
 - Vtable Cheat Engine : `Project76Profile.exe+6CC0140`
 - Fonctions dans la vtable : environ 74
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

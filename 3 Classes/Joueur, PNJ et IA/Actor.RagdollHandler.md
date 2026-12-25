@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "personnage + « ragdoll » + gestion"
+role: "Réagit à : le passage en ragdoll"
 categorie: "Joueur, PNJ et IA"
 vtable: "0x1464A58D8"
 aliases: ["Actor::RagdollHandler"]
@@ -9,12 +9,12 @@ aliases: ["Actor::RagdollHandler"]
 
 Système : [[PNJ et IA]] · Catégorie : [[Classes - Joueur, PNJ et IA]]
 
-personnage + « ragdoll » + gestion
+Réagit à : le passage en ragdoll.
 
 - Vtable IDA : `0x1464A58D8`
 - Vtable Cheat Engine : `Project76Profile.exe+64A58D8`
 - Fonctions dans la vtable : environ 6
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

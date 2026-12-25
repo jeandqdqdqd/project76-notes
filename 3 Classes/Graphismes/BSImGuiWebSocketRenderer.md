@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« im » + interface + « web » + « socket » + « renderer »"
+role: "Une fenêtre de test des développeurs (ImGui)"
 parent: "BSImGui::Renderer"
 categorie: "Graphismes"
 vtable: "0x146A42468"
@@ -9,12 +9,12 @@ vtable: "0x146A42468"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-« im » + interface + « web » + « socket » + « renderer »
+Une fenêtre de test des développeurs (ImGui).
 
 - Vtable IDA : `0x146A42468`
 - Vtable Cheat Engine : `Project76Profile.exe+6A42468`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

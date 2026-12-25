@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "comportement d'IA + dialogue + activer"
+role: "Comportement de PNJ : active quelqu'un pour lui parler"
 parent: "BGSProcedureTyped<BGSProcedureBase>"
 categorie: "BGS"
 vtable: "0x14614F8B0"
@@ -9,12 +9,12 @@ vtable: "0x14614F8B0"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-comportement d'IA + dialogue + activer
+Comportement de PNJ : active quelqu'un pour lui parler.
 
 - Vtable IDA : `0x14614F8B0`
 - Vtable Cheat Engine : `Project76Profile.exe+614F8B0`
 - Fonctions dans la vtable : environ 36
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

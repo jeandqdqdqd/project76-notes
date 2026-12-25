@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "ouvrir + réglages"
+role: "Action de l'interface : ouvrir les réglages"
 parent: "TUIEventDispatcher<OpenSettings>"
 categorie: "Autres"
 vtable: "0x1462C89F8"
@@ -9,12 +9,12 @@ vtable: "0x1462C89F8"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-ouvrir + réglages
+Action de l'interface : ouvrir les réglages.
 
 - Vtable IDA : `0x1462C89F8`
 - Vtable Cheat Engine : `Project76Profile.exe+62C89F8`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

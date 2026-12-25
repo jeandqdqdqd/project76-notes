@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "état + « tagging » + « generator »"
+role: "Produit ou choisit une animation dans le graphe de comportement"
 parent: "hkbGenerator"
 categorie: "Moteur (BS)"
 vtable: "0x146847008"
@@ -9,12 +9,12 @@ vtable: "0x146847008"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Moteur (BS)]]
 
-état + « tagging » + « generator »
+Produit ou choisit une animation dans le graphe de comportement.
 
 - Vtable IDA : `0x146847008`
 - Vtable Cheat Engine : `Project76Profile.exe+6847008`
 - Fonctions dans la vtable : environ 28
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

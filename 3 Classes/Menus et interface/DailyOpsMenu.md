@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« daily » + « ops » + menu"
+role: "Menu : les opérations quotidiennes"
 parent: "GameMenuBase"
 categorie: "Menus et interface"
 vtable: "0x146328AE8"
@@ -9,12 +9,12 @@ vtable: "0x146328AE8"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Menus et interface]]
 
-« daily » + « ops » + menu
+Menu : les opérations quotidiennes.
 
 - Vtable IDA : `0x146328AE8`
 - Vtable Cheat Engine : `Project76Profile.exe+6328AE8`
 - Fonctions dans la vtable : environ 23
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

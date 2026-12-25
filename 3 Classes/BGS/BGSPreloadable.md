@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« preloadable »"
+role: "Ce qui peut être chargé à l'avance"
 parent: "BaseFormComponent"
 categorie: "BGS"
 vtable: "0x145F57590"
@@ -9,12 +9,12 @@ vtable: "0x145F57590"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-« preloadable »
+Ce qui peut être chargé à l'avance.
 
 - Vtable IDA : `0x145F57590`
 - Vtable Cheat Engine : `Project76Profile.exe+5F57590`
 - Fonctions dans la vtable : environ 10
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

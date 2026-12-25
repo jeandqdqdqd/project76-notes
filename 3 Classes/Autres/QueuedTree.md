@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "en attente + arbre"
+role: "Charge un élément du monde sans bloquer le jeu"
 parent: "QueuedReference"
 categorie: "Autres"
 vtable: "0x145EADB40"
@@ -9,12 +9,12 @@ vtable: "0x145EADB40"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-en attente + arbre
+Charge un élément du monde sans bloquer le jeu.
 
 - Vtable IDA : `0x145EADB40`
 - Vtable Cheat Engine : `Project76Profile.exe+5EADB40`
 - Fonctions dans la vtable : environ 30
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "alchimie (Skyrim) + objet"
+role: "Un objet à consommer : chem, nourriture, boisson (ALCH)"
 parent: "MagicItem"
 structure: "Oui"
 categorie: "Autres fiches du jeu"
@@ -10,12 +10,12 @@ vtable: "0x145E78830"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - Autres fiches du jeu]]
 
-alchimie (Skyrim) + objet
+Un objet à consommer : chem, nourriture, boisson (ALCH).
 
 - Vtable IDA : `0x145E78830`
 - Vtable Cheat Engine : `Project76Profile.exe+5E78830`
 - Fonctions dans la vtable : environ 161
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

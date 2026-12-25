@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "comportement d'IA + activer"
+role: "Comportement de PNJ : active un objet"
 parent: "BGSProcedureTyped<BGSProcedureBase>"
 categorie: "BGS"
 vtable: "0x14614E948"
@@ -9,12 +9,12 @@ vtable: "0x14614E948"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-comportement d'IA + activer
+Comportement de PNJ : active un objet.
 
 - Vtable IDA : `0x14614E948`
 - Vtable Cheat Engine : `Project76Profile.exe+614E948`
 - Fonctions dans la vtable : environ 36
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

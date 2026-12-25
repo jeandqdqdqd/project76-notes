@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« disarm » + effet"
+role: "Effet magique : fait lâcher l'arme"
 parent: "StaggerEffect"
 categorie: "Effets et atouts"
 vtable: "0x146372E40"
@@ -9,12 +9,12 @@ vtable: "0x146372E40"
 
 Système : [[Perks, magie et effets]] · Catégorie : [[Classes - Effets et atouts]]
 
-« disarm » + effet
+Effet magique : fait lâcher l'arme.
 
 - Vtable IDA : `0x146372E40`
 - Vtable Cheat Engine : `Project76Profile.exe+6372E40`
 - Fonctions dans la vtable : environ 30
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

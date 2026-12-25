@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "zone de marche + recherche + cacher + filtre"
+role: "Cherche un endroit où se cacher"
 parent: "BSNavmeshSearchFilters"
 categorie: "Moteur (BS)"
 vtable: "0x146172E50"
@@ -9,12 +9,12 @@ vtable: "0x146172E50"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Moteur (BS)]]
 
-zone de marche + recherche + cacher + filtre
+Cherche un endroit où se cacher.
 
 - Vtable IDA : `0x146172E50`
 - Vtable Cheat Engine : `Project76Profile.exe+6172E50`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

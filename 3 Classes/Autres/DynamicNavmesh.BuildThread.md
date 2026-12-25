@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "dynamique + zone de marche + construction + fil d'exécution"
+role: "Une partie des surfaces de déplacement des PNJ"
 parent: "BSThread"
 categorie: "Autres"
 vtable: "0x145F23138"
@@ -10,12 +10,12 @@ aliases: ["DynamicNavmesh::BuildThread"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-dynamique + zone de marche + construction + fil d'exécution
+Une partie des surfaces de déplacement des PNJ.
 
 - Vtable IDA : `0x145F23138`
 - Vtable Cheat Engine : `Project76Profile.exe+5F23138`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

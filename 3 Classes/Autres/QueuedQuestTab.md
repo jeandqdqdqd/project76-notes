@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "en attente + quête + onglet"
+role: "Affiche des informations de test à l'écran"
 parent: "QuestTab"
 categorie: "Autres"
 vtable: "0x1462217E0"
@@ -9,12 +9,12 @@ vtable: "0x1462217E0"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-en attente + quête + onglet
+Affiche des informations de test à l'écran.
 
 - Vtable IDA : `0x1462217E0`
 - Vtable Cheat Engine : `Project76Profile.exe+62217E0`
 - Fonctions dans la vtable : environ 4
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

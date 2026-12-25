@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "éclairage (Enlighten) + base + « cube » + carte"
+role: "Une partie d'Enlighten, qui calcule la lumière indirecte"
 parent: "Geo::IGeoReleasable"
 categorie: "Autres"
 vtable: "0x146D31258"
@@ -10,12 +10,12 @@ aliases: ["Enlighten::BaseCubeMap"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-éclairage (Enlighten) + base + « cube » + carte
+Une partie d'Enlighten, qui calcule la lumière indirecte.
 
 - Vtable IDA : `0x146D31258`
 - Vtable Cheat Engine : `Project76Profile.exe+6D31258`
 - Fonctions dans la vtable : environ 10
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« ns » + conteneur + menu + données + modèle"
+role: "Données envoyées au menu : l'inventaire d'un autre joueur, PNJ ou contenant"
 parent: "InventoryDataModel"
 categorie: "Menus et interface"
 vtable: "0x146576B90"
@@ -10,12 +10,12 @@ aliases: ["nsContainerMenu::ContainerMenuDataModel"]
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Menus et interface]]
 
-« ns » + conteneur + menu + données + modèle
+Données envoyées au menu : l'inventaire d'un autre joueur, PNJ ou contenant.
 
 - Vtable IDA : `0x146576B90`
 - Vtable Cheat Engine : `Project76Profile.exe+6576B90`
 - Fonctions dans la vtable : environ 7
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

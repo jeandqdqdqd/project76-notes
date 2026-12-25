@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "combat + cible + lieu + recherche + résultat"
+role: "L'endroit où la cible se trouve ou se trouvait"
 parent: "CombatObject"
 categorie: "Combat et armes"
 vtable: "0x1465239F8"
@@ -9,12 +9,12 @@ vtable: "0x1465239F8"
 
 Système : [[Combat et armes]] · Catégorie : [[Classes - Combat et armes]]
 
-combat + cible + lieu + recherche + résultat
+L'endroit où la cible se trouve ou se trouvait.
 
 - Vtable IDA : `0x1465239F8`
 - Vtable Cheat Engine : `Project76Profile.exe+65239F8`
 - Fonctions dans la vtable : environ 5
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

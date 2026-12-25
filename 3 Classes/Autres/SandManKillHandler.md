@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« sand » + « man » + élimination + gestion"
+role: "Réagit à : la mise à mort d'une personne endormie"
 parent: "IHandlerFunctor<Actor>"
 categorie: "Autres"
 vtable: "0x1464E3588"
@@ -9,12 +9,12 @@ vtable: "0x1464E3588"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« sand » + « man » + élimination + gestion
+Réagit à : la mise à mort d'une personne endormie.
 
 - Vtable IDA : `0x1464E3588`
 - Vtable Cheat Engine : `Project76Profile.exe+64E3588`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

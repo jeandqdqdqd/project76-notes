@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "priorité + « attackable » + objet"
+role: "Un objet que les PNJ attaquent en priorité"
 parent: "BaseFormComponent"
 categorie: "BGS"
 vtable: "0x145E74560"
@@ -9,12 +9,12 @@ vtable: "0x145E74560"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-priorité + « attackable » + objet
+Un objet que les PNJ attaquent en priorité.
 
 - Vtable IDA : `0x145E74560`
 - Vtable Cheat Engine : `Project76Profile.exe+5E74560`
 - Fonctions dans la vtable : environ 9
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

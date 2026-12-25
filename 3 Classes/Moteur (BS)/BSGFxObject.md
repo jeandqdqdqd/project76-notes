@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« fx » + objet"
+role: "Relie un menu Scaleform au jeu"
 parent: "Scaleform::GFx::Value"
 categorie: "Moteur (BS)"
 vtable: "0x146A51270"
@@ -9,12 +9,12 @@ vtable: "0x146A51270"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Moteur (BS)]]
 
-« fx » + objet
+Relie un menu Scaleform au jeu.
 
 - Vtable IDA : `0x146A51270`
 - Vtable Cheat Engine : `Project76Profile.exe+6A51270`
 - Fonctions dans la vtable : environ 1
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

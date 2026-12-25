@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "monde + données + ouvrir + photo + « gallery »"
+role: "Action de l'interface : ouvrir la galerie"
 parent: "TUIEventDispatcher<WorldData_OpenPhotoGallery>"
 categorie: "Autres"
 vtable: "0x1462E03A0"
@@ -9,12 +9,12 @@ vtable: "0x1462E03A0"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-monde + données + ouvrir + photo + « gallery »
+Action de l'interface : ouvrir la galerie.
 
 - Vtable IDA : `0x1462E03A0`
 - Vtable Cheat Engine : `Project76Profile.exe+62E03A0`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

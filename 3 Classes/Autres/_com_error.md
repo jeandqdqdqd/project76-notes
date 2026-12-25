@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« com » + erreur"
+role: "Une erreur Windows (COM)"
 categorie: "Autres"
 vtable: "0x1469503D0"
 ---
@@ -8,12 +8,12 @@ vtable: "0x1469503D0"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« com » + erreur
+Une erreur Windows (COM).
 
 - Vtable IDA : `0x1469503D0`
 - Vtable Cheat Engine : `Project76Profile.exe+69503D0`
 - Fonctions dans la vtable : environ 1
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

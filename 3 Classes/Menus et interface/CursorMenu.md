@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "curseur + menu"
+role: "Menu : le curseur"
 parent: "GameMenuBase"
 categorie: "Menus et interface"
 vtable: "0x146579C40"
@@ -9,12 +9,12 @@ vtable: "0x146579C40"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Menus et interface]]
 
-curseur + menu
+Menu : le curseur.
 
 - Vtable IDA : `0x146579C40`
 - Vtable Cheat Engine : `Project76Profile.exe+6579C40`
 - Fonctions dans la vtable : environ 23
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

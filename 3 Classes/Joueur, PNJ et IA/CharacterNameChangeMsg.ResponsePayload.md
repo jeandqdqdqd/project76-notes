@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "personnage + nom + changement + message + réponse + « payload »"
+role: "Une demande de changement de nom de personnage, ou sa réponse"
 parent: "CharacterNameChangeMsg::PayloadInterface"
 categorie: "Joueur, PNJ et IA"
 vtable: "0x1463B7738"
@@ -10,12 +10,12 @@ aliases: ["CharacterNameChangeMsg::ResponsePayload"]
 
 Système : [[PNJ et IA]] · Catégorie : [[Classes - Joueur, PNJ et IA]]
 
-personnage + nom + changement + message + réponse + « payload »
+Une demande de changement de nom de personnage, ou sa réponse.
 
 - Vtable IDA : `0x1463B7738`
 - Vtable Cheat Engine : `Project76Profile.exe+63B7738`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "test/débogage + texte + scène"
+role: "Page de test à l'écran : les scènes"
 parent: "IDebugTextPage"
 categorie: "Autres"
 vtable: "0x1461FFB38"
@@ -9,12 +9,12 @@ vtable: "0x1461FFB38"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-test/débogage + texte + scène
+Page de test à l'écran : les scènes.
 
 - Vtable IDA : `0x1461FFB38`
 - Vtable Cheat Engine : `Project76Profile.exe+61FFB38`
 - Fonctions dans la vtable : environ 4
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

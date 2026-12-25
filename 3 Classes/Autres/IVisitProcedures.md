@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« visit » + comportement d'IA"
+role: "Une partie des comportements automatiques des PNJ"
 categorie: "Autres"
 vtable: "0x145FE38C8"
 ---
@@ -8,12 +8,12 @@ vtable: "0x145FE38C8"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« visit » + comportement d'IA
+Une partie des comportements automatiques des PNJ.
 
 - Vtable IDA : `0x145FE38C8`
 - Vtable Cheat Engine : `Project76Profile.exe+5FE38C8`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

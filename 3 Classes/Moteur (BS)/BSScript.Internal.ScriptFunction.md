@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "script + interne + fonction"
+role: "Une fonction ou une propriété de script Papyrus"
 parent: "BSScript::IFunction"
 categorie: "Moteur (BS)"
 vtable: "0x146C3A9D8"
@@ -10,12 +10,12 @@ aliases: ["BSScript::Internal::ScriptFunction"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Moteur (BS)]]
 
-script + interne + fonction
+Une fonction ou une propriété de script Papyrus.
 
 - Vtable IDA : `0x146C3A9D8`
 - Vtable Cheat Engine : `Project76Profile.exe+6C3A9D8`
 - Fonctions dans la vtable : environ 28
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

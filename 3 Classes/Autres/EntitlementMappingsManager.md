@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "droit d'accès (boutique) + correspondance + gestion"
+role: "Gère les contenus débloqués"
 parent: "modèle C++"
 categorie: "Autres"
 vtable: "0x146228090"
@@ -9,12 +9,12 @@ vtable: "0x146228090"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-droit d'accès (boutique) + correspondance + gestion
+Gère les contenus débloqués.
 
 - Vtable IDA : `0x146228090`
 - Vtable Cheat Engine : `Project76Profile.exe+6228090`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

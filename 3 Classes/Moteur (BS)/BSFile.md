@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "fichier"
+role: "Lit ou écrit des fichiers"
 parent: "NiFile"
 categorie: "Moteur (BS)"
 vtable: "0x146CACE28"
@@ -9,12 +9,12 @@ vtable: "0x146CACE28"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Moteur (BS)]]
 
-fichier
+Lit ou écrit des fichiers.
 
 - Vtable IDA : `0x146CACE28`
 - Vtable Cheat Engine : `Project76Profile.exe+6CACE28`
 - Fonctions dans la vtable : environ 18
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

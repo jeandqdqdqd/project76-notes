@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "C.A.M.P. + distributeur + inventaire + données + modèle"
+role: "Données envoyées au menu : les ventes d'un distributeur"
 parent: "InventoryDataModel"
 categorie: "Menus et interface"
 vtable: "0x1462C5D98"
@@ -9,12 +9,12 @@ vtable: "0x1462C5D98"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Menus et interface]]
 
-C.A.M.P. + distributeur + inventaire + données + modèle
+Données envoyées au menu : les ventes d'un distributeur.
 
 - Vtable IDA : `0x1462C5D98`
 - Vtable Cheat Engine : `Project76Profile.exe+62C5D98`
 - Fonctions dans la vtable : environ 7
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

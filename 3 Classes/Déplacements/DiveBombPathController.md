@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« dive » + « bomb » + chemin + contrôleur"
+role: "Cherche un chemin en vol"
 parent: "CombatPathController"
 categorie: "Déplacements"
 vtable: "0x14653F1C0"
@@ -9,12 +9,12 @@ vtable: "0x14653F1C0"
 
 Système : [[Déplacements et téléportation]] · Catégorie : [[Classes - Déplacements]]
 
-« dive » + « bomb » + chemin + contrôleur
+Cherche un chemin en vol.
 
 - Vtable IDA : `0x14653F1C0`
 - Vtable Cheat Engine : `Project76Profile.exe+653F1C0`
 - Fonctions dans la vtable : environ 12
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

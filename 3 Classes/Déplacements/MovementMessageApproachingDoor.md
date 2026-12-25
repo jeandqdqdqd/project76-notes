@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "mouvement + message + « approaching » + porte"
+role: "Prévient qu'une porte est sur le chemin"
 parent: "MovementMessageDoor"
 categorie: "Déplacements"
 vtable: "0x146C19D88"
@@ -9,12 +9,12 @@ vtable: "0x146C19D88"
 
 Système : [[Déplacements et téléportation]] · Catégorie : [[Classes - Déplacements]]
 
-mouvement + message + « approaching » + porte
+Prévient qu'une porte est sur le chemin.
 
 - Vtable IDA : `0x146C19D88`
 - Vtable Cheat Engine : `Project76Profile.exe+6C19D88`
 - Fonctions dans la vtable : environ 7
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

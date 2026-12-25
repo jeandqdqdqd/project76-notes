@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« lev » + atout + carte (atout)"
+role: "Une carte d'atout choisie selon le niveau"
 parent: "TESForm"
 categorie: "BGS"
 vtable: "0x145F2FD80"
@@ -9,12 +9,12 @@ vtable: "0x145F2FD80"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-« lev » + atout + carte (atout)
+Une carte d'atout choisie selon le niveau.
 
 - Vtable IDA : `0x145F2FD80`
 - Vtable Cheat Engine : `Project76Profile.exe+5F2FD80`
 - Fonctions dans la vtable : environ 90
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

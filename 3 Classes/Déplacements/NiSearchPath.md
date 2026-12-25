@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "recherche + chemin"
+role: "Moteur graphique : les dossiers où chercher un fichier"
 categorie: "Déplacements"
 vtable: "0x146CECD20"
 ---
@@ -8,12 +8,12 @@ vtable: "0x146CECD20"
 
 Système : [[Déplacements et téléportation]] · Catégorie : [[Classes - Déplacements]]
 
-recherche + chemin
+Moteur graphique : les dossiers où chercher un fichier.
 
 - Vtable IDA : `0x146CECD20`
 - Vtable Cheat Engine : `Project76Profile.exe+6CECD20`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

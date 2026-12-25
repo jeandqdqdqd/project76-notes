@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« ini » + « pref » + « setting » + « collection »"
+role: "Un groupe de réglages, ou un réglage modifiable"
 parent: "INISettingCollection"
 categorie: "Autres"
 vtable: "0x145E54208"
@@ -9,12 +9,12 @@ vtable: "0x145E54208"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« ini » + « pref » + « setting » + « collection »
+Un groupe de réglages, ou un réglage modifiable.
 
 - Vtable IDA : `0x145E54208`
 - Vtable Cheat Engine : `Project76Profile.exe+5E54208`
 - Fonctions dans la vtable : environ 11
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

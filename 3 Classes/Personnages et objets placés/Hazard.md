@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "danger"
+role: "Une zone dangereuse posée dans le monde"
 parent: "TESObjectREFR"
 categorie: "Personnages et objets placés"
 vtable: "0x1464F45D8"
@@ -9,12 +9,12 @@ vtable: "0x1464F45D8"
 
 Système : [[PNJ et IA]] · Catégorie : [[Classes - Personnages et objets placés]]
 
-danger
+Une zone dangereuse posée dans le monde.
 
 - Vtable IDA : `0x1464F45D8`
 - Vtable Cheat Engine : `Project76Profile.exe+64F45D8`
 - Fonctions dans la vtable : environ 265
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "atelier + interface + réparation + échec + rappel"
+role: "Réponse du joueur à un message : réparer"
 parent: "ExamineConfirmMenu::ICallback"
 categorie: "Atelier et CAMP"
 vtable: "0x145F1E040"
@@ -10,12 +10,12 @@ aliases: ["WorkshopUI::WorkshopRepairFailureCallback"]
 
 Système : [[CAMP et atelier]] · Catégorie : [[Classes - Atelier et CAMP]]
 
-atelier + interface + réparation + échec + rappel
+Réponse du joueur à un message : réparer.
 
 - Vtable IDA : `0x145F1E040`
 - Vtable Cheat Engine : `Project76Profile.exe+5F1E040`
 - Fonctions dans la vtable : environ 5
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

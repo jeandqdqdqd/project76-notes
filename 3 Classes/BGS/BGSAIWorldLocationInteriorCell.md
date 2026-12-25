@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "IA + monde + lieu + intérieur + cellule du monde"
+role: "Un lieu utilisé par l'IA : point, zone ou intérieur"
 parent: "BGSTypedItem<BGSAIWorldLocationInteriorCell>"
 categorie: "BGS"
 vtable: "0x145E47868"
@@ -9,12 +9,12 @@ vtable: "0x145E47868"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-IA + monde + lieu + intérieur + cellule du monde
+Un lieu utilisé par l'IA : point, zone ou intérieur.
 
 - Vtable IDA : `0x145E47868`
 - Vtable Cheat Engine : `Project76Profile.exe+5E47868`
 - Fonctions dans la vtable : environ 28
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

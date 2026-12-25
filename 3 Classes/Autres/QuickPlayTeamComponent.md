@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "rapide + jouer + équipe + composant"
+role: "Les équipes du jeu rapide"
 parent: "NetworkComponent"
 categorie: "Autres"
 vtable: "0x146230250"
@@ -9,12 +9,12 @@ vtable: "0x146230250"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-rapide + jouer + équipe + composant
+Les équipes du jeu rapide.
 
 - Vtable IDA : `0x146230250`
 - Vtable Cheat Engine : `Project76Profile.exe+6230250`
 - Fonctions dans la vtable : environ 15
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

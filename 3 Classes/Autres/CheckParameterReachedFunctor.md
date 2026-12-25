@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "vérification + « parameter » + « reached » + petite fonction"
+role: "Vérifie si un personnage est arrivé au bout de son chemin"
 parent: "ICheckEndReachedFunctor"
 categorie: "Autres"
 vtable: "0x146C0E970"
@@ -9,12 +9,12 @@ vtable: "0x146C0E970"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-vérification + « parameter » + « reached » + petite fonction
+Vérifie si un personnage est arrivé au bout de son chemin.
 
 - Vtable IDA : `0x146C0E970`
 - Vtable Cheat Engine : `Project76Profile.exe+6C0E970`
 - Fonctions dans la vtable : environ 4
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« imagespace » + shader graphique + est + volumétrique + éclairage + flou + « hcs »"
+role: "Effet d'image : les rayons de lumière visibles dans l'air"
 parent: "BSImagespaceComputeShader"
 categorie: "Graphismes"
 vtable: "0x146C61E68"
@@ -9,12 +9,12 @@ vtable: "0x146C61E68"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-« imagespace » + shader graphique + est + volumétrique + éclairage + flou + « hcs »
+Effet d'image : les rayons de lumière visibles dans l'air.
 
 - Vtable IDA : `0x146C61E68`
 - Vtable Cheat Engine : `Project76Profile.exe+6C61E68`
 - Fonctions dans la vtable : environ 20
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

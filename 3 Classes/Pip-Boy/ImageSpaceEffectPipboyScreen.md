@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "image + espace + effet + Pip-Boy + écran"
+role: "Effet d'image : l'écran du Pip-Boy"
 parent: "ImageSpaceEffectLegacy"
 categorie: "Pip-Boy"
 vtable: "0x146C7DA48"
@@ -9,12 +9,12 @@ vtable: "0x146C7DA48"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Pip-Boy]]
 
-image + espace + effet + Pip-Boy + écran
+Effet d'image : l'écran du Pip-Boy.
 
 - Vtable IDA : `0x146C7DA48`
 - Vtable Cheat Engine : `Project76Profile.exe+6C7DA48`
 - Fonctions dans la vtable : environ 15
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

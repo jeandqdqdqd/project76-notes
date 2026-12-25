@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "joueur + « chair » + entrée + gestion"
+role: "Réagit à : le fait de s'asseoir"
 parent: "ChairEnterHandler"
 categorie: "Joueur, PNJ et IA"
 vtable: "0x1464E2768"
@@ -9,12 +9,12 @@ vtable: "0x1464E2768"
 
 Système : [[PNJ et IA]] · Catégorie : [[Classes - Joueur, PNJ et IA]]
 
-joueur + « chair » + entrée + gestion
+Réagit à : le fait de s'asseoir.
 
 - Vtable IDA : `0x1464E2768`
 - Vtable Cheat Engine : `Project76Profile.exe+64E2768`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

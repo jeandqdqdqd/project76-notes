@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "ingrédient + objet"
+role: "Un ingrédient (INGR)"
 parent: "MagicItem"
 categorie: "Autres fiches du jeu"
 vtable: "0x145E7C940"
@@ -9,12 +9,12 @@ vtable: "0x145E7C940"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - Autres fiches du jeu]]
 
-ingrédient + objet
+Un ingrédient (INGR).
 
 - Vtable IDA : `0x145E7C940`
 - Vtable Cheat Engine : `Project76Profile.exe+5E7C940`
 - Fonctions dans la vtable : environ 161
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

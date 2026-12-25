@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "explosion"
+role: "Une explosion en cours"
 parent: "TESObjectREFR"
 categorie: "Personnages et objets placés"
 vtable: "0x1464F0CA0"
@@ -9,12 +9,12 @@ vtable: "0x1464F0CA0"
 
 Système : [[PNJ et IA]] · Catégorie : [[Classes - Personnages et objets placés]]
 
-explosion
+Une explosion en cours.
 
 - Vtable IDA : `0x1464F0CA0`
 - Vtable Cheat Engine : `Project76Profile.exe+64F0CA0`
 - Fonctions dans la vtable : environ 268
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

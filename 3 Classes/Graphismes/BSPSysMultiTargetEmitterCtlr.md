@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« sys » + « multi » + cible + « emitter » + « ctlr »"
+role: "L'endroit d'où sortent les particules, ou sa vitesse et son angle"
 parent: "NiPSysEmitterCtlr"
 categorie: "Graphismes"
 vtable: "0x146A400B8"
@@ -9,12 +9,12 @@ vtable: "0x146A400B8"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-« sys » + « multi » + cible + « emitter » + « ctlr »
+L'endroit d'où sortent les particules, ou sa vitesse et son angle.
 
 - Vtable IDA : `0x146A400B8`
 - Vtable Cheat Engine : `Project76Profile.exe+6A400B8`
 - Fonctions dans la vtable : environ 72
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

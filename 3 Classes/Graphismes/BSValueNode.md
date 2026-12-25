@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "valeur + nœud"
+role: "Un groupe d'objets affichés"
 parent: "BSNiNode"
 categorie: "Graphismes"
 vtable: "0x146A35608"
@@ -9,12 +9,12 @@ vtable: "0x146A35608"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-valeur + nœud
+Un groupe d'objets affichés.
 
 - Vtable IDA : `0x146A35608`
 - Vtable Cheat Engine : `Project76Profile.exe+6A35608`
 - Fonctions dans la vtable : environ 76
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

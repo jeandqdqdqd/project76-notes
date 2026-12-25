@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "après + attacher + action + petite fonction"
+role: "Fait les actions prévues après avoir fixé un objet"
 parent: "PerformOpFunc"
 categorie: "Autres"
 vtable: "0x146CC83A0"
@@ -9,12 +9,12 @@ vtable: "0x146CC83A0"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-après + attacher + action + petite fonction
+Fait les actions prévues après avoir fixé un objet.
 
 - Vtable IDA : `0x146CC83A0`
 - Vtable Cheat Engine : `Project76Profile.exe+6CC83A0`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

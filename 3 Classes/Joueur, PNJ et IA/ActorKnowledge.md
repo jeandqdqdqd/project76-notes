@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "personnage + « knowledge »"
+role: "Ce qu'un personnage sait d'un autre : vu, entendu, ennemi"
 parent: "NiRefObject"
 categorie: "Joueur, PNJ et IA"
 vtable: "0x1464DFEA8"
@@ -9,12 +9,12 @@ vtable: "0x1464DFEA8"
 
 Système : [[PNJ et IA]] · Catégorie : [[Classes - Joueur, PNJ et IA]]
 
-personnage + « knowledge »
+Ce qu'un personnage sait d'un autre : vu, entendu, ennemi.
 
 - Vtable IDA : `0x1464DFEA8`
 - Vtable Cheat Engine : `Project76Profile.exe+64DFEA8`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

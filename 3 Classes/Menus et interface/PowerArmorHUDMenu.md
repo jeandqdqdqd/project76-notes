@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "puissance + armure + affichage tête haute + menu"
+role: "Menu : l'affichage dans l'armure assistée"
 parent: "GameMenuBase"
 categorie: "Menus et interface"
 vtable: "0x14657F0A0"
@@ -9,12 +9,12 @@ vtable: "0x14657F0A0"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Menus et interface]]
 
-puissance + armure + affichage tête haute + menu
+Menu : l'affichage dans l'armure assistée.
 
 - Vtable IDA : `0x14657F0A0`
 - Vtable Cheat Engine : `Project76Profile.exe+657F0A0`
 - Fonctions dans la vtable : environ 23
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

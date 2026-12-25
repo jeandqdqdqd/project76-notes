@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "script + référence + « reader » + « writer »"
+role: "Charge ou enregistre les scripts Papyrus"
 categorie: "Moteur (BS)"
 vtable: "0x14659CC50"
 aliases: ["BSScript::IHandleReaderWriter"]
@@ -9,12 +9,12 @@ aliases: ["BSScript::IHandleReaderWriter"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Moteur (BS)]]
 
-script + référence + « reader » + « writer »
+Charge ou enregistre les scripts Papyrus.
 
 - Vtable IDA : `0x14659CC50`
 - Vtable Cheat Engine : `Project76Profile.exe+659CC50`
 - Fonctions dans la vtable : environ 5
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

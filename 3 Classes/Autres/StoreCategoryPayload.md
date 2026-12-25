@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "boutique + catégorie + « payload »"
+role: "Les données jointes à une action de l'interface"
 parent: "IUIDataPayload"
 categorie: "Autres"
 vtable: "0x1462DB1F8"
@@ -9,12 +9,12 @@ vtable: "0x1462DB1F8"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-boutique + catégorie + « payload »
+Les données jointes à une action de l'interface.
 
 - Vtable IDA : `0x1462DB1F8`
 - Vtable Cheat Engine : `Project76Profile.exe+62DB1F8`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

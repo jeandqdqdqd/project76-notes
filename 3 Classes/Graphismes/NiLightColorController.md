@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "lumière/léger + couleur + contrôleur"
+role: "Moteur graphique : la couleur, la force ou le rayon d'une lumière, animés"
 parent: "NiPoint3InterpController"
 categorie: "Graphismes"
 vtable: "0x146CBE1A0"
@@ -9,12 +9,12 @@ vtable: "0x146CBE1A0"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-lumière/léger + couleur + contrôleur
+Moteur graphique : la couleur, la force ou le rayon d'une lumière, animés.
 
 - Vtable IDA : `0x146CBE1A0`
 - Vtable Cheat Engine : `Project76Profile.exe+6CBE1A0`
 - Fonctions dans la vtable : environ 71
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

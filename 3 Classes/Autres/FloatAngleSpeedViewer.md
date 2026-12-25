@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« float » + angle + vitesse + « viewer »"
+role: "Affiche des informations de test à l'écran"
 parent: "FloatViewer"
 categorie: "Autres"
 vtable: "0x14621DB70"
@@ -9,12 +9,12 @@ vtable: "0x14621DB70"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« float » + angle + vitesse + « viewer »
+Affiche des informations de test à l'écran.
 
 - Vtable IDA : `0x14621DB70`
 - Vtable Cheat Engine : `Project76Profile.exe+621DB70`
 - Fonctions dans la vtable : environ 6
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

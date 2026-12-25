@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "scène + action + dialogue + en cours"
+role: "Étape d'une scène : un PNJ parle (état en cours)"
 parent: "BGSSceneActionInstance"
 categorie: "BGS"
 vtable: "0x146031D28"
@@ -9,12 +9,12 @@ vtable: "0x146031D28"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-scène + action + dialogue + en cours
+Étape d'une scène : un PNJ parle (état en cours).
 
 - Vtable IDA : `0x146031D28`
 - Vtable Cheat Engine : `Project76Profile.exe+6031D28`
 - Fonctions dans la vtable : environ 21
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

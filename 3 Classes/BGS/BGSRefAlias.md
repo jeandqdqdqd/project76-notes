@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "objet placé + rôle dans une quête"
+role: "Un rôle de quête tenu par un objet ou un PNJ"
 parent: "BGSBaseAlias"
 categorie: "BGS"
 vtable: "0x1460302B0"
@@ -9,12 +9,12 @@ vtable: "0x1460302B0"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-objet placé + rôle dans une quête
+Un rôle de quête tenu par un objet ou un PNJ.
 
 - Vtable IDA : `0x1460302B0`
 - Vtable Cheat Engine : `Project76Profile.exe+60302B0`
 - Fonctions dans la vtable : environ 13
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

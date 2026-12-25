@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "personnage + « mediator »"
+role: "Fait le lien entre une action demandée et l'animation du personnage"
 parent: "BSTSingletonSDM<ActorMediator>"
 categorie: "Joueur, PNJ et IA"
 vtable: "0x1464AFED0"
@@ -9,12 +9,12 @@ vtable: "0x1464AFED0"
 
 Système : [[PNJ et IA]] · Catégorie : [[Classes - Joueur, PNJ et IA]]
 
-personnage + « mediator »
+Fait le lien entre une action demandée et l'animation du personnage.
 
 - Vtable IDA : `0x1464AFED0`
 - Vtable Cheat Engine : `Project76Profile.exe+64AFED0`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

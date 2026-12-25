@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "animation + système + outils + en attente + référence + tâche"
+role: "Charge un élément du monde sans bloquer le jeu"
 parent: "IAnimationGraphManagerLoadingTask"
 categorie: "Autres"
 vtable: "0x146193D00"
@@ -10,12 +10,12 @@ aliases: ["AnimationSystemUtils::QueuedReferenceAnimationTask"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-animation + système + outils + en attente + référence + tâche
+Charge un élément du monde sans bloquer le jeu.
 
 - Vtable IDA : `0x146193D00`
 - Vtable Cheat Engine : `Project76Profile.exe+6193D00`
 - Fonctions dans la vtable : environ 25
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

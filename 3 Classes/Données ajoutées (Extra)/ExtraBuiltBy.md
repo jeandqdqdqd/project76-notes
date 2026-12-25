@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "donnée ajoutée + « built » + par"
+role: "Donnée ajoutée à un objet : qui l'a construit"
 parent: "BSExtraData"
 categorie: "Données ajoutées (Extra)"
 vtable: "0x145E9C398"
@@ -9,12 +9,12 @@ vtable: "0x145E9C398"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - Données ajoutées (Extra)]]
 
-donnée ajoutée + « built » + par
+Donnée ajoutée à un objet : qui l'a construit.
 
 - Vtable IDA : `0x145E9C398`
 - Vtable Cheat Engine : `Project76Profile.exe+5E9C398`
 - Fonctions dans la vtable : environ 8
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

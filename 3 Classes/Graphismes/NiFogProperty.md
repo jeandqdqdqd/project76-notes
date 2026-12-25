@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "brouillard + « property »"
+role: "Moteur graphique : le brouillard"
 parent: "NiProperty"
 categorie: "Graphismes"
 vtable: "0x146C7E798"
@@ -9,12 +9,12 @@ vtable: "0x146C7E798"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-brouillard + « property »
+Moteur graphique : le brouillard.
 
 - Vtable IDA : `0x146C7E798`
 - Vtable Cheat Engine : `Project76Profile.exe+6C7E798`
 - Fonctions dans la vtable : environ 48
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

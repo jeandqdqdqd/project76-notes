@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "explosif + « indicators »"
+role: "Affichage en jeu : les grenades proches"
 parent: "FlashExplosiveIndicators"
 categorie: "Autres"
 vtable: "0x14657F570"
@@ -9,12 +9,12 @@ vtable: "0x14657F570"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-explosif + « indicators »
+Affichage en jeu : les grenades proches.
 
 - Vtable IDA : `0x14657F570`
 - Vtable Cheat Engine : `Project76Profile.exe+657F570`
 - Fonctions dans la vtable : environ 8
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

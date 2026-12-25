@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "directionnel + lumière/léger"
+role: "Moteur graphique : une lumière venant d'une direction, comme le soleil"
 parent: "NiLight"
 categorie: "Graphismes"
 vtable: "0x146CD1440"
@@ -9,12 +9,12 @@ vtable: "0x146CD1440"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-directionnel + lumière/léger
+Moteur graphique : une lumière venant d'une direction, comme le soleil.
 
 - Vtable IDA : `0x146CD1440`
 - Vtable Cheat Engine : `Project76Profile.exe+6CD1440`
 - Fonctions dans la vtable : environ 65
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

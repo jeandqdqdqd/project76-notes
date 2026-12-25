@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "affichage tête haute + discrétion + « meter »"
+role: "Affichage en jeu : la discrétion ([CACHÉ], [DANGER])"
 parent: "FlashStealth"
 categorie: "Menus et interface"
 vtable: "0x14657F480"
@@ -9,12 +9,12 @@ vtable: "0x14657F480"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Menus et interface]]
 
-affichage tête haute + discrétion + « meter »
+Affichage en jeu : la discrétion ([CACHÉ], [DANGER]).
 
 - Vtable IDA : `0x14657F480`
 - Vtable Cheat Engine : `Project76Profile.exe+657F480`
 - Fonctions dans la vtable : environ 8
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

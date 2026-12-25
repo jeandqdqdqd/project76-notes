@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "personnage + carte (atout) + survol"
+role: "Action de l'interface : choisir ou survoler un personnage"
 parent: "TUIEventDispatcher<CharacterCard_HoverCharacter>"
 categorie: "Joueur, PNJ et IA"
 vtable: "0x14625A0E8"
@@ -9,12 +9,12 @@ vtable: "0x14625A0E8"
 
 Système : [[PNJ et IA]] · Catégorie : [[Classes - Joueur, PNJ et IA]]
 
-personnage + carte (atout) + survol
+Action de l'interface : choisir ou survoler un personnage.
 
 - Vtable IDA : `0x14625A0E8`
 - Vtable Cheat Engine : `Project76Profile.exe+625A0E8`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

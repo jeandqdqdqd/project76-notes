@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« transfer » + objet"
+role: "Action de l'interface : déplacer un objet"
 parent: "TUIEventDispatcher<transferItem>"
 categorie: "Autres"
 vtable: "0x146576A08"
@@ -9,12 +9,12 @@ vtable: "0x146576A08"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« transfer » + objet
+Action de l'interface : déplacer un objet.
 
 - Vtable IDA : `0x146576A08`
 - Vtable Cheat Engine : `Project76Profile.exe+6576A08`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« attraction » + « rule »"
+role: "Ce qui attire les PNJ vers un objet (AORU)"
 parent: "TESForm"
 categorie: "BGS"
 vtable: "0x145F2C6F8"
@@ -9,12 +9,12 @@ vtable: "0x145F2C6F8"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-« attraction » + « rule »
+Ce qui attire les PNJ vers un objet (AORU).
 
 - Vtable IDA : `0x145F2C6F8`
 - Vtable Cheat Engine : `Project76Profile.exe+5F2C6F8`
 - Fonctions dans la vtable : environ 90
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

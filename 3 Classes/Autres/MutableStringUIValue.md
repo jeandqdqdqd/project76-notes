@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« mutable » + texte + interface + valeur"
+role: "Transporte des données entre le jeu et les menus"
 parent: "modèle C++"
 categorie: "Autres"
 vtable: "0x1462A6D40"
@@ -9,12 +9,12 @@ vtable: "0x1462A6D40"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« mutable » + texte + interface + valeur
+Transporte des données entre le jeu et les menus.
 
 - Vtable IDA : `0x1462A6D40`
 - Vtable Cheat Engine : `Project76Profile.exe+62A6D40`
 - Fonctions dans la vtable : environ 19
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

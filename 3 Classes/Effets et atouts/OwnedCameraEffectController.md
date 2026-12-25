@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "possédé + caméra + effet + contrôleur"
+role: "Un effet visuel posé sur un objet ou un personnage"
 parent: "OwnedController"
 categorie: "Effets et atouts"
 vtable: "0x145FAEA50"
@@ -9,12 +9,12 @@ vtable: "0x145FAEA50"
 
 Système : [[Perks, magie et effets]] · Catégorie : [[Classes - Effets et atouts]]
 
-possédé + caméra + effet + contrôleur
+Un effet visuel posé sur un objet ou un personnage.
 
 - Vtable IDA : `0x145FAEA50`
 - Vtable Cheat Engine : `Project76Profile.exe+5FAEA50`
 - Fonctions dans la vtable : environ 36
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

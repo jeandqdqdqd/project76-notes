@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "monde + données + modèle + « invitee »"
+role: "Un joueur invité dans un monde"
 categorie: "Menus et interface"
 vtable: "0x1462E8878"
 aliases: ["WorldDataModel::InviteeData"]
@@ -9,12 +9,12 @@ aliases: ["WorldDataModel::InviteeData"]
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Menus et interface]]
 
-monde + données + modèle + « invitee »
+Un joueur invité dans un monde.
 
 - Vtable IDA : `0x1462E8878`
 - Vtable Cheat Engine : `Project76Profile.exe+62E8878`
 - Fonctions dans la vtable : environ 1
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "holobande + chargé + gestion"
+role: "Réagit à : l'holobande chargée"
 parent: "IHandlerFunctor<Actor>"
 categorie: "Autres"
 vtable: "0x1464E3448"
@@ -9,12 +9,12 @@ vtable: "0x1464E3448"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-holobande + chargé + gestion
+Réagit à : l'holobande chargée.
 
 - Vtable IDA : `0x1464E3448`
 - Vtable Cheat Engine : `Project76Profile.exe+64E3448`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

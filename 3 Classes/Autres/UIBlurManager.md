@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "interface + flou + gestion"
+role: "Gère le flou derrière les menus"
 parent: "BSTSingletonSDM<UIBlurManager>"
 categorie: "Autres"
 vtable: "0x14658B048"
@@ -9,12 +9,12 @@ vtable: "0x14658B048"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-interface + flou + gestion
+Gère le flou derrière les menus.
 
 - Vtable IDA : `0x14658B048`
 - Vtable Cheat Engine : `Project76Profile.exe+658B048`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

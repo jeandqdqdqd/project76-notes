@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "lumière/léger"
+role: "Une lumière qui peut faire des ombres"
 parent: "NiRefObject"
 categorie: "Graphismes"
 vtable: "0x146C6CAA0"
@@ -9,12 +9,12 @@ vtable: "0x146C6CAA0"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-lumière/léger
+Une lumière qui peut faire des ombres.
 
 - Vtable IDA : `0x146C6CAA0`
 - Vtable Cheat Engine : `Project76Profile.exe+6C6CAA0`
 - Fonctions dans la vtable : environ 5
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "sort/effet + objet"
+role: "Un sort ou une capacité (SPEL)"
 parent: "MagicItem"
 categorie: "Autres fiches du jeu"
 vtable: "0x145E81430"
@@ -9,12 +9,12 @@ vtable: "0x145E81430"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - Autres fiches du jeu]]
 
-sort/effet + objet
+Un sort ou une capacité (SPEL).
 
 - Vtable IDA : `0x145E81430`
 - Vtable Cheat Engine : `Project76Profile.exe+5E81430`
 - Fonctions dans la vtable : environ 161
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

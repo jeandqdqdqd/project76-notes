@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "objet + arme + en cours + données"
+role: "Les caractéristiques d'une arme précise, après modification"
 parent: "TBO_InstanceData"
 structure: "Oui"
 categorie: "TES"
@@ -11,12 +11,12 @@ aliases: ["TESObjectWEAP::InstanceData"]
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - TES]]
 
-objet + arme + en cours + données
+Les caractéristiques d'une arme précise, après modification.
 
 - Vtable IDA : `0x145F888E0`
 - Vtable Cheat Engine : `Project76Profile.exe+5F888E0`
 - Fonctions dans la vtable : environ 30
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

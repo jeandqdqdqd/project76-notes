@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "collision + modèle 3D + superposition"
+role: "Affiche des informations de test à l'écran"
 parent: "BasicOverlay"
 categorie: "Autres"
 vtable: "0x14621C1C8"
@@ -9,12 +9,12 @@ vtable: "0x14621C1C8"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-collision + modèle 3D + superposition
+Affiche des informations de test à l'écran.
 
 - Vtable IDA : `0x14621C1C8`
 - Vtable Cheat Engine : `Project76Profile.exe+621C1C8`
 - Fonctions dans la vtable : environ 16
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

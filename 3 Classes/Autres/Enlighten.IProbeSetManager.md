@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "éclairage (Enlighten) + sonde + définir + gestion"
+role: "Une partie d'Enlighten, qui calcule la lumière indirecte"
 categorie: "Autres"
 vtable: "0x146D2DE78"
 aliases: ["Enlighten::IProbeSetManager"]
@@ -9,12 +9,12 @@ aliases: ["Enlighten::IProbeSetManager"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-éclairage (Enlighten) + sonde + définir + gestion
+Une partie d'Enlighten, qui calcule la lumière indirecte.
 
 - Vtable IDA : `0x146D2DE78`
 - Vtable Cheat Engine : `Project76Profile.exe+6D2DE78`
 - Fonctions dans la vtable : environ 11
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

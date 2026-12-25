@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« quaternion » + « interpolator »"
+role: "Moteur graphique : le calcul d'une valeur animée entre deux images clés"
 parent: "NiKeyBasedInterpolator"
 categorie: "Graphismes"
 vtable: "0x146CC0620"
@@ -9,12 +9,12 @@ vtable: "0x146CC0620"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-« quaternion » + « interpolator »
+Moteur graphique : le calcul d'une valeur animée entre deux images clés.
 
 - Vtable IDA : `0x146CC0620`
 - Vtable Cheat Engine : `Project76Profile.exe+6CC0620`
 - Fonctions dans la vtable : environ 74
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

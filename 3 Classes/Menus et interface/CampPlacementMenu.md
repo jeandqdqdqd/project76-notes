@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "C.A.M.P. + placement + menu"
+role: "Menu : le placement du C.A.M.P."
 parent: "GameMenuBase"
 categorie: "Menus et interface"
 vtable: "0x1463244E8"
@@ -9,12 +9,12 @@ vtable: "0x1463244E8"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Menus et interface]]
 
-C.A.M.P. + placement + menu
+Menu : le placement du C.A.M.P..
 
 - Vtable IDA : `0x1463244E8`
 - Vtable Cheat Engine : `Project76Profile.exe+63244E8`
 - Fonctions dans la vtable : environ 23
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

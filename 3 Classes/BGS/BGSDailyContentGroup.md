@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« daily » + contenu + groupe"
+role: "Un groupe de contenus quotidiens"
 parent: "TESForm"
 categorie: "BGS"
 vtable: "0x145F2E4F0"
@@ -9,12 +9,12 @@ vtable: "0x145F2E4F0"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-« daily » + contenu + groupe
+Un groupe de contenus quotidiens.
 
 - Vtable IDA : `0x145F2E4F0`
 - Vtable Cheat Engine : `Project76Profile.exe+5F2E4F0`
 - Fonctions dans la vtable : environ 90
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "visage + génération + en attente + tête + données"
+role: "Construit ou anime le visage d'un personnage"
 parent: "QueuedFile"
 categorie: "Moteur (BS)"
 vtable: "0x14613EC28"
@@ -9,12 +9,12 @@ vtable: "0x14613EC28"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Moteur (BS)]]
 
-visage + génération + en attente + tête + données
+Construit ou anime le visage d'un personnage.
 
 - Vtable IDA : `0x14613EC28`
 - Vtable Cheat Engine : `Project76Profile.exe+613EC28`
 - Fonctions dans la vtable : environ 13
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

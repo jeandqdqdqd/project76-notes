@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "ouvrir + contexte + menu + « payload »"
+role: "Les données jointes à une action de l'interface"
 parent: "IUIDataPayload"
 categorie: "Menus et interface"
 vtable: "0x1462B9AA8"
@@ -9,12 +9,12 @@ vtable: "0x1462B9AA8"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Menus et interface]]
 
-ouvrir + contexte + menu + « payload »
+Les données jointes à une action de l'interface.
 
 - Vtable IDA : `0x1462B9AA8`
 - Vtable Cheat Engine : `Project76Profile.exe+62B9AA8`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

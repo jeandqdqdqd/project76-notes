@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "légendaire + atouts + menu"
+role: "Menu : les atouts légendaires"
 parent: "GameMenuBase"
 categorie: "Menus et interface"
 vtable: "0x146336EC8"
@@ -9,12 +9,12 @@ vtable: "0x146336EC8"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Menus et interface]]
 
-légendaire + atouts + menu
+Menu : les atouts légendaires.
 
 - Vtable IDA : `0x146336EC8`
 - Vtable Cheat Engine : `Project76Profile.exe+6336EC8`
 - Fonctions dans la vtable : environ 23
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

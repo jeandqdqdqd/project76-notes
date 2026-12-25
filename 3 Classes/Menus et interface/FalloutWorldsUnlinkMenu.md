@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« fallout » + monde + « unlink » + menu"
+role: "Menu : la séparation d'un personnage et de Fallout Worlds"
 parent: "GameMenuBase"
 categorie: "Menus et interface"
 vtable: "0x146332B08"
@@ -9,12 +9,12 @@ vtable: "0x146332B08"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Menus et interface]]
 
-« fallout » + monde + « unlink » + menu
+Menu : la séparation d'un personnage et de Fallout Worlds.
 
 - Vtable IDA : `0x146332B08`
 - Vtable Cheat Engine : `Project76Profile.exe+6332B08`
 - Fonctions dans la vtable : environ 23
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

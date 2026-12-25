@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« allocator »"
+role: "Gère la mémoire du jeu"
 parent: "NiAllocator"
 categorie: "Moteur (BS)"
 vtable: "0x146CECAB0"
@@ -9,12 +9,12 @@ vtable: "0x146CECAB0"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Moteur (BS)]]
 
-« allocator »
+Gère la mémoire du jeu.
 
 - Vtable IDA : `0x146CECAB0`
 - Vtable Cheat Engine : `Project76Profile.exe+6CECAB0`
 - Fonctions dans la vtable : environ 10
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

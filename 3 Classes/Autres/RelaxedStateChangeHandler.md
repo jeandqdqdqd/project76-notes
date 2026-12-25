@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« relaxed » + état + changement + gestion"
+role: "Réagit quand cet état change : le repos"
 parent: "IHandlerFunctor<Actor>"
 categorie: "Autres"
 vtable: "0x1464E3188"
@@ -9,12 +9,12 @@ vtable: "0x1464E3188"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« relaxed » + état + changement + gestion
+Réagit quand cet état change : le repos.
 
 - Vtable IDA : `0x1464E3188`
 - Vtable Cheat Engine : `Project76Profile.exe+64E3188`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

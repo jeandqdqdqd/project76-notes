@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "déplacement + « solution »"
+role: "Le chemin trouvé"
 parent: "BSIntrusiveRefCounted"
 categorie: "Déplacements"
 vtable: "0x146C03AB0"
@@ -9,12 +9,12 @@ vtable: "0x146C03AB0"
 
 Système : [[Déplacements et téléportation]] · Catégorie : [[Classes - Déplacements]]
 
-déplacement + « solution »
+Le chemin trouvé.
 
 - Vtable IDA : `0x146C03AB0`
 - Vtable Cheat Engine : `Project76Profile.exe+6C03AB0`
 - Fonctions dans la vtable : environ 1
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

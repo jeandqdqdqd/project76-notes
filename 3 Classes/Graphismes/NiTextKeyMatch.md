@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "texte + touche/clé + partie"
+role: "Moteur graphique : les repères de texte d'une animation, comme « start » ou « hit »"
 parent: "NiRefObject"
 categorie: "Graphismes"
 vtable: "0x146CB2340"
@@ -9,12 +9,12 @@ vtable: "0x146CB2340"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-texte + touche/clé + partie
+Moteur graphique : les repères de texte d'une animation, comme « start » ou « hit ».
 
 - Vtable IDA : `0x146CB2340`
 - Vtable Cheat Engine : `Project76Profile.exe+6CB2340`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

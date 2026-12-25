@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "comportement d'IA + arbre + « one » + « child » + en cours + état"
+role: "Comportement de PNJ : ne fait qu'un seul choix (état en cours)"
 parent: "IProcedureTreeExecState"
 categorie: "BGS"
 vtable: "0x14614ABA0"
@@ -9,12 +9,12 @@ vtable: "0x14614ABA0"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-comportement d'IA + arbre + « one » + « child » + en cours + état
+Comportement de PNJ : ne fait qu'un seul choix (état en cours).
 
 - Vtable IDA : `0x14614ABA0`
 - Vtable Cheat Engine : `Project76Profile.exe+614ABA0`
 - Fonctions dans la vtable : environ 10
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

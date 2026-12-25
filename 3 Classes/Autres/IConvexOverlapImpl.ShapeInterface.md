@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« convex » + chevauchement + « impl » + forme + « interface »"
+role: "Lit ou convertit d'anciennes données Havok"
 parent: "hkcdGskBase::ShapeInterface"
 categorie: "Autres"
 vtable: "0x1468886E0"
@@ -10,12 +10,12 @@ aliases: ["IConvexOverlapImpl::ShapeInterface"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« convex » + chevauchement + « impl » + forme + « interface »
+Lit ou convertit d'anciennes données Havok.
 
 - Vtable IDA : `0x1468886E0`
 - Vtable Cheat Engine : `Project76Profile.exe+68886E0`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

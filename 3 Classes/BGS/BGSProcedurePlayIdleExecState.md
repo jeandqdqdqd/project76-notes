@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "comportement d'IA + jouer + inactivité + en cours + état"
+role: "Comportement de PNJ : joue une animation d'attente (état en cours)"
 parent: "BGSTypedItem<BGSProcedurePlayIdleExecState>"
 categorie: "BGS"
 vtable: "0x145E4A648"
@@ -9,12 +9,12 @@ vtable: "0x145E4A648"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-comportement d'IA + jouer + inactivité + en cours + état
+Comportement de PNJ : joue une animation d'attente (état en cours).
 
 - Vtable IDA : `0x145E4A648`
 - Vtable Cheat Engine : `Project76Profile.exe+5E4A648`
 - Fonctions dans la vtable : environ 9
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

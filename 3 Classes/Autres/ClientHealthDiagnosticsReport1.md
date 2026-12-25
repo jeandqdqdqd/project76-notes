@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "client + vie + « diagnostics » + « report »"
+role: "Un rapport sur l'état du jeu, envoyé aux développeurs"
 parent: "IOTask"
 categorie: "Autres"
 vtable: "0x14648C510"
@@ -9,12 +9,12 @@ vtable: "0x14648C510"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-client + vie + « diagnostics » + « report »
+Un rapport sur l'état du jeu, envoyé aux développeurs.
 
 - Vtable IDA : `0x14648C510`
 - Vtable Cheat Engine : `Project76Profile.exe+648C510`
 - Fonctions dans la vtable : environ 10
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

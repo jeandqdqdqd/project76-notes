@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "navigation + modèle 3D + information"
+role: "Les informations d'une surface de déplacement"
 parent: "BSNavmeshInfo"
 categorie: "Déplacements"
 vtable: "0x146169AA8"
@@ -9,12 +9,12 @@ vtable: "0x146169AA8"
 
 Système : [[Déplacements et téléportation]] · Catégorie : [[Classes - Déplacements]]
 
-navigation + modèle 3D + information
+Les informations d'une surface de déplacement.
 
 - Vtable IDA : `0x146169AA8`
 - Vtable Cheat Engine : `Project76Profile.exe+6169AA8`
 - Fonctions dans la vtable : environ 1
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

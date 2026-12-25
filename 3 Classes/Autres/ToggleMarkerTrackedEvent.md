@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« toggle » + marqueur + « tracked » + événement"
+role: "Action de l'interface : choisir ou suivre un repère"
 parent: "TUIEventDispatcher<ToggleMarkerTrackedEvent>"
 categorie: "Autres"
 vtable: "0x1462AB568"
@@ -9,12 +9,12 @@ vtable: "0x1462AB568"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« toggle » + marqueur + « tracked » + événement
+Action de l'interface : choisir ou suivre un repère.
 
 - Vtable IDA : `0x1462AB568`
 - Vtable Cheat Engine : `Project76Profile.exe+62AB568`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "test/débogage + texte + « turf » + « management » + système"
+role: "Page de test à l'écran : la gestion des territoires"
 parent: "IDebugTextPage"
 categorie: "Autres"
 vtable: "0x146200188"
@@ -9,12 +9,12 @@ vtable: "0x146200188"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-test/débogage + texte + « turf » + « management » + système
+Page de test à l'écran : la gestion des territoires.
 
 - Vtable IDA : `0x146200188`
 - Vtable Cheat Engine : `Project76Profile.exe+6200188`
 - Fonctions dans la vtable : environ 4
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

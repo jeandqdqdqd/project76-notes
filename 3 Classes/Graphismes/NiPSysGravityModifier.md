@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« sys » + gravité + modificateur"
+role: "Attire les particules"
 parent: "NiPSysModifier"
 categorie: "Graphismes"
 vtable: "0x146CDC720"
@@ -9,12 +9,12 @@ vtable: "0x146CDC720"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-« sys » + gravité + modificateur
+Attire les particules.
 
 - Vtable IDA : `0x146CDC720`
 - Vtable Cheat Engine : `Project76Profile.exe+6CDC720`
 - Fonctions dans la vtable : environ 51
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

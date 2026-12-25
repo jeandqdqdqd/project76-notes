@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« imagespace » + shader graphique + « temporal » + « aa » + Pip-Boy"
+role: "Effet d'image : le lissage des bords"
 parent: "BSImagespaceShaderLegacy"
 categorie: "Pip-Boy"
 vtable: "0x146C607C0"
@@ -9,12 +9,12 @@ vtable: "0x146C607C0"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Pip-Boy]]
 
-« imagespace » + shader graphique + « temporal » + « aa » + Pip-Boy
+Effet d'image : le lissage des bords.
 
 - Vtable IDA : `0x146C607C0`
 - Vtable Cheat Engine : `Project76Profile.exe+6C607C0`
 - Fonctions dans la vtable : environ 20
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

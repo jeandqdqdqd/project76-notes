@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "interface + message"
+role: "Transporte des données entre le jeu et les menus"
 categorie: "Autres"
 vtable: "0x145FF98C0"
 ---
@@ -8,12 +8,12 @@ vtable: "0x145FF98C0"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-interface + message
+Transporte des données entre le jeu et les menus.
 
 - Vtable IDA : `0x145FF98C0`
 - Vtable Cheat Engine : `Project76Profile.exe+5FF98C0`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

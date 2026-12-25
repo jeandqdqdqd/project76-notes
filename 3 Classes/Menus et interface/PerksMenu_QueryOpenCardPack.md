@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "atouts + menu + requête + ouvrir + carte (atout) + « pack »"
+role: "Action de l'interface : ouvrir un paquet de cartes"
 parent: "TUIEventDispatcher<PerksMenu_QueryOpenCardPack>"
 categorie: "Menus et interface"
 vtable: "0x1463434F0"
@@ -9,12 +9,12 @@ vtable: "0x1463434F0"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Menus et interface]]
 
-atouts + menu + requête + ouvrir + carte (atout) + « pack »
+Action de l'interface : ouvrir un paquet de cartes.
 
 - Vtable IDA : `0x1463434F0`
 - Vtable Cheat Engine : `Project76Profile.exe+63434F0`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "combat + corps à corps + test/débogage + données"
+role: "Affiche le combat des PNJ, pour les tests"
 parent: "CombatObject"
 categorie: "Combat et armes"
 vtable: "0x146542C48"
@@ -9,12 +9,12 @@ vtable: "0x146542C48"
 
 Système : [[Combat et armes]] · Catégorie : [[Classes - Combat et armes]]
 
-combat + corps à corps + test/débogage + données
+Affiche le combat des PNJ, pour les tests.
 
 - Vtable IDA : `0x146542C48`
 - Vtable Cheat Engine : `Project76Profile.exe+6542C48`
 - Fonctions dans la vtable : environ 5
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "proche/fermer + en cours + tutoriel + menu"
+role: "Action de l'interface : fermer l'aide des intérieurs privés"
 parent: "TUIEventDispatcher<CloseInstanceTutorialMenu>"
 categorie: "Menus et interface"
 vtable: "0x14627A000"
@@ -9,12 +9,12 @@ vtable: "0x14627A000"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Menus et interface]]
 
-proche/fermer + en cours + tutoriel + menu
+Action de l'interface : fermer l'aide des intérieurs privés.
 
 - Vtable IDA : `0x14627A000`
 - Vtable Cheat Engine : `Project76Profile.exe+627A000`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

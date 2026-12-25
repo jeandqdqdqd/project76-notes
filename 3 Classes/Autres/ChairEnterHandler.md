@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« chair » + entrée + gestion"
+role: "Réagit à : le fait de s'asseoir"
 parent: "IHandlerFunctor<Actor>"
 categorie: "Autres"
 vtable: "0x1464E2748"
@@ -9,12 +9,12 @@ vtable: "0x1464E2748"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« chair » + entrée + gestion
+Réagit à : le fait de s'asseoir.
 
 - Vtable IDA : `0x1464E2748`
 - Vtable Cheat Engine : `Project76Profile.exe+64E2748`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

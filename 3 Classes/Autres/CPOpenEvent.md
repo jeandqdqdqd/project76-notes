@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« cp » + ouvrir + événement"
+role: "Action de l'interface : ouvrir ou fermer la saison"
 parent: "TUIEventDispatcher<CPOpenEvent>"
 categorie: "Autres"
 vtable: "0x14624CB10"
@@ -9,12 +9,12 @@ vtable: "0x14624CB10"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« cp » + ouvrir + événement
+Action de l'interface : ouvrir ou fermer la saison.
 
 - Vtable IDA : `0x14624CB10`
 - Vtable Cheat Engine : `Project76Profile.exe+624CB10`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

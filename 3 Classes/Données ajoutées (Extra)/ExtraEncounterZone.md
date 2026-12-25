@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "donnée ajoutée + « encounter » + zone"
+role: "Donnée ajoutée à un objet : la zone qui fixe le niveau des ennemis"
 parent: "BSExtraData"
 categorie: "Données ajoutées (Extra)"
 vtable: "0x145EA57C8"
@@ -9,12 +9,12 @@ vtable: "0x145EA57C8"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - Données ajoutées (Extra)]]
 
-donnée ajoutée + « encounter » + zone
+Donnée ajoutée à un objet : la zone qui fixe le niveau des ennemis.
 
 - Vtable IDA : `0x145EA57C8`
 - Vtable Cheat Engine : `Project76Profile.exe+5EA57C8`
 - Fonctions dans la vtable : environ 8
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

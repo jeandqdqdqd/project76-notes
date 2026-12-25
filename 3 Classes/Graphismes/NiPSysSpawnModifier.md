@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« sys » + apparition + modificateur"
+role: "Crée des particules à partir d'autres"
 parent: "NiPSysModifier"
 categorie: "Graphismes"
 vtable: "0x146CEA480"
@@ -9,12 +9,12 @@ vtable: "0x146CEA480"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-« sys » + apparition + modificateur
+Crée des particules à partir d'autres.
 
 - Vtable IDA : `0x146CEA480`
 - Vtable Cheat Engine : `Project76Profile.exe+6CEA480`
 - Fonctions dans la vtable : environ 52
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

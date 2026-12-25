@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« sys » + « emitter » + « ctlr »"
+role: "L'endroit d'où sortent les particules, ou sa vitesse et son angle"
 parent: "NiPSysModifierCtlr"
 categorie: "Graphismes"
 vtable: "0x146CDC278"
@@ -9,12 +9,12 @@ vtable: "0x146CDC278"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-« sys » + « emitter » + « ctlr »
+L'endroit d'où sortent les particules, ou sa vitesse et son angle.
 
 - Vtable IDA : `0x146CDC278`
 - Vtable Cheat Engine : `Project76Profile.exe+6CDC278`
 - Fonctions dans la vtable : environ 72
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

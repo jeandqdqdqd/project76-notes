@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "principal + « sinks » + joueur + sommeil + attente + mouvement + contrôleur + « adapter » + changer + vers + « unloaded » + définir + petite fonction"
+role: "Rassemble tout ce qui dirige un personnage"
 parent: "IMovementControllerNPCFunctor"
 categorie: "Déplacements"
 vtable: "0x146399A80"
@@ -10,12 +10,12 @@ aliases: ["MainSinks::PlayerSleepWaitMovementControllerAdapter::SwitchToUnloaded
 
 Système : [[Déplacements et téléportation]] · Catégorie : [[Classes - Déplacements]]
 
-principal + « sinks » + joueur + sommeil + attente + mouvement + contrôleur + « adapter » + changer + vers + « unloaded » + définir + petite fonction
+Rassemble tout ce qui dirige un personnage.
 
 - Vtable IDA : `0x146399A80`
 - Vtable Cheat Engine : `Project76Profile.exe+6399A80`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

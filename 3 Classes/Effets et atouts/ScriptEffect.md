@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "script + effet"
+role: "Effet magique : lance un script"
 parent: "ActiveEffect"
 categorie: "Effets et atouts"
 vtable: "0x14637B2B8"
@@ -9,12 +9,12 @@ vtable: "0x14637B2B8"
 
 Système : [[Perks, magie et effets]] · Catégorie : [[Classes - Effets et atouts]]
 
-script + effet
+Effet magique : lance un script.
 
 - Vtable IDA : `0x14637B2B8`
 - Vtable Cheat Engine : `Project76Profile.exe+637B2B8`
 - Fonctions dans la vtable : environ 30
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

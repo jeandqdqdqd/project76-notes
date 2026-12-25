@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« atomic » + « shop » + menu"
+role: "Menu : la boutique Atomic"
 parent: "GameMenuBase"
 categorie: "Menus et interface"
 vtable: "0x1463229E0"
@@ -9,12 +9,12 @@ vtable: "0x1463229E0"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Menus et interface]]
 
-« atomic » + « shop » + menu
+Menu : la boutique Atomic.
 
 - Vtable IDA : `0x1463229E0`
 - Vtable Cheat Engine : `Project76Profile.exe+63229E0`
 - Fonctions dans la vtable : environ 23
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

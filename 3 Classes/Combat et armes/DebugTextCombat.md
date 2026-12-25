@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "test/débogage + texte + combat"
+role: "Page de test à l'écran : le combat"
 parent: "IDebugTextPage"
 categorie: "Combat et armes"
 vtable: "0x1462062F8"
@@ -9,12 +9,12 @@ vtable: "0x1462062F8"
 
 Système : [[Combat et armes]] · Catégorie : [[Classes - Combat et armes]]
 
-test/débogage + texte + combat
+Page de test à l'écran : le combat.
 
 - Vtable IDA : `0x1462062F8`
 - Vtable Cheat Engine : `Project76Profile.exe+62062F8`
 - Fonctions dans la vtable : environ 4
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

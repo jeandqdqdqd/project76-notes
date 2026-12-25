@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "objet + liste"
+role: "Une ligne d'une liste d'objets"
 parent: "IAITarget"
 categorie: "Autres"
 vtable: "0x146149678"
@@ -9,12 +9,12 @@ vtable: "0x146149678"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-objet + liste
+Une ligne d'une liste d'objets.
 
 - Vtable IDA : `0x146149678`
 - Vtable Cheat Engine : `Project76Profile.exe+6149678`
 - Fonctions dans la vtable : environ 12
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

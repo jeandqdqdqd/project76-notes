@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "fixe + graphe + « viewer »"
+role: "Affiche des informations de test à l'écran"
 parent: "modèle C++"
 categorie: "Autres"
 vtable: "0x14621DEB0"
@@ -9,12 +9,12 @@ vtable: "0x14621DEB0"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-fixe + graphe + « viewer »
+Affiche des informations de test à l'écran.
 
 - Vtable IDA : `0x14621DEB0`
 - Vtable Cheat Engine : `Project76Profile.exe+621DEB0`
 - Fonctions dans la vtable : environ 5
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "message + boîte + rappel"
+role: "Réagit au bouton choisi dans un message"
 parent: "BSIntrusiveRefCounted"
 categorie: "Autres"
 vtable: "0x145F1DF20"
@@ -9,12 +9,12 @@ vtable: "0x145F1DF20"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-message + boîte + rappel
+Réagit au bouton choisi dans un message.
 
 - Vtable IDA : `0x145F1DF20`
 - Vtable Cheat Engine : `Project76Profile.exe+5F1DF20`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

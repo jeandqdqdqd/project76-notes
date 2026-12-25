@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "sauvegarde + chargement + statistiques + carte"
+role: "L'écriture d'une sauvegarde"
 parent: "modèle C++"
 categorie: "BGS"
 vtable: "0x14647D0D8"
@@ -9,12 +9,12 @@ vtable: "0x14647D0D8"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-sauvegarde + chargement + statistiques + carte
+L'écriture d'une sauvegarde.
 
 - Vtable IDA : `0x14647D0D8`
 - Vtable Cheat Engine : `Project76Profile.exe+647D0D8`
 - Fonctions dans la vtable : environ 7
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

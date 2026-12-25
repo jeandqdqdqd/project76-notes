@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "externe + achat + menu + « bulk »"
+role: "Action de l'interface : acheter plusieurs articles"
 parent: "TUIEventDispatcher<ExternalPurchaseMenu_BulkPurchase>"
 categorie: "Menus et interface"
 vtable: "0x146269228"
@@ -9,12 +9,12 @@ vtable: "0x146269228"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Menus et interface]]
 
-externe + achat + menu + « bulk »
+Action de l'interface : acheter plusieurs articles.
 
 - Vtable IDA : `0x146269228`
 - Vtable Cheat Engine : `Project76Profile.exe+6269228`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

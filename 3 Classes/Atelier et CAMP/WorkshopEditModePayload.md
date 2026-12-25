@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "atelier + « edit » + mode + « payload »"
+role: "Des données de l'atelier envoyées à l'interface ou suivies par le jeu"
 parent: "LabelSelectorPayload"
 categorie: "Atelier et CAMP"
 vtable: "0x146362750"
@@ -9,12 +9,12 @@ vtable: "0x146362750"
 
 Système : [[CAMP et atelier]] · Catégorie : [[Classes - Atelier et CAMP]]
 
-atelier + « edit » + mode + « payload »
+Des données de l'atelier envoyées à l'interface ou suivies par le jeu.
 
 - Vtable IDA : `0x146362750`
 - Vtable Cheat Engine : `Project76Profile.exe+6362750`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

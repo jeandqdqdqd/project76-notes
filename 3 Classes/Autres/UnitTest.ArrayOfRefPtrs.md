@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« unit » + test + tableau + de + objet placé + « ptrs »"
+role: "Une classe de test : elle ne sert pas au jeu"
 parent: "hkReferencedObject"
 categorie: "Autres"
 vtable: "0x1467DF9C8"
@@ -10,12 +10,12 @@ aliases: ["UnitTest::ArrayOfRefPtrs"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« unit » + test + tableau + de + objet placé + « ptrs »
+Une classe de test : elle ne sert pas au jeu.
 
 - Vtable IDA : `0x1467DF9C8`
 - Vtable Cheat Engine : `Project76Profile.exe+67DF9C8`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

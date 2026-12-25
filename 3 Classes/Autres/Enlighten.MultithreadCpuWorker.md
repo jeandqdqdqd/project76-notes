@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "éclairage (Enlighten) + « multithread » + « cpu » + « worker »"
+role: "Une partie d'Enlighten, qui calcule la lumière indirecte"
 parent: "Enlighten::MultithreadCpuWorkerCommon"
 categorie: "Autres"
 vtable: "0x146D34CD8"
@@ -10,12 +10,12 @@ aliases: ["Enlighten::MultithreadCpuWorker"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-éclairage (Enlighten) + « multithread » + « cpu » + « worker »
+Une partie d'Enlighten, qui calcule la lumière indirecte.
 
 - Vtable IDA : `0x146D34CD8`
 - Vtable Cheat Engine : `Project76Profile.exe+6D34CD8`
 - Fonctions dans la vtable : environ 66
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

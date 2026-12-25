@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "navigation + modèle 3D"
+role: "La surface où les PNJ peuvent marcher (NAVM)"
 parent: "TESForm"
 categorie: "Autres fiches du jeu"
 vtable: "0x146166B00"
@@ -9,12 +9,12 @@ vtable: "0x146166B00"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - Autres fiches du jeu]]
 
-navigation + modèle 3D
+La surface où les PNJ peuvent marcher (NAVM).
 
 - Vtable IDA : `0x146166B00`
 - Vtable Cheat Engine : `Project76Profile.exe+6166B00`
 - Fonctions dans la vtable : environ 93
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

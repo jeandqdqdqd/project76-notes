@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "par défaut + objet"
+role: "Un objet dont le code du jeu a besoin directement"
 parent: "TESForm"
 categorie: "BGS"
 vtable: "0x145F485C0"
@@ -9,12 +9,12 @@ vtable: "0x145F485C0"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-par défaut + objet
+Un objet dont le code du jeu a besoin directement.
 
 - Vtable IDA : `0x145F485C0`
 - Vtable Cheat Engine : `Project76Profile.exe+5F485C0`
 - Fonctions dans la vtable : environ 90
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

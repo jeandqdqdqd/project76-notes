@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "zone de marche + obstacle + données"
+role: "Une partie des surfaces de déplacement des PNJ"
 parent: "NiRefObject"
 categorie: "Moteur (BS)"
 vtable: "0x146C08638"
@@ -9,12 +9,12 @@ vtable: "0x146C08638"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Moteur (BS)]]
 
-zone de marche + obstacle + données
+Une partie des surfaces de déplacement des PNJ.
 
 - Vtable IDA : `0x146C08638`
 - Vtable Cheat Engine : `Project76Profile.exe+6C08638`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

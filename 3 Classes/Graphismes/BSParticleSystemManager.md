@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "particule + système + gestion"
+role: "Gère les particules partagées, comme la pluie ou la fumée"
 parent: "NiNode"
 categorie: "Graphismes"
 vtable: "0x146A3D988"
@@ -9,12 +9,12 @@ vtable: "0x146A3D988"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-particule + système + gestion
+Gère les particules partagées, comme la pluie ou la fumée.
 
 - Vtable IDA : `0x146A3D988`
 - Vtable Cheat Engine : `Project76Profile.exe+6A3D988`
 - Fonctions dans la vtable : environ 75
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

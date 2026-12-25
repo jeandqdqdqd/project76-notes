@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "trouver + objet placé"
+role: "Cherche des objets placés"
 parent: "BGSTextureSearch::ForEachRefVisitor"
 categorie: "Autres"
 vtable: "0x146223058"
@@ -9,12 +9,12 @@ vtable: "0x146223058"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-trouver + objet placé
+Cherche des objets placés.
 
 - Vtable IDA : `0x146223058`
 - Vtable Cheat Engine : `Project76Profile.exe+6223058`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

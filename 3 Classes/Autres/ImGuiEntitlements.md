@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« im » + interface + droit d'accès (boutique)"
+role: "Une fenêtre de test des développeurs (ImGui)"
 parent: "BSImGuiTabWindow<ImGuiEntitlements>"
 categorie: "Autres"
 vtable: "0x1461F2A78"
@@ -9,12 +9,12 @@ vtable: "0x1461F2A78"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« im » + interface + droit d'accès (boutique)
+Une fenêtre de test des développeurs (ImGui).
 
 - Vtable IDA : `0x1461F2A78`
 - Vtable Cheat Engine : `Project76Profile.exe+61F2A78`
 - Fonctions dans la vtable : environ 5
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

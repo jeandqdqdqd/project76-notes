@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "clavier + menu"
+role: "Menu : un clavier numérique"
 parent: "IMenu"
 categorie: "Menus et interface"
 vtable: "0x1463367B8"
@@ -9,12 +9,12 @@ vtable: "0x1463367B8"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Menus et interface]]
 
-clavier + menu
+Menu : un clavier numérique.
 
 - Vtable IDA : `0x1463367B8`
 - Vtable Cheat Engine : `Project76Profile.exe+63367B8`
 - Fonctions dans la vtable : environ 23
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

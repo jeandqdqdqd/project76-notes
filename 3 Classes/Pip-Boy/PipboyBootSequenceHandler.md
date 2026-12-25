@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "Pip-Boy + « boot » + « sequence » + gestion"
+role: "Réagit à : le démarrage du Pip-Boy"
 parent: "IHandlerFunctor<Actor>"
 categorie: "Pip-Boy"
 vtable: "0x1464E33A8"
@@ -9,12 +9,12 @@ vtable: "0x1464E33A8"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Pip-Boy]]
 
-Pip-Boy + « boot » + « sequence » + gestion
+Réagit à : le démarrage du Pip-Boy.
 
 - Vtable IDA : `0x1464E33A8`
 - Vtable Cheat Engine : `Project76Profile.exe+64E33A8`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

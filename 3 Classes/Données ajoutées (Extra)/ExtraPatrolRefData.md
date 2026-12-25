@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "donnée ajoutée + patrouille + objet placé + données"
+role: "Donnée ajoutée à un objet : son point de patrouille"
 parent: "BSExtraData"
 categorie: "Données ajoutées (Extra)"
 vtable: "0x145E9B1B8"
@@ -9,12 +9,12 @@ vtable: "0x145E9B1B8"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - Données ajoutées (Extra)]]
 
-donnée ajoutée + patrouille + objet placé + données
+Donnée ajoutée à un objet : son point de patrouille.
 
 - Vtable IDA : `0x145E9B1B8`
 - Vtable Cheat Engine : `Project76Profile.exe+5E9B1B8`
 - Fonctions dans la vtable : environ 8
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

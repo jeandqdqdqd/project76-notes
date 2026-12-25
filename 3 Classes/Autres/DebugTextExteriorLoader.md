@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "test/débogage + texte + extérieur + « loader »"
+role: "Page de test à l'écran : le chargement de l'extérieur"
 parent: "IDebugTextPage"
 categorie: "Autres"
 vtable: "0x146207198"
@@ -9,12 +9,12 @@ vtable: "0x146207198"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-test/débogage + texte + extérieur + « loader »
+Page de test à l'écran : le chargement de l'extérieur.
 
 - Vtable IDA : `0x146207198`
 - Vtable Cheat Engine : `Project76Profile.exe+6207198`
 - Fonctions dans la vtable : environ 4
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

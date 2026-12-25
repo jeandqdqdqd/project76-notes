@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "donnée ajoutée + enchantement"
+role: "Donnée ajoutée à un objet : son enchantement"
 parent: "BSExtraData"
 categorie: "Données ajoutées (Extra)"
 vtable: "0x145E9AD40"
@@ -9,12 +9,12 @@ vtable: "0x145E9AD40"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - Données ajoutées (Extra)]]
 
-donnée ajoutée + enchantement
+Donnée ajoutée à un objet : son enchantement.
 
 - Vtable IDA : `0x145E9AD40`
 - Vtable Cheat Engine : `Project76Profile.exe+5E9AD40`
 - Fonctions dans la vtable : environ 8
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

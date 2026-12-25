@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« individual » + chargeur/coupe + animation + vitesse + « contour »"
+role: "Une partie du système d'animation"
 parent: "AnimationSpeedContour"
 categorie: "Autres"
 vtable: "0x146925188"
@@ -9,12 +9,12 @@ vtable: "0x146925188"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« individual » + chargeur/coupe + animation + vitesse + « contour »
+Une partie du système d'animation.
 
 - Vtable IDA : `0x146925188`
 - Vtable Cheat Engine : `Project76Profile.exe+6925188`
 - Fonctions dans la vtable : environ 9
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

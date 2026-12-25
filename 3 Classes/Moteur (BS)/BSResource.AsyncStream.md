@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "ressource + « async » + flux"
+role: "Lit ou écrit des fichiers"
 parent: "BSResource::StreamBase"
 categorie: "Moteur (BS)"
 vtable: "0x146C1E3C0"
@@ -10,12 +10,12 @@ aliases: ["BSResource::AsyncStream"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Moteur (BS)]]
 
-ressource + « async » + flux
+Lit ou écrit des fichiers.
 
 - Vtable IDA : `0x146C1E3C0`
 - Vtable Cheat Engine : `Project76Profile.exe+6C1E3C0`
 - Fonctions dans la vtable : environ 14
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

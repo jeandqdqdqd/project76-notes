@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "saison + jouer + personnalisé + musique + événement"
+role: "Action de l'interface : lancer ou arrêter la musique de saison"
 parent: "TUIEventDispatcher<SeasonPlayCustomMusicEvent>"
 categorie: "Son et voix"
 vtable: "0x14624D700"
@@ -9,12 +9,12 @@ vtable: "0x14624D700"
 
 Système : [[Son et voix]] · Catégorie : [[Classes - Son et voix]]
 
-saison + jouer + personnalisé + musique + événement
+Action de l'interface : lancer ou arrêter la musique de saison.
 
 - Vtable IDA : `0x14624D700`
 - Vtable Cheat Engine : `Project76Profile.exe+624D700`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

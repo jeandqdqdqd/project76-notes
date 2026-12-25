@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "zone de marche + recherche + filtre"
+role: "Construit ou cherche un chemin"
 parent: "INavmeshSearchFilterSet"
 categorie: "Moteur (BS)"
 vtable: "0x146C09010"
@@ -9,12 +9,12 @@ vtable: "0x146C09010"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Moteur (BS)]]
 
-zone de marche + recherche + filtre
+Construit ou cherche un chemin.
 
 - Vtable IDA : `0x146C09010`
 - Vtable Cheat Engine : `Project76Profile.exe+6C09010`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

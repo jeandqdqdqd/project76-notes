@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "mémoire + « heap »"
+role: "Gère la mémoire du jeu"
 parent: "AbstractHeap"
 categorie: "Autres"
 vtable: "0x146890410"
@@ -9,12 +9,12 @@ vtable: "0x146890410"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-mémoire + « heap »
+Gère la mémoire du jeu.
 
 - Vtable IDA : `0x146890410`
 - Vtable Cheat Engine : `Project76Profile.exe+6890410`
 - Fonctions dans la vtable : environ 21
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

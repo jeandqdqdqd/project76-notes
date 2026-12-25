@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "interaction + combat + données + « collect » + petite fonction"
+role: "Une partie de l'IA de combat"
 parent: "IAnimationEventDataForEachFunctor"
 categorie: "Combat et armes"
 vtable: "0x145ECEE60"
@@ -9,12 +9,12 @@ vtable: "0x145ECEE60"
 
 Système : [[Combat et armes]] · Catégorie : [[Classes - Combat et armes]]
 
-interaction + combat + données + « collect » + petite fonction
+Une partie de l'IA de combat.
 
 - Vtable IDA : `0x145ECEE60`
 - Vtable Cheat Engine : `Project76Profile.exe+5ECEE60`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

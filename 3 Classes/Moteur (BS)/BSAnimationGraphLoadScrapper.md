@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "animation + graphe + chargement + « scrapper »"
+role: "Une partie du système d'animation"
 categorie: "Moteur (BS)"
 vtable: "0x146919878"
 ---
@@ -8,12 +8,12 @@ vtable: "0x146919878"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Moteur (BS)]]
 
-animation + graphe + chargement + « scrapper »
+Une partie du système d'animation.
 
 - Vtable IDA : `0x146919878`
 - Vtable Cheat Engine : `Project76Profile.exe+6919878`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

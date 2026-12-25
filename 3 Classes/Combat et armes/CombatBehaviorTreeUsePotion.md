@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "combat + comportement + arbre + utilisation + potion"
+role: "IA de combat : utiliser un objet de soin"
 parent: "CombatBehaviorTree"
 categorie: "Combat et armes"
 vtable: "0x1465566E8"
@@ -9,12 +9,12 @@ vtable: "0x1465566E8"
 
 Système : [[Combat et armes]] · Catégorie : [[Classes - Combat et armes]]
 
-combat + comportement + arbre + utilisation + potion
+IA de combat : utiliser un objet de soin.
 
 - Vtable IDA : `0x1465566E8`
 - Vtable Cheat Engine : `Project76Profile.exe+65566E8`
 - Fonctions dans la vtable : environ 1
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

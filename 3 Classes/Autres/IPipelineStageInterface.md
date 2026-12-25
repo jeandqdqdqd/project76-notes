@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« pipeline » + « stage » + « interface »"
+role: "Une partie des données d'un objet, partagée ou mise à jour par le réseau"
 categorie: "Autres"
 vtable: "0x145F20CA8"
 ---
@@ -8,12 +8,12 @@ vtable: "0x145F20CA8"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« pipeline » + « stage » + « interface »
+Une partie des données d'un objet, partagée ou mise à jour par le réseau.
 
 - Vtable IDA : `0x145F20CA8`
 - Vtable Cheat Engine : `Project76Profile.exe+5F20CA8`
 - Fonctions dans la vtable : environ 1
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

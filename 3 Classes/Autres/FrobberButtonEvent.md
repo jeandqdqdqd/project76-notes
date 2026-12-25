@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« frobber » + bouton + événement"
+role: "Action de l'interface : appuyer sur l'action de l'objet visé"
 parent: "TUIEventDispatcher<FrobberButtonEvent>"
 categorie: "Autres"
 vtable: "0x1462738D0"
@@ -9,12 +9,12 @@ vtable: "0x1462738D0"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« frobber » + bouton + événement
+Action de l'interface : appuyer sur l'action de l'objet visé.
 
 - Vtable IDA : `0x1462738D0`
 - Vtable Cheat Engine : `Project76Profile.exe+62738D0`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

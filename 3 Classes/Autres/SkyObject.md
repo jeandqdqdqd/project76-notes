@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "ciel + objet"
+role: "La base des éléments du ciel"
 categorie: "Autres"
 vtable: "0x14607B480"
 ---
@@ -8,12 +8,12 @@ vtable: "0x14607B480"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-ciel + objet
+La base des éléments du ciel.
 
 - Vtable IDA : `0x14607B480`
 - Vtable Cheat Engine : `Project76Profile.exe+607B480`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "script + « compiled » + « loader »"
+role: "Charge ou enregistre les scripts Papyrus"
 parent: "BSScript::ILoader"
 categorie: "Moteur (BS)"
 vtable: "0x146C2A9B8"
@@ -10,12 +10,12 @@ aliases: ["BSScript::CompiledScriptLoader"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Moteur (BS)]]
 
-script + « compiled » + « loader »
+Charge ou enregistre les scripts Papyrus.
 
 - Vtable IDA : `0x146C2A9B8`
 - Vtable Cheat Engine : `Project76Profile.exe+6C2A9B8`
 - Fonctions dans la vtable : environ 4
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

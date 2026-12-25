@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« imagespace » + shader graphique + « radial » + flou + moyen"
+role: "Effet d'image : le flou en cercle"
 parent: "BSImagespaceShaderLegacy"
 categorie: "Graphismes"
 vtable: "0x146C5ED50"
@@ -9,12 +9,12 @@ vtable: "0x146C5ED50"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-« imagespace » + shader graphique + « radial » + flou + moyen
+Effet d'image : le flou en cercle.
 
 - Vtable IDA : `0x146C5ED50`
 - Vtable Cheat Engine : `Project76Profile.exe+6C5ED50`
 - Fonctions dans la vtable : environ 20
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

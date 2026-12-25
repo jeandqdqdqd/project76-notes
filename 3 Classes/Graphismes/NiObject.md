@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "objet"
+role: "Moteur graphique : la base des objets du moteur graphique"
 parent: "NiRefObject"
 categorie: "Graphismes"
 vtable: "0x146CC8FA0"
@@ -9,12 +9,12 @@ vtable: "0x146CC8FA0"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-objet
+Moteur graphique : la base des objets du moteur graphique.
 
 - Vtable IDA : `0x146CC8FA0`
 - Vtable Cheat Engine : `Project76Profile.exe+6CC8FA0`
 - Fonctions dans la vtable : environ 46
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

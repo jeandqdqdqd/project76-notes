@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« unit » + test + « interface »"
+role: "Une classe de test : elle ne sert pas au jeu"
 categorie: "Autres"
 vtable: "0x1467E1320"
 aliases: ["UnitTest::Interface0"]
@@ -9,12 +9,12 @@ aliases: ["UnitTest::Interface0"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« unit » + test + « interface »
+Une classe de test : elle ne sert pas au jeu.
 
 - Vtable IDA : `0x1467E1320`
 - Vtable Cheat Engine : `Project76Profile.exe+67E1320`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

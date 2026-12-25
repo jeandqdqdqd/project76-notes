@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« held » + état + gestion"
+role: "La base des actions liées à une touche maintenue"
 parent: "PlayerInputHandler"
 categorie: "Autres"
 vtable: "0x1464D8A00"
@@ -9,12 +9,12 @@ vtable: "0x1464D8A00"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« held » + état + gestion
+La base des actions liées à une touche maintenue.
 
 - Vtable IDA : `0x1464D8A00`
 - Vtable Cheat Engine : `Project76Profile.exe+64D8A00`
 - Fonctions dans la vtable : environ 12
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

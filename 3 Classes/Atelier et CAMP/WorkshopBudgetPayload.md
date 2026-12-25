@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "atelier + budget + « payload »"
+role: "Des données de l'atelier envoyées à l'interface ou suivies par le jeu"
 parent: "IUIDataPayload"
 categorie: "Atelier et CAMP"
 vtable: "0x146360ED8"
@@ -9,12 +9,12 @@ vtable: "0x146360ED8"
 
 Système : [[CAMP et atelier]] · Catégorie : [[Classes - Atelier et CAMP]]
 
-atelier + budget + « payload »
+Des données de l'atelier envoyées à l'interface ou suivies par le jeu.
 
 - Vtable IDA : `0x146360ED8`
 - Vtable Cheat Engine : `Project76Profile.exe+6360ED8`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

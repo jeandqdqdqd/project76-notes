@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« hub » + Babylon (mode de jeu) + déconnexion"
+role: "Action de l'interface : se déconnecter d'une partie"
 parent: "TUIEventDispatcher<Hub_BabylonDisconnect>"
 categorie: "Autres"
 vtable: "0x1462A0B68"
@@ -9,12 +9,12 @@ vtable: "0x1462A0B68"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« hub » + Babylon (mode de jeu) + déconnexion
+Action de l'interface : se déconnecter d'une partie.
 
 - Vtable IDA : `0x1462A0B68`
 - Vtable Cheat Engine : `Project76Profile.exe+62A0B68`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

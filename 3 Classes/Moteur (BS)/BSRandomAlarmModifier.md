@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "hasard + alarme + modificateur"
+role: "Corrige une animation dans le graphe de comportement"
 parent: "hkbModifier"
 categorie: "Moteur (BS)"
 vtable: "0x14685C528"
@@ -9,12 +9,12 @@ vtable: "0x14685C528"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Moteur (BS)]]
 
-hasard + alarme + modificateur
+Corrige une animation dans le graphe de comportement.
 
 - Vtable IDA : `0x14685C528`
 - Vtable Cheat Engine : `Project76Profile.exe+685C528`
 - Fonctions dans la vtable : environ 25
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "rotation + données"
+role: "Moteur graphique : les valeurs d'une animation ou d'un modèle"
 parent: "NiObject"
 categorie: "Graphismes"
 vtable: "0x146CC1080"
@@ -9,12 +9,12 @@ vtable: "0x146CC1080"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-rotation + données
+Moteur graphique : les valeurs d'une animation ou d'un modèle.
 
 - Vtable IDA : `0x146CC1080`
 - Vtable Cheat Engine : `Project76Profile.exe+6CC1080`
 - Fonctions dans la vtable : environ 46
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

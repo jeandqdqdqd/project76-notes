@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« expeditions » + sortie + événement"
+role: "Action de l'interface : afficher la fin d'une expédition ou la quitter"
 parent: "TUIEventDispatcher<ExpeditionsExitEvent>"
 categorie: "Autres"
 vtable: "0x146266C68"
@@ -9,12 +9,12 @@ vtable: "0x146266C68"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« expeditions » + sortie + événement
+Action de l'interface : afficher la fin d'une expédition ou la quitter.
 
 - Vtable IDA : `0x146266C68`
 - Vtable Cheat Engine : `Project76Profile.exe+6266C68`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

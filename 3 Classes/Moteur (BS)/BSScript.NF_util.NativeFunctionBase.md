@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "script + « nf » + « util » + « native » + fonction + base"
+role: "Une fonction ou une propriété de script Papyrus"
 parent: "BSScript::IFunction"
 categorie: "Moteur (BS)"
 vtable: "0x146C29020"
@@ -10,12 +10,12 @@ aliases: ["BSScript::NF_util::NativeFunctionBase"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Moteur (BS)]]
 
-script + « nf » + « util » + « native » + fonction + base
+Une fonction ou une propriété de script Papyrus.
 
 - Vtable IDA : `0x146C29020`
 - Vtable Cheat Engine : `Project76Profile.exe+6C29020`
 - Fonctions dans la vtable : environ 30
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

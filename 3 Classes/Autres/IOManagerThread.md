@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« io » + gestion + fil d'exécution"
+role: "Charge les fichiers sans bloquer le jeu"
 parent: "BSTaskThread"
 categorie: "Autres"
 vtable: "0x146A2DBA0"
@@ -9,12 +9,12 @@ vtable: "0x146A2DBA0"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« io » + gestion + fil d'exécution
+Charge les fichiers sans bloquer le jeu.
 
 - Vtable IDA : `0x146A2DBA0`
 - Vtable Cheat Engine : `Project76Profile.exe+6A2DBA0`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

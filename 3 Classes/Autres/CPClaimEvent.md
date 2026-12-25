@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« cp » + « claim » + événement"
+role: "Action de l'interface : récupérer une récompense de saison"
 parent: "TUIEventDispatcher<CPClaimEvent>"
 categorie: "Autres"
 vtable: "0x14624CF38"
@@ -9,12 +9,12 @@ vtable: "0x14624CF38"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« cp » + « claim » + événement
+Action de l'interface : récupérer une récompense de saison.
 
 - Vtable IDA : `0x14624CF38`
 - Vtable Cheat Engine : `Project76Profile.exe+624CF38`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

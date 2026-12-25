@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "ligne de vue + « quad » + grille"
+role: "Calcule à l'avance ce qu'on peut voir depuis chaque endroit"
 parent: "NiRefObject"
 categorie: "BGS"
 vtable: "0x1461925E8"
@@ -9,12 +9,12 @@ vtable: "0x1461925E8"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-ligne de vue + « quad » + grille
+Calcule à l'avance ce qu'on peut voir depuis chaque endroit.
 
 - Vtable IDA : `0x1461925E8`
 - Vtable Cheat Engine : `Project76Profile.exe+61925E8`
 - Fonctions dans la vtable : environ 5
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

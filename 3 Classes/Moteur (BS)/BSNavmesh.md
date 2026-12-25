@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "zone de marche"
+role: "La base des surfaces de déplacement"
 parent: "BSIntrusiveRefCounted"
 categorie: "Moteur (BS)"
 vtable: "0x146C02D40"
@@ -9,12 +9,12 @@ vtable: "0x146C02D40"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Moteur (BS)]]
 
-zone de marche
+La base des surfaces de déplacement.
 
 - Vtable IDA : `0x146C02D40`
 - Vtable Cheat Engine : `Project76Profile.exe+6C02D40`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« hct » + tissu + « setup » + données + « 20151 » + « options »"
+role: "Des options de l'outil Havok de création de tissus"
 parent: "hkReferencedObject"
 categorie: "Autres"
 vtable: "0x1467E8810"
@@ -9,12 +9,12 @@ vtable: "0x1467E8810"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« hct » + tissu + « setup » + données + « 20151 » + « options »
+Des options de l'outil Havok de création de tissus.
 
 - Vtable IDA : `0x1467E8810`
 - Vtable Cheat Engine : `Project76Profile.exe+67E8810`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

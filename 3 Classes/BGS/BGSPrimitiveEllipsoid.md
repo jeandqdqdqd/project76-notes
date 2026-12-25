@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "forme simple + « ellipsoid »"
+role: "Une zone invisible de forme simple"
 parent: "BGSPrimitiveSphere"
 categorie: "BGS"
 vtable: "0x145ED57E0"
@@ -9,12 +9,12 @@ vtable: "0x145ED57E0"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-forme simple + « ellipsoid »
+Une zone invisible de forme simple.
 
 - Vtable IDA : `0x145ED57E0`
 - Vtable Cheat Engine : `Project76Profile.exe+5ED57E0`
 - Fonctions dans la vtable : environ 9
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

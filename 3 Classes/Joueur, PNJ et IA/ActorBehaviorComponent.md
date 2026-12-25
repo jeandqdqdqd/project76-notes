@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "personnage + comportement + composant"
+role: "Une partie des données d'un objet, partagée ou mise à jour par le réseau"
 parent: "InterpolatorComponent"
 categorie: "Joueur, PNJ et IA"
 vtable: "0x1463A11F8"
@@ -9,12 +9,12 @@ vtable: "0x1463A11F8"
 
 Système : [[PNJ et IA]] · Catégorie : [[Classes - Joueur, PNJ et IA]]
 
-personnage + comportement + composant
+Une partie des données d'un objet, partagée ou mise à jour par le réseau.
 
 - Vtable IDA : `0x1463A11F8`
 - Vtable Cheat Engine : `Project76Profile.exe+63A11F8`
 - Fonctions dans la vtable : environ 20
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

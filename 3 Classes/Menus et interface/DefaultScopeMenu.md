@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "par défaut + lunette + menu"
+role: "Menu : la lunette de visée"
 parent: "IScopeMenu"
 categorie: "Menus et interface"
 vtable: "0x146350568"
@@ -9,12 +9,12 @@ vtable: "0x146350568"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Menus et interface]]
 
-par défaut + lunette + menu
+Menu : la lunette de visée.
 
 - Vtable IDA : `0x146350568`
 - Vtable Cheat Engine : `Project76Profile.exe+6350568`
 - Fonctions dans la vtable : environ 23
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

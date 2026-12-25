@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "prêt + état + changement + gestion"
+role: "Réagit quand cet état change : l'arme prête"
 parent: "IHandlerFunctor<Actor>"
 categorie: "Autres"
 vtable: "0x1464E31C8"
@@ -9,12 +9,12 @@ vtable: "0x1464E31C8"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-prêt + état + changement + gestion
+Réagit quand cet état change : l'arme prête.
 
 - Vtable IDA : `0x1464E31C8`
 - Vtable Cheat Engine : `Project76Profile.exe+64E31C8`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

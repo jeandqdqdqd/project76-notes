@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "en attente + modèle"
+role: "Charge des modèles 3D"
 parent: "TESModelDB::TESQueuedHandles"
 categorie: "Autres"
 vtable: "0x145EAD610"
@@ -9,12 +9,12 @@ vtable: "0x145EAD610"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-en attente + modèle
+Charge des modèles 3D.
 
 - Vtable IDA : `0x145EAD610`
 - Vtable Cheat Engine : `Project76Profile.exe+5EAD610`
 - Fonctions dans la vtable : environ 26
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

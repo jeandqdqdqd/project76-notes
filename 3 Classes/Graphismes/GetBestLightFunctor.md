@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "obtenir + « best » + lumière/léger + petite fonction"
+role: "Cherche la lumière la plus proche ou la plus forte"
 parent: "InventoryScoringFunctor"
 categorie: "Graphismes"
 vtable: "0x145FCBCD0"
@@ -9,12 +9,12 @@ vtable: "0x145FCBCD0"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-obtenir + « best » + lumière/léger + petite fonction
+Cherche la lumière la plus proche ou la plus forte.
 
 - Vtable IDA : `0x145FCBCD0`
 - Vtable Cheat Engine : `Project76Profile.exe+5FCBCD0`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

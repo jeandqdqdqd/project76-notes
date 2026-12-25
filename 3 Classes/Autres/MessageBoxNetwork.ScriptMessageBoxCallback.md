@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "message + boîte + réseau + script + rappel"
+role: "Réagit au bouton choisi dans un message"
 parent: "IMessageBoxCallback"
 categorie: "Autres"
 vtable: "0x1463F6648"
@@ -10,12 +10,12 @@ aliases: ["MessageBoxNetwork::ScriptMessageBoxCallback"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-message + boîte + réseau + script + rappel
+Réagit au bouton choisi dans un message.
 
 - Vtable IDA : `0x1463F6648`
 - Vtable Cheat Engine : `Project76Profile.exe+63F6648`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

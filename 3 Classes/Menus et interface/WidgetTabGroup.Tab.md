@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« widget » + onglet + groupe"
+role: "Affiche des informations de test à l'écran"
 categorie: "Menus et interface"
 vtable: "0x14621A660"
 aliases: ["WidgetTabGroup::Tab"]
@@ -9,12 +9,12 @@ aliases: ["WidgetTabGroup::Tab"]
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Menus et interface]]
 
-« widget » + onglet + groupe
+Affiche des informations de test à l'écran.
 
 - Vtable IDA : `0x14621A660`
 - Vtable Cheat Engine : `Project76Profile.exe+621A660`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

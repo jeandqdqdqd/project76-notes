@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "son + catégorie"
+role: "Une partie du système de son"
 categorie: "Son et voix"
 vtable: "0x145FDEA48"
 ---
@@ -8,12 +8,12 @@ vtable: "0x145FDEA48"
 
 Système : [[Son et voix]] · Catégorie : [[Classes - Son et voix]]
 
-son + catégorie
+Une partie du système de son.
 
 - Vtable IDA : `0x145FDEA48`
 - Vtable Cheat Engine : `Project76Profile.exe+5FDEA48`
 - Fonctions dans la vtable : environ 16
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

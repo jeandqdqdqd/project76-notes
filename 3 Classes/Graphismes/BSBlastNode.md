@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« blast » + nœud"
+role: "Un groupe d'objets affichés"
 parent: "BSRangeNode"
 categorie: "Graphismes"
 vtable: "0x146A38418"
@@ -9,12 +9,12 @@ vtable: "0x146A38418"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-« blast » + nœud
+Un groupe d'objets affichés.
 
 - Vtable IDA : `0x146A38418`
 - Vtable Cheat Engine : `Project76Profile.exe+6A38418`
 - Fonctions dans la vtable : environ 76
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

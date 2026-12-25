@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« socket »"
+role: "Une connexion réseau"
 categorie: "Moteur (BS)"
 vtable: "0x146CAFBB8"
 ---
@@ -8,12 +8,12 @@ vtable: "0x146CAFBB8"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Moteur (BS)]]
 
-« socket »
+Une connexion réseau.
 
 - Vtable IDA : `0x146CAFBB8`
 - Vtable Cheat Engine : `Project76Profile.exe+6CAFBB8`
 - Fonctions dans la vtable : environ 5
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

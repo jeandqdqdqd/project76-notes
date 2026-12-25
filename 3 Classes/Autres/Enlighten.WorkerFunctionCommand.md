@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "éclairage (Enlighten) + « worker » + fonction + commande"
+role: "Une partie d'Enlighten, qui calcule la lumière indirecte"
 parent: "Enlighten::Command"
 categorie: "Autres"
 vtable: "0x146D33230"
@@ -10,12 +10,12 @@ aliases: ["Enlighten::WorkerFunctionCommand"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-éclairage (Enlighten) + « worker » + fonction + commande
+Une partie d'Enlighten, qui calcule la lumière indirecte.
 
 - Vtable IDA : `0x146D33230`
 - Vtable Cheat Engine : `Project76Profile.exe+6D33230`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

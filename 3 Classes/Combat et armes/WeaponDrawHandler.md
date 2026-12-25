@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "arme + affichage/dégainer + gestion"
+role: "Réagit à : l'arme sortie"
 parent: "IHandlerFunctor<Actor>"
 categorie: "Combat et armes"
 vtable: "0x1464E2668"
@@ -9,12 +9,12 @@ vtable: "0x1464E2668"
 
 Système : [[Combat et armes]] · Catégorie : [[Classes - Combat et armes]]
 
-arme + affichage/dégainer + gestion
+Réagit à : l'arme sortie.
 
 - Vtable IDA : `0x1464E2668`
 - Vtable Cheat Engine : `Project76Profile.exe+64E2668`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

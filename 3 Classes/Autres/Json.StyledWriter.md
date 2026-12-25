@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« json » + « styled » + « writer »"
+role: "Lit ou écrit du texte JSON"
 parent: "Json::Writer"
 categorie: "Autres"
 vtable: "0x145ECD5C8"
@@ -10,12 +10,12 @@ aliases: ["Json::StyledWriter"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« json » + « styled » + « writer »
+Lit ou écrit du texte JSON.
 
 - Vtable IDA : `0x145ECD5C8`
 - Vtable Cheat Engine : `Project76Profile.exe+5ECD5C8`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

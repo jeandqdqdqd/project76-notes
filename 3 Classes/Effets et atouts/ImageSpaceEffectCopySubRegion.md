@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "image + espace + effet + copie + « sub » + région"
+role: "Effet d'image : la copie de l'image"
 parent: "ImageSpaceEffect"
 categorie: "Effets et atouts"
 vtable: "0x146C79E68"
@@ -9,12 +9,12 @@ vtable: "0x146C79E68"
 
 Système : [[Perks, magie et effets]] · Catégorie : [[Classes - Effets et atouts]]
 
-image + espace + effet + copie + « sub » + région
+Effet d'image : la copie de l'image.
 
 - Vtable IDA : `0x146C79E68`
 - Vtable Cheat Engine : `Project76Profile.exe+6C79E68`
 - Fonctions dans la vtable : environ 6
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

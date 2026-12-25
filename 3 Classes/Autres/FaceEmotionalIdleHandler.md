@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "visage + « emotional » + inactivité + gestion"
+role: "Réagit à : une expression du visage"
 parent: "IHandlerFunctor<Actor>"
 categorie: "Autres"
 vtable: "0x1464E33C8"
@@ -9,12 +9,12 @@ vtable: "0x1464E33C8"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-visage + « emotional » + inactivité + gestion
+Réagit à : une expression du visage.
 
 - Vtable IDA : `0x1464E33C8`
 - Vtable Cheat Engine : `Project76Profile.exe+64E33C8`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

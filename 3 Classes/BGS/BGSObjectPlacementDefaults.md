@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "objet + placement + par défaut"
+role: "Les réglages de placement d'un objet"
 parent: "BaseFormComponent"
 categorie: "BGS"
 vtable: "0x145E74270"
@@ -9,12 +9,12 @@ vtable: "0x145E74270"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-objet + placement + par défaut
+Les réglages de placement d'un objet.
 
 - Vtable IDA : `0x145E74270`
 - Vtable Cheat Engine : `Project76Profile.exe+5E74270`
 - Fonctions dans la vtable : environ 9
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

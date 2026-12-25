@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« sys » + « simple » + couleur + modificateur"
+role: "Change la couleur des particules"
 parent: "NiPSysModifier"
 categorie: "Graphismes"
 vtable: "0x146C9B9F8"
@@ -9,12 +9,12 @@ vtable: "0x146C9B9F8"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-« sys » + « simple » + couleur + modificateur
+Change la couleur des particules.
 
 - Vtable IDA : `0x146C9B9F8`
 - Vtable Cheat Engine : `Project76Profile.exe+6C9B9F8`
 - Fonctions dans la vtable : environ 51
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

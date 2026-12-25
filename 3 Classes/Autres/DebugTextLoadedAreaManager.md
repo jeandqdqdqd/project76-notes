@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "test/débogage + texte + chargé + zone + gestion"
+role: "Page de test à l'écran : la zone chargée"
 parent: "IDebugTextPage"
 categorie: "Autres"
 vtable: "0x1461FD158"
@@ -9,12 +9,12 @@ vtable: "0x1461FD158"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-test/débogage + texte + chargé + zone + gestion
+Page de test à l'écran : la zone chargée.
 
 - Vtable IDA : `0x1461FD158`
 - Vtable Cheat Engine : `Project76Profile.exe+61FD158`
 - Fonctions dans la vtable : environ 4
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "son + chargement + pour + « playback » + tâche"
+role: "Une partie du système de son"
 parent: "modèle C++"
 categorie: "Son et voix"
 vtable: "0x146940C98"
@@ -9,12 +9,12 @@ vtable: "0x146940C98"
 
 Système : [[Son et voix]] · Catégorie : [[Classes - Son et voix]]
 
-son + chargement + pour + « playback » + tâche
+Une partie du système de son.
 
 - Vtable IDA : `0x146940C98`
 - Vtable Cheat Engine : `Project76Profile.exe+6940C98`
 - Fonctions dans la vtable : environ 13
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

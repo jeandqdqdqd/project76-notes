@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "animation + graphe + gestion + chargement + tâche"
+role: "Une partie du système d'animation"
 parent: "BShkbHkxDB::QueuedHandles"
 categorie: "Autres"
 vtable: "0x146198428"
@@ -9,12 +9,12 @@ vtable: "0x146198428"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-animation + graphe + gestion + chargement + tâche
+Une partie du système d'animation.
 
 - Vtable IDA : `0x146198428`
 - Vtable Cheat Engine : `Project76Profile.exe+6198428`
 - Fonctions dans la vtable : environ 25
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

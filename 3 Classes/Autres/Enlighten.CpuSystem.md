@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "éclairage (Enlighten) + « cpu » + système"
+role: "Une partie d'Enlighten, qui calcule la lumière indirecte"
 parent: "Enlighten::BaseSystem"
 categorie: "Autres"
 vtable: "0x146D32BF0"
@@ -10,12 +10,12 @@ aliases: ["Enlighten::CpuSystem"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-éclairage (Enlighten) + « cpu » + système
+Une partie d'Enlighten, qui calcule la lumière indirecte.
 
 - Vtable IDA : `0x146D32BF0`
 - Vtable Cheat Engine : `Project76Profile.exe+6D32BF0`
 - Fonctions dans la vtable : environ 23
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

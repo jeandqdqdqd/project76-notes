@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« fallout » + monde + jouer"
+role: "Action de l'interface : jouer dans un monde personnalisé"
 parent: "TUIEventDispatcher<FalloutWorlds_PlayWorld>"
 categorie: "Autres"
 vtable: "0x14626B480"
@@ -9,12 +9,12 @@ vtable: "0x14626B480"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« fallout » + monde + jouer
+Action de l'interface : jouer dans un monde personnalisé.
 
 - Vtable IDA : `0x14626B480`
 - Vtable Cheat Engine : `Project76Profile.exe+626B480`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

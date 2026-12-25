@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« geo » + flux"
+role: "Un outil de base d'Enlighten, la lumière indirecte : mémoire, fichiers, textures"
 parent: "Geo::IGeoInputStream"
 categorie: "Autres"
 vtable: "0x146D37008"
@@ -10,12 +10,12 @@ aliases: ["Geo::IGeoStream"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« geo » + flux
+Un outil de base d'Enlighten, la lumière indirecte : mémoire, fichiers, textures.
 
 - Vtable IDA : `0x146D37008`
 - Vtable Cheat Engine : `Project76Profile.exe+6D37008`
 - Fonctions dans la vtable : environ 8
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

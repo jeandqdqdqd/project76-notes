@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "donnée ajoutée + animation + son"
+role: "Donnée ajoutée à un objet : les sons joués par ses animations"
 parent: "BSExtraData"
 categorie: "Données ajoutées (Extra)"
 vtable: "0x145E9BCB8"
@@ -9,12 +9,12 @@ vtable: "0x145E9BCB8"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - Données ajoutées (Extra)]]
 
-donnée ajoutée + animation + son
+Donnée ajoutée à un objet : les sons joués par ses animations.
 
 - Vtable IDA : `0x145E9BCB8`
 - Vtable Cheat Engine : `Project76Profile.exe+5E9BCB8`
 - Fonctions dans la vtable : environ 8
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

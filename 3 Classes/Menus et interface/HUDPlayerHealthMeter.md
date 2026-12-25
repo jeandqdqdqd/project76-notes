@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "affichage tête haute + joueur + vie + « meter »"
+role: "Affichage en jeu : la vie du joueur"
 parent: "HUDActorValueMeterBase"
 categorie: "Menus et interface"
 vtable: "0x146311978"
@@ -9,12 +9,12 @@ vtable: "0x146311978"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Menus et interface]]
 
-affichage tête haute + joueur + vie + « meter »
+Affichage en jeu : la vie du joueur.
 
 - Vtable IDA : `0x146311978`
 - Vtable Cheat Engine : `Project76Profile.exe+6311978`
 - Fonctions dans la vtable : environ 16
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

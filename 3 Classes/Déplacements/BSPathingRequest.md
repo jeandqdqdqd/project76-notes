@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "déplacement + demande"
+role: "Une demande de chemin"
 parent: "BSIntrusiveRefCounted"
 categorie: "Déplacements"
 vtable: "0x146C03148"
@@ -9,12 +9,12 @@ vtable: "0x146C03148"
 
 Système : [[Déplacements et téléportation]] · Catégorie : [[Classes - Déplacements]]
 
-déplacement + demande
+Une demande de chemin.
 
 - Vtable IDA : `0x146C03148`
 - Vtable Cheat Engine : `Project76Profile.exe+6C03148`
 - Fonctions dans la vtable : environ 13
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

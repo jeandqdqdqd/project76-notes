@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "combat + comportement + arbre + acquisition + objet"
+role: "IA de combat : ramasser un objet utile"
 parent: "CombatBehaviorTree"
 categorie: "Combat et armes"
 vtable: "0x14652B398"
@@ -9,12 +9,12 @@ vtable: "0x14652B398"
 
 Système : [[Combat et armes]] · Catégorie : [[Classes - Combat et armes]]
 
-combat + comportement + arbre + acquisition + objet
+IA de combat : ramasser un objet utile.
 
 - Vtable IDA : `0x14652B398`
 - Vtable Cheat Engine : `Project76Profile.exe+652B398`
 - Fonctions dans la vtable : environ 1
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

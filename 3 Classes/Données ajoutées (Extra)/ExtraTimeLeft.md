@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "donnée ajoutée + temps + gauche"
+role: "Donnée ajoutée à un objet : le temps qu'il lui reste"
 parent: "BSExtraData"
 categorie: "Données ajoutées (Extra)"
 vtable: "0x145E9A660"
@@ -9,12 +9,12 @@ vtable: "0x145E9A660"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - Données ajoutées (Extra)]]
 
-donnée ajoutée + temps + gauche
+Donnée ajoutée à un objet : le temps qu'il lui reste.
 
 - Vtable IDA : `0x145E9A660`
 - Vtable Cheat Engine : `Project76Profile.exe+5E9A660`
 - Fonctions dans la vtable : environ 8
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

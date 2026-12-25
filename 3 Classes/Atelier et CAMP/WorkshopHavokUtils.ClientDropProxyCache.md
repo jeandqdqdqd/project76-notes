@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "atelier + physique (Havok) + outils + client + lâcher + remplaçant + cache"
+role: "Aide à placer un objet dans l'atelier : sol, collisions, points d'accroche"
 parent: "WorkshopHavokUtils::DropProxyCacheInterface"
 categorie: "Atelier et CAMP"
 vtable: "0x145F17F30"
@@ -10,12 +10,12 @@ aliases: ["WorkshopHavokUtils::ClientDropProxyCache"]
 
 Système : [[CAMP et atelier]] · Catégorie : [[Classes - Atelier et CAMP]]
 
-atelier + physique (Havok) + outils + client + lâcher + remplaçant + cache
+Aide à placer un objet dans l'atelier : sol, collisions, points d'accroche.
 
 - Vtable IDA : `0x145F17F30`
 - Vtable Cheat Engine : `Project76Profile.exe+5F17F30`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

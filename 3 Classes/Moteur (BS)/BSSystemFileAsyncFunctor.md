@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "système + fichier + « async » + petite fonction"
+role: "Lit ou écrit des fichiers"
 categorie: "Moteur (BS)"
 vtable: "0x146C20F80"
 ---
@@ -8,12 +8,12 @@ vtable: "0x146C20F80"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Moteur (BS)]]
 
-système + fichier + « async » + petite fonction
+Lit ou écrit des fichiers.
 
 - Vtable IDA : `0x146C20F80`
 - Vtable Cheat Engine : `Project76Profile.exe+6C20F80`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

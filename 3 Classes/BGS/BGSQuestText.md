@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "quête + texte"
+role: "Le texte d'une quête"
 parent: "BSTEventSink<ActorChangedEvent>"
 categorie: "BGS"
 vtable: "0x145F33928"
@@ -9,12 +9,12 @@ vtable: "0x145F33928"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-quête + texte
+Le texte d'une quête.
 
 - Vtable IDA : `0x145F33928`
 - Vtable Cheat Engine : `Project76Profile.exe+5F33928`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

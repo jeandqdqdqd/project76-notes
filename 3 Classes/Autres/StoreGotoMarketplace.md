@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "boutique + « goto » + « marketplace »"
+role: "Action de l'interface : aller à la boutique de la plateforme"
 parent: "TUIEventDispatcher<StoreGotoMarketplace>"
 categorie: "Autres"
 vtable: "0x1462D7858"
@@ -9,12 +9,12 @@ vtable: "0x1462D7858"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-boutique + « goto » + « marketplace »
+Action de l'interface : aller à la boutique de la plateforme.
 
 - Vtable IDA : `0x1462D7858`
 - Vtable Cheat Engine : `Project76Profile.exe+62D7858`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

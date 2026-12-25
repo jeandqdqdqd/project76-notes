@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "arc + zoom + arrêt + gestion"
+role: "Réagit à : le zoom à l'arc"
 parent: "IHandlerFunctor<Actor>"
 categorie: "Autres"
 vtable: "0x1464E2AA8"
@@ -9,12 +9,12 @@ vtable: "0x1464E2AA8"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-arc + zoom + arrêt + gestion
+Réagit à : le zoom à l'arc.
 
 - Vtable IDA : `0x1464E2AA8`
 - Vtable Cheat Engine : `Project76Profile.exe+64E2AA8`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

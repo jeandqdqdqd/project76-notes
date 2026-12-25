@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "mouvement + test/débogage + gestion"
+role: "Affiche ou suit les déplacements, pour les tests"
 parent: "BSTSingletonSDM<MovementDebugManager>"
 categorie: "Déplacements"
 vtable: "0x1464DB778"
@@ -9,12 +9,12 @@ vtable: "0x1464DB778"
 
 Système : [[Déplacements et téléportation]] · Catégorie : [[Classes - Déplacements]]
 
-mouvement + test/débogage + gestion
+Affiche ou suit les déplacements, pour les tests.
 
 - Vtable IDA : `0x1464DB778`
 - Vtable Cheat Engine : `Project76Profile.exe+64DB778`
 - Fonctions dans la vtable : environ 1
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

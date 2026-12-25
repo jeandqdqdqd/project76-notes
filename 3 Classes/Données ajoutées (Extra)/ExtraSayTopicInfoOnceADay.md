@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "donnée ajoutée + « say » + « topic » + information + « once » + jour"
+role: "Donnée ajoutée à un objet : les répliques à dire ou déjà dites"
 parent: "BSExtraData"
 categorie: "Données ajoutées (Extra)"
 vtable: "0x145EA6720"
@@ -9,12 +9,12 @@ vtable: "0x145EA6720"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - Données ajoutées (Extra)]]
 
-donnée ajoutée + « say » + « topic » + information + « once » + jour
+Donnée ajoutée à un objet : les répliques à dire ou déjà dites.
 
 - Vtable IDA : `0x145EA6720`
 - Vtable Cheat Engine : `Project76Profile.exe+5EA6720`
 - Fonctions dans la vtable : environ 8
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

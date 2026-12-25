@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "en attente + joueur"
+role: "Charge un élément du monde sans bloquer le jeu"
 parent: "QueuedCharacter"
 categorie: "Joueur, PNJ et IA"
 vtable: "0x145EADF48"
@@ -9,12 +9,12 @@ vtable: "0x145EADF48"
 
 Système : [[PNJ et IA]] · Catégorie : [[Classes - Joueur, PNJ et IA]]
 
-en attente + joueur
+Charge un élément du monde sans bloquer le jeu.
 
 - Vtable IDA : `0x145EADF48`
 - Vtable Cheat Engine : `Project76Profile.exe+5EADF48`
 - Fonctions dans la vtable : environ 30
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

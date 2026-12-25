@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« association » + type"
+role: "Un lien entre PNJ, comme parent ou ami (ASTP)"
 parent: "TESForm"
 categorie: "BGS"
 vtable: "0x146025280"
@@ -9,12 +9,12 @@ vtable: "0x146025280"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-« association » + type
+Un lien entre PNJ, comme parent ou ami (ASTP).
 
 - Vtable IDA : `0x146025280`
 - Vtable Cheat Engine : `Project76Profile.exe+6025280`
 - Fonctions dans la vtable : environ 90
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

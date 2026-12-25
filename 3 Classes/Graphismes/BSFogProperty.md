@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "brouillard + « property »"
+role: "Le brouillard sur un objet"
 parent: "NiFogProperty"
 categorie: "Graphismes"
 vtable: "0x146C7E970"
@@ -9,12 +9,12 @@ vtable: "0x146C7E970"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-brouillard + « property »
+Le brouillard sur un objet.
 
 - Vtable IDA : `0x146C7E970`
 - Vtable Cheat Engine : `Project76Profile.exe+6C7E970`
 - Fonctions dans la vtable : environ 48
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

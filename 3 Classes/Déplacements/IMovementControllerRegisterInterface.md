@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "mouvement + contrôleur + « register » + « interface »"
+role: "Rassemble tout ce qui dirige un personnage"
 categorie: "Déplacements"
 vtable: "0x146C066A8"
 ---
@@ -8,12 +8,12 @@ vtable: "0x146C066A8"
 
 Système : [[Déplacements et téléportation]] · Catégorie : [[Classes - Déplacements]]
 
-mouvement + contrôleur + « register » + « interface »
+Rassemble tout ce qui dirige un personnage.
 
 - Vtable IDA : `0x146C066A8`
 - Vtable Cheat Engine : `Project76Profile.exe+6C066A8`
 - Fonctions dans la vtable : environ 5
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

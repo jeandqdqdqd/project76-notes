@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "affichage tête haute + munitions + « counter »"
+role: "Affichage en jeu : les munitions"
 parent: "HUDComponentBase"
 categorie: "Menus et interface"
 vtable: "0x1462F1C30"
@@ -9,12 +9,12 @@ vtable: "0x1462F1C30"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Menus et interface]]
 
-affichage tête haute + munitions + « counter »
+Affichage en jeu : les munitions.
 
 - Vtable IDA : `0x1462F1C30`
 - Vtable Cheat Engine : `Project76Profile.exe+62F1C30`
 - Fonctions dans la vtable : environ 8
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

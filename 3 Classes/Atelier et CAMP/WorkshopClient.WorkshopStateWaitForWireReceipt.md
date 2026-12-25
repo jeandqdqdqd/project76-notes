@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "atelier + client + état + attente + pour + « wire » + « receipt »"
+role: "L'atelier vu par ton jeu, en lien avec le serveur"
 parent: "WorkshopClient::StateInterfaceI"
 categorie: "Atelier et CAMP"
 vtable: "0x145F0E2F0"
@@ -10,12 +10,12 @@ aliases: ["WorkshopClient::WorkshopStateWaitForWireReceipt"]
 
 Système : [[CAMP et atelier]] · Catégorie : [[Classes - Atelier et CAMP]]
 
-atelier + client + état + attente + pour + « wire » + « receipt »
+L'atelier vu par ton jeu, en lien avec le serveur.
 
 - Vtable IDA : `0x145F0E2F0`
 - Vtable Cheat Engine : `Project76Profile.exe+5F0E2F0`
 - Fonctions dans la vtable : environ 8
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

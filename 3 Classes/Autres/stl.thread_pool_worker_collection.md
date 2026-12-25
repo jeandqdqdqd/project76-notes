@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« stl » + fil d'exécution + « pool » + « worker » + « collection »"
+role: "Un groupe de fils d'exécution"
 categorie: "Autres"
 vtable: "0x146CEDE58"
 aliases: ["stl::thread_pool_worker_collection"]
@@ -9,12 +9,12 @@ aliases: ["stl::thread_pool_worker_collection"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« stl » + fil d'exécution + « pool » + « worker » + « collection »
+Un groupe de fils d'exécution.
 
 - Vtable IDA : `0x146CEDE58`
 - Vtable Cheat Engine : `Project76Profile.exe+6CEDE58`
 - Fonctions dans la vtable : environ 7
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

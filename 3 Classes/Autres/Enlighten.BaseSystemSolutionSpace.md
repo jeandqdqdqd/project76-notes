@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "éclairage (Enlighten) + base + système + « solution » + espace"
+role: "Une partie d'Enlighten, qui calcule la lumière indirecte"
 parent: "Enlighten::ISystemSolutionSpace"
 categorie: "Autres"
 vtable: "0x146D31588"
@@ -10,12 +10,12 @@ aliases: ["Enlighten::BaseSystemSolutionSpace"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-éclairage (Enlighten) + base + système + « solution » + espace
+Une partie d'Enlighten, qui calcule la lumière indirecte.
 
 - Vtable IDA : `0x146D31588`
 - Vtable Cheat Engine : `Project76Profile.exe+6D31588`
 - Fonctions dans la vtable : environ 13
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

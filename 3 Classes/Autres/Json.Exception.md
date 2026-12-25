@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« json » + « exception »"
+role: "Lit ou écrit du texte JSON"
 parent: "std::exception"
 categorie: "Autres"
 vtable: "0x14688C7F8"
@@ -10,12 +10,12 @@ aliases: ["Json::Exception"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« json » + « exception »
+Lit ou écrit du texte JSON.
 
 - Vtable IDA : `0x14688C7F8`
 - Vtable Cheat Engine : `Project76Profile.exe+688C7F8`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

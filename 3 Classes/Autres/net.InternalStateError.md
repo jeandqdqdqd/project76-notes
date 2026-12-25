@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "réseau + interne + état + erreur"
+role: "Une erreur du réseau"
 parent: "net::Exception"
 categorie: "Autres"
 vtable: "0x146CEE198"
@@ -10,12 +10,12 @@ aliases: ["net::InternalStateError"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-réseau + interne + état + erreur
+Une erreur du réseau.
 
 - Vtable IDA : `0x146CEE198`
 - Vtable Cheat Engine : `Project76Profile.exe+6CEE198`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

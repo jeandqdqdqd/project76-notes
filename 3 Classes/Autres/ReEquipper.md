@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« re » + « equipper »"
+role: "Remet l'équipement après un changement"
 parent: "modèle C++"
 categorie: "Autres"
 vtable: "0x1464A8378"
@@ -9,12 +9,12 @@ vtable: "0x1464A8378"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« re » + « equipper »
+Remet l'équipement après un changement.
 
 - Vtable IDA : `0x1464A8378`
 - Vtable Cheat Engine : `Project76Profile.exe+64A8378`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "modèle 3D + « sys » + données"
+role: "Moteur graphique : un système de particules : fumée, étincelles, poussière"
 parent: "NiPSysData"
 categorie: "Graphismes"
 vtable: "0x146CDF640"
@@ -9,12 +9,12 @@ vtable: "0x146CDF640"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-modèle 3D + « sys » + données
+Moteur graphique : un système de particules : fumée, étincelles, poussière.
 
 - Vtable IDA : `0x146CDF640`
 - Vtable Cheat Engine : `Project76Profile.exe+6CDF640`
 - Fonctions dans la vtable : environ 52
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

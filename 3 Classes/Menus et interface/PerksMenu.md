@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "atouts + menu"
+role: "Menu : les cartes d'atout"
 parent: "GameMenuBase"
 categorie: "Menus et interface"
 vtable: "0x146345B08"
@@ -9,12 +9,12 @@ vtable: "0x146345B08"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Menus et interface]]
 
-atouts + menu
+Menu : les cartes d'atout.
 
 - Vtable IDA : `0x146345B08`
 - Vtable Cheat Engine : `Project76Profile.exe+6345B08`
 - Fonctions dans la vtable : environ 23
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

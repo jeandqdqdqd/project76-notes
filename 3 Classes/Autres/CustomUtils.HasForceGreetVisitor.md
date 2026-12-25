@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "personnalisé + outils + a + force + « greet » + parcours"
+role: "Vérifie si un PNJ veut venir te parler"
 parent: "IProcedureTreeVisitor"
 categorie: "Autres"
 vtable: "0x146160E30"
@@ -10,12 +10,12 @@ aliases: ["CustomUtils::HasForceGreetVisitor"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-personnalisé + outils + a + force + « greet » + parcours
+Vérifie si un PNJ veut venir te parler.
 
 - Vtable IDA : `0x146160E30`
 - Vtable Cheat Engine : `Project76Profile.exe+6160E30`
 - Fonctions dans la vtable : environ 4
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

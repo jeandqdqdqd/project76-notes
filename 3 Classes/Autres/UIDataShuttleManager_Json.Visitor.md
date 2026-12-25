@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "interface + données + « shuttle » + gestion + « json » + parcours"
+role: "Transporte des données entre le jeu et les menus"
 parent: "UiFlashVisitor"
 categorie: "Autres"
 vtable: "0x146A503C8"
@@ -10,12 +10,12 @@ aliases: ["UIDataShuttleManager_Json::Visitor"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-interface + données + « shuttle » + gestion + « json » + parcours
+Transporte des données entre le jeu et les menus.
 
 - Vtable IDA : `0x146A503C8`
 - Vtable Cheat Engine : `Project76Profile.exe+6A503C8`
 - Fonctions dans la vtable : environ 4
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

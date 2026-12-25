@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "donnée ajoutée + puissance + armure + « work » + « bench »"
+role: "Donnée ajoutée à un objet : l'établi d'armure assistée"
 parent: "BSExtraData"
 categorie: "Données ajoutées (Extra)"
 vtable: "0x1461E73A0"
@@ -9,12 +9,12 @@ vtable: "0x1461E73A0"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - Données ajoutées (Extra)]]
 
-donnée ajoutée + puissance + armure + « work » + « bench »
+Donnée ajoutée à un objet : l'établi d'armure assistée.
 
 - Vtable IDA : `0x1461E73A0`
 - Vtable Cheat Engine : `Project76Profile.exe+61E73A0`
 - Fonctions dans la vtable : environ 8
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

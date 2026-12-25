@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« idd » + file d'attente + « collection »"
+role: "Une file d'éléments à supprimer plus tard (supposé)"
 parent: "BSTSingletonExplicit<IDDQueueCollection>"
 categorie: "Autres"
 vtable: "0x146485DF0"
@@ -9,12 +9,12 @@ vtable: "0x146485DF0"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« idd » + file d'attente + « collection »
+Une file d'éléments à supprimer plus tard (supposé).
 
 - Vtable IDA : `0x146485DF0`
 - Vtable Cheat Engine : `Project76Profile.exe+6485DF0`
 - Fonctions dans la vtable : environ 1
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

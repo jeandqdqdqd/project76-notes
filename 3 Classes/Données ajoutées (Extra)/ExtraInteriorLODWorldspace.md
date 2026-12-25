@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "donnée ajoutée + intérieur + détail à distance + « worldspace »"
+role: "Donnée ajoutée à un objet : le décor vu depuis l'intérieur"
 parent: "BSExtraData"
 categorie: "Données ajoutées (Extra)"
 vtable: "0x145E9BEC8"
@@ -9,12 +9,12 @@ vtable: "0x145E9BEC8"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - Données ajoutées (Extra)]]
 
-donnée ajoutée + intérieur + détail à distance + « worldspace »
+Donnée ajoutée à un objet : le décor vu depuis l'intérieur.
 
 - Vtable IDA : `0x145E9BEC8`
 - Vtable Cheat Engine : `Project76Profile.exe+5E9BEC8`
 - Fonctions dans la vtable : environ 8
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

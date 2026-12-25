@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "ami + gestion + « operation »"
+role: "Gère la liste d'amis"
 categorie: "Autres"
 vtable: "0x146616818"
 aliases: ["FriendManager::Operation"]
@@ -9,12 +9,12 @@ aliases: ["FriendManager::Operation"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-ami + gestion + « operation »
+Gère la liste d'amis.
 
 - Vtable IDA : `0x146616818`
 - Vtable Cheat Engine : `Project76Profile.exe+6616818`
 - Fonctions dans la vtable : environ 5
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

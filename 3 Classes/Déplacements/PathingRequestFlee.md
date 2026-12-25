@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "déplacement + demande + fuite"
+role: "Cherche un chemin pour fuir"
 parent: "PathingRequest"
 categorie: "Déplacements"
 vtable: "0x146174428"
@@ -9,12 +9,12 @@ vtable: "0x146174428"
 
 Système : [[Déplacements et téléportation]] · Catégorie : [[Classes - Déplacements]]
 
-déplacement + demande + fuite
+Cherche un chemin pour fuir.
 
 - Vtable IDA : `0x146174428`
 - Vtable Cheat Engine : `Project76Profile.exe+6174428`
 - Fonctions dans la vtable : environ 13
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "visage + génération + déformation + données + cheveux"
+role: "Construit ou anime le visage d'un personnage"
 parent: "BSFaceGenMorphData"
 categorie: "Moteur (BS)"
 vtable: "0x146140338"
@@ -9,12 +9,12 @@ vtable: "0x146140338"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Moteur (BS)]]
 
-visage + génération + déformation + données + cheveux
+Construit ou anime le visage d'un personnage.
 
 - Vtable IDA : `0x146140338`
 - Vtable Cheat Engine : `Project76Profile.exe+6140338`
 - Fonctions dans la vtable : environ 30
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

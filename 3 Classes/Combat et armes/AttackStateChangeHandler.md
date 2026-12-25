@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "attaque + état + changement + gestion"
+role: "Réagit quand cet état change : l'attaque"
 parent: "IHandlerFunctor<Actor>"
 categorie: "Combat et armes"
 vtable: "0x1464E30C8"
@@ -9,12 +9,12 @@ vtable: "0x1464E30C8"
 
 Système : [[Combat et armes]] · Catégorie : [[Classes - Combat et armes]]
 
-attaque + état + changement + gestion
+Réagit quand cet état change : l'attaque.
 
 - Vtable IDA : `0x1464E30C8`
 - Vtable Cheat Engine : `Project76Profile.exe+64E30C8`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

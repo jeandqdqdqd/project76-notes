@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« skin » + en cours"
+role: "Moteur graphique : la déformation d'un maillage par les os"
 parent: "NiObject"
 categorie: "Graphismes"
 vtable: "0x146CD8F58"
@@ -9,12 +9,12 @@ vtable: "0x146CD8F58"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-« skin » + en cours
+Moteur graphique : la déformation d'un maillage par les os.
 
 - Vtable IDA : `0x146CD8F58`
 - Vtable Cheat Engine : `Project76Profile.exe+6CD8F58`
 - Fonctions dans la vtable : environ 46
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "tableau"
+role: "Une liste enregistrée dans un modèle 3D"
 parent: "NiIntegersExtraData"
 categorie: "Graphismes"
 vtable: "0x146A496E8"
@@ -9,12 +9,12 @@ vtable: "0x146A496E8"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-tableau
+Une liste enregistrée dans un modèle 3D.
 
 - Vtable IDA : `0x146A496E8`
 - Vtable Cheat Engine : `Project76Profile.exe+6A496E8`
 - Fonctions dans la vtable : environ 50
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

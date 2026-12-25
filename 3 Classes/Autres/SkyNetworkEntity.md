@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "ciel + réseau + « entity »"
+role: "Une chose partagée qui n'est pas un objet placé, comme le ciel"
 parent: "NonRefrNetworkEntity"
 categorie: "Autres"
 vtable: "0x14646C070"
@@ -9,12 +9,12 @@ vtable: "0x14646C070"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-ciel + réseau + « entity »
+Une chose partagée qui n'est pas un objet placé, comme le ciel.
 
 - Vtable IDA : `0x14646C070`
 - Vtable Cheat Engine : `Project76Profile.exe+646C070`
 - Fonctions dans la vtable : environ 12
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

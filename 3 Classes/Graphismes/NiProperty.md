@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« property »"
+role: "Moteur graphique : la base des propriétés d'affichage"
 parent: "NiObjectNET"
 categorie: "Graphismes"
 vtable: "0x145EABBA8"
@@ -9,12 +9,12 @@ vtable: "0x145EABBA8"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-« property »
+Moteur graphique : la base des propriétés d'affichage.
 
 - Vtable IDA : `0x145EABBA8`
 - Vtable Cheat Engine : `Project76Profile.exe+5EABBA8`
 - Fonctions dans la vtable : environ 48
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

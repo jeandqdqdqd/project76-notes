@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« ns » + distributeur + menu + annuler + demande + objet"
+role: "Action de l'interface : annuler une demande"
 parent: "modèle C++"
 categorie: "Menus et interface"
 vtable: "0x14634E108"
@@ -10,12 +10,12 @@ aliases: ["nsVendingMenu::cancelRequestItem"]
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Menus et interface]]
 
-« ns » + distributeur + menu + annuler + demande + objet
+Action de l'interface : annuler une demande.
 
 - Vtable IDA : `0x14634E108`
 - Vtable Cheat Engine : `Project76Profile.exe+634E108`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "image + « fixture » + gestion"
+role: "Gère les images chargées pour les menus"
 parent: "BSTSingletonImplicit<ImageFixtureManager>"
 categorie: "Autres"
 vtable: "0x146279200"
@@ -9,12 +9,12 @@ vtable: "0x146279200"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-image + « fixture » + gestion
+Gère les images chargées pour les menus.
 
 - Vtable IDA : `0x146279200`
 - Vtable Cheat Engine : `Project76Profile.exe+6279200`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« frenzy » + effet"
+role: "Effet magique : rend la cible furieuse"
 parent: "TargetValueModifierEffect"
 categorie: "Effets et atouts"
 vtable: "0x14637E040"
@@ -9,12 +9,12 @@ vtable: "0x14637E040"
 
 Système : [[Perks, magie et effets]] · Catégorie : [[Classes - Effets et atouts]]
 
-« frenzy » + effet
+Effet magique : rend la cible furieuse.
 
 - Vtable IDA : `0x14637E040`
 - Vtable Cheat Engine : `Project76Profile.exe+637E040`
 - Fonctions dans la vtable : environ 38
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

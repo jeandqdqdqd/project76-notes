@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "réanimation + gestion"
+role: "Réagit à : la réanimation"
 parent: "HeldStateHandler"
 categorie: "Autres"
 vtable: "0x1464D94C8"
@@ -9,12 +9,12 @@ vtable: "0x1464D94C8"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-réanimation + gestion
+Réagit à : la réanimation.
 
 - Vtable IDA : `0x1464D94C8`
 - Vtable Cheat Engine : `Project76Profile.exe+64D94C8`
 - Fonctions dans la vtable : environ 12
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

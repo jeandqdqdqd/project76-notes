@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "particule + objet + « clone » + tâche"
+role: "Copie un effet de particules en arrière-plan"
 parent: "IOTask"
 categorie: "BGS"
 vtable: "0x146164268"
@@ -9,12 +9,12 @@ vtable: "0x146164268"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-particule + objet + « clone » + tâche
+Copie un effet de particules en arrière-plan.
 
 - Vtable IDA : `0x146164268`
 - Vtable Cheat Engine : `Project76Profile.exe+6164268`
 - Fonctions dans la vtable : environ 10
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

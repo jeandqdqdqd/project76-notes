@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "magie/effets + lanceur"
+role: "Ce qui lance un sort ou un effet"
 categorie: "Effets et atouts"
 vtable: "0x146375B38"
 ---
@@ -8,12 +8,12 @@ vtable: "0x146375B38"
 
 Système : [[Perks, magie et effets]] · Catégorie : [[Classes - Effets et atouts]]
 
-magie/effets + lanceur
+Ce qui lance un sort ou un effet.
 
 - Vtable IDA : `0x146375B38`
 - Vtable Cheat Engine : `Project76Profile.exe+6375B38`
 - Fonctions dans la vtable : environ 29
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

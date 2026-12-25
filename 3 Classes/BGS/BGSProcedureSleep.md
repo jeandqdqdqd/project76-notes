@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "comportement d'IA + sommeil"
+role: "Comportement de PNJ : dort"
 parent: "BGSProcedureTyped<BGSProcedureBase>"
 categorie: "BGS"
 vtable: "0x14615AAB8"
@@ -9,12 +9,12 @@ vtable: "0x14615AAB8"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-comportement d'IA + sommeil
+Comportement de PNJ : dort.
 
 - Vtable IDA : `0x14615AAB8`
 - Vtable Cheat Engine : `Project76Profile.exe+615AAB8`
 - Fonctions dans la vtable : environ 36
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

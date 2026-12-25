@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« chromium » + « renderer »"
+role: "Gère le navigateur web intégré"
 parent: "CefRenderHandler"
 categorie: "Graphismes"
 vtable: "0x14695F418"
@@ -9,12 +9,12 @@ vtable: "0x14695F418"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-« chromium » + « renderer »
+Gère le navigateur web intégré.
 
 - Vtable IDA : `0x14695F418`
 - Vtable Cheat Engine : `Project76Profile.exe+695F418`
 - Fonctions dans la vtable : environ 13
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "donnée ajoutée + données"
+role: "Moteur graphique : la base des données ajoutées à un modèle"
 parent: "NiObject"
 categorie: "Graphismes"
 vtable: "0x146CC9578"
@@ -9,12 +9,12 @@ vtable: "0x146CC9578"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-donnée ajoutée + données
+Moteur graphique : la base des données ajoutées à un modèle.
 
 - Vtable IDA : `0x146CC9578`
 - Vtable Cheat Engine : `Project76Profile.exe+6CC9578`
 - Fonctions dans la vtable : environ 50
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

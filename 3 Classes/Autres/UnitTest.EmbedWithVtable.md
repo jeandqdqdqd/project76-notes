@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« unit » + test + « embed » + avec + « vtable »"
+role: "Une classe de test : elle ne sert pas au jeu"
 parent: "hkReferencedObject"
 categorie: "Autres"
 vtable: "0x1467E1100"
@@ -10,12 +10,12 @@ aliases: ["UnitTest::EmbedWithVtable"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« unit » + test + « embed » + avec + « vtable »
+Une classe de test : elle ne sert pas au jeu.
 
 - Vtable IDA : `0x1467E1100`
 - Vtable Cheat Engine : `Project76Profile.exe+67E1100`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« imagespace » + shader graphique + est + « generate » + « bounding » + sphère + « cs »"
+role: "Effet d'image : la taille des objets à trier"
 parent: "BSImagespaceShaderCompute"
 categorie: "Graphismes"
 vtable: "0x146C988D8"
@@ -9,12 +9,12 @@ vtable: "0x146C988D8"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-« imagespace » + shader graphique + est + « generate » + « bounding » + sphère + « cs »
+Effet d'image : la taille des objets à trier.
 
 - Vtable IDA : `0x146C988D8`
 - Vtable Cheat Engine : `Project76Profile.exe+6C988D8`
 - Fonctions dans la vtable : environ 17
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

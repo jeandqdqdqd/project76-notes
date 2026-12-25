@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "monde + caméra + rappel"
+role: "Une caméra du jeu"
 categorie: "Caméra"
 vtable: "0x1461B9EB8"
 ---
@@ -8,12 +8,12 @@ vtable: "0x1461B9EB8"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Caméra]]
 
-monde + caméra + rappel
+Une caméra du jeu.
 
 - Vtable IDA : `0x1461B9EB8`
 - Vtable Cheat Engine : `Project76Profile.exe+61B9EB8`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

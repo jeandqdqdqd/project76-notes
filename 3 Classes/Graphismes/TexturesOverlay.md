@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "texture + superposition"
+role: "Affiche des informations de test à l'écran"
 parent: "BasicOverlay"
 categorie: "Graphismes"
 vtable: "0x146222F40"
@@ -9,12 +9,12 @@ vtable: "0x146222F40"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-texture + superposition
+Affiche des informations de test à l'écran.
 
 - Vtable IDA : `0x146222F40`
 - Vtable Cheat Engine : `Project76Profile.exe+6222F40`
 - Fonctions dans la vtable : environ 15
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

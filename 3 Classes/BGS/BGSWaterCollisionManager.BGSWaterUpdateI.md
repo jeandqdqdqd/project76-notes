@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "eau + collision + gestion + mise à jour"
+role: "Les collisions de l'eau : flotter, nager, cascade"
 parent: "BSIntrusiveRefCounted"
 categorie: "BGS"
 vtable: "0x146184338"
@@ -10,12 +10,12 @@ aliases: ["BGSWaterCollisionManager::BGSWaterUpdateI"]
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-eau + collision + gestion + mise à jour
+Les collisions de l'eau : flotter, nager, cascade.
 
 - Vtable IDA : `0x146184338`
 - Vtable Cheat Engine : `Project76Profile.exe+6184338`
 - Fonctions dans la vtable : environ 8
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

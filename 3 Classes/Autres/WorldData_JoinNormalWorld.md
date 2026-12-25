@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "monde + données + rejoindre + normal"
+role: "Action de l'interface : rejoindre un monde"
 parent: "TUIEventDispatcher<WorldData_JoinNormalWorld>"
 categorie: "Autres"
 vtable: "0x1462DDEA0"
@@ -9,12 +9,12 @@ vtable: "0x1462DDEA0"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-monde + données + rejoindre + normal
+Action de l'interface : rejoindre un monde.
 
 - Vtable IDA : `0x1462DDEA0`
 - Vtable Cheat Engine : `Project76Profile.exe+62DDEA0`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

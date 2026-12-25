@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "standard + son + définition + « playback » + « characteristics »"
+role: "La description d'un son : fichiers, volume, hauteur (SNDR)"
 parent: "BSISoundDescriptorUtils::BSIPlaybackCharacteristics"
 categorie: "BGS"
 vtable: "0x145FE04D0"
@@ -10,12 +10,12 @@ aliases: ["BGSStandardSoundDef::SoundPlaybackCharacteristics"]
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-standard + son + définition + « playback » + « characteristics »
+La description d'un son : fichiers, volume, hauteur (SNDR).
 
 - Vtable IDA : `0x145FE04D0`
 - Vtable Cheat Engine : `Project76Profile.exe+5FE04D0`
 - Fonctions dans la vtable : environ 6
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

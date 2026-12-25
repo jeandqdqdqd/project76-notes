@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "trouver + triangle + pour + lieu + filtre + vérification + écart"
+role: "Trouve sur quelle partie du sol un PNJ peut marcher"
 parent: "FindTriangleForLocationFilter"
 categorie: "Autres"
 vtable: "0x145E484E0"
@@ -9,12 +9,12 @@ vtable: "0x145E484E0"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-trouver + triangle + pour + lieu + filtre + vérification + écart
+Trouve sur quelle partie du sol un PNJ peut marcher.
 
 - Vtable IDA : `0x145E484E0`
 - Vtable Cheat Engine : `Project76Profile.exe+5E484E0`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

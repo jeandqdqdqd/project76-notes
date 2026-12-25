@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "atelier + physique (Havok) + outils + « hknp » + rayon + lancer + collecte"
+role: "Aide à placer un objet dans l'atelier : sol, collisions, points d'accroche"
 parent: "hknpClosestHitCollector"
 categorie: "Atelier et CAMP"
 vtable: "0x145F0A510"
@@ -10,12 +10,12 @@ aliases: ["WorkshopHavokUtils::hknpWorkshopRayCastCollector"]
 
 Système : [[CAMP et atelier]] · Catégorie : [[Classes - Atelier et CAMP]]
 
-atelier + physique (Havok) + outils + « hknp » + rayon + lancer + collecte
+Aide à placer un objet dans l'atelier : sol, collisions, points d'accroche.
 
 - Vtable IDA : `0x145F0A510`
 - Vtable Cheat Engine : `Project76Profile.exe+5F0A510`
 - Fonctions dans la vtable : environ 5
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

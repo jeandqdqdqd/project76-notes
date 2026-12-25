@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "affichage tête haute + boussole + marqueur"
+role: "Affichage en jeu : un repère de la boussole"
 parent: "HUDCompassMarkerBase"
 categorie: "Menus et interface"
 vtable: "0x1462F7688"
@@ -9,12 +9,12 @@ vtable: "0x1462F7688"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Menus et interface]]
 
-affichage tête haute + boussole + marqueur
+Affichage en jeu : un repère de la boussole.
 
 - Vtable IDA : `0x1462F7688`
 - Vtable Cheat Engine : `Project76Profile.exe+62F7688`
 - Fonctions dans la vtable : environ 5
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

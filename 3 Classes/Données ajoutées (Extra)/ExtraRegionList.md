@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "donnée ajoutée + région + liste"
+role: "Donnée ajoutée à un objet : les régions de la cellule"
 parent: "BSExtraData"
 categorie: "Données ajoutées (Extra)"
 vtable: "0x145E82210"
@@ -9,12 +9,12 @@ vtable: "0x145E82210"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - Données ajoutées (Extra)]]
 
-donnée ajoutée + région + liste
+Donnée ajoutée à un objet : les régions de la cellule.
 
 - Vtable IDA : `0x145E82210`
 - Vtable Cheat Engine : `Project76Profile.exe+5E82210`
 - Fonctions dans la vtable : environ 8
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

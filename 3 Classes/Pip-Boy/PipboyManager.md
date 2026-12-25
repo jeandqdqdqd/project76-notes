@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "Pip-Boy + gestion"
+role: "Ouvre et ferme le Pip-Boy, et gère son état"
 parent: "BSTSingletonSDM<PipboyManager>"
 categorie: "Pip-Boy"
 vtable: "0x1463699F8"
@@ -9,12 +9,12 @@ vtable: "0x1463699F8"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Pip-Boy]]
 
-Pip-Boy + gestion
+Ouvre et ferme le Pip-Boy, et gère son état.
 
 - Vtable IDA : `0x1463699F8`
 - Vtable Cheat Engine : `Project76Profile.exe+63699F8`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

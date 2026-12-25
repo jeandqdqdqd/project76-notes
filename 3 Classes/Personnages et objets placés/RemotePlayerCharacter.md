@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "distant + joueur + personnage"
+role: "Un autre joueur, vu depuis ton jeu"
 parent: "BasePlayerCharacter"
 categorie: "Personnages et objets placés"
 vtable: "0x1461EB9B0"
@@ -9,12 +9,12 @@ vtable: "0x1461EB9B0"
 
 Système : [[PNJ et IA]] · Catégorie : [[Classes - Personnages et objets placés]]
 
-distant + joueur + personnage
+Un autre joueur, vu depuis ton jeu.
 
 - Vtable IDA : `0x1461EB9B0`
 - Vtable Cheat Engine : `Project76Profile.exe+61EB9B0`
 - Fonctions dans la vtable : environ 458
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "ami + gestion"
+role: "Gère la liste d'amis"
 parent: "BSTSingletonSDM<FriendManager>"
 categorie: "Autres"
 vtable: "0x146616858"
@@ -9,12 +9,12 @@ vtable: "0x146616858"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-ami + gestion
+Gère la liste d'amis.
 
 - Vtable IDA : `0x146616858`
 - Vtable Cheat Engine : `Project76Profile.exe+6616858`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

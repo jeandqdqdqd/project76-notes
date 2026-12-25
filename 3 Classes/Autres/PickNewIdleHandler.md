@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "choix + nouveau + inactivité + gestion"
+role: "Réagit à : une petite animation d'attente"
 parent: "IHandlerFunctor<Actor>"
 categorie: "Autres"
 vtable: "0x1464E2B08"
@@ -9,12 +9,12 @@ vtable: "0x1464E2B08"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-choix + nouveau + inactivité + gestion
+Réagit à : une petite animation d'attente.
 
 - Vtable IDA : `0x1464E2B08`
 - Vtable Cheat Engine : `Project76Profile.exe+64E2B08`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

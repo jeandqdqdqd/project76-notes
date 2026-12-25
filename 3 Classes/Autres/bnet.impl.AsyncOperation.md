@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« bnet » + « impl » + « async » + « operation »"
+role: "Une demande au compte Bethesda.net, ou sa réponse"
 categorie: "Autres"
 vtable: "0x146893868"
 aliases: ["bnet::impl::AsyncOperation"]
@@ -9,12 +9,12 @@ aliases: ["bnet::impl::AsyncOperation"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« bnet » + « impl » + « async » + « operation »
+Une demande au compte Bethesda.net, ou sa réponse.
 
 - Vtable IDA : `0x146893868`
 - Vtable Cheat Engine : `Project76Profile.exe+6893868`
 - Fonctions dans la vtable : environ 4
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

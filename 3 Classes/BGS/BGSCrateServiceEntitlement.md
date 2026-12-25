@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« crate » + « service » + droit d'accès (boutique)"
+role: "Un contenu débloqué par la boutique ou un achat"
 parent: "BGSEntitlement"
 categorie: "BGS"
 vtable: "0x145F46FE0"
@@ -9,12 +9,12 @@ vtable: "0x145F46FE0"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-« crate » + « service » + droit d'accès (boutique)
+Un contenu débloqué par la boutique ou un achat.
 
 - Vtable IDA : `0x145F46FE0`
 - Vtable Cheat Engine : `Project76Profile.exe+5F46FE0`
 - Fonctions dans la vtable : environ 94
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

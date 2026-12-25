@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "voix + « chat »"
+role: "Le chat vocal"
 parent: "BSTEventSink<TESPlayerFormIDRemapEvent>"
 categorie: "BGS"
 vtable: "0x146182578"
@@ -9,12 +9,12 @@ vtable: "0x146182578"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-voix + « chat »
+Le chat vocal.
 
 - Vtable IDA : `0x146182578`
 - Vtable Cheat Engine : `Project76Profile.exe+6182578`
 - Fonctions dans la vtable : environ 31
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

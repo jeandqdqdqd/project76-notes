@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "personnage + « core » + état envoyé au réseau + composant"
+role: "Réseau : une partie de l'état d'un objet, envoyée par le serveur"
 parent: "InterpolatorComponent"
 categorie: "Réseau et serveur"
 vtable: "0x1463AA360"
@@ -9,12 +9,12 @@ vtable: "0x1463AA360"
 
 Système : [[Réseau et serveur]] · Catégorie : [[Classes - Réseau et serveur]]
 
-personnage + « core » + état envoyé au réseau + composant
+Réseau : une partie de l'état d'un objet, envoyée par le serveur.
 
 - Vtable IDA : `0x1463AA360`
 - Vtable Cheat Engine : `Project76Profile.exe+63AA360`
 - Fonctions dans la vtable : environ 20
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

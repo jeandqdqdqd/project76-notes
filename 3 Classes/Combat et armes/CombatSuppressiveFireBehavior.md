@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "combat + tir de couverture + tir/feu + comportement"
+role: "Fait tirer un PNJ pour bloquer la cible"
 parent: "CombatSharedObject"
 categorie: "Combat et armes"
 vtable: "0x1461DBFD8"
@@ -9,12 +9,12 @@ vtable: "0x1461DBFD8"
 
 Système : [[Combat et armes]] · Catégorie : [[Classes - Combat et armes]]
 
-combat + tir de couverture + tir/feu + comportement
+Fait tirer un PNJ pour bloquer la cible.
 
 - Vtable IDA : `0x1461DBFD8`
 - Vtable Cheat Engine : `Project76Profile.exe+61DBFD8`
 - Fonctions dans la vtable : environ 5
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

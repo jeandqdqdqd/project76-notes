@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "console + journal"
+role: "Le texte de la console"
 parent: "BSTSingletonSDM<ConsoleLog>"
 categorie: "Autres"
 vtable: "0x146398D70"
@@ -9,12 +9,12 @@ vtable: "0x146398D70"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-console + journal
+Le texte de la console.
 
 - Vtable IDA : `0x146398D70`
 - Vtable Cheat Engine : `Project76Profile.exe+6398D70`
 - Fonctions dans la vtable : environ 1
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

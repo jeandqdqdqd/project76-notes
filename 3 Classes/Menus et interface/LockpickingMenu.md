@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« lockpicking » + menu"
+role: "Menu : le crochetage"
 parent: "GameMenuBase"
 categorie: "Menus et interface"
 vtable: "0x146584BE8"
@@ -9,12 +9,12 @@ vtable: "0x146584BE8"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Menus et interface]]
 
-« lockpicking » + menu
+Menu : le crochetage.
 
 - Vtable IDA : `0x146584BE8`
 - Vtable Cheat Engine : `Project76Profile.exe+6584BE8`
 - Fonctions dans la vtable : environ 23
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

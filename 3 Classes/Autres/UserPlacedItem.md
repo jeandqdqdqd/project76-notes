@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« user » + « placed » + objet"
+role: "Un objet posé par le joueur"
 categorie: "Autres"
 vtable: "0x145EDECB8"
 ---
@@ -8,12 +8,12 @@ vtable: "0x145EDECB8"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« user » + « placed » + objet
+Un objet posé par le joueur.
 
 - Vtable IDA : `0x145EDECB8`
 - Vtable Cheat Engine : `Project76Profile.exe+5EDECB8`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

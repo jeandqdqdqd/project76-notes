@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "joueur + région + état"
+role: "La zone où se trouve le joueur"
 parent: "BSTEventSink<BGSActorCellEvent>"
 categorie: "Joueur, PNJ et IA"
 vtable: "0x1464CC190"
@@ -9,12 +9,12 @@ vtable: "0x1464CC190"
 
 Système : [[PNJ et IA]] · Catégorie : [[Classes - Joueur, PNJ et IA]]
 
-joueur + région + état
+La zone où se trouve le joueur.
 
 - Vtable IDA : `0x1464CC190`
 - Vtable Cheat Engine : `Project76Profile.exe+64CC190`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« choice » + visibilité + événement"
+role: "Action de l'interface : montrer ou cacher les choix de dialogue"
 parent: "TUIEventDispatcher<ChoiceVisibilityEvent>"
 categorie: "Autres"
 vtable: "0x14625E018"
@@ -9,12 +9,12 @@ vtable: "0x14625E018"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« choice » + visibilité + événement
+Action de l'interface : montrer ou cacher les choix de dialogue.
 
 - Vtable IDA : `0x14625E018`
 - Vtable Cheat Engine : `Project76Profile.exe+625E018`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

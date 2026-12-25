@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "mouvement + message + mise à jour + demande + immédiat"
+role: "Un message envoyé au système de déplacement"
 parent: "MovementMessageNewPath"
 categorie: "Déplacements"
 vtable: "0x146C0CBF8"
@@ -9,12 +9,12 @@ vtable: "0x146C0CBF8"
 
 Système : [[Déplacements et téléportation]] · Catégorie : [[Classes - Déplacements]]
 
-mouvement + message + mise à jour + demande + immédiat
+Un message envoyé au système de déplacement.
 
 - Vtable IDA : `0x146C0CBF8`
 - Vtable Cheat Engine : `Project76Profile.exe+6C0CBF8`
 - Fonctions dans la vtable : environ 7
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

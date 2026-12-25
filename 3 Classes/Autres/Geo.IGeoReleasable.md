@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« geo » + « releasable »"
+role: "Un outil de base d'Enlighten, la lumière indirecte : mémoire, fichiers, textures"
 parent: "Geo::NonCopyable"
 categorie: "Autres"
 vtable: "0x146C47AC8"
@@ -10,12 +10,12 @@ aliases: ["Geo::IGeoReleasable"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« geo » + « releasable »
+Un outil de base d'Enlighten, la lumière indirecte : mémoire, fichiers, textures.
 
 - Vtable IDA : `0x146C47AC8`
 - Vtable Cheat Engine : `Project76Profile.exe+6C47AC8`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

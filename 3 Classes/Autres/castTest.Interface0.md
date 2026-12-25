@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "lancer + test + « interface »"
+role: "Une classe de test : elle ne sert pas au jeu"
 parent: "castTest::InterfaceBase"
 categorie: "Autres"
 vtable: "0x1467ED990"
@@ -10,12 +10,12 @@ aliases: ["castTest::Interface0"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-lancer + test + « interface »
+Une classe de test : elle ne sert pas au jeu.
 
 - Vtable IDA : `0x1467ED990`
 - Vtable Cheat Engine : `Project76Profile.exe+67ED990`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

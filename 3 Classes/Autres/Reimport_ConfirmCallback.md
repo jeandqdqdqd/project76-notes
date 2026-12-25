@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« reimport » + confirmation + rappel"
+role: "Réponse du joueur à une question : copier à nouveau un personnage"
 parent: "IMessageBoxCallback"
 categorie: "Autres"
 vtable: "0x146271048"
@@ -9,12 +9,12 @@ vtable: "0x146271048"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« reimport » + confirmation + rappel
+Réponse du joueur à une question : copier à nouveau un personnage.
 
 - Vtable IDA : `0x146271048`
 - Vtable Cheat Engine : `Project76Profile.exe+6271048`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« vdb » + superposition"
+role: "Affiche des informations de test à l'écran"
 parent: "BasicOverlay"
 categorie: "Autres"
 vtable: "0x146219468"
@@ -9,12 +9,12 @@ vtable: "0x146219468"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« vdb » + superposition
+Affiche des informations de test à l'écran.
 
 - Vtable IDA : `0x146219468`
 - Vtable Cheat Engine : `Project76Profile.exe+6219468`
 - Fonctions dans la vtable : environ 15
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

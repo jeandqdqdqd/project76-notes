@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« recent » + « activity » + données + modèle"
+role: "Données envoyées au menu : les activités récentes"
 parent: "IUIDataModel"
 categorie: "Menus et interface"
 vtable: "0x146289ED8"
@@ -9,12 +9,12 @@ vtable: "0x146289ED8"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Menus et interface]]
 
-« recent » + « activity » + données + modèle
+Données envoyées au menu : les activités récentes.
 
 - Vtable IDA : `0x146289ED8`
 - Vtable Cheat Engine : `Project76Profile.exe+6289ED8`
 - Fonctions dans la vtable : environ 5
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

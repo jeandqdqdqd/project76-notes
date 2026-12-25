@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "spécial + construction + proche/fermer + menu + événement"
+role: "Action de l'interface : fermer les configurations S.P.E.C.I.A.L."
 parent: "TUIEventDispatcher<SpecialBuildsCloseMenuEvent>"
 categorie: "Menus et interface"
 vtable: "0x146291A80"
@@ -9,12 +9,12 @@ vtable: "0x146291A80"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Menus et interface]]
 
-spécial + construction + proche/fermer + menu + événement
+Action de l'interface : fermer les configurations S.P.E.C.I.A.L..
 
 - Vtable IDA : `0x146291A80`
 - Vtable Cheat Engine : `Project76Profile.exe+6291A80`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

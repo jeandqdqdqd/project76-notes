@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "mouvement + message + « interface »"
+role: "Un message envoyé au système de déplacement"
 parent: "IMovementInterface"
 categorie: "Déplacements"
 vtable: "0x1464D29D0"
@@ -9,12 +9,12 @@ vtable: "0x1464D29D0"
 
 Système : [[Déplacements et téléportation]] · Catégorie : [[Classes - Déplacements]]
 
-mouvement + message + « interface »
+Un message envoyé au système de déplacement.
 
 - Vtable IDA : `0x1464D29D0`
 - Vtable Cheat Engine : `Project76Profile.exe+64D29D0`
 - Fonctions dans la vtable : environ 4
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

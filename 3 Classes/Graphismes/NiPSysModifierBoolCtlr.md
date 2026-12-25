@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« sys » + modificateur + « bool » + « ctlr »"
+role: "Met à jour les particules à chaque image"
 parent: "NiPSysModifierCtlr"
 categorie: "Graphismes"
 vtable: "0x146CEC330"
@@ -9,12 +9,12 @@ vtable: "0x146CEC330"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-« sys » + modificateur + « bool » + « ctlr »
+Met à jour les particules à chaque image.
 
 - Vtable IDA : `0x146CEC330`
 - Vtable Cheat Engine : `Project76Profile.exe+6CEC330`
 - Fonctions dans la vtable : environ 73
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

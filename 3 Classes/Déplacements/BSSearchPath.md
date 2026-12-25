@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "recherche + chemin"
+role: "Construit ou cherche un chemin"
 parent: "NiSearchPath"
 categorie: "Déplacements"
 vtable: "0x146CAF960"
@@ -9,12 +9,12 @@ vtable: "0x146CAF960"
 
 Système : [[Déplacements et téléportation]] · Catégorie : [[Classes - Déplacements]]
 
-recherche + chemin
+Construit ou cherche un chemin.
 
 - Vtable IDA : `0x146CAF960`
 - Vtable Cheat Engine : `Project76Profile.exe+6CAF960`
 - Fonctions dans la vtable : environ 4
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« id » + « udp »"
+role: "Un outil venu du moteur d'id Software : réseau, compression ou journal"
 categorie: "Autres"
 vtable: "0x146CECE68"
 ---
@@ -8,12 +8,12 @@ vtable: "0x146CECE68"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« id » + « udp »
+Un outil venu du moteur d'id Software : réseau, compression ou journal.
 
 - Vtable IDA : `0x146CECE68`
 - Vtable Cheat Engine : `Project76Profile.exe+6CECE68`
 - Fonctions dans la vtable : environ 1
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

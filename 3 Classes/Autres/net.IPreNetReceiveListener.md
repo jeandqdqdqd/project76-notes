@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "réseau + avant + « receive » + écoute"
+role: "Une partie du réseau du jeu"
 categorie: "Autres"
 vtable: "0x1461E12E8"
 aliases: ["net::IPreNetReceiveListener"]
@@ -9,12 +9,12 @@ aliases: ["net::IPreNetReceiveListener"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-réseau + avant + « receive » + écoute
+Une partie du réseau du jeu.
 
 - Vtable IDA : `0x1461E12E8`
 - Vtable Cheat Engine : `Project76Profile.exe+61E12E8`
 - Fonctions dans la vtable : environ 1
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

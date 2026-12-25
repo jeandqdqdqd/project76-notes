@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "jeu + script + déplacer + vers + petite fonction"
+role: "Exécute plus tard une action demandée par un script"
 parent: "GameScript::MoveToBaseFunctor"
 categorie: "Autres"
 vtable: "0x1465BC458"
@@ -10,12 +10,12 @@ aliases: ["GameScript::MoveToFunctor"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-jeu + script + déplacer + vers + petite fonction
+Exécute plus tard une action demandée par un script.
 
 - Vtable IDA : `0x1465BC458`
 - Vtable Cheat Engine : `Project76Profile.exe+65BC458`
 - Fonctions dans la vtable : environ 8
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

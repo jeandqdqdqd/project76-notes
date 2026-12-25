@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "mouvement + définir + chemin + « following »"
+role: "Fait suivre son chemin à un personnage"
 parent: "IMovementInterface"
 categorie: "Déplacements"
 vtable: "0x146C0E928"
@@ -9,12 +9,12 @@ vtable: "0x146C0E928"
 
 Système : [[Déplacements et téléportation]] · Catégorie : [[Classes - Déplacements]]
 
-mouvement + définir + chemin + « following »
+Fait suivre son chemin à un personnage.
 
 - Vtable IDA : `0x146C0E928`
 - Vtable Cheat Engine : `Project76Profile.exe+6C0E928`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

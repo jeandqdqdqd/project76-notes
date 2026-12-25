@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "test/débogage + texte + page"
+role: "La base des pages de test à l'écran"
 categorie: "Autres"
 vtable: "0x145F0A650"
 ---
@@ -8,12 +8,12 @@ vtable: "0x145F0A650"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-test/débogage + texte + page
+La base des pages de test à l'écran.
 
 - Vtable IDA : `0x145F0A650`
 - Vtable Cheat Engine : `Project76Profile.exe+5F0A650`
 - Fonctions dans la vtable : environ 4
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

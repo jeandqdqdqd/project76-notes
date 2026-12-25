@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "combat + comportement + arbre + bas"
+role: "IA de combat : le combat simplifié d'un PNJ éloigné"
 parent: "CombatBehaviorTree"
 categorie: "Combat et armes"
 vtable: "0x1465410C8"
@@ -9,12 +9,12 @@ vtable: "0x1465410C8"
 
 Système : [[Combat et armes]] · Catégorie : [[Classes - Combat et armes]]
 
-combat + comportement + arbre + bas
+IA de combat : le combat simplifié d'un PNJ éloigné.
 
 - Vtable IDA : `0x1465410C8`
 - Vtable Cheat Engine : `Project76Profile.exe+65410C8`
 - Fonctions dans la vtable : environ 1
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

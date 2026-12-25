@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« packed » + combiné + « geom » + données + donnée ajoutée"
+role: "Un maillage à afficher, ou ses données"
 parent: "NiExtraData"
 categorie: "Graphismes"
 vtable: "0x146C6C230"
@@ -9,12 +9,12 @@ vtable: "0x146C6C230"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-« packed » + combiné + « geom » + données + donnée ajoutée
+Un maillage à afficher, ou ses données.
 
 - Vtable IDA : `0x146C6C230`
 - Vtable Cheat Engine : `Project76Profile.exe+6C6C230`
 - Fonctions dans la vtable : environ 50
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

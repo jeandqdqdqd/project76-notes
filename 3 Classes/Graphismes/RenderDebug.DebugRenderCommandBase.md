@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "rendu graphique + test/débogage + commande + base"
+role: "Aide les développeurs à tester le jeu"
 categorie: "Graphismes"
 vtable: "0x14631C8A0"
 aliases: ["RenderDebug::DebugRenderCommandBase"]
@@ -9,12 +9,12 @@ aliases: ["RenderDebug::DebugRenderCommandBase"]
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-rendu graphique + test/débogage + commande + base
+Aide les développeurs à tester le jeu.
 
 - Vtable IDA : `0x14631C8A0`
 - Vtable Cheat Engine : `Project76Profile.exe+631C8A0`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

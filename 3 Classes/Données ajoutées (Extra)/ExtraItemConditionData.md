@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "donnée ajoutée + objet + état + données"
+role: "Donnée ajoutée à un objet : l'usure de l'objet"
 parent: "BSExtraData"
 categorie: "Données ajoutées (Extra)"
 vtable: "0x145E9C238"
@@ -9,12 +9,12 @@ vtable: "0x145E9C238"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - Données ajoutées (Extra)]]
 
-donnée ajoutée + objet + état + données
+Donnée ajoutée à un objet : l'usure de l'objet.
 
 - Vtable IDA : `0x145E9C238`
 - Vtable Cheat Engine : `Project76Profile.exe+5E9C238`
 - Fonctions dans la vtable : environ 8
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

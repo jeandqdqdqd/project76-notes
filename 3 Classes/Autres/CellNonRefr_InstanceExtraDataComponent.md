@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "cellule du monde + non + objet placé + en cours + donnée ajoutée + données + composant"
+role: "Une partie des données d'un objet, partagée ou mise à jour par le réseau"
 parent: "NetworkComponent"
 categorie: "Autres"
 vtable: "0x1463B0C00"
@@ -9,12 +9,12 @@ vtable: "0x1463B0C00"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-cellule du monde + non + objet placé + en cours + donnée ajoutée + données + composant
+Une partie des données d'un objet, partagée ou mise à jour par le réseau.
 
 - Vtable IDA : `0x1463B0C00`
 - Vtable Cheat Engine : `Project76Profile.exe+63B0C00`
 - Fonctions dans la vtable : environ 15
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

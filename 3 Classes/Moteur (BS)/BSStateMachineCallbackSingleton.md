@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "état + machine + rappel + « singleton »"
+role: "Une partie du système d'animation"
 parent: "IStateMachineCallbackSingleton"
 categorie: "Moteur (BS)"
 vtable: "0x146926708"
@@ -9,12 +9,12 @@ vtable: "0x146926708"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Moteur (BS)]]
 
-état + machine + rappel + « singleton »
+Une partie du système d'animation.
 
 - Vtable IDA : `0x146926708`
 - Vtable Cheat Engine : `Project76Profile.exe+6926708`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

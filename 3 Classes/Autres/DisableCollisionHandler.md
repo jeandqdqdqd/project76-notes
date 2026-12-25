@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "désactiver + collision + gestion"
+role: "Réagit à : les collisions coupées ou remises"
 parent: "IHandlerFunctor<Actor>"
 categorie: "Autres"
 vtable: "0x1464E2E28"
@@ -9,12 +9,12 @@ vtable: "0x1464E2E28"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-désactiver + collision + gestion
+Réagit à : les collisions coupées ou remises.
 
 - Vtable IDA : `0x1464E2E28`
 - Vtable Cheat Engine : `Project76Profile.exe+64E2E28`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

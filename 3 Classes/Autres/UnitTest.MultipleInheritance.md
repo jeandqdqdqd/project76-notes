@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« unit » + test + plusieurs + « inheritance »"
+role: "Une classe de test : elle ne sert pas au jeu"
 parent: "hkReferencedObject"
 categorie: "Autres"
 vtable: "0x1467E2B90"
@@ -10,12 +10,12 @@ aliases: ["UnitTest::MultipleInheritance"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« unit » + test + plusieurs + « inheritance »
+Une classe de test : elle ne sert pas au jeu.
 
 - Vtable IDA : `0x1467E2B90`
 - Vtable Cheat Engine : `Project76Profile.exe+67E2B90`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

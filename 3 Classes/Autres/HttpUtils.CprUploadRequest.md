@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« http » + outils + « cpr » + « upload » + demande"
+role: "Télécharge ou envoie un fichier par Internet"
 parent: "HttpUtils::CprBaseHttpRequest"
 categorie: "Autres"
 vtable: "0x1463D3308"
@@ -10,12 +10,12 @@ aliases: ["HttpUtils::CprUploadRequest"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« http » + outils + « cpr » + « upload » + demande
+Télécharge ou envoie un fichier par Internet.
 
 - Vtable IDA : `0x1463D3308`
 - Vtable Cheat Engine : `Project76Profile.exe+63D3308`
 - Fonctions dans la vtable : environ 12
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

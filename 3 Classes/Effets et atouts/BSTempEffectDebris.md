@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« emp » + effet + « debris »"
+role: "Un effet visuel de courte durée : débris, sang, impact"
 parent: "BSTempEffect"
 categorie: "Effets et atouts"
 vtable: "0x146162F20"
@@ -9,12 +9,12 @@ vtable: "0x146162F20"
 
 Système : [[Perks, magie et effets]] · Catégorie : [[Classes - Effets et atouts]]
 
-« emp » + effet + « debris »
+Un effet visuel de courte durée : débris, sang, impact.
 
 - Vtable IDA : `0x146162F20`
 - Vtable Cheat Engine : `Project76Profile.exe+6162F20`
 - Fonctions dans la vtable : environ 64
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

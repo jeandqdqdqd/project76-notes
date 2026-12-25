@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "rapide + jouer + carte + « voting » + composant"
+role: "Le vote de la carte"
 parent: "NetworkComponent"
 categorie: "Autres"
 vtable: "0x146231648"
@@ -9,12 +9,12 @@ vtable: "0x146231648"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-rapide + jouer + carte + « voting » + composant
+Le vote de la carte.
 
 - Vtable IDA : `0x146231648`
 - Vtable Cheat Engine : `Project76Profile.exe+6231648`
 - Fonctions dans la vtable : environ 15
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

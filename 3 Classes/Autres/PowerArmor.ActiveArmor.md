@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "puissance + armure + actif"
+role: "L'armure assistée portée"
 categorie: "Autres"
 vtable: "0x1461E8F10"
 aliases: ["PowerArmor::ActiveArmor"]
@@ -9,12 +9,12 @@ aliases: ["PowerArmor::ActiveArmor"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-puissance + armure + actif
+L'armure assistée portée.
 
 - Vtable IDA : `0x1461E8F10`
 - Vtable Cheat Engine : `Project76Profile.exe+61E8F10`
 - Fonctions dans la vtable : environ 5
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

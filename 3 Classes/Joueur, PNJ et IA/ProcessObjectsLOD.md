@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "traitement + objets + détail à distance"
+role: "Prépare les objets à charger ou à afficher"
 parent: "ProcessObjects"
 categorie: "Joueur, PNJ et IA"
 vtable: "0x146496690"
@@ -9,12 +9,12 @@ vtable: "0x146496690"
 
 Système : [[PNJ et IA]] · Catégorie : [[Classes - Joueur, PNJ et IA]]
 
-traitement + objets + détail à distance
+Prépare les objets à charger ou à afficher.
 
 - Vtable IDA : `0x146496690`
 - Vtable Cheat Engine : `Project76Profile.exe+6496690`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

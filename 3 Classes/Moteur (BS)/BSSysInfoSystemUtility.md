@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« sys » + information + système + « utility »"
+role: "Relie le jeu à Windows ou Steam : sauvegardes, messages, succès"
 categorie: "Moteur (BS)"
 vtable: "0x146CAAB48"
 ---
@@ -8,12 +8,12 @@ vtable: "0x146CAAB48"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Moteur (BS)]]
 
-« sys » + information + système + « utility »
+Relie le jeu à Windows ou Steam : sauvegardes, messages, succès.
 
 - Vtable IDA : `0x146CAAB48`
 - Vtable Cheat Engine : `Project76Profile.exe+6CAAB48`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

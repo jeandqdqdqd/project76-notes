@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "sort/effet + « contraption » + comportement"
+role: "Cherche ou parcourt des effets magiques"
 parent: "ContraptionBehavior"
 categorie: "Effets et atouts"
 vtable: "0x145EDAEB0"
@@ -9,12 +9,12 @@ vtable: "0x145EDAEB0"
 
 Système : [[Perks, magie et effets]] · Catégorie : [[Classes - Effets et atouts]]
 
-sort/effet + « contraption » + comportement
+Cherche ou parcourt des effets magiques.
 
 - Vtable IDA : `0x145EDAEB0`
 - Vtable Cheat Engine : `Project76Profile.exe+5EDAEB0`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

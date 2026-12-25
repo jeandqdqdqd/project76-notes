@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "critique + mort + caméra + état"
+role: "La caméra pendant une mort spectaculaire"
 parent: "ThirdPersonState"
 categorie: "Caméra"
 vtable: "0x146570BF0"
@@ -9,12 +9,12 @@ vtable: "0x146570BF0"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Caméra]]
 
-critique + mort + caméra + état
+La caméra pendant une mort spectaculaire.
 
 - Vtable IDA : `0x146570BF0`
 - Vtable Cheat Engine : `Project76Profile.exe+6570BF0`
 - Fonctions dans la vtable : environ 26
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« imagespace » + shader graphique + clair + passe + flou + « 13 »"
+role: "Effet d'image : le halo autour des zones claires"
 parent: "BSImagespaceShaderLegacy"
 categorie: "Graphismes"
 vtable: "0x146C5B168"
@@ -9,12 +9,12 @@ vtable: "0x146C5B168"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-« imagespace » + shader graphique + clair + passe + flou + « 13 »
+Effet d'image : le halo autour des zones claires.
 
 - Vtable IDA : `0x146C5B168`
 - Vtable Cheat Engine : `Project76Profile.exe+6C5B168`
 - Fonctions dans la vtable : environ 20
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

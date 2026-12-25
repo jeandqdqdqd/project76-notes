@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "actif/sur + « processed » + achat + terminé + événement"
+role: "Action de l'interface : signaler un achat terminé"
 parent: "TUIEventDispatcher<OnProcessedPurchaseCompleteEvent>"
 categorie: "Joueur, PNJ et IA"
 vtable: "0x1463407E0"
@@ -9,12 +9,12 @@ vtable: "0x1463407E0"
 
 Système : [[PNJ et IA]] · Catégorie : [[Classes - Joueur, PNJ et IA]]
 
-actif/sur + « processed » + achat + terminé + événement
+Action de l'interface : signaler un achat terminé.
 
 - Vtable IDA : `0x1463407E0`
 - Vtable Cheat Engine : `Project76Profile.exe+63407E0`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

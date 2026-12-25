@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« fallout » + monde + « reimport » + personnage"
+role: "Action de l'interface : copier à nouveau un personnage dans Fallout Worlds"
 parent: "TUIEventDispatcher<FalloutWorlds_ReimportCharacter>"
 categorie: "Joueur, PNJ et IA"
 vtable: "0x14626B530"
@@ -9,12 +9,12 @@ vtable: "0x14626B530"
 
 Système : [[PNJ et IA]] · Catégorie : [[Classes - Joueur, PNJ et IA]]
 
-« fallout » + monde + « reimport » + personnage
+Action de l'interface : copier à nouveau un personnage dans Fallout Worlds.
 
 - Vtable IDA : `0x14626B530`
 - Vtable Cheat Engine : `Project76Profile.exe+626B530`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

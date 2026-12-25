@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "visage + génération + « db » + triangle + en attente + référence"
+role: "Construit ou anime le visage d'un personnage"
 parent: "modèle C++"
 categorie: "Moteur (BS)"
 vtable: "0x14613EDC0"
@@ -10,12 +10,12 @@ aliases: ["BSFaceGenDB::TRI::QueuedHandles"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Moteur (BS)]]
 
-visage + génération + « db » + triangle + en attente + référence
+Construit ou anime le visage d'un personnage.
 
 - Vtable IDA : `0x14613EDC0`
 - Vtable Cheat Engine : `Project76Profile.exe+613EDC0`
 - Fonctions dans la vtable : environ 23
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

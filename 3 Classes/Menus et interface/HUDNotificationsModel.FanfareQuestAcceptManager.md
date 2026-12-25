@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "affichage tête haute + notification + modèle + annonce à l'écran + quête + accepter + gestion"
+role: "Gère l'annonce d'une nouvelle quête à accepter"
 parent: "BSInputEventSingleUser"
 categorie: "Menus et interface"
 vtable: "0x14630F348"
@@ -10,12 +10,12 @@ aliases: ["HUDNotificationsModel::FanfareQuestAcceptManager"]
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Menus et interface]]
 
-affichage tête haute + notification + modèle + annonce à l'écran + quête + accepter + gestion
+Gère l'annonce d'une nouvelle quête à accepter.
 
 - Vtable IDA : `0x14630F348`
 - Vtable Cheat Engine : `Project76Profile.exe+630F348`
 - Fonctions dans la vtable : environ 1
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

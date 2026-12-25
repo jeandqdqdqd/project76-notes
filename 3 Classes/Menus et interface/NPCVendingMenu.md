@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "PNJ + distributeur + menu"
+role: "Menu : le commerce avec un marchand"
 parent: "GameMenuBase"
 categorie: "Menus et interface"
 vtable: "0x14633FD28"
@@ -9,12 +9,12 @@ vtable: "0x14633FD28"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Menus et interface]]
 
-PNJ + distributeur + menu
+Menu : le commerce avec un marchand.
 
 - Vtable IDA : `0x14633FD28`
 - Vtable Cheat Engine : `Project76Profile.exe+633FD28`
 - Fonctions dans la vtable : environ 23
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

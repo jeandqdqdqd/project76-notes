@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "atout + « validator » + parcours"
+role: "Parcourt ou vérifie les atouts d'un joueur"
 parent: "PerkVisitor"
 categorie: "Effets et atouts"
 vtable: "0x1463A5B28"
@@ -9,12 +9,12 @@ vtable: "0x1463A5B28"
 
 Système : [[Perks, magie et effets]] · Catégorie : [[Classes - Effets et atouts]]
 
-atout + « validator » + parcours
+Parcourt ou vérifie les atouts d'un joueur.
 
 - Vtable IDA : `0x1463A5B28`
 - Vtable Cheat Engine : `Project76Profile.exe+63A5B28`
 - Fonctions dans la vtable : environ 1
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

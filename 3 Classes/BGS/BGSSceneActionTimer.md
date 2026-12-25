@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "scène + action + minuteur"
+role: "Étape d'une scène : une attente"
 parent: "BGSSceneAction"
 categorie: "BGS"
 vtable: "0x146032D20"
@@ -9,12 +9,12 @@ vtable: "0x146032D20"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-scène + action + minuteur
+Étape d'une scène : une attente.
 
 - Vtable IDA : `0x146032D20`
 - Vtable Cheat Engine : `Project76Profile.exe+6032D20`
 - Fonctions dans la vtable : environ 18
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

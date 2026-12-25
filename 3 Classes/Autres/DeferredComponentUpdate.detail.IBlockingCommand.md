@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« deferred » + composant + mise à jour + « detail » + « blocking » + commande"
+role: "Une partie des données d'un objet, partagée ou mise à jour par le réseau"
 parent: "DeferredComponentUpdate::detail::ICommand"
 categorie: "Autres"
 vtable: "0x1463BCF50"
@@ -10,12 +10,12 @@ aliases: ["DeferredComponentUpdate::detail::IBlockingCommand"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« deferred » + composant + mise à jour + « detail » + « blocking » + commande
+Une partie des données d'un objet, partagée ou mise à jour par le réseau.
 
 - Vtable IDA : `0x1463BCF50`
 - Vtable Cheat Engine : `Project76Profile.exe+63BCF50`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

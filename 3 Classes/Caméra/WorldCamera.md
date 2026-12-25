@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "monde + caméra"
+role: "Une caméra du jeu"
 parent: "TESCamera"
 categorie: "Caméra"
 vtable: "0x1461B9EE0"
@@ -9,12 +9,12 @@ vtable: "0x1461B9EE0"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Caméra]]
 
-monde + caméra
+Une caméra du jeu.
 
 - Vtable IDA : `0x1461B9EE0`
 - Vtable Cheat Engine : `Project76Profile.exe+61B9EE0`
 - Fonctions dans la vtable : environ 4
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

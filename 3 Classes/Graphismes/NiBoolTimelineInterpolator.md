@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« bool » + « timeline » + « interpolator »"
+role: "Moteur graphique : le calcul d'une valeur animée entre deux images clés"
 parent: "NiBoolInterpolator"
 categorie: "Graphismes"
 vtable: "0x146CB7148"
@@ -9,12 +9,12 @@ vtable: "0x146CB7148"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-« bool » + « timeline » + « interpolator »
+Moteur graphique : le calcul d'une valeur animée entre deux images clés.
 
 - Vtable IDA : `0x146CB7148`
 - Vtable Cheat Engine : `Project76Profile.exe+6CB7148`
 - Fonctions dans la vtable : environ 74
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

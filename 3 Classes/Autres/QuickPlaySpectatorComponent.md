@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "rapide + jouer + spectateur + composant"
+role: "Le mode spectateur"
 parent: "ObjectREFRNetworkEntityComponent"
 categorie: "Autres"
 vtable: "0x1463F1028"
@@ -9,12 +9,12 @@ vtable: "0x1463F1028"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-rapide + jouer + spectateur + composant
+Le mode spectateur.
 
 - Vtable IDA : `0x1463F1028`
 - Vtable Cheat Engine : `Project76Profile.exe+63F1028`
 - Fonctions dans la vtable : environ 19
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

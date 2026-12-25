@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« perform » + « op » + « func »"
+role: "Applique une opération à une liste"
 categorie: "Autres"
 vtable: "0x146CC82B8"
 ---
@@ -8,12 +8,12 @@ vtable: "0x146CC82B8"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« perform » + « op » + « func »
+Applique une opération à une liste.
 
 - Vtable IDA : `0x146CC82B8`
 - Vtable Cheat Engine : `Project76Profile.exe+6CC82B8`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

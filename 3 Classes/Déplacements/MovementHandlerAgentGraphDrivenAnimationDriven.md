@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "mouvement + gestion + « agent » + graphe + « driven » + animation"
+role: "Transforme le mouvement voulu en animation et en vitesse"
 parent: "MovementHandlerAgent"
 categorie: "Déplacements"
 vtable: "0x145F203D0"
@@ -9,12 +9,12 @@ vtable: "0x145F203D0"
 
 Système : [[Déplacements et téléportation]] · Catégorie : [[Classes - Déplacements]]
 
-mouvement + gestion + « agent » + graphe + « driven » + animation
+Transforme le mouvement voulu en animation et en vitesse.
 
 - Vtable IDA : `0x145F203D0`
 - Vtable Cheat Engine : `Project76Profile.exe+5F203D0`
 - Fonctions dans la vtable : environ 15
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

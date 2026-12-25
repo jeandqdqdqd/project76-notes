@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "discrétion + état + changement + gestion"
+role: "Réagit quand cet état change : la discrétion"
 parent: "IHandlerFunctor<Actor>"
 categorie: "Autres"
 vtable: "0x1464E3228"
@@ -9,12 +9,12 @@ vtable: "0x1464E3228"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-discrétion + état + changement + gestion
+Réagit quand cet état change : la discrétion.
 
 - Vtable IDA : `0x1464E3228`
 - Vtable Cheat Engine : `Project76Profile.exe+64E3228`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

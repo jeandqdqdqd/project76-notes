@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "éclairage (Enlighten) + « bake » + sortie + sonde + définir + visibilité"
+role: "Une partie d'Enlighten, qui calcule la lumière indirecte"
 parent: "Geo::IGeoSerialisable"
 categorie: "Autres"
 vtable: "0x146D2B128"
@@ -10,12 +10,12 @@ aliases: ["Enlighten::IBakeOutputProbeSetVisibility"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-éclairage (Enlighten) + « bake » + sortie + sonde + définir + visibilité
+Une partie d'Enlighten, qui calcule la lumière indirecte.
 
 - Vtable IDA : `0x146D2B128`
 - Vtable Cheat Engine : `Project76Profile.exe+6D2B128`
 - Fonctions dans la vtable : environ 5
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

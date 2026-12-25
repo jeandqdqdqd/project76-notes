@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "arrêt + monture + caméra + gestion"
+role: "Réagit à : la fin de la caméra de monture"
 parent: "IHandlerFunctor<Actor>"
 categorie: "Caméra"
 vtable: "0x1464E2B88"
@@ -9,12 +9,12 @@ vtable: "0x1464E2B88"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Caméra]]
 
-arrêt + monture + caméra + gestion
+Réagit à : la fin de la caméra de monture.
 
 - Vtable IDA : `0x1464E2B88`
 - Vtable Cheat Engine : `Project76Profile.exe+64E2B88`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

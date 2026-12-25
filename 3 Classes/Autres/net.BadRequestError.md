@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "réseau + « bad » + demande + erreur"
+role: "Une erreur du réseau"
 parent: "net::Exception"
 categorie: "Autres"
 vtable: "0x146394660"
@@ -10,12 +10,12 @@ aliases: ["net::BadRequestError"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-réseau + « bad » + demande + erreur
+Une erreur du réseau.
 
 - Vtable IDA : `0x146394660`
 - Vtable Cheat Engine : `Project76Profile.exe+6394660`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "actif/sur + défi + « tracked » + événement"
+role: "Action de l'interface : suivre un défi ou signaler sa réussite"
 parent: "TUIEventDispatcher<OnChallengeTrackedEvent>"
 categorie: "Autres"
 vtable: "0x146255F28"
@@ -9,12 +9,12 @@ vtable: "0x146255F28"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-actif/sur + défi + « tracked » + événement
+Action de l'interface : suivre un défi ou signaler sa réussite.
 
 - Vtable IDA : `0x146255F28`
 - Vtable Cheat Engine : `Project76Profile.exe+6255F28`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

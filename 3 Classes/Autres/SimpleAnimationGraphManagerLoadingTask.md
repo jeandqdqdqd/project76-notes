@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« simple » + animation + graphe + gestion + chargement + tâche"
+role: "Une partie du système d'animation"
 parent: "IAnimationGraphManagerLoadingTask"
 categorie: "Autres"
 vtable: "0x146198A88"
@@ -9,12 +9,12 @@ vtable: "0x146198A88"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« simple » + animation + graphe + gestion + chargement + tâche
+Une partie du système d'animation.
 
 - Vtable IDA : `0x146198A88`
 - Vtable Cheat Engine : `Project76Profile.exe+6198A88`
 - Fonctions dans la vtable : environ 25
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

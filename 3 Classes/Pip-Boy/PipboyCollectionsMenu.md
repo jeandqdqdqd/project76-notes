@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "Pip-Boy + « collections » + menu"
+role: "Menu : la page Collections du Pip-Boy"
 parent: "PipboySubMenu"
 categorie: "Pip-Boy"
 vtable: "0x1463487D8"
@@ -9,12 +9,12 @@ vtable: "0x1463487D8"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Pip-Boy]]
 
-Pip-Boy + « collections » + menu
+Menu : la page Collections du Pip-Boy.
 
 - Vtable IDA : `0x1463487D8`
 - Vtable Cheat Engine : `Project76Profile.exe+63487D8`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

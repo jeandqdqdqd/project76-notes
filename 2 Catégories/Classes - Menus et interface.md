@@ -8,412 +8,412 @@ Système : [[Interface et Pip-Boy]]
 
 409 éléments.
 
-- [[AtomicShopMenu]] : « atomic » + « shop » + menu
-- [[AtomicShopMenu.StoreBrowserImage|AtomicShopMenu::StoreBrowserImage]] : « atomic » + « shop » + menu + boutique + navigateur + image
-- [[BabylonHUDMenu]] : Babylon (mode de jeu) + affichage tête haute + menu
-- [[BookMenu]] : livre + menu
-- [[BSGUIWidget]] : interface + « widget »
-- [[BSImagespaceShaderModMenuEffect]] : « imagespace » + shader graphique + modification + menu + effet
-- [[BSImagespaceShaderModMenuGlowComposite]] : « imagespace » + shader graphique + modification + menu + « glow » + « composite »
-- [[BSImGuiHelpMenu]] : « im » + interface + aide + menu
-- [[BSImGuiPerkMenu]] : « im » + interface + atout + menu
-- [[BSOverlayMenu]] : superposition + menu
-- [[BSOverlayMenuData]] : superposition + menu + données
-- [[BSScaleformGraphWidget]] : « scaleform » + graphe + « widget »
-- [[BSScaleformTextureWidget]] : « scaleform » + texture + « widget »
-- [[BSScaleformTextWidget]] : « scaleform » + texte + « widget »
-- [[ButtonBarMenu]] : bouton + barre + menu
-- [[CameraScopeDataModel]] : caméra + lunette + données + modèle
-- [[CameraScopeMenu]] : caméra + lunette + menu
-- [[CampPlacementMenu]] : C.A.M.P. + placement + menu
-- [[CampSlotsDataModel]] : C.A.M.P. + « slots » + données + modèle
-- [[CampVendingInventoryDataModel]] : C.A.M.P. + distributeur + inventaire + données + modèle
-- [[CampVendingMenu]] : C.A.M.P. + distributeur + menu
-- [[CampVendingOfferDataModel]] : C.A.M.P. + distributeur + « offer » + données + modèle
-- [[ChallengePassDataModel]] : défi + passe + données + modèle
-- [[ChallengesMenuClosed]] : défi + menu + « closed »
-- [[ChallengeUIDataModel]] : défi + interface + données + modèle
-- [[CharacterCardDataModel]] : personnage + carte (atout) + données + modèle
-- [[CharacterMenu_DeleteCharacter]] : personnage + menu + supprimer
-- [[CharacterMenu_ListCharacters]] : personnage + menu + liste
-- [[CharacterMenu_NewCharacter]] : personnage + menu + nouveau
-- [[CharacterMenu_SelectCharacter]] : personnage + menu + sélection
-- [[CharacterSelection_MenuClose]] : personnage + sélection + menu + proche/fermer
-- [[CharacterSelection_MenuOpen]] : personnage + sélection + menu + ouvrir
-- [[CloseFO1SplashMenu]] : proche/fermer + « fo » + éclaboussure + menu
-- [[CloseInstanceTutorialMenu]] : proche/fermer + en cours + tutoriel + menu
-- [[closeShopMenu]] : proche/fermer + « shop » + menu
-- [[CloseSplashMenu]] : proche/fermer + éclaboussure + menu
-- [[Console]] : console
-- [[ConsoleNativeUIMenu]] : console + « native » + interface + menu
-- [[ContainerMenu]] : conteneur + menu
-- [[ControlMapDataModel]] : contrôle + carte + données + modèle
-- [[CursorMenu]] : curseur + menu
-- [[DailyOpsDataModel]] : « daily » + « ops » + données + modèle
-- [[DailyOpsMenu]] : « daily » + « ops » + menu
-- [[DeathRespawnMenu]] : mort + réapparition + menu
-- [[DebugTextMenu]] : test/débogage + texte + menu
-- [[DefaultScopeMenu]] : par défaut + lunette + menu
-- [[DialogueMenu]] : dialogue + menu
-- [[EditFalloutWorldsDataModel]] : « edit » + « fallout » + monde + données + modèle
-- [[EditWorldsMenu]] : « edit » + monde + menu
-- [[EndOfMatchMenu]] : fin + de + partie + menu
-- [[EndOfMatchMenu.Params|EndOfMatchMenu::Params]] : fin + de + partie + menu + paramètre
-- [[EndOfMatchMenu_AnimationFinished]] : fin + de + partie + menu + animation + « finished »
-- [[ExamineConfirmMenu]] : « examine » + confirmation + menu
-- [[ExamineConfirmMenu.ICallback|ExamineConfirmMenu::ICallback]] : « examine » + confirmation + menu + rappel
-- [[ExamineConfirmMenu.InitData|ExamineConfirmMenu::InitData]] : « examine » + confirmation + menu + « init » + données
-- [[ExamineConfirmMenu.InitDataBuild|ExamineConfirmMenu::InitDataBuild]] : « examine » + confirmation + menu + « init » + données + construction
-- [[ExamineConfirmMenu.InitDataFavorite|ExamineConfirmMenu::InitDataFavorite]] : « examine » + confirmation + menu + « init » + données + « favorite »
-- [[ExamineConfirmMenu.InitDataRemove|ExamineConfirmMenu::InitDataRemove]] : « examine » + confirmation + menu + « init » + données + retirer
-- [[ExamineConfirmMenu.InitDataRepairFailure|ExamineConfirmMenu::InitDataRepairFailure]] : « examine » + confirmation + menu + « init » + données + réparation + échec
-- [[ExamineConfirmMenu.InitDataScrapAll|ExamineConfirmMenu::InitDataScrapAll]] : « examine » + confirmation + menu + « init » + données + recyclage/ferraille + tout
-- [[ExamineConfirmMenu.InitDataWorkshopRepairAll|ExamineConfirmMenu::InitDataWorkshopRepairAll]] : « examine » + confirmation + menu + « init » + données + atelier + réparation + tout
-- [[ExamineConfirmMenu.InitDataWorkshopRepairFailure|ExamineConfirmMenu::InitDataWorkshopRepairFailure]] : « examine » + confirmation + menu + « init » + données + atelier + réparation + échec
-- [[ExamineConfirmMenu.InitDataWorkshopScrapAllFailure|ExamineConfirmMenu::InitDataWorkshopScrapAllFailure]] : « examine » + confirmation + menu + « init » + données + atelier + recyclage/ferraille + tout + échec
-- [[ExamineMenu]] : « examine » + menu
-- [[ExamineMenu.ExamineMenuModeData|ExamineMenu::ExamineMenuModeData]] : « examine » + menu + mode + données
-- [[ExamineMenu.InitialObjectInstanceVisitor|ExamineMenu::InitialObjectInstanceVisitor]] : « examine » + menu + initial + objet + en cours + parcours
-- [[ExamineMenu.ItemLevelEligibility|ExamineMenu::ItemLevelEligibility]] : « examine » + menu + objet + niveau + « eligibility »
-- [[ExamineMenu.ItemLevelEligibilityEntry|ExamineMenu::ItemLevelEligibilityEntry]] : « examine » + menu + objet + niveau + « eligibility » + entrée
-- [[ExitToMainMenuCallback]] : sortie + vers + principal + menu + rappel
-- [[ExpeditionsDataModel]] : « expeditions » + données + modèle
-- [[ExpeditionsPostMatchMenu]] : « expeditions » + après + partie + menu
-- [[ExternalPurchaseDataModel]] : externe + achat + données + modèle
-- [[ExternalPurchaseMenu]] : externe + achat + menu
-- [[ExternalPurchaseMenu_BulkPurchase]] : externe + achat + menu + « bulk »
-- [[ExternalPurchaseMenu_CancelPurchase]] : externe + achat + menu + annuler
-- [[ExternalPurchaseMenu_CreateBulkPurchase]] : externe + achat + menu + créer + « bulk »
-- [[ExternalPurchaseMenu_Failure]] : externe + achat + menu + échec
-- [[ExternalPurchaseMenu_GotoAtoms]] : externe + achat + menu + « goto » + « atoms »
-- [[ExternalPurchaseMenu_GotoStore]] : externe + achat + menu + « goto » + boutique
-- [[ExtraTerminalMenuItems]] : donnée ajoutée + terminal + menu + objets
-- [[FaderMenu]] : « fader » + menu
-- [[FalloutWorlds_CloseEditWorldsMenu]] : « fallout » + monde + proche/fermer + « edit » + menu
-- [[FalloutWorlds_CloseFalloutWorldsCharacterMenu]] : « fallout » + monde + proche/fermer + personnage + menu
-- [[FalloutWorlds_CloseFalloutWorldsMenu]] : « fallout » + monde + proche/fermer + menu
-- [[FalloutWorlds_CloseFalloutWorldsUnlinkMenu]] : « fallout » + monde + proche/fermer + « unlink » + menu
-- [[FalloutWorlds_OpenEditWorldsMenu]] : « fallout » + monde + ouvrir + « edit » + menu
-- [[FalloutWorlds_OpenFalloutWorldsCharacterMenu]] : « fallout » + monde + ouvrir + personnage + menu
-- [[FalloutWorlds_OpenFalloutWorldsMenu]] : « fallout » + monde + ouvrir + menu
-- [[FalloutWorlds_OpenFalloutWorldsUnlinkMenu]] : « fallout » + monde + ouvrir + « unlink » + menu
-- [[FalloutWorldsCharacterMenu]] : « fallout » + monde + personnage + menu
-- [[FalloutWorldsDataModel]] : « fallout » + monde + données + modèle
-- [[FalloutWorldsDetailsMenu]] : « fallout » + monde + « details » + menu
-- [[FalloutWorldsMenu]] : « fallout » + monde + menu
-- [[FalloutWorldsUnlinkMenu]] : « fallout » + monde + « unlink » + menu
-- [[FavoritesMenu]] : « favorites » + menu
-- [[FrobberDataModel]] : « frobber » + données + modèle
+- [[AtomicShopMenu]] : Menu : la boutique Atomic
+- [[AtomicShopMenu.StoreBrowserImage|AtomicShopMenu::StoreBrowserImage]] : Une image de la boutique Atomic
+- [[BabylonHUDMenu]] : Menu : l'affichage de Nuclear Winter
+- [[BookMenu]] : Menu : la lecture d'un livre ou d'une note
+- [[BSGUIWidget]] : Relie un menu Scaleform au jeu
+- [[BSImagespaceShaderModMenuEffect]] : Effet d'image : le menu de modification d'arme
+- [[BSImagespaceShaderModMenuGlowComposite]] : Effet d'image : le menu de modification d'arme
+- [[BSImGuiHelpMenu]] : Menu : un menu de test des développeurs
+- [[BSImGuiPerkMenu]] : Menu : un menu de test des développeurs
+- [[BSOverlayMenu]] : Affiche des informations de test à l'écran
+- [[BSOverlayMenuData]] : Affiche des informations de test à l'écran
+- [[BSScaleformGraphWidget]] : Relie un menu Scaleform au jeu
+- [[BSScaleformTextureWidget]] : Relie un menu Scaleform au jeu
+- [[BSScaleformTextWidget]] : Relie un menu Scaleform au jeu
+- [[ButtonBarMenu]] : Menu : la barre des touches en bas de l'écran
+- [[CameraScopeDataModel]] : Données envoyées au menu : la lunette
+- [[CameraScopeMenu]] : Menu : la lunette de visée
+- [[CampPlacementMenu]] : Menu : le placement du C.A.M.P.
+- [[CampSlotsDataModel]] : Données envoyées au menu : les emplacements de C.A.M.P.
+- [[CampVendingInventoryDataModel]] : Données envoyées au menu : les ventes d'un distributeur
+- [[CampVendingMenu]] : Menu : le distributeur d'un C.A.M.P.
+- [[CampVendingOfferDataModel]] : Données envoyées au menu : les ventes d'un distributeur
+- [[ChallengePassDataModel]] : Données envoyées au menu : les défis
+- [[ChallengesMenuClosed]] : Action de l'interface : ouvrir ou fermer les défis
+- [[ChallengeUIDataModel]] : Données envoyées au menu : les défis
+- [[CharacterCardDataModel]] : Données envoyées au menu : la carte de personnage
+- [[CharacterMenu_DeleteCharacter]] : Action de l'interface : supprimer un personnage
+- [[CharacterMenu_ListCharacters]] : Action de l'interface : afficher la liste des personnages
+- [[CharacterMenu_NewCharacter]] : Action de l'interface : créer un personnage
+- [[CharacterMenu_SelectCharacter]] : Action de l'interface : choisir ou survoler un personnage
+- [[CharacterSelection_MenuClose]] : Action de l'interface : ouvrir ou fermer le choix du personnage
+- [[CharacterSelection_MenuOpen]] : Action de l'interface : ouvrir ou fermer le choix du personnage
+- [[CloseFO1SplashMenu]] : Action de l'interface : ouvrir ou fermer l'annonce
+- [[CloseInstanceTutorialMenu]] : Action de l'interface : fermer l'aide des intérieurs privés
+- [[closeShopMenu]] : Action de l'interface : fermer la boutique ou l'échange
+- [[CloseSplashMenu]] : Action de l'interface : ouvrir ou fermer l'annonce
+- [[Console]] : La console de commandes
+- [[ConsoleNativeUIMenu]] : Menu : la console
+- [[ContainerMenu]] : Menu : l'ouverture d'un contenant
+- [[ControlMapDataModel]] : Données envoyées au menu : les touches
+- [[CursorMenu]] : Menu : le curseur
+- [[DailyOpsDataModel]] : Données envoyées au menu : les opérations quotidiennes
+- [[DailyOpsMenu]] : Menu : les opérations quotidiennes
+- [[DeathRespawnMenu]] : Menu : la mort et la réapparition
+- [[DebugTextMenu]] : Page de test à l'écran : le choix des pages
+- [[DefaultScopeMenu]] : Menu : la lunette de visée
+- [[DialogueMenu]] : Menu : les dialogues
+- [[EditFalloutWorldsDataModel]] : Données envoyées au menu : les mondes personnalisés
+- [[EditWorldsMenu]] : Menu : les réglages d'un monde personnalisé
+- [[EndOfMatchMenu]] : Menu : la fin d'une partie
+- [[EndOfMatchMenu.Params|EndOfMatchMenu::Params]] : Les résultats montrés en fin de partie
+- [[EndOfMatchMenu_AnimationFinished]] : Action de l'interface : signaler la fin de l'animation de fin de partie
+- [[ExamineConfirmMenu]] : Menu : la confirmation à l'établi
+- [[ExamineConfirmMenu.ICallback|ExamineConfirmMenu::ICallback]] : Réagit au choix fait à l'établi
+- [[ExamineConfirmMenu.InitData|ExamineConfirmMenu::InitData]] : Le contenu d'une fenêtre de confirmation : fabriquer, recycler, réparer
+- [[ExamineConfirmMenu.InitDataBuild|ExamineConfirmMenu::InitDataBuild]] : Le contenu d'une fenêtre de confirmation : fabriquer, recycler, réparer
+- [[ExamineConfirmMenu.InitDataFavorite|ExamineConfirmMenu::InitDataFavorite]] : Le contenu d'une fenêtre de confirmation : fabriquer, recycler, réparer
+- [[ExamineConfirmMenu.InitDataRemove|ExamineConfirmMenu::InitDataRemove]] : Le contenu d'une fenêtre de confirmation : fabriquer, recycler, réparer
+- [[ExamineConfirmMenu.InitDataRepairFailure|ExamineConfirmMenu::InitDataRepairFailure]] : Le contenu d'une fenêtre de confirmation : fabriquer, recycler, réparer
+- [[ExamineConfirmMenu.InitDataScrapAll|ExamineConfirmMenu::InitDataScrapAll]] : Le contenu d'une fenêtre de confirmation : fabriquer, recycler, réparer
+- [[ExamineConfirmMenu.InitDataWorkshopRepairAll|ExamineConfirmMenu::InitDataWorkshopRepairAll]] : Le contenu d'une fenêtre de confirmation : fabriquer, recycler, réparer
+- [[ExamineConfirmMenu.InitDataWorkshopRepairFailure|ExamineConfirmMenu::InitDataWorkshopRepairFailure]] : Le contenu d'une fenêtre de confirmation : fabriquer, recycler, réparer
+- [[ExamineConfirmMenu.InitDataWorkshopScrapAllFailure|ExamineConfirmMenu::InitDataWorkshopScrapAllFailure]] : Le contenu d'une fenêtre de confirmation : fabriquer, recycler, réparer
+- [[ExamineMenu]] : Menu : l'inspection et la modification d'un objet
+- [[ExamineMenu.ExamineMenuModeData|ExamineMenu::ExamineMenuModeData]] : Prépare l'objet montré à l'établi
+- [[ExamineMenu.InitialObjectInstanceVisitor|ExamineMenu::InitialObjectInstanceVisitor]] : Prépare l'objet montré à l'établi
+- [[ExamineMenu.ItemLevelEligibility|ExamineMenu::ItemLevelEligibility]] : Les niveaux possibles pour l'objet à fabriquer
+- [[ExamineMenu.ItemLevelEligibilityEntry|ExamineMenu::ItemLevelEligibilityEntry]] : Les niveaux possibles pour l'objet à fabriquer
+- [[ExitToMainMenuCallback]] : Réponse du joueur à un message : revenir au menu principal
+- [[ExpeditionsDataModel]] : Données envoyées au menu : les expéditions
+- [[ExpeditionsPostMatchMenu]] : Menu : la fin d'une expédition
+- [[ExternalPurchaseDataModel]] : Données envoyées au menu : les achats d'Atoms
+- [[ExternalPurchaseMenu]] : Menu : l'achat d'Atoms
+- [[ExternalPurchaseMenu_BulkPurchase]] : Action de l'interface : acheter plusieurs articles
+- [[ExternalPurchaseMenu_CancelPurchase]] : Action de l'interface : annuler un achat
+- [[ExternalPurchaseMenu_CreateBulkPurchase]] : Action de l'interface : acheter plusieurs articles
+- [[ExternalPurchaseMenu_Failure]] : Action de l'interface : signaler un achat échoué
+- [[ExternalPurchaseMenu_GotoAtoms]] : Action de l'interface : ouvrir l'achat d'Atoms
+- [[ExternalPurchaseMenu_GotoStore]] : Action de l'interface : ouvrir la boutique
+- [[ExtraTerminalMenuItems]] : Donnée ajoutée à un objet : les lignes ajoutées à un terminal
+- [[FaderMenu]] : Menu : le fondu à l'écran
+- [[FalloutWorlds_CloseEditWorldsMenu]] : Action de l'interface : ouvrir ou fermer les réglages d'un monde
+- [[FalloutWorlds_CloseFalloutWorldsCharacterMenu]] : Action de l'interface : ouvrir ou fermer le choix du personnage de Fallout Worlds
+- [[FalloutWorlds_CloseFalloutWorldsMenu]] : Action de l'interface : ouvrir ou fermer Fallout Worlds
+- [[FalloutWorlds_CloseFalloutWorldsUnlinkMenu]] : Action de l'interface : séparer un personnage de Fallout Worlds
+- [[FalloutWorlds_OpenEditWorldsMenu]] : Action de l'interface : ouvrir ou fermer les réglages d'un monde
+- [[FalloutWorlds_OpenFalloutWorldsCharacterMenu]] : Action de l'interface : ouvrir ou fermer le choix du personnage de Fallout Worlds
+- [[FalloutWorlds_OpenFalloutWorldsMenu]] : Action de l'interface : ouvrir ou fermer Fallout Worlds
+- [[FalloutWorlds_OpenFalloutWorldsUnlinkMenu]] : Action de l'interface : séparer un personnage de Fallout Worlds
+- [[FalloutWorldsCharacterMenu]] : Menu : le choix du personnage dans Fallout Worlds
+- [[FalloutWorldsDataModel]] : Données envoyées au menu : les mondes personnalisés
+- [[FalloutWorldsDetailsMenu]] : Menu : les détails d'un monde personnalisé
+- [[FalloutWorldsMenu]] : Menu : Fallout Worlds
+- [[FalloutWorldsUnlinkMenu]] : Menu : la séparation d'un personnage et de Fallout Worlds
+- [[FavoritesMenu]] : Menu : la roue des favoris
+- [[FrobberDataModel]] : Données envoyées au menu : l'objet visé et ses actions possibles
 - [[GameMenuBase]] : Base des menus du jeu
-- [[GameOverlayMenu]] : jeu + superposition + menu
-- [[GameScript.MenuEventHandler|GameScript::MenuEventHandler]] : jeu + script + menu + événement + gestion
-- [[GameStatePromptDataModel]] : jeu + état + invite + données + modèle
-- [[GameStatePromptDataModel.GameStatePromptUIData|GameStatePromptDataModel::GameStatePromptUIData]] : jeu + état + invite + données + modèle + interface
-- [[GameUIModel.HUDColor|GameUIModel::HUDColor]] : jeu + interface + modèle + affichage tête haute + couleur
-- [[GenericMenu]] : « generic » + menu
-- [[GotoChallengesMenuEvent]] : « goto » + défi + menu + événement
-- [[GotoChallengesUIMenuEvent]] : « goto » + défi + interface + menu + événement
-- [[GotoSeasonBoardMenuEvent]] : « goto » + saison + « board » + menu + événement
-- [[HolotapeMenu]] : holobande + menu
-- [[Hub_BackoutOfMainMenu]] : « hub » + « backout » + de + principal + menu
-- [[HubDataModel]] : « hub » + données + modèle
-- [[HubMenu]] : « hub » + menu
-- [[HubMenuEventHelper]] : « hub » + menu + événement + aide
-- [[HUD_ClearCompletionRewardsFlagEvent]] : affichage tête haute + « clear » + « completion » + récompense + « flag » + événement
-- [[HUD_DiscardFanfareEvent]] : affichage tête haute + « discard » + annonce à l'écran + événement
-- [[HUD_DOCompleteFanfareEvent]] : affichage tête haute + « do » + terminé + annonce à l'écran + événement
-- [[HUD_ListenForQuestAcceptEvent]] : affichage tête haute + « listen » + pour + quête + accepter + événement
-- [[HUD_LocationBusyEvent]] : affichage tête haute + lieu + « busy » + événement
-- [[HUD_ShowCurrencyRewardEvent]] : affichage tête haute + afficher + monnaie + récompense + événement
-- [[HUD_ShowDOModalEvent]] : affichage tête haute + afficher + « do » + « modal » + événement
-- [[HUD_ShowXPRewardEvent]] : affichage tête haute + afficher + expérience + récompense + événement
-- [[HUDActionPointMeter]] : affichage tête haute + action + point + « meter »
-- [[HUDActiveEffectsDisplay]] : affichage tête haute + actif + effets + affichage
-- [[HUDActiveEffectsModel]] : affichage tête haute + actif + effets + modèle
-- [[HUDActorValueMeterBase]] : affichage tête haute + personnage + valeur + « meter » + base
-- [[HUDAmmoCounter]] : affichage tête haute + munitions + « counter »
-- [[HUDBabylonDataModel]] : affichage tête haute + Babylon (mode de jeu) + données + modèle
-- [[HUDBleedoutHealthMeter]] : affichage tête haute + agonie + vie + « meter »
-- [[HUDChat]] : affichage tête haute + « chat »
-- [[HUDCompass]] : affichage tête haute + boussole
-- [[HUDCompassBase]] : affichage tête haute + boussole + base
-- [[HUDCompassDegreeDirectionMarker]] : affichage tête haute + boussole + « degree » + direction + marqueur
-- [[HUDCompassDirectionMarker]] : affichage tête haute + boussole + direction + marqueur
-- [[HUDCompassMarker]] : affichage tête haute + boussole + marqueur
-- [[HUDCompassMarkerBase]] : affichage tête haute + boussole + marqueur + base
-- [[HUDCompassTickMarker]] : affichage tête haute + boussole + « tick » + marqueur
-- [[HUDComponentBase]] : affichage tête haute + composant + base
-- [[HUDCriticalMeter]] : affichage tête haute + critique + « meter »
-- [[HUDCrosshair]] : affichage tête haute + « crosshair »
-- [[HUDData]] : affichage tête haute + données
-- [[HUDDataBase]] : affichage tête haute + données + base
-- [[HUDDataModel]] : affichage tête haute + données + modèle
-- [[HUDDirectionalHitIndicatorDataModel]] : affichage tête haute + directionnel + coup reçu/donné + « indicator » + données + modèle
-- [[HUDEnemyHealthMeter]] : affichage tête haute + ennemi + vie + « meter »
-- [[HUDExperienceMeter]] : affichage tête haute + expérience + « meter »
-- [[HUDExplosiveAmmoCounter]] : affichage tête haute + explosif + munitions + « counter »
-- [[HUDExplosivesDataModel]] : affichage tête haute + explosif + données + modèle
-- [[HUDFatigueWarning]] : affichage tête haute + « fatigue » + avertissement
-- [[HUDFlashLightWidget]] : affichage tête haute + flash + lumière/léger + « widget »
-- [[HUDLocationText]] : affichage tête haute + lieu + texte
-- [[HUDMenu]] : affichage tête haute + menu
-- [[HUDMenu.LocalEmoteData|HUDMenu::LocalEmoteData]] : affichage tête haute + menu + local + « emote » + données
-- [[HUDMenu.PVPData|HUDMenu::PVPData]] : affichage tête haute + menu + joueur contre joueur + données
-- [[HUDMessage_RecentActivityOnFadeInComplete]] : affichage tête haute + message + « recent » + « activity » + actif/sur + fondu + dans + terminé
-- [[HUDMessage_RecentActivityOnFadeOutComplete]] : affichage tête haute + message + « recent » + « activity » + actif/sur + fondu + sortie + terminé
-- [[HUDMessages]] : affichage tête haute + message
-- [[HUDMessages.HUDMessageData|HUDMessages::HUDMessageData]] : affichage tête haute + message + données
-- [[HUDMessages.HUDMessageDataContainer|HUDMessages::HUDMessageDataContainer]] : affichage tête haute + message + données + conteneur
-- [[HUDMessages.HUDMessageEvents|HUDMessages::HUDMessageEvents]] : affichage tête haute + message + événement
-- [[HUDMessages.HUDMessagesModelData|HUDMessages::HUDMessagesModelData]] : affichage tête haute + message + modèle + données
-- [[HUDMessages.MessageEventPayload|HUDMessages::MessageEventPayload]] : affichage tête haute + message + événement + « payload »
-- [[HUDMessages.PlayerData|HUDMessages::PlayerData]] : affichage tête haute + message + joueur + données
-- [[HUDMessages.TeamData|HUDMessages::TeamData]] : affichage tête haute + message + équipe + données
-- [[HUDMessages_ClearMessages]] : affichage tête haute + message + « clear »
-- [[HUDMessages_DiscardMessage]] : affichage tête haute + message + « discard »
-- [[HUDMessagesModel]] : affichage tête haute + message + modèle
-- [[HUDMeter]] : affichage tête haute + « meter »
-- [[HUDMeterBase]] : affichage tête haute + « meter » + base
-- [[HUDModesModel]] : affichage tête haute + mode + modèle
-- [[HUDNotificationsModel]] : affichage tête haute + notification + modèle
-- [[HUDNotificationsModel.FanfareQuestAcceptManager|HUDNotificationsModel::FanfareQuestAcceptManager]] : affichage tête haute + notification + modèle + annonce à l'écran + quête + accepter + gestion
-- [[HUDPartyList]] : affichage tête haute + « party » + liste
-- [[HUDPerkVaultBoy]] : affichage tête haute + atout + Abri (Vault) + Boy
-- [[HUDPerkVaultBoyModel]] : affichage tête haute + atout + Abri (Vault) + Boy + modèle
-- [[HUDPlayerHealthMeter]] : affichage tête haute + joueur + vie + « meter »
-- [[HUDPlaySoundForItem]] : affichage tête haute + jouer + son + pour + objet
-- [[HUDQuickContainer]] : affichage tête haute + rapide + conteneur
-- [[HUDQuickContainerDataModel]] : affichage tête haute + rapide + conteneur + données + modèle
-- [[HUDRadialMenu]] : affichage tête haute + « radial » + menu
-- [[HUDRadiationMeter]] : affichage tête haute + « radiation » + « meter »
-- [[HUDRadiationModel]] : affichage tête haute + « radiation » + modèle
-- [[HUDRollover]] : affichage tête haute + « rollover »
-- [[HUDRolloverModel]] : affichage tête haute + « rollover » + modèle
-- [[HUDStealthMeter]] : affichage tête haute + discrétion + « meter »
-- [[HUDSubtitleText]] : affichage tête haute + sous-titre + texte
-- [[HUDTargetHealthModel]] : affichage tête haute + cible + vie + modèle
-- [[HUDTargetHealthModel.TargetData|HUDTargetHealthModel::TargetData]] : affichage tête haute + cible + vie + modèle + données
-- [[HUDTeammateMarkers]] : affichage tête haute + coéquipier + marqueurs
-- [[HUDTutorialText]] : affichage tête haute + tutoriel + texte
-- [[HUDWorkshopMarkers]] : affichage tête haute + atelier + marqueurs
-- [[IBSGraphWidget]] : « ibs » + graphe + « widget »
-- [[IBSTextureWidget]] : « ibs » + texture + « widget »
-- [[IBSTextWidget]] : « ibs » + texte + « widget »
-- [[ImageSpaceEffectModMenu]] : image + espace + effet + modification + menu
+- [[GameOverlayMenu]] : Menu : les éléments au-dessus du jeu
+- [[GameScript.MenuEventHandler|GameScript::MenuEventHandler]] : Prévient les scripts Papyrus d'un menu ouvert ou fermé
+- [[GameStatePromptDataModel]] : Données envoyées au menu : les messages d'attente
+- [[GameStatePromptDataModel.GameStatePromptUIData|GameStatePromptDataModel::GameStatePromptUIData]] : Un message d'attente affiché au joueur : connexion, chargement, file d'attente
+- [[GameUIModel.HUDColor|GameUIModel::HUDColor]] : La couleur de l'affichage en jeu
+- [[GenericMenu]] : Menu : un menu sans type précis
+- [[GotoChallengesMenuEvent]] : Action de l'interface : ouvrir ou fermer les défis
+- [[GotoChallengesUIMenuEvent]] : Action de l'interface : ouvrir ou fermer les défis
+- [[GotoSeasonBoardMenuEvent]] : Action de l'interface : ouvrir le tableau de saison
+- [[HolotapeMenu]] : Menu : une holobande ou un mini-jeu
+- [[Hub_BackoutOfMainMenu]] : Action de l'interface : revenir en arrière depuis le menu principal
+- [[HubDataModel]] : Données envoyées au menu : l'accueil
+- [[HubMenu]] : Menu : l'accueil du jeu
+- [[HubMenuEventHelper]] : Traite les actions de l'écran d'accueil
+- [[HUD_ClearCompletionRewardsFlagEvent]] : Action de l'interface : oublier les récompenses déjà montrées
+- [[HUD_DiscardFanfareEvent]] : Action de l'interface : enlever une grande annonce
+- [[HUD_DOCompleteFanfareEvent]] : Action de l'interface : afficher la fin d'une opération quotidienne
+- [[HUD_ListenForQuestAcceptEvent]] : Action de l'interface : attendre que le joueur accepte une quête
+- [[HUD_LocationBusyEvent]] : Action de l'interface : signaler l'annonce d'un lieu en cours
+- [[HUD_ShowCurrencyRewardEvent]] : Action de l'interface : afficher un gain de monnaie ou d'expérience
+- [[HUD_ShowDOModalEvent]] : Action de l'interface : afficher la fin d'une opération quotidienne
+- [[HUD_ShowXPRewardEvent]] : Action de l'interface : afficher un gain de monnaie ou d'expérience
+- [[HUDActionPointMeter]] : Affichage en jeu : les points d'action
+- [[HUDActiveEffectsDisplay]] : Affichage en jeu : les effets en cours
+- [[HUDActiveEffectsModel]] : Données envoyées au menu : les effets en cours
+- [[HUDActorValueMeterBase]] : Affichage en jeu : une statistique
+- [[HUDAmmoCounter]] : Affichage en jeu : les munitions
+- [[HUDBabylonDataModel]] : Données envoyées au menu : l'affichage de Nuclear Winter
+- [[HUDBleedoutHealthMeter]] : Affichage en jeu : la vie quand tu es à terre
+- [[HUDChat]] : Affichage en jeu : le chat
+- [[HUDCompass]] : Affichage en jeu : la boussole
+- [[HUDCompassBase]] : Affichage en jeu : la boussole
+- [[HUDCompassDegreeDirectionMarker]] : Affichage en jeu : un repère de la boussole
+- [[HUDCompassDirectionMarker]] : Affichage en jeu : un repère de la boussole
+- [[HUDCompassMarker]] : Affichage en jeu : un repère de la boussole
+- [[HUDCompassMarkerBase]] : Affichage en jeu : un repère de la boussole
+- [[HUDCompassTickMarker]] : Affichage en jeu : un repère de la boussole
+- [[HUDComponentBase]] : Affichage en jeu : un élément de l'affichage
+- [[HUDCriticalMeter]] : Affichage en jeu : la jauge de coup critique
+- [[HUDCrosshair]] : Affichage en jeu : le viseur
+- [[HUDData]] : Affichage en jeu : un élément de l'affichage
+- [[HUDDataBase]] : Affichage en jeu : un élément de l'affichage
+- [[HUDDataModel]] : Données envoyées au menu : l'affichage en jeu
+- [[HUDDirectionalHitIndicatorDataModel]] : Données envoyées au menu : la direction des coups reçus
+- [[HUDEnemyHealthMeter]] : Affichage en jeu : la vie de l'ennemi
+- [[HUDExperienceMeter]] : Affichage en jeu : l'expérience
+- [[HUDExplosiveAmmoCounter]] : Affichage en jeu : les grenades restantes
+- [[HUDExplosivesDataModel]] : Données envoyées au menu : les grenades proches
+- [[HUDFatigueWarning]] : Affichage en jeu : la fatigue
+- [[HUDFlashLightWidget]] : Affichage en jeu : la lampe
+- [[HUDLocationText]] : Affichage en jeu : le nom du lieu
+- [[HUDMenu]] : Menu : l'affichage en jeu : vie, boussole, munitions
+- [[HUDMenu.LocalEmoteData|HUDMenu::LocalEmoteData]] : L'émote en cours, pour l'affichage
+- [[HUDMenu.PVPData|HUDMenu::PVPData]] : Le combat entre joueurs, pour l'affichage
+- [[HUDMessage_RecentActivityOnFadeInComplete]] : Action de l'interface : signaler la fin d'un fondu de message
+- [[HUDMessage_RecentActivityOnFadeOutComplete]] : Action de l'interface : signaler la fin d'un fondu de message
+- [[HUDMessages]] : Affichage en jeu : les messages
+- [[HUDMessages.HUDMessageData|HUDMessages::HUDMessageData]] : Le contenu d'un message affiché en jeu
+- [[HUDMessages.HUDMessageDataContainer|HUDMessages::HUDMessageDataContainer]] : Le contenu d'un message affiché en jeu
+- [[HUDMessages.HUDMessageEvents|HUDMessages::HUDMessageEvents]] : Le contenu d'un message affiché en jeu
+- [[HUDMessages.HUDMessagesModelData|HUDMessages::HUDMessagesModelData]] : Le contenu d'un message affiché en jeu
+- [[HUDMessages.MessageEventPayload|HUDMessages::MessageEventPayload]] : Le contenu d'un message affiché en jeu
+- [[HUDMessages.PlayerData|HUDMessages::PlayerData]] : Le contenu d'un message affiché en jeu
+- [[HUDMessages.TeamData|HUDMessages::TeamData]] : Le contenu d'un message affiché en jeu
+- [[HUDMessages_ClearMessages]] : Action de l'interface : effacer des messages
+- [[HUDMessages_DiscardMessage]] : Action de l'interface : effacer des messages
+- [[HUDMessagesModel]] : Données envoyées au menu : les messages et notifications
+- [[HUDMeter]] : Affichage en jeu : une jauge
+- [[HUDMeterBase]] : Affichage en jeu : une jauge
+- [[HUDModesModel]] : Données envoyées au menu : ce que l'affichage montre ou cache
+- [[HUDNotificationsModel]] : Données envoyées au menu : les messages et notifications
+- [[HUDNotificationsModel.FanfareQuestAcceptManager|HUDNotificationsModel::FanfareQuestAcceptManager]] : Gère l'annonce d'une nouvelle quête à accepter
+- [[HUDPartyList]] : Affichage en jeu : l'équipe
+- [[HUDPerkVaultBoy]] : Affichage en jeu : l'image d'un atout
+- [[HUDPerkVaultBoyModel]] : Données envoyées au menu : l'image d'un atout qui s'active
+- [[HUDPlayerHealthMeter]] : Affichage en jeu : la vie du joueur
+- [[HUDPlaySoundForItem]] : Affichage en jeu : le son d'un objet
+- [[HUDQuickContainer]] : Affichage en jeu : le butin rapide
+- [[HUDQuickContainerDataModel]] : Données envoyées au menu : le butin rapide
+- [[HUDRadialMenu]] : Affichage en jeu : la roue des favoris
+- [[HUDRadiationMeter]] : Affichage en jeu : les radiations
+- [[HUDRadiationModel]] : Données envoyées au menu : les radiations
+- [[HUDRollover]] : Affichage en jeu : l'objet visé
+- [[HUDRolloverModel]] : Données envoyées au menu : l'objet visé et ses actions possibles
+- [[HUDStealthMeter]] : Affichage en jeu : la discrétion ([CACHÉ], [DANGER])
+- [[HUDSubtitleText]] : Affichage en jeu : les sous-titres
+- [[HUDTargetHealthModel]] : Données envoyées au menu : la vie de la cible
+- [[HUDTargetHealthModel.TargetData|HUDTargetHealthModel::TargetData]] : La vie de la cible, envoyée à l'affichage
+- [[HUDTeammateMarkers]] : Affichage en jeu : les repères des équipiers
+- [[HUDTutorialText]] : Affichage en jeu : les conseils
+- [[HUDWorkshopMarkers]] : Affichage en jeu : les repères d'atelier
+- [[IBSGraphWidget]] : Relie un menu Scaleform au jeu
+- [[IBSTextureWidget]] : Relie un menu Scaleform au jeu
+- [[IBSTextWidget]] : Relie un menu Scaleform au jeu
+- [[ImageSpaceEffectModMenu]] : Effet d'image : le menu de modification d'arme
 - [[IMenu]] : Base de tous les menus
-- [[InstanceTutorialDataModel]] : en cours + tutoriel + données + modèle
-- [[InstanceTutorialMenu]] : en cours + tutoriel + menu
-- [[InventoryDataModel]] : inventaire + données + modèle
-- [[InventoryItemCardDataModel]] : inventaire + objet + carte (atout) + données + modèle
-- [[IScopeMenu]] : lunette + menu
-- [[IUIDataModel]] : « iui » + données + modèle
-- [[JoinWorldTeamMenu_EnterMenu]] : rejoindre + monde + équipe + menu + entrée
-- [[KeypadMenu]] : clavier + menu
-- [[KeypadMenuUIDataModel]] : clavier + menu + interface + données + modèle
-- [[LegendaryPerksDataModel]] : légendaire + atouts + données + modèle
-- [[LegendaryPerksMenu]] : légendaire + atouts + menu
-- [[LegendaryPerksMenuHide]] : légendaire + atouts + menu + cacher
-- [[LegendaryPerksMenuSlotCard]] : légendaire + atouts + menu + « slot » + carte (atout)
-- [[LegendaryPerksMenuUpgradeCard]] : légendaire + atouts + menu + « upgrade » + carte (atout)
-- [[LoadingMenu]] : chargement + menu
-- [[LoadingMenuData]] : chargement + menu + données
-- [[LockpickingMenu]] : « lockpicking » + menu
-- [[LoginDataModel]] : connexion + données + modèle
-- [[LoginDataModel.AutoSigninThread|LoginDataModel::AutoSigninThread]] : connexion + données + modèle + automatique + « signin » + fil d'exécution
-- [[LooksMenu]] : apparence + menu
-- [[LooksMenuEventHelper]] : apparence + menu + événement + aide
-- [[LooksMenuUtils.ChangePresetConfirmCallback|LooksMenuUtils::ChangePresetConfirmCallback]] : apparence + menu + outils + changement + « preset » + confirmation + rappel
-- [[LooksMenuUtils.ChangeSexConfirmCallback|LooksMenuUtils::ChangeSexConfirmCallback]] : apparence + menu + outils + changement + sexe + confirmation + rappel
-- [[LooksMenuUtils.FacePickMaskLoadingTask|LooksMenuUtils::FacePickMaskLoadingTask]] : apparence + menu + outils + visage + choix + « mask » + chargement + tâche
-- [[LooksMenuUtils.WarnAboutInvalidNameCallback|LooksMenuUtils::WarnAboutInvalidNameCallback]] : apparence + menu + outils + avertissement + « about » + non valable + nom + rappel
-- [[MainMenu]] : principal + menu
-- [[MainMenuComponentChangedEvent]] : principal + menu + composant + « changed » + événement
-- [[MainMenuComponentChangedPayload]] : principal + menu + composant + « changed » + « payload »
-- [[MapMenu]] : carte + menu
-- [[MapMenuDataModel]] : carte + menu + données + modèle
-- [[MenuControls]] : menu + commandes
-- [[MenuCursor]] : menu + curseur
-- [[MenuEventCatcher]] : menu + événement + « catcher »
-- [[MenuOpenHandler]] : menu + ouvrir + gestion
-- [[MenuOptionSelectedPayload]] : menu + « option » + sélectionné + « payload »
-- [[MenuStackDataModel]] : menu + pile + données + modèle
-- [[MenuTopicManager]] : menu + « topic » + gestion
-- [[MessageBoxMenu]] : message + boîte + menu
-- [[MotdDataModel]] : « motd » + données + modèle
-- [[NPCVendingMenu]] : PNJ + distributeur + menu
-- [[nsAtomicShopMenu.MenuEventCatcher|nsAtomicShopMenu::MenuEventCatcher]] : « ns » + « atomic » + « shop » + menu + événement + « catcher »
-- [[nsContainerMenu.CanPickPocketAliasChecker|nsContainerMenu::CanPickPocketAliasChecker]] : « ns » + conteneur + menu + peut + choix + « pocket » + rôle dans une quête + « checker »
-- [[nsContainerMenu.ContainerMenuDataModel|nsContainerMenu::ContainerMenuDataModel]] : « ns » + conteneur + menu + données + modèle
-- [[nsContainerMenu.containerTransferAllToScrapConfirm|nsContainerMenu::containerTransferAllToScrapConfirm]] : « ns » + conteneur + menu + « transfer » + tout + vers + recyclage/ferraille + confirmation
-- [[nsContainerMenu.containerTransferAllToScrapPrepDialog|nsContainerMenu::containerTransferAllToScrapPrepDialog]] : « ns » + conteneur + menu + « transfer » + tout + vers + recyclage/ferraille + « prep » + dialogue
-- [[nsContainerMenu.containerTransferSelectionToScrapConfirm|nsContainerMenu::containerTransferSelectionToScrapConfirm]] : « ns » + conteneur + menu + « transfer » + sélection + vers + recyclage/ferraille + confirmation
-- [[nsContainerMenu.containerTransferSelectionToScrapPrepDialog|nsContainerMenu::containerTransferSelectionToScrapPrepDialog]] : « ns » + conteneur + menu + « transfer » + sélection + vers + recyclage/ferraille + « prep » + dialogue
-- [[nsContainerMenu.MenuEventCatcher|nsContainerMenu::MenuEventCatcher]] : « ns » + conteneur + menu + événement + « catcher »
-- [[nsContainerMenu.ScrapFavoritedItem_ConfirmCallback|nsContainerMenu::ScrapFavoritedItem_ConfirmCallback]] : « ns » + conteneur + menu + recyclage/ferraille + « favorited » + objet + confirmation + rappel
-- [[nsContainerMenu.takeAllItems|nsContainerMenu::takeAllItems]] : « ns » + conteneur + menu + prendre + tout + objets
-- [[nsContainerMenu.workbenchPrepAutoScrap|nsContainerMenu::workbenchPrepAutoScrap]] : « ns » + conteneur + menu + établi + « prep » + automatique + recyclage/ferraille
-- [[nsContainerMenu.workbenchPrepScrapDialog|nsContainerMenu::workbenchPrepScrapDialog]] : « ns » + conteneur + menu + établi + « prep » + recyclage/ferraille + dialogue
-- [[nsContainerMenu.workbenchScrapAllJunk|nsContainerMenu::workbenchScrapAllJunk]] : « ns » + conteneur + menu + établi + recyclage/ferraille + tout + « junk »
-- [[nsContainerMenu.workbenchScrapItem|nsContainerMenu::workbenchScrapItem]] : « ns » + conteneur + menu + établi + recyclage/ferraille + objet
-- [[nsContainerMenu.workbenchStoreAllJunk|nsContainerMenu::workbenchStoreAllJunk]] : « ns » + conteneur + menu + établi + boutique + tout + « junk »
-- [[nsDialogueMenu.MenuEventCatcher|nsDialogueMenu::MenuEventCatcher]] : « ns » + dialogue + menu + événement + « catcher »
-- [[nsInventory3DManager.NewInventoryMenuItemLoadTask|nsInventory3DManager::NewInventoryMenuItemLoadTask]] : « ns » + inventaire + gestion + nouveau + menu + objet + chargement + tâche
-- [[nsInventory3DManager.NewInventoryMenuItemMaterialSwapMaterialLoadTask|nsInventory3DManager::NewInventoryMenuItemMaterialSwapMaterialLoadTask]] : « ns » + inventaire + gestion + nouveau + menu + objet + matériau + échange + chargement + tâche
-- [[nsInventory3DManager.NewInventoryMenuItemMaterialSwapTextureLoadTask|nsInventory3DManager::NewInventoryMenuItemMaterialSwapTextureLoadTask]] : « ns » + inventaire + gestion + nouveau + menu + objet + matériau + échange + texture + chargement + tâche
-- [[nsInventory3DManager.WorkshopMenuItemLoadTask|nsInventory3DManager::WorkshopMenuItemLoadTask]] : « ns » + inventaire + gestion + atelier + menu + objet + chargement + tâche
-- [[nsMainMenu.DLCChanged_ConfirmResetCallback|nsMainMenu::DLCChanged_ConfirmResetCallback]] : « ns » + principal + menu + « dlc » + « changed » + confirmation + remise à zéro + rappel
-- [[nsMainMenu.OkMessageCallback|nsMainMenu::OkMessageCallback]] : « ns » + principal + menu + « ok » + message + rappel
-- [[nsNPCVendingMenu.buyItem|nsNPCVendingMenu::buyItem]] : « ns » + PNJ + distributeur + menu + « buy » + objet
-- [[nsNPCVendingMenu.MenuEventCatcher|nsNPCVendingMenu::MenuEventCatcher]] : « ns » + PNJ + distributeur + menu + événement + « catcher »
-- [[nsNPCVendingMenu.NPCInventoryDataModel|nsNPCVendingMenu::NPCInventoryDataModel]] : « ns » + PNJ + distributeur + menu + inventaire + données + modèle
-- [[nsNPCVendingMenu.SellFavoritedItem_ConfirmCallback|nsNPCVendingMenu::SellFavoritedItem_ConfirmCallback]] : « ns » + PNJ + distributeur + menu + « sell » + « favorited » + objet + confirmation + rappel
-- [[nsNPCVendingMenu.sellItem|nsNPCVendingMenu::sellItem]] : « ns » + PNJ + distributeur + menu + « sell » + objet
-- [[nsPauseMenu.UserDisengagedCallback|nsPauseMenu::UserDisengagedCallback]] : « ns » + pause + menu + « user » + « disengaged » + rappel
-- [[nsPerksMenu.RankUpCard_ConfirmCallback|nsPerksMenu::RankUpCard_ConfirmCallback]] : « ns » + atouts + menu + rang + haut + carte (atout) + confirmation + rappel
-- [[nsPerksMenu.ScrapCard_ConfirmCallback|nsPerksMenu::ScrapCard_ConfirmCallback]] : « ns » + atouts + menu + recyclage/ferraille + carte (atout) + confirmation + rappel
-- [[nsPlayBinkMenu.InitDataMessage|nsPlayBinkMenu::InitDataMessage]] : « ns » + jouer + « bink » + menu + « init » + données + message
-- [[nsSPECIALMenu.ConfirmResetPointsCallback|nsSPECIALMenu::ConfirmResetPointsCallback]] : « ns » + spécial + menu + confirmation + remise à zéro + points + rappel
-- [[nsStartMenu_InputMapping.RemapHandler|nsStartMenu_InputMapping::RemapHandler]] : « ns » + début + menu + entrée + correspondance + « remap » + gestion
-- [[nsVendingMenu.acceptOffer|nsVendingMenu::acceptOffer]] : « ns » + distributeur + menu + accepter + « offer »
-- [[nsVendingMenu.cancelRequestItem|nsVendingMenu::cancelRequestItem]] : « ns » + distributeur + menu + annuler + demande + objet
-- [[nsVendingMenu.createOffer|nsVendingMenu::createOffer]] : « ns » + distributeur + menu + créer + « offer »
-- [[nsVendingMenu.declineOffer|nsVendingMenu::declineOffer]] : « ns » + distributeur + menu + « decline » + « offer »
-- [[nsVendingMenu.MenuEventCatcher|nsVendingMenu::MenuEventCatcher]] : « ns » + distributeur + menu + événement + « catcher »
-- [[nsVendingMenu.removeOffer|nsVendingMenu::removeOffer]] : « ns » + distributeur + menu + retirer + « offer »
-- [[nsVendingMenu.requestItem|nsVendingMenu::requestItem]] : « ns » + distributeur + menu + demande + objet
-- [[nsVendingMenu.TradeFavoritedItem_ConfirmCallback|nsVendingMenu::TradeFavoritedItem_ConfirmCallback]] : « ns » + distributeur + menu + échange + « favorited » + objet + confirmation + rappel
-- [[nsWorkshop_BlueprintMenu.WarnAboutInvalidNameCallback|nsWorkshop_BlueprintMenu::WarnAboutInvalidNameCallback]] : « ns » + atelier + plan + menu + avertissement + « about » + non valable + nom + rappel
-- [[OpenContainerMenuMessage]] : ouvrir + conteneur + menu + message
-- [[OpenContextMenuPayload]] : ouvrir + contexte + menu + « payload »
-- [[OpenFO1SplashMenu]] : ouvrir + « fo » + éclaboussure + menu
-- [[OpenSplashMenu]] : ouvrir + éclaboussure + menu
-- [[OtherInventoryTypeDataModel]] : autre + inventaire + type + données + modèle
-- [[PauseMenu]] : pause + menu
-- [[PerksMenu]] : atouts + menu
-- [[PerksMenu_AddLevelUpCard]] : atouts + menu + ajouter + niveau + haut + carte (atout)
-- [[PerksMenu_CloseMenu]] : atouts + menu + proche/fermer
-- [[PerksMenu_EquipCard]] : atouts + menu + équiper + carte (atout)
-- [[PerksMenu_EquipFailed]] : atouts + menu + équiper + échoué
-- [[PerksMenu_HUDMessage]] : atouts + menu + affichage tête haute + message
-- [[PerksMenu_OpenBabylonCardPack]] : atouts + menu + ouvrir + Babylon (mode de jeu) + carte (atout) + « pack »
-- [[PerksMenu_OpenCardPack]] : atouts + menu + ouvrir + carte (atout) + « pack »
-- [[PerksMenu_OpenLegendaryPerks]] : atouts + menu + ouvrir + légendaire
-- [[PerksMenu_QueryOpenCardPack]] : atouts + menu + requête + ouvrir + carte (atout) + « pack »
-- [[PerksMenu_RankUpCard]] : atouts + menu + rang + haut + carte (atout)
-- [[PerksMenu_RedeemCard]] : atouts + menu + « redeem » + carte (atout)
-- [[PerksMenu_RedeemFoilCard]] : atouts + menu + « redeem » + « foil » + carte (atout)
-- [[PerksMenu_ScrapCard]] : atouts + menu + recyclage/ferraille + carte (atout)
-- [[PerksMenu_SharePerkCard]] : atouts + menu + « share » + atout + carte (atout)
-- [[PerksMenu_UnequipCard]] : atouts + menu + déséquiper + carte (atout)
-- [[PerksMenu_ViewedBabylonDuplicatePerksTutorial]] : atouts + menu + « viewed » + Babylon (mode de jeu) + copie + tutoriel
-- [[PerksMenu_ViewedBabylonPerksTutorial]] : atouts + menu + « viewed » + Babylon (mode de jeu) + tutoriel
-- [[PerksMenu_ViewedCardPack]] : atouts + menu + « viewed » + carte (atout) + « pack »
-- [[PerksMenu_ViewedPVPTutorial]] : atouts + menu + « viewed » + joueur contre joueur + tutoriel
-- [[PerksUIDataModel]] : atouts + interface + données + modèle
-- [[PerksUIDataModel_PlayedCardEquipAnimation]] : atouts + interface + données + modèle + « played » + carte (atout) + équiper + animation
-- [[PhotoGalleryMenu]] : photo + « gallery » + menu
-- [[PhotoGalleryMenu_DeletePhoto]] : photo + « gallery » + menu + supprimer
-- [[PhotoGalleryMenu_DemandImage]] : photo + « gallery » + menu + « demand » + image
-- [[PhotoGalleryMenu_HideMenu]] : photo + « gallery » + menu + cacher
-- [[PhotoGalleryMenu_MakeProfilePhoto]] : photo + « gallery » + menu + « make » + profil
-- [[PhotoGalleryMenu_RegisterImage]] : photo + « gallery » + menu + « register » + image
-- [[PhotoGalleryMenu_UnregisterImage]] : photo + « gallery » + menu + « unregister » + image
-- [[PhotoGalleryMenuUtils.DeletePhotoConfirmCallback|PhotoGalleryMenuUtils::DeletePhotoConfirmCallback]] : photo + « gallery » + menu + outils + supprimer + confirmation + rappel
-- [[PhotoGalleryMenuUtils.MakeProfilePhotoConfirmCallback|PhotoGalleryMenuUtils::MakeProfilePhotoConfirmCallback]] : photo + « gallery » + menu + outils + « make » + profil + confirmation + rappel
-- [[PlayBinkMenu]] : jouer + « bink » + menu
-- [[PlayerContextMenuDataModel]] : joueur + contexte + menu + données + modèle
-- [[PlayerDeathUIDataModel]] : joueur + mort + interface + données + modèle
-- [[PlayerInfoUIDataModel]] : joueur + information + interface + données + modèle
-- [[PlayerInventoryDataModel]] : joueur + inventaire + données + modèle
-- [[PlayerVendingMenu]] : joueur + distributeur + menu
-- [[PlayModeSelectMenu_EnterMenu]] : jouer + mode + sélection + menu + entrée
-- [[PowerArmorHUDCompass]] : puissance + armure + affichage tête haute + boussole
-- [[PowerArmorHUDMenu]] : puissance + armure + affichage tête haute + menu
-- [[PowerArmorHUDUtils.MainStatusHandler|PowerArmorHUDUtils::MainStatusHandler]] : puissance + armure + affichage tête haute + outils + principal + état + gestion
-- [[PowerArmorModMenu]] : puissance + armure + modification + menu
-- [[PvpEventDataModel]] : joueur contre joueur + événement + données + modèle
-- [[QuestTrackerDataModel]] : quête + « tracker » + données + modèle
-- [[QuestTrackerDataModel.SynchronizeFilter|QuestTrackerDataModel::SynchronizeFilter]] : quête + « tracker » + données + modèle + « synchronize » + filtre
-- [[QuestTrackerDataModel.SynchronizeFilterDailyOps|QuestTrackerDataModel::SynchronizeFilterDailyOps]] : quête + « tracker » + données + modèle + « synchronize » + filtre + « daily » + « ops »
-- [[QuickplayMenu_EnterMenu]] : partie rapide + menu + entrée
-- [[QuickplayMenu_InviteAndJoin]] : partie rapide + menu + invitation + et + rejoindre
-- [[QuickplayMenu_ToggleInvite]] : partie rapide + menu + « toggle » + invitation
-- [[RadialMenu_OnMouseHover]] : « radial » + menu + actif/sur + souris + survol
-- [[RadialMenuStatus]] : « radial » + menu + état
-- [[RecentActivityDataModel]] : « recent » + « activity » + données + modèle
-- [[RemotePlayerInventoryDataModel]] : distant + joueur + inventaire + données + modèle
-- [[ReputationDataModel]] : « reputation » + données + modèle
-- [[RobotMemoryPath.WaitForMainMenu|RobotMemoryPath::WaitForMainMenu]] : robot + mémoire + chemin + attente + pour + principal + menu
-- [[SafeZoneMenu]] : sûr + zone + menu
-- [[ScopeMenuUtil.FadeCallback|ScopeMenuUtil::FadeCallback]] : lunette + menu + « util » + fondu + rappel
-- [[ScreenResolutionDataModel]] : écran + résolution + données + modèle
-- [[SeasonMenu]] : saison + menu
-- [[secureTradeExitMenu]] : sécurisé + échange + sortie + menu
-- [[SelfieMenu]] : selfie + menu
-- [[SettingsUIDataModel]] : réglages + interface + données + modèle
-- [[SeventySixMenu_ChangeUserEvent]] : « seventy » + « six » + menu + changement + « user » + événement
-- [[SeventySixMenu_DeleteSelection]] : « seventy » + « six » + menu + supprimer + sélection
-- [[ShowHUDMessageRequestEvent]] : afficher + affichage tête haute + message + demande + événement
-- [[SocialData_CloseMenu]] : social + données + proche/fermer + menu
-- [[SocialDataModel]] : social + données + modèle
-- [[SocialDataModel.SocialChangePublicTeamTypePayload|SocialDataModel::SocialChangePublicTeamTypePayload]] : social + données + modèle + changement + public + équipe + type + « payload »
-- [[SocialDataModel.SocialCreatePublicTeamPayload|SocialDataModel::SocialCreatePublicTeamPayload]] : social + données + modèle + créer + public + équipe + « payload »
-- [[SocialDataModel.SocialFriendRequestPayload|SocialDataModel::SocialFriendRequestPayload]] : social + données + modèle + ami + demande + « payload »
-- [[SocialDataModel.SocialFriendRequestResponsePayload|SocialDataModel::SocialFriendRequestResponsePayload]] : social + données + modèle + ami + demande + réponse + « payload »
-- [[SocialDataModel.SocialFriendSearchSubmitPayload|SocialDataModel::SocialFriendSearchSubmitPayload]] : social + données + modèle + ami + recherche + « submit » + « payload »
-- [[SocialDataModel.SocialJoinPublicTeamPayload|SocialDataModel::SocialJoinPublicTeamPayload]] : social + données + modèle + rejoindre + public + équipe + « payload »
-- [[SocialDataModel.SocialRemoveFriendPayload|SocialDataModel::SocialRemoveFriendPayload]] : social + données + modèle + retirer + ami + « payload »
-- [[SocialDataModel.SocialTabChangedPayload|SocialDataModel::SocialTabChangedPayload]] : social + données + modèle + onglet + « changed » + « payload »
-- [[SpecialBuildsCloseMenuEvent]] : spécial + construction + proche/fermer + menu + événement
-- [[SpecialBuildsDataModel]] : spécial + construction + données + modèle
-- [[SpecialBuildsMenu]] : spécial + construction + menu
-- [[SPECIALMenu]] : spécial + menu
-- [[SpectatorMenu]] : spectateur + menu
-- [[SplashDataModel]] : éclaboussure + données + modèle
-- [[SplashMenu]] : éclaboussure + menu
-- [[SplashMenuGotoBrowserPayload]] : éclaboussure + menu + « goto » + navigateur + « payload »
-- [[SplashMenuGotoStorePayload]] : éclaboussure + menu + « goto » + boutique + « payload »
-- [[SplashMenuTileInspectedPayload]] : éclaboussure + menu + « tile » + « inspected » + « payload »
-- [[StartMenuBase]] : début + menu + base
-- [[StoreDataModel]] : boutique + données + modèle
-- [[StoreMenuEquipUnequip]] : boutique + menu + équiper + déséquiper
-- [[StoreMenuOnBalanceDisabled]] : boutique + menu + actif/sur + « balance » + désactivé
-- [[StoreMenuPurchase]] : boutique + menu + achat
-- [[StoreMenuPurchaseAtomPack]] : boutique + menu + achat + « atom » + « pack »
-- [[StrangerInteractionMenu]] : étranger + interaction + menu
-- [[StreamingInstallMenu]] : chargement progressif + installation + menu
-- [[TerminalHolotapeMenu]] : terminal + holobande + menu
-- [[TerminalMenu]] : terminal + menu
-- [[TerminalMenuButtons]] : terminal + menu + bouton
-- [[TerminalMenuUtils.HolotapeSelectionCallback|TerminalMenuUtils::HolotapeSelectionCallback]] : terminal + menu + outils + holobande + sélection + rappel
-- [[TextInputMenu]] : texte + entrée + menu
-- [[TextInputMenu_InputAccepted]] : texte + entrée + menu + « accepted »
-- [[TextInputMenu_InputCanceled]] : texte + entrée + menu + « canceled »
-- [[TextInputMenu_StartEditText]] : texte + entrée + menu + début + « edit »
-- [[TitleSequenceMenu]] : titre + « sequence » + menu
-- [[TweenMenuCameraState]] : menu rapide + menu + caméra + état
-- [[UserAccountDataModel]] : « user » + « account » + données + modèle
-- [[UserContextMenu_MenuOptionSelected]] : « user » + contexte + menu + « option » + sélectionné
-- [[UserContextMenu_UserSelected]] : « user » + contexte + menu + sélectionné
+- [[InstanceTutorialDataModel]] : Données envoyées au menu : l'aide des intérieurs privés
+- [[InstanceTutorialMenu]] : Menu : l'aide des intérieurs privés
+- [[InventoryDataModel]] : Données envoyées au menu : l'inventaire
+- [[InventoryItemCardDataModel]] : Données envoyées au menu : l'inventaire
+- [[IScopeMenu]] : Menu : la lunette de visée
+- [[IUIDataModel]] : Transporte des données entre le jeu et les menus
+- [[JoinWorldTeamMenu_EnterMenu]] : Action de l'interface : ouvrir le choix du mode de jeu
+- [[KeypadMenu]] : Menu : un clavier numérique
+- [[KeypadMenuUIDataModel]] : Données envoyées au menu : le clavier numérique
+- [[LegendaryPerksDataModel]] : Données envoyées au menu : les atouts
+- [[LegendaryPerksMenu]] : Menu : les atouts légendaires
+- [[LegendaryPerksMenuHide]] : Action de l'interface : équiper ou améliorer un atout légendaire
+- [[LegendaryPerksMenuSlotCard]] : Action de l'interface : équiper ou améliorer un atout légendaire
+- [[LegendaryPerksMenuUpgradeCard]] : Action de l'interface : équiper ou améliorer un atout légendaire
+- [[LoadingMenu]] : Menu : l'écran de chargement
+- [[LoadingMenuData]] : Le contenu de l'écran de chargement
+- [[LockpickingMenu]] : Menu : le crochetage
+- [[LoginDataModel]] : Données envoyées au menu : la connexion au compte
+- [[LoginDataModel.AutoSigninThread|LoginDataModel::AutoSigninThread]] : Fait tourner des calculs en parallèle
+- [[LooksMenu]] : Menu : l'apparence du personnage
+- [[LooksMenuEventHelper]] : Traite les actions de l'éditeur de visage
+- [[LooksMenuUtils.ChangePresetConfirmCallback|LooksMenuUtils::ChangePresetConfirmCallback]] : Réponse du joueur à une question : changer de visage
+- [[LooksMenuUtils.ChangeSexConfirmCallback|LooksMenuUtils::ChangeSexConfirmCallback]] : Réponse du joueur à une question : changer le sexe du personnage
+- [[LooksMenuUtils.FacePickMaskLoadingTask|LooksMenuUtils::FacePickMaskLoadingTask]] : Construit ou anime le visage d'un personnage
+- [[LooksMenuUtils.WarnAboutInvalidNameCallback|LooksMenuUtils::WarnAboutInvalidNameCallback]] : Réponse du joueur à un message : corriger un nom refusé
+- [[MainMenu]] : Menu : le menu principal
+- [[MainMenuComponentChangedEvent]] : Action de l'interface : changer de page dans le menu principal
+- [[MainMenuComponentChangedPayload]] : Les données jointes à une action de l'interface
+- [[MapMenu]] : Menu : la carte
+- [[MapMenuDataModel]] : Données envoyées au menu : la carte
+- [[MenuControls]] : Lit les touches quand un menu est ouvert
+- [[MenuCursor]] : Le curseur des menus
+- [[MenuEventCatcher]] : Reçoit les actions du joueur dans un menu
+- [[MenuOpenHandler]] : Réagit à : les touches qui ouvrent un menu
+- [[MenuOptionSelectedPayload]] : Les données jointes à une action de l'interface
+- [[MenuStackDataModel]] : Données envoyées au menu : les menus ouverts
+- [[MenuTopicManager]] : Gère les répliques du dialogue affiché
+- [[MessageBoxMenu]] : Menu : les messages à l'écran
+- [[MotdDataModel]] : Données envoyées au menu : le message du jour
+- [[NPCVendingMenu]] : Menu : le commerce avec un marchand
+- [[nsAtomicShopMenu.MenuEventCatcher|nsAtomicShopMenu::MenuEventCatcher]] : Reçoit les actions du joueur dans un menu
+- [[nsContainerMenu.CanPickPocketAliasChecker|nsContainerMenu::CanPickPocketAliasChecker]] : Vérifie si un objet de quête peut être volé à la tire
+- [[nsContainerMenu.ContainerMenuDataModel|nsContainerMenu::ContainerMenuDataModel]] : Données envoyées au menu : l'inventaire d'un autre joueur, PNJ ou contenant
+- [[nsContainerMenu.containerTransferAllToScrapConfirm|nsContainerMenu::containerTransferAllToScrapConfirm]] : Action de l'interface : envoyer des objets dans la boîte à ferraille
+- [[nsContainerMenu.containerTransferAllToScrapPrepDialog|nsContainerMenu::containerTransferAllToScrapPrepDialog]] : Action de l'interface : envoyer des objets dans la boîte à ferraille
+- [[nsContainerMenu.containerTransferSelectionToScrapConfirm|nsContainerMenu::containerTransferSelectionToScrapConfirm]] : Action de l'interface : envoyer des objets dans la boîte à ferraille
+- [[nsContainerMenu.containerTransferSelectionToScrapPrepDialog|nsContainerMenu::containerTransferSelectionToScrapPrepDialog]] : Action de l'interface : envoyer des objets dans la boîte à ferraille
+- [[nsContainerMenu.MenuEventCatcher|nsContainerMenu::MenuEventCatcher]] : Reçoit les actions du joueur dans un menu
+- [[nsContainerMenu.ScrapFavoritedItem_ConfirmCallback|nsContainerMenu::ScrapFavoritedItem_ConfirmCallback]] : Réponse du joueur à une question : recycler
+- [[nsContainerMenu.takeAllItems|nsContainerMenu::takeAllItems]] : Action de l'interface : tout prendre
+- [[nsContainerMenu.workbenchPrepAutoScrap|nsContainerMenu::workbenchPrepAutoScrap]] : Action de l'interface : recycler à l'établi
+- [[nsContainerMenu.workbenchPrepScrapDialog|nsContainerMenu::workbenchPrepScrapDialog]] : Action de l'interface : recycler à l'établi
+- [[nsContainerMenu.workbenchScrapAllJunk|nsContainerMenu::workbenchScrapAllJunk]] : Action de l'interface : recycler à l'établi
+- [[nsContainerMenu.workbenchScrapItem|nsContainerMenu::workbenchScrapItem]] : Action de l'interface : recycler à l'établi
+- [[nsContainerMenu.workbenchStoreAllJunk|nsContainerMenu::workbenchStoreAllJunk]] : Action de l'interface : ranger toute la ferraille
+- [[nsDialogueMenu.MenuEventCatcher|nsDialogueMenu::MenuEventCatcher]] : Reçoit les actions du joueur dans un menu
+- [[nsInventory3DManager.NewInventoryMenuItemLoadTask|nsInventory3DManager::NewInventoryMenuItemLoadTask]] : Charge l'objet montré en 3D dans un menu
+- [[nsInventory3DManager.NewInventoryMenuItemMaterialSwapMaterialLoadTask|nsInventory3DManager::NewInventoryMenuItemMaterialSwapMaterialLoadTask]] : Charge l'objet montré en 3D dans un menu
+- [[nsInventory3DManager.NewInventoryMenuItemMaterialSwapTextureLoadTask|nsInventory3DManager::NewInventoryMenuItemMaterialSwapTextureLoadTask]] : Charge l'objet montré en 3D dans un menu
+- [[nsInventory3DManager.WorkshopMenuItemLoadTask|nsInventory3DManager::WorkshopMenuItemLoadTask]] : Charge l'objet montré en 3D dans un menu
+- [[nsMainMenu.DLCChanged_ConfirmResetCallback|nsMainMenu::DLCChanged_ConfirmResetCallback]] : Réponse du joueur à une question : recharger après un changement de contenu
+- [[nsMainMenu.OkMessageCallback|nsMainMenu::OkMessageCallback]] : Réagit au bouton choisi dans un message
+- [[nsNPCVendingMenu.buyItem|nsNPCVendingMenu::buyItem]] : Action de l'interface : acheter un objet
+- [[nsNPCVendingMenu.MenuEventCatcher|nsNPCVendingMenu::MenuEventCatcher]] : Reçoit les actions du joueur dans un menu
+- [[nsNPCVendingMenu.NPCInventoryDataModel|nsNPCVendingMenu::NPCInventoryDataModel]] : Données envoyées au menu : l'inventaire d'un autre joueur, PNJ ou contenant
+- [[nsNPCVendingMenu.SellFavoritedItem_ConfirmCallback|nsNPCVendingMenu::SellFavoritedItem_ConfirmCallback]] : Réponse du joueur à une question : vendre un favori
+- [[nsNPCVendingMenu.sellItem|nsNPCVendingMenu::sellItem]] : Action de l'interface : vendre un objet
+- [[nsPauseMenu.UserDisengagedCallback|nsPauseMenu::UserDisengagedCallback]] : Réagit quand le joueur quitte la pause (supposé)
+- [[nsPerksMenu.RankUpCard_ConfirmCallback|nsPerksMenu::RankUpCard_ConfirmCallback]] : Réponse du joueur à une question : améliorer une carte
+- [[nsPerksMenu.ScrapCard_ConfirmCallback|nsPerksMenu::ScrapCard_ConfirmCallback]] : Réponse du joueur à une question : recycler
+- [[nsPlayBinkMenu.InitDataMessage|nsPlayBinkMenu::InitDataMessage]] : Demande de lancer une vidéo
+- [[nsSPECIALMenu.ConfirmResetPointsCallback|nsSPECIALMenu::ConfirmResetPointsCallback]] : Réponse du joueur à une question : tout remettre à zéro
+- [[nsStartMenu_InputMapping.RemapHandler|nsStartMenu_InputMapping::RemapHandler]] : Change les touches dans le menu
+- [[nsVendingMenu.acceptOffer|nsVendingMenu::acceptOffer]] : Action de l'interface : accepter une offre
+- [[nsVendingMenu.cancelRequestItem|nsVendingMenu::cancelRequestItem]] : Action de l'interface : annuler une demande
+- [[nsVendingMenu.createOffer|nsVendingMenu::createOffer]] : Action de l'interface : créer une offre
+- [[nsVendingMenu.declineOffer|nsVendingMenu::declineOffer]] : Action de l'interface : refuser une offre
+- [[nsVendingMenu.MenuEventCatcher|nsVendingMenu::MenuEventCatcher]] : Reçoit les actions du joueur dans un menu
+- [[nsVendingMenu.removeOffer|nsVendingMenu::removeOffer]] : Action de l'interface : retirer une offre
+- [[nsVendingMenu.requestItem|nsVendingMenu::requestItem]] : Action de l'interface : demander un objet
+- [[nsVendingMenu.TradeFavoritedItem_ConfirmCallback|nsVendingMenu::TradeFavoritedItem_ConfirmCallback]] : Réponse du joueur à une question : échanger un favori
+- [[nsWorkshop_BlueprintMenu.WarnAboutInvalidNameCallback|nsWorkshop_BlueprintMenu::WarnAboutInvalidNameCallback]] : Réponse du joueur à un message : corriger un nom refusé
+- [[OpenContainerMenuMessage]] : Demande d'ouvrir un contenant
+- [[OpenContextMenuPayload]] : Les données jointes à une action de l'interface
+- [[OpenFO1SplashMenu]] : Action de l'interface : ouvrir ou fermer l'annonce
+- [[OpenSplashMenu]] : Action de l'interface : ouvrir ou fermer l'annonce
+- [[OtherInventoryTypeDataModel]] : Données envoyées au menu : l'inventaire d'un autre joueur, PNJ ou contenant
+- [[PauseMenu]] : Menu : la pause
+- [[PerksMenu]] : Menu : les cartes d'atout
+- [[PerksMenu_AddLevelUpCard]] : Action de l'interface : prendre une carte d'atout au changement de niveau
+- [[PerksMenu_CloseMenu]] : Action de l'interface : fermer les atouts
+- [[PerksMenu_EquipCard]] : Action de l'interface : équiper ou retirer une carte
+- [[PerksMenu_EquipFailed]] : Action de l'interface : signaler une carte impossible à équiper
+- [[PerksMenu_HUDMessage]] : Action de l'interface : afficher un message sur les atouts
+- [[PerksMenu_OpenBabylonCardPack]] : Action de l'interface : ouvrir un paquet de cartes
+- [[PerksMenu_OpenCardPack]] : Action de l'interface : ouvrir un paquet de cartes
+- [[PerksMenu_OpenLegendaryPerks]] : Action de l'interface : ouvrir les atouts légendaires
+- [[PerksMenu_QueryOpenCardPack]] : Action de l'interface : ouvrir un paquet de cartes
+- [[PerksMenu_RankUpCard]] : Action de l'interface : améliorer une carte
+- [[PerksMenu_RedeemCard]] : Action de l'interface : récupérer une carte
+- [[PerksMenu_RedeemFoilCard]] : Action de l'interface : récupérer une carte
+- [[PerksMenu_ScrapCard]] : Action de l'interface : recycler une carte
+- [[PerksMenu_SharePerkCard]] : Action de l'interface : partager une carte avec l'équipe
+- [[PerksMenu_UnequipCard]] : Action de l'interface : équiper ou retirer une carte
+- [[PerksMenu_ViewedBabylonDuplicatePerksTutorial]] : Action de l'interface : retenir qu'une aide a été vue
+- [[PerksMenu_ViewedBabylonPerksTutorial]] : Action de l'interface : retenir qu'une aide a été vue
+- [[PerksMenu_ViewedCardPack]] : Action de l'interface : ouvrir un paquet de cartes
+- [[PerksMenu_ViewedPVPTutorial]] : Action de l'interface : retenir qu'une aide a été vue
+- [[PerksUIDataModel]] : Données envoyées au menu : les atouts
+- [[PerksUIDataModel_PlayedCardEquipAnimation]] : Action de l'interface : retenir que l'animation d'une carte a été jouée
+- [[PhotoGalleryMenu]] : Menu : la galerie de photos
+- [[PhotoGalleryMenu_DeletePhoto]] : Action de l'interface : supprimer une photo
+- [[PhotoGalleryMenu_DemandImage]] : Action de l'interface : charger ou retirer une image
+- [[PhotoGalleryMenu_HideMenu]] : Action de l'interface : cacher la galerie
+- [[PhotoGalleryMenu_MakeProfilePhoto]] : Action de l'interface : choisir une photo de profil
+- [[PhotoGalleryMenu_RegisterImage]] : Action de l'interface : charger ou retirer une image
+- [[PhotoGalleryMenu_UnregisterImage]] : Action de l'interface : charger ou retirer une image
+- [[PhotoGalleryMenuUtils.DeletePhotoConfirmCallback|PhotoGalleryMenuUtils::DeletePhotoConfirmCallback]] : Réponse du joueur à une question : supprimer une photo
+- [[PhotoGalleryMenuUtils.MakeProfilePhotoConfirmCallback|PhotoGalleryMenuUtils::MakeProfilePhotoConfirmCallback]] : Réponse du joueur à une question : choisir une photo de profil
+- [[PlayBinkMenu]] : Menu : une vidéo
+- [[PlayerContextMenuDataModel]] : Données envoyées au menu : les actions possibles sur un joueur
+- [[PlayerDeathUIDataModel]] : Données envoyées au menu : la mort du joueur
+- [[PlayerInfoUIDataModel]] : Données envoyées au menu : les infos du joueur
+- [[PlayerInventoryDataModel]] : Données envoyées au menu : l'inventaire
+- [[PlayerVendingMenu]] : Menu : le commerce entre joueurs
+- [[PlayModeSelectMenu_EnterMenu]] : Action de l'interface : ouvrir le choix du mode de jeu
+- [[PowerArmorHUDCompass]] : Affichage en jeu : la boussole dans l'armure assistée
+- [[PowerArmorHUDMenu]] : Menu : l'affichage dans l'armure assistée
+- [[PowerArmorHUDUtils.MainStatusHandler|PowerArmorHUDUtils::MainStatusHandler]] : Suit l'état de l'armure assistée pour l'affichage
+- [[PowerArmorModMenu]] : Menu : la modification d'une armure assistée
+- [[PvpEventDataModel]] : Données envoyées au menu : le combat entre joueurs
+- [[QuestTrackerDataModel]] : Données envoyées au menu : les quêtes suivies
+- [[QuestTrackerDataModel.SynchronizeFilter|QuestTrackerDataModel::SynchronizeFilter]] : Choisit les quêtes à montrer dans le suivi
+- [[QuestTrackerDataModel.SynchronizeFilterDailyOps|QuestTrackerDataModel::SynchronizeFilterDailyOps]] : Choisit les quêtes à montrer dans le suivi
+- [[QuickplayMenu_EnterMenu]] : Action de l'interface : ouvrir le choix du mode de jeu
+- [[QuickplayMenu_InviteAndJoin]] : Action de l'interface : inviter des joueurs en jeu rapide
+- [[QuickplayMenu_ToggleInvite]] : Action de l'interface : inviter des joueurs en jeu rapide
+- [[RadialMenu_OnMouseHover]] : Action de l'interface : survoler une case de la roue
+- [[RadialMenuStatus]] : Dit si la roue des favoris est ouverte
+- [[RecentActivityDataModel]] : Données envoyées au menu : les activités récentes
+- [[RemotePlayerInventoryDataModel]] : Données envoyées au menu : l'inventaire d'un autre joueur, PNJ ou contenant
+- [[ReputationDataModel]] : Données envoyées au menu : la réputation
+- [[RobotMemoryPath.WaitForMainMenu|RobotMemoryPath::WaitForMainMenu]] : Test automatique : un robot parcourt un trajet pour mesurer la mémoire
+- [[SafeZoneMenu]] : Menu : le réglage des bords de l'écran
+- [[ScopeMenuUtil.FadeCallback|ScopeMenuUtil::FadeCallback]] : Réagit à la fin d'un fondu
+- [[ScreenResolutionDataModel]] : Données envoyées au menu : les résolutions d'écran
+- [[SeasonMenu]] : Menu : le tableau de saison
+- [[secureTradeExitMenu]] : Action de l'interface : fermer la boutique ou l'échange
+- [[SelfieMenu]] : Menu : le mode photo
+- [[SettingsUIDataModel]] : Données envoyées au menu : les réglages
+- [[SeventySixMenu_ChangeUserEvent]] : Action de l'interface : changer d'utilisateur
+- [[SeventySixMenu_DeleteSelection]] : Action de l'interface : supprimer la sélection
+- [[ShowHUDMessageRequestEvent]] : Action de l'interface : afficher un message
+- [[SocialData_CloseMenu]] : Action de l'interface : changer d'onglet ou fermer le menu social
+- [[SocialDataModel]] : Données envoyées au menu : les amis et l'équipe
+- [[SocialDataModel.SocialChangePublicTeamTypePayload|SocialDataModel::SocialChangePublicTeamTypePayload]] : Les données jointes à une action de l'interface
+- [[SocialDataModel.SocialCreatePublicTeamPayload|SocialDataModel::SocialCreatePublicTeamPayload]] : Les données jointes à une action de l'interface
+- [[SocialDataModel.SocialFriendRequestPayload|SocialDataModel::SocialFriendRequestPayload]] : Les données jointes à une action de l'interface
+- [[SocialDataModel.SocialFriendRequestResponsePayload|SocialDataModel::SocialFriendRequestResponsePayload]] : Les données jointes à une action de l'interface
+- [[SocialDataModel.SocialFriendSearchSubmitPayload|SocialDataModel::SocialFriendSearchSubmitPayload]] : Les données jointes à une action de l'interface
+- [[SocialDataModel.SocialJoinPublicTeamPayload|SocialDataModel::SocialJoinPublicTeamPayload]] : Les données jointes à une action de l'interface
+- [[SocialDataModel.SocialRemoveFriendPayload|SocialDataModel::SocialRemoveFriendPayload]] : Les données jointes à une action de l'interface
+- [[SocialDataModel.SocialTabChangedPayload|SocialDataModel::SocialTabChangedPayload]] : Les données jointes à une action de l'interface
+- [[SpecialBuildsCloseMenuEvent]] : Action de l'interface : fermer les configurations S.P.E.C.I.A.L.
+- [[SpecialBuildsDataModel]] : Données envoyées au menu : les configurations S.P.E.C.I.A.L.
+- [[SpecialBuildsMenu]] : Menu : les configurations S.P.E.C.I.A.L. enregistrées
+- [[SPECIALMenu]] : Menu : les points S.P.E.C.I.A.L.
+- [[SpectatorMenu]] : Menu : le mode spectateur
+- [[SplashDataModel]] : Données envoyées au menu : l'écran d'annonce
+- [[SplashMenu]] : Menu : l'écran d'annonce au lancement
+- [[SplashMenuGotoBrowserPayload]] : Les données jointes à une action de l'interface
+- [[SplashMenuGotoStorePayload]] : Les données jointes à une action de l'interface
+- [[SplashMenuTileInspectedPayload]] : Les données jointes à une action de l'interface
+- [[StartMenuBase]] : Menu : la base des menus principal et pause
+- [[StoreDataModel]] : Données envoyées au menu : la boutique Atomic
+- [[StoreMenuEquipUnequip]] : Action de l'interface : équiper un article
+- [[StoreMenuOnBalanceDisabled]] : Action de l'interface : signaler le solde indisponible
+- [[StoreMenuPurchase]] : Action de l'interface : acheter un article ou des Atoms
+- [[StoreMenuPurchaseAtomPack]] : Action de l'interface : acheter un article ou des Atoms
+- [[StrangerInteractionMenu]] : Menu : l'interaction avec un autre joueur
+- [[StreamingInstallMenu]] : Menu : l'installation en cours
+- [[TerminalHolotapeMenu]] : Menu : une holobande dans un terminal
+- [[TerminalMenu]] : Menu : un terminal
+- [[TerminalMenuButtons]] : Les choix affichés dans un terminal
+- [[TerminalMenuUtils.HolotapeSelectionCallback|TerminalMenuUtils::HolotapeSelectionCallback]] : Réponse du joueur à un message : utiliser un terminal
+- [[TextInputMenu]] : Menu : la saisie de texte
+- [[TextInputMenu_InputAccepted]] : Action de l'interface : valider le texte saisi
+- [[TextInputMenu_InputCanceled]] : Action de l'interface : annuler la saisie
+- [[TextInputMenu_StartEditText]] : Action de l'interface : commencer ou finir la saisie d'un texte
+- [[TitleSequenceMenu]] : Menu : la séquence de titre
+- [[TweenMenuCameraState]] : La caméra pendant l'ouverture d'un menu
+- [[UserAccountDataModel]] : Données envoyées au menu : le compte
+- [[UserContextMenu_MenuOptionSelected]] : Action de l'interface : choisir une action sur un joueur
+- [[UserContextMenu_UserSelected]] : Action de l'interface : choisir une action sur un joueur
 - [[VATSMenu]] : Menu du VATS
-- [[VATSMenuPrivate.ASFunctionHandler|VATSMenuPrivate::ASFunctionHandler]] : VATS + menu + « private » + comme + fonction + gestion
-- [[VATSMenuPrivate.VatsMenuObj|VATSMenuPrivate::VatsMenuObj]] : VATS + menu + « private » + objet
-- [[VATSMenuPrivate.VatsMenuObj.FXPartInfo|VATSMenuPrivate::VatsMenuObj::FXPartInfo]] : VATS + menu + « private » + objet + « fx » + partie + information
-- [[VendorOfferDataModel]] : vendeur + « offer » + données + modèle
-- [[VertibirdMenu]] : « vertibird » + menu
-- [[WidgetTabGroup.Tab|WidgetTabGroup::Tab]] : « widget » + onglet + groupe
-- [[WorkbenchMenuBase]] : établi + menu + base
-- [[Workshop.WorkshopMenuNode|Workshop::WorkshopMenuNode]] : atelier + menu + nœud
-- [[Workshop.WorkshopMenuNodeBlueprint|Workshop::WorkshopMenuNodeBlueprint]] : atelier + menu + nœud + plan
-- [[Workshop.WorkshopMenuNodeBuildableObject|Workshop::WorkshopMenuNodeBuildableObject]] : atelier + menu + nœud + « buildable » + objet
-- [[Workshop.WorkshopMenuNodeLockLevel|Workshop::WorkshopMenuNodeLockLevel]] : atelier + menu + nœud + verrouillage/serrure + niveau
-- [[Workshop.WorkshopMenuNodeMod|Workshop::WorkshopMenuNodeMod]] : atelier + menu + nœud + modification
-- [[Workshop.WorkshopMenuNodeWire|Workshop::WorkshopMenuNodeWire]] : atelier + menu + nœud + « wire »
-- [[Workshop_BlueprintMenu]] : atelier + plan + menu
-- [[Workshop_CaravanMenu]] : atelier + « caravan » + menu
-- [[WorkshopMenu]] : atelier + menu
-- [[WorldData_OpenSeasonMenu]] : monde + données + ouvrir + saison + menu
-- [[WorldData_OpenSocialMenu]] : monde + données + ouvrir + social + menu
-- [[WorldDataModel]] : monde + données + modèle
-- [[WorldDataModel.InviteeData|WorldDataModel::InviteeData]] : monde + données + modèle + « invitee »
-- [[WorldDataModel.ToggleInvitePayload|WorldDataModel::ToggleInvitePayload]] : monde + données + modèle + « toggle » + invitation + « payload »
+- [[VATSMenuPrivate.ASFunctionHandler|VATSMenuPrivate::ASFunctionHandler]] : Relie le VATS à son affichage : parties du corps et chances de toucher
+- [[VATSMenuPrivate.VatsMenuObj|VATSMenuPrivate::VatsMenuObj]] : Relie le VATS à son affichage : parties du corps et chances de toucher
+- [[VATSMenuPrivate.VatsMenuObj.FXPartInfo|VATSMenuPrivate::VatsMenuObj::FXPartInfo]] : Relie le VATS à son affichage : parties du corps et chances de toucher
+- [[VendorOfferDataModel]] : Données envoyées au menu : les ventes d'un distributeur
+- [[VertibirdMenu]] : Menu : le voyage en Vertibird
+- [[WidgetTabGroup.Tab|WidgetTabGroup::Tab]] : Affiche des informations de test à l'écran
+- [[WorkbenchMenuBase]] : Menu : la base des établis
+- [[Workshop.WorkshopMenuNode|Workshop::WorkshopMenuNode]] : Une case du menu de construction
+- [[Workshop.WorkshopMenuNodeBlueprint|Workshop::WorkshopMenuNodeBlueprint]] : Une case du menu de construction
+- [[Workshop.WorkshopMenuNodeBuildableObject|Workshop::WorkshopMenuNodeBuildableObject]] : Une case du menu de construction
+- [[Workshop.WorkshopMenuNodeLockLevel|Workshop::WorkshopMenuNodeLockLevel]] : Une case du menu de construction
+- [[Workshop.WorkshopMenuNodeMod|Workshop::WorkshopMenuNodeMod]] : Une case du menu de construction
+- [[Workshop.WorkshopMenuNodeWire|Workshop::WorkshopMenuNodeWire]] : Une case du menu de construction
+- [[Workshop_BlueprintMenu]] : Menu : les plans de construction
+- [[Workshop_CaravanMenu]] : Menu : les caravanes
+- [[WorkshopMenu]] : Menu : l'atelier de construction
+- [[WorldData_OpenSeasonMenu]] : Action de l'interface : ouvrir le tableau de saison
+- [[WorldData_OpenSocialMenu]] : Action de l'interface : ouvrir le menu social
+- [[WorldDataModel]] : Données envoyées au menu : les mondes et invitations
+- [[WorldDataModel.InviteeData|WorldDataModel::InviteeData]] : Un joueur invité dans un monde
+- [[WorldDataModel.ToggleInvitePayload|WorldDataModel::ToggleInvitePayload]] : Les données jointes à une action de l'interface

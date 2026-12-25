@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« unit » + test + « cloning » + « serializer »"
+role: "Une classe de test : elle ne sert pas au jeu"
 parent: "UnitTest::Cloning::Cloner"
 categorie: "Autres"
 vtable: "0x1467FF5A0"
@@ -10,12 +10,12 @@ aliases: ["UnitTest::Cloning::Serializer"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« unit » + test + « cloning » + « serializer »
+Une classe de test : elle ne sert pas au jeu.
 
 - Vtable IDA : `0x1467FF5A0`
 - Vtable Cheat Engine : `Project76Profile.exe+67FF5A0`
 - Fonctions dans la vtable : environ 5
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

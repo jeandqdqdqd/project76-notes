@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "modification + gestion + « priv » + « async » + demande"
+role: "Gère les mods téléchargés"
 categorie: "Autres"
 vtable: "0x14633B8C8"
 aliases: ["ModManager_Priv::AsyncModRequest"]
@@ -9,12 +9,12 @@ aliases: ["ModManager_Priv::AsyncModRequest"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-modification + gestion + « priv » + « async » + demande
+Gère les mods téléchargés.
 
 - Vtable IDA : `0x14633B8C8`
 - Vtable Cheat Engine : `Project76Profile.exe+633B8C8`
 - Fonctions dans la vtable : environ 1
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

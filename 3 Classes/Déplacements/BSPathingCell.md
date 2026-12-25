@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "déplacement + cellule du monde"
+role: "Une zone du monde où chercher un chemin"
 parent: "BSIntrusiveRefCounted"
 categorie: "Déplacements"
 vtable: "0x14616EC38"
@@ -9,12 +9,12 @@ vtable: "0x14616EC38"
 
 Système : [[Déplacements et téléportation]] · Catégorie : [[Classes - Déplacements]]
 
-déplacement + cellule du monde
+Une zone du monde où chercher un chemin.
 
 - Vtable IDA : `0x14616EC38`
 - Vtable Cheat Engine : `Project76Profile.exe+616EC38`
 - Fonctions dans la vtable : environ 15
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "texte + touche/clé + donnée ajoutée + données"
+role: "Moteur graphique : les repères de texte d'une animation, comme « start » ou « hit »"
 parent: "NiExtraData"
 categorie: "Graphismes"
 vtable: "0x146CC1FD0"
@@ -9,12 +9,12 @@ vtable: "0x146CC1FD0"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-texte + touche/clé + donnée ajoutée + données
+Moteur graphique : les repères de texte d'une animation, comme « start » ou « hit ».
 
 - Vtable IDA : `0x146CC1FD0`
 - Vtable Cheat Engine : `Project76Profile.exe+6CC1FD0`
 - Fonctions dans la vtable : environ 50
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

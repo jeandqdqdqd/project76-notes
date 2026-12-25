@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "jeu + flux + « utility »"
+role: "Aide pour la diffusion du jeu en direct (supposé)"
 categorie: "Moteur (BS)"
 vtable: "0x146CAAD58"
 ---
@@ -8,12 +8,12 @@ vtable: "0x146CAAD58"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Moteur (BS)]]
 
-jeu + flux + « utility »
+Aide pour la diffusion du jeu en direct (supposé).
 
 - Vtable IDA : `0x146CAAD58`
 - Vtable Cheat Engine : `Project76Profile.exe+6CAAD58`
 - Fonctions dans la vtable : environ 6
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

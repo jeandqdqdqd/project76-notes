@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "comportement d'IA + « say »"
+role: "Comportement de PNJ : dit une réplique"
 parent: "BGSProcedureTyped<BGSProcedureBase>"
 categorie: "BGS"
 vtable: "0x14615A030"
@@ -9,12 +9,12 @@ vtable: "0x14615A030"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-comportement d'IA + « say »
+Comportement de PNJ : dit une réplique.
 
 - Vtable IDA : `0x14615A030`
 - Vtable Cheat Engine : `Project76Profile.exe+615A030`
 - Fonctions dans la vtable : environ 36
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

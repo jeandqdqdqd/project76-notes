@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "atelier + principal + état + gestion"
+role: "Des données de l'atelier envoyées à l'interface ou suivies par le jeu"
 parent: "modèle C++"
 categorie: "Atelier et CAMP"
 vtable: "0x145F02830"
@@ -10,12 +10,12 @@ aliases: ["Workshop::MainStatusHandler"]
 
 Système : [[CAMP et atelier]] · Catégorie : [[Classes - Atelier et CAMP]]
 
-atelier + principal + état + gestion
+Des données de l'atelier envoyées à l'interface ou suivies par le jeu.
 
 - Vtable IDA : `0x145F02830`
 - Vtable Cheat Engine : `Project76Profile.exe+5F02830`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

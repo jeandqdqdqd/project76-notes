@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« ambient » + lumière/léger"
+role: "Moteur graphique : une lumière partout égale"
 parent: "NiLight"
 categorie: "Graphismes"
 vtable: "0x146CD72D0"
@@ -9,12 +9,12 @@ vtable: "0x146CD72D0"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-« ambient » + lumière/léger
+Moteur graphique : une lumière partout égale.
 
 - Vtable IDA : `0x146CD72D0`
 - Vtable Cheat Engine : `Project76Profile.exe+6CD72D0`
 - Fonctions dans la vtable : environ 65
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

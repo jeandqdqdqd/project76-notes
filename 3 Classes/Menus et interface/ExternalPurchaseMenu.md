@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "externe + achat + menu"
+role: "Menu : l'achat d'Atoms"
 parent: "GameMenuBase"
 categorie: "Menus et interface"
 vtable: "0x1463321C0"
@@ -9,12 +9,12 @@ vtable: "0x1463321C0"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Menus et interface]]
 
-externe + achat + menu
+Menu : l'achat d'Atoms.
 
 - Vtable IDA : `0x1463321C0`
 - Vtable Cheat Engine : `Project76Profile.exe+63321C0`
 - Fonctions dans la vtable : environ 23
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

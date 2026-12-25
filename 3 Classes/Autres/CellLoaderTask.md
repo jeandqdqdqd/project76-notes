@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "cellule du monde + « loader » + tâche"
+role: "Charge un élément du monde sans bloquer le jeu"
 parent: "IOTask"
 categorie: "Autres"
 vtable: "0x145F96A28"
@@ -9,12 +9,12 @@ vtable: "0x145F96A28"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-cellule du monde + « loader » + tâche
+Charge un élément du monde sans bloquer le jeu.
 
 - Vtable IDA : `0x145F96A28`
 - Vtable Cheat Engine : `Project76Profile.exe+5F96A28`
 - Fonctions dans la vtable : environ 10
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

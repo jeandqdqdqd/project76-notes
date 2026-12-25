@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "animation + « driven » + gestion"
+role: "Réagit à : le déplacement dirigé par l'animation"
 parent: "IHandlerFunctor<Actor>"
 categorie: "Autres"
 vtable: "0x1464E2C88"
@@ -9,12 +9,12 @@ vtable: "0x1464E2C88"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-animation + « driven » + gestion
+Réagit à : le déplacement dirigé par l'animation.
 
 - Vtable IDA : `0x1464E2C88`
 - Vtable Cheat Engine : `Project76Profile.exe+64E2C88`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

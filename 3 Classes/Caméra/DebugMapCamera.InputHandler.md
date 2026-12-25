@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "test/débogage + carte + caméra + entrée + gestion"
+role: "Aide les développeurs à tester le jeu"
 parent: "BSInputEventSingleUser"
 categorie: "Caméra"
 vtable: "0x1461FAF08"
@@ -10,12 +10,12 @@ aliases: ["DebugMapCamera::InputHandler"]
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Caméra]]
 
-test/débogage + carte + caméra + entrée + gestion
+Aide les développeurs à tester le jeu.
 
 - Vtable IDA : `0x1461FAF08`
 - Vtable Cheat Engine : `Project76Profile.exe+61FAF08`
 - Fonctions dans la vtable : environ 1
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

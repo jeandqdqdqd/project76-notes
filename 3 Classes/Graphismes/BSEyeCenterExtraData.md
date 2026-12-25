@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "œil + centre + donnée ajoutée + données"
+role: "Des données ajoutées à un modèle 3D"
 parent: "NiFloatsExtraData"
 categorie: "Graphismes"
 vtable: "0x146C80790"
@@ -9,12 +9,12 @@ vtable: "0x146C80790"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-œil + centre + donnée ajoutée + données
+Des données ajoutées à un modèle 3D.
 
 - Vtable IDA : `0x146C80790`
 - Vtable Cheat Engine : `Project76Profile.exe+6C80790`
 - Fonctions dans la vtable : environ 50
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

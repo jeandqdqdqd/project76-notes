@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "mémoire + boutique"
+role: "Gère la mémoire du jeu"
 parent: "IMemoryStoreBase"
 categorie: "Autres"
 vtable: "0x146891068"
@@ -9,12 +9,12 @@ vtable: "0x146891068"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-mémoire + boutique
+Gère la mémoire du jeu.
 
 - Vtable IDA : `0x146891068`
 - Vtable Cheat Engine : `Project76Profile.exe+6891068`
 - Fonctions dans la vtable : environ 7
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

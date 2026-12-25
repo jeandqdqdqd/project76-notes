@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« ahkp » + « malleable » + contrainte + données"
+role: "L'ancienne physique Havok, gardée pour lire de vieux fichiers"
 parent: "hkpMalleableConstraintData"
 categorie: "Autres"
 vtable: "0x1467AD638"
@@ -9,12 +9,12 @@ vtable: "0x1467AD638"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« ahkp » + « malleable » + contrainte + données
+L'ancienne physique Havok, gardée pour lire de vieux fichiers.
 
 - Vtable IDA : `0x1467AD638`
 - Vtable Cheat Engine : `Project76Profile.exe+67AD638`
 - Fonctions dans la vtable : environ 28
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

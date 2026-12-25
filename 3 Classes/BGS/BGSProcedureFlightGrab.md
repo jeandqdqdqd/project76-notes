@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "comportement d'IA + vol + « grab »"
+role: "Comportement de PNJ : attrape une cible en vol"
 parent: "BGSProcedureTyped<BGSProcedureBase>"
 categorie: "BGS"
 vtable: "0x146152128"
@@ -9,12 +9,12 @@ vtable: "0x146152128"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-comportement d'IA + vol + « grab »
+Comportement de PNJ : attrape une cible en vol.
 
 - Vtable IDA : `0x146152128`
 - Vtable Cheat Engine : `Project76Profile.exe+6152128`
 - Fonctions dans la vtable : environ 36
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

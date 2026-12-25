@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« networked » + interface + événement"
+role: "Action de l'interface : transmettre un événement par le réseau"
 parent: "TUIEventDispatcher<Networked_UIEvent>"
 categorie: "Autres"
 vtable: "0x1462A9B48"
@@ -9,12 +9,12 @@ vtable: "0x1462A9B48"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« networked » + interface + événement
+Action de l'interface : transmettre un événement par le réseau.
 
 - Vtable IDA : `0x1462A9B48`
 - Vtable Cheat Engine : `Project76Profile.exe+62A9B48`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

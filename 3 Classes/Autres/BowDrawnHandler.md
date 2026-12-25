@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "arc + « drawn » + gestion"
+role: "Réagit à : l'arc tendu"
 parent: "IHandlerFunctor<Actor>"
 categorie: "Autres"
 vtable: "0x1464E2A08"
@@ -9,12 +9,12 @@ vtable: "0x1464E2A08"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-arc + « drawn » + gestion
+Réagit à : l'arc tendu.
 
 - Vtable IDA : `0x1464E2A08`
 - Vtable Cheat Engine : `Project76Profile.exe+64E2A08`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

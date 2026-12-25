@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "donnée ajoutée + collision + données"
+role: "Donnée ajoutée à un objet : ses collisions"
 parent: "BSExtraData"
 categorie: "Données ajoutées (Extra)"
 vtable: "0x145E9B318"
@@ -9,12 +9,12 @@ vtable: "0x145E9B318"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - Données ajoutées (Extra)]]
 
-donnée ajoutée + collision + données
+Donnée ajoutée à un objet : ses collisions.
 
 - Vtable IDA : `0x145E9B318`
 - Vtable Cheat Engine : `Project76Profile.exe+5E9B318`
 - Fonctions dans la vtable : environ 8
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

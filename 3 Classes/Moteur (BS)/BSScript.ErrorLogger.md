@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "script + erreur + « logger »"
+role: "Une partie de la machine qui exécute les scripts Papyrus"
 parent: "modèle C++"
 categorie: "Moteur (BS)"
 vtable: "0x146C25EE0"
@@ -10,12 +10,12 @@ aliases: ["BSScript::ErrorLogger"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Moteur (BS)]]
 
-script + erreur + « logger »
+Une partie de la machine qui exécute les scripts Papyrus.
 
 - Vtable IDA : `0x146C25EE0`
 - Vtable Cheat Engine : `Project76Profile.exe+6C25EE0`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

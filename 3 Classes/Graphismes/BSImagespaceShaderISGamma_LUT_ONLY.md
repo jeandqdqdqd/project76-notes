@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« imagespace » + shader graphique + est + « gamma » + « lut » + seulement"
+role: "Effet d'image : la luminosité et les couleurs finales"
 parent: "BSImagespaceShaderPixel"
 categorie: "Graphismes"
 vtable: "0x146C9F340"
@@ -9,12 +9,12 @@ vtable: "0x146C9F340"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-« imagespace » + shader graphique + est + « gamma » + « lut » + seulement
+Effet d'image : la luminosité et les couleurs finales.
 
 - Vtable IDA : `0x146C9F340`
 - Vtable Cheat Engine : `Project76Profile.exe+6C9F340`
 - Fonctions dans la vtable : environ 17
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

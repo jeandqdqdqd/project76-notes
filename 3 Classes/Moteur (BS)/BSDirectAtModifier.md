@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« direct » + à + modificateur"
+role: "Ajuste des os : pieds, mains, regard"
 parent: "hkbModifier"
 categorie: "Moteur (BS)"
 vtable: "0x14685AC98"
@@ -9,12 +9,12 @@ vtable: "0x14685AC98"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Moteur (BS)]]
 
-« direct » + à + modificateur
+Ajuste des os : pieds, mains, regard.
 
 - Vtable IDA : `0x14685AC98`
 - Vtable Cheat Engine : `Project76Profile.exe+685AC98`
 - Fonctions dans la vtable : environ 25
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

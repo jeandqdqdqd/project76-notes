@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« lobby » + « operation »"
+role: "Gère le salon : invitations, équipe et permissions"
 parent: "ClientLobbyData::Operation"
 categorie: "Autres"
 vtable: "0x14638ABB0"
@@ -9,12 +9,12 @@ vtable: "0x14638ABB0"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« lobby » + « operation »
+Gère le salon : invitations, équipe et permissions.
 
 - Vtable IDA : `0x14638ABB0`
 - Vtable Cheat Engine : `Project76Profile.exe+638ABB0`
 - Fonctions dans la vtable : environ 4
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

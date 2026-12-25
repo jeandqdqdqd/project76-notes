@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "distant + personnage + état + « bhk »"
+role: "L'état physique d'un autre joueur : au sol, en l'air, nage…"
 parent: "bhkCharacterState"
 categorie: "Joueur, PNJ et IA"
 vtable: "0x146976D50"
@@ -10,12 +10,12 @@ aliases: ["RemoteCharacterState::bhkRemoteCharacterState"]
 
 Système : [[PNJ et IA]] · Catégorie : [[Classes - Joueur, PNJ et IA]]
 
-distant + personnage + état + « bhk »
+L'état physique d'un autre joueur : au sol, en l'air, nage….
 
 - Vtable IDA : `0x146976D50`
 - Vtable Cheat Engine : `Project76Profile.exe+6976D50`
 - Fonctions dans la vtable : environ 10
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

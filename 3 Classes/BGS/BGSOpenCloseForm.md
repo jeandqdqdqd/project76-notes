@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "ouvrir + proche/fermer + fiche"
+role: "La base des objets qui s'ouvrent et se ferment"
 categorie: "BGS"
 vtable: "0x145F73E78"
 ---
@@ -8,12 +8,12 @@ vtable: "0x145F73E78"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-ouvrir + proche/fermer + fiche
+La base des objets qui s'ouvrent et se ferment.
 
 - Vtable IDA : `0x145F73E78`
 - Vtable Cheat Engine : `Project76Profile.exe+5F73E78`
 - Fonctions dans la vtable : environ 5
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

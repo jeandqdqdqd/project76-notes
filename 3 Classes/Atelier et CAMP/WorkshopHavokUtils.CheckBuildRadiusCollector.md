@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "atelier + physique (Havok) + outils + vérification + construction + rayon + collecte"
+role: "Aide à placer un objet dans l'atelier : sol, collisions, points d'accroche"
 parent: "hknpAnyHitCollector"
 categorie: "Atelier et CAMP"
 vtable: "0x145F18EA0"
@@ -10,12 +10,12 @@ aliases: ["WorkshopHavokUtils::CheckBuildRadiusCollector"]
 
 Système : [[CAMP et atelier]] · Catégorie : [[Classes - Atelier et CAMP]]
 
-atelier + physique (Havok) + outils + vérification + construction + rayon + collecte
+Aide à placer un objet dans l'atelier : sol, collisions, points d'accroche.
 
 - Vtable IDA : `0x145F18EA0`
 - Vtable Cheat Engine : `Project76Profile.exe+5F18EA0`
 - Fonctions dans la vtable : environ 5
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

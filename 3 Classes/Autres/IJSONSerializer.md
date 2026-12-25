@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« ijson » + « serializer »"
+role: "Écrit des données en JSON"
 categorie: "Autres"
 vtable: "0x145ED34F8"
 ---
@@ -8,12 +8,12 @@ vtable: "0x145ED34F8"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« ijson » + « serializer »
+Écrit des données en JSON.
 
 - Vtable IDA : `0x145ED34F8`
 - Vtable Cheat Engine : `Project76Profile.exe+5ED34F8`
 - Fonctions dans la vtable : environ 4
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "donnée ajoutée + « original » + référence"
+role: "Donnée ajoutée à un objet : l'objet d'origine"
 parent: "BSExtraData"
 categorie: "Données ajoutées (Extra)"
 vtable: "0x145E9A3A0"
@@ -9,12 +9,12 @@ vtable: "0x145E9A3A0"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - Données ajoutées (Extra)]]
 
-donnée ajoutée + « original » + référence
+Donnée ajoutée à un objet : l'objet d'origine.
 
 - Vtable IDA : `0x145E9A3A0`
 - Vtable Cheat Engine : `Project76Profile.exe+5E9A3A0`
 - Fonctions dans la vtable : environ 8
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

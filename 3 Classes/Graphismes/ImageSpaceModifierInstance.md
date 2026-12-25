@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "image + espace + modificateur + en cours"
+role: "Effet d'image : la base des traitements de l'image"
 parent: "NiObject"
 categorie: "Graphismes"
 vtable: "0x145F97908"
@@ -9,12 +9,12 @@ vtable: "0x145F97908"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-image + espace + modificateur + en cours
+Effet d'image : la base des traitements de l'image.
 
 - Vtable IDA : `0x145F97908`
 - Vtable Cheat Engine : `Project76Profile.exe+5F97908`
 - Fonctions dans la vtable : environ 50
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

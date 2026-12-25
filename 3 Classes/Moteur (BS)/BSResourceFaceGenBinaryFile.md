@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "ressource + visage + génération + « binary » + fichier"
+role: "Construit ou anime le visage d'un personnage"
 parent: "FutBinaryFileC"
 categorie: "Moteur (BS)"
 vtable: "0x14613C4F8"
@@ -9,12 +9,12 @@ vtable: "0x14613C4F8"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Moteur (BS)]]
 
-ressource + visage + génération + « binary » + fichier
+Construit ou anime le visage d'un personnage.
 
 - Vtable IDA : `0x14613C4F8`
 - Vtable Cheat Engine : `Project76Profile.exe+613C4F8`
 - Fonctions dans la vtable : environ 12
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

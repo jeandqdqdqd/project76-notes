@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "chemin + compagnon + état"
+role: "Une étape du suivi d'un chemin : avancer, tourner, couper court"
 categorie: "Déplacements"
 vtable: "0x146C1C8C8"
 ---
@@ -8,12 +8,12 @@ vtable: "0x146C1C8C8"
 
 Système : [[Déplacements et téléportation]] · Catégorie : [[Classes - Déplacements]]
 
-chemin + compagnon + état
+Une étape du suivi d'un chemin : avancer, tourner, couper court.
 
 - Vtable IDA : `0x146C1C8C8`
 - Vtable Cheat Engine : `Project76Profile.exe+6C1C8C8`
 - Fonctions dans la vtable : environ 5
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

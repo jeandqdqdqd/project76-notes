@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "éclairage (Enlighten) + « gpu » + texture"
+role: "Une partie d'Enlighten, qui calcule la lumière indirecte"
 parent: "Geo::IGeoReleasable"
 categorie: "Graphismes"
 vtable: "0x146C97070"
@@ -10,12 +10,12 @@ aliases: ["Enlighten::IGpuTexture"]
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-éclairage (Enlighten) + « gpu » + texture
+Une partie d'Enlighten, qui calcule la lumière indirecte.
 
 - Vtable IDA : `0x146C97070`
 - Vtable Cheat Engine : `Project76Profile.exe+6C97070`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

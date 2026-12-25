@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« float » + contrôleur"
+role: "Moteur graphique : un nombre animé"
 parent: "NiTimeController"
 categorie: "Graphismes"
 vtable: "0x146CC0A70"
@@ -9,12 +9,12 @@ vtable: "0x146CC0A70"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-« float » + contrôleur
+Moteur graphique : un nombre animé.
 
 - Vtable IDA : `0x146CC0A70`
 - Vtable Cheat Engine : `Project76Profile.exe+6CC0A70`
 - Fonctions dans la vtable : environ 56
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

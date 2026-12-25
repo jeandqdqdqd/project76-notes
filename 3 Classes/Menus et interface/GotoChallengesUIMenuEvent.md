@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« goto » + défi + interface + menu + événement"
+role: "Action de l'interface : ouvrir ou fermer les défis"
 parent: "TUIEventDispatcher<GotoChallengesUIMenuEvent>"
 categorie: "Menus et interface"
 vtable: "0x14624D630"
@@ -9,12 +9,12 @@ vtable: "0x14624D630"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Menus et interface]]
 
-« goto » + défi + interface + menu + événement
+Action de l'interface : ouvrir ou fermer les défis.
 
 - Vtable IDA : `0x14624D630`
 - Vtable Cheat Engine : `Project76Profile.exe+624D630`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

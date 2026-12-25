@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "combat + en attente + événement"
+role: "Un événement de combat"
 categorie: "Combat et armes"
 vtable: "0x1464A6F50"
 ---
@@ -8,12 +8,12 @@ vtable: "0x1464A6F50"
 
 Système : [[Combat et armes]] · Catégorie : [[Classes - Combat et armes]]
 
-combat + en attente + événement
+Un événement de combat.
 
 - Vtable IDA : `0x1464A6F50`
 - Vtable Cheat Engine : `Project76Profile.exe+64A6F50`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

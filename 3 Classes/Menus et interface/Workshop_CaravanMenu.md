@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "atelier + « caravan » + menu"
+role: "Menu : les caravanes"
 parent: "GameMenuBase"
 categorie: "Menus et interface"
 vtable: "0x1463645C8"
@@ -9,12 +9,12 @@ vtable: "0x1463645C8"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Menus et interface]]
 
-atelier + « caravan » + menu
+Menu : les caravanes.
 
 - Vtable IDA : `0x1463645C8`
 - Vtable Cheat Engine : `Project76Profile.exe+63645C8`
 - Fonctions dans la vtable : environ 23
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "jeu + script + sauvegarde + fichier + référence + « reader » + « writer »"
+role: "Enregistre ou relit l'état des scripts"
 parent: "GameScript::BaseHandleReaderWriter"
 categorie: "Autres"
 vtable: "0x14659CD30"
@@ -10,12 +10,12 @@ aliases: ["GameScript::SaveFileHandleReaderWriter"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-jeu + script + sauvegarde + fichier + référence + « reader » + « writer »
+Enregistre ou relit l'état des scripts.
 
 - Vtable IDA : `0x14659CD30`
 - Vtable Cheat Engine : `Project76Profile.exe+659CD30`
 - Fonctions dans la vtable : environ 7
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

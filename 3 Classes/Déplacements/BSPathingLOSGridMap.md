@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "déplacement + ligne de vue + grille + carte"
+role: "Une grille qui dit d'où on peut voir quoi"
 categorie: "Déplacements"
 vtable: "0x146C10C70"
 ---
@@ -8,12 +8,12 @@ vtable: "0x146C10C70"
 
 Système : [[Déplacements et téléportation]] · Catégorie : [[Classes - Déplacements]]
 
-déplacement + ligne de vue + grille + carte
+Une grille qui dit d'où on peut voir quoi.
 
 - Vtable IDA : `0x146C10C70`
 - Vtable Cheat Engine : `Project76Profile.exe+6C10C70`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« bool » + « adjustable » + « setting »"
+role: "Un groupe de réglages, ou un réglage modifiable"
 parent: "AdjustableSetting"
 categorie: "Autres"
 vtable: "0x145E42568"
@@ -9,12 +9,12 @@ vtable: "0x145E42568"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« bool » + « adjustable » + « setting »
+Un groupe de réglages, ou un réglage modifiable.
 
 - Vtable IDA : `0x145E42568`
 - Vtable Cheat Engine : `Project76Profile.exe+5E42568`
 - Fonctions dans la vtable : environ 5
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

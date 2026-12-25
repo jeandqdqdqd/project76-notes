@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« loc » + rôle dans une quête"
+role: "Un rôle de quête tenu par un lieu"
 parent: "BGSBaseAlias"
 categorie: "BGS"
 vtable: "0x145F3EC70"
@@ -9,12 +9,12 @@ vtable: "0x145F3EC70"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-« loc » + rôle dans une quête
+Un rôle de quête tenu par un lieu.
 
 - Vtable IDA : `0x145F3EC70`
 - Vtable Cheat Engine : `Project76Profile.exe+5F3EC70`
 - Fonctions dans la vtable : environ 12
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "donnée ajoutée + rôle dans une quête + en cours + tableau"
+role: "Donnée ajoutée à un objet : les rôles qu'il joue dans des quêtes"
 parent: "BSExtraData"
 categorie: "Données ajoutées (Extra)"
 vtable: "0x145EA68D8"
@@ -9,12 +9,12 @@ vtable: "0x145EA68D8"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - Données ajoutées (Extra)]]
 
-donnée ajoutée + rôle dans une quête + en cours + tableau
+Donnée ajoutée à un objet : les rôles qu'il joue dans des quêtes.
 
 - Vtable IDA : `0x145EA68D8`
 - Vtable Cheat Engine : `Project76Profile.exe+5EA68D8`
 - Fonctions dans la vtable : environ 8
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

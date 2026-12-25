@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "partie rapide + menu + « toggle » + invitation"
+role: "Action de l'interface : inviter des joueurs en jeu rapide"
 parent: "TUIEventDispatcher<QuickplayMenu_ToggleInvite>"
 categorie: "Menus et interface"
 vtable: "0x1462DF4F0"
@@ -9,12 +9,12 @@ vtable: "0x1462DF4F0"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Menus et interface]]
 
-partie rapide + menu + « toggle » + invitation
+Action de l'interface : inviter des joueurs en jeu rapide.
 
 - Vtable IDA : `0x1462DF4F0`
 - Vtable Cheat Engine : `Project76Profile.exe+62DF4F0`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

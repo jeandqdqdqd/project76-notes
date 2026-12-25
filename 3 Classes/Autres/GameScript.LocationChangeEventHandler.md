@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "jeu + script + lieu + changement + événement + gestion"
+role: "Prévient les scripts Papyrus d'un changement de lieu"
 parent: "modèle C++"
 categorie: "Autres"
 vtable: "0x1465B39F8"
@@ -10,12 +10,12 @@ aliases: ["GameScript::LocationChangeEventHandler"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-jeu + script + lieu + changement + événement + gestion
+Prévient les scripts Papyrus d'un changement de lieu.
 
 - Vtable IDA : `0x1465B39F8`
 - Vtable Cheat Engine : `Project76Profile.exe+65B39F8`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

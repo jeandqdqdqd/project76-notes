@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« named » + nœud + attacher + « policy »"
+role: "Fixe un élément sur un modèle : pièce d'arme, effet, objet"
 parent: "BGSNamedNodeAttach::ActionPolicy"
 categorie: "BGS"
 vtable: "0x145EC7248"
@@ -10,12 +10,12 @@ aliases: ["BGSNamedNodeAttach::AttachPolicy"]
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-« named » + nœud + attacher + « policy »
+Fixe un élément sur un modèle : pièce d'arme, effet, objet.
 
 - Vtable IDA : `0x145EC7248`
 - Vtable Cheat Engine : `Project76Profile.exe+5EC7248`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

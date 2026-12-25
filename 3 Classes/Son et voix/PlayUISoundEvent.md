@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "jouer + interface + son + événement"
+role: "Action de l'interface : jouer un son d'interface"
 parent: "TUIEventDispatcher<PlayUISoundEvent>"
 categorie: "Son et voix"
 vtable: "0x1462ED8D8"
@@ -9,12 +9,12 @@ vtable: "0x1462ED8D8"
 
 Système : [[Son et voix]] · Catégorie : [[Classes - Son et voix]]
 
-jouer + interface + son + événement
+Action de l'interface : jouer un son d'interface.
 
 - Vtable IDA : `0x1462ED8D8`
 - Vtable Cheat Engine : `Project76Profile.exe+62ED8D8`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

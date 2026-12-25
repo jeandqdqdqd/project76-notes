@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "externe + achat + données + modèle"
+role: "Données envoyées au menu : les achats d'Atoms"
 parent: "IUIDataModel"
 categorie: "Menus et interface"
 vtable: "0x14626A430"
@@ -9,12 +9,12 @@ vtable: "0x14626A430"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Menus et interface]]
 
-externe + achat + données + modèle
+Données envoyées au menu : les achats d'Atoms.
 
 - Vtable IDA : `0x14626A430`
 - Vtable Cheat Engine : `Project76Profile.exe+626A430`
 - Fonctions dans la vtable : environ 5
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

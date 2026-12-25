@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "jeu + système + « toggles » + gestion"
+role: "Active ou coupe des parties du jeu à distance (supposé)"
 parent: "BSTSingletonSDM<GameSystemTogglesManager>"
 categorie: "Autres"
 vtable: "0x1463D5728"
@@ -9,12 +9,12 @@ vtable: "0x1463D5728"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-jeu + système + « toggles » + gestion
+Active ou coupe des parties du jeu à distance (supposé).
 
 - Vtable IDA : `0x1463D5728`
 - Vtable Cheat Engine : `Project76Profile.exe+63D5728`
 - Fonctions dans la vtable : environ 1
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

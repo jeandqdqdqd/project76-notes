@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "histoire + « teller »"
+role: "Fait avancer et annonce les quêtes"
 parent: "BSTSingletonSDM<BGSStoryTeller>"
 categorie: "BGS"
 vtable: "0x146190FF8"
@@ -9,12 +9,12 @@ vtable: "0x146190FF8"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-histoire + « teller »
+Fait avancer et annonce les quêtes.
 
 - Vtable IDA : `0x146190FF8`
 - Vtable Cheat Engine : `Project76Profile.exe+6190FF8`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

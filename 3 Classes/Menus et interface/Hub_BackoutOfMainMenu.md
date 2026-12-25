@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« hub » + « backout » + de + principal + menu"
+role: "Action de l'interface : revenir en arrière depuis le menu principal"
 parent: "TUIEventDispatcher<Hub_BackoutOfMainMenu>"
 categorie: "Menus et interface"
 vtable: "0x1462A0CF0"
@@ -9,12 +9,12 @@ vtable: "0x1462A0CF0"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Menus et interface]]
 
-« hub » + « backout » + de + principal + menu
+Action de l'interface : revenir en arrière depuis le menu principal.
 
 - Vtable IDA : `0x1462A0CF0`
 - Vtable Cheat Engine : `Project76Profile.exe+62A0CF0`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

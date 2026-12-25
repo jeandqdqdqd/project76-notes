@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« vm » + « lua » + mémoire"
+role: "Une partie de la machine qui exécute les scripts Lua"
 parent: "MemoryHeap"
 categorie: "Moteur (BS)"
 vtable: "0x1466C9378"
@@ -10,12 +10,12 @@ aliases: ["BSVM::Lua::LuaMemory"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Moteur (BS)]]
 
-« vm » + « lua » + mémoire
+Une partie de la machine qui exécute les scripts Lua.
 
 - Vtable IDA : `0x1466C9378`
 - Vtable Cheat Engine : `Project76Profile.exe+66C9378`
 - Fonctions dans la vtable : environ 21
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

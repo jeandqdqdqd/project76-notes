@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "mouvement + évitement + gestion"
+role: "Évite les personnages ou les obstacles pendant le déplacement"
 parent: "BSTSingletonExplicit<IMovementAvoidanceManager>"
 categorie: "Déplacements"
 vtable: "0x1464D1C08"
@@ -9,12 +9,12 @@ vtable: "0x1464D1C08"
 
 Système : [[Déplacements et téléportation]] · Catégorie : [[Classes - Déplacements]]
 
-mouvement + évitement + gestion
+Évite les personnages ou les obstacles pendant le déplacement.
 
 - Vtable IDA : `0x1464D1C08`
 - Vtable Cheat Engine : `Project76Profile.exe+64D1C08`
 - Fonctions dans la vtable : environ 5
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

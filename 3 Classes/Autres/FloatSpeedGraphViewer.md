@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« float » + vitesse + graphe + « viewer »"
+role: "Affiche des informations de test à l'écran"
 parent: "FloatGraphViewer"
 categorie: "Autres"
 vtable: "0x14621DD90"
@@ -9,12 +9,12 @@ vtable: "0x14621DD90"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« float » + vitesse + graphe + « viewer »
+Affiche des informations de test à l'écran.
 
 - Vtable IDA : `0x14621DD90`
 - Vtable Cheat Engine : `Project76Profile.exe+621DD90`
 - Fonctions dans la vtable : environ 6
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

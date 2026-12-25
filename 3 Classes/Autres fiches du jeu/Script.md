@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "script"
+role: "Un script de console compilé"
 parent: "TESForm"
 categorie: "Autres fiches du jeu"
 vtable: "0x145FEA520"
@@ -9,12 +9,12 @@ vtable: "0x145FEA520"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - Autres fiches du jeu]]
 
-script
+Un script de console compilé.
 
 - Vtable IDA : `0x145FEA520`
 - Vtable Cheat Engine : `Project76Profile.exe+5FEA520`
 - Fonctions dans la vtable : environ 90
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

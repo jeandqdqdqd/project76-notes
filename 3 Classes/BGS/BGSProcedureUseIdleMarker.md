@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "comportement d'IA + utilisation + inactivité + marqueur"
+role: "Comportement de PNJ : utilise un point d'animation"
 parent: "BGSProcedureTyped<BGSProcedureBase>"
 categorie: "BGS"
 vtable: "0x14615C808"
@@ -9,12 +9,12 @@ vtable: "0x14615C808"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-comportement d'IA + utilisation + inactivité + marqueur
+Comportement de PNJ : utilise un point d'animation.
 
 - Vtable IDA : `0x14615C808`
 - Vtable Cheat Engine : `Project76Profile.exe+615C808`
 - Fonctions dans la vtable : environ 36
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

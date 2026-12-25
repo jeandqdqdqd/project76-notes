@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« multi » + « technique » + attacher + action + « policy »"
+role: "Fixe ou retire un élément sur un modèle : pièce d'arme, effet, objet"
 categorie: "BGS"
 vtable: "0x145EC72C8"
 aliases: ["BGSMultiTechniqueAttach::ActionPolicy"]
@@ -9,12 +9,12 @@ aliases: ["BGSMultiTechniqueAttach::ActionPolicy"]
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-« multi » + « technique » + attacher + action + « policy »
+Fixe ou retire un élément sur un modèle : pièce d'arme, effet, objet.
 
 - Vtable IDA : `0x145EC72C8`
 - Vtable Cheat Engine : `Project76Profile.exe+5EC72C8`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

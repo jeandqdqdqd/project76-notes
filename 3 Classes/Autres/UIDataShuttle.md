@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "interface + données + « shuttle »"
+role: "Transporte des données entre le jeu et les menus"
 categorie: "Autres"
 vtable: "0x14617F058"
 ---
@@ -8,12 +8,12 @@ vtable: "0x14617F058"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-interface + données + « shuttle »
+Transporte des données entre le jeu et les menus.
 
 - Vtable IDA : `0x14617F058`
 - Vtable Cheat Engine : `Project76Profile.exe+617F058`
 - Fonctions dans la vtable : environ 12
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

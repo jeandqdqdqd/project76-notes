@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "petit + blocage + « allocator » + « util » + « user » + « pool » + base"
+role: "Gère la mémoire du jeu"
 categorie: "Moteur (BS)"
 vtable: "0x146890E30"
 aliases: ["BSSmallBlockAllocatorUtil::UserPoolBase"]
@@ -9,12 +9,12 @@ aliases: ["BSSmallBlockAllocatorUtil::UserPoolBase"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Moteur (BS)]]
 
-petit + blocage + « allocator » + « util » + « user » + « pool » + base
+Gère la mémoire du jeu.
 
 - Vtable IDA : `0x146890E30`
 - Vtable Cheat Engine : `Project76Profile.exe+6890E30`
 - Fonctions dans la vtable : environ 1
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "comportement d'IA + arbre + parcours"
+role: "Une partie des comportements automatiques des PNJ"
 categorie: "Autres"
 vtable: "0x1461604C0"
 ---
@@ -8,12 +8,12 @@ vtable: "0x1461604C0"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-comportement d'IA + arbre + parcours
+Une partie des comportements automatiques des PNJ.
 
 - Vtable IDA : `0x1461604C0`
 - Vtable Cheat Engine : `Project76Profile.exe+61604C0`
 - Fonctions dans la vtable : environ 4
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

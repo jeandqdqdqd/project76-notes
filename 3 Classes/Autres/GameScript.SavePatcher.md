@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "jeu + script + sauvegarde + « patcher »"
+role: "Enregistre ou relit l'état des scripts"
 parent: "BSScript::ISavePatcherInterface"
 categorie: "Autres"
 vtable: "0x1465B85E8"
@@ -10,12 +10,12 @@ aliases: ["GameScript::SavePatcher"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-jeu + script + sauvegarde + « patcher »
+Enregistre ou relit l'état des scripts.
 
 - Vtable IDA : `0x1465B85E8`
 - Vtable Cheat Engine : `Project76Profile.exe+65B85E8`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "point + « euler » + vitesse + « viewer »"
+role: "Moteur graphique : l'affichage d'une valeur, pour les tests"
 parent: "NiPoint3Viewer"
 categorie: "Graphismes"
 vtable: "0x14621DC98"
@@ -9,12 +9,12 @@ vtable: "0x14621DC98"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-point + « euler » + vitesse + « viewer »
+Moteur graphique : l'affichage d'une valeur, pour les tests.
 
 - Vtable IDA : `0x14621DC98`
 - Vtable Cheat Engine : `Project76Profile.exe+621DC98`
 - Fonctions dans la vtable : environ 6
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

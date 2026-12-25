@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« fallout » + monde + sélection + image"
+role: "Action de l'interface : choisir l'image d'un monde"
 parent: "TUIEventDispatcher<FalloutWorlds_SelectWorldImage>"
 categorie: "Autres"
 vtable: "0x146261C08"
@@ -9,12 +9,12 @@ vtable: "0x146261C08"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« fallout » + monde + sélection + image
+Action de l'interface : choisir l'image d'un monde.
 
 - Vtable IDA : `0x146261C08`
 - Vtable Cheat Engine : `Project76Profile.exe+6261C08`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

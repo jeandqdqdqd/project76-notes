@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "déplacement + demande + vol + action"
+role: "Cherche un chemin en vol"
 parent: "PathingRequestFly"
 categorie: "Déplacements"
 vtable: "0x1461748E8"
@@ -9,12 +9,12 @@ vtable: "0x1461748E8"
 
 Système : [[Déplacements et téléportation]] · Catégorie : [[Classes - Déplacements]]
 
-déplacement + demande + vol + action
+Cherche un chemin en vol.
 
 - Vtable IDA : `0x1461748E8`
 - Vtable Cheat Engine : `Project76Profile.exe+61748E8`
 - Fonctions dans la vtable : environ 13
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

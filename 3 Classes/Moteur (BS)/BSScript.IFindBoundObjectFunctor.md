@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "script + trouver + « bound » + objet + petite fonction"
+role: "Une partie de la machine qui exécute les scripts Papyrus"
 categorie: "Moteur (BS)"
 vtable: "0x146162810"
 aliases: ["BSScript::IFindBoundObjectFunctor"]
@@ -9,12 +9,12 @@ aliases: ["BSScript::IFindBoundObjectFunctor"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Moteur (BS)]]
 
-script + trouver + « bound » + objet + petite fonction
+Une partie de la machine qui exécute les scripts Papyrus.
 
 - Vtable IDA : `0x146162810`
 - Vtable Cheat Engine : `Project76Profile.exe+6162810`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

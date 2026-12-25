@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "donnée ajoutée + conteneur + réserve + recyclage/ferraille"
+role: "Donnée ajoutée à un objet : le lien avec la réserve ou la boîte à ferraille"
 parent: "BSExtraData"
 categorie: "Données ajoutées (Extra)"
 vtable: "0x145EA7478"
@@ -9,12 +9,12 @@ vtable: "0x145EA7478"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - Données ajoutées (Extra)]]
 
-donnée ajoutée + conteneur + réserve + recyclage/ferraille
+Donnée ajoutée à un objet : le lien avec la réserve ou la boîte à ferraille.
 
 - Vtable IDA : `0x145EA7478`
 - Vtable Cheat Engine : `Project76Profile.exe+5EA7478`
 - Fonctions dans la vtable : environ 8
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

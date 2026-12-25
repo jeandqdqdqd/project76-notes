@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "comportement d'IA + fuite + en cours + état"
+role: "Comportement de PNJ : s'enfuit (état en cours)"
 parent: "BGSTypedItem<BGSProcedureFleeExecState>"
 categorie: "BGS"
 vtable: "0x146151BE8"
@@ -9,12 +9,12 @@ vtable: "0x146151BE8"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-comportement d'IA + fuite + en cours + état
+Comportement de PNJ : s'enfuit (état en cours).
 
 - Vtable IDA : `0x146151BE8`
 - Vtable Cheat Engine : `Project76Profile.exe+6151BE8`
 - Fonctions dans la vtable : environ 9
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

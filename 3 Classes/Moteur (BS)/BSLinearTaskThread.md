@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "linéaire + tâche + fil d'exécution"
+role: "Fait tourner des calculs en parallèle"
 parent: "BSThread"
 categorie: "Moteur (BS)"
 vtable: "0x1461931A0"
@@ -9,12 +9,12 @@ vtable: "0x1461931A0"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Moteur (BS)]]
 
-linéaire + tâche + fil d'exécution
+Fait tourner des calculs en parallèle.
 
 - Vtable IDA : `0x1461931A0`
 - Vtable Cheat Engine : `Project76Profile.exe+61931A0`
 - Fonctions dans la vtable : environ 7
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

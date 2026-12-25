@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« lua » + terminal + superposition"
+role: "Une partie de la machine qui exécute les scripts Lua"
 parent: "BasicOverlay"
 categorie: "Autres"
 vtable: "0x146217F58"
@@ -9,12 +9,12 @@ vtable: "0x146217F58"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« lua » + terminal + superposition
+Une partie de la machine qui exécute les scripts Lua.
 
 - Vtable IDA : `0x146217F58`
 - Vtable Cheat Engine : `Project76Profile.exe+6217F58`
 - Fonctions dans la vtable : environ 15
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

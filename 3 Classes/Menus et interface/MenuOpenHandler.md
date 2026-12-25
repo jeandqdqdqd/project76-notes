@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "menu + ouvrir + gestion"
+role: "Réagit à : les touches qui ouvrent un menu"
 parent: "BSInputEventUser"
 categorie: "Menus et interface"
 vtable: "0x146587360"
@@ -9,12 +9,12 @@ vtable: "0x146587360"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Menus et interface]]
 
-menu + ouvrir + gestion
+Réagit à : les touches qui ouvrent un menu.
 
 - Vtable IDA : `0x146587360`
 - Vtable Cheat Engine : `Project76Profile.exe+6587360`
 - Fonctions dans la vtable : environ 9
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

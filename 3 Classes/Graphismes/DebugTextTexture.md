@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "test/débogage + texte + texture"
+role: "Page de test à l'écran : les textures"
 parent: "IDebugTextPage"
 categorie: "Graphismes"
 vtable: "0x14620C380"
@@ -9,12 +9,12 @@ vtable: "0x14620C380"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-test/débogage + texte + texture
+Page de test à l'écran : les textures.
 
 - Vtable IDA : `0x14620C380`
 - Vtable Cheat Engine : `Project76Profile.exe+620C380`
 - Fonctions dans la vtable : environ 4
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

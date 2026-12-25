@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "personnage + sélection + image + chargement"
+role: "Action de l'interface : charger ou retirer l'image d'un personnage"
 parent: "TUIEventDispatcher<CharacterSelection_ImageLoad>"
 categorie: "Joueur, PNJ et IA"
 vtable: "0x146244B60"
@@ -9,12 +9,12 @@ vtable: "0x146244B60"
 
 Système : [[PNJ et IA]] · Catégorie : [[Classes - Joueur, PNJ et IA]]
 
-personnage + sélection + image + chargement
+Action de l'interface : charger ou retirer l'image d'un personnage.
 
 - Vtable IDA : `0x146244B60`
 - Vtable Cheat Engine : `Project76Profile.exe+6244B60`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

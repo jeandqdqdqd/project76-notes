@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« hk » + « phoneme » + contrôleur"
+role: "Le mouvement des lèvres"
 parent: "BShkFloatController"
 categorie: "BGS"
 vtable: "0x146139FA8"
@@ -9,12 +9,12 @@ vtable: "0x146139FA8"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-« hk » + « phoneme » + contrôleur
+Le mouvement des lèvres.
 
 - Vtable IDA : `0x146139FA8`
 - Vtable Cheat Engine : `Project76Profile.exe+6139FA8`
 - Fonctions dans la vtable : environ 4
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

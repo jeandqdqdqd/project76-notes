@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "script + objet + « bind » + « policy »"
+role: "Une partie de la machine qui exécute les scripts Papyrus"
 categorie: "Moteur (BS)"
 vtable: "0x1465C0430"
 aliases: ["BSScript::ObjectBindPolicy"]
@@ -9,12 +9,12 @@ aliases: ["BSScript::ObjectBindPolicy"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Moteur (BS)]]
 
-script + objet + « bind » + « policy »
+Une partie de la machine qui exécute les scripts Papyrus.
 
 - Vtable IDA : `0x1465C0430`
 - Vtable Cheat Engine : `Project76Profile.exe+65C0430`
 - Fonctions dans la vtable : environ 22
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

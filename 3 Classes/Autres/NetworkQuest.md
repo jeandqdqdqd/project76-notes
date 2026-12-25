@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "réseau + quête"
+role: "Les quêtes partagées par le réseau"
 parent: "NonRefrNetworkEntity"
 categorie: "Autres"
 vtable: "0x14622A9F8"
@@ -9,12 +9,12 @@ vtable: "0x14622A9F8"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-réseau + quête
+Les quêtes partagées par le réseau.
 
 - Vtable IDA : `0x14622A9F8`
 - Vtable Cheat Engine : `Project76Profile.exe+622A9F8`
 - Fonctions dans la vtable : environ 12
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

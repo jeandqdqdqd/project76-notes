@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "effet + shader graphique + « property » + « float » + contrôleur"
+role: "Un shader : il calcule l'aspect d'une surface"
 parent: "NiFloatInterpController"
 categorie: "Graphismes"
 vtable: "0x146C9AD78"
@@ -9,12 +9,12 @@ vtable: "0x146C9AD78"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-effet + shader graphique + « property » + « float » + contrôleur
+Un shader : il calcule l'aspect d'une surface.
 
 - Vtable IDA : `0x146C9AD78`
 - Vtable Cheat Engine : `Project76Profile.exe+6C9AD78`
 - Fonctions dans la vtable : environ 71
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« synchronized » + animation + « singleton »"
+role: "Une partie du système d'animation"
 categorie: "Autres"
 vtable: "0x146197728"
 ---
@@ -8,12 +8,12 @@ vtable: "0x146197728"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« synchronized » + animation + « singleton »
+Une partie du système d'animation.
 
 - Vtable IDA : `0x146197728`
 - Vtable Cheat Engine : `Project76Profile.exe+6197728`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

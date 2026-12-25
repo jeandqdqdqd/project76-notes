@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« dependent » + animation + graphe + gestion + support"
+role: "Une partie du système d'animation"
 parent: "IAnimationGraphManagerHolder"
 categorie: "Autres"
 vtable: "0x145E4F618"
@@ -9,12 +9,12 @@ vtable: "0x145E4F618"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« dependent » + animation + graphe + gestion + support
+Une partie du système d'animation.
 
 - Vtable IDA : `0x145E4F618`
 - Vtable Cheat Engine : `Project76Profile.exe+5E4F618`
 - Fonctions dans la vtable : environ 29
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

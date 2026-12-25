@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "comportement d'IA + base"
+role: "Une partie des comportements automatiques des PNJ"
 parent: "IProcedure"
 categorie: "BGS"
 vtable: "0x145E493E8"
@@ -9,12 +9,12 @@ vtable: "0x145E493E8"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-comportement d'IA + base
+Une partie des comportements automatiques des PNJ.
 
 - Vtable IDA : `0x145E493E8`
 - Vtable Cheat Engine : `Project76Profile.exe+5E493E8`
 - Fonctions dans la vtable : environ 35
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

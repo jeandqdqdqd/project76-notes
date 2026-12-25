@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "eau + shader graphique + « property »"
+role: "Un shader : il calcule l'aspect d'une surface"
 parent: "BSShaderProperty"
 categorie: "Graphismes"
 vtable: "0x146C696E0"
@@ -9,12 +9,12 @@ vtable: "0x146C696E0"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-eau + shader graphique + « property »
+Un shader : il calcule l'aspect d'une surface.
 
 - Vtable IDA : `0x146C696E0`
 - Vtable Cheat Engine : `Project76Profile.exe+6C696E0`
 - Fonctions dans la vtable : environ 72
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

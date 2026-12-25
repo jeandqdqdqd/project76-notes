@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "comportement d'IA + données + « int »"
+role: "Un réglage d'un comportement de PNJ : nombre, lieu, cible ou sujet"
 parent: "BGSPackageDataSaveableTemplate<IPackageData>"
 categorie: "BGS"
 vtable: "0x1461480F0"
@@ -9,12 +9,12 @@ vtable: "0x1461480F0"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-comportement d'IA + données + « int »
+Un réglage d'un comportement de PNJ : nombre, lieu, cible ou sujet.
 
 - Vtable IDA : `0x1461480F0`
 - Vtable Cheat Engine : `Project76Profile.exe+61480F0`
 - Fonctions dans la vtable : environ 16
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

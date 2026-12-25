@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« cgm » + demande"
+role: "Les réglages des mondes personnalisés"
 parent: "ICGMRequest"
 categorie: "Autres"
 vtable: "0x14661B220"
@@ -9,12 +9,12 @@ vtable: "0x14661B220"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« cgm » + demande
+Les réglages des mondes personnalisés.
 
 - Vtable IDA : `0x14661B220`
 - Vtable Cheat Engine : `Project76Profile.exe+661B220`
 - Fonctions dans la vtable : environ 11
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

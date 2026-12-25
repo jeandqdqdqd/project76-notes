@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "client + « accounts » + données + gestion"
+role: "Garde les données des comptes joueurs"
 parent: "BSTEventSink<JoinWorldEvent>"
 categorie: "Autres"
 vtable: "0x146614670"
@@ -9,12 +9,12 @@ vtable: "0x146614670"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-client + « accounts » + données + gestion
+Garde les données des comptes joueurs.
 
 - Vtable IDA : `0x146614670`
 - Vtable Cheat Engine : `Project76Profile.exe+6614670`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

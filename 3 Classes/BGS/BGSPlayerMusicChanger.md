@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "joueur + musique + « changer »"
+role: "Une ambiance musicale (MUSC)"
 parent: "BSTEventSink<BGSActorCellEvent>"
 categorie: "BGS"
 vtable: "0x146381230"
@@ -9,12 +9,12 @@ vtable: "0x146381230"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-joueur + musique + « changer »
+Une ambiance musicale (MUSC).
 
 - Vtable IDA : `0x146381230`
 - Vtable Cheat Engine : `Project76Profile.exe+6381230`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

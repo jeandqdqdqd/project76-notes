@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "arrière-plan + traitement + fil d'exécution"
+role: "Calcule des tâches en arrière-plan"
 parent: "BSTaskThread"
 categorie: "Joueur, PNJ et IA"
 vtable: "0x145EAD898"
@@ -9,12 +9,12 @@ vtable: "0x145EAD898"
 
 Système : [[PNJ et IA]] · Catégorie : [[Classes - Joueur, PNJ et IA]]
 
-arrière-plan + traitement + fil d'exécution
+Calcule des tâches en arrière-plan.
 
 - Vtable IDA : `0x145EAD898`
 - Vtable Cheat Engine : `Project76Profile.exe+5EAD898`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

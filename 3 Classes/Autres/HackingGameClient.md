@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "piratage + jeu + client"
+role: "Le mini-jeu de piratage des terminaux"
 parent: "HackingGame"
 categorie: "Autres"
 vtable: "0x146229DB8"
@@ -9,12 +9,12 @@ vtable: "0x146229DB8"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-piratage + jeu + client
+Le mini-jeu de piratage des terminaux.
 
 - Vtable IDA : `0x146229DB8`
 - Vtable Cheat Engine : `Project76Profile.exe+6229DB8`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

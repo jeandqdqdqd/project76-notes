@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« ns » + conteneur + menu + établi + « prep » + automatique + recyclage/ferraille"
+role: "Action de l'interface : recycler à l'établi"
 parent: "modèle C++"
 categorie: "Menus et interface"
 vtable: "0x1465764B8"
@@ -10,12 +10,12 @@ aliases: ["nsContainerMenu::workbenchPrepAutoScrap"]
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Menus et interface]]
 
-« ns » + conteneur + menu + établi + « prep » + automatique + recyclage/ferraille
+Action de l'interface : recycler à l'établi.
 
 - Vtable IDA : `0x1465764B8`
 - Vtable Cheat Engine : `Project76Profile.exe+65764B8`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

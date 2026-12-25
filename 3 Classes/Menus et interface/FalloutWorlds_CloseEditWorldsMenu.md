@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« fallout » + monde + proche/fermer + « edit » + menu"
+role: "Action de l'interface : ouvrir ou fermer les réglages d'un monde"
 parent: "TUIEventDispatcher<FalloutWorlds_CloseEditWorldsMenu>"
 categorie: "Menus et interface"
 vtable: "0x146261478"
@@ -9,12 +9,12 @@ vtable: "0x146261478"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Menus et interface]]
 
-« fallout » + monde + proche/fermer + « edit » + menu
+Action de l'interface : ouvrir ou fermer les réglages d'un monde.
 
 - Vtable IDA : `0x146261478`
 - Vtable Cheat Engine : `Project76Profile.exe+6261478`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

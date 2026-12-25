@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "déplacement + demande + droit + ligne + sans + zone de marche"
+role: "Demande un déplacement simple : ligne droite, rotation ou arrêt"
 parent: "PathingRequest"
 categorie: "Déplacements"
 vtable: "0x145F264E8"
@@ -9,12 +9,12 @@ vtable: "0x145F264E8"
 
 Système : [[Déplacements et téléportation]] · Catégorie : [[Classes - Déplacements]]
 
-déplacement + demande + droit + ligne + sans + zone de marche
+Demande un déplacement simple : ligne droite, rotation ou arrêt.
 
 - Vtable IDA : `0x145F264E8`
 - Vtable Cheat Engine : `Project76Profile.exe+5F264E8`
 - Fonctions dans la vtable : environ 13
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

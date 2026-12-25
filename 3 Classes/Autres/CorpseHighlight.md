@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "cadavre + surbrillance"
+role: "Fait briller un cadavre"
 parent: "modèle C++"
 categorie: "Autres"
 vtable: "0x14619EF88"
@@ -9,12 +9,12 @@ vtable: "0x14619EF88"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-cadavre + surbrillance
+Fait briller un cadavre.
 
 - Vtable IDA : `0x14619EF88`
 - Vtable Cheat Engine : `Project76Profile.exe+619EF88`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

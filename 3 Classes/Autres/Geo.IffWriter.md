@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« geo » + « iff » + « writer »"
+role: "Un outil de base d'Enlighten, la lumière indirecte : mémoire, fichiers, textures"
 parent: "Geo::IGeoStream"
 categorie: "Autres"
 vtable: "0x146D382F8"
@@ -10,12 +10,12 @@ aliases: ["Geo::IffWriter"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« geo » + « iff » + « writer »
+Un outil de base d'Enlighten, la lumière indirecte : mémoire, fichiers, textures.
 
 - Vtable IDA : `0x146D382F8`
 - Vtable Cheat Engine : `Project76Profile.exe+6D382F8`
 - Fonctions dans la vtable : environ 8
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

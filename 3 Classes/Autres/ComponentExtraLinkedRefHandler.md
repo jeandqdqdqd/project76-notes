@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "composant + donnée ajoutée + « linked » + objet placé + gestion"
+role: "Réagit à : les objets liés"
 parent: "BSTEventSink<TESObjectREFROnExistEvent>"
 categorie: "Autres"
 vtable: "0x1463BC128"
@@ -9,12 +9,12 @@ vtable: "0x1463BC128"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-composant + donnée ajoutée + « linked » + objet placé + gestion
+Réagit à : les objets liés.
 
 - Vtable IDA : `0x1463BC128`
 - Vtable Cheat Engine : `Project76Profile.exe+63BC128`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

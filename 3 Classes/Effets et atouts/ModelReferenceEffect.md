@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "modèle + référence + effet"
+role: "Un effet visuel posé sur un objet ou un personnage"
 parent: "ReferenceEffect"
 categorie: "Effets et atouts"
 vtable: "0x146378138"
@@ -9,12 +9,12 @@ vtable: "0x146378138"
 
 Système : [[Perks, magie et effets]] · Catégorie : [[Classes - Effets et atouts]]
 
-modèle + référence + effet
+Un effet visuel posé sur un objet ou un personnage.
 
 - Vtable IDA : `0x146378138`
 - Vtable Cheat Engine : `Project76Profile.exe+6378138`
 - Fonctions dans la vtable : environ 74
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "combat + chemin + construction + à couvert"
+role: "Cherche ou suit un abri"
 parent: "CombatPathBuilder"
 categorie: "Combat et armes"
 vtable: "0x1461CDCF0"
@@ -9,12 +9,12 @@ vtable: "0x1461CDCF0"
 
 Système : [[Combat et armes]] · Catégorie : [[Classes - Combat et armes]]
 
-combat + chemin + construction + à couvert
+Cherche ou suit un abri.
 
 - Vtable IDA : `0x1461CDCF0`
 - Vtable Cheat Engine : `Project76Profile.exe+61CDCF0`
 - Fonctions dans la vtable : environ 7
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

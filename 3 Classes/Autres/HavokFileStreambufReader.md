@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "physique (Havok) + fichier + « streambuf » + « reader »"
+role: "Lit ou écrit des fichiers"
 parent: "hkStreamReader"
 categorie: "Autres"
 vtable: "0x146074430"
@@ -9,12 +9,12 @@ vtable: "0x146074430"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-physique (Havok) + fichier + « streambuf » + « reader »
+Lit ou écrit des fichiers.
 
 - Vtable IDA : `0x146074430`
 - Vtable Cheat Engine : `Project76Profile.exe+6074430`
 - Fonctions dans la vtable : environ 12
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

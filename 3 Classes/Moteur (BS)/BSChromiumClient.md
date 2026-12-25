@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« chromium » + client"
+role: "Gère le navigateur web intégré"
 parent: "CefClient"
 categorie: "Moteur (BS)"
 vtable: "0x14695E370"
@@ -9,12 +9,12 @@ vtable: "0x14695E370"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Moteur (BS)]]
 
-« chromium » + client
+Gère le navigateur web intégré.
 
 - Vtable IDA : `0x14695E370`
 - Vtable Cheat Engine : `Project76Profile.exe+695E370`
 - Fonctions dans la vtable : environ 15
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

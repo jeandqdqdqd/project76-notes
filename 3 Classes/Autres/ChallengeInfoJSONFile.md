@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "défi + information + « json » + fichier"
+role: "Le fichier des défis"
 parent: "BGSJSONFileForm"
 categorie: "Autres"
 vtable: "0x145F44B00"
@@ -9,12 +9,12 @@ vtable: "0x145F44B00"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-défi + information + « json » + fichier
+Le fichier des défis.
 
 - Vtable IDA : `0x145F44B00`
 - Vtable Cheat Engine : `Project76Profile.exe+5F44B00`
 - Fonctions dans la vtable : environ 10
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

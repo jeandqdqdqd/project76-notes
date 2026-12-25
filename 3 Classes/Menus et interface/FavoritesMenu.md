@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« favorites » + menu"
+role: "Menu : la roue des favoris"
 parent: "GameMenuBase"
 categorie: "Menus et interface"
 vtable: "0x14657B4E8"
@@ -9,12 +9,12 @@ vtable: "0x14657B4E8"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Menus et interface]]
 
-« favorites » + menu
+Menu : la roue des favoris.
 
 - Vtable IDA : `0x14657B4E8`
 - Vtable Cheat Engine : `Project76Profile.exe+657B4E8`
 - Fonctions dans la vtable : environ 23
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

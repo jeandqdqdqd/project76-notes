@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "déformation + données"
+role: "Moteur graphique : les déformations d'un maillage"
 parent: "NiObject"
 categorie: "Graphismes"
 vtable: "0x146CBF8B8"
@@ -9,12 +9,12 @@ vtable: "0x146CBF8B8"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-déformation + données
+Moteur graphique : les déformations d'un maillage.
 
 - Vtable IDA : `0x146CBF8B8`
 - Vtable Cheat Engine : `Project76Profile.exe+6CBF8B8`
 - Fonctions dans la vtable : environ 46
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

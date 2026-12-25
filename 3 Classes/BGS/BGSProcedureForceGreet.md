@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "comportement d'IA + force + « greet »"
+role: "Comportement de PNJ : vient te parler de lui-même"
 parent: "BGSProcedureTyped<BGSProcedureBase>"
 categorie: "BGS"
 vtable: "0x146153EB8"
@@ -9,12 +9,12 @@ vtable: "0x146153EB8"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-comportement d'IA + force + « greet »
+Comportement de PNJ : vient te parler de lui-même.
 
 - Vtable IDA : `0x146153EB8`
 - Vtable Cheat Engine : `Project76Profile.exe+6153EB8`
 - Fonctions dans la vtable : environ 36
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

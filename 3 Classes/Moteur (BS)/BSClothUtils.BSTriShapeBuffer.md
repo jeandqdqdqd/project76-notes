@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "tissu + outils + triangle + forme + mémoire tampon"
+role: "Gère les tissus en jeu"
 parent: "hclBuffer"
 categorie: "Moteur (BS)"
 vtable: "0x14696C808"
@@ -10,12 +10,12 @@ aliases: ["BSClothUtils::BSTriShapeBuffer"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Moteur (BS)]]
 
-tissu + outils + triangle + forme + mémoire tampon
+Gère les tissus en jeu.
 
 - Vtable IDA : `0x14696C808`
 - Vtable Cheat Engine : `Project76Profile.exe+696C808`
 - Fonctions dans la vtable : environ 9
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

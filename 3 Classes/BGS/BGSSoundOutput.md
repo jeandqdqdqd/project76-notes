@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "son + sortie"
+role: "La façon dont un son baisse avec la distance (SOPM)"
 parent: "TESForm"
 categorie: "BGS"
 vtable: "0x145FDFC68"
@@ -9,12 +9,12 @@ vtable: "0x145FDFC68"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-son + sortie
+La façon dont un son baisse avec la distance (SOPM).
 
 - Vtable IDA : `0x145FDFC68`
 - Vtable Cheat Engine : `Project76Profile.exe+5FDFC68`
 - Fonctions dans la vtable : environ 90
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

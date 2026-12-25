@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "shader graphique + texture + définir"
+role: "Un shader, ou ses réglages d'affichage"
 parent: "BSTextureSet"
 categorie: "Graphismes"
 vtable: "0x145FE0DC0"
@@ -9,12 +9,12 @@ vtable: "0x145FE0DC0"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-shader graphique + texture + définir
+Un shader, ou ses réglages d'affichage.
 
 - Vtable IDA : `0x145FE0DC0`
 - Vtable Cheat Engine : `Project76Profile.exe+5FE0DC0`
 - Fonctions dans la vtable : environ 53
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

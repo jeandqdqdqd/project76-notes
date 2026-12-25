@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "réseau + quête + gestion"
+role: "Les quêtes partagées par le réseau"
 parent: "BSTSingletonSDM<NetworkQuestManager>"
 categorie: "Autres"
 vtable: "0x14622C398"
@@ -9,12 +9,12 @@ vtable: "0x14622C398"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-réseau + quête + gestion
+Les quêtes partagées par le réseau.
 
 - Vtable IDA : `0x14622C398`
 - Vtable Cheat Engine : `Project76Profile.exe+622C398`
 - Fonctions dans la vtable : environ 1
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

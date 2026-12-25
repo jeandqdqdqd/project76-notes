@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "scène + information"
+role: "Des informations sur ce qui est affiché"
 categorie: "BGS"
 vtable: "0x145ED7FC8"
 ---
@@ -8,12 +8,12 @@ vtable: "0x145ED7FC8"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-scène + information
+Des informations sur ce qui est affiché.
 
 - Vtable IDA : `0x145ED7FC8`
 - Vtable Cheat Engine : `Project76Profile.exe+5ED7FC8`
 - Fonctions dans la vtable : environ 1
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

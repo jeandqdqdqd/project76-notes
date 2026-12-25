@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "monde + données + rejoindre + « private » + normal"
+role: "Action de l'interface : rejoindre un monde privé"
 parent: "TUIEventDispatcher<WorldData_JoinPrivateNormal>"
 categorie: "Autres"
 vtable: "0x1462DDFE0"
@@ -9,12 +9,12 @@ vtable: "0x1462DDFE0"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-monde + données + rejoindre + « private » + normal
+Action de l'interface : rejoindre un monde privé.
 
 - Vtable IDA : `0x1462DDFE0`
 - Vtable Cheat Engine : `Project76Profile.exe+62DDFE0`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

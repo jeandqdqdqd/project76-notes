@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« fader » + menu"
+role: "Menu : le fondu à l'écran"
 parent: "GameMenuBase"
 categorie: "Menus et interface"
 vtable: "0x14657A510"
@@ -9,12 +9,12 @@ vtable: "0x14657A510"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Menus et interface]]
 
-« fader » + menu
+Menu : le fondu à l'écran.
 
 - Vtable IDA : `0x14657A510`
 - Vtable Cheat Engine : `Project76Profile.exe+657A510`
 - Fonctions dans la vtable : environ 23
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

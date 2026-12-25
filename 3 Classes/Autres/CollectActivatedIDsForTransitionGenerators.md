@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« collect » + « activated » + « ds » + pour + transition + « generators »"
+role: "Produit ou choisit une animation dans le graphe de comportement"
 parent: "IAnimationEventDataForEachFunctor"
 categorie: "Autres"
 vtable: "0x146920AB8"
@@ -9,12 +9,12 @@ vtable: "0x146920AB8"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« collect » + « activated » + « ds » + pour + transition + « generators »
+Produit ou choisit une animation dans le graphe de comportement.
 
 - Vtable IDA : `0x146920AB8`
 - Vtable Cheat Engine : `Project76Profile.exe+6920AB8`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

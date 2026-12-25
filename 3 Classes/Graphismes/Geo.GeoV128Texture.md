@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« geo » + « 128 » + texture"
+role: "Un outil de base d'Enlighten, la lumière indirecte : mémoire, fichiers, textures"
 parent: "Geo::GeoRefCount"
 categorie: "Graphismes"
 vtable: "0x146D38050"
@@ -10,12 +10,12 @@ aliases: ["Geo::GeoV128Texture"]
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-« geo » + « 128 » + texture
+Un outil de base d'Enlighten, la lumière indirecte : mémoire, fichiers, textures.
 
 - Vtable IDA : `0x146D38050`
 - Vtable Cheat Engine : `Project76Profile.exe+6D38050`
 - Fonctions dans la vtable : environ 1
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

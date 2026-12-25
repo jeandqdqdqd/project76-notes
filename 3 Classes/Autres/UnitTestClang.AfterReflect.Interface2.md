@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« unit » + test + « clang » + après + « reflect » + « interface »"
+role: "Une classe de test : elle ne sert pas au jeu"
 categorie: "Autres"
 vtable: "0x1467EA900"
 aliases: ["UnitTestClang::AfterReflect::Interface2"]
@@ -9,12 +9,12 @@ aliases: ["UnitTestClang::AfterReflect::Interface2"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« unit » + test + « clang » + après + « reflect » + « interface »
+Une classe de test : elle ne sert pas au jeu.
 
 - Vtable IDA : `0x1467EA900`
 - Vtable Cheat Engine : `Project76Profile.exe+67EA900`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

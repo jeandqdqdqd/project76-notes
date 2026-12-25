@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "rapide + jouer + Babylon (mode de jeu) + données + composant"
+role: "Les données d'une partie de Nuclear Winter"
 parent: "ObjectREFRNetworkEntityComponent"
 categorie: "Autres"
 vtable: "0x1463EFDD8"
@@ -9,12 +9,12 @@ vtable: "0x1463EFDD8"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-rapide + jouer + Babylon (mode de jeu) + données + composant
+Les données d'une partie de Nuclear Winter.
 
 - Vtable IDA : `0x1463EFDD8`
 - Vtable Cheat Engine : `Project76Profile.exe+63EFDD8`
 - Fonctions dans la vtable : environ 19
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

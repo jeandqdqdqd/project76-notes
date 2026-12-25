@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "musique + suivi + fiche + enveloppe"
+role: "Une piste de musique (MUST)"
 parent: "TESForm"
 categorie: "BGS"
 vtable: "0x145FDCF18"
@@ -9,12 +9,12 @@ vtable: "0x145FDCF18"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-musique + suivi + fiche + enveloppe
+Une piste de musique (MUST).
 
 - Vtable IDA : `0x145FDCF18`
 - Vtable Cheat Engine : `Project76Profile.exe+5FDCF18`
 - Fonctions dans la vtable : environ 90
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

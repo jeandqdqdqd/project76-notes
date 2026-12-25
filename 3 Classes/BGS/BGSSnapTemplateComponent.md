@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "accrochage + « template » + composant"
+role: "Les points d'accroche d'un objet à construire (STMP)"
 parent: "BaseFormComponent"
 categorie: "BGS"
 vtable: "0x145E748C0"
@@ -9,12 +9,12 @@ vtable: "0x145E748C0"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-accrochage + « template » + composant
+Les points d'accroche d'un objet à construire (STMP).
 
 - Vtable IDA : `0x145E748C0`
 - Vtable Cheat Engine : `Project76Profile.exe+5E748C0`
 - Fonctions dans la vtable : environ 9
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "mélange + « tread » + « transf » + « interpolator »"
+role: "Anime une partie d'un modèle"
 parent: "NiBlendInterpolator"
 categorie: "Graphismes"
 vtable: "0x146CB7F30"
@@ -9,12 +9,12 @@ vtable: "0x146CB7F30"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-mélange + « tread » + « transf » + « interpolator »
+Anime une partie d'un modèle.
 
 - Vtable IDA : `0x146CB7F30`
 - Vtable Cheat Engine : `Project76Profile.exe+6CB7F30`
 - Fonctions dans la vtable : environ 71
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

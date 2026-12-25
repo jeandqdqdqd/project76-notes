@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "donnée ajoutée + modèle + échange"
+role: "Donnée ajoutée à un objet : son apparence remplacée"
 parent: "BSExtraData"
 categorie: "Données ajoutées (Extra)"
 vtable: "0x145E9AF50"
@@ -9,12 +9,12 @@ vtable: "0x145E9AF50"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - Données ajoutées (Extra)]]
 
-donnée ajoutée + modèle + échange
+Donnée ajoutée à un objet : son apparence remplacée.
 
 - Vtable IDA : `0x145E9AF50`
 - Vtable Cheat Engine : `Project76Profile.exe+5E9AF50`
 - Fonctions dans la vtable : environ 8
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

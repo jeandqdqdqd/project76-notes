@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "mise à terre + gestion"
+role: "Réagit à : une chute provoquée par un coup"
 parent: "IHandlerFunctor<Actor>"
 categorie: "Autres"
 vtable: "0x1464E35A8"
@@ -9,12 +9,12 @@ vtable: "0x1464E35A8"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-mise à terre + gestion
+Réagit à : une chute provoquée par un coup.
 
 - Vtable IDA : `0x1464E35A8`
 - Vtable Cheat Engine : `Project76Profile.exe+64E35A8`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

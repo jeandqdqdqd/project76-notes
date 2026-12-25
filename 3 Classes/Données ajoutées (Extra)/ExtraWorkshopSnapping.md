@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "donnée ajoutée + atelier + « snapping »"
+role: "Donnée ajoutée à un objet : son placement dans l'atelier"
 parent: "BSExtraData"
 categorie: "Données ajoutées (Extra)"
 vtable: "0x145EEDCF0"
@@ -9,12 +9,12 @@ vtable: "0x145EEDCF0"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - Données ajoutées (Extra)]]
 
-donnée ajoutée + atelier + « snapping »
+Donnée ajoutée à un objet : son placement dans l'atelier.
 
 - Vtable IDA : `0x145EEDCF0`
 - Vtable Cheat Engine : `Project76Profile.exe+5EEDCF0`
 - Fonctions dans la vtable : environ 8
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

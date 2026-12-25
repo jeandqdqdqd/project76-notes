@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "combat + chemin + destination + objet placé"
+role: "Cherche ou suit un chemin pendant un combat"
 parent: "CombatPathDestinationLocation"
 categorie: "Combat et armes"
 vtable: "0x1461BDBA8"
@@ -9,12 +9,12 @@ vtable: "0x1461BDBA8"
 
 Système : [[Combat et armes]] · Catégorie : [[Classes - Combat et armes]]
 
-combat + chemin + destination + objet placé
+Cherche ou suit un chemin pendant un combat.
 
 - Vtable IDA : `0x1461BDBA8`
 - Vtable Cheat Engine : `Project76Profile.exe+61BDBA8`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

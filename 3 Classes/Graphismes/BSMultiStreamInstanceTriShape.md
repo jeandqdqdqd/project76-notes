@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« multi » + flux + en cours + triangle + forme"
+role: "Un maillage à afficher, ou ses données"
 parent: "BSInstanceTriShape"
 categorie: "Graphismes"
 vtable: "0x146A3A340"
@@ -9,12 +9,12 @@ vtable: "0x146A3A340"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-« multi » + flux + en cours + triangle + forme
+Un maillage à afficher, ou ses données.
 
 - Vtable IDA : `0x146A3A340`
 - Vtable Cheat Engine : `Project76Profile.exe+6A3A340`
 - Fonctions dans la vtable : environ 80
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

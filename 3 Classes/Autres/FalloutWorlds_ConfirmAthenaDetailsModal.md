@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« fallout » + monde + confirmation + « athena » + « details » + « modal »"
+role: "Action de l'interface : fermer ou valider les détails d'un monde"
 parent: "TUIEventDispatcher<FalloutWorlds_ConfirmAthenaDetailsModal>"
 categorie: "Autres"
 vtable: "0x14626AA98"
@@ -9,12 +9,12 @@ vtable: "0x14626AA98"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« fallout » + monde + confirmation + « athena » + « details » + « modal »
+Action de l'interface : fermer ou valider les détails d'un monde.
 
 - Vtable IDA : `0x14626AA98`
 - Vtable Cheat Engine : `Project76Profile.exe+626AA98`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

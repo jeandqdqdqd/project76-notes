@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "jeu + script + « basic » + événement + gestion"
+role: "Prévient les scripts Papyrus d'un événement simple"
 parent: "modèle C++"
 categorie: "Autres"
 vtable: "0x14660DA70"
@@ -10,12 +10,12 @@ aliases: ["GameScript::BasicEventHandler"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-jeu + script + « basic » + événement + gestion
+Prévient les scripts Papyrus d'un événement simple.
 
 - Vtable IDA : `0x14660DA70`
 - Vtable Cheat Engine : `Project76Profile.exe+660DA70`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

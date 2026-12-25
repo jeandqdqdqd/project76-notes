@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "ressource + « dependency » + « hash » + préchargement + tâche"
+role: "Charge à l'avance les fichiers nécessaires"
 parent: "BSTextureDB::QueuedHandles"
 categorie: "BGS"
 vtable: "0x145F956F8"
@@ -10,12 +10,12 @@ aliases: ["BGSResourceDependencyHash::PreloadTask"]
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-ressource + « dependency » + « hash » + préchargement + tâche
+Charge à l'avance les fichiers nécessaires.
 
 - Vtable IDA : `0x145F956F8`
 - Vtable Cheat Engine : `Project76Profile.exe+5F956F8`
 - Fonctions dans la vtable : environ 23
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

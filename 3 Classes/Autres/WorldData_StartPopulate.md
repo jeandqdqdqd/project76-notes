@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "monde + données + début + « populate »"
+role: "Action de l'interface : remplir l'équipe automatiquement"
 parent: "TUIEventDispatcher<WorldData_StartPopulate>"
 categorie: "Autres"
 vtable: "0x1462E0160"
@@ -9,12 +9,12 @@ vtable: "0x1462E0160"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-monde + données + début + « populate »
+Action de l'interface : remplir l'équipe automatiquement.
 
 - Vtable IDA : `0x1462E0160`
 - Vtable Cheat Engine : `Project76Profile.exe+62E0160`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

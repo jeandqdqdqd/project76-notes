@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« unit » + test + « cloning » + « cloner »"
+role: "Une classe de test : elle ne sert pas au jeu"
 categorie: "Autres"
 vtable: "0x1467F8990"
 aliases: ["UnitTest::Cloning::Cloner"]
@@ -9,12 +9,12 @@ aliases: ["UnitTest::Cloning::Cloner"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« unit » + test + « cloning » + « cloner »
+Une classe de test : elle ne sert pas au jeu.
 
 - Vtable IDA : `0x1467F8990`
 - Vtable Cheat Engine : `Project76Profile.exe+67F8990`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

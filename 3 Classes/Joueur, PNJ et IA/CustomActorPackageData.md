@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "personnalisé + personnage + comportement d'IA + données"
+role: "Les données d'un comportement de PNJ"
 parent: "ActorPackageData"
 categorie: "Joueur, PNJ et IA"
 vtable: "0x1464DDC58"
@@ -9,12 +9,12 @@ vtable: "0x1464DDC58"
 
 Système : [[PNJ et IA]] · Catégorie : [[Classes - Joueur, PNJ et IA]]
 
-personnalisé + personnage + comportement d'IA + données
+Les données d'un comportement de PNJ.
 
 - Vtable IDA : `0x1464DDC58`
 - Vtable Cheat Engine : `Project76Profile.exe+64DDC58`
 - Fonctions dans la vtable : environ 10
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "référence + effet"
+role: "Un effet visuel posé sur un objet ou un personnage"
 parent: "BSTempEffect"
 categorie: "Effets et atouts"
 vtable: "0x14637A600"
@@ -9,12 +9,12 @@ vtable: "0x14637A600"
 
 Système : [[Perks, magie et effets]] · Catégorie : [[Classes - Effets et atouts]]
 
-référence + effet
+Un effet visuel posé sur un objet ou un personnage.
 
 - Vtable IDA : `0x14637A600`
 - Vtable Cheat Engine : `Project76Profile.exe+637A600`
 - Fonctions dans la vtable : environ 74
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

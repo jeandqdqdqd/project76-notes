@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« expeditions » + rejoindre + « expedition »"
+role: "Action de l'interface : rejoindre une expédition"
 parent: "TUIEventDispatcher<Expeditions_JoinExpedition>"
 categorie: "Autres"
 vtable: "0x1462AB950"
@@ -9,12 +9,12 @@ vtable: "0x1462AB950"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« expeditions » + rejoindre + « expedition »
+Action de l'interface : rejoindre une expédition.
 
 - Vtable IDA : `0x1462AB950`
 - Vtable Cheat Engine : `Project76Profile.exe+62AB950`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

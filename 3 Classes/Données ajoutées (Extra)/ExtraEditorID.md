@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "donnée ajoutée + « editor » + « id »"
+role: "Donnée ajoutée à un objet : des informations de l'éditeur"
 parent: "BSExtraData"
 categorie: "Données ajoutées (Extra)"
 vtable: "0x145E99F80"
@@ -9,12 +9,12 @@ vtable: "0x145E99F80"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - Données ajoutées (Extra)]]
 
-donnée ajoutée + « editor » + « id »
+Donnée ajoutée à un objet : des informations de l'éditeur.
 
 - Vtable IDA : `0x145E99F80`
 - Vtable Cheat Engine : `Project76Profile.exe+5E99F80`
 - Fonctions dans la vtable : environ 8
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

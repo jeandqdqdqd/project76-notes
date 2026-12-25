@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "sauvegarde + chargement + fil d'exécution"
+role: "L'écriture d'une sauvegarde"
 parent: "BSThread"
 categorie: "BGS"
 vtable: "0x14647BAA8"
@@ -9,12 +9,12 @@ vtable: "0x14647BAA8"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-sauvegarde + chargement + fil d'exécution
+L'écriture d'une sauvegarde.
 
 - Vtable IDA : `0x14647BAA8`
 - Vtable Cheat Engine : `Project76Profile.exe+647BAA8`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

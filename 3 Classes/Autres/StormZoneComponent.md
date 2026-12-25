@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "tempête + zone + composant"
+role: "La zone de tempête de Nuclear Winter"
 parent: "NetworkComponent"
 categorie: "Autres"
 vtable: "0x14623D548"
@@ -9,12 +9,12 @@ vtable: "0x14623D548"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-tempête + zone + composant
+La zone de tempête de Nuclear Winter.
 
 - Vtable IDA : `0x14623D548`
 - Vtable Cheat Engine : `Project76Profile.exe+623D548`
 - Fonctions dans la vtable : environ 15
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

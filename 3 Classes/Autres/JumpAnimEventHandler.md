@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "saut + animation + événement + gestion"
+role: "Réagit à : le saut"
 parent: "IHandlerFunctor<Actor>"
 categorie: "Autres"
 vtable: "0x1464E2F08"
@@ -9,12 +9,12 @@ vtable: "0x1464E2F08"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-saut + animation + événement + gestion
+Réagit à : le saut.
 
 - Vtable IDA : `0x1464E2F08`
 - Vtable Cheat Engine : `Project76Profile.exe+64E2F08`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

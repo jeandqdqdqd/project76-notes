@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "mouvement + définir + « sprinting »"
+role: "Gère le sprint"
 parent: "IMovementInterface"
 categorie: "Déplacements"
 vtable: "0x1464D3B90"
@@ -9,12 +9,12 @@ vtable: "0x1464D3B90"
 
 Système : [[Déplacements et téléportation]] · Catégorie : [[Classes - Déplacements]]
 
-mouvement + définir + « sprinting »
+Gère le sprint.
 
 - Vtable IDA : `0x1464D3B90`
 - Vtable Cheat Engine : `Project76Profile.exe+64D3B90`
 - Fonctions dans la vtable : environ 5
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

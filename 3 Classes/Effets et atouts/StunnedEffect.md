@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« stunned » + effet"
+role: "Effet magique : étourdit"
 parent: "ActiveEffect"
 categorie: "Effets et atouts"
 vtable: "0x14637CA28"
@@ -9,12 +9,12 @@ vtable: "0x14637CA28"
 
 Système : [[Perks, magie et effets]] · Catégorie : [[Classes - Effets et atouts]]
 
-« stunned » + effet
+Effet magique : étourdit.
 
 - Vtable IDA : `0x14637CA28`
 - Vtable Cheat Engine : `Project76Profile.exe+637CA28`
 - Fonctions dans la vtable : environ 30
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« json » + « logic » + erreur"
+role: "Lit ou écrit du texte JSON"
 parent: "Json::Exception"
 categorie: "Autres"
 vtable: "0x14688C838"
@@ -10,12 +10,12 @@ aliases: ["Json::LogicError"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« json » + « logic » + erreur
+Lit ou écrit du texte JSON.
 
 - Vtable IDA : `0x14688C838`
 - Vtable Cheat Engine : `Project76Profile.exe+688C838`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

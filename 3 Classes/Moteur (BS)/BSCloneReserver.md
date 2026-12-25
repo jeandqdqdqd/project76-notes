@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« clone » + « reserver »"
+role: "Prépare la mémoire avant de copier un modèle"
 parent: "NiRefObject"
 categorie: "Moteur (BS)"
 vtable: "0x145ED94D8"
@@ -9,12 +9,12 @@ vtable: "0x145ED94D8"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Moteur (BS)]]
 
-« clone » + « reserver »
+Prépare la mémoire avant de copier un modèle.
 
 - Vtable IDA : `0x145ED94D8`
 - Vtable Cheat Engine : `Project76Profile.exe+5ED94D8`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

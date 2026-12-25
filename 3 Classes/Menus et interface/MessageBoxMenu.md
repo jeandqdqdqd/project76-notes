@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "message + boîte + menu"
+role: "Menu : les messages à l'écran"
 parent: "GameMenuBase"
 categorie: "Menus et interface"
 vtable: "0x1465879D8"
@@ -9,12 +9,12 @@ vtable: "0x1465879D8"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Menus et interface]]
 
-message + boîte + menu
+Menu : les messages à l'écran.
 
 - Vtable IDA : `0x1465879D8`
 - Vtable Cheat Engine : `Project76Profile.exe+65879D8`
 - Fonctions dans la vtable : environ 23
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "éclairage (Enlighten) + mise à jour + gestion"
+role: "Une partie d'Enlighten, qui calcule la lumière indirecte"
 parent: "Geo::IGeoReleasable"
 categorie: "Autres"
 vtable: "0x146D33250"
@@ -10,12 +10,12 @@ aliases: ["Enlighten::IUpdateManager"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-éclairage (Enlighten) + mise à jour + gestion
+Une partie d'Enlighten, qui calcule la lumière indirecte.
 
 - Vtable IDA : `0x146D33250`
 - Vtable Cheat Engine : `Project76Profile.exe+6D33250`
 - Fonctions dans la vtable : environ 69
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

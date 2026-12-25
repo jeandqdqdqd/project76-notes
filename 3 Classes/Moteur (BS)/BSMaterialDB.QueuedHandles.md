@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "matériau + « db » + en attente + référence"
+role: "Charge des modèles 3D"
 parent: "modèle C++"
 categorie: "Moteur (BS)"
 vtable: "0x146A32788"
@@ -10,12 +10,12 @@ aliases: ["BSMaterialDB::QueuedHandles"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Moteur (BS)]]
 
-matériau + « db » + en attente + référence
+Charge des modèles 3D.
 
 - Vtable IDA : `0x146A32788`
 - Vtable Cheat Engine : `Project76Profile.exe+6A32788`
 - Fonctions dans la vtable : environ 23
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

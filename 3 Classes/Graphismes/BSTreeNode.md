@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« ree » + nœud"
+role: "Un maillage à afficher, ou ses données"
 parent: "BSLeafAnimNode"
 categorie: "Graphismes"
 vtable: "0x146C558F8"
@@ -9,12 +9,12 @@ vtable: "0x146C558F8"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-« ree » + nœud
+Un maillage à afficher, ou ses données.
 
 - Vtable IDA : `0x146C558F8`
 - Vtable Cheat Engine : `Project76Profile.exe+6C558F8`
 - Fonctions dans la vtable : environ 78
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

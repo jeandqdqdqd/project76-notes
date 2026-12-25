@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« bcs » + « telemetry » + « metric » + base"
+role: "Compte des mesures techniques envoyées aux développeurs"
 parent: "modèle C++"
 categorie: "Autres"
 vtable: "0x1469187D8"
@@ -10,12 +10,12 @@ aliases: ["bcs::telemetry::MetricBase"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« bcs » + « telemetry » + « metric » + base
+Compte des mesures techniques envoyées aux développeurs.
 
 - Vtable IDA : `0x1469187D8`
 - Vtable Cheat Engine : `Project76Profile.exe+69187D8`
 - Fonctions dans la vtable : environ 1
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

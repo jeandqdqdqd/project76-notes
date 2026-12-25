@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« lobby » + membre + message"
+role: "Gère le salon : invitations, équipe et permissions"
 categorie: "Autres"
 vtable: "0x1462340B8"
 aliases: ["LobbyMemberMessages::LobbyMessage"]
@@ -9,12 +9,12 @@ aliases: ["LobbyMemberMessages::LobbyMessage"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« lobby » + membre + message
+Gère le salon : invitations, équipe et permissions.
 
 - Vtable IDA : `0x1462340B8`
 - Vtable Cheat Engine : `Project76Profile.exe+62340B8`
 - Fonctions dans la vtable : environ 4
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

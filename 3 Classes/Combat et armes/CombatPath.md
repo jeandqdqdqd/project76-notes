@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "combat + chemin"
+role: "Cherche ou suit un chemin pendant un combat"
 parent: "CombatObject"
 categorie: "Combat et armes"
 vtable: "0x1461BFD40"
@@ -9,12 +9,12 @@ vtable: "0x1461BFD40"
 
 Système : [[Combat et armes]] · Catégorie : [[Classes - Combat et armes]]
 
-combat + chemin
+Cherche ou suit un chemin pendant un combat.
 
 - Vtable IDA : `0x1461BFD40`
 - Vtable Cheat Engine : `Project76Profile.exe+61BFD40`
 - Fonctions dans la vtable : environ 33
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

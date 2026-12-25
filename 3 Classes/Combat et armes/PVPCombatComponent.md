@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "joueur contre joueur + combat + composant"
+role: "Le combat entre joueurs"
 parent: "NonAuthObjectREFRNetworkEntityComponent<PVPCombatSnapshot>"
 categorie: "Combat et armes"
 vtable: "0x1463DFCA0"
@@ -9,12 +9,12 @@ vtable: "0x1463DFCA0"
 
 Système : [[Combat et armes]] · Catégorie : [[Classes - Combat et armes]]
 
-joueur contre joueur + combat + composant
+Le combat entre joueurs.
 
 - Vtable IDA : `0x1463DFCA0`
 - Vtable Cheat Engine : `Project76Profile.exe+63DFCA0`
 - Fonctions dans la vtable : environ 24
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

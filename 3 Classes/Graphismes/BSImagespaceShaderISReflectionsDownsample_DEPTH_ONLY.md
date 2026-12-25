@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« imagespace » + shader graphique + est + reflets + « downsample » + profondeur + seulement"
+role: "Effet d'image : les reflets"
 parent: "BSImagespaceShaderPixel"
 categorie: "Graphismes"
 vtable: "0x146CA0678"
@@ -9,12 +9,12 @@ vtable: "0x146CA0678"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-« imagespace » + shader graphique + est + reflets + « downsample » + profondeur + seulement
+Effet d'image : les reflets.
 
 - Vtable IDA : `0x146CA0678`
 - Vtable Cheat Engine : `Project76Profile.exe+6CA0678`
 - Fonctions dans la vtable : environ 17
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

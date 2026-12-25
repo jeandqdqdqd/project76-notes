@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« setting » + données + « provider »"
+role: "Un groupe de réglages, ou un réglage modifiable"
 parent: "IUIDataPayload"
 categorie: "Autres"
 vtable: "0x14626F2D0"
@@ -9,12 +9,12 @@ vtable: "0x14626F2D0"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« setting » + données + « provider »
+Un groupe de réglages, ou un réglage modifiable.
 
 - Vtable IDA : `0x14626F2D0`
 - Vtable Cheat Engine : `Project76Profile.exe+626F2D0`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

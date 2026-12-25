@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "droit d'accès (boutique)"
+role: "Un contenu débloqué par la boutique ou un achat"
 parent: "TESForm"
 categorie: "BGS"
 vtable: "0x145F4A490"
@@ -9,12 +9,12 @@ vtable: "0x145F4A490"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-droit d'accès (boutique)
+Un contenu débloqué par la boutique ou un achat.
 
 - Vtable IDA : `0x145F4A490`
 - Vtable Cheat Engine : `Project76Profile.exe+5F4A490`
 - Fonctions dans la vtable : environ 94
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

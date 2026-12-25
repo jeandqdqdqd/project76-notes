@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "boutique + achat + « opened »"
+role: "Action de l'interface : ouvrir ou fermer un achat"
 parent: "TUIEventDispatcher<StorePurchaseOpened>"
 categorie: "Autres"
 vtable: "0x1462D7978"
@@ -9,12 +9,12 @@ vtable: "0x1462D7978"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-boutique + achat + « opened »
+Action de l'interface : ouvrir ou fermer un achat.
 
 - Vtable IDA : `0x1462D7978`
 - Vtable Cheat Engine : `Project76Profile.exe+62D7978`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

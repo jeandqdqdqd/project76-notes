@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "inactivité + « collection »"
+role: "Des animations d'attente, et le point où les jouer (IDLM)"
 parent: "BaseFormComponent"
 categorie: "BGS"
 vtable: "0x145EBBCF8"
@@ -9,12 +9,12 @@ vtable: "0x145EBBCF8"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-inactivité + « collection »
+Des animations d'attente, et le point où les jouer (IDLM).
 
 - Vtable IDA : `0x145EBBCF8`
 - Vtable Cheat Engine : `Project76Profile.exe+5EBBCF8`
 - Fonctions dans la vtable : environ 9
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "joueur contre joueur + événement + données + modèle"
+role: "Données envoyées au menu : le combat entre joueurs"
 parent: "IUIDataModel"
 categorie: "Menus et interface"
 vtable: "0x1462851A0"
@@ -9,12 +9,12 @@ vtable: "0x1462851A0"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Menus et interface]]
 
-joueur contre joueur + événement + données + modèle
+Données envoyées au menu : le combat entre joueurs.
 
 - Vtable IDA : `0x1462851A0`
 - Vtable Cheat Engine : `Project76Profile.exe+62851A0`
 - Fonctions dans la vtable : environ 5
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

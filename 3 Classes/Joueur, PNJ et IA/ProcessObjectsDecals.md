@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "traitement + objets + traces au mur/sol"
+role: "Une trace sur une surface : sang, impact"
 parent: "ProcessObjects"
 categorie: "Joueur, PNJ et IA"
 vtable: "0x146496720"
@@ -9,12 +9,12 @@ vtable: "0x146496720"
 
 Système : [[PNJ et IA]] · Catégorie : [[Classes - Joueur, PNJ et IA]]
 
-traitement + objets + traces au mur/sol
+Une trace sur une surface : sang, impact.
 
 - Vtable IDA : `0x146496720`
 - Vtable Cheat Engine : `Project76Profile.exe+6496720`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« imagespace » + shader graphique + est + copie + mémoire tampon + « cs »"
+role: "Effet d'image : la copie de l'image"
 parent: "BSImagespaceShaderCompute"
 categorie: "Graphismes"
 vtable: "0x146C98390"
@@ -9,12 +9,12 @@ vtable: "0x146C98390"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-« imagespace » + shader graphique + est + copie + mémoire tampon + « cs »
+Effet d'image : la copie de l'image.
 
 - Vtable IDA : `0x146C98390`
 - Vtable Cheat Engine : `Project76Profile.exe+6C98390`
 - Fonctions dans la vtable : environ 17
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

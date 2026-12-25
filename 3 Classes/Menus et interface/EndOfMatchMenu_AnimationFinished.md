@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "fin + de + partie + menu + animation + « finished »"
+role: "Action de l'interface : signaler la fin de l'animation de fin de partie"
 parent: "TUIEventDispatcher<EndOfMatchMenu_AnimationFinished>"
 categorie: "Menus et interface"
 vtable: "0x1462F2DC0"
@@ -9,12 +9,12 @@ vtable: "0x1462F2DC0"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Menus et interface]]
 
-fin + de + partie + menu + animation + « finished »
+Action de l'interface : signaler la fin de l'animation de fin de partie.
 
 - Vtable IDA : `0x1462F2DC0`
 - Vtable Cheat Engine : `Project76Profile.exe+62F2DC0`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« talking » + « activator »"
+role: "Un objet qui parle, comme une radio (TACT)"
 parent: "TESObjectACTI"
 categorie: "BGS"
 vtable: "0x145F66998"
@@ -9,12 +9,12 @@ vtable: "0x145F66998"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-« talking » + « activator »
+Un objet qui parle, comme une radio (TACT).
 
 - Vtable IDA : `0x145F66998`
 - Vtable Cheat Engine : `Project76Profile.exe+5F66998`
 - Fonctions dans la vtable : environ 133
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "trouver + « direct » + à + modificateur + parcours"
+role: "Ajuste des os : pieds, mains, regard"
 parent: "BSAnimGraphVisit::BShkbVisitor"
 categorie: "Autres"
 vtable: "0x14650B818"
@@ -9,12 +9,12 @@ vtable: "0x14650B818"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-trouver + « direct » + à + modificateur + parcours
+Ajuste des os : pieds, mains, regard.
 
 - Vtable IDA : `0x14650B818`
 - Vtable Cheat Engine : `Project76Profile.exe+650B818`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

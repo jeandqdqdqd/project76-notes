@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "entrée + point + fonction + données + « boolean » + graphe + « variable »"
+role: "Une partie du système d'animation"
 parent: "BGSEntryPointFunctionData"
 categorie: "BGS"
 vtable: "0x146028C78"
@@ -9,12 +9,12 @@ vtable: "0x146028C78"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-entrée + point + fonction + données + « boolean » + graphe + « variable »
+Une partie du système d'animation.
 
 - Vtable IDA : `0x146028C78`
 - Vtable Cheat Engine : `Project76Profile.exe+6028C78`
 - Fonctions dans la vtable : environ 6
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

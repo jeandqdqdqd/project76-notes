@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "combat + comportement + arbre + arc"
+role: "IA de combat : utiliser un arc"
 parent: "CombatBehaviorTree"
 categorie: "Combat et armes"
 vtable: "0x146548980"
@@ -9,12 +9,12 @@ vtable: "0x146548980"
 
 Système : [[Combat et armes]] · Catégorie : [[Classes - Combat et armes]]
 
-combat + comportement + arbre + arc
+IA de combat : utiliser un arc.
 
 - Vtable IDA : `0x146548980`
 - Vtable Cheat Engine : `Project76Profile.exe+6548980`
 - Fonctions dans la vtable : environ 1
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

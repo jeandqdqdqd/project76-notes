@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "donnée ajoutée + en cours + données"
+role: "Donnée ajoutée à un objet : ses propres caractéristiques, après modification"
 parent: "BSExtraData"
 categorie: "Données ajoutées (Extra)"
 vtable: "0x145EA6FB8"
@@ -9,12 +9,12 @@ vtable: "0x145EA6FB8"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - Données ajoutées (Extra)]]
 
-donnée ajoutée + en cours + données
+Donnée ajoutée à un objet : ses propres caractéristiques, après modification.
 
 - Vtable IDA : `0x145EA6FB8`
 - Vtable Cheat Engine : `Project76Profile.exe+5EA6FB8`
 - Fonctions dans la vtable : environ 8
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

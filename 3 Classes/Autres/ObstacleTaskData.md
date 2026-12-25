@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "obstacle + tâche + données"
+role: "Un obstacle qui gêne le déplacement des PNJ"
 parent: "BSTaskJobber::Task"
 categorie: "Autres"
 vtable: "0x14616C838"
@@ -9,12 +9,12 @@ vtable: "0x14616C838"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-obstacle + tâche + données
+Un obstacle qui gêne le déplacement des PNJ.
 
 - Vtable IDA : `0x14616C838`
 - Vtable Cheat Engine : `Project76Profile.exe+616C838`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

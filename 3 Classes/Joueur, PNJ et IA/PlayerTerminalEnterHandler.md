@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "joueur + terminal + entrée + gestion"
+role: "Réagit à : l'arrivée devant un terminal"
 parent: "IHandlerFunctor<Actor>"
 categorie: "Joueur, PNJ et IA"
 vtable: "0x1464E2788"
@@ -9,12 +9,12 @@ vtable: "0x1464E2788"
 
 Système : [[PNJ et IA]] · Catégorie : [[Classes - Joueur, PNJ et IA]]
 
-joueur + terminal + entrée + gestion
+Réagit à : l'arrivée devant un terminal.
 
 - Vtable IDA : `0x1464E2788`
 - Vtable Cheat Engine : `Project76Profile.exe+64E2788`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

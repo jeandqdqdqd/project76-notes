@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "scène + action + début + en cours"
+role: "Étape d'une scène : une autre scène démarre (état en cours)"
 parent: "BGSSceneActionInstance"
 categorie: "BGS"
 vtable: "0x145F378F0"
@@ -9,12 +9,12 @@ vtable: "0x145F378F0"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-scène + action + début + en cours
+Étape d'une scène : une autre scène démarre (état en cours).
 
 - Vtable IDA : `0x145F378F0`
 - Vtable Cheat Engine : `Project76Profile.exe+5F378F0`
 - Fonctions dans la vtable : environ 21
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

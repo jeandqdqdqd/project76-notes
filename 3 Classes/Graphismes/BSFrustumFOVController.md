@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« frustum » + champ de vision + contrôleur"
+role: "Anime une partie d'un modèle"
 parent: "NiFloatInterpController"
 categorie: "Graphismes"
 vtable: "0x146CC3F80"
@@ -9,12 +9,12 @@ vtable: "0x146CC3F80"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-« frustum » + champ de vision + contrôleur
+Anime une partie d'un modèle.
 
 - Vtable IDA : `0x146CC3F80`
 - Vtable Cheat Engine : `Project76Profile.exe+6CC3F80`
 - Fonctions dans la vtable : environ 71
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

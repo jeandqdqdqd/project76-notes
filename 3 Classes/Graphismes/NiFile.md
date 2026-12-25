@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "fichier"
+role: "Moteur graphique : la lecture d'un fichier .nif"
 parent: "NiBinaryStream"
 categorie: "Graphismes"
 vtable: "0x146CEC990"
@@ -9,12 +9,12 @@ vtable: "0x146CEC990"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-fichier
+Moteur graphique : la lecture d'un fichier .nif.
 
 - Vtable IDA : `0x146CEC990`
 - Vtable Cheat Engine : `Project76Profile.exe+6CEC990`
 - Fonctions dans la vtable : environ 9
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

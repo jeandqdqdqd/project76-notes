@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "mouvement + chemin + gestion + données + « tracker »"
+role: "Fait suivre son chemin à un personnage"
 parent: "IMovementAgentDataTracker<IMovementPathManagerAgent>"
 categorie: "Déplacements"
 vtable: "0x1464DB7F0"
@@ -9,12 +9,12 @@ vtable: "0x1464DB7F0"
 
 Système : [[Déplacements et téléportation]] · Catégorie : [[Classes - Déplacements]]
 
-mouvement + chemin + gestion + données + « tracker »
+Fait suivre son chemin à un personnage.
 
 - Vtable IDA : `0x1464DB7F0`
 - Vtable Cheat Engine : `Project76Profile.exe+64DB7F0`
 - Fonctions dans la vtable : environ 4
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

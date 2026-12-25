@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "rendu graphique + test/débogage + commande + sphère"
+role: "Aide les développeurs à tester le jeu"
 parent: "RenderDebug::DebugRenderCommandTimedGeo"
 categorie: "Graphismes"
 vtable: "0x1464AD180"
@@ -10,12 +10,12 @@ aliases: ["RenderDebug::DebugRenderCommandSphere"]
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-rendu graphique + test/débogage + commande + sphère
+Aide les développeurs à tester le jeu.
 
 - Vtable IDA : `0x1464AD180`
 - Vtable Cheat Engine : `Project76Profile.exe+64AD180`
 - Fonctions dans la vtable : environ 4
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "enchantement + objet"
+role: "Un enchantement d'arme ou d'armure (ENCH)"
 parent: "MagicItem"
 categorie: "Autres fiches du jeu"
 vtable: "0x145E7BC78"
@@ -9,12 +9,12 @@ vtable: "0x145E7BC78"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - Autres fiches du jeu]]
 
-enchantement + objet
+Un enchantement d'arme ou d'armure (ENCH).
 
 - Vtable IDA : `0x145E7BC78`
 - Vtable Cheat Engine : `Project76Profile.exe+5E7BC78`
 - Fonctions dans la vtable : environ 161
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

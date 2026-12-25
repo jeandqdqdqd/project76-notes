@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« exception » + gestion"
+role: "Réagit à un plantage et écrit un rapport"
 categorie: "Moteur (BS)"
 vtable: "0x146962508"
 ---
@@ -8,12 +8,12 @@ vtable: "0x146962508"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Moteur (BS)]]
 
-« exception » + gestion
+Réagit à un plantage et écrit un rapport.
 
 - Vtable IDA : `0x146962508`
 - Vtable Cheat Engine : `Project76Profile.exe+6962508`
 - Fonctions dans la vtable : environ 13
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

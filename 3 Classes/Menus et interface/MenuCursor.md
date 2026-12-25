@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "menu + curseur"
+role: "Le curseur des menus"
 parent: "BSTSingletonSDM<MenuCursor>"
 categorie: "Menus et interface"
 vtable: "0x146A55B08"
@@ -9,12 +9,12 @@ vtable: "0x146A55B08"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Menus et interface]]
 
-menu + curseur
+Le curseur des menus.
 
 - Vtable IDA : `0x146A55B08`
 - Vtable Cheat Engine : `Project76Profile.exe+6A55B08`
 - Fonctions dans la vtable : environ 1
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

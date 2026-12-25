@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« reverb » + « parameters »"
+role: "Un écho de pièce (REVB)"
 parent: "TESForm"
 categorie: "BGS"
 vtable: "0x145FDE140"
@@ -9,12 +9,12 @@ vtable: "0x145FDE140"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-« reverb » + « parameters »
+Un écho de pièce (REVB).
 
 - Vtable IDA : `0x145FDE140`
 - Vtable Cheat Engine : `Project76Profile.exe+5FDE140`
 - Fonctions dans la vtable : environ 90
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

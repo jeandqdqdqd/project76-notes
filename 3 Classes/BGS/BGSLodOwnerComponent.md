@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "détail à distance + « owner » + composant"
+role: "Le lien avec la version simplifiée d'un objet lointain"
 parent: "BGSOwnerAwarenessComponent"
 categorie: "BGS"
 vtable: "0x145F65A08"
@@ -9,12 +9,12 @@ vtable: "0x145F65A08"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-détail à distance + « owner » + composant
+Le lien avec la version simplifiée d'un objet lointain.
 
 - Vtable IDA : `0x145F65A08`
 - Vtable Cheat Engine : `Project76Profile.exe+5F65A08`
 - Fonctions dans la vtable : environ 11
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

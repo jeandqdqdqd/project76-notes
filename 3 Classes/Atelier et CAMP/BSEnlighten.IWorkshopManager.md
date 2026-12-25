@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "éclairage (Enlighten) + atelier + gestion"
+role: "Met à jour la lumière indirecte autour des constructions"
 categorie: "Atelier et CAMP"
 vtable: "0x145ED9F80"
 aliases: ["BSEnlighten::IWorkshopManager"]
@@ -9,12 +9,12 @@ aliases: ["BSEnlighten::IWorkshopManager"]
 
 Système : [[CAMP et atelier]] · Catégorie : [[Classes - Atelier et CAMP]]
 
-éclairage (Enlighten) + atelier + gestion
+Met à jour la lumière indirecte autour des constructions.
 
 - Vtable IDA : `0x145ED9F80`
 - Vtable Cheat Engine : `Project76Profile.exe+5ED9F80`
 - Fonctions dans la vtable : environ 4
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

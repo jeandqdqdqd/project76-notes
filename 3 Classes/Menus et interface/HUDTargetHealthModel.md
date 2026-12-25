@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "affichage tête haute + cible + vie + modèle"
+role: "Données envoyées au menu : la vie de la cible"
 categorie: "Menus et interface"
 vtable: "0x14631C888"
 ---
@@ -8,12 +8,12 @@ vtable: "0x14631C888"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Menus et interface]]
 
-affichage tête haute + cible + vie + modèle
+Données envoyées au menu : la vie de la cible.
 
 - Vtable IDA : `0x14631C888`
 - Vtable Cheat Engine : `Project76Profile.exe+631C888`
 - Fonctions dans la vtable : environ 1
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "éclairage (Enlighten) + sonde + définir + gestion + « voxel »"
+role: "Une partie d'Enlighten, qui calcule la lumière indirecte"
 parent: "Enlighten::IProbeSetManager"
 categorie: "Autres"
 vtable: "0x146D2DEF0"
@@ -10,12 +10,12 @@ aliases: ["Enlighten::ProbeSetManagerVoxel"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-éclairage (Enlighten) + sonde + définir + gestion + « voxel »
+Une partie d'Enlighten, qui calcule la lumière indirecte.
 
 - Vtable IDA : `0x146D2DEF0`
 - Vtable Cheat Engine : `Project76Profile.exe+6D2DEF0`
 - Fonctions dans la vtable : environ 11
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

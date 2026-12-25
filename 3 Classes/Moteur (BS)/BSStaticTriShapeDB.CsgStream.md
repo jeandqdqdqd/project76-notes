@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "fixe + triangle + forme + « db » + « csg » + flux"
+role: "Charge des modèles 3D"
 parent: "BSResource::Stream"
 categorie: "Moteur (BS)"
 vtable: "0x146A34D38"
@@ -10,12 +10,12 @@ aliases: ["BSStaticTriShapeDB::CsgStream"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Moteur (BS)]]
 
-fixe + triangle + forme + « db » + « csg » + flux
+Charge des modèles 3D.
 
 - Vtable IDA : `0x146A34D38`
 - Vtable Cheat Engine : `Project76Profile.exe+6A34D38`
 - Fonctions dans la vtable : environ 23
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "chargement + fiche + mémoire tampon"
+role: "La lecture d'une sauvegarde"
 parent: "BGSLoadGameBuffer"
 categorie: "BGS"
 vtable: "0x145EB7908"
@@ -9,12 +9,12 @@ vtable: "0x145EB7908"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-chargement + fiche + mémoire tampon
+La lecture d'une sauvegarde.
 
 - Vtable IDA : `0x145EB7908`
 - Vtable Cheat Engine : `Project76Profile.exe+5EB7908`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

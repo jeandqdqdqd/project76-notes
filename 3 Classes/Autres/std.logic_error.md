@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« std » + « logic » + erreur"
+role: "Un type d'erreur de la bibliothèque C++"
 parent: "std::exception"
 categorie: "Autres"
 vtable: "0x145E40FC0"
@@ -10,12 +10,12 @@ aliases: ["std::logic_error"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« std » + « logic » + erreur
+Un type d'erreur de la bibliothèque C++.
 
 - Vtable IDA : `0x145E40FC0`
 - Vtable Cheat Engine : `Project76Profile.exe+5E40FC0`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

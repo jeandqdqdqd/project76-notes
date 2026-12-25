@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "mort + réapparition + menu"
+role: "Menu : la mort et la réapparition"
 parent: "GameMenuBase"
 categorie: "Menus et interface"
 vtable: "0x1463296F8"
@@ -9,12 +9,12 @@ vtable: "0x1463296F8"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Menus et interface]]
 
-mort + réapparition + menu
+Menu : la mort et la réapparition.
 
 - Vtable IDA : `0x1463296F8`
 - Vtable Cheat Engine : `Project76Profile.exe+63296F8`
 - Fonctions dans la vtable : environ 23
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

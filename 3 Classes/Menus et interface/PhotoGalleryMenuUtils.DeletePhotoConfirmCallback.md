@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "photo + « gallery » + menu + outils + supprimer + confirmation + rappel"
+role: "Réponse du joueur à une question : supprimer une photo"
 parent: "IMessageBoxCallback"
 categorie: "Menus et interface"
 vtable: "0x146348380"
@@ -10,12 +10,12 @@ aliases: ["PhotoGalleryMenuUtils::DeletePhotoConfirmCallback"]
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Menus et interface]]
 
-photo + « gallery » + menu + outils + supprimer + confirmation + rappel
+Réponse du joueur à une question : supprimer une photo.
 
 - Vtable IDA : `0x146348380`
 - Vtable Cheat Engine : `Project76Profile.exe+6348380`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "synchronisation + « early » + sortie + gestion"
+role: "Réagit à : la sortie anticipée d'une animation partagée"
 parent: "IHandlerFunctor<Actor>"
 categorie: "Autres"
 vtable: "0x1464E35E8"
@@ -9,12 +9,12 @@ vtable: "0x1464E35E8"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-synchronisation + « early » + sortie + gestion
+Réagit à : la sortie anticipée d'une animation partagée.
 
 - Vtable IDA : `0x1464E35E8`
 - Vtable Cheat Engine : `Project76Profile.exe+64E35E8`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

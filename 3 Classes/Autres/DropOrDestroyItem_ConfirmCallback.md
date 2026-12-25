@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "lâcher + ou + détruire + objet + confirmation + rappel"
+role: "Réponse du joueur à une question : lâcher ou détruire un objet"
 parent: "IMessageBoxCallback"
 categorie: "Autres"
 vtable: "0x146349590"
@@ -9,12 +9,12 @@ vtable: "0x146349590"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-lâcher + ou + détruire + objet + confirmation + rappel
+Réponse du joueur à une question : lâcher ou détruire un objet.
 
 - Vtable IDA : `0x146349590`
 - Vtable Cheat Engine : `Project76Profile.exe+6349590`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

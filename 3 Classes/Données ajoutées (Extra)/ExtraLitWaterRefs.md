@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "donnée ajoutée + « lit » + eau + objet placé"
+role: "Donnée ajoutée à un objet : les réglages de l'eau"
 parent: "BSExtraData"
 categorie: "Données ajoutées (Extra)"
 vtable: "0x145E9ACE8"
@@ -9,12 +9,12 @@ vtable: "0x145E9ACE8"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - Données ajoutées (Extra)]]
 
-donnée ajoutée + « lit » + eau + objet placé
+Donnée ajoutée à un objet : les réglages de l'eau.
 
 - Vtable IDA : `0x145E9ACE8`
 - Vtable Cheat Engine : `Project76Profile.exe+5E9ACE8`
 - Fonctions dans la vtable : environ 8
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

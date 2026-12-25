@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« ns » + conteneur + menu + peut + choix + « pocket » + rôle dans une quête + « checker »"
+role: "Vérifie si un objet de quête peut être volé à la tire"
 parent: "TESObjectREFRDef::IAliasFunctor"
 categorie: "Menus et interface"
 vtable: "0x146575E98"
@@ -10,12 +10,12 @@ aliases: ["nsContainerMenu::CanPickPocketAliasChecker"]
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Menus et interface]]
 
-« ns » + conteneur + menu + peut + choix + « pocket » + rôle dans une quête + « checker »
+Vérifie si un objet de quête peut être volé à la tire.
 
 - Vtable IDA : `0x146575E98`
 - Vtable Cheat Engine : `Project76Profile.exe+6575E98`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

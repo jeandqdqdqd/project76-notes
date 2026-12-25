@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« enum » + fenêtre + tâche"
+role: "Contrôle de sécurité : liste les fenêtres, outils et fichiers ouverts (supposé)"
 parent: "IOTask"
 categorie: "Autres"
 vtable: "0x14648C3C0"
@@ -9,12 +9,12 @@ vtable: "0x14648C3C0"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« enum » + fenêtre + tâche
+Contrôle de sécurité : liste les fenêtres, outils et fichiers ouverts (supposé).
 
 - Vtable IDA : `0x14648C3C0`
 - Vtable Cheat Engine : `Project76Profile.exe+648C3C0`
 - Fonctions dans la vtable : environ 10
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

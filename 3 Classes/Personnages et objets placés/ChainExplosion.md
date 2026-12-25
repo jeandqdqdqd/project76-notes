@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« chain » + explosion"
+role: "Une explosion qui se propage"
 parent: "Explosion"
 categorie: "Personnages et objets placés"
 vtable: "0x146483470"
@@ -9,12 +9,12 @@ vtable: "0x146483470"
 
 Système : [[PNJ et IA]] · Catégorie : [[Classes - Personnages et objets placés]]
 
-« chain » + explosion
+Une explosion qui se propage.
 
 - Vtable IDA : `0x146483470`
 - Vtable Cheat Engine : `Project76Profile.exe+6483470`
 - Fonctions dans la vtable : environ 268
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

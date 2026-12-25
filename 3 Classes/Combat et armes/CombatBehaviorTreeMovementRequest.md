@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "combat + comportement + arbre + mouvement + demande"
+role: "IA de combat : se déplacer pendant le combat"
 parent: "CombatBehaviorTree"
 categorie: "Combat et armes"
 vtable: "0x1461C5C08"
@@ -9,12 +9,12 @@ vtable: "0x1461C5C08"
 
 Système : [[Combat et armes]] · Catégorie : [[Classes - Combat et armes]]
 
-combat + comportement + arbre + mouvement + demande
+IA de combat : se déplacer pendant le combat.
 
 - Vtable IDA : `0x1461C5C08`
 - Vtable Cheat Engine : `Project76Profile.exe+61C5C08`
 - Fonctions dans la vtable : environ 1
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

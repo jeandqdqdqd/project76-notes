@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "combat + superposition + gestion"
+role: "Affiche des informations de test à l'écran"
 parent: "BSTSingletonImplicit<CombatOverlayManager>"
 categorie: "Combat et armes"
 vtable: "0x146206348"
@@ -9,12 +9,12 @@ vtable: "0x146206348"
 
 Système : [[Combat et armes]] · Catégorie : [[Classes - Combat et armes]]
 
-combat + superposition + gestion
+Affiche des informations de test à l'écran.
 
 - Vtable IDA : `0x146206348`
 - Vtable Cheat Engine : `Project76Profile.exe+6206348`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

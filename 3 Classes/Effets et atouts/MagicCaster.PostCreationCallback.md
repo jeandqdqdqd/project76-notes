@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "magie/effets + lanceur + après + création + rappel"
+role: "Cherche ou parcourt des effets magiques"
 parent: "MagicTarget::IPostCreationModification"
 categorie: "Effets et atouts"
 vtable: "0x146375B18"
@@ -10,12 +10,12 @@ aliases: ["MagicCaster::PostCreationCallback"]
 
 Système : [[Perks, magie et effets]] · Catégorie : [[Classes - Effets et atouts]]
 
-magie/effets + lanceur + après + création + rappel
+Cherche ou parcourt des effets magiques.
 
 - Vtable IDA : `0x146375B18`
 - Vtable Cheat Engine : `Project76Profile.exe+6375B18`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

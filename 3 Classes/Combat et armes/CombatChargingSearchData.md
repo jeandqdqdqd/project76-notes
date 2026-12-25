@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "combat + charge/ruée + recherche + données"
+role: "Les données d'une recherche de position en combat"
 parent: "CombatObject"
 categorie: "Combat et armes"
 vtable: "0x1461BE6E8"
@@ -9,12 +9,12 @@ vtable: "0x1461BE6E8"
 
 Système : [[Combat et armes]] · Catégorie : [[Classes - Combat et armes]]
 
-combat + charge/ruée + recherche + données
+Les données d'une recherche de position en combat.
 
 - Vtable IDA : `0x1461BE6E8`
 - Vtable Cheat Engine : `Project76Profile.exe+61BE6E8`
 - Fonctions dans la vtable : environ 5
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« unit » + test + « zero » + « overhead » + « heap »"
+role: "Une classe de test : elle ne sert pas au jeu"
 parent: "ZeroOverheadHeap"
 categorie: "Autres"
 vtable: "0x146890850"
@@ -9,12 +9,12 @@ vtable: "0x146890850"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« unit » + test + « zero » + « overhead » + « heap »
+Une classe de test : elle ne sert pas au jeu.
 
 - Vtable IDA : `0x146890850`
 - Vtable Cheat Engine : `Project76Profile.exe+6890850`
 - Fonctions dans la vtable : environ 15
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

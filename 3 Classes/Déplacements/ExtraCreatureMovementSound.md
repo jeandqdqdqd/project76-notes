@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "donnée ajoutée + créature + mouvement + son"
+role: "Donnée ajoutée à un objet : le son des pas d'une créature"
 parent: "BSExtraData"
 categorie: "Déplacements"
 vtable: "0x145EA6510"
@@ -9,12 +9,12 @@ vtable: "0x145EA6510"
 
 Système : [[Déplacements et téléportation]] · Catégorie : [[Classes - Déplacements]]
 
-donnée ajoutée + créature + mouvement + son
+Donnée ajoutée à un objet : le son des pas d'une créature.
 
 - Vtable IDA : `0x145EA6510`
 - Vtable Cheat Engine : `Project76Profile.exe+5EA6510`
 - Fonctions dans la vtable : environ 8
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

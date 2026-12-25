@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "personnage + « tint » + « palette » + entrée"
+role: "Le maquillage, les cicatrices et les couleurs du visage"
 parent: "BGSCharacterTint::MaskEntry"
 categorie: "BGS"
 vtable: "0x145F2E050"
@@ -10,12 +10,12 @@ aliases: ["BGSCharacterTint::PaletteEntry"]
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-personnage + « tint » + « palette » + entrée
+Le maquillage, les cicatrices et les couleurs du visage.
 
 - Vtable IDA : `0x145F2E050`
 - Vtable Cheat Engine : `Project76Profile.exe+5F2E050`
 - Fonctions dans la vtable : environ 7
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

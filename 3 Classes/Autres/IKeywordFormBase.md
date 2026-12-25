@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "mot-clé + fiche + base"
+role: "Donne accès aux mots-clés d'une fiche"
 categorie: "Autres"
 vtable: "0x145E75068"
 ---
@@ -8,12 +8,12 @@ vtable: "0x145E75068"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-mot-clé + fiche + base
+Donne accès aux mots-clés d'une fiche.
 
 - Vtable IDA : `0x145E75068`
 - Vtable Cheat Engine : `Project76Profile.exe+5E75068`
 - Fonctions dans la vtable : environ 5
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

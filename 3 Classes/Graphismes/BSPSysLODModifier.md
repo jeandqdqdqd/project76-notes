@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« sys » + détail à distance + modificateur"
+role: "Réduit les particules au loin"
 parent: "NiPSysModifier"
 categorie: "Graphismes"
 vtable: "0x146C9C0A8"
@@ -9,12 +9,12 @@ vtable: "0x146C9C0A8"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-« sys » + détail à distance + modificateur
+Réduit les particules au loin.
 
 - Vtable IDA : `0x146C9C0A8`
 - Vtable Cheat Engine : `Project76Profile.exe+6C9C0A8`
 - Fonctions dans la vtable : environ 51
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

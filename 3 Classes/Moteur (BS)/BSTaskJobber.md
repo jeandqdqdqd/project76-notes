@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« ask » + « jobber »"
+role: "Fait tourner des calculs en parallèle"
 categorie: "Moteur (BS)"
 vtable: "0x146CAF640"
 ---
@@ -8,12 +8,12 @@ vtable: "0x146CAF640"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Moteur (BS)]]
 
-« ask » + « jobber »
+Fait tourner des calculs en parallèle.
 
 - Vtable IDA : `0x146CAF640`
 - Vtable Cheat Engine : `Project76Profile.exe+6CAF640`
 - Fonctions dans la vtable : environ 1
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

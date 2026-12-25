@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "fin + souris + regard"
+role: "Action de l'interface : tourner la vue à la souris"
 parent: "TUIEventDispatcher<endMouseLook>"
 categorie: "Autres"
 vtable: "0x14632A6A8"
@@ -9,12 +9,12 @@ vtable: "0x14632A6A8"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-fin + souris + regard
+Action de l'interface : tourner la vue à la souris.
 
 - Vtable IDA : `0x14632A6A8`
 - Vtable Cheat Engine : `Project76Profile.exe+632A6A8`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

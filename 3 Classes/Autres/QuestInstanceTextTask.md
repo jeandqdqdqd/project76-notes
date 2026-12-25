@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "quête + en cours + texte + tâche"
+role: "Prépare le texte d'une quête"
 parent: "IOTask"
 categorie: "Autres"
 vtable: "0x14622AC00"
@@ -9,12 +9,12 @@ vtable: "0x14622AC00"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-quête + en cours + texte + tâche
+Prépare le texte d'une quête.
 
 - Vtable IDA : `0x14622AC00`
 - Vtable Cheat Engine : `Project76Profile.exe+622AC00`
 - Fonctions dans la vtable : environ 10
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

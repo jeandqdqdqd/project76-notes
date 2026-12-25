@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "mémoire + gestion + fichier"
+role: "Gère la mémoire du jeu"
 parent: "IMemoryManagerFile"
 categorie: "Autres"
 vtable: "0x14648F2D8"
@@ -9,12 +9,12 @@ vtable: "0x14648F2D8"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-mémoire + gestion + fichier
+Gère la mémoire du jeu.
 
 - Vtable IDA : `0x14648F2D8`
 - Vtable Cheat Engine : `Project76Profile.exe+648F2D8`
 - Fonctions dans la vtable : environ 5
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

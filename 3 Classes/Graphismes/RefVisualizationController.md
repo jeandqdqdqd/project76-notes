@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "objet placé + « visualization » + contrôleur"
+role: "Contrôle l'affichage d'un objet, par exemple dans l'atelier"
 parent: "NiTimeController"
 categorie: "Graphismes"
 vtable: "0x145EEBFE8"
@@ -9,12 +9,12 @@ vtable: "0x145EEBFE8"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-objet placé + « visualization » + contrôleur
+Contrôle l'affichage d'un objet, par exemple dans l'atelier.
 
 - Vtable IDA : `0x145EEBFE8`
 - Vtable Cheat Engine : `Project76Profile.exe+5EEBFE8`
 - Fonctions dans la vtable : environ 56
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

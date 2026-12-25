@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "navigation + modèle 3D + rendu graphique"
+role: "Affiche les chemins, pour les tests"
 parent: "BSTSingletonSDM<NavMeshRender>"
 categorie: "Déplacements"
 vtable: "0x1461696A0"
@@ -9,12 +9,12 @@ vtable: "0x1461696A0"
 
 Système : [[Déplacements et téléportation]] · Catégorie : [[Classes - Déplacements]]
 
-navigation + modèle 3D + rendu graphique
+Affiche les chemins, pour les tests.
 
 - Vtable IDA : `0x1461696A0`
 - Vtable Cheat Engine : `Project76Profile.exe+61696A0`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

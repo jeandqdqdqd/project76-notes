@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "accrochage + « template »"
+role: "Les points d'accroche d'un objet à construire (STMP)"
 parent: "TESForm"
 categorie: "BGS"
 vtable: "0x145F63868"
@@ -9,12 +9,12 @@ vtable: "0x145F63868"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-accrochage + « template »
+Les points d'accroche d'un objet à construire (STMP).
 
 - Vtable IDA : `0x145F63868`
 - Vtable Cheat Engine : `Project76Profile.exe+5F63868`
 - Fonctions dans la vtable : environ 90
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

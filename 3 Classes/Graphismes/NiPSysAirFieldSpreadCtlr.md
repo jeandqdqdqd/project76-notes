@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« sys » + « air » + « field » + dispersion + « ctlr »"
+role: "Pousse ou freine les particules"
 parent: "NiPSysModifierFloatCtlr"
 categorie: "Graphismes"
 vtable: "0x146CE1410"
@@ -9,12 +9,12 @@ vtable: "0x146CE1410"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-« sys » + « air » + « field » + dispersion + « ctlr »
+Pousse ou freine les particules.
 
 - Vtable IDA : `0x146CE1410`
 - Vtable Cheat Engine : `Project76Profile.exe+6CE1410`
 - Fonctions dans la vtable : environ 73
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

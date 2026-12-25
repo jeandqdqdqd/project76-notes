@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "tourner + « invisible » + gestion"
+role: "Réagit à : l'invisibilité"
 parent: "IHandlerFunctor<Actor>"
 categorie: "Autres"
 vtable: "0x1464E3688"
@@ -9,12 +9,12 @@ vtable: "0x1464E3688"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-tourner + « invisible » + gestion
+Réagit à : l'invisibilité.
 
 - Vtable IDA : `0x1464E3688`
 - Vtable Cheat Engine : `Project76Profile.exe+64E3688`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

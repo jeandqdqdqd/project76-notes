@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "combat + test/débogage + tâche + tableau"
+role: "Affiche le combat des PNJ, pour les tests"
 parent: "modèle C++"
 categorie: "Combat et armes"
 vtable: "0x14650B5D0"
@@ -9,12 +9,12 @@ vtable: "0x14650B5D0"
 
 Système : [[Combat et armes]] · Catégorie : [[Classes - Combat et armes]]
 
-combat + test/débogage + tâche + tableau
+Affiche le combat des PNJ, pour les tests.
 
 - Vtable IDA : `0x14650B5D0`
 - Vtable Cheat Engine : `Project76Profile.exe+650B5D0`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

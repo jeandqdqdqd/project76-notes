@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "affichage tête haute + critique + « meter »"
+role: "Affichage en jeu : la jauge de coup critique"
 parent: "HUDMeter"
 categorie: "Menus et interface"
 vtable: "0x1462F7C88"
@@ -9,12 +9,12 @@ vtable: "0x1462F7C88"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Menus et interface]]
 
-affichage tête haute + critique + « meter »
+Affichage en jeu : la jauge de coup critique.
 
 - Vtable IDA : `0x1462F7C88`
 - Vtable Cheat Engine : `Project76Profile.exe+62F7C88`
 - Fonctions dans la vtable : environ 11
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

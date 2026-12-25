@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« im » + interface + « expeditions »"
+role: "Une fenêtre de test des développeurs (ImGui)"
 parent: "BSImGuiTabWindow<BSImGuiExpeditions>"
 categorie: "Moteur (BS)"
 vtable: "0x1461A0378"
@@ -9,12 +9,12 @@ vtable: "0x1461A0378"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Moteur (BS)]]
 
-« im » + interface + « expeditions »
+Une fenêtre de test des développeurs (ImGui).
 
 - Vtable IDA : `0x1461A0378`
 - Vtable Cheat Engine : `Project76Profile.exe+61A0378`
 - Fonctions dans la vtable : environ 5
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "marqueur + sélection + événement"
+role: "Action de l'interface : choisir ou suivre un repère"
 parent: "TUIEventDispatcher<MarkerSelectionEvent>"
 categorie: "Autres"
 vtable: "0x1462AB7C0"
@@ -9,12 +9,12 @@ vtable: "0x1462AB7C0"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-marqueur + sélection + événement
+Action de l'interface : choisir ou suivre un repère.
 
 - Vtable IDA : `0x1462AB7C0`
 - Vtable Cheat Engine : `Project76Profile.exe+62AB7C0`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "interface + « ptr » + « int » + données"
+role: "Transporte des données entre le jeu et les menus"
 parent: "IUIMessageData"
 categorie: "Moteur (BS)"
 vtable: "0x146A50B80"
@@ -9,12 +9,12 @@ vtable: "0x146A50B80"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Moteur (BS)]]
 
-interface + « ptr » + « int » + données
+Transporte des données entre le jeu et les menus.
 
 - Vtable IDA : `0x146A50B80`
 - Vtable Cheat Engine : `Project76Profile.exe+6A50B80`
 - Fonctions dans la vtable : environ 4
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

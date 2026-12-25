@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "actif + effet"
+role: "Un effet en cours sur un personnage"
 parent: "BSIntrusiveRefCounted"
 categorie: "Effets et atouts"
 vtable: "0x14636FE20"
@@ -9,12 +9,12 @@ vtable: "0x14636FE20"
 
 Système : [[Perks, magie et effets]] · Catégorie : [[Classes - Effets et atouts]]
 
-actif + effet
+Un effet en cours sur un personnage.
 
 - Vtable IDA : `0x14636FE20`
 - Vtable Cheat Engine : `Project76Profile.exe+636FE20`
 - Fonctions dans la vtable : environ 30
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

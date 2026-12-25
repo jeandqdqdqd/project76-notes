@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "atouts + menu + « share » + atout + carte (atout)"
+role: "Action de l'interface : partager une carte avec l'équipe"
 parent: "TUIEventDispatcher<PerksMenu_SharePerkCard>"
 categorie: "Menus et interface"
 vtable: "0x1463432D8"
@@ -9,12 +9,12 @@ vtable: "0x1463432D8"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Menus et interface]]
 
-atouts + menu + « share » + atout + carte (atout)
+Action de l'interface : partager une carte avec l'équipe.
 
 - Vtable IDA : `0x1463432D8`
 - Vtable Cheat Engine : `Project76Profile.exe+63432D8`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

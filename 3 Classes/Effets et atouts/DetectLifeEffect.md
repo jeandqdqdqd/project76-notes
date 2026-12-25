@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "détection + « life » + effet"
+role: "Effet magique : montre les êtres vivants"
 parent: "ActiveEffect"
 categorie: "Effets et atouts"
 vtable: "0x146372C88"
@@ -9,12 +9,12 @@ vtable: "0x146372C88"
 
 Système : [[Perks, magie et effets]] · Catégorie : [[Classes - Effets et atouts]]
 
-détection + « life » + effet
+Effet magique : montre les êtres vivants.
 
 - Vtable IDA : `0x146372C88`
 - Vtable Cheat Engine : `Project76Profile.exe+6372C88`
 - Fonctions dans la vtable : environ 30
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

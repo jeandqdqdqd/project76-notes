@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "défi + passe + données + modèle"
+role: "Données envoyées au menu : les défis"
 parent: "IUIDataModel"
 categorie: "Menus et interface"
 vtable: "0x146253C98"
@@ -9,12 +9,12 @@ vtable: "0x146253C98"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Menus et interface]]
 
-défi + passe + données + modèle
+Données envoyées au menu : les défis.
 
 - Vtable IDA : `0x146253C98`
 - Vtable Cheat Engine : `Project76Profile.exe+6253C98`
 - Fonctions dans la vtable : environ 5
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

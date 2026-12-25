@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "comportement d'IA + arbre + « conditional » + objet"
+role: "Comportement de PNJ : un élément soumis à une condition"
 parent: "IProcedureTreeItem"
 categorie: "BGS"
 vtable: "0x14614AA10"
@@ -9,12 +9,12 @@ vtable: "0x14614AA10"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-comportement d'IA + arbre + « conditional » + objet
+Comportement de PNJ : un élément soumis à une condition.
 
 - Vtable IDA : `0x14614AA10`
 - Vtable Cheat Engine : `Project76Profile.exe+614AA10`
 - Fonctions dans la vtable : environ 19
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

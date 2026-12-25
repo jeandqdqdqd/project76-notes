@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« float » + donnée ajoutée + données + contrôleur"
+role: "Moteur graphique : une valeur ajoutée à un modèle (nombre, texte, oui/non)"
 parent: "NiExtraDataController"
 categorie: "Graphismes"
 vtable: "0x146CB6978"
@@ -9,12 +9,12 @@ vtable: "0x146CB6978"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-« float » + donnée ajoutée + données + contrôleur
+Moteur graphique : une valeur ajoutée à un modèle (nombre, texte, oui/non).
 
 - Vtable IDA : `0x146CB6978`
 - Vtable Cheat Engine : `Project76Profile.exe+6CB6978`
 - Fonctions dans la vtable : environ 70
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

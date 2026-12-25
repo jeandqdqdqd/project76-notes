@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« eject » + « shell » + « casing » + gestion"
+role: "Réagit à : la douille éjectée"
 parent: "IHandlerFunctor<Actor>"
 categorie: "Autres"
 vtable: "0x1464E3568"
@@ -9,12 +9,12 @@ vtable: "0x1464E3568"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« eject » + « shell » + « casing » + gestion
+Réagit à : la douille éjectée.
 
 - Vtable IDA : `0x1464E3568`
 - Vtable Cheat Engine : `Project76Profile.exe+64E3568`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "client + « realtime » + « metrics » + composant"
+role: "Une partie des données d'un objet, partagée ou mise à jour par le réseau"
 parent: "ObjectREFRNetworkEntityComponent"
 categorie: "Autres"
 vtable: "0x1463BBC60"
@@ -9,12 +9,12 @@ vtable: "0x1463BBC60"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-client + « realtime » + « metrics » + composant
+Une partie des données d'un objet, partagée ou mise à jour par le réseau.
 
 - Vtable IDA : `0x1463BBC60`
 - Vtable Cheat Engine : `Project76Profile.exe+63BBC60`
 - Fonctions dans la vtable : environ 19
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

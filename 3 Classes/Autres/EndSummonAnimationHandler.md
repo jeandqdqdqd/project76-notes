@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "fin + « summon » + animation + gestion"
+role: "Réagit à : la fin d'une invocation"
 parent: "IHandlerFunctor<Actor>"
 categorie: "Autres"
 vtable: "0x1464E2AE8"
@@ -9,12 +9,12 @@ vtable: "0x1464E2AE8"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-fin + « summon » + animation + gestion
+Réagit à : la fin d'une invocation.
 
 - Vtable IDA : `0x1464E2AE8`
 - Vtable Cheat Engine : `Project76Profile.exe+64E2AE8`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

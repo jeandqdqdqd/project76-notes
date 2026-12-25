@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "rapide + jouer + joueur + vue + données + composant"
+role: "Les données d'une partie en jeu rapide"
 parent: "ObjectREFRNetworkEntityComponent"
 categorie: "Joueur, PNJ et IA"
 vtable: "0x1463F12E8"
@@ -9,12 +9,12 @@ vtable: "0x1463F12E8"
 
 Système : [[PNJ et IA]] · Catégorie : [[Classes - Joueur, PNJ et IA]]
 
-rapide + jouer + joueur + vue + données + composant
+Les données d'une partie en jeu rapide.
 
 - Vtable IDA : `0x1463F12E8`
 - Vtable Cheat Engine : `Project76Profile.exe+63F12E8`
 - Fonctions dans la vtable : environ 19
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "combat + chemin + construction"
+role: "Cherche ou suit un chemin pendant un combat"
 parent: "IPathBuilder"
 categorie: "Combat et armes"
 vtable: "0x146558D70"
@@ -9,12 +9,12 @@ vtable: "0x146558D70"
 
 Système : [[Combat et armes]] · Catégorie : [[Classes - Combat et armes]]
 
-combat + chemin + construction
+Cherche ou suit un chemin pendant un combat.
 
 - Vtable IDA : `0x146558D70`
 - Vtable Cheat Engine : `Project76Profile.exe+6558D70`
 - Fonctions dans la vtable : environ 7
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

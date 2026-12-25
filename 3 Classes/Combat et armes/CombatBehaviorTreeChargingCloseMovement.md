@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "combat + comportement + arbre + charge/ruée + proche/fermer + mouvement"
+role: "IA de combat : charger la cible"
 parent: "CombatBehaviorTree"
 categorie: "Combat et armes"
 vtable: "0x1461BDE10"
@@ -9,12 +9,12 @@ vtable: "0x1461BDE10"
 
 Système : [[Combat et armes]] · Catégorie : [[Classes - Combat et armes]]
 
-combat + comportement + arbre + charge/ruée + proche/fermer + mouvement
+IA de combat : charger la cible.
 
 - Vtable IDA : `0x1461BDE10`
 - Vtable Cheat Engine : `Project76Profile.exe+61BDE10`
 - Fonctions dans la vtable : environ 1
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

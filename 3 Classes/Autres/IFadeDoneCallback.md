@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "fondu + « done » + rappel"
+role: "Réagit à la fin d'un fondu"
 parent: "BSIntrusiveRefCounted"
 categorie: "Autres"
 vtable: "0x145F7DB40"
@@ -9,12 +9,12 @@ vtable: "0x145F7DB40"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-fondu + « done » + rappel
+Réagit à la fin d'un fondu.
 
 - Vtable IDA : `0x145F7DB40`
 - Vtable Cheat Engine : `Project76Profile.exe+5F7DB40`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

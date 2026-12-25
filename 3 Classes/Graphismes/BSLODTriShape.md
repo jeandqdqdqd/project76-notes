@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "détail à distance + triangle + forme"
+role: "Un maillage à afficher, ou ses données"
 parent: "NiTriShape"
 categorie: "Graphismes"
 vtable: "0x146CDA200"
@@ -9,12 +9,12 @@ vtable: "0x146CDA200"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-détail à distance + triangle + forme
+Un maillage à afficher, ou ses données.
 
 - Vtable IDA : `0x146CDA200`
 - Vtable Cheat Engine : `Project76Profile.exe+6CDA200`
 - Fonctions dans la vtable : environ 72
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

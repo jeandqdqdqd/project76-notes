@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "entrée + événement + « user »"
+role: "Lit les commandes : clavier, souris ou manette"
 categorie: "Moteur (BS)"
 vtable: "0x145EE4F18"
 ---
@@ -8,12 +8,12 @@ vtable: "0x145EE4F18"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Moteur (BS)]]
 
-entrée + événement + « user »
+Lit les commandes : clavier, souris ou manette.
 
 - Vtable IDA : `0x145EE4F18`
 - Vtable Cheat Engine : `Project76Profile.exe+5EE4F18`
 - Fonctions dans la vtable : environ 9
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

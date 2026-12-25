@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "ramassage + « putdown » + son"
+role: "Un son lié à un objet : fabriquer, casser, ramasser"
 parent: "BaseFormComponent"
 categorie: "BGS"
 vtable: "0x145EBD148"
@@ -9,12 +9,12 @@ vtable: "0x145EBD148"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-ramassage + « putdown » + son
+Un son lié à un objet : fabriquer, casser, ramasser.
 
 - Vtable IDA : `0x145EBD148`
 - Vtable Cheat Engine : `Project76Profile.exe+5EBD148`
 - Fonctions dans la vtable : environ 9
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

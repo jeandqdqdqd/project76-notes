@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "comportement d'IA + s'asseoir"
+role: "Comportement de PNJ : s'assoit"
 parent: "BGSProcedureTyped<BGSProcedureBase>"
 categorie: "BGS"
 vtable: "0x14615A7E8"
@@ -9,12 +9,12 @@ vtable: "0x14615A7E8"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-comportement d'IA + s'asseoir
+Comportement de PNJ : s'assoit.
 
 - Vtable IDA : `0x14615A7E8`
 - Vtable Cheat Engine : `Project76Profile.exe+615A7E8`
 - Fonctions dans la vtable : environ 36
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

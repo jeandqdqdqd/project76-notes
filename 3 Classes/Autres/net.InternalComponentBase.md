@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "réseau + interne + composant + base"
+role: "La base des objets partagés par le réseau"
 categorie: "Autres"
 vtable: "0x146CF8D20"
 aliases: ["net::InternalComponentBase"]
@@ -9,12 +9,12 @@ aliases: ["net::InternalComponentBase"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-réseau + interne + composant + base
+La base des objets partagés par le réseau.
 
 - Vtable IDA : `0x146CF8D20`
 - Vtable Cheat Engine : `Project76Profile.exe+6CF8D20`
 - Fonctions dans la vtable : environ 1
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

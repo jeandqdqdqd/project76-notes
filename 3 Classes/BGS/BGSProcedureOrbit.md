@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "comportement d'IA + « orbit »"
+role: "Comportement de PNJ : vole en cercle"
 parent: "BGSProcedureTyped<BGSProcedureBase>"
 categorie: "BGS"
 vtable: "0x146156CB0"
@@ -9,12 +9,12 @@ vtable: "0x146156CB0"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-comportement d'IA + « orbit »
+Comportement de PNJ : vole en cercle.
 
 - Vtable IDA : `0x146156CB0`
 - Vtable Cheat Engine : `Project76Profile.exe+6156CB0`
 - Fonctions dans la vtable : environ 36
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

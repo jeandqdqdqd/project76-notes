@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "image + espace + effet + copie + « upsample »"
+role: "Effet d'image : l'agrandissement de l'image"
 parent: "ImageSpaceEffect"
 categorie: "Effets et atouts"
 vtable: "0x146CA2838"
@@ -9,12 +9,12 @@ vtable: "0x146CA2838"
 
 Système : [[Perks, magie et effets]] · Catégorie : [[Classes - Effets et atouts]]
 
-image + espace + effet + copie + « upsample »
+Effet d'image : l'agrandissement de l'image.
 
 - Vtable IDA : `0x146CA2838`
 - Vtable Cheat Engine : `Project76Profile.exe+6CA2838`
 - Fonctions dans la vtable : environ 6
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "social + données + modèle"
+role: "Données envoyées au menu : les amis et l'équipe"
 parent: "IUIDataModel"
 categorie: "Menus et interface"
 vtable: "0x1462D47D0"
@@ -9,12 +9,12 @@ vtable: "0x1462D47D0"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Menus et interface]]
 
-social + données + modèle
+Données envoyées au menu : les amis et l'équipe.
 
 - Vtable IDA : `0x1462D47D0`
 - Vtable Cheat Engine : `Project76Profile.exe+62D47D0`
 - Fonctions dans la vtable : environ 5
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« ns » + distributeur + menu + accepter + « offer »"
+role: "Action de l'interface : accepter une offre"
 parent: "modèle C++"
 categorie: "Menus et interface"
 vtable: "0x14634DE00"
@@ -10,12 +10,12 @@ aliases: ["nsVendingMenu::acceptOffer"]
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Menus et interface]]
 
-« ns » + distributeur + menu + accepter + « offer »
+Action de l'interface : accepter une offre.
 
 - Vtable IDA : `0x14634DE00`
 - Vtable Cheat Engine : `Project76Profile.exe+634DE00`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "comportement d'IA + survol + en cours + état"
+role: "Comportement de PNJ : vole sur place (état en cours)"
 parent: "BGSTypedItem<BGSProcedureHoverExecState>"
 categorie: "BGS"
 vtable: "0x146155700"
@@ -9,12 +9,12 @@ vtable: "0x146155700"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-comportement d'IA + survol + en cours + état
+Comportement de PNJ : vole sur place (état en cours).
 
 - Vtable IDA : `0x146155700`
 - Vtable Cheat Engine : `Project76Profile.exe+6155700`
 - Fonctions dans la vtable : environ 9
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

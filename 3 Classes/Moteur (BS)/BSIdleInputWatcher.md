@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "inactivité + entrée + « watcher »"
+role: "Voit si le joueur ne touche plus à rien"
 parent: "BSTSingletonSDM<BSIdleInputWatcher>"
 categorie: "Moteur (BS)"
 vtable: "0x1462482C0"
@@ -9,12 +9,12 @@ vtable: "0x1462482C0"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Moteur (BS)]]
 
-inactivité + entrée + « watcher »
+Voit si le joueur ne touche plus à rien.
 
 - Vtable IDA : `0x1462482C0`
 - Vtable Cheat Engine : `Project76Profile.exe+62482C0`
 - Fonctions dans la vtable : environ 1
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« dyn » + position + données"
+role: "Des positions de points qui changent, pour un visage par exemple"
 parent: "NiExtraData"
 categorie: "Graphismes"
 vtable: "0x146CCCD48"
@@ -9,12 +9,12 @@ vtable: "0x146CCCD48"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-« dyn » + position + données
+Des positions de points qui changent, pour un visage par exemple.
 
 - Vtable IDA : `0x146CCCD48`
 - Vtable Cheat Engine : `Project76Profile.exe+6CCCD48`
 - Fonctions dans la vtable : environ 50
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

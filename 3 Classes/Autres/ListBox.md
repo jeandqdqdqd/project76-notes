@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "liste + boîte"
+role: "Une liste dans un outil de test (supposé)"
 categorie: "Autres"
 vtable: "0x146218950"
 ---
@@ -8,12 +8,12 @@ vtable: "0x146218950"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-liste + boîte
+Une liste dans un outil de test (supposé).
 
 - Vtable IDA : `0x146218950`
 - Vtable Cheat Engine : `Project76Profile.exe+6218950`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

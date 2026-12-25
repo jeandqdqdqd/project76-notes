@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "actif/sur + liste + accepter"
+role: "Action de l'interface : valider un élément de la liste"
 parent: "TUIEventDispatcher<onListAccept>"
 categorie: "Autres"
 vtable: "0x146328E10"
@@ -9,12 +9,12 @@ vtable: "0x146328E10"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-actif/sur + liste + accepter
+Action de l'interface : valider un élément de la liste.
 
 - Vtable IDA : `0x146328E10`
 - Vtable Cheat Engine : `Project76Profile.exe+6328E10`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

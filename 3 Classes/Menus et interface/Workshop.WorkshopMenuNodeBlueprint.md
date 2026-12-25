@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "atelier + menu + nœud + plan"
+role: "Une case du menu de construction"
 parent: "Workshop::WorkshopMenuNode"
 categorie: "Menus et interface"
 vtable: "0x145F14118"
@@ -10,12 +10,12 @@ aliases: ["Workshop::WorkshopMenuNodeBlueprint"]
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Menus et interface]]
 
-atelier + menu + nœud + plan
+Une case du menu de construction.
 
 - Vtable IDA : `0x145F14118`
 - Vtable Cheat Engine : `Project76Profile.exe+5F14118`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« std » + « bad » + lancer"
+role: "Un type d'erreur de la bibliothèque C++"
 parent: "std::exception"
 categorie: "Autres"
 vtable: "0x145E41020"
@@ -10,12 +10,12 @@ aliases: ["std::bad_cast"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« std » + « bad » + lancer
+Un type d'erreur de la bibliothèque C++.
 
 - Vtable IDA : `0x145E41020`
 - Vtable Cheat Engine : `Project76Profile.exe+5E41020`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

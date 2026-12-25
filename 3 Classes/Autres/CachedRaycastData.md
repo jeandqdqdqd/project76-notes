@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« cached » + test de ligne de vue + données"
+role: "Garde les objets touchés par un rayon ou un test de contact"
 parent: "hkbSpatialQueryInterface"
 categorie: "Autres"
 vtable: "0x146196210"
@@ -9,12 +9,12 @@ vtable: "0x146196210"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« cached » + test de ligne de vue + données
+Garde les objets touchés par un rayon ou un test de contact.
 
 - Vtable IDA : `0x146196210`
 - Vtable Cheat Engine : `Project76Profile.exe+6196210`
 - Fonctions dans la vtable : environ 4
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

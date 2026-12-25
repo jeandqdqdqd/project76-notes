@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "joueur + connexion"
+role: "La connexion d'un joueur"
 parent: "BSTEventSink<EntityVisibilityChangeEvent>"
 categorie: "Joueur, PNJ et IA"
 vtable: "0x146394CE0"
@@ -9,12 +9,12 @@ vtable: "0x146394CE0"
 
 Système : [[PNJ et IA]] · Catégorie : [[Classes - Joueur, PNJ et IA]]
 
-joueur + connexion
+La connexion d'un joueur.
 
 - Vtable IDA : `0x146394CE0`
 - Vtable Cheat Engine : `Project76Profile.exe+6394CE0`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

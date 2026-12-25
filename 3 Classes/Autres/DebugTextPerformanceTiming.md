@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "test/débogage + texte + « performance » + durée"
+role: "Page de test à l'écran : les temps de calcul"
 parent: "IDebugTextPage"
 categorie: "Autres"
 vtable: "0x14620ADB8"
@@ -9,12 +9,12 @@ vtable: "0x14620ADB8"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-test/débogage + texte + « performance » + durée
+Page de test à l'écran : les temps de calcul.
 
 - Vtable IDA : `0x14620ADB8`
 - Vtable Cheat Engine : `Project76Profile.exe+620ADB8`
 - Fonctions dans la vtable : environ 4
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

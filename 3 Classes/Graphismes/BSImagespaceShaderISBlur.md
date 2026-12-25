@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« imagespace » + shader graphique + est + flou"
+role: "Effet d'image : le flou"
 parent: "BSImagespaceShaderPixel"
 categorie: "Graphismes"
 vtable: "0x146C9E868"
@@ -9,12 +9,12 @@ vtable: "0x146C9E868"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-« imagespace » + shader graphique + est + flou
+Effet d'image : le flou.
 
 - Vtable IDA : `0x146C9E868`
 - Vtable Cheat Engine : `Project76Profile.exe+6C9E868`
 - Fonctions dans la vtable : environ 17
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« ability » + atout + entrée"
+role: "Un atout qui donne une capacité"
 parent: "BGSPerkEntry"
 categorie: "BGS"
 vtable: "0x14602D6C8"
@@ -9,12 +9,12 @@ vtable: "0x14602D6C8"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-« ability » + atout + entrée
+Un atout qui donne une capacité.
 
 - Vtable IDA : `0x14602D6C8`
 - Vtable Cheat Engine : `Project76Profile.exe+602D6C8`
 - Fonctions dans la vtable : environ 16
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

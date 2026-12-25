@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« native » + terminal + fiche"
+role: "Un terminal géré par le code du jeu"
 parent: "BaseFormComponent"
 categorie: "BGS"
 vtable: "0x145E741B0"
@@ -9,12 +9,12 @@ vtable: "0x145E741B0"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-« native » + terminal + fiche
+Un terminal géré par le code du jeu.
 
 - Vtable IDA : `0x145E741B0`
 - Vtable Cheat Engine : `Project76Profile.exe+5E741B0`
 - Fonctions dans la vtable : environ 9
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

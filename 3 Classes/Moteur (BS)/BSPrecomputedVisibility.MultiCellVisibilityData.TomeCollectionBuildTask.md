@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« precomputed » + visibilité + « multi » + cellule du monde + données + « tome » + « collection » + construction + tâche"
+role: "Évite de dessiner ce qui n'est pas visible"
 parent: "IOTask"
 categorie: "Moteur (BS)"
 vtable: "0x146C64958"
@@ -10,12 +10,12 @@ aliases: ["BSPrecomputedVisibility::MultiCellVisibilityData::TomeCollectionBuild
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Moteur (BS)]]
 
-« precomputed » + visibilité + « multi » + cellule du monde + données + « tome » + « collection » + construction + tâche
+Évite de dessiner ce qui n'est pas visible.
 
 - Vtable IDA : `0x146C64958`
 - Vtable Cheat Engine : `Project76Profile.exe+6C64958`
 - Fonctions dans la vtable : environ 10
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

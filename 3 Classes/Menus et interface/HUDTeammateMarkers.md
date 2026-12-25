@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "affichage tête haute + coéquipier + marqueurs"
+role: "Affichage en jeu : les repères des équipiers"
 parent: "HUDComponentBase"
 categorie: "Menus et interface"
 vtable: "0x14631DFE8"
@@ -9,12 +9,12 @@ vtable: "0x14631DFE8"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Menus et interface]]
 
-affichage tête haute + coéquipier + marqueurs
+Affichage en jeu : les repères des équipiers.
 
 - Vtable IDA : `0x14631DFE8`
 - Vtable Cheat Engine : `Project76Profile.exe+631DFE8`
 - Fonctions dans la vtable : environ 8
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "fabrication + est + « provider »"
+role: "Action de l'interface : dire si une fabrication est en cours"
 parent: "IUIDataPayload"
 categorie: "Autres"
 vtable: "0x146330888"
@@ -9,12 +9,12 @@ vtable: "0x146330888"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-fabrication + est + « provider »
+Action de l'interface : dire si une fabrication est en cours.
 
 - Vtable IDA : `0x146330888`
 - Vtable Cheat Engine : `Project76Profile.exe+6330888`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

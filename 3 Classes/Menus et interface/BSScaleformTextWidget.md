@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« scaleform » + texte + « widget »"
+role: "Relie un menu Scaleform au jeu"
 parent: "IBSTextWidget"
 categorie: "Menus et interface"
 vtable: "0x146A67F18"
@@ -9,12 +9,12 @@ vtable: "0x146A67F18"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Menus et interface]]
 
-« scaleform » + texte + « widget »
+Relie un menu Scaleform au jeu.
 
 - Vtable IDA : `0x146A67F18`
 - Vtable Cheat Engine : `Project76Profile.exe+6A67F18`
 - Fonctions dans la vtable : environ 11
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

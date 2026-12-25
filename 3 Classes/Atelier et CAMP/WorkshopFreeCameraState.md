@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "atelier + libre + caméra + état"
+role: "La caméra libre de l'atelier"
 parent: "TESCameraState"
 categorie: "Atelier et CAMP"
 vtable: "0x14619D7C8"
@@ -9,12 +9,12 @@ vtable: "0x14619D7C8"
 
 Système : [[CAMP et atelier]] · Catégorie : [[Classes - Atelier et CAMP]]
 
-atelier + libre + caméra + état
+La caméra libre de l'atelier.
 
 - Vtable IDA : `0x14619D7C8`
 - Vtable Cheat Engine : `Project76Profile.exe+619D7C8`
 - Fonctions dans la vtable : environ 17
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

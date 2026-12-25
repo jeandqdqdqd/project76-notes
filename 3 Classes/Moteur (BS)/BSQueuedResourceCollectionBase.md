@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "en attente + ressource + « collection » + base"
+role: "Une liste de fichiers en attente de chargement"
 parent: "QueuedFile"
 categorie: "Moteur (BS)"
 vtable: "0x146A2F918"
@@ -9,12 +9,12 @@ vtable: "0x146A2F918"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Moteur (BS)]]
 
-en attente + ressource + « collection » + base
+Une liste de fichiers en attente de chargement.
 
 - Vtable IDA : `0x146A2F918`
 - Vtable Cheat Engine : `Project76Profile.exe+6A2F918`
 - Fonctions dans la vtable : environ 22
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

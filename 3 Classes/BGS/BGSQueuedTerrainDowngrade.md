@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "en attente + terrain + « downgrade »"
+role: "Charge un élément du monde sans bloquer le jeu"
 parent: "BGSQueuedTerrainUpdate"
 categorie: "BGS"
 vtable: "0x14617C138"
@@ -9,12 +9,12 @@ vtable: "0x14617C138"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-en attente + terrain + « downgrade »
+Charge un élément du monde sans bloquer le jeu.
 
 - Vtable IDA : `0x14617C138`
 - Vtable Cheat Engine : `Project76Profile.exe+617C138`
 - Fonctions dans la vtable : environ 6
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

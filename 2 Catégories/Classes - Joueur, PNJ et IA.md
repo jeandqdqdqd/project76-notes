@@ -8,146 +8,146 @@ Système : [[PNJ et IA]]
 
 143 éléments.
 
-- [[Actor.DefaultRagdollHandler|Actor::DefaultRagdollHandler]] : personnage + par défaut + « ragdoll » + gestion
-- [[Actor.InstantRagdollHandler|Actor::InstantRagdollHandler]] : personnage + « instant » + « ragdoll » + gestion
-- [[Actor.RagdollHandler|Actor::RagdollHandler]] : personnage + « ragdoll » + gestion
-- [[ActorBehaviorComponent]] : personnage + comportement + composant
-- [[ActorEquipManager]] : personnage + équiper + gestion
-- [[ActorKnowledge]] : personnage + « knowledge »
-- [[ActorMediator]] : personnage + « mediator »
-- [[ActorMotionComponent]] : personnage + mouvement + composant
-- [[ActorMover]] : personnage + « mover »
-- [[ActorPackageData]] : personnage + comportement d'IA + données
-- [[ActorPowerArmorWorkbenchComponent]] : personnage + puissance + armure + établi + composant
-- [[ActorsOverlay]] : personnages + superposition
-- [[ActorSpecialMutator]] : personnage + spécial + « mutator »
-- [[ActorsTab]] : personnages + onglet
-- [[ActorState]] : personnage + état
-- [[ActorTargetCheck]] : personnage + cible + vérification
-- [[ActorUtils.ArmorRatingVisitor|ActorUtils::ArmorRatingVisitor]] : personnage + outils + armure + note + parcours
-- [[ActorUtils.ArmorRatingVisitorBase|ActorUtils::ArmorRatingVisitorBase]] : personnage + outils + armure + note + parcours + base
-- [[ActorValueOwner]] : personnage + valeur + « owner »
-- [[AIProcess.PendingActorHeadData|AIProcess::PendingActorHeadData]] : IA + traitement + en attente + personnage + tête + données
-- [[BackgroundProcessThread]] : arrière-plan + traitement + fil d'exécution
-- [[bps.client.CharacterClient.CreateResult|bps::client::CharacterClient::CreateResult]] : « bps » + client + personnage + créer + résultat
-- [[bps.client.CharacterClient.DeleteResult|bps::client::CharacterClient::DeleteResult]] : « bps » + client + personnage + supprimer + résultat
-- [[bps.client.CharacterClient.ExistsResult|bps::client::CharacterClient::ExistsResult]] : « bps » + client + personnage + « exists » + résultat
-- [[bps.client.CharacterClient.ForkResult|bps::client::CharacterClient::ForkResult]] : « bps » + client + personnage + « fork » + résultat
-- [[bps.client.CharacterClient.GetResult|bps::client::CharacterClient::GetResult]] : « bps » + client + personnage + obtenir + résultat
-- [[bps.client.CharacterClient.ListResult|bps::client::CharacterClient::ListResult]] : « bps » + client + personnage + liste + résultat
-- [[BSChromiumBrowserProcess]] : « chromium » + navigateur + traitement
-- [[BSCullingProcess]] : suppression du non-visible + traitement
-- [[BSGeometryListCullingProcess]] : géométrie + liste + suppression du non-visible + traitement
-- [[BSImagespaceShaderProcessLowProbesInVoxelsCS]] : « imagespace » + shader graphique + traitement + bas + sonde + dans + « voxels » + « cs »
-- [[BSISoundDescriptorUtils.BSIPlaybackCharacteristics|BSISoundDescriptorUtils::BSIPlaybackCharacteristics]] : son + description + outils + « bsi » + « playback » + « characteristics »
-- [[BSISoundOutputModel.BSIAttenuationCharacteristics|BSISoundOutputModel::BSIAttenuationCharacteristics]] : son + sortie + modèle + « bsi » + « attenuation » + « characteristics »
-- [[BSModelDB.BSModelProcessor|BSModelDB::BSModelProcessor]] : modèle + « db » + « processor »
-- [[BSParabolicCullingProcess]] : « parabolic » + suppression du non-visible + traitement
-- [[BSPlayerDistanceCheckController]] : joueur + distance + vérification + contrôleur
-- [[BSPlayerEnableManager]] : joueur + activer + gestion
-- [[BSPlayerEnableManager.IDebugNameFunctor|BSPlayerEnableManager::IDebugNameFunctor]] : joueur + activer + gestion + test/débogage + nom + petite fonction
-- [[BSScript.IObjectProcessor|BSScript::IObjectProcessor]] : script + objet + « processor »
-- [[BSScript.LinkerProcessor|BSScript::LinkerProcessor]] : script + « linker » + « processor »
-- [[BSTEventDetail.IProcessor|BSTEventDetail::IProcessor]] : événement + « detail » + « processor »
-- [[CharacterCard_HoverCharacter]] : personnage + carte (atout) + survol
-- [[CharacterCollisionHandler]] : personnage + collision + gestion
-- [[CharacterEvent]] : personnage + événement
-- [[CharacterIdPayload]] : personnage + « id » + « payload »
-- [[CharacterManager]] : personnage + gestion
-- [[CharacterManager.CreateCharacterOperation|CharacterManager::CreateCharacterOperation]] : personnage + gestion + créer + « operation »
-- [[CharacterManager.DeleteCompleteCharacterOperation|CharacterManager::DeleteCompleteCharacterOperation]] : personnage + gestion + supprimer + terminé + « operation »
-- [[CharacterManager.DeleteFOWCharacterNoWorldOperation|CharacterManager::DeleteFOWCharacterNoWorldOperation]] : personnage + gestion + supprimer + « fow » + sans + monde + « operation »
-- [[CharacterManager.DeleteIncompleteCharacterOperation|CharacterManager::DeleteIncompleteCharacterOperation]] : personnage + gestion + supprimer + « incomplete » + « operation »
-- [[CharacterManager.ForkCharacterOperation|CharacterManager::ForkCharacterOperation]] : personnage + gestion + « fork » + « operation »
-- [[CharacterManager.GetCharacterListOperation|CharacterManager::GetCharacterListOperation]] : personnage + gestion + obtenir + liste + « operation »
-- [[CharacterManager.GetCharacterOperation|CharacterManager::GetCharacterOperation]] : personnage + gestion + obtenir + « operation »
-- [[CharacterManager.GetSelectedCharacterOperation|CharacterManager::GetSelectedCharacterOperation]] : personnage + gestion + obtenir + sélectionné + « operation »
-- [[CharacterManager.Operation|CharacterManager::Operation]] : personnage + gestion + « operation »
-- [[CharacterManager.ResetCharacterOperation|CharacterManager::ResetCharacterOperation]] : personnage + gestion + remise à zéro + « operation »
-- [[CharacterNameChangeMsg.PayloadInterface|CharacterNameChangeMsg::PayloadInterface]] : personnage + nom + changement + message + « payload » + « interface »
-- [[CharacterNameChangeMsg.RequestPayload|CharacterNameChangeMsg::RequestPayload]] : personnage + nom + changement + message + demande + « payload »
-- [[CharacterNameChangeMsg.ResponsePayload|CharacterNameChangeMsg::ResponsePayload]] : personnage + nom + changement + message + réponse + « payload »
-- [[CharacterSelection_DemandImage]] : personnage + sélection + « demand » + image
-- [[CharacterSelection_ImageLoad]] : personnage + sélection + image + chargement
-- [[CharacterSelection_ImageUnload]] : personnage + sélection + image + « unload »
-- [[CharacterSelection_SelectionChange]] : personnage + sélection + changement
-- [[ClientAuthPlayerMotionComponent]] : client + « auth » + joueur + mouvement + composant
-- [[CustomActorPackageData]] : personnalisé + personnage + comportement d'IA + données
-- [[DebugProcessMemoryProblemOverlay]] : test/débogage + traitement + mémoire + « problem » + superposition
-- [[DebugTextActor]] : test/débogage + texte + personnage
-- [[DebugTextCharacters]] : test/débogage + texte + personnage
-- [[DisableCharacterBumperHandler]] : désactiver + personnage + « bumper » + gestion
-- [[DisableCharacterPitchHandler]] : désactiver + personnage + inclinaison/hauteur du son + gestion
-- [[EnableCharacterBumperHandler]] : activer + personnage + « bumper » + gestion
-- [[EnableCharacterPitchHandler]] : activer + personnage + inclinaison/hauteur du son + gestion
-- [[FalloutWorlds_ReimportCharacter]] : « fallout » + monde + « reimport » + personnage
-- [[FalloutWorlds_UnlinkCharacterFromWorlds]] : « fallout » + monde + « unlink » + personnage + depuis
-- [[GameScript.AllPlayersEventHandler|GameScript::AllPlayersEventHandler]] : jeu + script + tout + joueurs + événement + gestion
-- [[GuardActorPackageData]] : garde + personnage + comportement d'IA + données
-- [[HighActorCuller]] : haut + personnage + « culler »
-- [[HighActorsTab]] : haut + personnages + onglet
-- [[IAITarget]] : « iai » + cible
-- [[IAIWorldLocation]] : « iai » + monde + lieu
-- [[IAIWorldLocationHandle]] : « iai » + monde + lieu + référence
-- [[ImGuiCharacterManager]] : « im » + interface + personnage + gestion
-- [[IPackageDataAIWorldLocationHandle]] : comportement d'IA + données + IA + monde + lieu + référence
-- [[iSelectedActorData]] : sélectionné + personnage + données
-- [[KillActorHandler]] : élimination + personnage + gestion
-- [[LowActorsTab]] : bas + personnages + onglet
-- [[MainSinks.CharacterCollisionMessagePlayerAdapter|MainSinks::CharacterCollisionMessagePlayerAdapter]] : principal + « sinks » + personnage + collision + message + joueur + « adapter »
-- [[MiddleHighActorsTab]] : « middle » + haut + personnages + onglet
-- [[MiddleLowActorsTab]] : « middle » + bas + personnages + onglet
-- [[MoviePlayer]] : « movie » + joueur
-- [[NiCullingProcess]] : suppression du non-visible + traitement
-- [[OnProcessedChallengeComplete]] : actif/sur + « processed » + défi + terminé
-- [[OnProcessedPurchaseCompleteEvent]] : actif/sur + « processed » + achat + terminé + événement
-- [[OnProcessedTrackedChallengeEvent]] : actif/sur + « processed » + « tracked » + défi + événement
-- [[PlayerArea]] : joueur + zone
-- [[PlayerBedEnterHandler]] : joueur + « bed » + entrée + gestion
-- [[PlayerCamera]] : joueur + caméra
-- [[PlayerCameraTransitionState]] : joueur + caméra + transition + état
-- [[PlayerChairEnterHandler]] : joueur + « chair » + entrée + gestion
-- [[PlayerConnection]] : joueur + connexion
-- [[PlayerControls]] : joueur + commandes
-- [[PlayerData]] : joueur + données
-- [[PlayerFastEquipSoundHandler]] : joueur + rapide + équiper + son + gestion
-- [[PlayerFurnitureExitHandler]] : joueur + meuble + sortie + gestion
-- [[PlayerInfo_ViewedChangePlayerIconPrompt]] : joueur + information + « viewed » + changement + icône + invite
-- [[PlayerInfo_ViewedChangePlayerIconTutorial]] : joueur + information + « viewed » + changement + icône + tutoriel
-- [[PlayerInputHandler]] : joueur + entrée + gestion
-- [[PlayerPrivateChallengeComponent]] : joueur + « private » + défi + composant
-- [[PlayerPrivateQuestComponent]] : joueur + « private » + quête + composant
-- [[PlayerPrivateStatsComponent]] : joueur + « private » + statistiques + composant
-- [[PlayerRegionState]] : joueur + région + état
-- [[PlayerSightedStateChangeHandler]] : joueur + au viseur + état + changement + gestion
-- [[PlayerSneakStateChangeHandler]] : joueur + discrétion + état + changement + gestion
-- [[PlayerTeam]] : joueur + équipe
-- [[PlayerTerminalEnterHandler]] : joueur + terminal + entrée + gestion
-- [[ProcessLists]] : traitement + liste
-- [[ProcessLists.GetActorsFilter|ProcessLists::GetActorsFilter]] : traitement + liste + obtenir + personnages + filtre
-- [[ProcessObjects]] : traitement + objets
-- [[ProcessObjects1]] : traitement + objets
-- [[ProcessObjects2]] : traitement + objets
-- [[ProcessObjects3]] : traitement + objets
-- [[ProcessObjects4]] : traitement + objets
-- [[ProcessObjectsDecals]] : traitement + objets + traces au mur/sol
-- [[ProcessObjectsDetached]] : traitement + objets + « detached »
-- [[ProcessObjectsFaceGen]] : traitement + objets + visage + génération
-- [[ProcessObjectsGrass]] : traitement + objets + herbe
-- [[ProcessObjectsLocal]] : traitement + objets + local
-- [[ProcessObjectsLOD]] : traitement + objets + détail à distance
-- [[QueuedActor]] : en attente + personnage
-- [[QueuedCharacter]] : en attente + personnage
-- [[QueuedPlayer]] : en attente + joueur
-- [[QuickPlayPlayerViewDataComponent]] : rapide + jouer + joueur + vue + données + composant
-- [[RemoteCharacterState.bhkRemoteCharacterState|RemoteCharacterState::bhkRemoteCharacterState]] : distant + personnage + état + « bhk »
-- [[RemoteCharacterState.Climbing|RemoteCharacterState::Climbing]] : distant + personnage + état + « climbing »
-- [[RemoteCharacterState.Floating|RemoteCharacterState::Floating]] : distant + personnage + état + flottant
-- [[RemoteCharacterState.Flying|RemoteCharacterState::Flying]] : distant + personnage + état + en vol
-- [[RemoteCharacterState.InAir|RemoteCharacterState::InAir]] : distant + personnage + état + dans + « air »
-- [[RemoteCharacterState.Jumping|RemoteCharacterState::Jumping]] : distant + personnage + état + « jumping »
-- [[RemoteCharacterState.OnGround|RemoteCharacterState::OnGround]] : distant + personnage + état + actif/sur + sol
-- [[RemoteCharacterState.Swimming|RemoteCharacterState::Swimming]] : distant + personnage + état + nage
-- [[RemotePlayerListener]] : distant + joueur + écoute
-- [[SocialData_UpdateRecentPlayers]] : social + données + mise à jour + « recent » + joueurs
-- [[WorldData_OpenCharacterCreation]] : monde + données + ouvrir + personnage + création
+- [[Actor.DefaultRagdollHandler|Actor::DefaultRagdollHandler]] : Réagit à : le passage en ragdoll
+- [[Actor.InstantRagdollHandler|Actor::InstantRagdollHandler]] : Réagit à : le passage en ragdoll
+- [[Actor.RagdollHandler|Actor::RagdollHandler]] : Réagit à : le passage en ragdoll
+- [[ActorBehaviorComponent]] : Une partie des données d'un objet, partagée ou mise à jour par le réseau
+- [[ActorEquipManager]] : Équipe et retire les objets
+- [[ActorKnowledge]] : Ce qu'un personnage sait d'un autre : vu, entendu, ennemi
+- [[ActorMediator]] : Fait le lien entre une action demandée et l'animation du personnage
+- [[ActorMotionComponent]] : Une partie des données d'un objet, partagée ou mise à jour par le réseau
+- [[ActorMover]] : Déplace un personnage
+- [[ActorPackageData]] : Les données d'un comportement de PNJ
+- [[ActorPowerArmorWorkbenchComponent]] : Une partie des données d'un objet, partagée ou mise à jour par le réseau
+- [[ActorsOverlay]] : Affiche des informations de test à l'écran
+- [[ActorSpecialMutator]] : Change les points S.P.E.C.I.A.L. d'un personnage
+- [[ActorsTab]] : Affiche des informations de test à l'écran
+- [[ActorState]] : L'état d'un personnage : debout, assis, vivant, en discrétion, arme sortie
+- [[ActorTargetCheck]] : Vérifie si une cible convient
+- [[ActorUtils.ArmorRatingVisitor|ActorUtils::ArmorRatingVisitor]] : Compare des équipements pour choisir le meilleur
+- [[ActorUtils.ArmorRatingVisitorBase|ActorUtils::ArmorRatingVisitorBase]] : Compare des équipements pour choisir le meilleur
+- [[ActorValueOwner]] : Donne accès aux statistiques d'un personnage : vie, PA, résistances
+- [[AIProcess.PendingActorHeadData|AIProcess::PendingActorHeadData]] : Le visage d'un PNJ en attente de chargement
+- [[BackgroundProcessThread]] : Calcule des tâches en arrière-plan
+- [[bps.client.CharacterClient.CreateResult|bps::client::CharacterClient::CreateResult]] : Réponse du service des personnages de Bethesda
+- [[bps.client.CharacterClient.DeleteResult|bps::client::CharacterClient::DeleteResult]] : Réponse du service des personnages de Bethesda
+- [[bps.client.CharacterClient.ExistsResult|bps::client::CharacterClient::ExistsResult]] : Réponse du service des personnages de Bethesda
+- [[bps.client.CharacterClient.ForkResult|bps::client::CharacterClient::ForkResult]] : Réponse du service des personnages de Bethesda
+- [[bps.client.CharacterClient.GetResult|bps::client::CharacterClient::GetResult]] : Réponse du service des personnages de Bethesda
+- [[bps.client.CharacterClient.ListResult|bps::client::CharacterClient::ListResult]] : Réponse du service des personnages de Bethesda
+- [[BSChromiumBrowserProcess]] : Gère le navigateur web intégré
+- [[BSCullingProcess]] : Évite de dessiner ce qui n'est pas visible
+- [[BSGeometryListCullingProcess]] : Un maillage à afficher, ou ses données
+- [[BSImagespaceShaderProcessLowProbesInVoxelsCS]] : Effet d'image : la lumière indirecte
+- [[BSISoundDescriptorUtils.BSIPlaybackCharacteristics|BSISoundDescriptorUtils::BSIPlaybackCharacteristics]] : Une partie du système de son
+- [[BSISoundOutputModel.BSIAttenuationCharacteristics|BSISoundOutputModel::BSIAttenuationCharacteristics]] : Une partie du système de son
+- [[BSModelDB.BSModelProcessor|BSModelDB::BSModelProcessor]] : Charge des modèles 3D
+- [[BSParabolicCullingProcess]] : Évite de dessiner ce qui n'est pas visible
+- [[BSPlayerDistanceCheckController]] : Anime une partie d'un modèle
+- [[BSPlayerEnableManager]] : Bloque ou permet des actions du joueur : bouger, se battre, ouvrir un menu
+- [[BSPlayerEnableManager.IDebugNameFunctor|BSPlayerEnableManager::IDebugNameFunctor]] : Bloque ou permet des actions du joueur : bouger, se battre, ouvrir un menu
+- [[BSScript.IObjectProcessor|BSScript::IObjectProcessor]] : Une partie de la machine qui exécute les scripts Papyrus
+- [[BSScript.LinkerProcessor|BSScript::LinkerProcessor]] : Une partie de la machine qui exécute les scripts Papyrus
+- [[BSTEventDetail.IProcessor|BSTEventDetail::IProcessor]] : Transmet des événements, ou gère des listes, dans le moteur
+- [[CharacterCard_HoverCharacter]] : Action de l'interface : choisir ou survoler un personnage
+- [[CharacterCollisionHandler]] : Réagit à : le choc avec un personnage
+- [[CharacterEvent]] : Un événement lié à un personnage
+- [[CharacterIdPayload]] : Le numéro du personnage choisi dans l'interface
+- [[CharacterManager]] : Gère les personnages du compte : créer, choisir, supprimer
+- [[CharacterManager.CreateCharacterOperation|CharacterManager::CreateCharacterOperation]] : Une action sur les personnages du compte : créer, copier, lister, supprimer
+- [[CharacterManager.DeleteCompleteCharacterOperation|CharacterManager::DeleteCompleteCharacterOperation]] : Une action sur les personnages du compte : créer, copier, lister, supprimer
+- [[CharacterManager.DeleteFOWCharacterNoWorldOperation|CharacterManager::DeleteFOWCharacterNoWorldOperation]] : Une action sur les personnages du compte : créer, copier, lister, supprimer
+- [[CharacterManager.DeleteIncompleteCharacterOperation|CharacterManager::DeleteIncompleteCharacterOperation]] : Une action sur les personnages du compte : créer, copier, lister, supprimer
+- [[CharacterManager.ForkCharacterOperation|CharacterManager::ForkCharacterOperation]] : Une action sur les personnages du compte : créer, copier, lister, supprimer
+- [[CharacterManager.GetCharacterListOperation|CharacterManager::GetCharacterListOperation]] : Une action sur les personnages du compte : créer, copier, lister, supprimer
+- [[CharacterManager.GetCharacterOperation|CharacterManager::GetCharacterOperation]] : Une action sur les personnages du compte : créer, copier, lister, supprimer
+- [[CharacterManager.GetSelectedCharacterOperation|CharacterManager::GetSelectedCharacterOperation]] : Une action sur les personnages du compte : créer, copier, lister, supprimer
+- [[CharacterManager.Operation|CharacterManager::Operation]] : Une action sur les personnages du compte
+- [[CharacterManager.ResetCharacterOperation|CharacterManager::ResetCharacterOperation]] : Une action sur les personnages du compte : créer, copier, lister, supprimer
+- [[CharacterNameChangeMsg.PayloadInterface|CharacterNameChangeMsg::PayloadInterface]] : Une demande de changement de nom de personnage, ou sa réponse
+- [[CharacterNameChangeMsg.RequestPayload|CharacterNameChangeMsg::RequestPayload]] : Une demande de changement de nom de personnage, ou sa réponse
+- [[CharacterNameChangeMsg.ResponsePayload|CharacterNameChangeMsg::ResponsePayload]] : Une demande de changement de nom de personnage, ou sa réponse
+- [[CharacterSelection_DemandImage]] : Action de l'interface : charger ou retirer l'image d'un personnage
+- [[CharacterSelection_ImageLoad]] : Action de l'interface : charger ou retirer l'image d'un personnage
+- [[CharacterSelection_ImageUnload]] : Action de l'interface : charger ou retirer l'image d'un personnage
+- [[CharacterSelection_SelectionChange]] : Action de l'interface : choisir ou survoler un personnage
+- [[ClientAuthPlayerMotionComponent]] : Une partie des données d'un objet, partagée ou mise à jour par le réseau
+- [[CustomActorPackageData]] : Les données d'un comportement de PNJ
+- [[DebugProcessMemoryProblemOverlay]] : Affiche des informations de test à l'écran
+- [[DebugTextActor]] : Page de test à l'écran : les personnages
+- [[DebugTextCharacters]] : Page de test à l'écran : les personnages
+- [[DisableCharacterBumperHandler]] : Réagit à : la zone qui pousse les autres personnages
+- [[DisableCharacterPitchHandler]] : Réagit à : l'inclinaison du personnage
+- [[EnableCharacterBumperHandler]] : Réagit à : la zone qui pousse les autres personnages
+- [[EnableCharacterPitchHandler]] : Réagit à : l'inclinaison du personnage
+- [[FalloutWorlds_ReimportCharacter]] : Action de l'interface : copier à nouveau un personnage dans Fallout Worlds
+- [[FalloutWorlds_UnlinkCharacterFromWorlds]] : Action de l'interface : séparer un personnage de Fallout Worlds
+- [[GameScript.AllPlayersEventHandler|GameScript::AllPlayersEventHandler]] : Prévient les scripts Papyrus d'un événement qui concerne tous les joueurs
+- [[GuardActorPackageData]] : Les données d'un comportement de PNJ
+- [[HighActorCuller]] : Limite le nombre de PNJ calculés en détail
+- [[HighActorsTab]] : Affiche des informations de test à l'écran
+- [[IAITarget]] : Une cible pour l'IA
+- [[IAIWorldLocation]] : Un lieu utilisé par l'IA : point, zone ou intérieur
+- [[IAIWorldLocationHandle]] : Un lieu utilisé par l'IA : point, zone ou intérieur
+- [[ImGuiCharacterManager]] : Une fenêtre de test des développeurs (ImGui)
+- [[IPackageDataAIWorldLocationHandle]] : Une partie des comportements automatiques des PNJ
+- [[iSelectedActorData]] : Les données d'un joueur ou du personnage choisi
+- [[KillActorHandler]] : Réagit à : la mort d'un personnage
+- [[LowActorsTab]] : Affiche des informations de test à l'écran
+- [[MainSinks.CharacterCollisionMessagePlayerAdapter|MainSinks::CharacterCollisionMessagePlayerAdapter]] : Est prévenu d'une collision
+- [[MiddleHighActorsTab]] : Affiche des informations de test à l'écran
+- [[MiddleLowActorsTab]] : Affiche des informations de test à l'écran
+- [[MoviePlayer]] : Lit une vidéo
+- [[NiCullingProcess]] : Moteur graphique : le tri de ce qui est visible par la caméra
+- [[OnProcessedChallengeComplete]] : Action de l'interface : suivre un défi ou signaler sa réussite
+- [[OnProcessedPurchaseCompleteEvent]] : Action de l'interface : signaler un achat terminé
+- [[OnProcessedTrackedChallengeEvent]] : Action de l'interface : suivre un défi ou signaler sa réussite
+- [[PlayerArea]] : La zone où se trouve le joueur
+- [[PlayerBedEnterHandler]] : Réagit à : l'entrée dans un lit
+- [[PlayerCamera]] : La caméra du joueur, et son mode en cours
+- [[PlayerCameraTransitionState]] : La caméra pendant un changement de vue
+- [[PlayerChairEnterHandler]] : Réagit à : le fait de s'asseoir
+- [[PlayerConnection]] : La connexion d'un joueur
+- [[PlayerControls]] : Lit les commandes du joueur
+- [[PlayerData]] : Les données d'un joueur ou du personnage choisi
+- [[PlayerFastEquipSoundHandler]] : Réagit à : le son d'équipement rapide
+- [[PlayerFurnitureExitHandler]] : Réagit à : la sortie d'un meuble
+- [[PlayerInfo_ViewedChangePlayerIconPrompt]] : Action de l'interface : retenir qu'une aide a été vue
+- [[PlayerInfo_ViewedChangePlayerIconTutorial]] : Action de l'interface : retenir qu'une aide a été vue
+- [[PlayerInputHandler]] : La base des actions liées à une touche
+- [[PlayerPrivateChallengeComponent]] : Une partie des données d'un objet, partagée ou mise à jour par le réseau
+- [[PlayerPrivateQuestComponent]] : Une partie des données d'un objet, partagée ou mise à jour par le réseau
+- [[PlayerPrivateStatsComponent]] : Une partie des données d'un objet, partagée ou mise à jour par le réseau
+- [[PlayerRegionState]] : La zone où se trouve le joueur
+- [[PlayerSightedStateChangeHandler]] : Réagit quand cet état change : la visée du joueur
+- [[PlayerSneakStateChangeHandler]] : Réagit quand cet état change : la discrétion du joueur
+- [[PlayerTeam]] : L'équipe du joueur
+- [[PlayerTerminalEnterHandler]] : Réagit à : l'arrivée devant un terminal
+- [[ProcessLists]] : La liste de tous les PNJ actifs, triés par distance et importance
+- [[ProcessLists.GetActorsFilter|ProcessLists::GetActorsFilter]] : Choisit quels personnages garder dans une recherche
+- [[ProcessObjects]] : Prépare les objets à charger ou à afficher
+- [[ProcessObjects1]] : Prépare les objets à charger ou à afficher
+- [[ProcessObjects2]] : Prépare les objets à charger ou à afficher
+- [[ProcessObjects3]] : Prépare les objets à charger ou à afficher
+- [[ProcessObjects4]] : Prépare les objets à charger ou à afficher
+- [[ProcessObjectsDecals]] : Une trace sur une surface : sang, impact
+- [[ProcessObjectsDetached]] : Prépare les objets à charger ou à afficher
+- [[ProcessObjectsFaceGen]] : Construit ou anime le visage d'un personnage
+- [[ProcessObjectsGrass]] : Prépare les objets à charger ou à afficher
+- [[ProcessObjectsLocal]] : Prépare les objets à charger ou à afficher
+- [[ProcessObjectsLOD]] : Prépare les objets à charger ou à afficher
+- [[QueuedActor]] : Charge un élément du monde sans bloquer le jeu
+- [[QueuedCharacter]] : Charge un élément du monde sans bloquer le jeu
+- [[QueuedPlayer]] : Charge un élément du monde sans bloquer le jeu
+- [[QuickPlayPlayerViewDataComponent]] : Les données d'une partie en jeu rapide
+- [[RemoteCharacterState.bhkRemoteCharacterState|RemoteCharacterState::bhkRemoteCharacterState]] : L'état physique d'un autre joueur : au sol, en l'air, nage…
+- [[RemoteCharacterState.Climbing|RemoteCharacterState::Climbing]] : L'état physique d'un autre joueur : au sol, en l'air, nage…
+- [[RemoteCharacterState.Floating|RemoteCharacterState::Floating]] : L'état physique d'un autre joueur : au sol, en l'air, nage…
+- [[RemoteCharacterState.Flying|RemoteCharacterState::Flying]] : L'état physique d'un autre joueur : au sol, en l'air, nage…
+- [[RemoteCharacterState.InAir|RemoteCharacterState::InAir]] : L'état physique d'un autre joueur : au sol, en l'air, nage…
+- [[RemoteCharacterState.Jumping|RemoteCharacterState::Jumping]] : L'état physique d'un autre joueur : au sol, en l'air, nage…
+- [[RemoteCharacterState.OnGround|RemoteCharacterState::OnGround]] : L'état physique d'un autre joueur : au sol, en l'air, nage…
+- [[RemoteCharacterState.Swimming|RemoteCharacterState::Swimming]] : L'état physique d'un autre joueur : au sol, en l'air, nage…
+- [[RemotePlayerListener]] : Est prévenu de ce que fait un autre joueur
+- [[SocialData_UpdateRecentPlayers]] : Action de l'interface : mettre à jour les joueurs récents
+- [[WorldData_OpenCharacterCreation]] : Action de l'interface : ouvrir la création de personnage

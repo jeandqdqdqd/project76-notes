@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "particule + « row » + base"
+role: "Une ligne de la liste de test des particules"
 categorie: "Graphismes"
 vtable: "0x146220440"
 ---
@@ -8,12 +8,12 @@ vtable: "0x146220440"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-particule + « row » + base
+Une ligne de la liste de test des particules.
 
 - Vtable IDA : `0x146220440`
 - Vtable Cheat Engine : `Project76Profile.exe+6220440`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

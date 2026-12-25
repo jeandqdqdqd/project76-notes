@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« sys » + sphère + « emitter »"
+role: "L'endroit d'où sortent les particules, ou sa vitesse et son angle"
 parent: "NiPSysVolumeEmitter"
 categorie: "Graphismes"
 vtable: "0x146CEA8B0"
@@ -9,12 +9,12 @@ vtable: "0x146CEA8B0"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-« sys » + sphère + « emitter »
+L'endroit d'où sortent les particules, ou sa vitesse et son angle.
 
 - Vtable IDA : `0x146CEA8B0`
 - Vtable Cheat Engine : `Project76Profile.exe+6CEA8B0`
 - Fonctions dans la vtable : environ 57
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

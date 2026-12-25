@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "dynamique + triangle + forme"
+role: "Un maillage à afficher, ou ses données"
 parent: "BSTriShape"
 categorie: "Graphismes"
 vtable: "0x146CCD1E0"
@@ -9,12 +9,12 @@ vtable: "0x146CCD1E0"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-dynamique + triangle + forme
+Un maillage à afficher, ou ses données.
 
 - Vtable IDA : `0x146CCD1E0`
 - Vtable Cheat Engine : `Project76Profile.exe+6CCD1E0`
 - Fonctions dans la vtable : environ 74
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

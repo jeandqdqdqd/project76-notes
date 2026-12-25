@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« sys » + modèle 3D + mise à jour + modificateur"
+role: "Met à jour les particules à chaque image"
 parent: "NiPSysModifier"
 categorie: "Graphismes"
 vtable: "0x146CDFB50"
@@ -9,12 +9,12 @@ vtable: "0x146CDFB50"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-« sys » + modèle 3D + mise à jour + modificateur
+Met à jour les particules à chaque image.
 
 - Vtable IDA : `0x146CDFB50`
 - Vtable Cheat Engine : `Project76Profile.exe+6CDFB50`
 - Fonctions dans la vtable : environ 51
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

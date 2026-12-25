@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« middle » + bas + personnages + onglet"
+role: "Affiche des informations de test à l'écran"
 parent: "ActorsTab"
 categorie: "Joueur, PNJ et IA"
 vtable: "0x14621A350"
@@ -9,12 +9,12 @@ vtable: "0x14621A350"
 
 Système : [[PNJ et IA]] · Catégorie : [[Classes - Joueur, PNJ et IA]]
 
-« middle » + bas + personnages + onglet
+Affiche des informations de test à l'écran.
 
 - Vtable IDA : `0x14621A350`
 - Vtable Cheat Engine : `Project76Profile.exe+621A350`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

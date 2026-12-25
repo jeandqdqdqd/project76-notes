@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "shader graphique + « property » + pour + « each » + parcours"
+role: "Un shader, ou ses réglages d'affichage"
 categorie: "Graphismes"
 vtable: "0x145E6DFA0"
 aliases: ["BSShaderProperty::ForEachVisitor"]
@@ -9,12 +9,12 @@ aliases: ["BSShaderProperty::ForEachVisitor"]
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-shader graphique + « property » + pour + « each » + parcours
+Un shader, ou ses réglages d'affichage.
 
 - Vtable IDA : `0x145E6DFA0`
 - Vtable Cheat Engine : `Project76Profile.exe+5E6DFA0`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

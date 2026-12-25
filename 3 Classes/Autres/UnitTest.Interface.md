@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« unit » + test + « interface »"
+role: "Une classe de test : elle ne sert pas au jeu"
 parent: "hkReferencedObject"
 categorie: "Autres"
 vtable: "0x1467EAE88"
@@ -10,12 +10,12 @@ aliases: ["UnitTest::Interface"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« unit » + test + « interface »
+Une classe de test : elle ne sert pas au jeu.
 
 - Vtable IDA : `0x1467EAE88`
 - Vtable Cheat Engine : `Project76Profile.exe+67EAE88`
 - Fonctions dans la vtable : environ 4
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

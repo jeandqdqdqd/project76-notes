@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "chargement + menu"
+role: "Menu : l'écran de chargement"
 parent: "GameMenuBase"
 categorie: "Menus et interface"
 vtable: "0x146583850"
@@ -9,12 +9,12 @@ vtable: "0x146583850"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Menus et interface]]
 
-chargement + menu
+Menu : l'écran de chargement.
 
 - Vtable IDA : `0x146583850`
 - Vtable Cheat Engine : `Project76Profile.exe+6583850`
 - Fonctions dans la vtable : environ 23
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

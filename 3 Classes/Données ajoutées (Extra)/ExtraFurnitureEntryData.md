@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "donnée ajoutée + meuble + entrée + données"
+role: "Donnée ajoutée à un objet : la façon d'entrer dans le meuble"
 parent: "BSExtraData"
 categorie: "Données ajoutées (Extra)"
 vtable: "0x145EA7288"
@@ -9,12 +9,12 @@ vtable: "0x145EA7288"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - Données ajoutées (Extra)]]
 
-donnée ajoutée + meuble + entrée + données
+Donnée ajoutée à un objet : la façon d'entrer dans le meuble.
 
 - Vtable IDA : `0x145EA7288`
 - Vtable Cheat Engine : `Project76Profile.exe+5EA7288`
 - Fonctions dans la vtable : environ 8
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

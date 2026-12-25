@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "quête + déplacement + demande"
+role: "Cherche le chemin vers une cible de quête"
 parent: "BSPathingRequest"
 categorie: "Déplacements"
 vtable: "0x145F25410"
@@ -9,12 +9,12 @@ vtable: "0x145F25410"
 
 Système : [[Déplacements et téléportation]] · Catégorie : [[Classes - Déplacements]]
 
-quête + déplacement + demande
+Cherche le chemin vers une cible de quête.
 
 - Vtable IDA : `0x145F25410`
 - Vtable Cheat Engine : `Project76Profile.exe+5F25410`
 - Fonctions dans la vtable : environ 13
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

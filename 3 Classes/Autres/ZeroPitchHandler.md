@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« zero » + inclinaison/hauteur du son + gestion"
+role: "Réagit à : l'inclinaison du corps"
 parent: "IHandlerFunctor<Actor>"
 categorie: "Autres"
 vtable: "0x1464E3008"
@@ -9,12 +9,12 @@ vtable: "0x1464E3008"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« zero » + inclinaison/hauteur du son + gestion
+Réagit à : l'inclinaison du corps.
 
 - Vtable IDA : `0x1464E3008`
 - Vtable Cheat Engine : `Project76Profile.exe+64E3008`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

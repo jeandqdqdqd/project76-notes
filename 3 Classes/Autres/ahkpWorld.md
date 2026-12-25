@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« ahkp » + monde"
+role: "L'ancienne physique Havok, gardée pour lire de vieux fichiers"
 parent: "hkpWorld"
 categorie: "Autres"
 vtable: "0x14678AD58"
@@ -9,12 +9,12 @@ vtable: "0x14678AD58"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« ahkp » + monde
+L'ancienne physique Havok, gardée pour lire de vieux fichiers.
 
 - Vtable IDA : `0x14678AD58`
 - Vtable Cheat Engine : `Project76Profile.exe+678AD58`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "musique + type"
+role: "Une ambiance musicale (MUSC)"
 parent: "TESForm"
 categorie: "BGS"
 vtable: "0x145FDD770"
@@ -9,12 +9,12 @@ vtable: "0x145FDD770"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-musique + type
+Une ambiance musicale (MUSC).
 
 - Vtable IDA : `0x145FDD770`
 - Vtable Cheat Engine : `Project76Profile.exe+5FDD770`
 - Fonctions dans la vtable : environ 90
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

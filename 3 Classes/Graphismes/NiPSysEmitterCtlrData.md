@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« sys » + « emitter » + « ctlr » + données"
+role: "Moteur graphique : les valeurs d'une animation ou d'un modèle"
 parent: "NiObject"
 categorie: "Graphismes"
 vtable: "0x146CE3EC8"
@@ -9,12 +9,12 @@ vtable: "0x146CE3EC8"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-« sys » + « emitter » + « ctlr » + données
+Moteur graphique : les valeurs d'une animation ou d'un modèle.
 
 - Vtable IDA : `0x146CE3EC8`
 - Vtable Cheat Engine : `Project76Profile.exe+6CE3EC8`
 - Fonctions dans la vtable : environ 46
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

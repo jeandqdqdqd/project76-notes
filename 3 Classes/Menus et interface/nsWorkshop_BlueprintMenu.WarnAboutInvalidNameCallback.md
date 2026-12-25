@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« ns » + atelier + plan + menu + avertissement + « about » + non valable + nom + rappel"
+role: "Réponse du joueur à un message : corriger un nom refusé"
 parent: "IMessageBoxCallback"
 categorie: "Menus et interface"
 vtable: "0x14635CE88"
@@ -10,12 +10,12 @@ aliases: ["nsWorkshop_BlueprintMenu::WarnAboutInvalidNameCallback"]
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Menus et interface]]
 
-« ns » + atelier + plan + menu + avertissement + « about » + non valable + nom + rappel
+Réponse du joueur à un message : corriger un nom refusé.
 
 - Vtable IDA : `0x14635CE88`
 - Vtable Cheat Engine : `Project76Profile.exe+635CE88`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

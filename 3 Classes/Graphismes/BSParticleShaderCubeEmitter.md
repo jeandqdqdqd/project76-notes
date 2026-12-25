@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "particule + shader graphique + « cube » + « emitter »"
+role: "L'endroit d'où sortent les particules, ou sa vitesse et son angle"
 parent: "BSParticleShaderEmitter"
 categorie: "Graphismes"
 vtable: "0x145F960E8"
@@ -9,12 +9,12 @@ vtable: "0x145F960E8"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-particule + shader graphique + « cube » + « emitter »
+L'endroit d'où sortent les particules, ou sa vitesse et son angle.
 
 - Vtable IDA : `0x145F960E8`
 - Vtable Cheat Engine : `Project76Profile.exe+5F960E8`
 - Fonctions dans la vtable : environ 4
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

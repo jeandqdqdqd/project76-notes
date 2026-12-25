@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "recyclage/ferraille + « heap »"
+role: "Gère la mémoire du jeu"
 parent: "IMemoryStore"
 categorie: "Autres"
 vtable: "0x14688EAD0"
@@ -9,12 +9,12 @@ vtable: "0x14688EAD0"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-recyclage/ferraille + « heap »
+Gère la mémoire du jeu.
 
 - Vtable IDA : `0x14688EAD0`
 - Vtable Cheat Engine : `Project76Profile.exe+688EAD0`
 - Fonctions dans la vtable : environ 7
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

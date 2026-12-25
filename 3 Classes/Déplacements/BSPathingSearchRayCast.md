@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "déplacement + recherche + rayon + lancer"
+role: "Cherche un endroit d'où voir la cible"
 categorie: "Déplacements"
 vtable: "0x146C1B578"
 ---
@@ -8,12 +8,12 @@ vtable: "0x146C1B578"
 
 Système : [[Déplacements et téléportation]] · Catégorie : [[Classes - Déplacements]]
 
-déplacement + recherche + rayon + lancer
+Cherche un endroit d'où voir la cible.
 
 - Vtable IDA : `0x146C1B578`
 - Vtable Cheat Engine : `Project76Profile.exe+6C1B578`
 - Fonctions dans la vtable : environ 1
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« dummy » + IA + « driver »"
+role: "Une partie du système d'animation"
 parent: "hkbAiDriver"
 categorie: "Autres"
 vtable: "0x146879810"
@@ -9,12 +9,12 @@ vtable: "0x146879810"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« dummy » + IA + « driver »
+Une partie du système d'animation.
 
 - Vtable IDA : `0x146879810`
 - Vtable Cheat Engine : `Project76Profile.exe+6879810`
 - Fonctions dans la vtable : environ 5
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

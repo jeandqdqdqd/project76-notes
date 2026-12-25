@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "atelier + donnée ajoutée + données"
+role: "Donnée ajoutée à un objet : ses informations d'atelier"
 parent: "BSExtraData"
 categorie: "Données ajoutées (Extra)"
 vtable: "0x145E9C5A8"
@@ -10,12 +10,12 @@ aliases: ["Workshop::ExtraData"]
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - Données ajoutées (Extra)]]
 
-atelier + donnée ajoutée + données
+Donnée ajoutée à un objet : ses informations d'atelier.
 
 - Vtable IDA : `0x145E9C5A8`
 - Vtable Cheat Engine : `Project76Profile.exe+5E9C5A8`
 - Fonctions dans la vtable : environ 8
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "interface + données + vers + flash"
+role: "Transporte des données entre le jeu et les menus"
 parent: "UIDataShuttle"
 categorie: "Autres"
 vtable: "0x14617F210"
@@ -9,12 +9,12 @@ vtable: "0x14617F210"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-interface + données + vers + flash
+Transporte des données entre le jeu et les menus.
 
 - Vtable IDA : `0x14617F210`
 - Vtable Cheat Engine : `Project76Profile.exe+617F210`
 - Fonctions dans la vtable : environ 18
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

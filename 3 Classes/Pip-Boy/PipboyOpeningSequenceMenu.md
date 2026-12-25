@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "Pip-Boy + « opening » + « sequence » + menu"
+role: "Menu : la séquence d'ouverture du Pip-Boy"
 parent: "GenericMenu"
 categorie: "Pip-Boy"
 vtable: "0x146333038"
@@ -9,12 +9,12 @@ vtable: "0x146333038"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Pip-Boy]]
 
-Pip-Boy + « opening » + « sequence » + menu
+Menu : la séquence d'ouverture du Pip-Boy.
 
 - Vtable IDA : `0x146333038`
 - Vtable Cheat Engine : `Project76Profile.exe+6333038`
 - Fonctions dans la vtable : environ 24
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

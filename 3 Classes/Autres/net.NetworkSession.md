@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "réseau + session"
+role: "Une connexion au serveur"
 categorie: "Autres"
 vtable: "0x146CF48F0"
 aliases: ["net::NetworkSession"]
@@ -9,12 +9,12 @@ aliases: ["net::NetworkSession"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-réseau + session
+Une connexion au serveur.
 
 - Vtable IDA : `0x146CF48F0`
 - Vtable Cheat Engine : `Project76Profile.exe+6CF48F0`
 - Fonctions dans la vtable : environ 5
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

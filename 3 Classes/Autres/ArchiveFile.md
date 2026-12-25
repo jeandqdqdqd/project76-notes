@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "archive + fichier"
+role: "Un fichier dans une archive du jeu"
 parent: "BSFile"
 categorie: "Autres"
 vtable: "0x146CAF2F8"
@@ -9,12 +9,12 @@ vtable: "0x146CAF2F8"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-archive + fichier
+Un fichier dans une archive du jeu.
 
 - Vtable IDA : `0x146CAF2F8`
 - Vtable Cheat Engine : `Project76Profile.exe+6CAF2F8`
 - Fonctions dans la vtable : environ 18
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

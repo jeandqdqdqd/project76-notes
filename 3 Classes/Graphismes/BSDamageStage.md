@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "dégâts + « stage »"
+role: "Une étape de dégâts sur un modèle 3D"
 parent: "BSRangeNode"
 categorie: "Graphismes"
 vtable: "0x146A38B88"
@@ -9,12 +9,12 @@ vtable: "0x146A38B88"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-dégâts + « stage »
+Une étape de dégâts sur un modèle 3D.
 
 - Vtable IDA : `0x146A38B88`
 - Vtable Cheat Engine : `Project76Profile.exe+6A38B88`
 - Fonctions dans la vtable : environ 76
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

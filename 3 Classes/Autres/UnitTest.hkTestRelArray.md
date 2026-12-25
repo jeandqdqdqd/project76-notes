@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« unit » + test + « hk » + « rel » + tableau"
+role: "Une classe de test : elle ne sert pas au jeu"
 parent: "hkReferencedObject"
 categorie: "Autres"
 vtable: "0x1467DFA98"
@@ -10,12 +10,12 @@ aliases: ["UnitTest::hkTestRelArray"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« unit » + test + « hk » + « rel » + tableau
+Une classe de test : elle ne sert pas au jeu.
 
 - Vtable IDA : `0x1467DFA98`
 - Vtable Cheat Engine : `Project76Profile.exe+67DFA98`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

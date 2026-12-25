@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "flash + coup reçu/donné + « indicator »"
+role: "Affichage en jeu : la marque quand tu touches une cible"
 parent: "HUDComponentBase"
 categorie: "Autres"
 vtable: "0x146334308"
@@ -9,12 +9,12 @@ vtable: "0x146334308"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-flash + coup reçu/donné + « indicator »
+Affichage en jeu : la marque quand tu touches une cible.
 
 - Vtable IDA : `0x146334308`
 - Vtable Cheat Engine : `Project76Profile.exe+6334308`
 - Fonctions dans la vtable : environ 8
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

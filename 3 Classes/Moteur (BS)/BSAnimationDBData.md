@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "animation + « db » + données"
+role: "Une partie du système d'animation"
 categorie: "Moteur (BS)"
 vtable: "0x14691E358"
 ---
@@ -8,12 +8,12 @@ vtable: "0x14691E358"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Moteur (BS)]]
 
-animation + « db » + données
+Une partie du système d'animation.
 
 - Vtable IDA : `0x14691E358`
 - Vtable Cheat Engine : `Project76Profile.exe+691E358`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

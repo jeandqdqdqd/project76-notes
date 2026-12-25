@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« additional » + géométrie + données"
+role: "Moteur graphique : des données ajoutées à un maillage"
 parent: "NiObject"
 categorie: "Graphismes"
 vtable: "0x146CD4BD8"
@@ -9,12 +9,12 @@ vtable: "0x146CD4BD8"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-« additional » + géométrie + données
+Moteur graphique : des données ajoutées à un maillage.
 
 - Vtable IDA : `0x146CD4BD8`
 - Vtable Cheat Engine : `Project76Profile.exe+6CD4BD8`
 - Fonctions dans la vtable : environ 46
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

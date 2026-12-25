@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "test/débogage + texte + ciel"
+role: "Page de test à l'écran : le ciel"
 parent: "IDebugTextPage"
 categorie: "Autres"
 vtable: "0x14620BEF8"
@@ -9,12 +9,12 @@ vtable: "0x14620BEF8"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-test/débogage + texte + ciel
+Page de test à l'écran : le ciel.
 
 - Vtable IDA : `0x14620BEF8`
 - Vtable Cheat Engine : `Project76Profile.exe+620BEF8`
 - Fonctions dans la vtable : environ 4
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

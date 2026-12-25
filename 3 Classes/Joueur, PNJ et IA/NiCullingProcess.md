@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "suppression du non-visible + traitement"
+role: "Moteur graphique : le tri de ce qui est visible par la caméra"
 categorie: "Joueur, PNJ et IA"
 vtable: "0x146CD17D8"
 ---
@@ -8,12 +8,12 @@ vtable: "0x146CD17D8"
 
 Système : [[PNJ et IA]] · Catégorie : [[Classes - Joueur, PNJ et IA]]
 
-suppression du non-visible + traitement
+Moteur graphique : le tri de ce qui est visible par la caméra.
 
 - Vtable IDA : `0x146CD17D8`
 - Vtable Cheat Engine : `Project76Profile.exe+6CD17D8`
 - Fonctions dans la vtable : environ 32
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "pile + « trace » + déplacement"
+role: "Traduit la liste des fonctions en cours, pour un rapport de plantage"
 parent: "modèle C++"
 categorie: "Autres"
 vtable: "0x146963B40"
@@ -10,12 +10,12 @@ aliases: ["StackTrace::StackTraceTranslate"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-pile + « trace » + déplacement
+Traduit la liste des fonctions en cours, pour un rapport de plantage.
 
 - Vtable IDA : `0x146963B40`
 - Vtable Cheat Engine : `Project76Profile.exe+6963B40`
 - Fonctions dans la vtable : environ 1
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

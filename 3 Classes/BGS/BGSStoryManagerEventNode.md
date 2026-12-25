@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "histoire + gestion + événement + nœud"
+role: "Choisit quelle quête lancer quand un événement arrive"
 parent: "BGSStoryManagerBranchNode"
 categorie: "BGS"
 vtable: "0x1461899D8"
@@ -9,12 +9,12 @@ vtable: "0x1461899D8"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-histoire + gestion + événement + nœud
+Choisit quelle quête lancer quand un événement arrive.
 
 - Vtable IDA : `0x1461899D8`
 - Vtable Cheat Engine : `Project76Profile.exe+61899D8`
 - Fonctions dans la vtable : environ 95
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

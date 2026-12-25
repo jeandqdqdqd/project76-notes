@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« compat » + « patcher »"
+role: "Lit ou convertit d'anciennes données Havok"
 parent: "hkReflect::Version::PatcherInterface"
 categorie: "Autres"
 vtable: "0x146A0B1F0"
@@ -9,12 +9,12 @@ vtable: "0x146A0B1F0"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« compat » + « patcher »
+Lit ou convertit d'anciennes données Havok.
 
 - Vtable IDA : `0x146A0B1F0`
 - Vtable Cheat Engine : `Project76Profile.exe+6A0B1F0`
 - Fonctions dans la vtable : environ 4
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

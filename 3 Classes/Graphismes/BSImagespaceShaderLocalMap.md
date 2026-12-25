@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« imagespace » + shader graphique + local + carte"
+role: "Effet d'image : la carte locale"
 parent: "BSImagespaceShaderLegacy"
 categorie: "Graphismes"
 vtable: "0x146C5E610"
@@ -9,12 +9,12 @@ vtable: "0x146C5E610"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-« imagespace » + shader graphique + local + carte
+Effet d'image : la carte locale.
 
 - Vtable IDA : `0x146C5E610`
 - Vtable Cheat Engine : `Project76Profile.exe+6C5E610`
 - Fonctions dans la vtable : environ 20
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« bnet » + base + rappel"
+role: "Une demande au compte Bethesda.net, ou sa réponse"
 categorie: "Autres"
 vtable: "0x1468938C8"
 aliases: ["bnet::BaseCallback"]
@@ -9,12 +9,12 @@ aliases: ["bnet::BaseCallback"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« bnet » + base + rappel
+Une demande au compte Bethesda.net, ou sa réponse.
 
 - Vtable IDA : `0x1468938C8`
 - Vtable Cheat Engine : `Project76Profile.exe+68938C8`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« disguise » + effet"
+role: "Effet magique : déguise le personnage"
 parent: "ActiveEffect"
 categorie: "Effets et atouts"
 vtable: "0x146373228"
@@ -9,12 +9,12 @@ vtable: "0x146373228"
 
 Système : [[Perks, magie et effets]] · Catégorie : [[Classes - Effets et atouts]]
 
-« disguise » + effet
+Effet magique : déguise le personnage.
 
 - Vtable IDA : `0x146373228`
 - Vtable Cheat Engine : `Project76Profile.exe+6373228`
 - Fonctions dans la vtable : environ 30
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

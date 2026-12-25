@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "magie/effets + objet + données + collecte"
+role: "Rassemble les objets ou effets recherchés"
 parent: "MagicItemTraversalFunctor"
 categorie: "Effets et atouts"
 vtable: "0x146375AF8"
@@ -9,12 +9,12 @@ vtable: "0x146375AF8"
 
 Système : [[Perks, magie et effets]] · Catégorie : [[Classes - Effets et atouts]]
 
-magie/effets + objet + données + collecte
+Rassemble les objets ou effets recherchés.
 
 - Vtable IDA : `0x146375AF8`
 - Vtable Cheat Engine : `Project76Profile.exe+6375AF8`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

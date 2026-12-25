@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "actif + effet + réseau + « entity »"
+role: "Transmet un effet en cours par le réseau"
 parent: "NonRefrNetworkEntity"
 categorie: "Effets et atouts"
 vtable: "0x14639F600"
@@ -9,12 +9,12 @@ vtable: "0x14639F600"
 
 Système : [[Perks, magie et effets]] · Catégorie : [[Classes - Effets et atouts]]
 
-actif + effet + réseau + « entity »
+Transmet un effet en cours par le réseau.
 
 - Vtable IDA : `0x14639F600`
 - Vtable Cheat Engine : `Project76Profile.exe+639F600`
 - Fonctions dans la vtable : environ 12
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

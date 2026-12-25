@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "système + fichier + « streamer »"
+role: "Lit ou écrit des fichiers"
 parent: "modèle C++"
 categorie: "Moteur (BS)"
 vtable: "0x146CAC778"
@@ -10,12 +10,12 @@ aliases: ["BSSystemFileStreamer::Streamer"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Moteur (BS)]]
 
-système + fichier + « streamer »
+Lit ou écrit des fichiers.
 
 - Vtable IDA : `0x146CAC778`
 - Vtable Cheat Engine : `Project76Profile.exe+6CAC778`
 - Fonctions dans la vtable : environ 1
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

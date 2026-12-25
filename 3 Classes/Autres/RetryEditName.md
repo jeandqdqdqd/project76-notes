@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "réessayer + « edit » + nom"
+role: "Action de l'interface : changer le nom ou la description d'un monde"
 parent: "IMessageBoxCallback"
 categorie: "Autres"
 vtable: "0x146265B38"
@@ -9,12 +9,12 @@ vtable: "0x146265B38"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-réessayer + « edit » + nom
+Action de l'interface : changer le nom ou la description d'un monde.
 
 - Vtable IDA : `0x146265B38`
 - Vtable Cheat Engine : `Project76Profile.exe+6265B38`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

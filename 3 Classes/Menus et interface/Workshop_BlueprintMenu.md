@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "atelier + plan + menu"
+role: "Menu : les plans de construction"
 parent: "GameMenuBase"
 categorie: "Menus et interface"
 vtable: "0x14635CD28"
@@ -9,12 +9,12 @@ vtable: "0x14635CD28"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Menus et interface]]
 
-atelier + plan + menu
+Menu : les plans de construction.
 
 - Vtable IDA : `0x14635CD28`
 - Vtable Cheat Engine : `Project76Profile.exe+635CD28`
 - Fonctions dans la vtable : environ 23
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

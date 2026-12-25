@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« imagespace » + shader graphique + « upsample » + dynamique + résolution"
+role: "Effet d'image : l'agrandissement de l'image"
 parent: "BSImagespaceShaderLegacy"
 categorie: "Graphismes"
 vtable: "0x146C60B90"
@@ -9,12 +9,12 @@ vtable: "0x146C60B90"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-« imagespace » + shader graphique + « upsample » + dynamique + résolution
+Effet d'image : l'agrandissement de l'image.
 
 - Vtable IDA : `0x146C60B90`
 - Vtable Cheat Engine : `Project76Profile.exe+6C60B90`
 - Fonctions dans la vtable : environ 20
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

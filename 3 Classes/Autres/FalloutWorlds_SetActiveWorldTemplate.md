@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« fallout » + monde + définir + actif + « template »"
+role: "Action de l'interface : choisir le modèle d'un monde"
 parent: "TUIEventDispatcher<FalloutWorlds_SetActiveWorldTemplate>"
 categorie: "Autres"
 vtable: "0x14626AB60"
@@ -9,12 +9,12 @@ vtable: "0x14626AB60"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« fallout » + monde + définir + actif + « template »
+Action de l'interface : choisir le modèle d'un monde.
 
 - Vtable IDA : `0x14626AB60`
 - Vtable Cheat Engine : `Project76Profile.exe+626AB60`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

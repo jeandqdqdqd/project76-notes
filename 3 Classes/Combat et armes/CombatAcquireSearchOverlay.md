@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "combat + acquisition + recherche + superposition"
+role: "Affiche des informations de test à l'écran"
 parent: "BasicOverlay"
 categorie: "Combat et armes"
 vtable: "0x146206B30"
@@ -9,12 +9,12 @@ vtable: "0x146206B30"
 
 Système : [[Combat et armes]] · Catégorie : [[Classes - Combat et armes]]
 
-combat + acquisition + recherche + superposition
+Affiche des informations de test à l'écran.
 
 - Vtable IDA : `0x146206B30`
 - Vtable Cheat Engine : `Project76Profile.exe+6206B30`
 - Fonctions dans la vtable : environ 15
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

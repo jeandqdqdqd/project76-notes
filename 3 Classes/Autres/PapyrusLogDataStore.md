@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« papyrus » + journal + données + boutique"
+role: "Affiche ou garde les messages des scripts Papyrus"
 parent: "modèle C++"
 categorie: "Autres"
 vtable: "0x146220000"
@@ -9,12 +9,12 @@ vtable: "0x146220000"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« papyrus » + journal + données + boutique
+Affiche ou garde les messages des scripts Papyrus.
 
 - Vtable IDA : `0x146220000`
 - Vtable Cheat Engine : `Project76Profile.exe+6220000`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

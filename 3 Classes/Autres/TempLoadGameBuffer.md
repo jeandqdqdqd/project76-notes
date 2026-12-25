@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« temp » + chargement + jeu + mémoire tampon"
+role: "Une partie de sauvegarde gardée un moment en mémoire"
 parent: "BGSLoadGameBuffer"
 categorie: "Autres"
 vtable: "0x14607B1F0"
@@ -9,12 +9,12 @@ vtable: "0x14607B1F0"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« temp » + chargement + jeu + mémoire tampon
+Une partie de sauvegarde gardée un moment en mémoire.
 
 - Vtable IDA : `0x14607B1F0`
 - Vtable Cheat Engine : `Project76Profile.exe+607B1F0`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

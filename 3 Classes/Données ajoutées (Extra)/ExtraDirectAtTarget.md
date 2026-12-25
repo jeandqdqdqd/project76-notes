@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "donnée ajoutée + « direct » + à + cible"
+role: "Donnée ajoutée à un objet : la cible vers laquelle il se tourne"
 parent: "BSExtraData"
 categorie: "Données ajoutées (Extra)"
 vtable: "0x145EA7068"
@@ -9,12 +9,12 @@ vtable: "0x145EA7068"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - Données ajoutées (Extra)]]
 
-donnée ajoutée + « direct » + à + cible
+Donnée ajoutée à un objet : la cible vers laquelle il se tourne.
 
 - Vtable IDA : `0x145EA7068`
 - Vtable Cheat Engine : `Project76Profile.exe+5EA7068`
 - Fonctions dans la vtable : environ 8
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

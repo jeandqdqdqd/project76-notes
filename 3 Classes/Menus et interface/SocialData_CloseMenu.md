@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "social + données + proche/fermer + menu"
+role: "Action de l'interface : changer d'onglet ou fermer le menu social"
 parent: "TUIEventDispatcher<SocialData_CloseMenu>"
 categorie: "Menus et interface"
 vtable: "0x1462D0760"
@@ -9,12 +9,12 @@ vtable: "0x1462D0760"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Menus et interface]]
 
-social + données + proche/fermer + menu
+Action de l'interface : changer d'onglet ou fermer le menu social.
 
 - Vtable IDA : `0x1462D0760`
 - Vtable Cheat Engine : `Project76Profile.exe+62D0760`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

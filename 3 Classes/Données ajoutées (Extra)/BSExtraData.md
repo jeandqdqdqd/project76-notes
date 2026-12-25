@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "donnée ajoutée + données"
+role: "La base de toutes les données ajoutées à un objet placé"
 categorie: "Données ajoutées (Extra)"
 vtable: "0x145E424D0"
 ---
@@ -8,12 +8,12 @@ vtable: "0x145E424D0"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - Données ajoutées (Extra)]]
 
-donnée ajoutée + données
+La base de toutes les données ajoutées à un objet placé.
 
 - Vtable IDA : `0x145E424D0`
 - Vtable Cheat Engine : `Project76Profile.exe+5E424D0`
 - Fonctions dans la vtable : environ 8
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

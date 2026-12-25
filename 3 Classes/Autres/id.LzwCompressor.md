@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« id » + « lzw » + « compressor »"
+role: "Un outil venu du moteur d'id Software : réseau, compression ou journal"
 parent: "id::Compressor"
 categorie: "Autres"
 vtable: "0x146D02EA0"
@@ -10,12 +10,12 @@ aliases: ["id::LzwCompressor"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« id » + « lzw » + « compressor »
+Un outil venu du moteur d'id Software : réseau, compression ou journal.
 
 - Vtable IDA : `0x146D02EA0`
 - Vtable Cheat Engine : `Project76Profile.exe+6D02EA0`
 - Fonctions dans la vtable : environ 12
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

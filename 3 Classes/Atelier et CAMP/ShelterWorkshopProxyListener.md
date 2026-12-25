@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "abri + atelier + remplaçant + écoute"
+role: "Gère les abris du joueur"
 parent: "IMultiActivateUser"
 categorie: "Atelier et CAMP"
 vtable: "0x14633EF60"
@@ -9,12 +9,12 @@ vtable: "0x14633EF60"
 
 Système : [[CAMP et atelier]] · Catégorie : [[Classes - Atelier et CAMP]]
 
-abri + atelier + remplaçant + écoute
+Gère les abris du joueur.
 
 - Vtable IDA : `0x14633EF60`
 - Vtable Cheat Engine : `Project76Profile.exe+633EF60`
 - Fonctions dans la vtable : environ 6
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

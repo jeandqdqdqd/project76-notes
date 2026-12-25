@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« im » + interface + social + système"
+role: "Une fenêtre de test des développeurs (ImGui)"
 parent: "BSImGuiTabWindow<ImGuiSocialSystems>"
 categorie: "Autres"
 vtable: "0x146215748"
@@ -9,12 +9,12 @@ vtable: "0x146215748"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« im » + interface + social + système
+Une fenêtre de test des développeurs (ImGui).
 
 - Vtable IDA : `0x146215748`
 - Vtable Cheat Engine : `Project76Profile.exe+6215748`
 - Fonctions dans la vtable : environ 5
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

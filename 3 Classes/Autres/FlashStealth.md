@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "flash + discrétion"
+role: "Affichage en jeu : la discrétion"
 parent: "HUDComponentBase"
 categorie: "Autres"
 vtable: "0x146334360"
@@ -9,12 +9,12 @@ vtable: "0x146334360"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-flash + discrétion
+Affichage en jeu : la discrétion.
 
 - Vtable IDA : `0x146334360`
 - Vtable Cheat Engine : `Project76Profile.exe+6334360`
 - Fonctions dans la vtable : environ 8
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

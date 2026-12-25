@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "comportement d'IA + données + type + vérification"
+role: "Une partie des comportements automatiques des PNJ"
 categorie: "Autres"
 vtable: "0x145E48F18"
 ---
@@ -8,12 +8,12 @@ vtable: "0x145E48F18"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-comportement d'IA + données + type + vérification
+Une partie des comportements automatiques des PNJ.
 
 - Vtable IDA : `0x145E48F18`
 - Vtable Cheat Engine : `Project76Profile.exe+5E48F18`
 - Fonctions dans la vtable : environ 4
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

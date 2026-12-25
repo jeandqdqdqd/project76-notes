@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« cpu » + information + « win » + « 32 »"
+role: "Les informations du processeur"
 parent: "CPUInfo"
 categorie: "Autres"
 vtable: "0x146890A10"
@@ -9,12 +9,12 @@ vtable: "0x146890A10"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« cpu » + information + « win » + « 32 »
+Les informations du processeur.
 
 - Vtable IDA : `0x146890A10`
 - Vtable Cheat Engine : `Project76Profile.exe+6890A10`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

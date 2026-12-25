@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "test/débogage + texte + histoire + événement"
+role: "Page de test à l'écran : les événements qui lancent des quêtes"
 parent: "IDebugTextPage"
 categorie: "Autres"
 vtable: "0x14620C2B0"
@@ -9,12 +9,12 @@ vtable: "0x14620C2B0"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-test/débogage + texte + histoire + événement
+Page de test à l'écran : les événements qui lancent des quêtes.
 
 - Vtable IDA : `0x14620C2B0`
 - Vtable Cheat Engine : `Project76Profile.exe+620C2B0`
 - Fonctions dans la vtable : environ 4
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

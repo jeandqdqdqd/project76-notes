@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "social + données + « send » + ami + demande"
+role: "Action de l'interface : envoyer une demande d'ami, ou y répondre"
 parent: "TUIEventDispatcher<SocialData_SendFriendRequest>"
 categorie: "Autres"
 vtable: "0x1462D0510"
@@ -9,12 +9,12 @@ vtable: "0x1462D0510"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-social + données + « send » + ami + demande
+Action de l'interface : envoyer une demande d'ami, ou y répondre.
 
 - Vtable IDA : `0x1462D0510`
 - Vtable Cheat Engine : `Project76Profile.exe+62D0510`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

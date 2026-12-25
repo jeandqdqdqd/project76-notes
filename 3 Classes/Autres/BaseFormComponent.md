@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "base + fiche + composant"
+role: "La base des morceaux d'une fiche : nom, poids, icône…"
 categorie: "Autres"
 vtable: "0x145E71ED0"
 ---
@@ -8,12 +8,12 @@ vtable: "0x145E71ED0"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-base + fiche + composant
+La base des morceaux d'une fiche : nom, poids, icône….
 
 - Vtable IDA : `0x145E71ED0`
 - Vtable Cheat Engine : `Project76Profile.exe+5E71ED0`
 - Fonctions dans la vtable : environ 9
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "inventaire + « interface »"
+role: "L'accès aux objets d'un inventaire"
 parent: "BSTSingletonSDM<BGSInventoryInterface>"
 categorie: "BGS"
 vtable: "0x145ED0308"
@@ -9,12 +9,12 @@ vtable: "0x145ED0308"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-inventaire + « interface »
+L'accès aux objets d'un inventaire.
 
 - Vtable IDA : `0x145ED0308`
 - Vtable Cheat Engine : `Project76Profile.exe+5ED0308`
 - Fonctions dans la vtable : environ 1
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« im » + interface + chargement progressif + mémoire + information"
+role: "Une fenêtre de test des développeurs (ImGui)"
 parent: "modèle C++"
 categorie: "Moteur (BS)"
 vtable: "0x145E5CA68"
@@ -10,12 +10,12 @@ aliases: ["BSImGuiStreaming::MemoryInfo"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Moteur (BS)]]
 
-« im » + interface + chargement progressif + mémoire + information
+Une fenêtre de test des développeurs (ImGui).
 
 - Vtable IDA : `0x145E5CA68`
 - Vtable Cheat Engine : `Project76Profile.exe+5E5CA68`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

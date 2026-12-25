@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "chemin + « smoother » + rayon + lancer + utilisation + préféré + triangle"
+role: "Rend un chemin plus droit et naturel"
 parent: "IPathSmootherRayCast"
 categorie: "Déplacements"
 vtable: "0x146C10FB8"
@@ -9,12 +9,12 @@ vtable: "0x146C10FB8"
 
 Système : [[Déplacements et téléportation]] · Catégorie : [[Classes - Déplacements]]
 
-chemin + « smoother » + rayon + lancer + utilisation + préféré + triangle
+Rend un chemin plus droit et naturel.
 
 - Vtable IDA : `0x146C10FB8`
 - Vtable Cheat Engine : `Project76Profile.exe+6C10FB8`
 - Fonctions dans la vtable : environ 4
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

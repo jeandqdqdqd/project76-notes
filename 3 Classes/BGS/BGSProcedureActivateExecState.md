@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "comportement d'IA + activer + en cours + état"
+role: "Comportement de PNJ : active un objet (état en cours)"
 parent: "BGSTypedItem<BGSProcedureActivateExecState>"
 categorie: "BGS"
 vtable: "0x14614EB50"
@@ -9,12 +9,12 @@ vtable: "0x14614EB50"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-comportement d'IA + activer + en cours + état
+Comportement de PNJ : active un objet (état en cours).
 
 - Vtable IDA : `0x14614EB50`
 - Vtable Cheat Engine : `Project76Profile.exe+614EB50`
 - Fonctions dans la vtable : environ 9
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

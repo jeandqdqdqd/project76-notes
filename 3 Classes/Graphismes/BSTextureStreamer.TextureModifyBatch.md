@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« exture » + « streamer » + texture + « modify » + « batch »"
+role: "Charge ou garde des textures"
 categorie: "Graphismes"
 vtable: "0x146A36C68"
 aliases: ["BSTextureStreamer::TextureModifyBatch"]
@@ -9,12 +9,12 @@ aliases: ["BSTextureStreamer::TextureModifyBatch"]
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-« exture » + « streamer » + texture + « modify » + « batch »
+Charge ou garde des textures.
 
 - Vtable IDA : `0x146A36C68`
 - Vtable Cheat Engine : `Project76Profile.exe+6A36C68`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

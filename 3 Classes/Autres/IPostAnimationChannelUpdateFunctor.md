@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "après + animation + canal + mise à jour + petite fonction"
+role: "Une partie du système d'animation"
 categorie: "Autres"
 vtable: "0x1464A55E0"
 ---
@@ -8,12 +8,12 @@ vtable: "0x1464A55E0"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-après + animation + canal + mise à jour + petite fonction
+Une partie du système d'animation.
 
 - Vtable IDA : `0x1464A55E0`
 - Vtable Cheat Engine : `Project76Profile.exe+64A55E0`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

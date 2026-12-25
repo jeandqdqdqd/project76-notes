@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "son + sortie + dynamique + « attenuation » + « characteristics »"
+role: "La façon dont un son baisse avec la distance (SOPM)"
 parent: "BSISoundOutputModel::BSIAttenuationCharacteristics"
 categorie: "BGS"
 vtable: "0x145FDFC38"
@@ -10,12 +10,12 @@ aliases: ["BGSSoundOutput::DynamicAttenuationCharacteristics"]
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-son + sortie + dynamique + « attenuation » + « characteristics »
+La façon dont un son baisse avec la distance (SOPM).
 
 - Vtable IDA : `0x145FDFC38`
 - Vtable Cheat Engine : `Project76Profile.exe+5FDFC38`
 - Fonctions dans la vtable : environ 4
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

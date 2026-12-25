@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "monde + données + ouvrir + personnage + création"
+role: "Action de l'interface : ouvrir la création de personnage"
 parent: "TUIEventDispatcher<WorldData_OpenCharacterCreation>"
 categorie: "Joueur, PNJ et IA"
 vtable: "0x1462DF680"
@@ -9,12 +9,12 @@ vtable: "0x1462DF680"
 
 Système : [[PNJ et IA]] · Catégorie : [[Classes - Joueur, PNJ et IA]]
 
-monde + données + ouvrir + personnage + création
+Action de l'interface : ouvrir la création de personnage.
 
 - Vtable IDA : `0x1462DF680`
 - Vtable Cheat Engine : `Project76Profile.exe+62DF680`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

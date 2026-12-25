@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "en attente + « promote » + quête + tâche"
+role: "Charge un élément du monde sans bloquer le jeu"
 parent: "QueuedPromoteReferencesTask"
 categorie: "Autres"
 vtable: "0x145F3ECF0"
@@ -9,12 +9,12 @@ vtable: "0x145F3ECF0"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-en attente + « promote » + quête + tâche
+Charge un élément du monde sans bloquer le jeu.
 
 - Vtable IDA : `0x145F3ECF0`
 - Vtable Cheat Engine : `Project76Profile.exe+5F3ECF0`
 - Fonctions dans la vtable : environ 10
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

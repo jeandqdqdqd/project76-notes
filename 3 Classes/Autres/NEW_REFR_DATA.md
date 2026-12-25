@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "nouveau + objet placé + données"
+role: "Les données pour placer un nouvel objet dans le monde"
 categorie: "Autres"
 vtable: "0x145EDC6C8"
 ---
@@ -8,12 +8,12 @@ vtable: "0x145EDC6C8"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-nouveau + objet placé + données
+Les données pour placer un nouvel objet dans le monde.
 
 - Vtable IDA : `0x145EDC6C8`
 - Vtable Cheat Engine : `Project76Profile.exe+5EDC6C8`
 - Fonctions dans la vtable : environ 1
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

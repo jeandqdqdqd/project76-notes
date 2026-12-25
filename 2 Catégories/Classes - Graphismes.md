@@ -8,621 +8,621 @@ Système : [[Caméra et graphismes]]
 
 618 éléments.
 
-- [[BSAnimNote]] : animation + « note »
-- [[BSAnimNotes]] : animation + « notes »
-- [[BSAnonymousShader]] : « anonymous » + shader graphique
-- [[BSAttachRefController]] : attacher + objet placé + contrôleur
-- [[BSBehaviorGraphExtraData]] : comportement + graphe + donnée ajoutée + données
-- [[BSBlastNode]] : « blast » + nœud
-- [[BSBlendTreadTransfInterpolator]] : mélange + « tread » + « transf » + « interpolator »
-- [[BSBloodSplatterShader]] : sang + éclaboussure + shader graphique
-- [[BSBloodSplatterShaderProperty]] : sang + éclaboussure + shader graphique + « property »
-- [[BSBoneLODExtraData]] : os + détail à distance + donnée ajoutée + données
-- [[BSBoneMap]] : os + carte
-- [[BSBound]] : « bound »
-- [[BSChromiumRenderer]] : « chromium » + « renderer »
-- [[BSClearZNode]] : « clear » + nœud
-- [[BSClothExtraData]] : tissu + donnée ajoutée + données
-- [[BSCollisionQueryProxyExtraData]] : collision + requête + remplaçant + donnée ajoutée + données
-- [[BSCombinedNode]] : combiné + nœud
-- [[BSCombinedTriShape]] : combiné + triangle + forme
-- [[BSComputeShader]] : « compute » + shader graphique
-- [[BSConnectPoint.ChildOrigin|BSConnectPoint::ChildOrigin]] : connexion + point + « child » + « origin »
-- [[BSConnectPoint.Children|BSConnectPoint::Children]] : connexion + point + « children »
-- [[BSConnectPoint.Parents|BSConnectPoint::Parents]] : connexion + point + « parents »
-- [[BSDamageStage]] : dégâts + « stage »
-- [[BSDebrisNode]] : « debris » + nœud
-- [[BSDFCompositeShader]] : « df » + « composite » + shader graphique
-- [[BSDFLightShader]] : « df » + lumière/léger + shader graphique
-- [[BSDFPrePassShader]] : « df » + avant + passe + shader graphique
-- [[BSDismember.BSShaderDismembermentExtraData|BSDismember::BSShaderDismembermentExtraData]] : « dismember » + shader graphique + « dismemberment » + donnée ajoutée + données
-- [[BSDismembermentExtraData]] : « dismemberment » + donnée ajoutée + données
-- [[BSDismembermentLimbExtraData]] : « dismemberment » + membre + donnée ajoutée + données
-- [[BSDistantObjectExtraData]] : lointain + objet + donnée ajoutée + données
-- [[BSDistantObjectInstancedNode]] : lointain + objet + « instanced » + nœud
-- [[BSDoorHavokController]] : porte + physique (Havok) + contrôleur
-- [[BSDynamicLines]] : dynamique + ligne
-- [[BSDynamicTriShape]] : dynamique + triangle + forme
-- [[BSDynamicTriShapeClone]] : dynamique + triangle + forme + « clone »
-- [[BSDynPosData]] : « dyn » + position + données
-- [[BSEffectShader]] : effet + shader graphique
-- [[BSEffectShaderMaterial]] : effet + shader graphique + matériau
-- [[BSEffectShaderProperty]] : effet + shader graphique + « property »
-- [[BSEffectShaderPropertyColorController]] : effet + shader graphique + « property » + couleur + contrôleur
-- [[BSEffectShaderPropertyFloatController]] : effet + shader graphique + « property » + « float » + contrôleur
-- [[BSEnlighten.BSEnlightenTexture|BSEnlighten::BSEnlightenTexture]] : éclairage (Enlighten) + texture
-- [[BSEnlighten.Lightmaps.DeleteInputLightCommand|BSEnlighten::Lightmaps::DeleteInputLightCommand]] : éclairage (Enlighten) + « lightmaps » + supprimer + entrée + lumière/léger + commande
-- [[BSEnlighten.TextureAllocator|BSEnlighten::TextureAllocator]] : éclairage (Enlighten) + texture + « allocator »
-- [[BSEnlightenCubemapShader]] : éclairage (Enlighten) + « cubemap » + shader graphique
-- [[BSEyeCenterExtraData]] : œil + centre + donnée ajoutée + données
-- [[BSFaceCustomizationShader]] : visage + « customization » + shader graphique
-- [[BSFaceGenAnimationData]] : visage + génération + animation + données
-- [[BSFaceGenBaseMorphExtraData]] : visage + génération + base + déformation + donnée ajoutée + données
-- [[BSFaceGenModelExtraData]] : visage + génération + modèle + donnée ajoutée + données
-- [[BSFaceGenModelIndexExtraData]] : visage + génération + modèle + indice + donnée ajoutée + données
-- [[BSFaceGenNiNode]] : visage + génération + nœud
-- [[BSFadeNode]] : fondu + nœud
-- [[BSFogProperty]] : brouillard + « property »
-- [[BSFrustumFOVController]] : « frustum » + champ de vision + contrôleur
-- [[BSFurnitureMarkerNode]] : meuble + marqueur + nœud
-- [[BSGeometry]] : géométrie
-- [[BSGeometryConstructor]] : géométrie + construction
-- [[BSGeometryConstructorClient]] : géométrie + construction + client
-- [[BSGeometrySegmentData]] : géométrie + segment + données
-- [[BSGrabIKNote]] : « grab » + « ik » + « note »
-- [[BSGraphics.Utility.BSExtendableSkinInstance|BSGraphics::Utility::BSExtendableSkinInstance]] : « graphics » + « utility » + « extendable » + « skin » + en cours
-- [[BSGrassShaderProperty]] : herbe + shader graphique + « property »
-- [[BSImagespaceComputeShader]] : « imagespace » + « compute » + shader graphique
-- [[BSImagespaceShader]] : « imagespace » + shader graphique
-- [[BSImagespaceShaderBlur11]] : « imagespace » + shader graphique + flou + « 11 »
-- [[BSImagespaceShaderBlur13]] : « imagespace » + shader graphique + flou + « 13 »
-- [[BSImagespaceShaderBlur15]] : « imagespace » + shader graphique + flou + « 15 »
-- [[BSImagespaceShaderBlur3]] : « imagespace » + shader graphique + flou
-- [[BSImagespaceShaderBlur5]] : « imagespace » + shader graphique + flou
-- [[BSImagespaceShaderBlur7]] : « imagespace » + shader graphique + flou
-- [[BSImagespaceShaderBlur9]] : « imagespace » + shader graphique + flou
-- [[BSImagespaceShaderBrightPassBlur11]] : « imagespace » + shader graphique + clair + passe + flou + « 11 »
-- [[BSImagespaceShaderBrightPassBlur13]] : « imagespace » + shader graphique + clair + passe + flou + « 13 »
-- [[BSImagespaceShaderBrightPassBlur15]] : « imagespace » + shader graphique + clair + passe + flou + « 15 »
-- [[BSImagespaceShaderBrightPassBlur3]] : « imagespace » + shader graphique + clair + passe + flou
-- [[BSImagespaceShaderBrightPassBlur5]] : « imagespace » + shader graphique + clair + passe + flou
-- [[BSImagespaceShaderBrightPassBlur7]] : « imagespace » + shader graphique + clair + passe + flou
-- [[BSImagespaceShaderBrightPassBlur9]] : « imagespace » + shader graphique + clair + passe + flou
-- [[BSImagespaceShaderClearGBuffer]] : « imagespace » + shader graphique + « clear » + mémoire tampon
-- [[BSImagespaceShaderClearGBufferAfterMotionVectorUnpacking]] : « imagespace » + shader graphique + « clear » + mémoire tampon + après + mouvement + « vector » + « unpacking »
-- [[BSImagespaceShaderClusterOperationsCS_CLUSTER_SORT]] : « imagespace » + shader graphique + groupe + opérations + « cs » + tri
-- [[BSImagespaceShaderClusterOperationsCS_CLUSTER_SPLIT_GENERATE_INDIRECT]] : « imagespace » + shader graphique + groupe + opérations + « cs » + division + « generate » + « indirect »
-- [[BSImagespaceShaderClusterOperationsCS_DISTANCE_CULLING]] : « imagespace » + shader graphique + groupe + opérations + « cs » + distance + suppression du non-visible
-- [[BSImagespaceShaderClusterOperationsCS_DISTANCE_CULLING_UMBRA_CULLING]] : « imagespace » + shader graphique + groupe + opérations + « cs » + distance + suppression du non-visible + « umbra »
-- [[BSImagespaceShaderClusterOperationsCS_FRUSTUM_CULLING]] : « imagespace » + shader graphique + groupe + opérations + « cs » + « frustum » + suppression du non-visible
-- [[BSImagespaceShaderClusterOperationsCS_GENERATE_INDIRECT]] : « imagespace » + shader graphique + groupe + opérations + « cs » + « generate » + « indirect »
-- [[BSImagespaceShaderClusterOperationsCS_GRASS_CULLING]] : « imagespace » + shader graphique + groupe + opérations + « cs » + herbe + suppression du non-visible
-- [[BSImagespaceShaderClusterOperationsCS_GRASS_CULLING_NW_EFFECT]] : « imagespace » + shader graphique + groupe + opérations + « cs » + herbe + suppression du non-visible + « nw » + effet
-- [[BSImagespaceShaderCompute]] : « imagespace » + shader graphique + « compute »
-- [[BSImagespaceShaderCopy]] : « imagespace » + shader graphique + copie
-- [[BSImagespaceShaderCopyCustomViewport]] : « imagespace » + shader graphique + copie + personnalisé + « viewport »
-- [[BSImagespaceShaderCopyDepth]] : « imagespace » + shader graphique + copie + profondeur
-- [[BSImagespaceShaderCopyDepthMask]] : « imagespace » + shader graphique + copie + profondeur + « mask »
-- [[BSImagespaceShaderCopyScaleBias]] : « imagespace » + shader graphique + copie + échelle + biais
-- [[BSImagespaceShaderCopyVisAlpha]] : « imagespace » + shader graphique + copie + « vis » + transparence
-- [[BSImagespaceShaderDepthOfField]] : « imagespace » + shader graphique + profondeur + de + « field »
-- [[BSImagespaceShaderDepthOfFieldFogged]] : « imagespace » + shader graphique + profondeur + de + « field » + « fogged »
-- [[BSImagespaceShaderDepthOfFieldSplitScreen]] : « imagespace » + shader graphique + profondeur + de + « field » + division + écran
-- [[BSImagespaceShaderDistantBlur]] : « imagespace » + shader graphique + lointain + flou
-- [[BSImagespaceShaderDistantBlurFogged]] : « imagespace » + shader graphique + lointain + flou + « fogged »
-- [[BSImagespaceShaderDoubleVision]] : « imagespace » + shader graphique + « double » + « vision »
-- [[BSImagespaceShaderDownsampleDepth]] : « imagespace » + shader graphique + « downsample » + profondeur
-- [[BSImagespaceShaderFullScreenColor]] : « imagespace » + shader graphique + plein + écran + couleur
-- [[BSImagespaceShaderFXAA]] : « imagespace » + shader graphique + « fxaa »
-- [[BSImagespaceShaderGammaCorrect]] : « imagespace » + shader graphique + « gamma » + « correct »
-- [[BSImagespaceShaderGammaCorrectLUT]] : « imagespace » + shader graphique + « gamma » + « correct » + « lut »
-- [[BSImagespaceShaderGammaCorrectResize]] : « imagespace » + shader graphique + « gamma » + « correct » + « resize »
-- [[BSImagespaceShaderGammaLinearize]] : « imagespace » + shader graphique + « gamma » + « linearize »
-- [[BSImagespaceShaderGreyScale]] : « imagespace » + shader graphique + « grey » + échelle
-- [[BSImagespaceShaderHDRDownSample16]] : « imagespace » + shader graphique + « hdr » + bas + « sample » + « 16 »
-- [[BSImagespaceShaderHDRDownSample16LightAdapt]] : « imagespace » + shader graphique + « hdr » + bas + « sample » + « 16 » + lumière/léger + « adapt »
-- [[BSImagespaceShaderHDRDownSample16Lum]] : « imagespace » + shader graphique + « hdr » + bas + « sample » + « 16 » + « lum »
-- [[BSImagespaceShaderHDRDownSample16LumCS]] : « imagespace » + shader graphique + « hdr » + bas + « sample » + « 16 » + « lum » + « cs »
-- [[BSImagespaceShaderHDRDownSample2LightAdaptCS]] : « imagespace » + shader graphique + « hdr » + bas + « sample » + lumière/léger + « adapt » + « cs »
-- [[BSImagespaceShaderHDRDownSample4]] : « imagespace » + shader graphique + « hdr » + bas + « sample »
-- [[BSImagespaceShaderHDRDownSample4CS]] : « imagespace » + shader graphique + « hdr » + bas + « sample » + « cs »
-- [[BSImagespaceShaderHDRDownSample4LightAdapt]] : « imagespace » + shader graphique + « hdr » + bas + « sample » + lumière/léger + « adapt »
-- [[BSImagespaceShaderHDRDownSample4LumCS]] : « imagespace » + shader graphique + « hdr » + bas + « sample » + « lum » + « cs »
-- [[BSImagespaceShaderHDRDownSample4RGB2Lum]] : « imagespace » + shader graphique + « hdr » + bas + « sample » + « rgb » + « lum »
-- [[BSImagespaceShaderHDRDownSample64RGB2LumCS]] : « imagespace » + shader graphique + « hdr » + bas + « sample » + « 64 » + « rgb » + « lum » + « cs »
-- [[BSImagespaceShaderHDRTonemapBlendCinematic]] : « imagespace » + shader graphique + « hdr » + « tonemap » + mélange + cinématique
-- [[BSImagespaceShaderHDRTonemapBlendCinematicFade]] : « imagespace » + shader graphique + « hdr » + « tonemap » + mélange + cinématique + fondu
-- [[BSImagespaceShaderHDRTonemapBlendCinematicFinal]] : « imagespace » + shader graphique + « hdr » + « tonemap » + mélange + cinématique + « final »
-- [[BSImagespaceShaderISApplyVolumetricLighting]] : « imagespace » + shader graphique + est + « apply » + volumétrique + éclairage
-- [[BSImagespaceShaderISBlur]] : « imagespace » + shader graphique + est + flou
-- [[BSImagespaceShaderISClearSubRegionCS_CLEAR_COLOR]] : « imagespace » + shader graphique + est + « clear » + « sub » + région + « cs » + couleur
-- [[BSImagespaceShaderISClearSubRegionCS_CLEAR_COLOR_CLEAR_DEPTH]] : « imagespace » + shader graphique + est + « clear » + « sub » + région + « cs » + couleur + profondeur
-- [[BSImagespaceShaderISClearSubRegionCS_CLEAR_DEPTH]] : « imagespace » + shader graphique + est + « clear » + « sub » + région + « cs » + profondeur
-- [[BSImagespaceShaderISCopy]] : « imagespace » + shader graphique + est + copie
-- [[BSImagespaceShaderISCopy_COPY_DEPTH]] : « imagespace » + shader graphique + est + copie + profondeur
-- [[BSImagespaceShaderISCopyBuffersCS]] : « imagespace » + shader graphique + est + copie + mémoire tampon + « cs »
-- [[BSImagespaceShaderISCopyCubemapFace]] : « imagespace » + shader graphique + est + copie + « cubemap » + visage
-- [[BSImagespaceShaderISCopyCubemapFace_EXPOSE_LIGHTING]] : « imagespace » + shader graphique + est + copie + « cubemap » + visage + « expose » + éclairage
-- [[BSImagespaceShaderISCopyInstanceBuffersCS]] : « imagespace » + shader graphique + est + copie + en cours + mémoire tampon + « cs »
-- [[BSImagespaceShaderISCopySubRegionCS]] : « imagespace » + shader graphique + est + copie + « sub » + région + « cs »
-- [[BSImagespaceShaderISCopyUpsample]] : « imagespace » + shader graphique + est + copie + « upsample »
-- [[BSImagespaceShaderISDilate]] : « imagespace » + shader graphique + est + « dilate »
-- [[BSImagespaceShaderISDisplayMapping]] : « imagespace » + shader graphique + est + affichage + correspondance
-- [[BSImagespaceShaderISDOFAverageDepthCS_APPLY_CENTER_WEIGHT_REDUCE_64]] : « imagespace » + shader graphique + « isdof » + moyenne + profondeur + « cs » + « apply » + centre + poids + « reduce » + « 64 »
-- [[BSImagespaceShaderISDOFAverageDepthCS_REDUCE_2]] : « imagespace » + shader graphique + « isdof » + moyenne + profondeur + « cs » + « reduce »
-- [[BSImagespaceShaderISDOFAverageDepthCS_REDUCE_4]] : « imagespace » + shader graphique + « isdof » + moyenne + profondeur + « cs » + « reduce »
-- [[BSImagespaceShaderISDOFBlur_FLOOD_FILL]] : « imagespace » + shader graphique + « isdof » + flou + « flood » + « fill »
-- [[BSImagespaceShaderISDOFBlur_TAPS_SIDE_4]] : « imagespace » + shader graphique + « isdof » + flou + « taps » + côté
-- [[BSImagespaceShaderISDOFBlur_TAPS_SIDE_8]] : « imagespace » + shader graphique + « isdof » + flou + « taps » + côté
-- [[BSImagespaceShaderISDOFComposite]] : « imagespace » + shader graphique + « isdof » + « composite »
-- [[BSImagespaceShaderISDOFComposite_DEBUG_FOCAL]] : « imagespace » + shader graphique + « isdof » + « composite » + test/débogage + « focal »
-- [[BSImagespaceShaderISDOFComposite_DITHER]] : « imagespace » + shader graphique + « isdof » + « composite » + « dither »
-- [[BSImagespaceShaderISDOFComposite_DITHER_FOGGED]] : « imagespace » + shader graphique + « isdof » + « composite » + « dither » + « fogged »
-- [[BSImagespaceShaderISDOFComposite_FOGGED]] : « imagespace » + shader graphique + « isdof » + « composite » + « fogged »
-- [[BSImagespaceShaderISDOFDownsample]] : « imagespace » + shader graphique + « isdof » + « downsample »
-- [[BSImagespaceShaderISDOFTAA]] : « imagespace » + shader graphique + « isdoftaa »
-- [[BSImagespaceShaderISDownsample_COMPENSATE_PICK_BRIGHTEST]] : « imagespace » + shader graphique + est + « downsample » + « compensate » + choix + « brightest »
-- [[BSImagespaceShaderISDownsampleCS_GRIDSIZE_X_PICK_BRIGHTEST]] : « imagespace » + shader graphique + est + « downsample » + « cs » + « gridsize » + choix + « brightest »
-- [[BSImagespaceShaderISDownsampleDepth_MSAA_COPY]] : « imagespace » + shader graphique + est + « downsample » + profondeur + « msaa » + copie
-- [[BSImagespaceShaderISGamma_LUT_ONLY]] : « imagespace » + shader graphique + est + « gamma » + « lut » + seulement
-- [[BSImagespaceShaderISGenerateBoundingSphereCS]] : « imagespace » + shader graphique + est + « generate » + « bounding » + sphère + « cs »
-- [[BSImagespaceShaderISHistogramClearCS]] : « imagespace » + shader graphique + est + « histogram » + « clear » + « cs »
-- [[BSImagespaceShaderISHistogramGenerateCS]] : « imagespace » + shader graphique + est + « histogram » + « generate » + « cs »
-- [[BSImagespaceShaderISHistogramReadCS]] : « imagespace » + shader graphique + est + « histogram » + « read » + « cs »
-- [[BSImagespaceShaderISHistogramVisualize]] : « imagespace » + shader graphique + est + « histogram » + « visualize »
-- [[BSImagespaceShaderISHistogramVisualizeIgnored]] : « imagespace » + shader graphique + est + « histogram » + « visualize » + « ignored »
-- [[BSImagespaceShaderISIBLensFlare]] : « imagespace » + shader graphique + « isib » + objectif + « flare »
-- [[BSImagespaceShaderISMergeVLandLensFlareAdditive_COLOR]] : « imagespace » + shader graphique + est + « merge » + atterrissage/terrain + objectif + « flare » + « additive » + couleur
-- [[BSImagespaceShaderISMergeVLandLensFlareAdditive_COLOR_GREYSCALE]] : « imagespace » + shader graphique + est + « merge » + atterrissage/terrain + objectif + « flare » + « additive » + couleur + « greyscale »
-- [[BSImagespaceShaderISMergeVLandLensFlareAdditive_GREYSCALE]] : « imagespace » + shader graphique + est + « merge » + atterrissage/terrain + objectif + « flare » + « additive » + « greyscale »
-- [[BSImagespaceShaderISOffscreenComposite_COMPOSITE_MSAA]] : « imagespace » + shader graphique + est + hors écran + « composite » + « msaa »
-- [[BSImagespaceShaderISOffscreenComposite_MSAA_RESOLVE]] : « imagespace » + shader graphique + est + hors écran + « composite » + « msaa » + « resolve »
-- [[BSImagespaceShaderISPerlinNoiseCS]] : « imagespace » + shader graphique + est + « perlin » + bruit + « cs »
-- [[BSImagespaceShaderISReconstructHDRSignal]] : « imagespace » + shader graphique + est + « reconstruct » + « hdr » + « signal »
-- [[BSImagespaceShaderISReflectionsDownsample]] : « imagespace » + shader graphique + est + reflets + « downsample »
-- [[BSImagespaceShaderISReflectionsDownsample_DEPTH_ONLY]] : « imagespace » + shader graphique + est + reflets + « downsample » + profondeur + seulement
-- [[BSImagespaceShaderISReflectionsRayTracing]] : « imagespace » + shader graphique + est + reflets + rayon + « tracing »
-- [[BSImagespaceShaderISReflectionsRayTracing_SPECMASK]] : « imagespace » + shader graphique + est + reflets + rayon + « tracing » + « specmask »
-- [[BSImagespaceShaderISReorderInstanceBuffersCS]] : « imagespace » + shader graphique + est + « reorder » + en cours + mémoire tampon + « cs »
-- [[BSImagespaceShaderISShadowAtlasDebug]] : « imagespace » + shader graphique + est + ombre + « atlas » + test/débogage
-- [[BSImagespaceShaderISUnpackGBufferMotionVectors]] : « imagespace » + shader graphique + est + « unpack » + mémoire tampon + mouvement + « vectors »
-- [[BSImagespaceShaderISVatsTarget]] : « imagespace » + shader graphique + est + VATS + cible
-- [[BSImagespaceShaderISVisualizeBuffer_LIGHTMAP_PBR]] : « imagespace » + shader graphique + est + « visualize » + mémoire tampon + « lightmap » + « pbr »
-- [[BSImagespaceShaderISVisualizeWater]] : « imagespace » + shader graphique + est + « visualize » + eau
-- [[BSImagespaceShaderISVolumetricLightingBlurHCS]] : « imagespace » + shader graphique + est + volumétrique + éclairage + flou + « hcs »
-- [[BSImagespaceShaderISVolumetricLightingBlurVCS]] : « imagespace » + shader graphique + est + volumétrique + éclairage + flou + « vcs »
-- [[BSImagespaceShaderLegacy]] : « imagespace » + shader graphique + « legacy »
-- [[BSImagespaceShaderLensFlare]] : « imagespace » + shader graphique + objectif + « flare »
-- [[BSImagespaceShaderLensFlareVisibility]] : « imagespace » + shader graphique + objectif + « flare » + visibilité
-- [[BSImagespaceShaderLocalMap]] : « imagespace » + shader graphique + local + carte
-- [[BSImagespaceShaderLocalMapCompanion]] : « imagespace » + shader graphique + local + carte + compagnon
-- [[BSImagespaceShaderMotionBlur]] : « imagespace » + shader graphique + mouvement + flou
-- [[BSImagespaceShaderNonHDRBlur11]] : « imagespace » + shader graphique + non + « hdr » + flou + « 11 »
-- [[BSImagespaceShaderNonHDRBlur13]] : « imagespace » + shader graphique + non + « hdr » + flou + « 13 »
-- [[BSImagespaceShaderNonHDRBlur15]] : « imagespace » + shader graphique + non + « hdr » + flou + « 15 »
-- [[BSImagespaceShaderNonHDRBlur3]] : « imagespace » + shader graphique + non + « hdr » + flou
-- [[BSImagespaceShaderNonHDRBlur5]] : « imagespace » + shader graphique + non + « hdr » + flou
-- [[BSImagespaceShaderNonHDRBlur7]] : « imagespace » + shader graphique + non + « hdr » + flou
-- [[BSImagespaceShaderNonHDRBlur9]] : « imagespace » + shader graphique + non + « hdr » + flou
-- [[BSImagespaceShaderPixel]] : « imagespace » + shader graphique + « pixel »
-- [[BSImagespaceShaderRadialBlur]] : « imagespace » + shader graphique + « radial » + flou
-- [[BSImagespaceShaderRadialBlurHigh]] : « imagespace » + shader graphique + « radial » + flou + haut
-- [[BSImagespaceShaderRadialBlurMedium]] : « imagespace » + shader graphique + « radial » + flou + moyen
-- [[BSImagespaceShaderRefraction]] : « imagespace » + shader graphique + « refraction »
-- [[BSImagespaceShaderSAOBlurHCS]] : « imagespace » + shader graphique + « sao » + flou + « hcs »
-- [[BSImagespaceShaderSAOBlurVCS]] : « imagespace » + shader graphique + « sao » + flou + « vcs »
-- [[BSImagespaceShaderSAOMinifyCS]] : « imagespace » + shader graphique + « sao » + « minify » + « cs »
-- [[BSImagespaceShaderSAORawAOCS]] : « imagespace » + shader graphique + « sao » + « raw » + « aocs »
-- [[BSImagespaceShaderSAORawAOProceduralNormalsCS]] : « imagespace » + shader graphique + « sao » + « raw » + « ao » + « procedural » + normal + « cs »
-- [[BSImagespaceShaderSSLRBlurH]] : « imagespace » + shader graphique + « sslr » + flou
-- [[BSImagespaceShaderSSLRBlurV]] : « imagespace » + shader graphique + « sslr » + flou
-- [[BSImagespaceShaderTemporalAA]] : « imagespace » + shader graphique + « temporal » + « aa »
-- [[BSImagespaceShaderTextureMask]] : « imagespace » + shader graphique + texture + « mask »
-- [[BSImagespaceShaderUpsampleDynamicResolution]] : « imagespace » + shader graphique + « upsample » + dynamique + résolution
-- [[BSImagespaceShaderWaterBlendHeightmaps]] : « imagespace » + shader graphique + eau + mélange + « heightmaps »
-- [[BSImagespaceShaderWaterDisplacementClearSimulation]] : « imagespace » + shader graphique + eau + « displacement » + « clear » + « simulation »
-- [[BSImagespaceShaderWaterDisplacementNormals]] : « imagespace » + shader graphique + eau + « displacement » + normal
-- [[BSImagespaceShaderWaterDisplacementRainRipple]] : « imagespace » + shader graphique + eau + « displacement » + pluie + « ripple »
-- [[BSImagespaceShaderWaterDisplacementTexOffset]] : « imagespace » + shader graphique + eau + « displacement » + texture + décalage
-- [[BSImagespaceShaderWaterDisplacementWadingRipple]] : « imagespace » + shader graphique + eau + « displacement » + « wading » + « ripple »
-- [[BSImagespaceShaderWaterFlow]] : « imagespace » + shader graphique + eau + « flow »
-- [[BSImagespaceShaderWaterRainHeightmap]] : « imagespace » + shader graphique + eau + pluie + « heightmap »
-- [[BSImagespaceShaderWaterSmoothHeightmap]] : « imagespace » + shader graphique + eau + « smooth » + « heightmap »
-- [[BSImagespaceShaderWaterWadingHeightmap]] : « imagespace » + shader graphique + eau + « wading » + « heightmap »
-- [[BSImGui.Renderer|BSImGui::Renderer]] : « im » + interface + « renderer »
-- [[BSImGuiChainedRenderer]] : « im » + interface + « chained » + « renderer »
-- [[BSImGuiRenderer]] : « im » + interface + « renderer »
-- [[BSImGuiShader]] : « im » + interface + shader graphique
-- [[BSImGuiWebSocketRenderer]] : « im » + interface + « web » + « socket » + « renderer »
-- [[BSInstanceTriShape]] : en cours + triangle + forme
-- [[BSInvMarker]] : « inv » + marqueur
-- [[BSLagBoneController]] : « lag » + os + contrôleur
-- [[BSLeafAnimNode]] : « leaf » + animation + nœud
-- [[BSLensFlareSpriteRenderData]] : objectif + « flare » + « sprite » + rendu graphique + données
-- [[BSLight]] : lumière/léger
-- [[BSLightingShader]] : éclairage + shader graphique
-- [[BSLightingShaderMaterial]] : éclairage + shader graphique + matériau
-- [[BSLightingShaderMaterialBase]] : éclairage + shader graphique + matériau + base
-- [[BSLightingShaderMaterialDismemberment]] : éclairage + shader graphique + matériau + « dismemberment »
-- [[BSLightingShaderMaterialEye]] : éclairage + shader graphique + matériau + œil
-- [[BSLightingShaderMaterialFace]] : éclairage + shader graphique + matériau + visage
-- [[BSLightingShaderMaterialGlowmap]] : éclairage + shader graphique + matériau + « glowmap »
-- [[BSLightingShaderMaterialHairTint]] : éclairage + shader graphique + matériau + cheveux + « tint »
-- [[BSLightingShaderMaterialSkinTint]] : éclairage + shader graphique + matériau + « skin » + « tint »
-- [[BSLightingShaderMaterialTerrain]] : éclairage + shader graphique + matériau + terrain
-- [[BSLightingShaderProperty]] : éclairage + shader graphique + « property »
-- [[BSLightingShaderPropertyColorController]] : éclairage + shader graphique + « property » + couleur + contrôleur
-- [[BSLightingShaderPropertyFloatController]] : éclairage + shader graphique + « property » + « float » + contrôleur
-- [[BSLightingShaderPropertyUShortController]] : éclairage + shader graphique + « property » + court + contrôleur
-- [[BSLightProbeShader]] : lumière/léger + sonde + shader graphique
-- [[BSLines]] : ligne
-- [[BSLODTriShape]] : détail à distance + triangle + forme
-- [[BSLookIKNote]] : regard + « ik » + « note »
-- [[BSMasterParticleSystem]] : maître + particule + système
-- [[BSMergeInstancedTriShape]] : « merge » + « instanced » + triangle + forme
-- [[BSMeshLODTriShape]] : modèle 3D + détail à distance + triangle + forme
-- [[BSMultiBound]] : « multi » + « bound »
-- [[BSMultiBoundAABB]] : « multi » + « bound » + « aabb »
-- [[BSMultiBoundCapsule]] : « multi » + « bound » + « capsule »
-- [[BSMultiBoundNode]] : « multi » + « bound » + nœud
-- [[BSMultiBoundOBB]] : « multi » + « bound » + « obb »
-- [[BSMultiBoundRoom]] : « multi » + « bound » + « room »
-- [[BSMultiBoundShape]] : « multi » + « bound » + forme
-- [[BSMultiBoundSphere]] : « multi » + « bound » + sphère
-- [[BSMultiStreamInstanceTriShape]] : « multi » + flux + en cours + triangle + forme
-- [[BSMultiTargetTreadTransfController]] : « multi » + cible + « tread » + « transf » + contrôleur
-- [[BSNiAlphaPropertyTestRefController]] : transparence + « property » + test + objet placé + contrôleur
-- [[BSNiNode]] : nœud
-- [[BSNodeReferences]] : nœud + référence
-- [[BSNonUniformScaleExtraData]] : non + « uniform » + échelle + donnée ajoutée + données
-- [[BSOcclusionBox]] : objet caché + boîte
-- [[BSOcclusionPlane]] : objet caché + « plane »
-- [[BSOcclusionShape]] : objet caché + forme
-- [[BSOrderedNode]] : « ordered » + nœud
-- [[BSPackedCombinedGeomDataExtra]] : « packed » + combiné + « geom » + données + donnée ajoutée
-- [[BSPackedCombinedSharedGeomDataExtra]] : « packed » + combiné + partagé + « geom » + données + donnée ajoutée
-- [[BSPackedSharedGeometryBuilder]] : « packed » + partagé + géométrie + construction
-- [[BSParentVelocityModifier]] : « parent » + vitesse + modificateur
-- [[BSParticleShader]] : particule + shader graphique
-- [[BSParticleShaderCubeEmitter]] : particule + shader graphique + « cube » + « emitter »
-- [[BSParticleShaderEmitter]] : particule + shader graphique + « emitter »
-- [[BSParticleShaderRainEmitter]] : particule + shader graphique + pluie + « emitter »
-- [[BSParticleShaderSnowEmitter]] : particule + shader graphique + neige + « emitter »
-- [[BSParticleSystemManager]] : particule + système + gestion
-- [[BSPatchList]] : « patch » + liste
-- [[BSPistonController]] : « piston » + contrôleur
-- [[BSPortal]] : « portal »
-- [[BSPortalSharedNode]] : « portal » + partagé + nœud
-- [[BSPositionData]] : position + données
-- [[BSPrecomputedVisibility.BSUmbraDebugRenderer|BSPrecomputedVisibility::BSUmbraDebugRenderer]] : « precomputed » + visibilité + « umbra » + test/débogage + « renderer »
-- [[BSProceduralLightningController]] : « procedural » + « lightning » + contrôleur
-- [[BSProceduralLightningTasklet]] : « procedural » + « lightning » + « tasklet »
-- [[BSPSysArrayEmitter]] : « sys » + tableau + « emitter »
-- [[BSPSysFollowStaticsUpdateModifier]] : « sys » + suivre + fixe + mise à jour + modificateur
-- [[BSPSysHavokUpdateModifier]] : « sys » + physique (Havok) + mise à jour + modificateur
-- [[BSPSysInheritVelocityModifier]] : « sys » + « inherit » + vitesse + modificateur
-- [[BSPSysLODModifier]] : « sys » + détail à distance + modificateur
-- [[BSPSysMultiTargetEmitterCtlr]] : « sys » + « multi » + cible + « emitter » + « ctlr »
-- [[BSPSysRecycleBoundModifier]] : « sys » + « recycle » + « bound » + modificateur
-- [[BSPSysScaleModifier]] : « sys » + échelle + modificateur
-- [[BSPSysSimpleColorModifier]] : « sys » + « simple » + couleur + modificateur
-- [[BSPSysStripUpdateModifier]] : « sys » + « strip » + mise à jour + modificateur
-- [[BSPSysSubTexModifier]] : « sys » + « sub » + texture + modificateur
-- [[BSRangeNode]] : portée + nœud
-- [[BSReference]] : référence
-- [[BSReloadShaderI]] : rechargement + shader graphique
-- [[BSRotAccumTransfInterpolator]] : rotation + « accum » + « transf » + « interpolator »
-- [[BSScaleformImageLoader.BSTextureImage|BSScaleformImageLoader::BSTextureImage]] : « scaleform » + image + « loader » + texture
-- [[BSScaleformManagedExternalTexture]] : « scaleform » + « managed » + externe + texture
-- [[BSScaleformRenderer]] : « scaleform » + « renderer »
-- [[BSSceneGraph]] : scène + graphe
-- [[BSSegmentDataStorage]] : segment + données + « storage »
-- [[BSSegmentedTriShape]] : « segmented » + triangle + forme
-- [[BSShader]] : shader graphique
-- [[BSShaderAccumulator]] : shader graphique + « accumulator »
-- [[BSShaderMaterial]] : shader graphique + matériau
-- [[BSShaderMaterialExtraData]] : shader graphique + matériau + donnée ajoutée + données
-- [[BSShaderProperty]] : shader graphique + « property »
-- [[BSShaderProperty.ForEachVisitor|BSShaderProperty::ForEachVisitor]] : shader graphique + « property » + pour + « each » + parcours
-- [[BSShaderProperty.ForEachVisitorWithTextureType|BSShaderProperty::ForEachVisitorWithTextureType]] : shader graphique + « property » + pour + « each » + parcours + avec + texture + type
-- [[BSShaderResourceManager]] : shader graphique + ressource + gestion
-- [[BSShaderTextureArray]] : shader graphique + texture + tableau
-- [[BSShaderTextureSet]] : shader graphique + texture + définir
-- [[BSShadowDirectionalLight]] : ombre + directionnel + lumière/léger
-- [[BSShadowFrustumLight]] : ombre + « frustum » + lumière/léger
-- [[BSShadowLight]] : ombre + lumière/léger
-- [[BSShadowParabolicLight]] : ombre + « parabolic » + lumière/léger
-- [[BSSimpleScaleController]] : « simple » + échelle + contrôleur
-- [[BSSkin.BoneData|BSSkin::BoneData]] : « skin » + os + données
-- [[BSSkin.Instance|BSSkin::Instance]] : « skin » + en cours
-- [[BSSkyShader]] : ciel + shader graphique
-- [[BSSkyShaderProperty]] : ciel + shader graphique + « property »
-- [[BSSplatterExtraData]] : éclaboussure + donnée ajoutée + données
-- [[BSStormWallShader]] : tempête + mur + shader graphique
-- [[BSStormWallShaderProperty]] : tempête + mur + shader graphique + « property »
-- [[BSStripParticleSystem]] : « strip » + particule + système
-- [[BSStripPSysData]] : « strip » + « sys » + données
-- [[BSSubIndexTriShape]] : « sub » + indice + triangle + forme
-- [[BSTempNode]] : « emp » + nœud
-- [[BSTempNodeManager]] : « emp » + nœud + gestion
-- [[BSTextureArray.StaticTexture|BSTextureArray::StaticTexture]] : « exture » + tableau + fixe + texture
-- [[BSTextureArray.StaticTextureIndexed|BSTextureArray::StaticTextureIndexed]] : « exture » + tableau + fixe + texture + « indexed »
-- [[BSTextureDB.QueuedHandles|BSTextureDB::QueuedHandles]] : « exture » + « db » + en attente + référence
-- [[BSTextureDB.QueuedHandlesWithCallback|BSTextureDB::QueuedHandlesWithCallback]] : « exture » + « db » + en attente + référence + avec + rappel
-- [[BSTextureSet]] : « exture » + définir
-- [[BSTextureStreamer.Manager|BSTextureStreamer::Manager]] : « exture » + « streamer » + gestion
-- [[BSTextureStreamer.StreamDetailI|BSTextureStreamer::StreamDetailI]] : « exture » + « streamer » + flux + « detail »
-- [[BSTextureStreamer.TextureModifyBatch|BSTextureStreamer::TextureModifyBatch]] : « exture » + « streamer » + texture + « modify » + « batch »
-- [[BSTextureStreamer.TextureModifyBatchNoLimit|BSTextureStreamer::TextureModifyBatchNoLimit]] : « exture » + « streamer » + texture + « modify » + « batch » + sans + limite
-- [[BSTextureStreamer.zlibStreamDetail|BSTextureStreamer::zlibStreamDetail]] : « exture » + « streamer » + « zlib » + flux + « detail »
-- [[BSTransformExtra]] : « ransform » + donnée ajoutée
-- [[BSTreadTransfInterpolator]] : « read » + « transf » + « interpolator »
-- [[BSTreeNode]] : « ree » + nœud
-- [[BSTriShape]] : « ri » + forme
-- [[BSUtilityShader]] : « utility » + shader graphique
-- [[BSValueNode]] : valeur + nœud
-- [[BSWArray]] : tableau
-- [[BSWaterShader]] : eau + shader graphique
-- [[BSWaterShaderMaterial]] : eau + shader graphique + matériau
-- [[BSWaterShaderProperty]] : eau + shader graphique + « property »
-- [[BSWindModifier]] : vent + modificateur
-- [[BSXFlags]] : « flags »
-- [[DebugTextParticleSystem]] : test/débogage + texte + particule + système
-- [[DebugTextRenderer]] : test/débogage + texte + « renderer »
-- [[DebugTextTexture]] : test/débogage + texte + texture
-- [[DebugTextureViewer]] : test/débogage + texture + « viewer »
-- [[Enlighten.IGpuTexture|Enlighten::IGpuTexture]] : éclairage (Enlighten) + « gpu » + texture
-- [[Enlighten.IGpuTextureAllocator|Enlighten::IGpuTextureAllocator]] : éclairage (Enlighten) + « gpu » + texture + « allocator »
-- [[Enlighten.IGpuTextureUpdater|Enlighten::IGpuTextureUpdater]] : éclairage (Enlighten) + « gpu » + texture + « updater »
-- [[Enlighten.ILightTransportOutput|Enlighten::ILightTransportOutput]] : éclairage (Enlighten) + lumière/léger + transport + sortie
-- [[Enlighten.LightMethodSelector|Enlighten::LightMethodSelector]] : éclairage (Enlighten) + lumière/léger + « method » + choix
-- [[Enlighten.LightTransportOutput|Enlighten::LightTransportOutput]] : éclairage (Enlighten) + lumière/léger + transport + sortie
-- [[Enlighten.LightTransportPixel|Enlighten::LightTransportPixel]] : éclairage (Enlighten) + lumière/léger + transport + « pixel »
-- [[Enlighten.UpdateLightBatchCommand|Enlighten::UpdateLightBatchCommand]] : éclairage (Enlighten) + mise à jour + lumière/léger + « batch » + commande
-- [[Geo.GeoFp16Texture|Geo::GeoFp16Texture]] : « geo » + « fp » + « 16 » + texture
-- [[Geo.GeoRGBXTexture|Geo::GeoRGBXTexture]] : « geo » + « rgbx » + texture
-- [[Geo.GeoV128Texture|Geo::GeoV128Texture]] : « geo » + « 128 » + texture
-- [[GetBestLightFunctor]] : obtenir + « best » + lumière/léger + petite fonction
-- [[ImageSpaceModifierInstance]] : image + espace + modificateur + en cours
-- [[ImageSpaceModifierInstanceDOF]] : image + espace + modificateur + en cours + flou d'arrière-plan
-- [[ImageSpaceModifierInstanceForm]] : image + espace + modificateur + en cours + fiche
-- [[ImageSpaceModifierInstanceRB]] : image + espace + modificateur + en cours + « rb »
-- [[ImageSpaceModifierInstanceTemp]] : image + espace + modificateur + en cours + « temp »
-- [[ImageSpaceShaderParam]] : image + espace + shader graphique + paramètre
-- [[IRendererResourceManager]] : « renderer » + ressource + gestion
-- [[ITextureDB]] : texture + « db »
-- [[ModManager_Priv.DownloadedModTexture|ModManager_Priv::DownloadedModTexture]] : modification + gestion + « priv » + « downloaded » + texture
-- [[MPSParticleRow]] : « mps » + particule + « row »
-- [[NiAccumulator]] : « accumulator »
-- [[NiAdditionalGeometryData]] : « additional » + géométrie + données
-- [[NiAllocator]] : « allocator »
-- [[NiAlphaProperty]] : transparence + « property »
-- [[NiAmbientLight]] : « ambient » + lumière/léger
-- [[NiAVObject]] : « av » + objet
-- [[NiAVObjectPalette]] : « av » + objet + « palette »
-- [[NiBillboardNode]] : « billboard » + nœud
-- [[NiBinaryExtraData]] : « binary » + donnée ajoutée + données
-- [[NiBinaryStream]] : « binary » + flux
-- [[NiBlendAccumTransformInterpolator]] : mélange + « accum » + « transform » + « interpolator »
-- [[NiBlendBoolInterpolator]] : mélange + « bool » + « interpolator »
-- [[NiBlendColorInterpolator]] : mélange + couleur + « interpolator »
-- [[NiBlendFloatInterpolator]] : mélange + « float » + « interpolator »
-- [[NiBlendInterpolator]] : mélange + « interpolator »
-- [[NiBlendPoint3Interpolator]] : mélange + point + « interpolator »
-- [[NiBlendQuaternionInterpolator]] : mélange + « quaternion » + « interpolator »
-- [[NiBlendTransformInterpolator]] : mélange + « transform » + « interpolator »
-- [[NiBoolData]] : « bool » + données
-- [[NiBooleanExtraData]] : « boolean » + donnée ajoutée + données
-- [[NiBoolInterpController]] : « bool » + interpolation + contrôleur
-- [[NiBoolInterpolator]] : « bool » + « interpolator »
-- [[NiBoolTimelineInterpolator]] : « bool » + « timeline » + « interpolator »
-- [[NiBoundingVolume]] : « bounding » + volume
-- [[NiBoxBV]] : boîte + « bv »
-- [[NiBoxCapsuleIntersector]] : boîte + « capsule » + « intersector »
-- [[NiBoxSphereIntersector]] : boîte + sphère + « intersector »
-- [[NiBSplineBasisData]] : courbe + « basis » + données
-- [[NiBSplineColorInterpolator]] : courbe + couleur + « interpolator »
-- [[NiBSplineCompColorInterpolator]] : courbe + « comp » + couleur + « interpolator »
-- [[NiBSplineCompFloatInterpolator]] : courbe + « comp » + « float » + « interpolator »
-- [[NiBSplineCompPoint3Interpolator]] : courbe + « comp » + point + « interpolator »
-- [[NiBSplineCompTransformInterpolator]] : courbe + « comp » + « transform » + « interpolator »
-- [[NiBSplineData]] : courbe + données
-- [[NiBSplineFloatInterpolator]] : courbe + « float » + « interpolator »
-- [[NiBSplineInterpolator]] : courbe + « interpolator »
-- [[NiBSplinePoint3Interpolator]] : courbe + point + « interpolator »
-- [[NiBSplineTransformInterpolator]] : courbe + « transform » + « interpolator »
-- [[NiBSPNode]] : « bsp » + nœud
-- [[NiCapsuleBV]] : « capsule » + « bv »
-- [[NiCapsuleCapsuleIntersector]] : « capsule » + « intersector »
-- [[NiCapsuleSphereIntersector]] : « capsule » + sphère + « intersector »
-- [[NiCapsuleTriIntersector]] : « capsule » + triangle + « intersector »
-- [[NiCollisionData]] : collision + données
-- [[NiCollisionObject]] : collision + objet
-- [[NiCollisionTraversals.IFindIntersections|NiCollisionTraversals::IFindIntersections]] : collision + « traversals » + trouver + « intersections »
-- [[NiColorData]] : couleur + données
-- [[NiColorExtraData]] : couleur + donnée ajoutée + données
-- [[NiColorExtraDataController]] : couleur + donnée ajoutée + données + contrôleur
-- [[NiColorInterpolator]] : couleur + « interpolator »
-- [[NiControllerManager]] : contrôleur + gestion
-- [[NiControllerSequence]] : contrôleur + « sequence »
-- [[NiDefaultAVObjectPalette]] : par défaut + « av » + objet + « palette »
-- [[NiDirectionalLight]] : directionnel + lumière/léger
-- [[NiExtraData]] : donnée ajoutée + données
-- [[NiExtraDataController]] : donnée ajoutée + données + contrôleur
-- [[NiFile]] : fichier
-- [[NiFloatController]] : « float » + contrôleur
-- [[NiFloatData]] : « float » + données
-- [[NiFloatExtraData]] : « float » + donnée ajoutée + données
-- [[NiFloatExtraDataController]] : « float » + donnée ajoutée + données + contrôleur
-- [[NiFloatInterpController]] : « float » + interpolation + contrôleur
-- [[NiFloatInterpolator]] : « float » + « interpolator »
-- [[NiFloatsExtraData]] : « floats » + donnée ajoutée + données
-- [[NiFloatsExtraDataController]] : « floats » + donnée ajoutée + données + contrôleur
-- [[NiFloatsExtraDataPoint3Controller]] : « floats » + donnée ajoutée + données + point + contrôleur
-- [[NiFogProperty]] : brouillard + « property »
-- [[NiFormArray]] : fiche + tableau
-- [[NiGeometry]] : géométrie
-- [[NiGeometryData]] : géométrie + données
-- [[NiHalfSpaceBV]] : « half » + espace + « bv »
-- [[NiIntegerExtraData]] : « integer » + donnée ajoutée + données
-- [[NiIntegersExtraData]] : « integers » + donnée ajoutée + données
-- [[NiInterpController]] : interpolation + contrôleur
-- [[NiInterpolator]] : « interpolator »
-- [[NiIntersector]] : « intersector »
-- [[NiKeyBasedInterpolator]] : touche/clé + « based » + « interpolator »
-- [[NiKeyframeManager]] : « keyframe » + gestion
-- [[NiLight]] : lumière/léger
-- [[NiLightColorController]] : lumière/léger + couleur + contrôleur
-- [[NiLightDimmerController]] : lumière/léger + variateur + contrôleur
-- [[NiLightRadiusController]] : lumière/léger + rayon + contrôleur
-- [[NiLookAtController]] : regard + à + contrôleur
-- [[NiLookAtInterpolator]] : regard + à + « interpolator »
-- [[NiMemStream]] : « mem » + flux
-- [[NiMeshParticleSystem]] : modèle 3D + particule + système
-- [[NiMeshPSysData]] : modèle 3D + « sys » + données
-- [[NiMorphData]] : déformation + données
-- [[NiMultiTargetTransformController]] : « multi » + cible + « transform » + contrôleur
-- [[NiNode]] : nœud
-- [[NiOBBLeaf]] : « obb » + « leaf »
-- [[NiOBBNode]] : « obb » + nœud
-- [[NiOBBRoot]] : « obb » + « root »
-- [[NiObject]] : objet
-- [[NiObjectNET]] : objet + réseau
-- [[NiParticleMeshes]] : particule + « meshes »
-- [[NiParticleMeshesData]] : particule + « meshes » + données
-- [[NiParticles]] : particules
-- [[NiParticlesData]] : particules + données
-- [[NiParticleSystem]] : particule + système
-- [[NiPick.Results|NiPick::Results]] : choix + résultats
-- [[NiPoint3EulerSpeedViewer]] : point + « euler » + vitesse + « viewer »
-- [[NiPoint3EulerViewer]] : point + « euler » + « viewer »
-- [[NiPoint3InterpController]] : point + interpolation + contrôleur
-- [[NiPoint3Interpolator]] : point + « interpolator »
-- [[NiPoint3SpeedViewer]] : point + vitesse + « viewer »
-- [[NiPoint3Viewer]] : point + « viewer »
-- [[NiPointLight]] : point + lumière/léger
-- [[NiPosData]] : position + données
-- [[NiProperty]] : « property »
-- [[NiPSysAgeDeathModifier]] : « sys » + « age » + mort + modificateur
-- [[NiPSysAirFieldAirFrictionCtlr]] : « sys » + « air » + « field » + « friction » + « ctlr »
-- [[NiPSysAirFieldInheritVelocityCtlr]] : « sys » + « air » + « field » + « inherit » + vitesse + « ctlr »
-- [[NiPSysAirFieldModifier]] : « sys » + « air » + « field » + modificateur
-- [[NiPSysAirFieldSpreadCtlr]] : « sys » + « air » + « field » + dispersion + « ctlr »
-- [[NiPSysBombModifier]] : « sys » + « bomb » + modificateur
-- [[NiPSysBoundUpdateModifier]] : « sys » + « bound » + mise à jour + modificateur
-- [[NiPSysBoxEmitter]] : « sys » + boîte + « emitter »
-- [[NiPSysCollider]] : « sys » + « collider »
-- [[NiPSysColliderManager]] : « sys » + « collider » + gestion
-- [[NiPSysColorModifier]] : « sys » + couleur + modificateur
-- [[NiPSysCylinderEmitter]] : « sys » + « cylinder » + « emitter »
-- [[NiPSysDampeningMinThresholdCtlr]] : « sys » + amortissement + minimum + seuil + « ctlr »
-- [[NiPSysData]] : « sys » + données
-- [[NiPSysDragFieldModifier]] : « sys » + « drag » + « field » + modificateur
-- [[NiPSysDragModifier]] : « sys » + « drag » + modificateur
-- [[NiPSysEmitter]] : « sys » + « emitter »
-- [[NiPSysEmitterCtlr]] : « sys » + « emitter » + « ctlr »
-- [[NiPSysEmitterCtlrData]] : « sys » + « emitter » + « ctlr » + données
-- [[NiPSysEmitterDeclinationCtlr]] : « sys » + « emitter » + « declination » + « ctlr »
-- [[NiPSysEmitterDeclinationVarCtlr]] : « sys » + « emitter » + « declination » + « var » + « ctlr »
-- [[NiPSysEmitterInitialRadiusCtlr]] : « sys » + « emitter » + initial + rayon + « ctlr »
-- [[NiPSysEmitterLifeSpanCtlr]] : « sys » + « emitter » + « life » + « span » + « ctlr »
-- [[NiPSysEmitterPlanarAngleCtlr]] : « sys » + « emitter » + « planar » + angle + « ctlr »
-- [[NiPSysEmitterPlanarAngleVarCtlr]] : « sys » + « emitter » + « planar » + angle + « var » + « ctlr »
-- [[NiPSysEmitterSpeedCtlr]] : « sys » + « emitter » + vitesse + « ctlr »
-- [[NiPSysFieldAttenuationCtlr]] : « sys » + « field » + « attenuation » + « ctlr »
-- [[NiPSysFieldMagnitudeCtlr]] : « sys » + « field » + force + « ctlr »
-- [[NiPSysFieldMaxDistanceCtlr]] : « sys » + « field » + maximum + distance + « ctlr »
-- [[NiPSysFieldModifier]] : « sys » + « field » + modificateur
-- [[NiPSysGravityFieldModifier]] : « sys » + gravité + « field » + modificateur
-- [[NiPSysGravityModifier]] : « sys » + gravité + modificateur
-- [[NiPSysGravityStrengthCtlr]] : « sys » + gravité + force + « ctlr »
-- [[NiPSysGrowFadeModifier]] : « sys » + « grow » + fondu + modificateur
-- [[NiPSysInitialRotAngleCtlr]] : « sys » + initial + rotation + angle + « ctlr »
-- [[NiPSysInitialRotAngleVarCtlr]] : « sys » + initial + rotation + angle + « var » + « ctlr »
-- [[NiPSysInitialRotSpeedCtlr]] : « sys » + initial + rotation + vitesse + « ctlr »
-- [[NiPSysInitialRotSpeedVarCtlr]] : « sys » + initial + rotation + vitesse + « var » + « ctlr »
-- [[NiPSysMeshEmitter]] : « sys » + modèle 3D + « emitter »
-- [[NiPSysMeshUpdateModifier]] : « sys » + modèle 3D + mise à jour + modificateur
-- [[NiPSysModifier]] : « sys » + modificateur
-- [[NiPSysModifierActiveCtlr]] : « sys » + modificateur + actif + « ctlr »
-- [[NiPSysModifierBoolCtlr]] : « sys » + modificateur + « bool » + « ctlr »
-- [[NiPSysModifierCtlr]] : « sys » + modificateur + « ctlr »
-- [[NiPSysModifierFloatCtlr]] : « sys » + modificateur + « float » + « ctlr »
-- [[NiPSysPlanarCollider]] : « sys » + « planar » + « collider »
-- [[NiPSysPositionModifier]] : « sys » + position + modificateur
-- [[NiPSysRadialFieldModifier]] : « sys » + « radial » + « field » + modificateur
-- [[NiPSysResetOnLoopCtlr]] : « sys » + remise à zéro + actif/sur + en boucle + « ctlr »
-- [[NiPSysRotationModifier]] : « sys » + rotation + modificateur
-- [[NiPSysRotDampeningCtlr]] : « sys » + rotation + amortissement + « ctlr »
-- [[NiPSysSpawnModifier]] : « sys » + apparition + modificateur
-- [[NiPSysSphereEmitter]] : « sys » + sphère + « emitter »
-- [[NiPSysSphericalCollider]] : « sys » + « spherical » + « collider »
-- [[NiPSysTurbulenceFieldModifier]] : « sys » + « turbulence » + « field » + modificateur
-- [[NiPSysUpdateCtlr]] : « sys » + mise à jour + « ctlr »
-- [[NiPSysVolumeEmitter]] : « sys » + volume + « emitter »
-- [[NiPSysVortexFieldModifier]] : « sys » + « vortex » + « field » + modificateur
-- [[NiQuaternionInterpolator]] : « quaternion » + « interpolator »
-- [[NiRefObject]] : objet placé + objet
-- [[NiRollController]] : roulis/tirage + contrôleur
-- [[NiRotData]] : rotation + données
-- [[NiSequence]] : « sequence »
-- [[NiSequenceStreamHelper]] : « sequence » + flux + aide
-- [[NiShadeProperty]] : « shade » + « property »
-- [[NiSingleInterpController]] : un seul + interpolation + contrôleur
-- [[NiSkinData]] : « skin » + données
-- [[NiSkinInstance]] : « skin » + en cours
-- [[NiSkinPartition]] : « skin » + « partition »
-- [[NiSphereBV]] : sphère + « bv »
-- [[NiSphereTriIntersector]] : sphère + triangle + « intersector »
-- [[NiSpotLight]] : repérage + lumière/léger
-- [[NiStandardAllocator]] : standard + « allocator »
-- [[NiStream]] : flux
-- [[NiStringExtraData]] : texte + donnée ajoutée + données
-- [[NiStringPalette]] : texte + « palette »
-- [[NiStringsExtraData]] : texte + donnée ajoutée + données
-- [[NiSwitchNode]] : changer + nœud
-- [[NiSwitchStringExtraData]] : changer + texte + donnée ajoutée + données
-- [[NiTextKeyExtraData]] : texte + touche/clé + donnée ajoutée + données
-- [[NiTextKeyMatch]] : texte + touche/clé + partie
-- [[NiTexture]] : texture
-- [[NiTimeController]] : temps + contrôleur
-- [[NiTransformController]] : « transform » + contrôleur
-- [[NiTransformData]] : « transform » + données
-- [[NiTransformInterpolator]] : « transform » + « interpolator »
-- [[NiTriBasedGeom]] : triangle + « based » + « geom »
-- [[NiTriBasedGeomData]] : triangle + « based » + « geom » + données
-- [[NiTriShape]] : triangle + forme
-- [[NiTriShapeData]] : triangle + forme + données
-- [[NiTriStrips]] : triangle + « strips »
-- [[NiTriStripsData]] : triangle + « strips » + données
-- [[NiUnionBV]] : « union » + « bv »
-- [[NiUVData]] : « uv » + données
-- [[NiVectorExtraData]] : « vector » + donnée ajoutée + données
-- [[NiVisController]] : « vis » + contrôleur
-- [[PArrayPoint]] : tableau + point
-- [[ParticleRow]] : particule + « row »
-- [[ParticleRowBase]] : particule + « row » + base
-- [[ParticlesOverlay]] : particules + superposition
-- [[ParticlesTab]] : particules + onglet
-- [[ParticlesTabBase]] : particules + onglet + base
-- [[PowerArmorGeometry]] : puissance + armure + géométrie
-- [[QuickboyGeometry]] : « quickboy » + géométrie
-- [[RefTextureMap]] : objet placé + texture + carte
-- [[RefVisualizationController]] : objet placé + « visualization » + contrôleur
-- [[RenderDebug.DebugRenderCommandArrow|RenderDebug::DebugRenderCommandArrow]] : rendu graphique + test/débogage + commande + flèche
-- [[RenderDebug.DebugRenderCommandBase|RenderDebug::DebugRenderCommandBase]] : rendu graphique + test/débogage + commande + base
-- [[RenderDebug.DebugRenderCommandSphere|RenderDebug::DebugRenderCommandSphere]] : rendu graphique + test/débogage + commande + sphère
-- [[RenderDebug.DebugRenderCommandTimedGeo|RenderDebug::DebugRenderCommandTimedGeo]] : rendu graphique + test/débogage + commande + « timed » + « geo »
-- [[RenderDebug.DebugRenderCommandWireSphere|RenderDebug::DebugRenderCommandWireSphere]] : rendu graphique + test/débogage + commande + « wire » + sphère
-- [[SceneGraph]] : scène + graphe
-- [[SetBaseTexturesFromWeatherTask]] : définir + base + texture + depuis + météo + tâche
-- [[SetDebugRenderingFunctor]] : définir + test/débogage + « rendering » + petite fonction
-- [[SFRenderBufferManager]] : « sf » + rendu graphique + mémoire tampon + gestion
-- [[ShadowSceneNode]] : ombre + scène + nœud
-- [[TexturesOverlay]] : texture + superposition
-- [[TextureUIValue]] : texture + interface + valeur
-- [[TextureUpdateDone]] : texture + mise à jour + « done »
-- [[TextureUpdateStage]] : texture + mise à jour + « stage »
-- [[TextureUpdateStart]] : texture + mise à jour + début
-- [[Umbra.DebugRenderer|Umbra::DebugRenderer]] : « umbra » + test/débogage + « renderer »
-- [[Vats.BSShaderVatsExtraData|Vats::BSShaderVatsExtraData]] : VATS + shader graphique + donnée ajoutée + données
+- [[BSAnimNote]] : Anime une partie d'un modèle
+- [[BSAnimNotes]] : Anime une partie d'un modèle
+- [[BSAnonymousShader]] : Un shader, ou ses réglages d'affichage
+- [[BSAttachRefController]] : Fixe un élément sur un modèle : pièce d'arme, effet, objet
+- [[BSBehaviorGraphExtraData]] : Des données ajoutées à un modèle 3D
+- [[BSBlastNode]] : Un groupe d'objets affichés
+- [[BSBlendTreadTransfInterpolator]] : Anime une partie d'un modèle
+- [[BSBloodSplatterShader]] : Un shader : il calcule l'aspect d'une surface
+- [[BSBloodSplatterShaderProperty]] : Un shader : il calcule l'aspect d'une surface
+- [[BSBoneLODExtraData]] : Des données ajoutées à un modèle 3D
+- [[BSBoneMap]] : Des données ajoutées à un modèle 3D
+- [[BSBound]] : Des données ajoutées à un modèle 3D
+- [[BSChromiumRenderer]] : Gère le navigateur web intégré
+- [[BSClearZNode]] : Un groupe d'objets affichés
+- [[BSClothExtraData]] : Gère les tissus en jeu
+- [[BSCollisionQueryProxyExtraData]] : Garde les objets touchés par un rayon ou un test de contact
+- [[BSCombinedNode]] : Un groupe d'objets affichés
+- [[BSCombinedTriShape]] : Un maillage à afficher, ou ses données
+- [[BSComputeShader]] : Un shader, ou ses réglages d'affichage
+- [[BSConnectPoint.ChildOrigin|BSConnectPoint::ChildOrigin]] : Fixe un élément sur un modèle : pièce d'arme, effet, objet
+- [[BSConnectPoint.Children|BSConnectPoint::Children]] : Fixe un élément sur un modèle : pièce d'arme, effet, objet
+- [[BSConnectPoint.Parents|BSConnectPoint::Parents]] : Fixe un élément sur un modèle : pièce d'arme, effet, objet
+- [[BSDamageStage]] : Une étape de dégâts sur un modèle 3D
+- [[BSDebrisNode]] : Un groupe d'objets affichés
+- [[BSDFCompositeShader]] : Un shader : il calcule l'aspect d'une surface
+- [[BSDFLightShader]] : Un shader : il calcule l'aspect d'une surface
+- [[BSDFPrePassShader]] : Un shader : il calcule l'aspect d'une surface
+- [[BSDismember.BSShaderDismembermentExtraData|BSDismember::BSShaderDismembermentExtraData]] : Un shader, ou ses réglages d'affichage
+- [[BSDismembermentExtraData]] : Gère les membres arrachés
+- [[BSDismembermentLimbExtraData]] : Gère les membres arrachés
+- [[BSDistantObjectExtraData]] : Des données ajoutées à un modèle 3D
+- [[BSDistantObjectInstancedNode]] : Des données ajoutées à un modèle 3D
+- [[BSDoorHavokController]] : Anime une partie d'un modèle
+- [[BSDynamicLines]] : Un maillage à afficher, ou ses données
+- [[BSDynamicTriShape]] : Un maillage à afficher, ou ses données
+- [[BSDynamicTriShapeClone]] : Un maillage à afficher, ou ses données
+- [[BSDynPosData]] : Des positions de points qui changent, pour un visage par exemple
+- [[BSEffectShader]] : Un shader : il calcule l'aspect d'une surface
+- [[BSEffectShaderMaterial]] : Un shader : il calcule l'aspect d'une surface
+- [[BSEffectShaderProperty]] : Un shader : il calcule l'aspect d'une surface
+- [[BSEffectShaderPropertyColorController]] : Un shader : il calcule l'aspect d'une surface
+- [[BSEffectShaderPropertyFloatController]] : Un shader : il calcule l'aspect d'une surface
+- [[BSEnlighten.BSEnlightenTexture|BSEnlighten::BSEnlightenTexture]] : Une partie d'Enlighten, qui calcule la lumière indirecte
+- [[BSEnlighten.Lightmaps.DeleteInputLightCommand|BSEnlighten::Lightmaps::DeleteInputLightCommand]] : Une partie d'Enlighten, qui calcule la lumière indirecte
+- [[BSEnlighten.TextureAllocator|BSEnlighten::TextureAllocator]] : Une partie d'Enlighten, qui calcule la lumière indirecte
+- [[BSEnlightenCubemapShader]] : Une partie d'Enlighten, qui calcule la lumière indirecte
+- [[BSEyeCenterExtraData]] : Des données ajoutées à un modèle 3D
+- [[BSFaceCustomizationShader]] : Un shader : il calcule l'aspect d'une surface
+- [[BSFaceGenAnimationData]] : Construit ou anime le visage d'un personnage
+- [[BSFaceGenBaseMorphExtraData]] : Construit ou anime le visage d'un personnage
+- [[BSFaceGenModelExtraData]] : Construit ou anime le visage d'un personnage
+- [[BSFaceGenModelIndexExtraData]] : Construit ou anime le visage d'un personnage
+- [[BSFaceGenNiNode]] : Construit ou anime le visage d'un personnage
+- [[BSFadeNode]] : Un groupe d'objets affichés
+- [[BSFogProperty]] : Le brouillard sur un objet
+- [[BSFrustumFOVController]] : Anime une partie d'un modèle
+- [[BSFurnitureMarkerNode]] : Des données ajoutées à un modèle 3D
+- [[BSGeometry]] : Un maillage à afficher, ou ses données
+- [[BSGeometryConstructor]] : Un maillage à afficher, ou ses données
+- [[BSGeometryConstructorClient]] : Un maillage à afficher, ou ses données
+- [[BSGeometrySegmentData]] : Un maillage à afficher, ou ses données
+- [[BSGrabIKNote]] : Anime une partie d'un modèle
+- [[BSGraphics.Utility.BSExtendableSkinInstance|BSGraphics::Utility::BSExtendableSkinInstance]] : Un maillage à afficher, ou ses données
+- [[BSGrassShaderProperty]] : Un shader : il calcule l'aspect d'une surface
+- [[BSImagespaceComputeShader]] : Effet d'image : la base des traitements de l'image
+- [[BSImagespaceShader]] : Effet d'image : la base des traitements de l'image
+- [[BSImagespaceShaderBlur11]] : Effet d'image : le flou
+- [[BSImagespaceShaderBlur13]] : Effet d'image : le flou
+- [[BSImagespaceShaderBlur15]] : Effet d'image : le flou
+- [[BSImagespaceShaderBlur3]] : Effet d'image : le flou
+- [[BSImagespaceShaderBlur5]] : Effet d'image : le flou
+- [[BSImagespaceShaderBlur7]] : Effet d'image : le flou
+- [[BSImagespaceShaderBlur9]] : Effet d'image : le flou
+- [[BSImagespaceShaderBrightPassBlur11]] : Effet d'image : le halo autour des zones claires
+- [[BSImagespaceShaderBrightPassBlur13]] : Effet d'image : le halo autour des zones claires
+- [[BSImagespaceShaderBrightPassBlur15]] : Effet d'image : le halo autour des zones claires
+- [[BSImagespaceShaderBrightPassBlur3]] : Effet d'image : le halo autour des zones claires
+- [[BSImagespaceShaderBrightPassBlur5]] : Effet d'image : le halo autour des zones claires
+- [[BSImagespaceShaderBrightPassBlur7]] : Effet d'image : le halo autour des zones claires
+- [[BSImagespaceShaderBrightPassBlur9]] : Effet d'image : le halo autour des zones claires
+- [[BSImagespaceShaderClearGBuffer]] : Effet d'image : les données intermédiaires de l'image
+- [[BSImagespaceShaderClearGBufferAfterMotionVectorUnpacking]] : Effet d'image : les données intermédiaires de l'image
+- [[BSImagespaceShaderClusterOperationsCS_CLUSTER_SORT]] : Effet d'image : le tri des objets à dessiner
+- [[BSImagespaceShaderClusterOperationsCS_CLUSTER_SPLIT_GENERATE_INDIRECT]] : Effet d'image : le tri des objets à dessiner
+- [[BSImagespaceShaderClusterOperationsCS_DISTANCE_CULLING]] : Effet d'image : le tri des objets à dessiner
+- [[BSImagespaceShaderClusterOperationsCS_DISTANCE_CULLING_UMBRA_CULLING]] : Effet d'image : le tri des objets à dessiner
+- [[BSImagespaceShaderClusterOperationsCS_FRUSTUM_CULLING]] : Effet d'image : le tri des objets à dessiner
+- [[BSImagespaceShaderClusterOperationsCS_GENERATE_INDIRECT]] : Effet d'image : le tri des objets à dessiner
+- [[BSImagespaceShaderClusterOperationsCS_GRASS_CULLING]] : Effet d'image : le tri des objets à dessiner
+- [[BSImagespaceShaderClusterOperationsCS_GRASS_CULLING_NW_EFFECT]] : Effet d'image : le tri des objets à dessiner
+- [[BSImagespaceShaderCompute]] : Effet d'image : la base des traitements de l'image
+- [[BSImagespaceShaderCopy]] : Effet d'image : la copie de l'image
+- [[BSImagespaceShaderCopyCustomViewport]] : Effet d'image : la copie de l'image
+- [[BSImagespaceShaderCopyDepth]] : Effet d'image : la copie de l'image
+- [[BSImagespaceShaderCopyDepthMask]] : Effet d'image : la copie de l'image
+- [[BSImagespaceShaderCopyScaleBias]] : Effet d'image : la copie de l'image
+- [[BSImagespaceShaderCopyVisAlpha]] : Effet d'image : la copie de l'image
+- [[BSImagespaceShaderDepthOfField]] : Effet d'image : le flou de profondeur (arrière-plan flou)
+- [[BSImagespaceShaderDepthOfFieldFogged]] : Effet d'image : le flou de profondeur (arrière-plan flou)
+- [[BSImagespaceShaderDepthOfFieldSplitScreen]] : Effet d'image : le flou de profondeur (arrière-plan flou)
+- [[BSImagespaceShaderDistantBlur]] : Effet d'image : le flou de profondeur (arrière-plan flou)
+- [[BSImagespaceShaderDistantBlurFogged]] : Effet d'image : le flou de profondeur (arrière-plan flou)
+- [[BSImagespaceShaderDoubleVision]] : Effet d'image : la vision double
+- [[BSImagespaceShaderDownsampleDepth]] : Effet d'image : la réduction de l'image
+- [[BSImagespaceShaderFullScreenColor]] : Effet d'image : une couleur sur tout l'écran
+- [[BSImagespaceShaderFXAA]] : Effet d'image : le lissage des bords
+- [[BSImagespaceShaderGammaCorrect]] : Effet d'image : la luminosité et les couleurs finales
+- [[BSImagespaceShaderGammaCorrectLUT]] : Effet d'image : la luminosité et les couleurs finales
+- [[BSImagespaceShaderGammaCorrectResize]] : Effet d'image : la luminosité et les couleurs finales
+- [[BSImagespaceShaderGammaLinearize]] : Effet d'image : la luminosité et les couleurs finales
+- [[BSImagespaceShaderGreyScale]] : Effet d'image : le noir et blanc
+- [[BSImagespaceShaderHDRDownSample16]] : Effet d'image : la gestion des fortes lumières (HDR)
+- [[BSImagespaceShaderHDRDownSample16LightAdapt]] : Effet d'image : la gestion des fortes lumières (HDR)
+- [[BSImagespaceShaderHDRDownSample16Lum]] : Effet d'image : la gestion des fortes lumières (HDR)
+- [[BSImagespaceShaderHDRDownSample16LumCS]] : Effet d'image : la gestion des fortes lumières (HDR)
+- [[BSImagespaceShaderHDRDownSample2LightAdaptCS]] : Effet d'image : la gestion des fortes lumières (HDR)
+- [[BSImagespaceShaderHDRDownSample4]] : Effet d'image : la gestion des fortes lumières (HDR)
+- [[BSImagespaceShaderHDRDownSample4CS]] : Effet d'image : la gestion des fortes lumières (HDR)
+- [[BSImagespaceShaderHDRDownSample4LightAdapt]] : Effet d'image : la gestion des fortes lumières (HDR)
+- [[BSImagespaceShaderHDRDownSample4LumCS]] : Effet d'image : la gestion des fortes lumières (HDR)
+- [[BSImagespaceShaderHDRDownSample4RGB2Lum]] : Effet d'image : la gestion des fortes lumières (HDR)
+- [[BSImagespaceShaderHDRDownSample64RGB2LumCS]] : Effet d'image : la gestion des fortes lumières (HDR)
+- [[BSImagespaceShaderHDRTonemapBlendCinematic]] : Effet d'image : l'adaptation des couleurs très lumineuses à l'écran
+- [[BSImagespaceShaderHDRTonemapBlendCinematicFade]] : Effet d'image : l'adaptation des couleurs très lumineuses à l'écran
+- [[BSImagespaceShaderHDRTonemapBlendCinematicFinal]] : Effet d'image : l'adaptation des couleurs très lumineuses à l'écran
+- [[BSImagespaceShaderISApplyVolumetricLighting]] : Effet d'image : les rayons de lumière visibles dans l'air
+- [[BSImagespaceShaderISBlur]] : Effet d'image : le flou
+- [[BSImagespaceShaderISClearSubRegionCS_CLEAR_COLOR]] : Effet d'image : l'effacement d'une zone
+- [[BSImagespaceShaderISClearSubRegionCS_CLEAR_COLOR_CLEAR_DEPTH]] : Effet d'image : l'effacement d'une zone
+- [[BSImagespaceShaderISClearSubRegionCS_CLEAR_DEPTH]] : Effet d'image : l'effacement d'une zone
+- [[BSImagespaceShaderISCopy]] : Effet d'image : la copie de l'image
+- [[BSImagespaceShaderISCopy_COPY_DEPTH]] : Effet d'image : la copie de l'image
+- [[BSImagespaceShaderISCopyBuffersCS]] : Effet d'image : la copie de l'image
+- [[BSImagespaceShaderISCopyCubemapFace]] : Effet d'image : les images de reflet
+- [[BSImagespaceShaderISCopyCubemapFace_EXPOSE_LIGHTING]] : Effet d'image : les images de reflet
+- [[BSImagespaceShaderISCopyInstanceBuffersCS]] : Effet d'image : les données des objets répétés
+- [[BSImagespaceShaderISCopySubRegionCS]] : Effet d'image : la copie de l'image
+- [[BSImagespaceShaderISCopyUpsample]] : Effet d'image : l'agrandissement de l'image
+- [[BSImagespaceShaderISDilate]] : Effet d'image : l'élargissement d'une zone
+- [[BSImagespaceShaderISDisplayMapping]] : Effet d'image : la luminosité et les couleurs finales
+- [[BSImagespaceShaderISDOFAverageDepthCS_APPLY_CENTER_WEIGHT_REDUCE_64]] : Effet d'image : le flou de profondeur (arrière-plan flou)
+- [[BSImagespaceShaderISDOFAverageDepthCS_REDUCE_2]] : Effet d'image : le flou de profondeur (arrière-plan flou)
+- [[BSImagespaceShaderISDOFAverageDepthCS_REDUCE_4]] : Effet d'image : le flou de profondeur (arrière-plan flou)
+- [[BSImagespaceShaderISDOFBlur_FLOOD_FILL]] : Effet d'image : le flou de profondeur (arrière-plan flou)
+- [[BSImagespaceShaderISDOFBlur_TAPS_SIDE_4]] : Effet d'image : le flou de profondeur (arrière-plan flou)
+- [[BSImagespaceShaderISDOFBlur_TAPS_SIDE_8]] : Effet d'image : le flou de profondeur (arrière-plan flou)
+- [[BSImagespaceShaderISDOFComposite]] : Effet d'image : le flou de profondeur (arrière-plan flou)
+- [[BSImagespaceShaderISDOFComposite_DEBUG_FOCAL]] : Effet d'image : le flou de profondeur (arrière-plan flou)
+- [[BSImagespaceShaderISDOFComposite_DITHER]] : Effet d'image : le flou de profondeur (arrière-plan flou)
+- [[BSImagespaceShaderISDOFComposite_DITHER_FOGGED]] : Effet d'image : le flou de profondeur (arrière-plan flou)
+- [[BSImagespaceShaderISDOFComposite_FOGGED]] : Effet d'image : le flou de profondeur (arrière-plan flou)
+- [[BSImagespaceShaderISDOFDownsample]] : Effet d'image : le flou de profondeur (arrière-plan flou)
+- [[BSImagespaceShaderISDOFTAA]] : Effet d'image : le flou de profondeur (arrière-plan flou)
+- [[BSImagespaceShaderISDownsample_COMPENSATE_PICK_BRIGHTEST]] : Effet d'image : la réduction de l'image
+- [[BSImagespaceShaderISDownsampleCS_GRIDSIZE_X_PICK_BRIGHTEST]] : Effet d'image : la réduction de l'image
+- [[BSImagespaceShaderISDownsampleDepth_MSAA_COPY]] : Effet d'image : le lissage des bords
+- [[BSImagespaceShaderISGamma_LUT_ONLY]] : Effet d'image : la luminosité et les couleurs finales
+- [[BSImagespaceShaderISGenerateBoundingSphereCS]] : Effet d'image : la taille des objets à trier
+- [[BSImagespaceShaderISHistogramClearCS]] : Effet d'image : la mesure de la luminosité de l'image
+- [[BSImagespaceShaderISHistogramGenerateCS]] : Effet d'image : la mesure de la luminosité de l'image
+- [[BSImagespaceShaderISHistogramReadCS]] : Effet d'image : la mesure de la luminosité de l'image
+- [[BSImagespaceShaderISHistogramVisualize]] : Effet d'image : la mesure de la luminosité de l'image
+- [[BSImagespaceShaderISHistogramVisualizeIgnored]] : Effet d'image : la mesure de la luminosité de l'image
+- [[BSImagespaceShaderISIBLensFlare]] : Effet d'image : l'éblouissement de l'objectif
+- [[BSImagespaceShaderISMergeVLandLensFlareAdditive_COLOR]] : Effet d'image : les rayons de lumière visibles dans l'air
+- [[BSImagespaceShaderISMergeVLandLensFlareAdditive_COLOR_GREYSCALE]] : Effet d'image : les rayons de lumière visibles dans l'air
+- [[BSImagespaceShaderISMergeVLandLensFlareAdditive_GREYSCALE]] : Effet d'image : les rayons de lumière visibles dans l'air
+- [[BSImagespaceShaderISOffscreenComposite_COMPOSITE_MSAA]] : Effet d'image : le lissage des bords
+- [[BSImagespaceShaderISOffscreenComposite_MSAA_RESOLVE]] : Effet d'image : le lissage des bords
+- [[BSImagespaceShaderISPerlinNoiseCS]] : Effet d'image : le bruit aléatoire
+- [[BSImagespaceShaderISReconstructHDRSignal]] : Effet d'image : la gestion des fortes lumières (HDR)
+- [[BSImagespaceShaderISReflectionsDownsample]] : Effet d'image : les reflets
+- [[BSImagespaceShaderISReflectionsDownsample_DEPTH_ONLY]] : Effet d'image : les reflets
+- [[BSImagespaceShaderISReflectionsRayTracing]] : Effet d'image : les reflets
+- [[BSImagespaceShaderISReflectionsRayTracing_SPECMASK]] : Effet d'image : les reflets
+- [[BSImagespaceShaderISReorderInstanceBuffersCS]] : Effet d'image : les données des objets répétés
+- [[BSImagespaceShaderISShadowAtlasDebug]] : Effet d'image : les ombres
+- [[BSImagespaceShaderISUnpackGBufferMotionVectors]] : Effet d'image : les données intermédiaires de l'image
+- [[BSImagespaceShaderISVatsTarget]] : Effet d'image : la cible du VATS
+- [[BSImagespaceShaderISVisualizeBuffer_LIGHTMAP_PBR]] : Effet d'image : les données intermédiaires de l'image
+- [[BSImagespaceShaderISVisualizeWater]] : Effet d'image : l'eau : vagues, courant et pluie
+- [[BSImagespaceShaderISVolumetricLightingBlurHCS]] : Effet d'image : les rayons de lumière visibles dans l'air
+- [[BSImagespaceShaderISVolumetricLightingBlurVCS]] : Effet d'image : les rayons de lumière visibles dans l'air
+- [[BSImagespaceShaderLegacy]] : Effet d'image : la base des traitements de l'image
+- [[BSImagespaceShaderLensFlare]] : Effet d'image : l'éblouissement de l'objectif
+- [[BSImagespaceShaderLensFlareVisibility]] : Effet d'image : l'éblouissement de l'objectif
+- [[BSImagespaceShaderLocalMap]] : Effet d'image : la carte locale
+- [[BSImagespaceShaderLocalMapCompanion]] : Effet d'image : la carte locale
+- [[BSImagespaceShaderMotionBlur]] : Effet d'image : le flou de mouvement
+- [[BSImagespaceShaderNonHDRBlur11]] : Effet d'image : la gestion des fortes lumières (HDR)
+- [[BSImagespaceShaderNonHDRBlur13]] : Effet d'image : la gestion des fortes lumières (HDR)
+- [[BSImagespaceShaderNonHDRBlur15]] : Effet d'image : la gestion des fortes lumières (HDR)
+- [[BSImagespaceShaderNonHDRBlur3]] : Effet d'image : la gestion des fortes lumières (HDR)
+- [[BSImagespaceShaderNonHDRBlur5]] : Effet d'image : la gestion des fortes lumières (HDR)
+- [[BSImagespaceShaderNonHDRBlur7]] : Effet d'image : la gestion des fortes lumières (HDR)
+- [[BSImagespaceShaderNonHDRBlur9]] : Effet d'image : la gestion des fortes lumières (HDR)
+- [[BSImagespaceShaderPixel]] : Effet d'image : la base des traitements de l'image
+- [[BSImagespaceShaderRadialBlur]] : Effet d'image : le flou en cercle
+- [[BSImagespaceShaderRadialBlurHigh]] : Effet d'image : le flou en cercle
+- [[BSImagespaceShaderRadialBlurMedium]] : Effet d'image : le flou en cercle
+- [[BSImagespaceShaderRefraction]] : Effet d'image : la déformation de l'image (chaleur, verre)
+- [[BSImagespaceShaderSAOBlurHCS]] : Effet d'image : l'ombre douce dans les coins (occlusion ambiante)
+- [[BSImagespaceShaderSAOBlurVCS]] : Effet d'image : l'ombre douce dans les coins (occlusion ambiante)
+- [[BSImagespaceShaderSAOMinifyCS]] : Effet d'image : l'ombre douce dans les coins (occlusion ambiante)
+- [[BSImagespaceShaderSAORawAOCS]] : Effet d'image : l'ombre douce dans les coins (occlusion ambiante)
+- [[BSImagespaceShaderSAORawAOProceduralNormalsCS]] : Effet d'image : l'ombre douce dans les coins (occlusion ambiante)
+- [[BSImagespaceShaderSSLRBlurH]] : Effet d'image : les reflets
+- [[BSImagespaceShaderSSLRBlurV]] : Effet d'image : les reflets
+- [[BSImagespaceShaderTemporalAA]] : Effet d'image : le lissage des bords
+- [[BSImagespaceShaderTextureMask]] : Effet d'image : le masque de l'image
+- [[BSImagespaceShaderUpsampleDynamicResolution]] : Effet d'image : l'agrandissement de l'image
+- [[BSImagespaceShaderWaterBlendHeightmaps]] : Effet d'image : l'eau : vagues, courant et pluie
+- [[BSImagespaceShaderWaterDisplacementClearSimulation]] : Effet d'image : l'eau : vagues, courant et pluie
+- [[BSImagespaceShaderWaterDisplacementNormals]] : Effet d'image : l'eau : vagues, courant et pluie
+- [[BSImagespaceShaderWaterDisplacementRainRipple]] : Effet d'image : l'eau : vagues, courant et pluie
+- [[BSImagespaceShaderWaterDisplacementTexOffset]] : Effet d'image : l'eau : vagues, courant et pluie
+- [[BSImagespaceShaderWaterDisplacementWadingRipple]] : Effet d'image : l'eau : vagues, courant et pluie
+- [[BSImagespaceShaderWaterFlow]] : Effet d'image : l'eau : vagues, courant et pluie
+- [[BSImagespaceShaderWaterRainHeightmap]] : Effet d'image : l'eau : vagues, courant et pluie
+- [[BSImagespaceShaderWaterSmoothHeightmap]] : Effet d'image : l'eau : vagues, courant et pluie
+- [[BSImagespaceShaderWaterWadingHeightmap]] : Effet d'image : l'eau : vagues, courant et pluie
+- [[BSImGui.Renderer|BSImGui::Renderer]] : Une fenêtre de test des développeurs (ImGui)
+- [[BSImGuiChainedRenderer]] : Une fenêtre de test des développeurs (ImGui)
+- [[BSImGuiRenderer]] : Une fenêtre de test des développeurs (ImGui)
+- [[BSImGuiShader]] : Une fenêtre de test des développeurs (ImGui)
+- [[BSImGuiWebSocketRenderer]] : Une fenêtre de test des développeurs (ImGui)
+- [[BSInstanceTriShape]] : Un maillage à afficher, ou ses données
+- [[BSInvMarker]] : Des données ajoutées à un modèle 3D
+- [[BSLagBoneController]] : Anime une partie d'un modèle
+- [[BSLeafAnimNode]] : Un maillage à afficher, ou ses données
+- [[BSLensFlareSpriteRenderData]] : Une image de l'éblouissement de l'objectif
+- [[BSLight]] : Une lumière qui peut faire des ombres
+- [[BSLightingShader]] : Un shader : il calcule l'aspect d'une surface
+- [[BSLightingShaderMaterial]] : Un shader : il calcule l'aspect d'une surface
+- [[BSLightingShaderMaterialBase]] : Un shader : il calcule l'aspect d'une surface
+- [[BSLightingShaderMaterialDismemberment]] : Un shader : il calcule l'aspect d'une surface
+- [[BSLightingShaderMaterialEye]] : Un shader : il calcule l'aspect d'une surface
+- [[BSLightingShaderMaterialFace]] : Un shader : il calcule l'aspect d'une surface
+- [[BSLightingShaderMaterialGlowmap]] : Un shader : il calcule l'aspect d'une surface
+- [[BSLightingShaderMaterialHairTint]] : Un shader : il calcule l'aspect d'une surface
+- [[BSLightingShaderMaterialSkinTint]] : Un shader : il calcule l'aspect d'une surface
+- [[BSLightingShaderMaterialTerrain]] : Un shader : il calcule l'aspect d'une surface
+- [[BSLightingShaderProperty]] : Un shader : il calcule l'aspect d'une surface
+- [[BSLightingShaderPropertyColorController]] : Un shader : il calcule l'aspect d'une surface
+- [[BSLightingShaderPropertyFloatController]] : Un shader : il calcule l'aspect d'une surface
+- [[BSLightingShaderPropertyUShortController]] : Un shader : il calcule l'aspect d'une surface
+- [[BSLightProbeShader]] : Un shader : il calcule l'aspect d'une surface
+- [[BSLines]] : Un maillage à afficher, ou ses données
+- [[BSLODTriShape]] : Un maillage à afficher, ou ses données
+- [[BSLookIKNote]] : Anime une partie d'un modèle
+- [[BSMasterParticleSystem]] : Gère les particules partagées, comme la pluie ou la fumée
+- [[BSMergeInstancedTriShape]] : Un maillage à afficher, ou ses données
+- [[BSMeshLODTriShape]] : Un maillage à afficher, ou ses données
+- [[BSMultiBound]] : Évite de dessiner ce qui n'est pas visible
+- [[BSMultiBoundAABB]] : Évite de dessiner ce qui n'est pas visible
+- [[BSMultiBoundCapsule]] : Évite de dessiner ce qui n'est pas visible
+- [[BSMultiBoundNode]] : Évite de dessiner ce qui n'est pas visible
+- [[BSMultiBoundOBB]] : Évite de dessiner ce qui n'est pas visible
+- [[BSMultiBoundRoom]] : Évite de dessiner ce qui n'est pas visible
+- [[BSMultiBoundShape]] : Évite de dessiner ce qui n'est pas visible
+- [[BSMultiBoundSphere]] : Évite de dessiner ce qui n'est pas visible
+- [[BSMultiStreamInstanceTriShape]] : Un maillage à afficher, ou ses données
+- [[BSMultiTargetTreadTransfController]] : Anime une partie d'un modèle
+- [[BSNiAlphaPropertyTestRefController]] : Anime une partie d'un modèle
+- [[BSNiNode]] : Un groupe d'objets affichés
+- [[BSNodeReferences]] : Garde des liens vers des objets du jeu dans un modèle 3D
+- [[BSNonUniformScaleExtraData]] : Des données ajoutées à un modèle 3D
+- [[BSOcclusionBox]] : Évite de dessiner ce qui n'est pas visible
+- [[BSOcclusionPlane]] : Évite de dessiner ce qui n'est pas visible
+- [[BSOcclusionShape]] : Évite de dessiner ce qui n'est pas visible
+- [[BSOrderedNode]] : Un groupe d'objets affichés
+- [[BSPackedCombinedGeomDataExtra]] : Un maillage à afficher, ou ses données
+- [[BSPackedCombinedSharedGeomDataExtra]] : Un maillage à afficher, ou ses données
+- [[BSPackedSharedGeometryBuilder]] : Un maillage à afficher, ou ses données
+- [[BSParentVelocityModifier]] : Pousse ou freine les particules
+- [[BSParticleShader]] : Un shader, ou ses réglages d'affichage
+- [[BSParticleShaderCubeEmitter]] : L'endroit d'où sortent les particules, ou sa vitesse et son angle
+- [[BSParticleShaderEmitter]] : L'endroit d'où sortent les particules, ou sa vitesse et son angle
+- [[BSParticleShaderRainEmitter]] : L'endroit d'où sortent les particules, ou sa vitesse et son angle
+- [[BSParticleShaderSnowEmitter]] : L'endroit d'où sortent les particules, ou sa vitesse et son angle
+- [[BSParticleSystemManager]] : Gère les particules partagées, comme la pluie ou la fumée
+- [[BSPatchList]] : Une liste de modifications à appliquer (supposé)
+- [[BSPistonController]] : Anime une partie d'un modèle
+- [[BSPortal]] : Évite de dessiner ce qui n'est pas visible
+- [[BSPortalSharedNode]] : Évite de dessiner ce qui n'est pas visible
+- [[BSPositionData]] : Des données ajoutées à un modèle 3D
+- [[BSPrecomputedVisibility.BSUmbraDebugRenderer|BSPrecomputedVisibility::BSUmbraDebugRenderer]] : Un outil d'Umbra, qui évite de dessiner ce qui est caché
+- [[BSProceduralLightningController]] : Anime une partie d'un modèle
+- [[BSProceduralLightningTasklet]] : Fait tourner des calculs en parallèle
+- [[BSPSysArrayEmitter]] : L'endroit d'où sortent les particules, ou sa vitesse et son angle
+- [[BSPSysFollowStaticsUpdateModifier]] : Met à jour les particules à chaque image
+- [[BSPSysHavokUpdateModifier]] : Met à jour les particules à chaque image
+- [[BSPSysInheritVelocityModifier]] : Pousse ou freine les particules
+- [[BSPSysLODModifier]] : Réduit les particules au loin
+- [[BSPSysMultiTargetEmitterCtlr]] : L'endroit d'où sortent les particules, ou sa vitesse et son angle
+- [[BSPSysRecycleBoundModifier]] : Met à jour les particules à chaque image
+- [[BSPSysScaleModifier]] : Change la taille des particules
+- [[BSPSysSimpleColorModifier]] : Change la couleur des particules
+- [[BSPSysStripUpdateModifier]] : Affiche les particules en ruban
+- [[BSPSysSubTexModifier]] : Met à jour les particules à chaque image
+- [[BSRangeNode]] : Un groupe d'objets affichés
+- [[BSReference]] : Garde des liens vers des objets du jeu dans un modèle 3D
+- [[BSReloadShaderI]] : Un shader, ou ses réglages d'affichage
+- [[BSRotAccumTransfInterpolator]] : Anime une partie d'un modèle
+- [[BSScaleformImageLoader.BSTextureImage|BSScaleformImageLoader::BSTextureImage]] : Relie un menu Scaleform au jeu
+- [[BSScaleformManagedExternalTexture]] : Relie un menu Scaleform au jeu
+- [[BSScaleformRenderer]] : Dessine les menus Scaleform
+- [[BSSceneGraph]] : Une partie du système d'animation
+- [[BSSegmentDataStorage]] : Un maillage à afficher, ou ses données
+- [[BSSegmentedTriShape]] : Un maillage à afficher, ou ses données
+- [[BSShader]] : Un shader, ou ses réglages d'affichage
+- [[BSShaderAccumulator]] : Un shader, ou ses réglages d'affichage
+- [[BSShaderMaterial]] : Un shader, ou ses réglages d'affichage
+- [[BSShaderMaterialExtraData]] : Un shader, ou ses réglages d'affichage
+- [[BSShaderProperty]] : Un shader, ou ses réglages d'affichage
+- [[BSShaderProperty.ForEachVisitor|BSShaderProperty::ForEachVisitor]] : Un shader, ou ses réglages d'affichage
+- [[BSShaderProperty.ForEachVisitorWithTextureType|BSShaderProperty::ForEachVisitorWithTextureType]] : Un shader, ou ses réglages d'affichage
+- [[BSShaderResourceManager]] : Un shader, ou ses réglages d'affichage
+- [[BSShaderTextureArray]] : Un shader, ou ses réglages d'affichage
+- [[BSShaderTextureSet]] : Un shader, ou ses réglages d'affichage
+- [[BSShadowDirectionalLight]] : Une lumière qui peut faire des ombres
+- [[BSShadowFrustumLight]] : Une lumière qui peut faire des ombres
+- [[BSShadowLight]] : Une lumière qui peut faire des ombres
+- [[BSShadowParabolicLight]] : Une lumière qui peut faire des ombres
+- [[BSSimpleScaleController]] : Anime une partie d'un modèle
+- [[BSSkin.BoneData|BSSkin::BoneData]] : Un maillage à afficher, ou ses données
+- [[BSSkin.Instance|BSSkin::Instance]] : Un maillage à afficher, ou ses données
+- [[BSSkyShader]] : Un shader : il calcule l'aspect d'une surface
+- [[BSSkyShaderProperty]] : Un shader : il calcule l'aspect d'une surface
+- [[BSSplatterExtraData]] : Des taches de sang
+- [[BSStormWallShader]] : Un shader : il calcule l'aspect d'une surface
+- [[BSStormWallShaderProperty]] : Un shader : il calcule l'aspect d'une surface
+- [[BSStripParticleSystem]] : Affiche les particules en ruban
+- [[BSStripPSysData]] : Affiche les particules en ruban
+- [[BSSubIndexTriShape]] : Un maillage à afficher, ou ses données
+- [[BSTempNode]] : Un groupe d'objets affichés
+- [[BSTempNodeManager]] : Un groupe d'objets affichés
+- [[BSTextureArray.StaticTexture|BSTextureArray::StaticTexture]] : Charge ou garde des textures
+- [[BSTextureArray.StaticTextureIndexed|BSTextureArray::StaticTextureIndexed]] : Charge ou garde des textures
+- [[BSTextureDB.QueuedHandles|BSTextureDB::QueuedHandles]] : Charge ou garde des textures
+- [[BSTextureDB.QueuedHandlesWithCallback|BSTextureDB::QueuedHandlesWithCallback]] : Charge ou garde des textures
+- [[BSTextureSet]] : Charge ou garde des textures
+- [[BSTextureStreamer.Manager|BSTextureStreamer::Manager]] : Charge ou garde des textures
+- [[BSTextureStreamer.StreamDetailI|BSTextureStreamer::StreamDetailI]] : Charge ou garde des textures
+- [[BSTextureStreamer.TextureModifyBatch|BSTextureStreamer::TextureModifyBatch]] : Charge ou garde des textures
+- [[BSTextureStreamer.TextureModifyBatchNoLimit|BSTextureStreamer::TextureModifyBatchNoLimit]] : Charge ou garde des textures
+- [[BSTextureStreamer.zlibStreamDetail|BSTextureStreamer::zlibStreamDetail]] : Charge ou garde des textures
+- [[BSTransformExtra]] : Des données ajoutées à un modèle 3D
+- [[BSTreadTransfInterpolator]] : Anime une partie d'un modèle
+- [[BSTreeNode]] : Un maillage à afficher, ou ses données
+- [[BSTriShape]] : Un maillage à afficher, ou ses données
+- [[BSUtilityShader]] : Un shader, ou ses réglages d'affichage
+- [[BSValueNode]] : Un groupe d'objets affichés
+- [[BSWArray]] : Une liste enregistrée dans un modèle 3D
+- [[BSWaterShader]] : Un shader : il calcule l'aspect d'une surface
+- [[BSWaterShaderMaterial]] : Un shader : il calcule l'aspect d'une surface
+- [[BSWaterShaderProperty]] : Un shader : il calcule l'aspect d'une surface
+- [[BSWindModifier]] : Pousse ou freine les particules
+- [[BSXFlags]] : Les options d'un modèle : animé, avec collisions, avec ragdoll…
+- [[DebugTextParticleSystem]] : Page de test à l'écran : les particules
+- [[DebugTextRenderer]] : Page de test à l'écran : le rendu
+- [[DebugTextTexture]] : Page de test à l'écran : les textures
+- [[DebugTextureViewer]] : Affiche des informations de test à l'écran
+- [[Enlighten.IGpuTexture|Enlighten::IGpuTexture]] : Une partie d'Enlighten, qui calcule la lumière indirecte
+- [[Enlighten.IGpuTextureAllocator|Enlighten::IGpuTextureAllocator]] : Une partie d'Enlighten, qui calcule la lumière indirecte
+- [[Enlighten.IGpuTextureUpdater|Enlighten::IGpuTextureUpdater]] : Une partie d'Enlighten, qui calcule la lumière indirecte
+- [[Enlighten.ILightTransportOutput|Enlighten::ILightTransportOutput]] : Une partie d'Enlighten, qui calcule la lumière indirecte
+- [[Enlighten.LightMethodSelector|Enlighten::LightMethodSelector]] : Une partie d'Enlighten, qui calcule la lumière indirecte
+- [[Enlighten.LightTransportOutput|Enlighten::LightTransportOutput]] : Une partie d'Enlighten, qui calcule la lumière indirecte
+- [[Enlighten.LightTransportPixel|Enlighten::LightTransportPixel]] : Une partie d'Enlighten, qui calcule la lumière indirecte
+- [[Enlighten.UpdateLightBatchCommand|Enlighten::UpdateLightBatchCommand]] : Une partie d'Enlighten, qui calcule la lumière indirecte
+- [[Geo.GeoFp16Texture|Geo::GeoFp16Texture]] : Un outil de base d'Enlighten, la lumière indirecte : mémoire, fichiers, textures
+- [[Geo.GeoRGBXTexture|Geo::GeoRGBXTexture]] : Un outil de base d'Enlighten, la lumière indirecte : mémoire, fichiers, textures
+- [[Geo.GeoV128Texture|Geo::GeoV128Texture]] : Un outil de base d'Enlighten, la lumière indirecte : mémoire, fichiers, textures
+- [[GetBestLightFunctor]] : Cherche la lumière la plus proche ou la plus forte
+- [[ImageSpaceModifierInstance]] : Effet d'image : la base des traitements de l'image
+- [[ImageSpaceModifierInstanceDOF]] : Effet d'image : le flou de profondeur (arrière-plan flou)
+- [[ImageSpaceModifierInstanceForm]] : Effet d'image : la base des traitements de l'image
+- [[ImageSpaceModifierInstanceRB]] : Effet d'image : le flou en cercle
+- [[ImageSpaceModifierInstanceTemp]] : Effet d'image : la base des traitements de l'image
+- [[ImageSpaceShaderParam]] : Effet d'image : la base des traitements de l'image
+- [[IRendererResourceManager]] : Dessine l'image du jeu
+- [[ITextureDB]] : Charge ou garde des textures
+- [[ModManager_Priv.DownloadedModTexture|ModManager_Priv::DownloadedModTexture]] : Gère les mods téléchargés
+- [[MPSParticleRow]] : Une ligne de la liste de test des particules
+- [[NiAccumulator]] : Moteur graphique : le regroupement des objets avant de les dessiner
+- [[NiAdditionalGeometryData]] : Moteur graphique : des données ajoutées à un maillage
+- [[NiAllocator]] : Moteur graphique : la réserve de mémoire du moteur graphique
+- [[NiAlphaProperty]] : Moteur graphique : la transparence
+- [[NiAmbientLight]] : Moteur graphique : une lumière partout égale
+- [[NiAVObject]] : Moteur graphique : la base de tout objet affiché : position, taille, visibilité
+- [[NiAVObjectPalette]] : Moteur graphique : la liste des objets affichés, retrouvés par leur nom
+- [[NiBillboardNode]] : Moteur graphique : un objet qui fait toujours face à la caméra
+- [[NiBinaryExtraData]] : Moteur graphique : une valeur ajoutée à un modèle (nombre, texte, oui/non)
+- [[NiBinaryStream]] : Moteur graphique : la lecture d'un fichier .nif
+- [[NiBlendAccumTransformInterpolator]] : Moteur graphique : le calcul d'une valeur animée entre deux images clés
+- [[NiBlendBoolInterpolator]] : Moteur graphique : le calcul d'une valeur animée entre deux images clés
+- [[NiBlendColorInterpolator]] : Moteur graphique : le calcul d'une valeur animée entre deux images clés
+- [[NiBlendFloatInterpolator]] : Moteur graphique : le calcul d'une valeur animée entre deux images clés
+- [[NiBlendInterpolator]] : Moteur graphique : le calcul d'une valeur animée entre deux images clés
+- [[NiBlendPoint3Interpolator]] : Moteur graphique : le calcul d'une valeur animée entre deux images clés
+- [[NiBlendQuaternionInterpolator]] : Moteur graphique : le calcul d'une valeur animée entre deux images clés
+- [[NiBlendTransformInterpolator]] : Moteur graphique : le calcul d'une valeur animée entre deux images clés
+- [[NiBoolData]] : Moteur graphique : les valeurs d'une animation ou d'un modèle
+- [[NiBooleanExtraData]] : Moteur graphique : une valeur ajoutée à un modèle (nombre, texte, oui/non)
+- [[NiBoolInterpController]] : Moteur graphique : le calcul d'une valeur animée entre deux images clés
+- [[NiBoolInterpolator]] : Moteur graphique : le calcul d'une valeur animée entre deux images clés
+- [[NiBoolTimelineInterpolator]] : Moteur graphique : le calcul d'une valeur animée entre deux images clés
+- [[NiBoundingVolume]] : Moteur graphique : un volume simple autour d'un objet
+- [[NiBoxBV]] : Moteur graphique : un volume simple autour d'un objet
+- [[NiBoxCapsuleIntersector]] : Moteur graphique : un test de contact entre deux formes simples
+- [[NiBoxSphereIntersector]] : Moteur graphique : un test de contact entre deux formes simples
+- [[NiBSplineBasisData]] : Moteur graphique : les valeurs d'une animation ou d'un modèle
+- [[NiBSplineColorInterpolator]] : Moteur graphique : le calcul d'une valeur animée entre deux images clés
+- [[NiBSplineCompColorInterpolator]] : Moteur graphique : le calcul d'une valeur animée entre deux images clés
+- [[NiBSplineCompFloatInterpolator]] : Moteur graphique : le calcul d'une valeur animée entre deux images clés
+- [[NiBSplineCompPoint3Interpolator]] : Moteur graphique : le calcul d'une valeur animée entre deux images clés
+- [[NiBSplineCompTransformInterpolator]] : Moteur graphique : le calcul d'une valeur animée entre deux images clés
+- [[NiBSplineData]] : Moteur graphique : les valeurs d'une animation ou d'un modèle
+- [[NiBSplineFloatInterpolator]] : Moteur graphique : le calcul d'une valeur animée entre deux images clés
+- [[NiBSplineInterpolator]] : Moteur graphique : le calcul d'une valeur animée entre deux images clés
+- [[NiBSplinePoint3Interpolator]] : Moteur graphique : le calcul d'une valeur animée entre deux images clés
+- [[NiBSplineTransformInterpolator]] : Moteur graphique : le calcul d'une valeur animée entre deux images clés
+- [[NiBSPNode]] : Moteur graphique : un groupe d'objets affichés
+- [[NiCapsuleBV]] : Moteur graphique : un volume simple autour d'un objet
+- [[NiCapsuleCapsuleIntersector]] : Moteur graphique : un test de contact entre deux formes simples
+- [[NiCapsuleSphereIntersector]] : Moteur graphique : un test de contact entre deux formes simples
+- [[NiCapsuleTriIntersector]] : Moteur graphique : un test de contact entre deux formes simples
+- [[NiCollisionData]] : Moteur graphique : un test de contact entre deux objets affichés
+- [[NiCollisionObject]] : Moteur graphique : le lien entre un objet affiché et ses collisions
+- [[NiCollisionTraversals.IFindIntersections|NiCollisionTraversals::IFindIntersections]] : Moteur graphique : un test de contact entre deux objets affichés
+- [[NiColorData]] : Moteur graphique : les valeurs d'une animation ou d'un modèle
+- [[NiColorExtraData]] : Moteur graphique : une valeur ajoutée à un modèle (nombre, texte, oui/non)
+- [[NiColorExtraDataController]] : Moteur graphique : une valeur ajoutée à un modèle (nombre, texte, oui/non)
+- [[NiColorInterpolator]] : Moteur graphique : le calcul d'une valeur animée entre deux images clés
+- [[NiControllerManager]] : Moteur graphique : les animations contenues dans un modèle
+- [[NiControllerSequence]] : Moteur graphique : les animations contenues dans un modèle
+- [[NiDefaultAVObjectPalette]] : Moteur graphique : la liste des objets affichés, retrouvés par leur nom
+- [[NiDirectionalLight]] : Moteur graphique : une lumière venant d'une direction, comme le soleil
+- [[NiExtraData]] : Moteur graphique : la base des données ajoutées à un modèle
+- [[NiExtraDataController]] : Moteur graphique : une valeur ajoutée à un modèle (nombre, texte, oui/non)
+- [[NiFile]] : Moteur graphique : la lecture d'un fichier .nif
+- [[NiFloatController]] : Moteur graphique : un nombre animé
+- [[NiFloatData]] : Moteur graphique : les valeurs d'une animation ou d'un modèle
+- [[NiFloatExtraData]] : Moteur graphique : une valeur ajoutée à un modèle (nombre, texte, oui/non)
+- [[NiFloatExtraDataController]] : Moteur graphique : une valeur ajoutée à un modèle (nombre, texte, oui/non)
+- [[NiFloatInterpController]] : Moteur graphique : le calcul d'une valeur animée entre deux images clés
+- [[NiFloatInterpolator]] : Moteur graphique : le calcul d'une valeur animée entre deux images clés
+- [[NiFloatsExtraData]] : Moteur graphique : une valeur ajoutée à un modèle (nombre, texte, oui/non)
+- [[NiFloatsExtraDataController]] : Moteur graphique : une valeur ajoutée à un modèle (nombre, texte, oui/non)
+- [[NiFloatsExtraDataPoint3Controller]] : Moteur graphique : une valeur ajoutée à un modèle (nombre, texte, oui/non)
+- [[NiFogProperty]] : Moteur graphique : le brouillard
+- [[NiFormArray]] : Moteur graphique : une liste de fiches
+- [[NiGeometry]] : Moteur graphique : un maillage de triangles
+- [[NiGeometryData]] : Moteur graphique : un maillage de triangles
+- [[NiHalfSpaceBV]] : Moteur graphique : un volume simple autour d'un objet
+- [[NiIntegerExtraData]] : Moteur graphique : une valeur ajoutée à un modèle (nombre, texte, oui/non)
+- [[NiIntegersExtraData]] : Moteur graphique : une valeur ajoutée à un modèle (nombre, texte, oui/non)
+- [[NiInterpController]] : Moteur graphique : le lien entre une animation et la valeur animée
+- [[NiInterpolator]] : Moteur graphique : le calcul des valeurs entre deux images clés
+- [[NiIntersector]] : Moteur graphique : un test de contact entre deux formes simples
+- [[NiKeyBasedInterpolator]] : Moteur graphique : le calcul des valeurs entre deux images clés
+- [[NiKeyframeManager]] : Moteur graphique : les animations contenues dans un modèle
+- [[NiLight]] : Moteur graphique : la base des lumières
+- [[NiLightColorController]] : Moteur graphique : la couleur, la force ou le rayon d'une lumière, animés
+- [[NiLightDimmerController]] : Moteur graphique : la couleur, la force ou le rayon d'une lumière, animés
+- [[NiLightRadiusController]] : Moteur graphique : la couleur, la force ou le rayon d'une lumière, animés
+- [[NiLookAtController]] : Moteur graphique : un objet tourné vers un autre
+- [[NiLookAtInterpolator]] : Moteur graphique : un objet tourné vers un autre
+- [[NiMemStream]] : Moteur graphique : la lecture d'un fichier .nif
+- [[NiMeshParticleSystem]] : Moteur graphique : un système de particules : fumée, étincelles, poussière
+- [[NiMeshPSysData]] : Moteur graphique : un système de particules : fumée, étincelles, poussière
+- [[NiMorphData]] : Moteur graphique : les déformations d'un maillage
+- [[NiMultiTargetTransformController]] : Moteur graphique : la position et la rotation, animées
+- [[NiNode]] : Moteur graphique : un groupe d'objets affichés
+- [[NiOBBLeaf]] : Moteur graphique : un volume simple autour d'un objet
+- [[NiOBBNode]] : Moteur graphique : un volume simple autour d'un objet
+- [[NiOBBRoot]] : Moteur graphique : un volume simple autour d'un objet
+- [[NiObject]] : Moteur graphique : la base des objets du moteur graphique
+- [[NiObjectNET]] : Moteur graphique : la base des objets du moteur graphique
+- [[NiParticleMeshes]] : Moteur graphique : un système de particules : fumée, étincelles, poussière
+- [[NiParticleMeshesData]] : Moteur graphique : un système de particules : fumée, étincelles, poussière
+- [[NiParticles]] : Moteur graphique : un système de particules : fumée, étincelles, poussière
+- [[NiParticlesData]] : Moteur graphique : un système de particules : fumée, étincelles, poussière
+- [[NiParticleSystem]] : Moteur graphique : un système de particules : fumée, étincelles, poussière
+- [[NiPick.Results|NiPick::Results]] : Moteur graphique : les objets trouvés par un rayon
+- [[NiPoint3EulerSpeedViewer]] : Moteur graphique : l'affichage d'une valeur, pour les tests
+- [[NiPoint3EulerViewer]] : Moteur graphique : l'affichage d'une valeur, pour les tests
+- [[NiPoint3InterpController]] : Moteur graphique : le calcul d'une valeur animée entre deux images clés
+- [[NiPoint3Interpolator]] : Moteur graphique : le calcul d'une valeur animée entre deux images clés
+- [[NiPoint3SpeedViewer]] : Moteur graphique : l'affichage d'une valeur, pour les tests
+- [[NiPoint3Viewer]] : Moteur graphique : l'affichage d'une valeur, pour les tests
+- [[NiPointLight]] : Moteur graphique : une lumière ponctuelle, comme une ampoule
+- [[NiPosData]] : Moteur graphique : les valeurs d'une animation ou d'un modèle
+- [[NiProperty]] : Moteur graphique : la base des propriétés d'affichage
+- [[NiPSysAgeDeathModifier]] : Fait disparaître les particules à la fin de leur vie
+- [[NiPSysAirFieldAirFrictionCtlr]] : Pousse ou freine les particules
+- [[NiPSysAirFieldInheritVelocityCtlr]] : Pousse ou freine les particules
+- [[NiPSysAirFieldModifier]] : Pousse ou freine les particules
+- [[NiPSysAirFieldSpreadCtlr]] : Pousse ou freine les particules
+- [[NiPSysBombModifier]] : Pousse ou freine les particules
+- [[NiPSysBoundUpdateModifier]] : Met à jour les particules à chaque image
+- [[NiPSysBoxEmitter]] : L'endroit d'où sortent les particules, ou sa vitesse et son angle
+- [[NiPSysCollider]] : Fait rebondir les particules
+- [[NiPSysColliderManager]] : Fait rebondir les particules
+- [[NiPSysColorModifier]] : Change la couleur des particules
+- [[NiPSysCylinderEmitter]] : L'endroit d'où sortent les particules, ou sa vitesse et son angle
+- [[NiPSysDampeningMinThresholdCtlr]] : Met à jour les particules à chaque image
+- [[NiPSysData]] : Moteur graphique : un système de particules : fumée, étincelles, poussière
+- [[NiPSysDragFieldModifier]] : Pousse ou freine les particules
+- [[NiPSysDragModifier]] : Pousse ou freine les particules
+- [[NiPSysEmitter]] : L'endroit d'où sortent les particules, ou sa vitesse et son angle
+- [[NiPSysEmitterCtlr]] : L'endroit d'où sortent les particules, ou sa vitesse et son angle
+- [[NiPSysEmitterCtlrData]] : Moteur graphique : les valeurs d'une animation ou d'un modèle
+- [[NiPSysEmitterDeclinationCtlr]] : L'endroit d'où sortent les particules, ou sa vitesse et son angle
+- [[NiPSysEmitterDeclinationVarCtlr]] : L'endroit d'où sortent les particules, ou sa vitesse et son angle
+- [[NiPSysEmitterInitialRadiusCtlr]] : L'endroit d'où sortent les particules, ou sa vitesse et son angle
+- [[NiPSysEmitterLifeSpanCtlr]] : L'endroit d'où sortent les particules, ou sa vitesse et son angle
+- [[NiPSysEmitterPlanarAngleCtlr]] : L'endroit d'où sortent les particules, ou sa vitesse et son angle
+- [[NiPSysEmitterPlanarAngleVarCtlr]] : L'endroit d'où sortent les particules, ou sa vitesse et son angle
+- [[NiPSysEmitterSpeedCtlr]] : L'endroit d'où sortent les particules, ou sa vitesse et son angle
+- [[NiPSysFieldAttenuationCtlr]] : Pousse ou freine les particules
+- [[NiPSysFieldMagnitudeCtlr]] : Pousse ou freine les particules
+- [[NiPSysFieldMaxDistanceCtlr]] : Pousse ou freine les particules
+- [[NiPSysFieldModifier]] : Pousse ou freine les particules
+- [[NiPSysGravityFieldModifier]] : Attire les particules
+- [[NiPSysGravityModifier]] : Attire les particules
+- [[NiPSysGravityStrengthCtlr]] : Attire les particules
+- [[NiPSysGrowFadeModifier]] : Change la taille des particules
+- [[NiPSysInitialRotAngleCtlr]] : Fait tourner les particules
+- [[NiPSysInitialRotAngleVarCtlr]] : Fait tourner les particules
+- [[NiPSysInitialRotSpeedCtlr]] : Fait tourner les particules
+- [[NiPSysInitialRotSpeedVarCtlr]] : Fait tourner les particules
+- [[NiPSysMeshEmitter]] : L'endroit d'où sortent les particules, ou sa vitesse et son angle
+- [[NiPSysMeshUpdateModifier]] : Met à jour les particules à chaque image
+- [[NiPSysModifier]] : Met à jour les particules à chaque image
+- [[NiPSysModifierActiveCtlr]] : Met à jour les particules à chaque image
+- [[NiPSysModifierBoolCtlr]] : Met à jour les particules à chaque image
+- [[NiPSysModifierCtlr]] : Met à jour les particules à chaque image
+- [[NiPSysModifierFloatCtlr]] : Met à jour les particules à chaque image
+- [[NiPSysPlanarCollider]] : Fait rebondir les particules
+- [[NiPSysPositionModifier]] : Met à jour les particules à chaque image
+- [[NiPSysRadialFieldModifier]] : Pousse ou freine les particules
+- [[NiPSysResetOnLoopCtlr]] : Met à jour les particules à chaque image
+- [[NiPSysRotationModifier]] : Fait tourner les particules
+- [[NiPSysRotDampeningCtlr]] : Fait tourner les particules
+- [[NiPSysSpawnModifier]] : Crée des particules à partir d'autres
+- [[NiPSysSphereEmitter]] : L'endroit d'où sortent les particules, ou sa vitesse et son angle
+- [[NiPSysSphericalCollider]] : Fait rebondir les particules
+- [[NiPSysTurbulenceFieldModifier]] : Pousse ou freine les particules
+- [[NiPSysUpdateCtlr]] : Met à jour les particules à chaque image
+- [[NiPSysVolumeEmitter]] : L'endroit d'où sortent les particules, ou sa vitesse et son angle
+- [[NiPSysVortexFieldModifier]] : Pousse ou freine les particules
+- [[NiQuaternionInterpolator]] : Moteur graphique : le calcul d'une valeur animée entre deux images clés
+- [[NiRefObject]] : Moteur graphique : la base des objets du moteur graphique
+- [[NiRollController]] : Moteur graphique : la rotation d'un objet
+- [[NiRotData]] : Moteur graphique : les valeurs d'une animation ou d'un modèle
+- [[NiSequence]] : Moteur graphique : les animations contenues dans un modèle
+- [[NiSequenceStreamHelper]] : Moteur graphique : l'enregistrement des animations d'un modèle
+- [[NiShadeProperty]] : Moteur graphique : l'ombrage d'un objet
+- [[NiSingleInterpController]] : Moteur graphique : le lien entre une animation et la valeur animée
+- [[NiSkinData]] : Moteur graphique : la déformation d'un maillage par les os
+- [[NiSkinInstance]] : Moteur graphique : la déformation d'un maillage par les os
+- [[NiSkinPartition]] : Moteur graphique : la déformation d'un maillage par les os
+- [[NiSphereBV]] : Moteur graphique : un volume simple autour d'un objet
+- [[NiSphereTriIntersector]] : Moteur graphique : un test de contact entre deux formes simples
+- [[NiSpotLight]] : Moteur graphique : un projecteur
+- [[NiStandardAllocator]] : Moteur graphique : la réserve de mémoire du moteur graphique
+- [[NiStream]] : Moteur graphique : la lecture d'un fichier .nif
+- [[NiStringExtraData]] : Moteur graphique : une valeur ajoutée à un modèle (nombre, texte, oui/non)
+- [[NiStringPalette]] : Moteur graphique : une liste de textes partagés
+- [[NiStringsExtraData]] : Moteur graphique : une valeur ajoutée à un modèle (nombre, texte, oui/non)
+- [[NiSwitchNode]] : Moteur graphique : un groupe d'objets affichés
+- [[NiSwitchStringExtraData]] : Moteur graphique : une valeur ajoutée à un modèle (nombre, texte, oui/non)
+- [[NiTextKeyExtraData]] : Moteur graphique : les repères de texte d'une animation, comme « start » ou « hit »
+- [[NiTextKeyMatch]] : Moteur graphique : les repères de texte d'une animation, comme « start » ou « hit »
+- [[NiTexture]] : Moteur graphique : une texture
+- [[NiTimeController]] : Moteur graphique : la base de ce qui anime une valeur dans le temps
+- [[NiTransformController]] : Moteur graphique : la position et la rotation, animées
+- [[NiTransformData]] : Moteur graphique : les valeurs d'une animation ou d'un modèle
+- [[NiTransformInterpolator]] : Moteur graphique : le calcul d'une valeur animée entre deux images clés
+- [[NiTriBasedGeom]] : Moteur graphique : un maillage de triangles
+- [[NiTriBasedGeomData]] : Moteur graphique : un maillage de triangles
+- [[NiTriShape]] : Moteur graphique : un maillage de triangles
+- [[NiTriShapeData]] : Moteur graphique : un maillage de triangles
+- [[NiTriStrips]] : Moteur graphique : un maillage de triangles
+- [[NiTriStripsData]] : Moteur graphique : un maillage de triangles
+- [[NiUnionBV]] : Moteur graphique : un volume simple autour d'un objet
+- [[NiUVData]] : Moteur graphique : les valeurs d'une animation ou d'un modèle
+- [[NiVectorExtraData]] : Moteur graphique : une valeur ajoutée à un modèle (nombre, texte, oui/non)
+- [[NiVisController]] : Moteur graphique : la visibilité d'un objet, animée
+- [[PArrayPoint]] : Un point d'où sort une particule
+- [[ParticleRow]] : Une ligne de la liste de test des particules
+- [[ParticleRowBase]] : Une ligne de la liste de test des particules
+- [[ParticlesOverlay]] : Affiche des informations de test à l'écran
+- [[ParticlesTab]] : Affiche des informations de test à l'écran
+- [[ParticlesTabBase]] : Affiche des informations de test à l'écran
+- [[PowerArmorGeometry]] : Le modèle 3D du Pip-Boy ou de l'écran de l'armure assistée
+- [[QuickboyGeometry]] : Le modèle 3D du Pip-Boy ou de l'écran de l'armure assistée
+- [[RefTextureMap]] : Charge ou garde des textures
+- [[RefVisualizationController]] : Contrôle l'affichage d'un objet, par exemple dans l'atelier
+- [[RenderDebug.DebugRenderCommandArrow|RenderDebug::DebugRenderCommandArrow]] : Aide les développeurs à tester le jeu
+- [[RenderDebug.DebugRenderCommandBase|RenderDebug::DebugRenderCommandBase]] : Aide les développeurs à tester le jeu
+- [[RenderDebug.DebugRenderCommandSphere|RenderDebug::DebugRenderCommandSphere]] : Aide les développeurs à tester le jeu
+- [[RenderDebug.DebugRenderCommandTimedGeo|RenderDebug::DebugRenderCommandTimedGeo]] : Aide les développeurs à tester le jeu
+- [[RenderDebug.DebugRenderCommandWireSphere|RenderDebug::DebugRenderCommandWireSphere]] : Aide les développeurs à tester le jeu
+- [[SceneGraph]] : L'arbre de tout ce qui est affiché
+- [[SetBaseTexturesFromWeatherTask]] : Charge ou garde des textures
+- [[SetDebugRenderingFunctor]] : Aide les développeurs à tester le jeu
+- [[SFRenderBufferManager]] : Relie un menu Scaleform au jeu
+- [[ShadowSceneNode]] : Gère les lumières et les ombres d'une scène
+- [[TexturesOverlay]] : Affiche des informations de test à l'écran
+- [[TextureUIValue]] : Transporte des données entre le jeu et les menus
+- [[TextureUpdateDone]] : Action de l'interface : suivre le chargement d'une texture
+- [[TextureUpdateStage]] : Action de l'interface : suivre le chargement d'une texture
+- [[TextureUpdateStart]] : Action de l'interface : suivre le chargement d'une texture
+- [[Umbra.DebugRenderer|Umbra::DebugRenderer]] : Un outil d'Umbra, qui évite de dessiner ce qui est caché
+- [[Vats.BSShaderVatsExtraData|Vats::BSShaderVatsExtraData]] : Un shader, ou ses réglages d'affichage

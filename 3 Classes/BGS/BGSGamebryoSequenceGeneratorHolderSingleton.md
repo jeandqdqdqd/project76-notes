@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« gamebryo » + « sequence » + « generator » + support + « singleton »"
+role: "Joue une ancienne animation de modèle dans le graphe"
 parent: "BSTSingletonSDM<BGSGamebryoSequenceGeneratorHolderSingleton>"
 categorie: "BGS"
 vtable: "0x1461963C0"
@@ -9,12 +9,12 @@ vtable: "0x1461963C0"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-« gamebryo » + « sequence » + « generator » + support + « singleton »
+Joue une ancienne animation de modèle dans le graphe.
 
 - Vtable IDA : `0x1461963C0`
 - Vtable Cheat Engine : `Project76Profile.exe+61963C0`
 - Fonctions dans la vtable : environ 5
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

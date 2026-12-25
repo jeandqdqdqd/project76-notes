@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "monde + caméra + état + transition"
+role: "Une caméra du jeu"
 parent: "TransitionState"
 categorie: "Caméra"
 vtable: "0x1461B9F10"
@@ -10,12 +10,12 @@ aliases: ["WorldCameraStates::Transition"]
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Caméra]]
 
-monde + caméra + état + transition
+Une caméra du jeu.
 
 - Vtable IDA : `0x1461B9F10`
 - Vtable Cheat Engine : `Project76Profile.exe+61B9F10`
 - Fonctions dans la vtable : environ 17
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

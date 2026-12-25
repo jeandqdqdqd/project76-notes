@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "objet placé + interaction"
+role: "Une interaction entre un joueur et un objet ou un véhicule"
 parent: "SyncQueueObj"
 categorie: "Autres"
 vtable: "0x1464D09B8"
@@ -9,12 +9,12 @@ vtable: "0x1464D09B8"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-objet placé + interaction
+Une interaction entre un joueur et un objet ou un véhicule.
 
 - Vtable IDA : `0x1464D09B8`
 - Vtable Cheat Engine : `Project76Profile.exe+64D09B8`
 - Fonctions dans la vtable : environ 19
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

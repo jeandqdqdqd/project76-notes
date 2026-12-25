@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "affichage tête haute + « chat »"
+role: "Affichage en jeu : le chat"
 parent: "HUDComponentBase"
 categorie: "Menus et interface"
 vtable: "0x146305B38"
@@ -9,12 +9,12 @@ vtable: "0x146305B38"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Menus et interface]]
 
-affichage tête haute + « chat »
+Affichage en jeu : le chat.
 
 - Vtable IDA : `0x146305B38`
 - Vtable Cheat Engine : `Project76Profile.exe+6305B38`
 - Fonctions dans la vtable : environ 8
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

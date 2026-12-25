@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "ressource + lieu + « traverser »"
+role: "Lit ou écrit des fichiers"
 categorie: "Moteur (BS)"
 vtable: "0x146C1F650"
 aliases: ["BSResource::LocationTraverser"]
@@ -9,12 +9,12 @@ aliases: ["BSResource::LocationTraverser"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Moteur (BS)]]
 
-ressource + lieu + « traverser »
+Lit ou écrit des fichiers.
 
 - Vtable IDA : `0x146C1F650`
 - Vtable Cheat Engine : `Project76Profile.exe+6C1F650`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

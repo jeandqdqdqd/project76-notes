@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "test/débogage + texte + particule + système"
+role: "Page de test à l'écran : les particules"
 parent: "IDebugTextPage"
 categorie: "Graphismes"
 vtable: "0x14620A760"
@@ -9,12 +9,12 @@ vtable: "0x14620A760"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-test/débogage + texte + particule + système
+Page de test à l'écran : les particules.
 
 - Vtable IDA : `0x14620A760`
 - Vtable Cheat Engine : `Project76Profile.exe+620A760`
 - Fonctions dans la vtable : environ 4
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« mps » + particule + « row »"
+role: "Une ligne de la liste de test des particules"
 parent: "ParticleRowBase"
 categorie: "Graphismes"
 vtable: "0x1462204A8"
@@ -9,12 +9,12 @@ vtable: "0x1462204A8"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-« mps » + particule + « row »
+Une ligne de la liste de test des particules.
 
 - Vtable IDA : `0x1462204A8`
 - Vtable Cheat Engine : `Project76Profile.exe+62204A8`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

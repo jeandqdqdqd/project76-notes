@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« iai » + cible"
+role: "Une cible pour l'IA"
 parent: "IPackageDataAIWorldLocationHandle"
 categorie: "Joueur, PNJ et IA"
 vtable: "0x1461475C8"
@@ -9,12 +9,12 @@ vtable: "0x1461475C8"
 
 Système : [[PNJ et IA]] · Catégorie : [[Classes - Joueur, PNJ et IA]]
 
-« iai » + cible
+Une cible pour l'IA.
 
 - Vtable IDA : `0x1461475C8`
 - Vtable Cheat Engine : `Project76Profile.exe+61475C8`
 - Fonctions dans la vtable : environ 12
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "test/débogage + texte + animation + événement + « sink »"
+role: "Page de test à l'écran : les événements d'animation"
 parent: "BSTEventSink<BSAnimationGraphEvent>"
 categorie: "Autres"
 vtable: "0x146203BD0"
@@ -10,12 +10,12 @@ aliases: ["DebugTextAnimation::AnimEventSink"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-test/débogage + texte + animation + événement + « sink »
+Page de test à l'écran : les événements d'animation.
 
 - Vtable IDA : `0x146203BD0`
 - Vtable Cheat Engine : `Project76Profile.exe+6203BD0`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

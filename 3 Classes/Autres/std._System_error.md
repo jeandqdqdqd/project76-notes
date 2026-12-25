@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« std » + système + erreur"
+role: "Un type d'erreur de la bibliothèque C++"
 parent: "std::runtime_error"
 categorie: "Autres"
 vtable: "0x145F38980"
@@ -10,12 +10,12 @@ aliases: ["std::_System_error"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« std » + système + erreur
+Un type d'erreur de la bibliothèque C++.
 
 - Vtable IDA : `0x145F38980`
 - Vtable Cheat Engine : `Project76Profile.exe+5F38980`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

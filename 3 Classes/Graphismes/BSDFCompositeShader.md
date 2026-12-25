@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« df » + « composite » + shader graphique"
+role: "Un shader : il calcule l'aspect d'une surface"
 parent: "BSShader"
 categorie: "Graphismes"
 vtable: "0x146C74588"
@@ -9,12 +9,12 @@ vtable: "0x146C74588"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-« df » + « composite » + shader graphique
+Un shader : il calcule l'aspect d'une surface.
 
 - Vtable IDA : `0x146C74588`
 - Vtable Cheat Engine : `Project76Profile.exe+6C74588`
 - Fonctions dans la vtable : environ 14
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

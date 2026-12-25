@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "dégâts + objet + effet"
+role: "Effet magique : abîme un objet"
 parent: "ActiveEffect"
 categorie: "Effets et atouts"
 vtable: "0x146372848"
@@ -9,12 +9,12 @@ vtable: "0x146372848"
 
 Système : [[Perks, magie et effets]] · Catégorie : [[Classes - Effets et atouts]]
 
-dégâts + objet + effet
+Effet magique : abîme un objet.
 
 - Vtable IDA : `0x146372848`
 - Vtable Cheat Engine : `Project76Profile.exe+6372848`
 - Fonctions dans la vtable : environ 30
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

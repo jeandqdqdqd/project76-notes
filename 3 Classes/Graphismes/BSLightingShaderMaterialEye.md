@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "éclairage + shader graphique + matériau + œil"
+role: "Un shader : il calcule l'aspect d'une surface"
 parent: "BSLightingShaderMaterialBase"
 categorie: "Graphismes"
 vtable: "0x146C3DC28"
@@ -9,12 +9,12 @@ vtable: "0x146C3DC28"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-éclairage + shader graphique + matériau + œil
+Un shader : il calcule l'aspect d'une surface.
 
 - Vtable IDA : `0x146C3DC28`
 - Vtable Cheat Engine : `Project76Profile.exe+6C3DC28`
 - Fonctions dans la vtable : environ 23
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

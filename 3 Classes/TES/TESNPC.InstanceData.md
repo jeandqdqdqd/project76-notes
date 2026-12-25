@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "PNJ + en cours + données"
+role: "Les caractéristiques propres à un PNJ précis"
 parent: "TBO_InstanceData"
 categorie: "TES"
 vtable: "0x14603A168"
@@ -10,12 +10,12 @@ aliases: ["TESNPC::InstanceData"]
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - TES]]
 
-PNJ + en cours + données
+Les caractéristiques propres à un PNJ précis.
 
 - Vtable IDA : `0x14603A168`
 - Vtable Cheat Engine : `Project76Profile.exe+603A168`
 - Fonctions dans la vtable : environ 30
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

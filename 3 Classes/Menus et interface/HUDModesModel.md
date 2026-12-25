@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "affichage tête haute + mode + modèle"
+role: "Données envoyées au menu : ce que l'affichage montre ou cache"
 parent: "BSTEventSink<HUDModeEvent>"
 categorie: "Menus et interface"
 vtable: "0x146309130"
@@ -9,12 +9,12 @@ vtable: "0x146309130"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Menus et interface]]
 
-affichage tête haute + mode + modèle
+Données envoyées au menu : ce que l'affichage montre ou cache.
 
 - Vtable IDA : `0x146309130`
 - Vtable Cheat Engine : `Project76Profile.exe+6309130`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

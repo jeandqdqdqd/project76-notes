@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« movable » + fixe"
+role: "Un décor qui peut bouger (MSTT)"
 parent: "TESObjectSTAT"
 categorie: "BGS"
 vtable: "0x145F5B710"
@@ -9,12 +9,12 @@ vtable: "0x145F5B710"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-« movable » + fixe
+Un décor qui peut bouger (MSTT).
 
 - Vtable IDA : `0x145F5B710`
 - Vtable Cheat Engine : `Project76Profile.exe+5F5B710`
 - Fonctions dans la vtable : environ 132
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

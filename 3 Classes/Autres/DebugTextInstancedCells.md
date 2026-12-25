@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "test/débogage + texte + « instanced » + cellules du monde"
+role: "Page de test à l'écran : les intérieurs propres à un groupe"
 parent: "IDebugTextPage"
 categorie: "Autres"
 vtable: "0x1461F70B8"
@@ -9,12 +9,12 @@ vtable: "0x1461F70B8"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-test/débogage + texte + « instanced » + cellules du monde
+Page de test à l'écran : les intérieurs propres à un groupe.
 
 - Vtable IDA : `0x1461F70B8`
 - Vtable Cheat Engine : `Project76Profile.exe+61F70B8`
 - Fonctions dans la vtable : environ 4
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

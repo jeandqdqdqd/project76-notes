@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« imagespace » + shader graphique + profondeur + de + « field »"
+role: "Effet d'image : le flou de profondeur (arrière-plan flou)"
 parent: "BSImagespaceShaderLegacy"
 categorie: "Graphismes"
 vtable: "0x146C5C8A0"
@@ -9,12 +9,12 @@ vtable: "0x146C5C8A0"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-« imagespace » + shader graphique + profondeur + de + « field »
+Effet d'image : le flou de profondeur (arrière-plan flou).
 
 - Vtable IDA : `0x146C5C8A0`
 - Vtable Cheat Engine : `Project76Profile.exe+6C5C8A0`
 - Fonctions dans la vtable : environ 20
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

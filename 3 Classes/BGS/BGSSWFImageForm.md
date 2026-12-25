@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "interface Flash + image + fiche"
+role: "Une image de menu"
 parent: "BaseFormComponent"
 categorie: "BGS"
 vtable: "0x145F2CE30"
@@ -9,12 +9,12 @@ vtable: "0x145F2CE30"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-interface Flash + image + fiche
+Une image de menu.
 
 - Vtable IDA : `0x145F2CE30`
 - Vtable Cheat Engine : `Project76Profile.exe+5F2CE30`
 - Fonctions dans la vtable : environ 9
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

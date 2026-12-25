@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "tableau + base + « allocator » + petite fonction"
+role: "Gère la mémoire du jeu"
 categorie: "Moteur (BS)"
 vtable: "0x145E410B8"
 aliases: ["BSTArrayBase::IAllocatorFunctor"]
@@ -9,12 +9,12 @@ aliases: ["BSTArrayBase::IAllocatorFunctor"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Moteur (BS)]]
 
-tableau + base + « allocator » + petite fonction
+Gère la mémoire du jeu.
 
 - Vtable IDA : `0x145E410B8`
 - Vtable Cheat Engine : `Project76Profile.exe+5E410B8`
 - Fonctions dans la vtable : environ 4
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

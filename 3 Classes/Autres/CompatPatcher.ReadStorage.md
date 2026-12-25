@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« compat » + « patcher » + « read » + « storage »"
+role: "Lit ou convertit d'anciennes données Havok"
 parent: "hkSerialize::Bundle::Storage"
 categorie: "Autres"
 vtable: "0x146A0AF38"
@@ -10,12 +10,12 @@ aliases: ["CompatPatcher::ReadStorage"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« compat » + « patcher » + « read » + « storage »
+Lit ou convertit d'anciennes données Havok.
 
 - Vtable IDA : `0x146A0AF38`
 - Vtable Cheat Engine : `Project76Profile.exe+6A0AF38`
 - Fonctions dans la vtable : environ 5
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "titre + « sequence » + menu"
+role: "Menu : la séquence de titre"
 parent: "GameMenuBase"
 categorie: "Menus et interface"
 vtable: "0x146588530"
@@ -9,12 +9,12 @@ vtable: "0x146588530"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Menus et interface]]
 
-titre + « sequence » + menu
+Menu : la séquence de titre.
 
 - Vtable IDA : `0x146588530`
 - Vtable Cheat Engine : `Project76Profile.exe+6588530`
 - Fonctions dans la vtable : environ 23
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

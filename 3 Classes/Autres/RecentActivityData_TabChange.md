@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« recent » + « activity » + données + onglet + changement"
+role: "Action de l'interface : utiliser la liste des activités récentes"
 parent: "TUIEventDispatcher<RecentActivityData_TabChange>"
 categorie: "Autres"
 vtable: "0x146285FD8"
@@ -9,12 +9,12 @@ vtable: "0x146285FD8"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« recent » + « activity » + données + onglet + changement
+Action de l'interface : utiliser la liste des activités récentes.
 
 - Vtable IDA : `0x146285FD8`
 - Vtable Cheat Engine : `Project76Profile.exe+6285FD8`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« io » + tâche"
+role: "Charge les fichiers sans bloquer le jeu"
 categorie: "Autres"
 vtable: "0x146A2DB10"
 ---
@@ -8,12 +8,12 @@ vtable: "0x146A2DB10"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« io » + tâche
+Charge les fichiers sans bloquer le jeu.
 
 - Vtable IDA : `0x146A2DB10`
 - Vtable Cheat Engine : `Project76Profile.exe+6A2DB10`
 - Fonctions dans la vtable : environ 10
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

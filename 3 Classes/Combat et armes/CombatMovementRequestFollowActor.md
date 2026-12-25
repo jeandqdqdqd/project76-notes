@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "combat + mouvement + demande + suivre + personnage"
+role: "Une demande de déplacement en combat"
 parent: "CombatMovementRequest"
 categorie: "Combat et armes"
 vtable: "0x1461C60D8"
@@ -9,12 +9,12 @@ vtable: "0x1461C60D8"
 
 Système : [[Combat et armes]] · Catégorie : [[Classes - Combat et armes]]
 
-combat + mouvement + demande + suivre + personnage
+Une demande de déplacement en combat.
 
 - Vtable IDA : `0x1461C60D8`
 - Vtable Cheat Engine : `Project76Profile.exe+61C60D8`
 - Fonctions dans la vtable : environ 9
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

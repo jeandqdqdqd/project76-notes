@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "texture + mise à jour + « done »"
+role: "Action de l'interface : suivre le chargement d'une texture"
 parent: "TextureUpdateStage"
 categorie: "Graphismes"
 vtable: "0x146496788"
@@ -9,12 +9,12 @@ vtable: "0x146496788"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-texture + mise à jour + « done »
+Action de l'interface : suivre le chargement d'une texture.
 
 - Vtable IDA : `0x146496788`
 - Vtable Cheat Engine : `Project76Profile.exe+6496788`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

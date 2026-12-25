@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "objet caché + forme"
+role: "Évite de dessiner ce qui n'est pas visible"
 parent: "NiObject"
 categorie: "Graphismes"
 vtable: "0x146A374D8"
@@ -9,12 +9,12 @@ vtable: "0x146A374D8"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-objet caché + forme
+Évite de dessiner ce qui n'est pas visible.
 
 - Vtable IDA : `0x146A374D8`
 - Vtable Cheat Engine : `Project76Profile.exe+6A374D8`
 - Fonctions dans la vtable : environ 51
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

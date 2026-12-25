@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "image + espace + effet + « apply » + volumétrique + éclairage"
+role: "Effet d'image : les rayons de lumière visibles dans l'air"
 parent: "ImageSpaceEffect"
 categorie: "Effets et atouts"
 vtable: "0x146CA3AB0"
@@ -9,12 +9,12 @@ vtable: "0x146CA3AB0"
 
 Système : [[Perks, magie et effets]] · Catégorie : [[Classes - Effets et atouts]]
 
-image + espace + effet + « apply » + volumétrique + éclairage
+Effet d'image : les rayons de lumière visibles dans l'air.
 
 - Vtable IDA : `0x146CA3AB0`
 - Vtable Cheat Engine : `Project76Profile.exe+6CA3AB0`
 - Fonctions dans la vtable : environ 6
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

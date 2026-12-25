@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "suivi + marqueur + « exclusively » + événement"
+role: "Action de l'interface : choisir ou suivre un repère"
 parent: "TUIEventDispatcher<TrackMarkerExclusivelyEvent>"
 categorie: "Autres"
 vtable: "0x1462AB630"
@@ -9,12 +9,12 @@ vtable: "0x1462AB630"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-suivi + marqueur + « exclusively » + événement
+Action de l'interface : choisir ou suivre un repère.
 
 - Vtable IDA : `0x1462AB630`
 - Vtable Cheat Engine : `Project76Profile.exe+62AB630`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

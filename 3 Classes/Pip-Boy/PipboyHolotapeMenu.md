@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "Pip-Boy + holobande + menu"
+role: "Menu : une holobande dans le Pip-Boy"
 parent: "HolotapeMenu"
 categorie: "Pip-Boy"
 vtable: "0x146341E10"
@@ -9,12 +9,12 @@ vtable: "0x146341E10"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Pip-Boy]]
 
-Pip-Boy + holobande + menu
+Menu : une holobande dans le Pip-Boy.
 
 - Vtable IDA : `0x146341E10`
 - Vtable Cheat Engine : `Project76Profile.exe+6341E10`
 - Fonctions dans la vtable : environ 25
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

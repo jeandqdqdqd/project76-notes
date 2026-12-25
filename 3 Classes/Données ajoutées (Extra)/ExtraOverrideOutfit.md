@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "donnée ajoutée + remplacer + « outfit »"
+role: "Donnée ajoutée à un objet : sa tenue"
 parent: "BSExtraData"
 categorie: "Données ajoutées (Extra)"
 vtable: "0x145E9AA80"
@@ -9,12 +9,12 @@ vtable: "0x145E9AA80"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - Données ajoutées (Extra)]]
 
-donnée ajoutée + remplacer + « outfit »
+Donnée ajoutée à un objet : sa tenue.
 
 - Vtable IDA : `0x145E9AA80`
 - Vtable Cheat Engine : `Project76Profile.exe+5E9AA80`
 - Fonctions dans la vtable : environ 8
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

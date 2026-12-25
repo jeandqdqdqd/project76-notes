@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "joueur + zone"
+role: "La zone où se trouve le joueur"
 parent: "GridArray"
 categorie: "Joueur, PNJ et IA"
 vtable: "0x145EE8110"
@@ -9,12 +9,12 @@ vtable: "0x145EE8110"
 
 Système : [[PNJ et IA]] · Catégorie : [[Classes - Joueur, PNJ et IA]]
 
-joueur + zone
+La zone où se trouve le joueur.
 
 - Vtable IDA : `0x145EE8110`
 - Vtable Cheat Engine : `Project76Profile.exe+5EE8110`
 - Fonctions dans la vtable : environ 10
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« civet » + serveur"
+role: "Un petit serveur web intégré, pour les outils de test"
 categorie: "Réseau et serveur"
 vtable: "0x146D3FFB8"
 serveur: "Oui"
@@ -9,12 +9,12 @@ serveur: "Oui"
 
 Système : [[Réseau et serveur]] · Catégorie : [[Classes - Réseau et serveur]]
 
-« civet » + serveur
+Un petit serveur web intégré, pour les outils de test.
 
 - Vtable IDA : `0x146D3FFB8`
 - Vtable Cheat Engine : `Project76Profile.exe+6D3FFB8`
 - Fonctions dans la vtable : environ 1
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 > [!warning] Serveur : Oui
 > Le serveur décide peut-être de ce point. Le changer dans le jeu local peut ne rien faire.

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "texte + entrée + menu + « canceled »"
+role: "Action de l'interface : annuler la saisie"
 parent: "TUIEventDispatcher<TextInputMenu_InputCanceled>"
 categorie: "Menus et interface"
 vtable: "0x146357360"
@@ -9,12 +9,12 @@ vtable: "0x146357360"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Menus et interface]]
 
-texte + entrée + menu + « canceled »
+Action de l'interface : annuler la saisie.
 
 - Vtable IDA : `0x146357360`
 - Vtable Cheat Engine : `Project76Profile.exe+6357360`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« frobber » + écoute"
+role: "Gère l'action proposée sur l'objet visé"
 parent: "BSIntrusiveRefCounted"
 categorie: "Autres"
 vtable: "0x1462752B8"
@@ -9,12 +9,12 @@ vtable: "0x1462752B8"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« frobber » + écoute
+Gère l'action proposée sur l'objet visé.
 
 - Vtable IDA : `0x1462752B8`
 - Vtable Cheat Engine : `Project76Profile.exe+62752B8`
 - Fonctions dans la vtable : environ 4
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "anticiper + attaque + gestion"
+role: "Réagit à : une attaque qui se prépare"
 parent: "IHandlerFunctor<Actor>"
 categorie: "Combat et armes"
 vtable: "0x1464E2708"
@@ -9,12 +9,12 @@ vtable: "0x1464E2708"
 
 Système : [[Combat et armes]] · Catégorie : [[Classes - Combat et armes]]
 
-anticiper + attaque + gestion
+Réagit à : une attaque qui se prépare.
 
 - Vtable IDA : `0x1464E2708`
 - Vtable Cheat Engine : `Project76Profile.exe+64E2708`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

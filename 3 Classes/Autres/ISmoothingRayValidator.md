@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "lissage + rayon + « validator »"
+role: "Choisit les points d'un chemin selon le sol, l'eau ou les bords"
 categorie: "Autres"
 vtable: "0x146C1BCD0"
 ---
@@ -8,12 +8,12 @@ vtable: "0x146C1BCD0"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-lissage + rayon + « validator »
+Choisit les points d'un chemin selon le sol, l'eau ou les bords.
 
 - Vtable IDA : `0x146C1BCD0`
 - Vtable Cheat Engine : `Project76Profile.exe+6C1BCD0`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

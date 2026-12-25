@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "lancer + test + « root »"
+role: "Une classe de test : elle ne sert pas au jeu"
 categorie: "Autres"
 vtable: "0x1467E98E0"
 aliases: ["castTest::Root"]
@@ -9,12 +9,12 @@ aliases: ["castTest::Root"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-lancer + test + « root »
+Une classe de test : elle ne sert pas au jeu.
 
 - Vtable IDA : `0x1467E98E0`
 - Vtable Cheat Engine : `Project76Profile.exe+67E98E0`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

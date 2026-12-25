@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« dispel » + effet"
+role: "Effet magique : annule d'autres effets"
 parent: "ActiveEffect"
 categorie: "Effets et atouts"
 vtable: "0x146373578"
@@ -9,12 +9,12 @@ vtable: "0x146373578"
 
 Système : [[Perks, magie et effets]] · Catégorie : [[Classes - Effets et atouts]]
 
-« dispel » + effet
+Effet magique : annule d'autres effets.
 
 - Vtable IDA : `0x146373578`
 - Vtable Cheat Engine : `Project76Profile.exe+6373578`
 - Fonctions dans la vtable : environ 30
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

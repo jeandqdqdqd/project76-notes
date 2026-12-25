@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "attacher + « techniques » + « technique »"
+role: "Fixe un élément sur un modèle : pièce d'arme, effet, objet"
 categorie: "Moteur (BS)"
 vtable: "0x145EC6FD8"
 aliases: ["BSAttachTechniques::BSAttachTechnique"]
@@ -9,12 +9,12 @@ aliases: ["BSAttachTechniques::BSAttachTechnique"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Moteur (BS)]]
 
-attacher + « techniques » + « technique »
+Fixe un élément sur un modèle : pièce d'arme, effet, objet.
 
 - Vtable IDA : `0x145EC6FD8`
 - Vtable Cheat Engine : `Project76Profile.exe+5EC6FD8`
 - Fonctions dans la vtable : environ 4
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

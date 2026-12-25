@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "chemin + « smoother » + « pov » + recherche"
+role: "Rend un chemin plus droit et naturel"
 parent: "modèle C++"
 categorie: "Déplacements"
 vtable: "0x146C04A30"
@@ -9,12 +9,12 @@ vtable: "0x146C04A30"
 
 Système : [[Déplacements et téléportation]] · Catégorie : [[Classes - Déplacements]]
 
-chemin + « smoother » + « pov » + recherche
+Rend un chemin plus droit et naturel.
 
 - Vtable IDA : `0x146C04A30`
 - Vtable Cheat Engine : `Project76Profile.exe+6C04A30`
 - Fonctions dans la vtable : environ 1
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

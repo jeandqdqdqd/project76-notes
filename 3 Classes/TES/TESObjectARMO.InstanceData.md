@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "objet + armure + en cours + données"
+role: "Les caractéristiques d'une armure précise, après modification"
 parent: "TBO_InstanceData"
 categorie: "TES"
 vtable: "0x145F79618"
@@ -10,12 +10,12 @@ aliases: ["TESObjectARMO::InstanceData"]
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - TES]]
 
-objet + armure + en cours + données
+Les caractéristiques d'une armure précise, après modification.
 
 - Vtable IDA : `0x145F79618`
 - Vtable Cheat Engine : `Project76Profile.exe+5F79618`
 - Fonctions dans la vtable : environ 30
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

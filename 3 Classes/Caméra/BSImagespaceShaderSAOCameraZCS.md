@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« imagespace » + shader graphique + « sao » + caméra + « zcs »"
+role: "Effet d'image : l'ombre douce dans les coins (occlusion ambiante)"
 parent: "BSImagespaceComputeShader"
 categorie: "Caméra"
 vtable: "0x146C5F9E0"
@@ -9,12 +9,12 @@ vtable: "0x146C5F9E0"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Caméra]]
 
-« imagespace » + shader graphique + « sao » + caméra + « zcs »
+Effet d'image : l'ombre douce dans les coins (occlusion ambiante).
 
 - Vtable IDA : `0x146C5F9E0`
 - Vtable Cheat Engine : `Project76Profile.exe+6C5F9E0`
 - Fonctions dans la vtable : environ 20
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

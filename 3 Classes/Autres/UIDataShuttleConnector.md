@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "interface + données + « shuttle » + « connector »"
+role: "Transporte des données entre le jeu et les menus"
 parent: "BSGFxObject"
 categorie: "Autres"
 vtable: "0x146A526A0"
@@ -9,12 +9,12 @@ vtable: "0x146A526A0"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-interface + données + « shuttle » + « connector »
+Transporte des données entre le jeu et les menus.
 
 - Vtable IDA : `0x146A526A0`
 - Vtable Cheat Engine : `Project76Profile.exe+6A526A0`
 - Fonctions dans la vtable : environ 1
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« chromium » + navigateur + traitement"
+role: "Gère le navigateur web intégré"
 parent: "CefApp"
 categorie: "Joueur, PNJ et IA"
 vtable: "0x14695FDA0"
@@ -9,12 +9,12 @@ vtable: "0x14695FDA0"
 
 Système : [[PNJ et IA]] · Catégorie : [[Classes - Joueur, PNJ et IA]]
 
-« chromium » + navigateur + traitement
+Gère le navigateur web intégré.
 
 - Vtable IDA : `0x14695FDA0`
 - Vtable Cheat Engine : `Project76Profile.exe+695FDA0`
 - Fonctions dans la vtable : environ 5
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

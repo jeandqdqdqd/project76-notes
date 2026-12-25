@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« collection » + gestion + « impl » + « operation »"
+role: "Gère les collections du joueur, comme la réserve"
 categorie: "Autres"
 vtable: "0x14619C698"
 aliases: ["CollectionManager::Impl::Operation"]
@@ -9,12 +9,12 @@ aliases: ["CollectionManager::Impl::Operation"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« collection » + gestion + « impl » + « operation »
+Gère les collections du joueur, comme la réserve.
 
 - Vtable IDA : `0x14619C698`
 - Vtable Cheat Engine : `Project76Profile.exe+619C698`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

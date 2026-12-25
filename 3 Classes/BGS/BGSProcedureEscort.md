@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "comportement d'IA + escorter"
+role: "Comportement de PNJ : escorte quelqu'un"
 parent: "BGSProcedureTyped<BGSProcedureBase>"
 categorie: "BGS"
 vtable: "0x146150880"
@@ -9,12 +9,12 @@ vtable: "0x146150880"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-comportement d'IA + escorter
+Comportement de PNJ : escorte quelqu'un.
 
 - Vtable IDA : `0x146150880`
 - Vtable Cheat Engine : `Project76Profile.exe+6150880`
 - Fonctions dans la vtable : environ 36
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

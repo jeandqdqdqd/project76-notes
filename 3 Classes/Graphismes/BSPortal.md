@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« portal »"
+role: "Évite de dessiner ce qui n'est pas visible"
 parent: "BSOcclusionPlane"
 categorie: "Graphismes"
 vtable: "0x145ED5AE0"
@@ -9,12 +9,12 @@ vtable: "0x145ED5AE0"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-« portal »
+Évite de dessiner ce qui n'est pas visible.
 
 - Vtable IDA : `0x145ED5AE0`
 - Vtable Cheat Engine : `Project76Profile.exe+5ED5AE0`
 - Fonctions dans la vtable : environ 51
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "test/débogage + « variable » + « viewer » + fabrique"
+role: "Affiche des informations de test à l'écran"
 categorie: "Autres"
 vtable: "0x14621D650"
 ---
@@ -8,12 +8,12 @@ vtable: "0x14621D650"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-test/débogage + « variable » + « viewer » + fabrique
+Affiche des informations de test à l'écran.
 
 - Vtable IDA : `0x14621D650`
 - Vtable Cheat Engine : `Project76Profile.exe+621D650`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

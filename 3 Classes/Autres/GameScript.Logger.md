@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "jeu + script + « logger »"
+role: "Aide à tester les scripts Papyrus"
 parent: "BSScript::ErrorLogger"
 categorie: "Autres"
 vtable: "0x1465A4090"
@@ -10,12 +10,12 @@ aliases: ["GameScript::Logger"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-jeu + script + « logger »
+Aide à tester les scripts Papyrus.
 
 - Vtable IDA : `0x1465A4090`
 - Vtable Cheat Engine : `Project76Profile.exe+65A4090`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

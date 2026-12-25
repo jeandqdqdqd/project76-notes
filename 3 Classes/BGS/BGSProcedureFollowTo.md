@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "comportement d'IA + suivre + vers"
+role: "Comportement de PNJ : suit quelqu'un"
 parent: "BGSProcedureTyped<BGSProcedureBase>"
 categorie: "BGS"
 vtable: "0x146153780"
@@ -9,12 +9,12 @@ vtable: "0x146153780"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-comportement d'IA + suivre + vers
+Comportement de PNJ : suit quelqu'un.
 
 - Vtable IDA : `0x146153780`
 - Vtable Cheat Engine : `Project76Profile.exe+6153780`
 - Fonctions dans la vtable : environ 36
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

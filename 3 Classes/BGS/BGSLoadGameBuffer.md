@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "chargement + jeu + mémoire tampon"
+role: "La lecture d'une sauvegarde"
 categorie: "BGS"
 vtable: "0x14647D838"
 ---
@@ -8,12 +8,12 @@ vtable: "0x14647D838"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-chargement + jeu + mémoire tampon
+La lecture d'une sauvegarde.
 
 - Vtable IDA : `0x14647D838`
 - Vtable Cheat Engine : `Project76Profile.exe+647D838`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

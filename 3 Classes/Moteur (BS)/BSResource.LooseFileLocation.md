@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "ressource + « loose » + fichier + lieu"
+role: "Lit ou écrit des fichiers"
 parent: "BSResource::Location"
 categorie: "Moteur (BS)"
 vtable: "0x145E613E8"
@@ -10,12 +10,12 @@ aliases: ["BSResource::LooseFileLocation"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Moteur (BS)]]
 
-ressource + « loose » + fichier + lieu
+Lit ou écrit des fichiers.
 
 - Vtable IDA : `0x145E613E8`
 - Vtable Cheat Engine : `Project76Profile.exe+5E613E8`
 - Fonctions dans la vtable : environ 12
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

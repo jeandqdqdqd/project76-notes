@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« geo » + profondeur + « cube » + carte"
+role: "Un outil de base d'Enlighten, la lumière indirecte : mémoire, fichiers, textures"
 parent: "Geo::IGeoSerialisable"
 categorie: "Autres"
 vtable: "0x146D373A0"
@@ -10,12 +10,12 @@ aliases: ["Geo::GeoDepthCubeMap"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« geo » + profondeur + « cube » + carte
+Un outil de base d'Enlighten, la lumière indirecte : mémoire, fichiers, textures.
 
 - Vtable IDA : `0x146D373A0`
 - Vtable Cheat Engine : `Project76Profile.exe+6D373A0`
 - Fonctions dans la vtable : environ 4
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

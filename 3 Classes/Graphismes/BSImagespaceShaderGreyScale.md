@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« imagespace » + shader graphique + « grey » + échelle"
+role: "Effet d'image : le noir et blanc"
 parent: "BSImagespaceShaderLegacy"
 categorie: "Graphismes"
 vtable: "0x146C5C168"
@@ -9,12 +9,12 @@ vtable: "0x146C5C168"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-« imagespace » + shader graphique + « grey » + échelle
+Effet d'image : le noir et blanc.
 
 - Vtable IDA : `0x146C5C168`
 - Vtable Cheat Engine : `Project76Profile.exe+6C5C168`
 - Fonctions dans la vtable : environ 20
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

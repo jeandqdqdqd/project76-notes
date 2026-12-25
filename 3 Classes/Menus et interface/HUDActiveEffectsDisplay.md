@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "affichage tête haute + actif + effets + affichage"
+role: "Affichage en jeu : les effets en cours"
 parent: "HUDComponentBase"
 categorie: "Menus et interface"
 vtable: "0x1462F0310"
@@ -9,12 +9,12 @@ vtable: "0x1462F0310"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Menus et interface]]
 
-affichage tête haute + actif + effets + affichage
+Affichage en jeu : les effets en cours.
 
 - Vtable IDA : `0x1462F0310`
 - Vtable Cheat Engine : `Project76Profile.exe+62F0310`
 - Fonctions dans la vtable : environ 8
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

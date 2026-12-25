@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "comportement d'IA + voyage + en cours + état"
+role: "Comportement de PNJ : va quelque part (état en cours)"
 parent: "BGSTypedItem<BGSProcedureTravelExecState>"
 categorie: "BGS"
 vtable: "0x14615B790"
@@ -9,12 +9,12 @@ vtable: "0x14615B790"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-comportement d'IA + voyage + en cours + état
+Comportement de PNJ : va quelque part (état en cours).
 
 - Vtable IDA : `0x14615B790`
 - Vtable Cheat Engine : `Project76Profile.exe+615B790`
 - Fonctions dans la vtable : environ 9
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

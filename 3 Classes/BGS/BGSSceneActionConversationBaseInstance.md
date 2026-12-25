@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "scène + action + conversation + base + en cours"
+role: "Étape d'une scène : la base des conversations (état en cours)"
 parent: "BGSSceneActionInstance"
 categorie: "BGS"
 vtable: "0x145F36710"
@@ -9,12 +9,12 @@ vtable: "0x145F36710"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-scène + action + conversation + base + en cours
+Étape d'une scène : la base des conversations (état en cours).
 
 - Vtable IDA : `0x145F36710`
 - Vtable Cheat Engine : `Project76Profile.exe+5F36710`
 - Fonctions dans la vtable : environ 21
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

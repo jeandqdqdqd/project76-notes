@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "robot + mémoire + chemin + joueur + à + cellule du monde"
+role: "Test automatique : un robot parcourt un trajet pour mesurer la mémoire"
 parent: "BSTEventSink<PositionPlayerEvent>"
 categorie: "Déplacements"
 vtable: "0x14648FDD8"
@@ -10,12 +10,12 @@ aliases: ["RobotMemoryPath::PlayerAtCell"]
 
 Système : [[Déplacements et téléportation]] · Catégorie : [[Classes - Déplacements]]
 
-robot + mémoire + chemin + joueur + à + cellule du monde
+Test automatique : un robot parcourt un trajet pour mesurer la mémoire.
 
 - Vtable IDA : `0x14648FDD8`
 - Vtable Cheat Engine : `Project76Profile.exe+648FDD8`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

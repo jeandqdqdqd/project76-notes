@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« synchronized » + animation + en cours"
+role: "Une animation jouée à plusieurs"
 parent: "BSIntrusiveRefCounted"
 categorie: "BGS"
 vtable: "0x146197768"
@@ -9,12 +9,12 @@ vtable: "0x146197768"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-« synchronized » + animation + en cours
+Une animation jouée à plusieurs.
 
 - Vtable IDA : `0x146197768`
 - Vtable Cheat Engine : `Project76Profile.exe+6197768`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

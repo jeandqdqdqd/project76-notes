@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« life » + état + données"
+role: "Dit si un personnage est vivant, à terre ou mort"
 parent: "iSelectedActorData"
 categorie: "Autres"
 vtable: "0x14621A7A8"
@@ -9,12 +9,12 @@ vtable: "0x14621A7A8"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« life » + état + données
+Dit si un personnage est vivant, à terre ou mort.
 
 - Vtable IDA : `0x14621A7A8`
 - Vtable Cheat Engine : `Project76Profile.exe+621A7A8`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

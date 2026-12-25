@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "script + « parallel » + sauvegarde + contexte + « storage »"
+role: "Charge ou enregistre les scripts Papyrus"
 parent: "BSStorage"
 categorie: "Moteur (BS)"
 vtable: "0x146C24EF8"
@@ -10,12 +10,12 @@ aliases: ["BSScript::ParallelSaveContext::Storage"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Moteur (BS)]]
 
-script + « parallel » + sauvegarde + contexte + « storage »
+Charge ou enregistre les scripts Papyrus.
 
 - Vtable IDA : `0x146C24EF8`
 - Vtable Cheat Engine : `Project76Profile.exe+6C24EF8`
 - Fonctions dans la vtable : environ 6
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

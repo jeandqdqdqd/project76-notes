@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "monde + données + « resume »"
+role: "Action de l'interface : jouer ou reprendre"
 parent: "TUIEventDispatcher<WorldData_Resume>"
 categorie: "Autres"
 vtable: "0x1462DE1E0"
@@ -9,12 +9,12 @@ vtable: "0x1462DE1E0"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-monde + données + « resume »
+Action de l'interface : jouer ou reprendre.
 
 - Vtable IDA : `0x1462DE1E0`
 - Vtable Cheat Engine : `Project76Profile.exe+62DE1E0`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "Pip-Boy + menu"
+role: "Menu : le Pip-Boy"
 parent: "GameMenuBase"
 categorie: "Pip-Boy"
 vtable: "0x14634A700"
@@ -9,12 +9,12 @@ vtable: "0x14634A700"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Pip-Boy]]
 
-Pip-Boy + menu
+Menu : le Pip-Boy.
 
 - Vtable IDA : `0x14634A700`
 - Vtable Cheat Engine : `Project76Profile.exe+634A700`
 - Fonctions dans la vtable : environ 23
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

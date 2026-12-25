@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "donnée ajoutée + « instanced » + inventaire"
+role: "Donnée ajoutée à un objet : un inventaire propre à chaque joueur"
 parent: "BSExtraData"
 categorie: "Données ajoutées (Extra)"
 vtable: "0x145E9A710"
@@ -9,12 +9,12 @@ vtable: "0x145E9A710"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - Données ajoutées (Extra)]]
 
-donnée ajoutée + « instanced » + inventaire
+Donnée ajoutée à un objet : un inventaire propre à chaque joueur.
 
 - Vtable IDA : `0x145E9A710`
 - Vtable Cheat Engine : `Project76Profile.exe+5E9A710`
 - Fonctions dans la vtable : environ 8
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

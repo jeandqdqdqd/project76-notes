@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« addon » + nœud"
+role: "Un effet ajouté à un point d'un modèle (ADDN)"
 parent: "TESBoundObject"
 categorie: "BGS"
 vtable: "0x145F51BD0"
@@ -9,12 +9,12 @@ vtable: "0x145F51BD0"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-« addon » + nœud
+Un effet ajouté à un point d'un modèle (ADDN).
 
 - Vtable IDA : `0x145F51BD0`
 - Vtable Cheat Engine : `Project76Profile.exe+5F51BD0`
 - Fonctions dans la vtable : environ 132
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

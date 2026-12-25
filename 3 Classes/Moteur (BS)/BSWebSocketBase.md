@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« web » + « socket » + base"
+role: "Une connexion réseau"
 categorie: "Moteur (BS)"
 vtable: "0x146D39190"
 ---
@@ -8,12 +8,12 @@ vtable: "0x146D39190"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Moteur (BS)]]
 
-« web » + « socket » + base
+Une connexion réseau.
 
 - Vtable IDA : `0x146D39190`
 - Vtable Cheat Engine : `Project76Profile.exe+6D39190`
 - Fonctions dans la vtable : environ 12
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

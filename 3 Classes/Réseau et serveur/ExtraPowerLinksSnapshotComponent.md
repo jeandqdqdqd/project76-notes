@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "donnée ajoutée + puissance + « links » + état envoyé au réseau + composant"
+role: "Réseau : ses câbles électriques"
 parent: "ObjectREFRNetworkEntityComponent"
 categorie: "Réseau et serveur"
 vtable: "0x145EA5C40"
@@ -9,12 +9,12 @@ vtable: "0x145EA5C40"
 
 Système : [[Réseau et serveur]] · Catégorie : [[Classes - Réseau et serveur]]
 
-donnée ajoutée + puissance + « links » + état envoyé au réseau + composant
+Réseau : ses câbles électriques.
 
 - Vtable IDA : `0x145EA5C40`
 - Vtable Cheat Engine : `Project76Profile.exe+5EA5C40`
 - Fonctions dans la vtable : environ 19
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

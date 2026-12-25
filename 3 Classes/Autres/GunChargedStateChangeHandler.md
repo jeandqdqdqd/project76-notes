@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "arme à feu + « charged » + état + changement + gestion"
+role: "Réagit quand cet état change : l'arme chargée"
 parent: "IHandlerFunctor<Actor>"
 categorie: "Autres"
 vtable: "0x1464E3208"
@@ -9,12 +9,12 @@ vtable: "0x1464E3208"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-arme à feu + « charged » + état + changement + gestion
+Réagit quand cet état change : l'arme chargée.
 
 - Vtable IDA : `0x1464E3208`
 - Vtable Cheat Engine : `Project76Profile.exe+64E3208`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

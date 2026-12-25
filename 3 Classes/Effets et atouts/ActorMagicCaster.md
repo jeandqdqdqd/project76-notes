@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "personnage + magie/effets + lanceur"
+role: "Lance les effets d'un personnage"
 parent: "MagicCaster"
 categorie: "Effets et atouts"
 vtable: "0x146371618"
@@ -9,12 +9,12 @@ vtable: "0x146371618"
 
 Système : [[Perks, magie et effets]] · Catégorie : [[Classes - Effets et atouts]]
 
-personnage + magie/effets + lanceur
+Lance les effets d'un personnage.
 
 - Vtable IDA : `0x146371618`
 - Vtable Cheat Engine : `Project76Profile.exe+6371618`
 - Fonctions dans la vtable : environ 29
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

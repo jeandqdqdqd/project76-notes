@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "ressource + cache + « drive » + « op »"
+role: "Lit ou écrit des fichiers"
 parent: "BSResource::ICacheDriveOp"
 categorie: "Moteur (BS)"
 vtable: "0x14647FE78"
@@ -10,12 +10,12 @@ aliases: ["BSResource::CacheDrive::Op"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Moteur (BS)]]
 
-ressource + cache + « drive » + « op »
+Lit ou écrit des fichiers.
 
 - Vtable IDA : `0x14647FE78`
 - Vtable Cheat Engine : `Project76Profile.exe+647FE78`
 - Fonctions dans la vtable : environ 6
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

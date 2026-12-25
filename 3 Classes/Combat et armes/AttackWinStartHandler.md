@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "attaque + « win » + début + gestion"
+role: "Réagit à : le moment où l'attaque peut s'enchaîner"
 parent: "IHandlerFunctor<Actor>"
 categorie: "Combat et armes"
 vtable: "0x1464E24E8"
@@ -9,12 +9,12 @@ vtable: "0x1464E24E8"
 
 Système : [[Combat et armes]] · Catégorie : [[Classes - Combat et armes]]
 
-attaque + « win » + début + gestion
+Réagit à : le moment où l'attaque peut s'enchaîner.
 
 - Vtable IDA : `0x1464E24E8`
 - Vtable Cheat Engine : `Project76Profile.exe+64E24E8`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

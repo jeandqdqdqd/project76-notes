@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "donnée ajoutée + comportement d'IA + données"
+role: "Donnée ajoutée à un objet : les comportements du PNJ"
 parent: "BSExtraData"
 categorie: "Données ajoutées (Extra)"
 vtable: "0x145E9B2C0"
@@ -9,12 +9,12 @@ vtable: "0x145E9B2C0"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - Données ajoutées (Extra)]]
 
-donnée ajoutée + comportement d'IA + données
+Donnée ajoutée à un objet : les comportements du PNJ.
 
 - Vtable IDA : `0x145E9B2C0`
 - Vtable Cheat Engine : `Project76Profile.exe+5E9B2C0`
 - Fonctions dans la vtable : environ 8
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

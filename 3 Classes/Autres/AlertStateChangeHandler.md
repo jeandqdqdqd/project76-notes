@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "alerte + état + changement + gestion"
+role: "Réagit quand cet état change : l'alerte"
 parent: "IHandlerFunctor<Actor>"
 categorie: "Autres"
 vtable: "0x1464E31A8"
@@ -9,12 +9,12 @@ vtable: "0x1464E31A8"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-alerte + état + changement + gestion
+Réagit quand cet état change : l'alerte.
 
 - Vtable IDA : `0x1464E31A8`
 - Vtable Cheat Engine : `Project76Profile.exe+64E31A8`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

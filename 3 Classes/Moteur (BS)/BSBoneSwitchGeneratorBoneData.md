@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "os + changer + « generator » + données"
+role: "Produit ou choisit une animation dans le graphe de comportement"
 parent: "hkbBindable"
 categorie: "Moteur (BS)"
 vtable: "0x146859A10"
@@ -9,12 +9,12 @@ vtable: "0x146859A10"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Moteur (BS)]]
 
-os + changer + « generator » + données
+Produit ou choisit une animation dans le graphe de comportement.
 
 - Vtable IDA : `0x146859A10`
 - Vtable Cheat Engine : `Project76Profile.exe+6859A10`
 - Fonctions dans la vtable : environ 6
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

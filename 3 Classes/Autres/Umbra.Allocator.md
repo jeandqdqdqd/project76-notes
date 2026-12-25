@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« umbra » + « allocator »"
+role: "Un outil d'Umbra, qui évite de dessiner ce qui est caché"
 categorie: "Autres"
 vtable: "0x146C649C8"
 aliases: ["Umbra::Allocator"]
@@ -9,12 +9,12 @@ aliases: ["Umbra::Allocator"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« umbra » + « allocator »
+Un outil d'Umbra, qui évite de dessiner ce qui est caché.
 
 - Vtable IDA : `0x146C649C8`
 - Vtable Cheat Engine : `Project76Profile.exe+6C649C8`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

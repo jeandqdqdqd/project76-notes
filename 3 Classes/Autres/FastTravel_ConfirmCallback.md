@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "rapide + voyage + confirmation + rappel"
+role: "Réponse du joueur à une question : voyager"
 parent: "IMessageBoxCallback"
 categorie: "Autres"
 vtable: "0x14639C828"
@@ -9,12 +9,12 @@ vtable: "0x14639C828"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-rapide + voyage + confirmation + rappel
+Réponse du joueur à une question : voyager.
 
 - Vtable IDA : `0x14639C828`
 - Vtable Cheat Engine : `Project76Profile.exe+639C828`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

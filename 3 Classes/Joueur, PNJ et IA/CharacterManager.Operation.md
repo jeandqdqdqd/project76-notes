@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "personnage + gestion + « operation »"
+role: "Une action sur les personnages du compte"
 categorie: "Joueur, PNJ et IA"
 vtable: "0x1463B6798"
 aliases: ["CharacterManager::Operation"]
@@ -9,12 +9,12 @@ aliases: ["CharacterManager::Operation"]
 
 Système : [[PNJ et IA]] · Catégorie : [[Classes - Joueur, PNJ et IA]]
 
-personnage + gestion + « operation »
+Une action sur les personnages du compte.
 
 - Vtable IDA : `0x1463B6798`
 - Vtable Cheat Engine : `Project76Profile.exe+63B6798`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

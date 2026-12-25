@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "musique + suivi"
+role: "Une piste de musique (MUST)"
 parent: "BSIMusicTrack"
 categorie: "BGS"
 vtable: "0x145FDCC20"
@@ -9,12 +9,12 @@ vtable: "0x145FDCC20"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-musique + suivi
+Une piste de musique (MUST).
 
 - Vtable IDA : `0x145FDCC20`
 - Vtable Cheat Engine : `Project76Profile.exe+5FDCC20`
 - Fonctions dans la vtable : environ 13
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

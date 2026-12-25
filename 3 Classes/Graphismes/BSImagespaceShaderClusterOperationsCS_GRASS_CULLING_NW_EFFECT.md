@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« imagespace » + shader graphique + groupe + opérations + « cs » + herbe + suppression du non-visible + « nw » + effet"
+role: "Effet d'image : le tri des objets à dessiner"
 parent: "BSImagespaceShaderCompute"
 categorie: "Graphismes"
 vtable: "0x146C97F60"
@@ -9,12 +9,12 @@ vtable: "0x146C97F60"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-« imagespace » + shader graphique + groupe + opérations + « cs » + herbe + suppression du non-visible + « nw » + effet
+Effet d'image : le tri des objets à dessiner.
 
 - Vtable IDA : `0x146C97F60`
 - Vtable Cheat Engine : `Project76Profile.exe+6C97F60`
 - Fonctions dans la vtable : environ 17
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

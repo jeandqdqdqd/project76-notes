@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "cellule du monde + non + objet placé + « entity »"
+role: "Une partie des données d'un objet, partagée ou mise à jour par le réseau"
 parent: "NonRefrNetworkEntity"
 categorie: "Autres"
 vtable: "0x1463B0B80"
@@ -9,12 +9,12 @@ vtable: "0x1463B0B80"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-cellule du monde + non + objet placé + « entity »
+Une partie des données d'un objet, partagée ou mise à jour par le réseau.
 
 - Vtable IDA : `0x1463B0B80`
 - Vtable Cheat Engine : `Project76Profile.exe+63B0B80`
 - Fonctions dans la vtable : environ 12
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

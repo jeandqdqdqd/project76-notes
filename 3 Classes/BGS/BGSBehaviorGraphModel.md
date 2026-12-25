@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "comportement + graphe + modèle"
+role: "Le graphe d'animation d'une fiche"
 parent: "TESModel"
 categorie: "BGS"
 vtable: "0x14606EAB0"
@@ -9,12 +9,12 @@ vtable: "0x14606EAB0"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-comportement + graphe + modèle
+Le graphe d'animation d'une fiche.
 
 - Vtable IDA : `0x14606EAB0`
 - Vtable Cheat Engine : `Project76Profile.exe+606EAB0`
 - Fonctions dans la vtable : environ 12
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

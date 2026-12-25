@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« forced » + « loc » + objet placé + type"
+role: "Le rôle d'un objet dans un lieu (LCRT)"
 parent: "BaseFormComponent"
 categorie: "BGS"
 vtable: "0x145E725B8"
@@ -9,12 +9,12 @@ vtable: "0x145E725B8"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-« forced » + « loc » + objet placé + type
+Le rôle d'un objet dans un lieu (LCRT).
 
 - Vtable IDA : `0x145E725B8`
 - Vtable Cheat Engine : `Project76Profile.exe+5E725B8`
 - Fonctions dans la vtable : environ 9
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

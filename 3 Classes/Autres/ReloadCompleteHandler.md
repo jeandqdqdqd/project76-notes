@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "rechargement + terminé + gestion"
+role: "Réagit à : la fin du rechargement"
 parent: "IHandlerFunctor<Actor>"
 categorie: "Autres"
 vtable: "0x1464E3068"
@@ -9,12 +9,12 @@ vtable: "0x1464E3068"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-rechargement + terminé + gestion
+Réagit à : la fin du rechargement.
 
 - Vtable IDA : `0x1464E3068`
 - Vtable Cheat Engine : `Project76Profile.exe+64E3068`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

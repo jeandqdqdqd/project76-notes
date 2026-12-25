@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« multi » + « bound » + « capsule »"
+role: "Évite de dessiner ce qui n'est pas visible"
 parent: "BSMultiBoundShape"
 categorie: "Graphismes"
 vtable: "0x146A49978"
@@ -9,12 +9,12 @@ vtable: "0x146A49978"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-« multi » + « bound » + « capsule »
+Évite de dessiner ce qui n'est pas visible.
 
 - Vtable IDA : `0x146A49978`
 - Vtable Cheat Engine : `Project76Profile.exe+6A49978`
 - Fonctions dans la vtable : environ 59
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

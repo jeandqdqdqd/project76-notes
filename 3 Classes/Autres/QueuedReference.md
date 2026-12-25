@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "en attente + référence"
+role: "Charge un élément du monde sans bloquer le jeu"
 parent: "QueuedModel"
 categorie: "Autres"
 vtable: "0x145EAD740"
@@ -9,12 +9,12 @@ vtable: "0x145EAD740"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-en attente + référence
+Charge un élément du monde sans bloquer le jeu.
 
 - Vtable IDA : `0x145EAD740`
 - Vtable Cheat Engine : `Project76Profile.exe+5EAD740`
 - Fonctions dans la vtable : environ 30
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

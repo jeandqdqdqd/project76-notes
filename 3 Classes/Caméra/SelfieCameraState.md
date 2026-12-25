@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "selfie + caméra + état"
+role: "La caméra du mode photo"
 parent: "TESCameraState"
 categorie: "Caméra"
 vtable: "0x1461B8FB8"
@@ -9,12 +9,12 @@ vtable: "0x1461B8FB8"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Caméra]]
 
-selfie + caméra + état
+La caméra du mode photo.
 
 - Vtable IDA : `0x1461B8FB8`
 - Vtable Cheat Engine : `Project76Profile.exe+61B8FB8`
 - Fonctions dans la vtable : environ 17
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

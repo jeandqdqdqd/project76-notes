@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "ouvrir + effet"
+role: "Effet magique : ouvre une serrure"
 parent: "ActiveEffect"
 categorie: "Effets et atouts"
 vtable: "0x146379570"
@@ -9,12 +9,12 @@ vtable: "0x146379570"
 
 Système : [[Perks, magie et effets]] · Catégorie : [[Classes - Effets et atouts]]
 
-ouvrir + effet
+Effet magique : ouvre une serrure.
 
 - Vtable IDA : `0x146379570`
 - Vtable Cheat Engine : `Project76Profile.exe+6379570`
 - Fonctions dans la vtable : environ 30
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "personnage + « tint » + « template » + texture + définir"
+role: "Charge ou garde des textures"
 parent: "BGSCharacterTint::Template::Entry"
 categorie: "BGS"
 vtable: "0x145F2E1B0"
@@ -10,12 +10,12 @@ aliases: ["BGSCharacterTint::Template::TextureSet"]
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-personnage + « tint » + « template » + texture + définir
+Charge ou garde des textures.
 
 - Vtable IDA : `0x145F2E1B0`
 - Vtable Cheat Engine : `Project76Profile.exe+5F2E1B0`
 - Fonctions dans la vtable : environ 5
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

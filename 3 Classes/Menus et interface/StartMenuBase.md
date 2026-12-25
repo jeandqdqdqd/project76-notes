@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "début + menu + base"
+role: "Menu : la base des menus principal et pause"
 parent: "GameMenuBase"
 categorie: "Menus et interface"
 vtable: "0x146353DB8"
@@ -9,12 +9,12 @@ vtable: "0x146353DB8"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Menus et interface]]
 
-début + menu + base
+Menu : la base des menus principal et pause.
 
 - Vtable IDA : `0x146353DB8`
 - Vtable Cheat Engine : `Project76Profile.exe+6353DB8`
 - Fonctions dans la vtable : environ 27
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

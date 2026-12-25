@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "joueur + caméra"
+role: "La caméra du joueur, et son mode en cours"
 parent: "TESCamera"
 categorie: "Joueur, PNJ et IA"
 vtable: "0x146570728"
@@ -9,12 +9,12 @@ vtable: "0x146570728"
 
 Système : [[PNJ et IA]] · Catégorie : [[Classes - Joueur, PNJ et IA]]
 
-joueur + caméra
+La caméra du joueur, et son mode en cours.
 
 - Vtable IDA : `0x146570728`
 - Vtable Cheat Engine : `Project76Profile.exe+6570728`
 - Fonctions dans la vtable : environ 4
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

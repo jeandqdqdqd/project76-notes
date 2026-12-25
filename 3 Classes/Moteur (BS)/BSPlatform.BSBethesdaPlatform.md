@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "plateforme + « bethesda »"
+role: "Relie le jeu aux services Bethesda"
 parent: "modèle C++"
 categorie: "Moteur (BS)"
 vtable: "0x146893DB8"
@@ -10,12 +10,12 @@ aliases: ["BSPlatform::BSBethesdaPlatform"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Moteur (BS)]]
 
-plateforme + « bethesda »
+Relie le jeu aux services Bethesda.
 
 - Vtable IDA : `0x146893DB8`
 - Vtable Cheat Engine : `Project76Profile.exe+6893DB8`
 - Fonctions dans la vtable : environ 1
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

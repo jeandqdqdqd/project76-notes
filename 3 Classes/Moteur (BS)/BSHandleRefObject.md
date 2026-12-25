@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "référence + objet placé + objet"
+role: "La base des objets suivis par un numéro (« handle »)"
 parent: "NiRefObject"
 categorie: "Moteur (BS)"
 vtable: "0x145FADC90"
@@ -9,12 +9,12 @@ vtable: "0x145FADC90"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Moteur (BS)]]
 
-référence + objet placé + objet
+La base des objets suivis par un numéro (« handle »).
 
 - Vtable IDA : `0x145FADC90`
 - Vtable Cheat Engine : `Project76Profile.exe+5FADC90`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

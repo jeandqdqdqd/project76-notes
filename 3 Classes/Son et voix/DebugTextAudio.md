@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "test/débogage + texte + son"
+role: "Page de test à l'écran : les sons"
 parent: "IDebugTextPage"
 categorie: "Son et voix"
 vtable: "0x146204D30"
@@ -9,12 +9,12 @@ vtable: "0x146204D30"
 
 Système : [[Son et voix]] · Catégorie : [[Classes - Son et voix]]
 
-test/débogage + texte + son
+Page de test à l'écran : les sons.
 
 - Vtable IDA : `0x146204D30`
 - Vtable Cheat Engine : `Project76Profile.exe+6204D30`
 - Fonctions dans la vtable : environ 4
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

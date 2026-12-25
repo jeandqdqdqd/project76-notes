@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "état + « tagging » + écoute"
+role: "Une partie du système d'animation"
 parent: "hkbStateListener"
 categorie: "Moteur (BS)"
 vtable: "0x146847140"
@@ -9,12 +9,12 @@ vtable: "0x146847140"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Moteur (BS)]]
 
-état + « tagging » + écoute
+Une partie du système d'animation.
 
 - Vtable IDA : `0x146847140`
 - Vtable Cheat Engine : `Project76Profile.exe+6847140`
 - Fonctions dans la vtable : environ 8
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« peak » + valeur + modificateur + effet"
+role: "Effet magique : change le maximum d'une statistique"
 parent: "ValueModifierEffect"
 categorie: "Effets et atouts"
 vtable: "0x146379A60"
@@ -9,12 +9,12 @@ vtable: "0x146379A60"
 
 Système : [[Perks, magie et effets]] · Catégorie : [[Classes - Effets et atouts]]
 
-« peak » + valeur + modificateur + effet
+Effet magique : change le maximum d'une statistique.
 
 - Vtable IDA : `0x146379A60`
 - Vtable Cheat Engine : `Project76Profile.exe+6379A60`
 - Fonctions dans la vtable : environ 37
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

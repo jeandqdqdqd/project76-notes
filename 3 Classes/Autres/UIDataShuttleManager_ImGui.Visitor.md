@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "interface + données + « shuttle » + gestion + « im » + parcours"
+role: "Transporte des données entre le jeu et les menus"
 parent: "UiFlashVisitor"
 categorie: "Autres"
 vtable: "0x146A503F8"
@@ -10,12 +10,12 @@ aliases: ["UIDataShuttleManager_ImGui::Visitor"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-interface + données + « shuttle » + gestion + « im » + parcours
+Transporte des données entre le jeu et les menus.
 
 - Vtable IDA : `0x146A503F8`
 - Vtable Cheat Engine : `Project76Profile.exe+6A503F8`
 - Fonctions dans la vtable : environ 4
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

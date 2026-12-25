@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "inventaire + gestion"
+role: "Affiche les objets en 3D dans l'inventaire"
 parent: "BSInputEventUser"
 categorie: "Autres"
 vtable: "0x146582A08"
@@ -9,12 +9,12 @@ vtable: "0x146582A08"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-inventaire + gestion
+Affiche les objets en 3D dans l'inventaire.
 
 - Vtable IDA : `0x146582A08`
 - Vtable Cheat Engine : `Project76Profile.exe+6582A08`
 - Fonctions dans la vtable : environ 9
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

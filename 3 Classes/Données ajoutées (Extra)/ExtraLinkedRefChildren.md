@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "donnée ajoutée + « linked » + objet placé + « children »"
+role: "Donnée ajoutée à un objet : les objets liés à lui"
 parent: "BSExtraData"
 categorie: "Données ajoutées (Extra)"
 vtable: "0x145EA5BE8"
@@ -9,12 +9,12 @@ vtable: "0x145EA5BE8"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - Données ajoutées (Extra)]]
 
-donnée ajoutée + « linked » + objet placé + « children »
+Donnée ajoutée à un objet : les objets liés à lui.
 
 - Vtable IDA : `0x145EA5BE8`
 - Vtable Cheat Engine : `Project76Profile.exe+5EA5BE8`
 - Fonctions dans la vtable : environ 8
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

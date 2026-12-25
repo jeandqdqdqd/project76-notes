@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "test/débogage + texte + « destruction »"
+role: "Page de test à l'écran : les objets destructibles"
 parent: "IDebugTextPage"
 categorie: "Autres"
 vtable: "0x146206FF8"
@@ -9,12 +9,12 @@ vtable: "0x146206FF8"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-test/débogage + texte + « destruction »
+Page de test à l'écran : les objets destructibles.
 
 - Vtable IDA : `0x146206FF8`
 - Vtable Cheat Engine : `Project76Profile.exe+6206FF8`
 - Fonctions dans la vtable : environ 4
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

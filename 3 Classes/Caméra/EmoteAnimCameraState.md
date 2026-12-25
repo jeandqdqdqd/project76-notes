@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« emote » + animation + caméra + état"
+role: "La caméra pendant une émote"
 parent: "ThirdPersonState"
 categorie: "Caméra"
 vtable: "0x146570880"
@@ -9,12 +9,12 @@ vtable: "0x146570880"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Caméra]]
 
-« emote » + animation + caméra + état
+La caméra pendant une émote.
 
 - Vtable IDA : `0x146570880`
 - Vtable Cheat Engine : `Project76Profile.exe+6570880`
 - Fonctions dans la vtable : environ 26
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

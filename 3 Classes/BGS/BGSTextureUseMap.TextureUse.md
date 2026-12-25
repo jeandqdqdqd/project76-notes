@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "texture + utilisation + carte"
+role: "Cherche où une texture est utilisée"
 parent: "BSShaderProperty::ForEachVisitorWithTextureType"
 categorie: "BGS"
 vtable: "0x145ED8BB8"
@@ -10,12 +10,12 @@ aliases: ["BGSTextureUseMap::TextureUse"]
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-texture + utilisation + carte
+Cherche où une texture est utilisée.
 
 - Vtable IDA : `0x145ED8BB8`
 - Vtable Cheat Engine : `Project76Profile.exe+5ED8BB8`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

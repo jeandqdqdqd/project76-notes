@@ -8,33 +8,33 @@ Système : [[Caméra et graphismes]]
 
 30 éléments.
 
-- [[AnimatedCameraDeltaStartHandler]] : « animated » + caméra + écart + début + gestion
-- [[AnimatedCameraEndHandler]] : « animated » + caméra + fin + gestion
-- [[AnimatedCameraStartHandler]] : « animated » + caméra + début + gestion
-- [[BleedoutCameraState]] : agonie + caméra + état
-- [[BSCubeMapCamera]] : « cube » + carte + caméra
-- [[BSImagespaceShaderSAOCameraAndMipsZCS]] : « imagespace » + shader graphique + « sao » + caméra + et + « mips » + « zcs »
-- [[BSImagespaceShaderSAOCameraZCS]] : « imagespace » + shader graphique + « sao » + caméra + « zcs »
-- [[BSTreeManager.IQueryCullingCamera|BSTreeManager::IQueryCullingCamera]] : « ree » + gestion + requête + suppression du non-visible + caméra
-- [[CameraOverrideStartHandler]] : caméra + remplacer + début + gestion
-- [[CameraOverrideStopHandler]] : caméra + remplacer + arrêt + gestion
-- [[CameraShakeHandler]] : caméra + secousse + gestion
-- [[CameraZoomHandler]] : caméra + zoom + gestion
-- [[CriticalDeathCameraState]] : critique + mort + caméra + état
-- [[DebugMapCamera.InputHandler|DebugMapCamera::InputHandler]] : test/débogage + carte + caméra + entrée + gestion
-- [[DialogueCameraState]] : dialogue + caméra + état
-- [[EmoteAnimCameraState]] : « emote » + animation + caméra + état
-- [[FreeCameraState]] : libre + caméra + état
-- [[FurnitureCameraState]] : meuble + caméra + état
-- [[HorseCameraState]] : cheval + caméra + état
-- [[IWorldCameraCallbacks]] : monde + caméra + rappel
-- [[LocalMapCamera]] : local + carte + caméra
-- [[LocalMapCamera.DefaultState|LocalMapCamera::DefaultState]] : local + carte + caméra + par défaut + état
-- [[NiCamera]] : caméra
-- [[SelfieCameraState]] : selfie + caméra + état
-- [[SpectatorCameraState]] : spectateur + caméra + état
-- [[StopMountCameraHandler]] : arrêt + monture + caméra + gestion
-- [[WorldCamera]] : monde + caméra
-- [[WorldCameraStates.Exit|WorldCameraStates::Exit]] : monde + caméra + état + sortie
-- [[WorldCameraStates.Transition|WorldCameraStates::Transition]] : monde + caméra + état + transition
-- [[WorldCameraStates.World|WorldCameraStates::World]] : monde + caméra + état
+- [[AnimatedCameraDeltaStartHandler]] : Réagit à : la caméra animée
+- [[AnimatedCameraEndHandler]] : Réagit à : la caméra animée
+- [[AnimatedCameraStartHandler]] : Réagit à : la caméra animée
+- [[BleedoutCameraState]] : La caméra quand tu es à terre
+- [[BSCubeMapCamera]] : Une caméra du jeu
+- [[BSImagespaceShaderSAOCameraAndMipsZCS]] : Effet d'image : l'ombre douce dans les coins (occlusion ambiante)
+- [[BSImagespaceShaderSAOCameraZCS]] : Effet d'image : l'ombre douce dans les coins (occlusion ambiante)
+- [[BSTreeManager.IQueryCullingCamera|BSTreeManager::IQueryCullingCamera]] : Une caméra du jeu
+- [[CameraOverrideStartHandler]] : Réagit à : la caméra imposée
+- [[CameraOverrideStopHandler]] : Réagit à : la caméra imposée
+- [[CameraShakeHandler]] : Réagit à : le tremblement de caméra
+- [[CameraZoomHandler]] : Réagit à : le zoom de la caméra
+- [[CriticalDeathCameraState]] : La caméra pendant une mort spectaculaire
+- [[DebugMapCamera.InputHandler|DebugMapCamera::InputHandler]] : Aide les développeurs à tester le jeu
+- [[DialogueCameraState]] : La caméra pendant un dialogue
+- [[EmoteAnimCameraState]] : La caméra pendant une émote
+- [[FreeCameraState]] : La caméra libre, sans personnage
+- [[FurnitureCameraState]] : La caméra dans un meuble
+- [[HorseCameraState]] : La caméra sur une monture (reste de Skyrim)
+- [[IWorldCameraCallbacks]] : Une caméra du jeu
+- [[LocalMapCamera]] : La caméra de la carte locale
+- [[LocalMapCamera.DefaultState|LocalMapCamera::DefaultState]] : La caméra de la carte locale
+- [[NiCamera]] : Moteur graphique : une caméra
+- [[SelfieCameraState]] : La caméra du mode photo
+- [[SpectatorCameraState]] : La caméra du mode spectateur
+- [[StopMountCameraHandler]] : Réagit à : la fin de la caméra de monture
+- [[WorldCamera]] : Une caméra du jeu
+- [[WorldCameraStates.Exit|WorldCameraStates::Exit]] : Une caméra du jeu
+- [[WorldCameraStates.Transition|WorldCameraStates::Transition]] : Une caméra du jeu
+- [[WorldCameraStates.World|WorldCameraStates::World]] : Une caméra du jeu

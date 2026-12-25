@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "monnaie + objet"
+role: "Une monnaie du jeu (CNCY)"
 parent: "TESObjectMISC"
 categorie: "Autres fiches du jeu"
 vtable: "0x145F6A318"
@@ -9,12 +9,12 @@ vtable: "0x145F6A318"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - Autres fiches du jeu]]
 
-monnaie + objet
+Une monnaie du jeu (CNCY).
 
 - Vtable IDA : `0x145F6A318`
 - Vtable Cheat Engine : `Project76Profile.exe+5F6A318`
 - Fonctions dans la vtable : environ 133
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

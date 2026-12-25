@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "proche/fermer + « shop » + menu"
+role: "Action de l'interface : fermer la boutique ou l'échange"
 parent: "TUIEventDispatcher<closeShopMenu>"
 categorie: "Menus et interface"
 vtable: "0x146322170"
@@ -9,12 +9,12 @@ vtable: "0x146322170"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Menus et interface]]
 
-proche/fermer + « shop » + menu
+Action de l'interface : fermer la boutique ou l'échange.
 
 - Vtable IDA : `0x146322170`
 - Vtable Cheat Engine : `Project76Profile.exe+6322170`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

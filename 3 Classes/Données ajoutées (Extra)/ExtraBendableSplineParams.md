@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "donnée ajoutée + « bendable » + courbe + paramètre"
+role: "Donnée ajoutée à un objet : les réglages d'un câble souple"
 parent: "BSExtraData"
 categorie: "Données ajoutées (Extra)"
 vtable: "0x145EA6F60"
@@ -9,12 +9,12 @@ vtable: "0x145EA6F60"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - Données ajoutées (Extra)]]
 
-donnée ajoutée + « bendable » + courbe + paramètre
+Donnée ajoutée à un objet : les réglages d'un câble souple.
 
 - Vtable IDA : `0x145EA6F60`
 - Vtable Cheat Engine : `Project76Profile.exe+5EA6F60`
 - Fonctions dans la vtable : environ 8
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

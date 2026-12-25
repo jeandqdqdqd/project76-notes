@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« binary » + flux"
+role: "Moteur graphique : la lecture d'un fichier .nif"
 categorie: "Graphismes"
 vtable: "0x146CEC9F0"
 ---
@@ -8,12 +8,12 @@ vtable: "0x146CEC9F0"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-« binary » + flux
+Moteur graphique : la lecture d'un fichier .nif.
 
 - Vtable IDA : `0x146CEC9F0`
 - Vtable Cheat Engine : `Project76Profile.exe+6CEC9F0`
 - Fonctions dans la vtable : environ 7
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "boîte + « bv »"
+role: "Moteur graphique : un volume simple autour d'un objet"
 parent: "NiBoundingVolume"
 categorie: "Graphismes"
 vtable: "0x146CC6B98"
@@ -9,12 +9,12 @@ vtable: "0x146CC6B98"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-boîte + « bv »
+Moteur graphique : un volume simple autour d'un objet.
 
 - Vtable IDA : `0x146CC6B98`
 - Vtable Cheat Engine : `Project76Profile.exe+6CC6B98`
 - Fonctions dans la vtable : environ 12
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

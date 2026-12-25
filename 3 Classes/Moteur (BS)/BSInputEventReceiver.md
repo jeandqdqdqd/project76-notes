@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "entrée + événement + « receiver »"
+role: "Lit les commandes : clavier, souris ou manette"
 categorie: "Moteur (BS)"
 vtable: "0x146182490"
 ---
@@ -8,12 +8,12 @@ vtable: "0x146182490"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Moteur (BS)]]
 
-entrée + événement + « receiver »
+Lit les commandes : clavier, souris ou manette.
 
 - Vtable IDA : `0x146182490`
 - Vtable Cheat Engine : `Project76Profile.exe+6182490`
 - Fonctions dans la vtable : environ 1
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

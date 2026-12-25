@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« mob » + « iter » + « operator »"
+role: "Parcourt les personnages pour leur appliquer une action"
 categorie: "Autres"
 vtable: "0x145FF9DD0"
 ---
@@ -8,12 +8,12 @@ vtable: "0x145FF9DD0"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« mob » + « iter » + « operator »
+Parcourt les personnages pour leur appliquer une action.
 
 - Vtable IDA : `0x145FF9DD0`
 - Vtable Cheat Engine : `Project76Profile.exe+5FF9DD0`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

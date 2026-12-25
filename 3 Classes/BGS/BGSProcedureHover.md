@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "comportement d'IA + survol"
+role: "Comportement de PNJ : vole sur place"
 parent: "BGSProcedureTyped<BGSProcedureBase>"
 categorie: "BGS"
 vtable: "0x146155538"
@@ -9,12 +9,12 @@ vtable: "0x146155538"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-comportement d'IA + survol
+Comportement de PNJ : vole sur place.
 
 - Vtable IDA : `0x146155538`
 - Vtable Cheat Engine : `Project76Profile.exe+6155538`
 - Fonctions dans la vtable : environ 36
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

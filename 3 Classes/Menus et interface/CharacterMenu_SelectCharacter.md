@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "personnage + menu + sélection"
+role: "Action de l'interface : choisir ou survoler un personnage"
 parent: "TUIEventDispatcher<CharacterMenu_SelectCharacter>"
 categorie: "Menus et interface"
 vtable: "0x1462DF2A0"
@@ -9,12 +9,12 @@ vtable: "0x1462DF2A0"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Menus et interface]]
 
-personnage + menu + sélection
+Action de l'interface : choisir ou survoler un personnage.
 
 - Vtable IDA : `0x1462DF2A0`
 - Vtable Cheat Engine : `Project76Profile.exe+62DF2A0`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "transparence + « property »"
+role: "Moteur graphique : la transparence"
 parent: "NiProperty"
 categorie: "Graphismes"
 vtable: "0x145EABD80"
@@ -9,12 +9,12 @@ vtable: "0x145EABD80"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-transparence + « property »
+Moteur graphique : la transparence.
 
 - Vtable IDA : `0x145EABD80`
 - Vtable Cheat Engine : `Project76Profile.exe+5EABD80`
 - Fonctions dans la vtable : environ 48
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

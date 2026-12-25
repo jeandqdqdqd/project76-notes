@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "externe + achat + menu + « goto » + « atoms »"
+role: "Action de l'interface : ouvrir l'achat d'Atoms"
 parent: "TUIEventDispatcher<ExternalPurchaseMenu_GotoAtoms>"
 categorie: "Menus et interface"
 vtable: "0x146269098"
@@ -9,12 +9,12 @@ vtable: "0x146269098"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Menus et interface]]
 
-externe + achat + menu + « goto » + « atoms »
+Action de l'interface : ouvrir l'achat d'Atoms.
 
 - Vtable IDA : `0x146269098`
 - Vtable Cheat Engine : `Project76Profile.exe+6269098`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

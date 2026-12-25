@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "jeu + script + délai + petite fonction + fabrique"
+role: "Exécute plus tard une action demandée par un script"
 categorie: "Autres"
 vtable: "0x14659BBF8"
 aliases: ["GameScript::DelayFunctorFactory"]
@@ -9,12 +9,12 @@ aliases: ["GameScript::DelayFunctorFactory"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-jeu + script + délai + petite fonction + fabrique
+Exécute plus tard une action demandée par un script.
 
 - Vtable IDA : `0x14659BBF8`
 - Vtable Cheat Engine : `Project76Profile.exe+659BBF8`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

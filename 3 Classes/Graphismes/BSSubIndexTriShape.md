@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« sub » + indice + triangle + forme"
+role: "Un maillage à afficher, ou ses données"
 parent: "BSTriShape"
 categorie: "Graphismes"
 vtable: "0x146A3CF40"
@@ -9,12 +9,12 @@ vtable: "0x146A3CF40"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-« sub » + indice + triangle + forme
+Un maillage à afficher, ou ses données.
 
 - Vtable IDA : `0x146A3CF40`
 - Vtable Cheat Engine : `Project76Profile.exe+6A3CF40`
 - Fonctions dans la vtable : environ 74
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

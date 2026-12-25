@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "atelier + interface + confirmation + recyclage/ferraille + « stored » + vers + construction + rappel"
+role: "Réponse du joueur à une question : recycler"
 parent: "ExamineConfirmMenu::ICallback"
 categorie: "Atelier et CAMP"
 vtable: "0x145F1E198"
@@ -10,12 +10,12 @@ aliases: ["WorkshopUI::ConfirmScrapStoredToBuildCallback"]
 
 Système : [[CAMP et atelier]] · Catégorie : [[Classes - Atelier et CAMP]]
 
-atelier + interface + confirmation + recyclage/ferraille + « stored » + vers + construction + rappel
+Réponse du joueur à une question : recycler.
 
 - Vtable IDA : `0x145F1E198`
 - Vtable Cheat Engine : `Project76Profile.exe+5F1E198`
 - Fonctions dans la vtable : environ 5
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« sys » + « emitter » + « declination » + « ctlr »"
+role: "L'endroit d'où sortent les particules, ou sa vitesse et son angle"
 parent: "NiPSysModifierFloatCtlr"
 categorie: "Graphismes"
 vtable: "0x146CE4290"
@@ -9,12 +9,12 @@ vtable: "0x146CE4290"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-« sys » + « emitter » + « declination » + « ctlr »
+L'endroit d'où sortent les particules, ou sa vitesse et son angle.
 
 - Vtable IDA : `0x146CE4290`
 - Vtable Cheat Engine : `Project76Profile.exe+6CE4290`
 - Fonctions dans la vtable : environ 73
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

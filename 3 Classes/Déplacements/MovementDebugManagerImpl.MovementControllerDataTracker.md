@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "mouvement + test/débogage + gestion + « impl » + contrôleur + données + « tracker »"
+role: "Affiche ou suit les déplacements, pour les tests"
 parent: "IMovementControllerDataTracker"
 categorie: "Déplacements"
 vtable: "0x1464DB910"
@@ -10,12 +10,12 @@ aliases: ["MovementDebugManagerImpl::MovementControllerDataTracker"]
 
 Système : [[Déplacements et téléportation]] · Catégorie : [[Classes - Déplacements]]
 
-mouvement + test/débogage + gestion + « impl » + contrôleur + données + « tracker »
+Affiche ou suit les déplacements, pour les tests.
 
 - Vtable IDA : `0x1464DB910`
 - Vtable Cheat Engine : `Project76Profile.exe+64DB910`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

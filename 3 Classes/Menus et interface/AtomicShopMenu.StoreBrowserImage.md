@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« atomic » + « shop » + menu + boutique + navigateur + image"
+role: "Une image de la boutique Atomic"
 parent: "IUIDataPayload"
 categorie: "Menus et interface"
 vtable: "0x146322868"
@@ -10,12 +10,12 @@ aliases: ["AtomicShopMenu::StoreBrowserImage"]
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Menus et interface]]
 
-« atomic » + « shop » + menu + boutique + navigateur + image
+Une image de la boutique Atomic.
 
 - Vtable IDA : `0x146322868`
 - Vtable Cheat Engine : `Project76Profile.exe+6322868`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

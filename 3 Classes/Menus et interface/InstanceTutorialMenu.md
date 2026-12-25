@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "en cours + tutoriel + menu"
+role: "Menu : l'aide des intérieurs privés"
 parent: "GameMenuBase"
 categorie: "Menus et interface"
 vtable: "0x146334FB8"
@@ -9,12 +9,12 @@ vtable: "0x146334FB8"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Menus et interface]]
 
-en cours + tutoriel + menu
+Menu : l'aide des intérieurs privés.
 
 - Vtable IDA : `0x146334FB8`
 - Vtable Cheat Engine : `Project76Profile.exe+6334FB8`
 - Fonctions dans la vtable : environ 23
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "rendu graphique + inventaire + sort/effet + parcours"
+role: "Cherche ou parcourt des effets magiques"
 parent: "Actor::ForEachSpellVisitor"
 categorie: "Effets et atouts"
 vtable: "0x146207EE0"
@@ -9,12 +9,12 @@ vtable: "0x146207EE0"
 
 Système : [[Perks, magie et effets]] · Catégorie : [[Classes - Effets et atouts]]
 
-rendu graphique + inventaire + sort/effet + parcours
+Cherche ou parcourt des effets magiques.
 
 - Vtable IDA : `0x146207EE0`
 - Vtable Cheat Engine : `Project76Profile.exe+6207EE0`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

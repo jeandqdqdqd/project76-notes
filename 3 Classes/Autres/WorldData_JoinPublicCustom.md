@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "monde + données + rejoindre + public + personnalisé"
+role: "Action de l'interface : rejoindre un monde personnalisé public"
 parent: "TUIEventDispatcher<WorldData_JoinPublicCustom>"
 categorie: "Autres"
 vtable: "0x1462DE080"
@@ -9,12 +9,12 @@ vtable: "0x1462DE080"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-monde + données + rejoindre + public + personnalisé
+Action de l'interface : rejoindre un monde personnalisé public.
 
 - Vtable IDA : `0x1462DE080`
 - Vtable Cheat Engine : `Project76Profile.exe+62DE080`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

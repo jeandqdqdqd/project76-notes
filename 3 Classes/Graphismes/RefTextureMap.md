@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "objet placé + texture + carte"
+role: "Charge ou garde des textures"
 parent: "modèle C++"
 categorie: "Graphismes"
 vtable: "0x146222F18"
@@ -9,12 +9,12 @@ vtable: "0x146222F18"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-objet placé + texture + carte
+Charge ou garde des textures.
 
 - Vtable IDA : `0x146222F18`
 - Vtable Cheat Engine : `Project76Profile.exe+6222F18`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

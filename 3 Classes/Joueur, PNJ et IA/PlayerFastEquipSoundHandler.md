@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "joueur + rapide + équiper + son + gestion"
+role: "Réagit à : le son d'équipement rapide"
 parent: "IHandlerFunctor<Actor>"
 categorie: "Joueur, PNJ et IA"
 vtable: "0x1464E3608"
@@ -9,12 +9,12 @@ vtable: "0x1464E3608"
 
 Système : [[PNJ et IA]] · Catégorie : [[Classes - Joueur, PNJ et IA]]
 
-joueur + rapide + équiper + son + gestion
+Réagit à : le son d'équipement rapide.
 
 - Vtable IDA : `0x1464E3608`
 - Vtable Cheat Engine : `Project76Profile.exe+64E3608`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

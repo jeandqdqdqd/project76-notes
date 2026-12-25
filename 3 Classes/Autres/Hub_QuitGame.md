@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« hub » + « quit » + jeu"
+role: "Action de l'interface : quitter le jeu ou le menu"
 parent: "TUIEventDispatcher<Hub_QuitGame>"
 categorie: "Autres"
 vtable: "0x1462A0A00"
@@ -9,12 +9,12 @@ vtable: "0x1462A0A00"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« hub » + « quit » + jeu
+Action de l'interface : quitter le jeu ou le menu.
 
 - Vtable IDA : `0x1462A0A00`
 - Vtable Cheat Engine : `Project76Profile.exe+62A0A00`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

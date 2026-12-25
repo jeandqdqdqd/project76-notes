@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« geo » + progression + remplaçant"
+role: "Un outil de base d'Enlighten, la lumière indirecte : mémoire, fichiers, textures"
 categorie: "Autres"
 vtable: "0x146D37A58"
 aliases: ["Geo::IGeoProgressProxy"]
@@ -9,12 +9,12 @@ aliases: ["Geo::IGeoProgressProxy"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« geo » + progression + remplaçant
+Un outil de base d'Enlighten, la lumière indirecte : mémoire, fichiers, textures.
 
 - Vtable IDA : `0x146D37A58`
 - Vtable Cheat Engine : `Project76Profile.exe+6D37A58`
 - Fonctions dans la vtable : environ 5
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

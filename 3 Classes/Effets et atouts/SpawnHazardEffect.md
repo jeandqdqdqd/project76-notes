@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "apparition + danger + effet"
+role: "Effet magique : crée une zone dangereuse"
 parent: "ActiveEffect"
 categorie: "Effets et atouts"
 vtable: "0x146490CC8"
@@ -9,12 +9,12 @@ vtable: "0x146490CC8"
 
 Système : [[Perks, magie et effets]] · Catégorie : [[Classes - Effets et atouts]]
 
-apparition + danger + effet
+Effet magique : crée une zone dangereuse.
 
 - Vtable IDA : `0x146490CC8`
 - Vtable Cheat Engine : `Project76Profile.exe+6490CC8`
 - Fonctions dans la vtable : environ 30
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

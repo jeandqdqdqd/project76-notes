@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "donnée ajoutée + « unique » + « id »"
+role: "Donnée ajoutée à un objet : son identifiant unique"
 parent: "BSExtraData"
 categorie: "Données ajoutées (Extra)"
 vtable: "0x145E9B840"
@@ -9,12 +9,12 @@ vtable: "0x145E9B840"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - Données ajoutées (Extra)]]
 
-donnée ajoutée + « unique » + « id »
+Donnée ajoutée à un objet : son identifiant unique.
 
 - Vtable IDA : `0x145E9B840`
 - Vtable Cheat Engine : `Project76Profile.exe+5E9B840`
 - Fonctions dans la vtable : environ 8
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

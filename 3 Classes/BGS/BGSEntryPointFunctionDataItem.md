@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "entrée + point + fonction + données + objet"
+role: "La valeur utilisée par un effet d'atout"
 parent: "BGSEntryPointFunctionData"
 categorie: "BGS"
 vtable: "0x146028D08"
@@ -9,12 +9,12 @@ vtable: "0x146028D08"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-entrée + point + fonction + données + objet
+La valeur utilisée par un effet d'atout.
 
 - Vtable IDA : `0x146028D08`
 - Vtable Cheat Engine : `Project76Profile.exe+6028D08`
 - Fonctions dans la vtable : environ 6
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

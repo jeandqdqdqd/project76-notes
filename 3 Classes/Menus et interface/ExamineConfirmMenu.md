@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« examine » + confirmation + menu"
+role: "Menu : la confirmation à l'établi"
 parent: "GameMenuBase"
 categorie: "Menus et interface"
 vtable: "0x14632BEB8"
@@ -9,12 +9,12 @@ vtable: "0x14632BEB8"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Menus et interface]]
 
-« examine » + confirmation + menu
+Menu : la confirmation à l'établi.
 
 - Vtable IDA : `0x14632BEB8`
 - Vtable Cheat Engine : `Project76Profile.exe+632BEB8`
 - Fonctions dans la vtable : environ 23
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

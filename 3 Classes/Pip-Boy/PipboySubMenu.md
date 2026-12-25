@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "Pip-Boy + « sub » + menu"
+role: "Menu : la base des pages du Pip-Boy"
 parent: "BSTEventSink<PipboyValueChangedEvent>"
 categorie: "Pip-Boy"
 vtable: "0x14634C468"
@@ -9,12 +9,12 @@ vtable: "0x14634C468"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Pip-Boy]]
 
-Pip-Boy + « sub » + menu
+Menu : la base des pages du Pip-Boy.
 
 - Vtable IDA : `0x14634C468`
 - Vtable Cheat Engine : `Project76Profile.exe+634C468`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

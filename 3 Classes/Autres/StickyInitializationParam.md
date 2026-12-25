@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« sticky » + « initialization » + paramètre"
+role: "Un réglage gardé au démarrage (supposé)"
 parent: "NiRefObject"
 categorie: "Autres"
 vtable: "0x1467AEFC0"
@@ -9,12 +9,12 @@ vtable: "0x1467AEFC0"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« sticky » + « initialization » + paramètre
+Un réglage gardé au démarrage (supposé).
 
 - Vtable IDA : `0x1467AEFC0`
 - Vtable Cheat Engine : `Project76Profile.exe+67AEFC0`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

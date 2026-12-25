@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "interface + superposition"
+role: "Relie un menu Scaleform au jeu"
 parent: "BSIntrusiveRefCounted"
 categorie: "Moteur (BS)"
 vtable: "0x146A517B0"
@@ -9,12 +9,12 @@ vtable: "0x146A517B0"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Moteur (BS)]]
 
-interface + superposition
+Relie un menu Scaleform au jeu.
 
 - Vtable IDA : `0x146A517B0`
 - Vtable Cheat Engine : `Project76Profile.exe+6A517B0`
 - Fonctions dans la vtable : environ 10
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

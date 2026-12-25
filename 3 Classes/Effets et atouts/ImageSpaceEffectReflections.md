@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "image + espace + effet + reflets"
+role: "Effet d'image : les reflets"
 parent: "ImageSpaceEffect"
 categorie: "Effets et atouts"
 vtable: "0x146CA0790"
@@ -9,12 +9,12 @@ vtable: "0x146CA0790"
 
 Système : [[Perks, magie et effets]] · Catégorie : [[Classes - Effets et atouts]]
 
-image + espace + effet + reflets
+Effet d'image : les reflets.
 
 - Vtable IDA : `0x146CA0790`
 - Vtable Cheat Engine : `Project76Profile.exe+6CA0790`
 - Fonctions dans la vtable : environ 6
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

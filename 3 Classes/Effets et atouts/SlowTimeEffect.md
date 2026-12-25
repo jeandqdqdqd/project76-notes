@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "lent + temps + effet"
+role: "Effet magique : ralentit le temps"
 parent: "ScriptEffect"
 categorie: "Effets et atouts"
 vtable: "0x14637C0A0"
@@ -9,12 +9,12 @@ vtable: "0x14637C0A0"
 
 Système : [[Perks, magie et effets]] · Catégorie : [[Classes - Effets et atouts]]
 
-lent + temps + effet
+Effet magique : ralentit le temps.
 
 - Vtable IDA : `0x14637C0A0`
 - Vtable Cheat Engine : `Project76Profile.exe+637C0A0`
 - Fonctions dans la vtable : environ 30
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

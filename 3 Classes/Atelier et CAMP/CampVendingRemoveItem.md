@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "C.A.M.P. + distributeur + retirer + objet"
+role: "Action de l'interface : retirer un objet du distributeur"
 parent: "TUIEventDispatcher<CampVendingRemoveItem>"
 categorie: "Atelier et CAMP"
 vtable: "0x146325838"
@@ -9,12 +9,12 @@ vtable: "0x146325838"
 
 Système : [[CAMP et atelier]] · Catégorie : [[Classes - Atelier et CAMP]]
 
-C.A.M.P. + distributeur + retirer + objet
+Action de l'interface : retirer un objet du distributeur.
 
 - Vtable IDA : `0x146325838`
 - Vtable Cheat Engine : `Project76Profile.exe+6325838`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

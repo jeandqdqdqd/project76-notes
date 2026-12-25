@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« reg » + « setting » + « collection »"
+role: "Un groupe de réglages, ou un réglage modifiable"
 parent: "SettingCollectionList<Setting>"
 categorie: "Autres"
 vtable: "0x146488910"
@@ -9,12 +9,12 @@ vtable: "0x146488910"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« reg » + « setting » + « collection »
+Un groupe de réglages, ou un réglage modifiable.
 
 - Vtable IDA : `0x146488910`
 - Vtable Cheat Engine : `Project76Profile.exe+6488910`
 - Fonctions dans la vtable : environ 11
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

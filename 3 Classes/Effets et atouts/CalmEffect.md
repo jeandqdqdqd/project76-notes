@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« calm » + effet"
+role: "Effet magique : calme la cible"
 parent: "TargetValueModifierEffect"
 categorie: "Effets et atouts"
 vtable: "0x14637DEC8"
@@ -9,12 +9,12 @@ vtable: "0x14637DEC8"
 
 Système : [[Perks, magie et effets]] · Catégorie : [[Classes - Effets et atouts]]
 
-« calm » + effet
+Effet magique : calme la cible.
 
 - Vtable IDA : `0x14637DEC8`
 - Vtable Cheat Engine : `Project76Profile.exe+637DEC8`
 - Fonctions dans la vtable : environ 38
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

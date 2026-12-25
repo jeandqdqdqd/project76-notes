@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "boutique + achat + « atom » + « pack » + « payload »"
+role: "Les données jointes à une action de l'interface"
 parent: "IUIDataPayload"
 categorie: "Autres"
 vtable: "0x1462DB258"
@@ -9,12 +9,12 @@ vtable: "0x1462DB258"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-boutique + achat + « atom » + « pack » + « payload »
+Les données jointes à une action de l'interface.
 
 - Vtable IDA : `0x1462DB258`
 - Vtable Cheat Engine : `Project76Profile.exe+62DB258`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

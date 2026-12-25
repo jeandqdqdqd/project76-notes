@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« avatar »"
+role: "L'image de profil d'un joueur"
 parent: "TESForm"
 categorie: "BGS"
 vtable: "0x145F2CE90"
@@ -9,12 +9,12 @@ vtable: "0x145F2CE90"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-« avatar »
+L'image de profil d'un joueur.
 
 - Vtable IDA : `0x145F2CE90`
 - Vtable Cheat Engine : `Project76Profile.exe+5F2CE90`
 - Fonctions dans la vtable : environ 90
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

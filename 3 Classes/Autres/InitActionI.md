@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« init » + action"
+role: "Une action faite à l'arrivée d'un objet"
 categorie: "Autres"
 vtable: "0x145E76CF8"
 ---
@@ -8,12 +8,12 @@ vtable: "0x145E76CF8"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« init » + action
+Une action faite à l'arrivée d'un objet.
 
 - Vtable IDA : `0x145E76CF8`
 - Vtable Cheat Engine : `Project76Profile.exe+5E76CF8`
 - Fonctions dans la vtable : environ 7
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

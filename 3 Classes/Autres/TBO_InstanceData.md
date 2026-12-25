@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« tbo » + en cours + données"
+role: "Les caractéristiques propres à un objet précis, après modification"
 parent: "BSIntrusiveRefCounted"
 categorie: "Autres"
 vtable: "0x145F5B5E0"
@@ -9,12 +9,12 @@ vtable: "0x145F5B5E0"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« tbo » + en cours + données
+Les caractéristiques propres à un objet précis, après modification.
 
 - Vtable IDA : `0x145F5B5E0`
 - Vtable Cheat Engine : `Project76Profile.exe+5F5B5E0`
 - Fonctions dans la vtable : environ 30
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

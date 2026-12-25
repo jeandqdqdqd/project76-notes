@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "déplacement + flux + « simple » + mémoire tampon + « write »"
+role: "Lit ou enregistre un chemin"
 parent: "BSPathingStreamWrite"
 categorie: "Déplacements"
 vtable: "0x1461E3818"
@@ -9,12 +9,12 @@ vtable: "0x1461E3818"
 
 Système : [[Déplacements et téléportation]] · Catégorie : [[Classes - Déplacements]]
 
-déplacement + flux + « simple » + mémoire tampon + « write »
+Lit ou enregistre un chemin.
 
 - Vtable IDA : `0x1461E3818`
 - Vtable Cheat Engine : `Project76Profile.exe+61E3818`
 - Fonctions dans la vtable : environ 17
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

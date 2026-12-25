@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "inactivité + dialogue + entrée + gestion"
+role: "Réagit à : les animations de dialogue"
 parent: "IHandlerFunctor<Actor>"
 categorie: "Autres"
 vtable: "0x1464E2F28"
@@ -9,12 +9,12 @@ vtable: "0x1464E2F28"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-inactivité + dialogue + entrée + gestion
+Réagit à : les animations de dialogue.
 
 - Vtable IDA : `0x1464E2F28`
 - Vtable Cheat Engine : `Project76Profile.exe+64E2F28`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

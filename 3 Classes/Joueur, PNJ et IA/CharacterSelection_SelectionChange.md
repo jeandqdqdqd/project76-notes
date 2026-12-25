@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "personnage + sélection + changement"
+role: "Action de l'interface : choisir ou survoler un personnage"
 parent: "TUIEventDispatcher<CharacterSelection_SelectionChange>"
 categorie: "Joueur, PNJ et IA"
 vtable: "0x146244A90"
@@ -9,12 +9,12 @@ vtable: "0x146244A90"
 
 Système : [[PNJ et IA]] · Catégorie : [[Classes - Joueur, PNJ et IA]]
 
-personnage + sélection + changement
+Action de l'interface : choisir ou survoler un personnage.
 
 - Vtable IDA : `0x146244A90`
 - Vtable Cheat Engine : `Project76Profile.exe+6244A90`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

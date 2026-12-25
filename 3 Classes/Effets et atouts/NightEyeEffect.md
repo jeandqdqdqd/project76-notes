@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "nuit + œil + effet"
+role: "Effet magique : permet de voir la nuit"
 parent: "ValueModifierEffect"
 categorie: "Effets et atouts"
 vtable: "0x146378790"
@@ -9,12 +9,12 @@ vtable: "0x146378790"
 
 Système : [[Perks, magie et effets]] · Catégorie : [[Classes - Effets et atouts]]
 
-nuit + œil + effet
+Effet magique : permet de voir la nuit.
 
 - Vtable IDA : `0x146378790`
 - Vtable Cheat Engine : `Project76Profile.exe+6378790`
 - Fonctions dans la vtable : environ 37
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

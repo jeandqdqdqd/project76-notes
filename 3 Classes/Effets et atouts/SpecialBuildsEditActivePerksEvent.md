@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "spécial + construction + « edit » + actif + atouts + événement"
+role: "Action de l'interface : changer les atouts actifs"
 parent: "TUIEventDispatcher<SpecialBuildsEditActivePerksEvent>"
 categorie: "Effets et atouts"
 vtable: "0x146291B40"
@@ -9,12 +9,12 @@ vtable: "0x146291B40"
 
 Système : [[Perks, magie et effets]] · Catégorie : [[Classes - Effets et atouts]]
 
-spécial + construction + « edit » + actif + atouts + événement
+Action de l'interface : changer les atouts actifs.
 
 - Vtable IDA : `0x146291B40`
 - Vtable Cheat Engine : `Project76Profile.exe+6291B40`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

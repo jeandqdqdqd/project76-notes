@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "bouton + « hint » + données"
+role: "Les touches montrées en bas des menus"
 parent: "BSGFxObject"
 categorie: "Autres"
 vtable: "0x1463238A0"
@@ -9,12 +9,12 @@ vtable: "0x1463238A0"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-bouton + « hint » + données
+Les touches montrées en bas des menus.
 
 - Vtable IDA : `0x1463238A0`
 - Vtable Cheat Engine : `Project76Profile.exe+63238A0`
 - Fonctions dans la vtable : environ 1
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

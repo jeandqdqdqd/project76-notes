@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "conteneur + menu"
+role: "Menu : l'ouverture d'un contenant"
 parent: "GameMenuBase"
 categorie: "Menus et interface"
 vtable: "0x146578D60"
@@ -9,12 +9,12 @@ vtable: "0x146578D60"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Menus et interface]]
 
-conteneur + menu
+Menu : l'ouverture d'un contenant.
 
 - Vtable IDA : `0x146578D60`
 - Vtable Cheat Engine : `Project76Profile.exe+6578D60`
 - Fonctions dans la vtable : environ 23
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

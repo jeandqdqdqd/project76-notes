@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "photo + « gallery » + menu"
+role: "Menu : la galerie de photos"
 parent: "GameMenuBase"
 categorie: "Menus et interface"
 vtable: "0x1463480C0"
@@ -9,12 +9,12 @@ vtable: "0x1463480C0"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Menus et interface]]
 
-photo + « gallery » + menu
+Menu : la galerie de photos.
 
 - Vtable IDA : `0x1463480C0`
 - Vtable Cheat Engine : `Project76Profile.exe+63480C0`
 - Fonctions dans la vtable : environ 23
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

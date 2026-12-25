@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« rally » + effet"
+role: "Effet magique : donne du courage"
 parent: "TargetValueModifierEffect"
 categorie: "Effets et atouts"
 vtable: "0x14637D8E8"
@@ -9,12 +9,12 @@ vtable: "0x14637D8E8"
 
 Système : [[Perks, magie et effets]] · Catégorie : [[Classes - Effets et atouts]]
 
-« rally » + effet
+Effet magique : donne du courage.
 
 - Vtable IDA : `0x14637D8E8`
 - Vtable Cheat Engine : `Project76Profile.exe+637D8E8`
 - Fonctions dans la vtable : environ 38
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

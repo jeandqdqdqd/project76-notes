@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "test/débogage + connexion + composant + fil d'exécution"
+role: "Aide les développeurs à tester le jeu"
 parent: "BSThread"
 categorie: "Autres"
 vtable: "0x14646EA88"
@@ -9,12 +9,12 @@ vtable: "0x14646EA88"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-test/débogage + connexion + composant + fil d'exécution
+Aide les développeurs à tester le jeu.
 
 - Vtable IDA : `0x14646EA88`
 - Vtable Cheat Engine : `Project76Profile.exe+646EA88`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

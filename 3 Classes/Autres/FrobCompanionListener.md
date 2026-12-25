@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« frob » + compagnon + écoute"
+role: "Gère l'action proposée sur l'objet visé"
 parent: "IFrobberListener"
 categorie: "Autres"
 vtable: "0x146275510"
@@ -9,12 +9,12 @@ vtable: "0x146275510"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« frob » + compagnon + écoute
+Gère l'action proposée sur l'objet visé.
 
 - Vtable IDA : `0x146275510`
 - Vtable Cheat Engine : `Project76Profile.exe+6275510`
 - Fonctions dans la vtable : environ 4
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

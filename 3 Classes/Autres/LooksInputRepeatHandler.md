@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "apparence + entrée + répétition + gestion"
+role: "Réagit à : les touches maintenues dans l'éditeur de visage"
 parent: "BSInputEventUser"
 categorie: "Autres"
 vtable: "0x146338648"
@@ -9,12 +9,12 @@ vtable: "0x146338648"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-apparence + entrée + répétition + gestion
+Réagit à : les touches maintenues dans l'éditeur de visage.
 
 - Vtable IDA : `0x146338648`
 - Vtable Cheat Engine : `Project76Profile.exe+6338648`
 - Fonctions dans la vtable : environ 9
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "comportement d'IA + errer + en cours + état"
+role: "Comportement de PNJ : se promène au hasard (état en cours)"
 parent: "BGSTypedItem<BGSProcedureWanderExecState>"
 categorie: "BGS"
 vtable: "0x14615ED50"
@@ -9,12 +9,12 @@ vtable: "0x14615ED50"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-comportement d'IA + errer + en cours + état
+Comportement de PNJ : se promène au hasard (état en cours).
 
 - Vtable IDA : `0x14615ED50`
 - Vtable Cheat Engine : `Project76Profile.exe+615ED50`
 - Fonctions dans la vtable : environ 9
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

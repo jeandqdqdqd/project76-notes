@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« flame » + projectile"
+role: "Une flamme, comme celle d'un lance-flammes"
 parent: "Projectile"
 categorie: "Personnages et objets placés"
 vtable: "0x1464F2018"
@@ -9,12 +9,12 @@ vtable: "0x1464F2018"
 
 Système : [[PNJ et IA]] · Catégorie : [[Classes - Personnages et objets placés]]
 
-« flame » + projectile
+Une flamme, comme celle d'un lance-flammes.
 
 - Vtable IDA : `0x1464F2018`
 - Vtable Cheat Engine : `Project76Profile.exe+64F2018`
 - Fonctions dans la vtable : environ 303
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

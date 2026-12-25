@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "obtenir + « best » + arme + petite fonction"
+role: "Compare des équipements pour choisir le meilleur"
 parent: "InventoryScoringFunctor"
 categorie: "Combat et armes"
 vtable: "0x145FCBC70"
@@ -9,12 +9,12 @@ vtable: "0x145FCBC70"
 
 Système : [[Combat et armes]] · Catégorie : [[Classes - Combat et armes]]
 
-obtenir + « best » + arme + petite fonction
+Compare des équipements pour choisir le meilleur.
 
 - Vtable IDA : `0x145FCBC70`
 - Vtable Cheat Engine : `Project76Profile.exe+5FCBC70`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

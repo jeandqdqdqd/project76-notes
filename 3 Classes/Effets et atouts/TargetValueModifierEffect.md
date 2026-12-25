@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "cible + valeur + modificateur + effet"
+role: "Effet magique : change une statistique de la cible"
 parent: "ValueModifierEffect"
 categorie: "Effets et atouts"
 vtable: "0x14637D770"
@@ -9,12 +9,12 @@ vtable: "0x14637D770"
 
 Système : [[Perks, magie et effets]] · Catégorie : [[Classes - Effets et atouts]]
 
-cible + valeur + modificateur + effet
+Effet magique : change une statistique de la cible.
 
 - Vtable IDA : `0x14637D770`
 - Vtable Cheat Engine : `Project76Profile.exe+637D770`
 - Fonctions dans la vtable : environ 38
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

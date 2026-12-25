@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« socket » + serveur"
+role: "Une connexion réseau"
 parent: "BSSocket"
 categorie: "Réseau et serveur"
 vtable: "0x146CAFBF8"
@@ -10,12 +10,12 @@ serveur: "Oui"
 
 Système : [[Réseau et serveur]] · Catégorie : [[Classes - Réseau et serveur]]
 
-« socket » + serveur
+Une connexion réseau.
 
 - Vtable IDA : `0x146CAFBF8`
 - Vtable Cheat Engine : `Project76Profile.exe+6CAFBF8`
 - Fonctions dans la vtable : environ 5
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 > [!warning] Serveur : Oui
 > Le serveur décide peut-être de ce point. Le changer dans le jeu local peut ne rien faire.

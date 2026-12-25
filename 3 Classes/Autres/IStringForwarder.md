@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "texte + « forwarder »"
+role: "Transmet un texte à un autre outil"
 categorie: "Autres"
 vtable: "0x1465748A0"
 ---
@@ -8,12 +8,12 @@ vtable: "0x1465748A0"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-texte + « forwarder »
+Transmet un texte à un autre outil.
 
 - Vtable IDA : `0x1465748A0`
 - Vtable Cheat Engine : `Project76Profile.exe+65748A0`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

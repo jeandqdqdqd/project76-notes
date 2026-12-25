@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« ragdoll » + meuble + modificateur"
+role: "Gère le passage en ragdoll"
 parent: "hknpModifier"
 categorie: "Autres"
 vtable: "0x146074520"
@@ -9,12 +9,12 @@ vtable: "0x146074520"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« ragdoll » + meuble + modificateur
+Gère le passage en ragdoll.
 
 - Vtable IDA : `0x146074520`
 - Vtable Cheat Engine : `Project76Profile.exe+6074520`
 - Fonctions dans la vtable : environ 14
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

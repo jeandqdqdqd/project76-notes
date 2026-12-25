@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "jeu + script + « fragment » + événement + gestion"
+role: "Prévient les scripts Papyrus d'une étape de quête ou d'un dialogue"
 parent: "modèle C++"
 categorie: "Autres"
 vtable: "0x1465A13B8"
@@ -10,12 +10,12 @@ aliases: ["GameScript::FragmentEventHandler"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-jeu + script + « fragment » + événement + gestion
+Prévient les scripts Papyrus d'une étape de quête ou d'un dialogue.
 
 - Vtable IDA : `0x1465A13B8`
 - Vtable Cheat Engine : `Project76Profile.exe+65A13B8`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

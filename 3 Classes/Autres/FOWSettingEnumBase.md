@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« fow » + « setting » + « enum » + base"
+role: "Les réglages des mondes personnalisés"
 parent: "FOWSetting"
 categorie: "Autres"
 vtable: "0x14638E530"
@@ -9,12 +9,12 @@ vtable: "0x14638E530"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« fow » + « setting » + « enum » + base
+Les réglages des mondes personnalisés.
 
 - Vtable IDA : `0x14638E530`
 - Vtable Cheat Engine : `Project76Profile.exe+638E530`
 - Fonctions dans la vtable : environ 11
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

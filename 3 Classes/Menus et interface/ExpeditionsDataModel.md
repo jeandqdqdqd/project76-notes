@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« expeditions » + données + modèle"
+role: "Données envoyées au menu : les expéditions"
 parent: "IUIDataModel"
 categorie: "Menus et interface"
 vtable: "0x1462684C8"
@@ -9,12 +9,12 @@ vtable: "0x1462684C8"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Menus et interface]]
 
-« expeditions » + données + modèle
+Données envoyées au menu : les expéditions.
 
 - Vtable IDA : `0x1462684C8`
 - Vtable Cheat Engine : `Project76Profile.exe+62684C8`
 - Fonctions dans la vtable : environ 5
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

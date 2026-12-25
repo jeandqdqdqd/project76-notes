@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "test/débogage + texte + « renderer »"
+role: "Page de test à l'écran : le rendu"
 parent: "IDebugTextPage"
 categorie: "Graphismes"
 vtable: "0x14620B6D8"
@@ -9,12 +9,12 @@ vtable: "0x14620B6D8"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-test/débogage + texte + « renderer »
+Page de test à l'écran : le rendu.
 
 - Vtable IDA : `0x14620B6D8`
 - Vtable Cheat Engine : `Project76Profile.exe+620B6D8`
 - Fonctions dans la vtable : environ 4
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

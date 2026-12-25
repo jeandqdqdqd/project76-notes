@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« awards » + système + « utility »"
+role: "Relie le jeu à Windows ou Steam : sauvegardes, messages, succès"
 categorie: "Moteur (BS)"
 vtable: "0x146CAB200"
 ---
@@ -8,12 +8,12 @@ vtable: "0x146CAB200"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Moteur (BS)]]
 
-« awards » + système + « utility »
+Relie le jeu à Windows ou Steam : sauvegardes, messages, succès.
 
 - Vtable IDA : `0x146CAB200`
 - Vtable Cheat Engine : `Project76Profile.exe+6CAB200`
 - Fonctions dans la vtable : environ 7
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

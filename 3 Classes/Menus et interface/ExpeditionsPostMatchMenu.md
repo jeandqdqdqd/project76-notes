@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« expeditions » + après + partie + menu"
+role: "Menu : la fin d'une expédition"
 parent: "GameMenuBase"
 categorie: "Menus et interface"
 vtable: "0x146331F60"
@@ -9,12 +9,12 @@ vtable: "0x146331F60"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Menus et interface]]
 
-« expeditions » + après + partie + menu
+Menu : la fin d'une expédition.
 
 - Vtable IDA : `0x146331F60`
 - Vtable Cheat Engine : `Project76Profile.exe+6331F60`
 - Fonctions dans la vtable : environ 23
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

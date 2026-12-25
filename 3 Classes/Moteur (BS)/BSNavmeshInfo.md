@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "zone de marche + information"
+role: "Les liens entre les surfaces de déplacement"
 parent: "BSCountedInstance<BSNavmeshInfo>"
 categorie: "Moteur (BS)"
 vtable: "0x146C08350"
@@ -9,12 +9,12 @@ vtable: "0x146C08350"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Moteur (BS)]]
 
-zone de marche + information
+Les liens entre les surfaces de déplacement.
 
 - Vtable IDA : `0x146C08350`
 - Vtable Cheat Engine : `Project76Profile.exe+6C08350`
 - Fonctions dans la vtable : environ 1
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "jeu + script + « debugger » + message + valeur + demande"
+role: "Un message échangé avec le débogueur de scripts Papyrus"
 parent: "GameScript::DebuggerMessages::Request"
 categorie: "Autres"
 vtable: "0x146590450"
@@ -10,12 +10,12 @@ aliases: ["GameScript::DebuggerMessages::ValueRequest"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-jeu + script + « debugger » + message + valeur + demande
+Un message échangé avec le débogueur de scripts Papyrus.
 
 - Vtable IDA : `0x146590450`
 - Vtable Cheat Engine : `Project76Profile.exe+6590450`
 - Fonctions dans la vtable : environ 5
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

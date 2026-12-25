@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« win » + « 32 » + « exception » + gestion"
+role: "Réagit à un plantage et écrit un rapport"
 parent: "BSExceptionHandler"
 categorie: "Moteur (BS)"
 vtable: "0x146960AB0"
@@ -9,12 +9,12 @@ vtable: "0x146960AB0"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Moteur (BS)]]
 
-« win » + « 32 » + « exception » + gestion
+Réagit à un plantage et écrit un rapport.
 
 - Vtable IDA : `0x146960AB0`
 - Vtable Cheat Engine : `Project76Profile.exe+6960AB0`
 - Fonctions dans la vtable : environ 13
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "spécial + construction + redistribution + événement"
+role: "Action de l'interface : remettre à zéro une configuration S.P.E.C.I.A.L."
 parent: "TUIEventDispatcher<SpecialBuildsRespecSpecialEvent>"
 categorie: "Autres"
 vtable: "0x1462919B8"
@@ -9,12 +9,12 @@ vtable: "0x1462919B8"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-spécial + construction + redistribution + événement
+Action de l'interface : remettre à zéro une configuration S.P.E.C.I.A.L..
 
 - Vtable IDA : `0x1462919B8`
 - Vtable Cheat Engine : `Project76Profile.exe+62919B8`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

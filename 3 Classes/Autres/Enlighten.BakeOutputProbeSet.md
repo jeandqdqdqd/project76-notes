@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "éclairage (Enlighten) + « bake » + sortie + sonde + définir"
+role: "Une partie d'Enlighten, qui calcule la lumière indirecte"
 parent: "Enlighten::IBakeOutputProbeSet"
 categorie: "Autres"
 vtable: "0x146D2B168"
@@ -10,12 +10,12 @@ aliases: ["Enlighten::BakeOutputProbeSet"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-éclairage (Enlighten) + « bake » + sortie + sonde + définir
+Une partie d'Enlighten, qui calcule la lumière indirecte.
 
 - Vtable IDA : `0x146D2B168`
 - Vtable Cheat Engine : `Project76Profile.exe+6D2B168`
 - Fonctions dans la vtable : environ 11
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

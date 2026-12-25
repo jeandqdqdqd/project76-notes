@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« bcs » + « telemetry » + copie + « metric » + erreur"
+role: "Compte des mesures techniques envoyées aux développeurs"
 parent: "std::runtime_error"
 categorie: "Autres"
 vtable: "0x146918CC8"
@@ -10,12 +10,12 @@ aliases: ["bcs::telemetry::DuplicateMetricError"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« bcs » + « telemetry » + copie + « metric » + erreur
+Compte des mesures techniques envoyées aux développeurs.
 
 - Vtable IDA : `0x146918CC8`
 - Vtable Cheat Engine : `Project76Profile.exe+6918CC8`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

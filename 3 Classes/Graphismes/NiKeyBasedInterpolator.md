@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "touche/clé + « based » + « interpolator »"
+role: "Moteur graphique : le calcul des valeurs entre deux images clés"
 parent: "NiInterpolator"
 categorie: "Graphismes"
 vtable: "0x146CB8678"
@@ -9,12 +9,12 @@ vtable: "0x146CB8678"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-touche/clé + « based » + « interpolator »
+Moteur graphique : le calcul des valeurs entre deux images clés.
 
 - Vtable IDA : `0x146CB8678`
 - Vtable Cheat Engine : `Project76Profile.exe+6CB8678`
 - Fonctions dans la vtable : environ 74
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

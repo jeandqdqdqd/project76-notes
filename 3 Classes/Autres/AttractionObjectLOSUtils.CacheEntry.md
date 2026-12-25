@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« attraction » + objet + ligne de vue + outils + cache + entrée"
+role: "Garde le résultat d'un test de vue vers un objet qui attire les PNJ"
 parent: "NiRefObject"
 categorie: "Autres"
 vtable: "0x1461AEB88"
@@ -10,12 +10,12 @@ aliases: ["AttractionObjectLOSUtils::CacheEntry"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« attraction » + objet + ligne de vue + outils + cache + entrée
+Garde le résultat d'un test de vue vers un objet qui attire les PNJ.
 
 - Vtable IDA : `0x1461AEB88`
 - Vtable Cheat Engine : `Project76Profile.exe+61AEB88`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

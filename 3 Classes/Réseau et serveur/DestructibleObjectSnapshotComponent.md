@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "destructible + objet + état envoyé au réseau + composant"
+role: "Réseau : une partie de l'état d'un objet, envoyée par le serveur"
 parent: "ObjectREFRNetworkEntityComponent"
 categorie: "Réseau et serveur"
 vtable: "0x145FAECB0"
@@ -9,12 +9,12 @@ vtable: "0x145FAECB0"
 
 Système : [[Réseau et serveur]] · Catégorie : [[Classes - Réseau et serveur]]
 
-destructible + objet + état envoyé au réseau + composant
+Réseau : une partie de l'état d'un objet, envoyée par le serveur.
 
 - Vtable IDA : `0x145FAECB0`
 - Vtable Cheat Engine : `Project76Profile.exe+5FAECB0`
 - Fonctions dans la vtable : environ 19
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

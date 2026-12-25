@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "réseau + suivi + demande + « received » + événement"
+role: "Envoie une mesure ou un événement aux développeurs"
 parent: "BNetTracking::TrackerEvent"
 categorie: "Autres"
 vtable: "0x1461A4150"
@@ -10,12 +10,12 @@ aliases: ["BNetTracking::RequestReceivedEvent"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-réseau + suivi + demande + « received » + événement
+Envoie une mesure ou un événement aux développeurs.
 
 - Vtable IDA : `0x1461A4150`
 - Vtable Cheat Engine : `Project76Profile.exe+61A4150`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

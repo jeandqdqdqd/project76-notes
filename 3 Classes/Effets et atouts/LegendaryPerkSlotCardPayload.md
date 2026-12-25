@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "légendaire + atout + « slot » + carte (atout) + « payload »"
+role: "Les données jointes à une action de l'interface"
 parent: "IUIDataPayload"
 categorie: "Effets et atouts"
 vtable: "0x14627C840"
@@ -9,12 +9,12 @@ vtable: "0x14627C840"
 
 Système : [[Perks, magie et effets]] · Catégorie : [[Classes - Effets et atouts]]
 
-légendaire + atout + « slot » + carte (atout) + « payload »
+Les données jointes à une action de l'interface.
 
 - Vtable IDA : `0x14627C840`
 - Vtable Cheat Engine : `Project76Profile.exe+627C840`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

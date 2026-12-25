@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "scène + action"
+role: "Étape d'une scène : la base des étapes"
 categorie: "BGS"
 vtable: "0x145F364C8"
 ---
@@ -8,12 +8,12 @@ vtable: "0x145F364C8"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-scène + action
+Étape d'une scène : la base des étapes.
 
 - Vtable IDA : `0x145F364C8`
 - Vtable Cheat Engine : `Project76Profile.exe+5F364C8`
 - Fonctions dans la vtable : environ 18
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

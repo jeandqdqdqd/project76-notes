@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "navigation + modèle 3D + recherche + cacher"
+role: "Cherche un endroit où se cacher"
 parent: "BSNavmeshSearch"
 categorie: "Déplacements"
 vtable: "0x146172E28"
@@ -9,12 +9,12 @@ vtable: "0x146172E28"
 
 Système : [[Déplacements et téléportation]] · Catégorie : [[Classes - Déplacements]]
 
-navigation + modèle 3D + recherche + cacher
+Cherche un endroit où se cacher.
 
 - Vtable IDA : `0x146172E28`
 - Vtable Cheat Engine : `Project76Profile.exe+6172E28`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

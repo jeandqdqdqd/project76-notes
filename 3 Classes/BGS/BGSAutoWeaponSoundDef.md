@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "automatique + arme + son + définition"
+role: "Le son d'une arme automatique"
 parent: "BGSSoundDescriptor"
 categorie: "BGS"
 vtable: "0x145F441B0"
@@ -9,12 +9,12 @@ vtable: "0x145F441B0"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-automatique + arme + son + définition
+Le son d'une arme automatique.
 
 - Vtable IDA : `0x145F441B0`
 - Vtable Cheat Engine : `Project76Profile.exe+5F441B0`
 - Fonctions dans la vtable : environ 15
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

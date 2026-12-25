@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "image + espace + effet + flou d'arrière-plan"
+role: "Effet d'image : le flou de profondeur (arrière-plan flou)"
 parent: "ImageSpaceEffect"
 categorie: "Effets et atouts"
 vtable: "0x146C7D230"
@@ -9,12 +9,12 @@ vtable: "0x146C7D230"
 
 Système : [[Perks, magie et effets]] · Catégorie : [[Classes - Effets et atouts]]
 
-image + espace + effet + flou d'arrière-plan
+Effet d'image : le flou de profondeur (arrière-plan flou).
 
 - Vtable IDA : `0x146C7D230`
 - Vtable Cheat Engine : `Project76Profile.exe+6C7D230`
 - Fonctions dans la vtable : environ 6
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

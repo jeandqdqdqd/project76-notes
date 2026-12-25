@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "forme simple + boîte"
+role: "Une zone invisible de forme simple"
 parent: "BGSPrimitive"
 categorie: "BGS"
 vtable: "0x145ED56A0"
@@ -9,12 +9,12 @@ vtable: "0x145ED56A0"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-forme simple + boîte
+Une zone invisible de forme simple.
 
 - Vtable IDA : `0x145ED56A0`
 - Vtable Cheat Engine : `Project76Profile.exe+5ED56A0`
 - Fonctions dans la vtable : environ 10
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

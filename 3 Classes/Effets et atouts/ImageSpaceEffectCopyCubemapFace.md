@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "image + espace + effet + copie + « cubemap » + visage"
+role: "Effet d'image : les images de reflet"
 parent: "ImageSpaceEffect"
 categorie: "Effets et atouts"
 vtable: "0x146CA4070"
@@ -9,12 +9,12 @@ vtable: "0x146CA4070"
 
 Système : [[Perks, magie et effets]] · Catégorie : [[Classes - Effets et atouts]]
 
-image + espace + effet + copie + « cubemap » + visage
+Effet d'image : les images de reflet.
 
 - Vtable IDA : `0x146CA4070`
 - Vtable Cheat Engine : `Project76Profile.exe+6CA4070`
 - Fonctions dans la vtable : environ 6
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

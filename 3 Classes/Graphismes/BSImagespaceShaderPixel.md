@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« imagespace » + shader graphique + « pixel »"
+role: "Effet d'image : la base des traitements de l'image"
 parent: "BSImagespaceShader"
 categorie: "Graphismes"
 vtable: "0x146CA6760"
@@ -9,12 +9,12 @@ vtable: "0x146CA6760"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-« imagespace » + shader graphique + « pixel »
+Effet d'image : la base des traitements de l'image.
 
 - Vtable IDA : `0x146CA6760`
 - Vtable Cheat Engine : `Project76Profile.exe+6CA6760`
 - Fonctions dans la vtable : environ 17
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

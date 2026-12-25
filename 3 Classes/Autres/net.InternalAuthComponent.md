@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "réseau + interne + « auth » + composant"
+role: "La base des objets partagés par le réseau"
 parent: "net::InternalComponentBase"
 categorie: "Autres"
 vtable: "0x146D00E38"
@@ -10,12 +10,12 @@ aliases: ["net::InternalAuthComponent"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-réseau + interne + « auth » + composant
+La base des objets partagés par le réseau.
 
 - Vtable IDA : `0x146D00E38`
 - Vtable Cheat Engine : `Project76Profile.exe+6D00E38`
 - Fonctions dans la vtable : environ 1
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

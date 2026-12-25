@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "destructible + objet + fiche"
+role: "Les étapes de destruction d'un objet"
 parent: "BaseFormComponent"
 categorie: "BGS"
 vtable: "0x145EBB240"
@@ -9,12 +9,12 @@ vtable: "0x145EBB240"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-destructible + objet + fiche
+Les étapes de destruction d'un objet.
 
 - Vtable IDA : `0x145EBB240`
 - Vtable Cheat Engine : `Project76Profile.exe+5EBB240`
 - Fonctions dans la vtable : environ 9
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

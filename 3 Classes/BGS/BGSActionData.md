@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "action + données"
+role: "Une action d'animation, comme sauter ou attaquer (AACT)"
 parent: "ActionInput"
 categorie: "BGS"
 vtable: "0x145E4A6C8"
@@ -9,12 +9,12 @@ vtable: "0x145E4A6C8"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-action + données
+Une action d'animation, comme sauter ou attaquer (AACT).
 
 - Vtable IDA : `0x145E4A6C8`
 - Vtable Cheat Engine : `Project76Profile.exe+5E4A6C8`
 - Fonctions dans la vtable : environ 6
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

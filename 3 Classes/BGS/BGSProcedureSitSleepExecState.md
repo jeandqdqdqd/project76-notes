@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "comportement d'IA + s'asseoir + sommeil + en cours + état"
+role: "Comportement de PNJ : s'assoit ou dort (état en cours)"
 parent: "BGSTypedItem<BGSProcedureSitSleepExecState>"
 categorie: "BGS"
 vtable: "0x14615AC80"
@@ -9,12 +9,12 @@ vtable: "0x14615AC80"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-comportement d'IA + s'asseoir + sommeil + en cours + état
+Comportement de PNJ : s'assoit ou dort (état en cours).
 
 - Vtable IDA : `0x14615AC80`
 - Vtable Cheat Engine : `Project76Profile.exe+615AC80`
 - Fonctions dans la vtable : environ 9
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

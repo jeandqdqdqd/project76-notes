@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« fallout » + monde + réglages + catégorie + remise à zéro"
+role: "Action de l'interface : remettre les réglages d'origine"
 parent: "TUIEventDispatcher<FalloutWorlds_SettingsCategoryReset>"
 categorie: "Autres"
 vtable: "0x1462616C8"
@@ -9,12 +9,12 @@ vtable: "0x1462616C8"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« fallout » + monde + réglages + catégorie + remise à zéro
+Action de l'interface : remettre les réglages d'origine.
 
 - Vtable IDA : `0x1462616C8`
 - Vtable Cheat Engine : `Project76Profile.exe+62616C8`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

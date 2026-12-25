@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "fixe + triangle + forme + « db » + gestion"
+role: "Charge des modèles 3D"
 parent: "modèle C++"
 categorie: "Moteur (BS)"
 vtable: "0x146A34D18"
@@ -10,12 +10,12 @@ aliases: ["BSStaticTriShapeDB::Manager"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Moteur (BS)]]
 
-fixe + triangle + forme + « db » + gestion
+Charge des modèles 3D.
 
 - Vtable IDA : `0x146A34D18`
 - Vtable Cheat Engine : `Project76Profile.exe+6A34D18`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

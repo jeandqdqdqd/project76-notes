@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "journal + message + gestion + sortie"
+role: "Écrit les messages du jeu dans un fichier, la console ou le réseau"
 parent: "logging::TextLogOutput"
 categorie: "Autres"
 vtable: "0x145E62538"
@@ -10,12 +10,12 @@ aliases: ["logging::BGSMessageHandlerOutput"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-journal + message + gestion + sortie
+Écrit les messages du jeu dans un fichier, la console ou le réseau.
 
 - Vtable IDA : `0x145E62538`
 - Vtable Cheat Engine : `Project76Profile.exe+5E62538`
 - Fonctions dans la vtable : environ 4
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

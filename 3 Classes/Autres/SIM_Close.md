@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« sim » + proche/fermer"
+role: "Action de l'interface : fermer l'interaction avec un joueur"
 parent: "TUIEventDispatcher<SIM_Close>"
 categorie: "Autres"
 vtable: "0x146354C40"
@@ -9,12 +9,12 @@ vtable: "0x146354C40"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« sim » + proche/fermer
+Action de l'interface : fermer l'interaction avec un joueur.
 
 - Vtable IDA : `0x146354C40`
 - Vtable Cheat Engine : `Project76Profile.exe+6354C40`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

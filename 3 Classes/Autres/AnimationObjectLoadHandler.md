@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "animation + objet + chargement + gestion"
+role: "Réagit à : le chargement d'un objet d'animation"
 parent: "IHandlerFunctor<Actor>"
 categorie: "Autres"
 vtable: "0x1464E2E88"
@@ -9,12 +9,12 @@ vtable: "0x1464E2E88"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-animation + objet + chargement + gestion
+Réagit à : le chargement d'un objet d'animation.
 
 - Vtable IDA : `0x1464E2E88`
 - Vtable Cheat Engine : `Project76Profile.exe+64E2E88`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

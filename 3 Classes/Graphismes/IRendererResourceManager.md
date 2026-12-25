@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« renderer » + ressource + gestion"
+role: "Dessine l'image du jeu"
 categorie: "Graphismes"
 vtable: "0x146CA7290"
 ---
@@ -8,12 +8,12 @@ vtable: "0x146CA7290"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-« renderer » + ressource + gestion
+Dessine l'image du jeu.
 
 - Vtable IDA : `0x146CA7290`
 - Vtable Cheat Engine : `Project76Profile.exe+6CA7290`
 - Fonctions dans la vtable : environ 55
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

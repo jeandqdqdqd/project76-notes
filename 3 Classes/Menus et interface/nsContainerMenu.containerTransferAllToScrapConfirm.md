@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« ns » + conteneur + menu + « transfer » + tout + vers + recyclage/ferraille + confirmation"
+role: "Action de l'interface : envoyer des objets dans la boîte à ferraille"
 parent: "modèle C++"
 categorie: "Menus et interface"
 vtable: "0x146575F38"
@@ -10,12 +10,12 @@ aliases: ["nsContainerMenu::containerTransferAllToScrapConfirm"]
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Menus et interface]]
 
-« ns » + conteneur + menu + « transfer » + tout + vers + recyclage/ferraille + confirmation
+Action de l'interface : envoyer des objets dans la boîte à ferraille.
 
 - Vtable IDA : `0x146575F38`
 - Vtable Cheat Engine : `Project76Profile.exe+6575F38`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "équiper + type"
+role: "L'emplacement d'équipement"
 parent: "BaseFormComponent"
 categorie: "BGS"
 vtable: "0x145EBB9E8"
@@ -9,12 +9,12 @@ vtable: "0x145EBB9E8"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-équiper + type
+L'emplacement d'équipement.
 
 - Vtable IDA : `0x145EBB9E8`
 - Vtable Cheat Engine : `Project76Profile.exe+5EBB9E8`
 - Fonctions dans la vtable : environ 11
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

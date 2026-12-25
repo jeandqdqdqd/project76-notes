@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "donnée ajoutée + joueur + « storage » + état envoyé au réseau + composant"
+role: "Réseau : le stockage du joueur (réserve, ferraille)"
 parent: "ObjectREFRNetworkEntityComponent"
 categorie: "Réseau et serveur"
 vtable: "0x1461E5730"
@@ -10,12 +10,12 @@ aliases: ["ExtraPlayerStorage::SnapshotComponent"]
 
 Système : [[Réseau et serveur]] · Catégorie : [[Classes - Réseau et serveur]]
 
-donnée ajoutée + joueur + « storage » + état envoyé au réseau + composant
+Réseau : le stockage du joueur (réserve, ferraille).
 
 - Vtable IDA : `0x1461E5730`
 - Vtable Cheat Engine : `Project76Profile.exe+61E5730`
 - Fonctions dans la vtable : environ 19
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

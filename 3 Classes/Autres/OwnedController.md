@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "possédé + contrôleur"
+role: "Un contrôleur qui appartient à un autre objet"
 parent: "ReferenceEffectController"
 categorie: "Autres"
 vtable: "0x145E578D8"
@@ -9,12 +9,12 @@ vtable: "0x145E578D8"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-possédé + contrôleur
+Un contrôleur qui appartient à un autre objet.
 
 - Vtable IDA : `0x145E578D8`
 - Vtable Cheat Engine : `Project76Profile.exe+5E578D8`
 - Fonctions dans la vtable : environ 36
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

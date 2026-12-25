@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "quête + « tracker » + données + modèle + « synchronize » + filtre + « daily » + « ops »"
+role: "Choisit les quêtes à montrer dans le suivi"
 parent: "QuestTrackerDataModel::SynchronizeFilter"
 categorie: "Menus et interface"
 vtable: "0x1461ABEE0"
@@ -10,12 +10,12 @@ aliases: ["QuestTrackerDataModel::SynchronizeFilterDailyOps"]
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Menus et interface]]
 
-quête + « tracker » + données + modèle + « synchronize » + filtre + « daily » + « ops »
+Choisit les quêtes à montrer dans le suivi.
 
 - Vtable IDA : `0x1461ABEE0`
 - Vtable Cheat Engine : `Project76Profile.exe+61ABEE0`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« im » + interface + « fallout » + monde"
+role: "Une fenêtre de test des développeurs (ImGui)"
 parent: "BSImGuiTabWindow<ImGuiFalloutWorlds>"
 categorie: "Autres"
 vtable: "0x146213158"
@@ -9,12 +9,12 @@ vtable: "0x146213158"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« im » + interface + « fallout » + monde
+Une fenêtre de test des développeurs (ImGui).
 
 - Vtable IDA : `0x146213158`
 - Vtable Cheat Engine : `Project76Profile.exe+6213158`
 - Fonctions dans la vtable : environ 5
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

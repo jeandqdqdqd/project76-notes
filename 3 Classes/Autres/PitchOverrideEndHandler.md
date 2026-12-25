@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "inclinaison/hauteur du son + remplacer + fin + gestion"
+role: "Réagit à : l'inclinaison du corps"
 parent: "IHandlerFunctor<Actor>"
 categorie: "Autres"
 vtable: "0x1464E2FE8"
@@ -9,12 +9,12 @@ vtable: "0x1464E2FE8"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-inclinaison/hauteur du son + remplacer + fin + gestion
+Réagit à : l'inclinaison du corps.
 
 - Vtable IDA : `0x1464E2FE8`
 - Vtable Cheat Engine : `Project76Profile.exe+64E2FE8`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

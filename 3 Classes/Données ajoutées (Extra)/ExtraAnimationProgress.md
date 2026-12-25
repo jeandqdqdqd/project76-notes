@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "donnée ajoutée + animation + progression"
+role: "Donnée ajoutée à un objet : l'avancement de son animation"
 parent: "BSExtraData"
 categorie: "Données ajoutées (Extra)"
 vtable: "0x145EA7528"
@@ -9,12 +9,12 @@ vtable: "0x145EA7528"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - Données ajoutées (Extra)]]
 
-donnée ajoutée + animation + progression
+Donnée ajoutée à un objet : l'avancement de son animation.
 
 - Vtable IDA : `0x145EA7528`
 - Vtable Cheat Engine : `Project76Profile.exe+5EA7528`
 - Fonctions dans la vtable : environ 8
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

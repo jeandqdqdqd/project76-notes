@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "personnage + supprimer + confirmation + rappel"
+role: "Réponse du joueur à une question : supprimer un personnage"
 parent: "IMessageBoxCallback"
 categorie: "Autres"
 vtable: "0x1462EA8A0"
@@ -9,12 +9,12 @@ vtable: "0x1462EA8A0"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-personnage + supprimer + confirmation + rappel
+Réponse du joueur à une question : supprimer un personnage.
 
 - Vtable IDA : `0x1462EA8A0`
 - Vtable Cheat Engine : `Project76Profile.exe+62EA8A0`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

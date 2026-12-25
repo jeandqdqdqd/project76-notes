@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« bnet » + secondes + « report » + tâche"
+role: "Contrôle de sécurité : liste les fenêtres, outils et fichiers ouverts (supposé)"
 parent: "IOTask"
 categorie: "Autres"
 vtable: "0x146385430"
@@ -9,12 +9,12 @@ vtable: "0x146385430"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« bnet » + secondes + « report » + tâche
+Contrôle de sécurité : liste les fenêtres, outils et fichiers ouverts (supposé).
 
 - Vtable IDA : `0x146385430`
 - Vtable Cheat Engine : `Project76Profile.exe+6385430`
 - Fonctions dans la vtable : environ 10
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

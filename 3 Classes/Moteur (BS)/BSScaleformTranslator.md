@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« scaleform » + « translator »"
+role: "Traduit les textes des menus"
 parent: "Scaleform::GFx::Translator"
 categorie: "Moteur (BS)"
 vtable: "0x146A58580"
@@ -9,12 +9,12 @@ vtable: "0x146A58580"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Moteur (BS)]]
 
-« scaleform » + « translator »
+Traduit les textes des menus.
 
 - Vtable IDA : `0x146A58580`
 - Vtable Cheat Engine : `Project76Profile.exe+6A58580`
 - Fonctions dans la vtable : environ 5
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

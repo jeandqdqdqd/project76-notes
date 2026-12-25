@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "eau + chemin + déplacement + nœud + « generator »"
+role: "Choisit les points d'un chemin selon le sol, l'eau ou les bords"
 parent: "IPathingNodeGenerator"
 categorie: "Déplacements"
 vtable: "0x146C1BDA8"
@@ -9,12 +9,12 @@ vtable: "0x146C1BDA8"
 
 Système : [[Déplacements et téléportation]] · Catégorie : [[Classes - Déplacements]]
 
-eau + chemin + déplacement + nœud + « generator »
+Choisit les points d'un chemin selon le sol, l'eau ou les bords.
 
 - Vtable IDA : `0x146C1BDA8`
 - Vtable Cheat Engine : `Project76Profile.exe+6C1BDA8`
 - Fonctions dans la vtable : environ 4
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

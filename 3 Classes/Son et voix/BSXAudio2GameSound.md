@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "son + jeu"
+role: "Une partie du système de son"
 parent: "BSGameSound"
 categorie: "Son et voix"
 vtable: "0x146943830"
@@ -9,12 +9,12 @@ vtable: "0x146943830"
 
 Système : [[Son et voix]] · Catégorie : [[Classes - Son et voix]]
 
-son + jeu
+Une partie du système de son.
 
 - Vtable IDA : `0x146943830`
 - Vtable Cheat Engine : `Project76Profile.exe+6943830`
 - Fonctions dans la vtable : environ 32
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

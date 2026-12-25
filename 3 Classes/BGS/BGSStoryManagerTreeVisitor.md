@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "histoire + gestion + arbre + parcours"
+role: "Choisit quelle quête lancer quand un événement arrive"
 categorie: "BGS"
 vtable: "0x146189040"
 ---
@@ -8,12 +8,12 @@ vtable: "0x146189040"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-histoire + gestion + arbre + parcours
+Choisit quelle quête lancer quand un événement arrive.
 
 - Vtable IDA : `0x146189040`
 - Vtable Cheat Engine : `Project76Profile.exe+6189040`
 - Fonctions dans la vtable : environ 5
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "histoire + « teller » + quête + en cours + événement + « payload »"
+role: "Fait avancer et annonce les quêtes"
 parent: "IUIDataPayload"
 categorie: "BGS"
 vtable: "0x14618F570"
@@ -10,12 +10,12 @@ aliases: ["BGSStoryTeller::QuestInstanceEventPayload"]
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-histoire + « teller » + quête + en cours + événement + « payload »
+Fait avancer et annonce les quêtes.
 
 - Vtable IDA : `0x14618F570`
 - Vtable Cheat Engine : `Project76Profile.exe+618F570`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

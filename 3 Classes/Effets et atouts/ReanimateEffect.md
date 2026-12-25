@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« reanimate » + effet"
+role: "Effet magique : relève un mort"
 parent: "CommandEffect"
 categorie: "Effets et atouts"
 vtable: "0x146379F60"
@@ -9,12 +9,12 @@ vtable: "0x146379F60"
 
 Système : [[Perks, magie et effets]] · Catégorie : [[Classes - Effets et atouts]]
 
-« reanimate » + effet
+Effet magique : relève un mort.
 
 - Vtable IDA : `0x146379F60`
 - Vtable Cheat Engine : `Project76Profile.exe+6379F60`
 - Fonctions dans la vtable : environ 30
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

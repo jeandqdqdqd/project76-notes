@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "script + « ivm » + « transaction » + « interface »"
+role: "Une partie de la machine qui exécute les scripts Papyrus"
 categorie: "Moteur (BS)"
 vtable: "0x1465C0300"
 aliases: ["BSScript::IVMTransactionInterface"]
@@ -9,12 +9,12 @@ aliases: ["BSScript::IVMTransactionInterface"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Moteur (BS)]]
 
-script + « ivm » + « transaction » + « interface »
+Une partie de la machine qui exécute les scripts Papyrus.
 
 - Vtable IDA : `0x1465C0300`
 - Vtable Cheat Engine : `Project76Profile.exe+65C0300`
 - Fonctions dans la vtable : environ 4
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "combat + approche + cible + chemin + contrôleur"
+role: "Choisit comment un PNJ se déplace en combat"
 parent: "CombatPathController"
 categorie: "Combat et armes"
 vtable: "0x1465325B0"
@@ -9,12 +9,12 @@ vtable: "0x1465325B0"
 
 Système : [[Combat et armes]] · Catégorie : [[Classes - Combat et armes]]
 
-combat + approche + cible + chemin + contrôleur
+Choisit comment un PNJ se déplace en combat.
 
 - Vtable IDA : `0x1465325B0`
 - Vtable Cheat Engine : `Project76Profile.exe+65325B0`
 - Fonctions dans la vtable : environ 12
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

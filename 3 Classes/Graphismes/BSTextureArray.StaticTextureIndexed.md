@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« exture » + tableau + fixe + texture + « indexed »"
+role: "Charge ou garde des textures"
 parent: "BSTextureArray::StaticTexture"
 categorie: "Graphismes"
 vtable: "0x146A3CAD0"
@@ -10,12 +10,12 @@ aliases: ["BSTextureArray::StaticTextureIndexed"]
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-« exture » + tableau + fixe + texture + « indexed »
+Charge ou garde des textures.
 
 - Vtable IDA : `0x146A3CAD0`
 - Vtable Cheat Engine : `Project76Profile.exe+6A3CAD0`
 - Fonctions dans la vtable : environ 47
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

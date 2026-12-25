@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "composant"
+role: "Un composant de fabrication, comme l'acier (CMPO)"
 parent: "TESBoundObject"
 categorie: "BGS"
 vtable: "0x145F45448"
@@ -9,12 +9,12 @@ vtable: "0x145F45448"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-composant
+Un composant de fabrication, comme l'acier (CMPO).
 
 - Vtable IDA : `0x145F45448`
 - Vtable Cheat Engine : `Project76Profile.exe+5F45448`
 - Fonctions dans la vtable : environ 132
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

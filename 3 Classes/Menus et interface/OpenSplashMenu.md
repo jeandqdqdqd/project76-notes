@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "ouvrir + éclaboussure + menu"
+role: "Action de l'interface : ouvrir ou fermer l'annonce"
 parent: "TUIEventDispatcher<OpenSplashMenu>"
 categorie: "Menus et interface"
 vtable: "0x1462951B8"
@@ -9,12 +9,12 @@ vtable: "0x1462951B8"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Menus et interface]]
 
-ouvrir + éclaboussure + menu
+Action de l'interface : ouvrir ou fermer l'annonce.
 
 - Vtable IDA : `0x1462951B8`
 - Vtable Cheat Engine : `Project76Profile.exe+62951B8`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

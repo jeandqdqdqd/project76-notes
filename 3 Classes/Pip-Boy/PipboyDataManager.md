@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "Pip-Boy + données + gestion"
+role: "Transporte des données entre le jeu et les menus"
 parent: "BSTSingletonSDM<PipboyDataManager>"
 categorie: "Pip-Boy"
 vtable: "0x146365268"
@@ -9,12 +9,12 @@ vtable: "0x146365268"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Pip-Boy]]
 
-Pip-Boy + données + gestion
+Transporte des données entre le jeu et les menus.
 
 - Vtable IDA : `0x146365268`
 - Vtable Cheat Engine : `Project76Profile.exe+6365268`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

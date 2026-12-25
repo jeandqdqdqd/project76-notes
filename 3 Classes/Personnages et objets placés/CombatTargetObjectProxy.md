@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "combat + cible + objet + remplaçant"
+role: "Représente une cible de combat qui n'est pas un personnage"
 parent: "CombatTargetProxy"
 categorie: "Personnages et objets placés"
 vtable: "0x1461DE0D8"
@@ -9,12 +9,12 @@ vtable: "0x1461DE0D8"
 
 Système : [[PNJ et IA]] · Catégorie : [[Classes - Personnages et objets placés]]
 
-combat + cible + objet + remplaçant
+Représente une cible de combat qui n'est pas un personnage.
 
 - Vtable IDA : `0x1461DE0D8`
 - Vtable Cheat Engine : `Project76Profile.exe+61DE0D8`
 - Fonctions dans la vtable : environ 415
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

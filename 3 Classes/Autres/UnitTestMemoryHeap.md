@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« unit » + test + mémoire + « heap »"
+role: "Une classe de test : elle ne sert pas au jeu"
 parent: "MemoryHeap"
 categorie: "Autres"
 vtable: "0x1468904E8"
@@ -9,12 +9,12 @@ vtable: "0x1468904E8"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« unit » + test + mémoire + « heap »
+Une classe de test : elle ne sert pas au jeu.
 
 - Vtable IDA : `0x1468904E8`
 - Vtable Cheat Engine : `Project76Profile.exe+68904E8`
 - Fonctions dans la vtable : environ 21
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

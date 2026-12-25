@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "interface + flash + données"
+role: "Transporte des données entre le jeu et les menus"
 categorie: "Autres"
 vtable: "0x1461AB738"
 ---
@@ -8,12 +8,12 @@ vtable: "0x1461AB738"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-interface + flash + données
+Transporte des données entre le jeu et les menus.
 
 - Vtable IDA : `0x1461AB738`
 - Vtable Cheat Engine : `Project76Profile.exe+61AB738`
 - Fonctions dans la vtable : environ 9
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "personnage + sélection + menu + proche/fermer"
+role: "Action de l'interface : ouvrir ou fermer le choix du personnage"
 parent: "TUIEventDispatcher<CharacterSelection_MenuClose>"
 categorie: "Menus et interface"
 vtable: "0x1462449C8"
@@ -9,12 +9,12 @@ vtable: "0x1462449C8"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Menus et interface]]
 
-personnage + sélection + menu + proche/fermer
+Action de l'interface : ouvrir ou fermer le choix du personnage.
 
 - Vtable IDA : `0x1462449C8`
 - Vtable Cheat Engine : `Project76Profile.exe+62449C8`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

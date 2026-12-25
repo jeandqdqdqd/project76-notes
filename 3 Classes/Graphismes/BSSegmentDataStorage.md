@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "segment + données + « storage »"
+role: "Un maillage à afficher, ou ses données"
 parent: "NiExtraData"
 categorie: "Graphismes"
 vtable: "0x146A3D210"
@@ -9,12 +9,12 @@ vtable: "0x146A3D210"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-segment + données + « storage »
+Un maillage à afficher, ou ses données.
 
 - Vtable IDA : `0x146A3D210`
 - Vtable Cheat Engine : `Project76Profile.exe+6A3D210`
 - Fonctions dans la vtable : environ 50
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

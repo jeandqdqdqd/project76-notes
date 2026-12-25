@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "combat + comportement + arbre + magie/effets"
+role: "IA de combat : utiliser la magie ou un effet"
 parent: "CombatBehaviorTree"
 categorie: "Combat et armes"
 vtable: "0x1465416C0"
@@ -9,12 +9,12 @@ vtable: "0x1465416C0"
 
 Système : [[Combat et armes]] · Catégorie : [[Classes - Combat et armes]]
 
-combat + comportement + arbre + magie/effets
+IA de combat : utiliser la magie ou un effet.
 
 - Vtable IDA : `0x1465416C0`
 - Vtable Cheat Engine : `Project76Profile.exe+65416C0`
 - Fonctions dans la vtable : environ 1
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

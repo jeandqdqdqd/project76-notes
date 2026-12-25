@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "autoriser + rotation + gestion"
+role: "Réagit à : la rotation permise pendant une animation"
 parent: "IHandlerFunctor<Actor>"
 categorie: "Autres"
 vtable: "0x1464E2CA8"
@@ -9,12 +9,12 @@ vtable: "0x1464E2CA8"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-autoriser + rotation + gestion
+Réagit à : la rotation permise pendant une animation.
 
 - Vtable IDA : `0x1464E2CA8`
 - Vtable Cheat Engine : `Project76Profile.exe+64E2CA8`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

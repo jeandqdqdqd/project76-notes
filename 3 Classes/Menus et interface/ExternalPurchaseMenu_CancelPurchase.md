@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "externe + achat + menu + annuler"
+role: "Action de l'interface : annuler un achat"
 parent: "TUIEventDispatcher<ExternalPurchaseMenu_CancelPurchase>"
 categorie: "Menus et interface"
 vtable: "0x146269680"
@@ -9,12 +9,12 @@ vtable: "0x146269680"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Menus et interface]]
 
-externe + achat + menu + annuler
+Action de l'interface : annuler un achat.
 
 - Vtable IDA : `0x146269680`
 - Vtable Cheat Engine : `Project76Profile.exe+6269680`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

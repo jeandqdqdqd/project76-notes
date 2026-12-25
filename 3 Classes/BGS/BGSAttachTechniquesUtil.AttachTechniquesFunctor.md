@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "attacher + « techniques » + « util » + petite fonction"
+role: "Fixe un élément sur un modèle : pièce d'arme, effet, objet"
 parent: "BGSAttachTechniquesUtil::ProcessTechniquesFunctor"
 categorie: "BGS"
 vtable: "0x145EC7028"
@@ -10,12 +10,12 @@ aliases: ["BGSAttachTechniquesUtil::AttachTechniquesFunctor"]
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-attacher + « techniques » + « util » + petite fonction
+Fixe un élément sur un modèle : pièce d'arme, effet, objet.
 
 - Vtable IDA : `0x145EC7028`
 - Vtable Cheat Engine : `Project76Profile.exe+5EC7028`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

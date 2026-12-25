@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "réseau + avant + « send » + écoute"
+role: "Une partie du réseau du jeu"
 categorie: "Autres"
 vtable: "0x1463B8728"
 aliases: ["net::IPreNetSendListener"]
@@ -9,12 +9,12 @@ aliases: ["net::IPreNetSendListener"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-réseau + avant + « send » + écoute
+Une partie du réseau du jeu.
 
 - Vtable IDA : `0x1463B8728`
 - Vtable Cheat Engine : `Project76Profile.exe+63B8728`
 - Fonctions dans la vtable : environ 1
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

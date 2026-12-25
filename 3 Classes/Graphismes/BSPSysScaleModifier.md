@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« sys » + échelle + modificateur"
+role: "Change la taille des particules"
 parent: "NiPSysModifier"
 categorie: "Graphismes"
 vtable: "0x146A4A410"
@@ -9,12 +9,12 @@ vtable: "0x146A4A410"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-« sys » + échelle + modificateur
+Change la taille des particules.
 
 - Vtable IDA : `0x146A4A410`
 - Vtable Cheat Engine : `Project76Profile.exe+6A4A410`
 - Fonctions dans la vtable : environ 51
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

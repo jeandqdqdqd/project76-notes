@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« conveyor » + « belt »"
+role: "Un tapis roulant"
 parent: "InitActionI"
 categorie: "BGS"
 vtable: "0x145E76A28"
@@ -10,12 +10,12 @@ aliases: ["BGSConveyorBelt::ConveyorBelt"]
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-« conveyor » + « belt »
+Un tapis roulant.
 
 - Vtable IDA : `0x145E76A28`
 - Vtable Cheat Engine : `Project76Profile.exe+5E76A28`
 - Fonctions dans la vtable : environ 7
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

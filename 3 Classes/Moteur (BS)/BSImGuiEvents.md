@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« im » + interface + événement"
+role: "Une fenêtre de test des développeurs (ImGui)"
 parent: "BSImGuiTabWindow<BSImGuiEvents>"
 categorie: "Moteur (BS)"
 vtable: "0x1461A3498"
@@ -9,12 +9,12 @@ vtable: "0x1461A3498"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Moteur (BS)]]
 
-« im » + interface + événement
+Une fenêtre de test des développeurs (ImGui).
 
 - Vtable IDA : `0x1461A3498`
 - Vtable Cheat Engine : `Project76Profile.exe+61A3498`
 - Fonctions dans la vtable : environ 5
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

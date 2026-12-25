@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "test/débogage + texte + « recipe »"
+role: "Page de test à l'écran : les recettes"
 parent: "IDebugTextPage"
 categorie: "Autres"
 vtable: "0x1461FF9D0"
@@ -9,12 +9,12 @@ vtable: "0x1461FF9D0"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-test/débogage + texte + « recipe »
+Page de test à l'écran : les recettes.
 
 - Vtable IDA : `0x1461FF9D0`
 - Vtable Cheat Engine : `Project76Profile.exe+61FF9D0`
 - Fonctions dans la vtable : environ 4
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

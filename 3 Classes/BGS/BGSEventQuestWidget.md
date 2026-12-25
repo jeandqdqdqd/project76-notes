@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "événement + quête + « widget »"
+role: "L'affichage d'un événement public"
 parent: "TESForm"
 categorie: "BGS"
 vtable: "0x145F4AE70"
@@ -9,12 +9,12 @@ vtable: "0x145F4AE70"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-événement + quête + « widget »
+L'affichage d'un événement public.
 
 - Vtable IDA : `0x145F4AE70`
 - Vtable Cheat Engine : `Project76Profile.exe+5F4AE70`
 - Fonctions dans la vtable : environ 90
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

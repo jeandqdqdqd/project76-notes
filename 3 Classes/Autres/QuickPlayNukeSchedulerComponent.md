@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "rapide + jouer + bombe nucléaire + « scheduler » + composant"
+role: "Le déclenchement des bombes en jeu rapide"
 parent: "NetworkComponent"
 categorie: "Autres"
 vtable: "0x146232E38"
@@ -9,12 +9,12 @@ vtable: "0x146232E38"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-rapide + jouer + bombe nucléaire + « scheduler » + composant
+Le déclenchement des bombes en jeu rapide.
 
 - Vtable IDA : `0x146232E38`
 - Vtable Cheat Engine : `Project76Profile.exe+6232E38`
 - Fonctions dans la vtable : environ 15
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

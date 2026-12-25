@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« radial » + menu + actif/sur + souris + survol"
+role: "Action de l'interface : survoler une case de la roue"
 parent: "TUIEventDispatcher<RadialMenu_OnMouseHover>"
 categorie: "Menus et interface"
 vtable: "0x1463151E0"
@@ -9,12 +9,12 @@ vtable: "0x1463151E0"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Menus et interface]]
 
-« radial » + menu + actif/sur + souris + survol
+Action de l'interface : survoler une case de la roue.
 
 - Vtable IDA : `0x1463151E0`
 - Vtable Cheat Engine : `Project76Profile.exe+63151E0`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

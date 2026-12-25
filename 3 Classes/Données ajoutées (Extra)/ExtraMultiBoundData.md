@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "donnée ajoutée + « multi » + « bound » + données"
+role: "Donnée ajoutée à un objet : ce qui aide à ne pas dessiner ce qu'on ne voit pas"
 parent: "BSExtraData"
 categorie: "Données ajoutées (Extra)"
 vtable: "0x145EA5F90"
@@ -9,12 +9,12 @@ vtable: "0x145EA5F90"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - Données ajoutées (Extra)]]
 
-donnée ajoutée + « multi » + « bound » + données
+Donnée ajoutée à un objet : ce qui aide à ne pas dessiner ce qu'on ne voit pas.
 
 - Vtable IDA : `0x145EA5F90`
 - Vtable Cheat Engine : `Project76Profile.exe+5EA5F90`
 - Fonctions dans la vtable : environ 8
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

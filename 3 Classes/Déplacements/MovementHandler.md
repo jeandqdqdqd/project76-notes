@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "mouvement + gestion"
+role: "Transforme le mouvement voulu en animation et en vitesse"
 parent: "PlayerInputHandler"
 categorie: "Déplacements"
 vtable: "0x1464D8C90"
@@ -9,12 +9,12 @@ vtable: "0x1464D8C90"
 
 Système : [[Déplacements et téléportation]] · Catégorie : [[Classes - Déplacements]]
 
-mouvement + gestion
+Transforme le mouvement voulu en animation et en vitesse.
 
 - Vtable IDA : `0x1464D8C90`
 - Vtable Cheat Engine : `Project76Profile.exe+64D8C90`
 - Fonctions dans la vtable : environ 10
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

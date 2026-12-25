@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« uncull » + os + gestion"
+role: "Réagit à : un os caché ou montré"
 parent: "IHandlerFunctor<Actor>"
 categorie: "Autres"
 vtable: "0x1464E32A8"
@@ -9,12 +9,12 @@ vtable: "0x1464E32A8"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« uncull » + os + gestion
+Réagit à : un os caché ou montré.
 
 - Vtable IDA : `0x1464E32A8`
 - Vtable Cheat Engine : `Project76Profile.exe+64E32A8`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

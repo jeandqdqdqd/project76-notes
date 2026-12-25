@@ -8,36 +8,36 @@ Système : [[Son et voix]]
 
 33 éléments.
 
-- [[AudioLoadForPlaybackTask]] : son + chargement + pour + « playback » + tâche
-- [[AwakeSoundFadeHandler]] : « awake » + son + fondu + gestion
-- [[AwakeSoundPauseHandler]] : « awake » + son + pause + gestion
-- [[AwakeSoundResumeHandler]] : « awake » + son + « resume » + gestion
-- [[AwakeSoundStopHandler]] : « awake » + son + arrêt + gestion
-- [[BSAudio]] : son
-- [[BSAudioDataSrcBase]] : son + données + « src » + base
-- [[BSAudioListener]] : son + écoute
-- [[BSAudioManagerThread]] : son + gestion + fil d'exécution
-- [[BSExternalAudioIO.ExternalIOInterface|BSExternalAudioIO::ExternalIOInterface]] : externe + son + « io » + « interface »
-- [[BSGameSound]] : jeu + son
-- [[BSIMusicTrack]] : musique + suivi
-- [[BSIMusicType]] : musique + type
-- [[BSISoundCategory]] : son + catégorie
-- [[BSISoundDescriptor]] : son + description
-- [[BSISoundOutputModel]] : son + sortie + modèle
-- [[BSNullImplAudio]] : « null » + « impl » + son
-- [[BSNullImplAudioListener]] : « null » + « impl » + son + écoute
-- [[BSNullImplGameSound]] : « null » + « impl » + jeu + son
-- [[BSXAudio2Audio]] : son
-- [[BSXAudio2AudioListener]] : son + écoute
-- [[BSXAudio2DataSrc]] : son + données + « src »
-- [[BSXAudio2DataSrc.StreamPacket|BSXAudio2DataSrc::StreamPacket]] : son + données + « src » + flux + « packet »
-- [[BSXAudio2GameSound]] : son + jeu
-- [[BSXAudio2StreamState]] : son + flux + état
-- [[DebugTextAudio]] : test/débogage + texte + son
-- [[GameScript.SoundCallbackMgr|GameScript::SoundCallbackMgr]] : jeu + script + son + rappel + « mgr »
-- [[LipSynchAnimDB.LipAudioInterface|LipSynchAnimDB::LipAudioInterface]] : lèvres + « synch » + animation + « db » + son + « interface »
-- [[PlayUISoundEvent]] : jouer + interface + son + événement
-- [[RadioSoundComponent]] : radio + son + composant
-- [[SeasonPlayCustomMusicEvent]] : saison + jouer + personnalisé + musique + événement
-- [[SeasonStopCustomMusicEvent]] : saison + arrêt + personnalisé + musique + événement
-- [[StartPCapVoiceHandler]] : début + plafond + voix + gestion
+- [[AudioLoadForPlaybackTask]] : Une partie du système de son
+- [[AwakeSoundFadeHandler]] : Réagit à : le son d'une créature éveillée
+- [[AwakeSoundPauseHandler]] : Réagit à : le son d'une créature éveillée
+- [[AwakeSoundResumeHandler]] : Réagit à : le son d'une créature éveillée
+- [[AwakeSoundStopHandler]] : Réagit à : le son d'une créature éveillée
+- [[BSAudio]] : Une partie du système de son
+- [[BSAudioDataSrcBase]] : Une partie du système de son
+- [[BSAudioListener]] : Une partie du système de son
+- [[BSAudioManagerThread]] : Une partie du système de son
+- [[BSExternalAudioIO.ExternalIOInterface|BSExternalAudioIO::ExternalIOInterface]] : Une partie du système de son
+- [[BSGameSound]] : Une partie du système de son
+- [[BSIMusicTrack]] : Une partie du système de son
+- [[BSIMusicType]] : Une partie du système de son
+- [[BSISoundCategory]] : Une partie du système de son
+- [[BSISoundDescriptor]] : Une partie du système de son
+- [[BSISoundOutputModel]] : Une partie du système de son
+- [[BSNullImplAudio]] : Une partie du système de son
+- [[BSNullImplAudioListener]] : Une partie du système de son
+- [[BSNullImplGameSound]] : Une partie du système de son
+- [[BSXAudio2Audio]] : Une partie du système de son
+- [[BSXAudio2AudioListener]] : Une partie du système de son
+- [[BSXAudio2DataSrc]] : Une partie du système de son
+- [[BSXAudio2DataSrc.StreamPacket|BSXAudio2DataSrc::StreamPacket]] : Une partie du système de son
+- [[BSXAudio2GameSound]] : Une partie du système de son
+- [[BSXAudio2StreamState]] : Une partie du système de son
+- [[DebugTextAudio]] : Page de test à l'écran : les sons
+- [[GameScript.SoundCallbackMgr|GameScript::SoundCallbackMgr]] : Relie les scripts Papyrus au jeu
+- [[LipSynchAnimDB.LipAudioInterface|LipSynchAnimDB::LipAudioInterface]] : Une partie du système de son
+- [[PlayUISoundEvent]] : Action de l'interface : jouer un son d'interface
+- [[RadioSoundComponent]] : Une partie du système de son
+- [[SeasonPlayCustomMusicEvent]] : Action de l'interface : lancer ou arrêter la musique de saison
+- [[SeasonStopCustomMusicEvent]] : Action de l'interface : lancer ou arrêter la musique de saison
+- [[StartPCapVoiceHandler]] : Réagit à : une voix liée à une animation capturée

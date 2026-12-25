@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "caméra + lunette + données + modèle"
+role: "Données envoyées au menu : la lunette"
 parent: "IUIDataModel"
 categorie: "Menus et interface"
 vtable: "0x14624A330"
@@ -9,12 +9,12 @@ vtable: "0x14624A330"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Menus et interface]]
 
-caméra + lunette + données + modèle
+Données envoyées au menu : la lunette.
 
 - Vtable IDA : `0x14624A330`
 - Vtable Cheat Engine : `Project76Profile.exe+624A330`
 - Fonctions dans la vtable : environ 5
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

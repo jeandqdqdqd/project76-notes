@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "boutique + gestion"
+role: "Gère la boutique Atomic"
 parent: "BSTSingletonSDM<StoreManager>"
 categorie: "Autres"
 vtable: "0x14629E5C8"
@@ -9,12 +9,12 @@ vtable: "0x14629E5C8"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-boutique + gestion
+Gère la boutique Atomic.
 
 - Vtable IDA : `0x14629E5C8`
 - Vtable Cheat Engine : `Project76Profile.exe+629E5C8`
 - Fonctions dans la vtable : environ 1
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

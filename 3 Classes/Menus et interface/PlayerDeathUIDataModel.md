@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "joueur + mort + interface + données + modèle"
+role: "Données envoyées au menu : la mort du joueur"
 parent: "IUIDataModel"
 categorie: "Menus et interface"
 vtable: "0x1462BB660"
@@ -9,12 +9,12 @@ vtable: "0x1462BB660"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Menus et interface]]
 
-joueur + mort + interface + données + modèle
+Données envoyées au menu : la mort du joueur.
 
 - Vtable IDA : `0x1462BB660`
 - Vtable Cheat Engine : `Project76Profile.exe+62BB660`
 - Fonctions dans la vtable : environ 5
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

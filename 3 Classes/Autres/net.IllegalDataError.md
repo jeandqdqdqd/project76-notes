@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "réseau + « illegal » + données + erreur"
+role: "Une erreur du réseau"
 parent: "net::Exception"
 categorie: "Autres"
 vtable: "0x1463FE2D0"
@@ -10,12 +10,12 @@ aliases: ["net::IllegalDataError"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-réseau + « illegal » + données + erreur
+Une erreur du réseau.
 
 - Vtable IDA : `0x1463FE2D0`
 - Vtable Cheat Engine : `Project76Profile.exe+63FE2D0`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

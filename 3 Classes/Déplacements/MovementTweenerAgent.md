@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "mouvement + « tweener » + « agent »"
+role: "Déplace un personnage en douceur vers un point précis"
 parent: "MovementAgent"
 categorie: "Déplacements"
 vtable: "0x146C078B0"
@@ -9,12 +9,12 @@ vtable: "0x146C078B0"
 
 Système : [[Déplacements et téléportation]] · Catégorie : [[Classes - Déplacements]]
 
-mouvement + « tweener » + « agent »
+Déplace un personnage en douceur vers un point précis.
 
 - Vtable IDA : `0x146C078B0`
 - Vtable Cheat Engine : `Project76Profile.exe+6C078B0`
 - Fonctions dans la vtable : environ 15
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« tagged » + recherche + gestion"
+role: "Gère les composants marqués pour la recherche"
 parent: "BSTSingletonSDM<TaggedSearchManager>"
 categorie: "Autres"
 vtable: "0x14623E270"
@@ -9,12 +9,12 @@ vtable: "0x14623E270"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« tagged » + recherche + gestion
+Gère les composants marqués pour la recherche.
 
 - Vtable IDA : `0x14623E270`
 - Vtable Cheat Engine : `Project76Profile.exe+623E270`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

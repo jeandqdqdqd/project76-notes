@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« looping » + activer + gestion"
+role: "Réagit à : l'activation d'un objet"
 parent: "IHandlerFunctor<Actor>"
 categorie: "Autres"
 vtable: "0x1464E3268"
@@ -9,12 +9,12 @@ vtable: "0x1464E3268"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« looping » + activer + gestion
+Réagit à : l'activation d'un objet.
 
 - Vtable IDA : `0x1464E3268`
 - Vtable Cheat Engine : `Project76Profile.exe+64E3268`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

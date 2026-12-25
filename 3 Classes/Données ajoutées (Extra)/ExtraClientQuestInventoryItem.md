@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "donnée ajoutée + client + quête + inventaire + objet"
+role: "Donnée ajoutée à un objet : le fait d'être un objet de quête"
 parent: "BSExtraData"
 categorie: "Données ajoutées (Extra)"
 vtable: "0x145E9A768"
@@ -9,12 +9,12 @@ vtable: "0x145E9A768"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - Données ajoutées (Extra)]]
 
-donnée ajoutée + client + quête + inventaire + objet
+Donnée ajoutée à un objet : le fait d'être un objet de quête.
 
 - Vtable IDA : `0x145E9A768`
 - Vtable Cheat Engine : `Project76Profile.exe+5E9A768`
 - Fonctions dans la vtable : environ 8
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

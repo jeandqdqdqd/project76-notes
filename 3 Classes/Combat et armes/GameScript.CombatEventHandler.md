@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "jeu + script + combat + événement + gestion"
+role: "Prévient les scripts Papyrus d'un événement de combat"
 parent: "modèle C++"
 categorie: "Combat et armes"
 vtable: "0x14659F7A8"
@@ -10,12 +10,12 @@ aliases: ["GameScript::CombatEventHandler"]
 
 Système : [[Combat et armes]] · Catégorie : [[Classes - Combat et armes]]
 
-jeu + script + combat + événement + gestion
+Prévient les scripts Papyrus d'un événement de combat.
 
 - Vtable IDA : `0x14659F7A8`
 - Vtable Cheat Engine : `Project76Profile.exe+659F7A8`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

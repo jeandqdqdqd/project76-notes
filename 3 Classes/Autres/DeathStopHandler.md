@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "mort + arrêt + gestion"
+role: "Réagit à : la fin de l'animation de mort"
 parent: "IHandlerFunctor<Actor>"
 categorie: "Autres"
 vtable: "0x1464E2B48"
@@ -9,12 +9,12 @@ vtable: "0x1464E2B48"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-mort + arrêt + gestion
+Réagit à : la fin de l'animation de mort.
 
 - Vtable IDA : `0x1464E2B48`
 - Vtable Cheat Engine : `Project76Profile.exe+64E2B48`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

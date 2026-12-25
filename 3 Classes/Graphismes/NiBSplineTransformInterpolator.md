@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "courbe + « transform » + « interpolator »"
+role: "Moteur graphique : le calcul d'une valeur animée entre deux images clés"
 parent: "NiBSplineInterpolator"
 categorie: "Graphismes"
 vtable: "0x146CBC838"
@@ -9,12 +9,12 @@ vtable: "0x146CBC838"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-courbe + « transform » + « interpolator »
+Moteur graphique : le calcul d'une valeur animée entre deux images clés.
 
 - Vtable IDA : `0x146CBC838`
 - Vtable Cheat Engine : `Project76Profile.exe+6CBC838`
 - Fonctions dans la vtable : environ 76
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

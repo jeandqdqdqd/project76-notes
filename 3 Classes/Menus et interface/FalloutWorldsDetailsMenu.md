@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« fallout » + monde + « details » + menu"
+role: "Menu : les détails d'un monde personnalisé"
 parent: "GameMenuBase"
 categorie: "Menus et interface"
 vtable: "0x1463328A8"
@@ -9,12 +9,12 @@ vtable: "0x1463328A8"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Menus et interface]]
 
-« fallout » + monde + « details » + menu
+Menu : les détails d'un monde personnalisé.
 
 - Vtable IDA : `0x1463328A8`
 - Vtable Cheat Engine : `Project76Profile.exe+63328A8`
 - Fonctions dans la vtable : environ 23
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

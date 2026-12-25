@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "météo + « serializer »"
+role: "Lit ou applique les données d'une météo"
 parent: "modèle C++"
 categorie: "TES"
 vtable: "0x145FCDBB0"
@@ -10,12 +10,12 @@ aliases: ["TESWeather::WeatherSerializer"]
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - TES]]
 
-météo + « serializer »
+Lit ou applique les données d'une météo.
 
 - Vtable IDA : `0x145FCDBB0`
 - Vtable Cheat Engine : `Project76Profile.exe+5FCDBB0`
 - Fonctions dans la vtable : environ 4
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

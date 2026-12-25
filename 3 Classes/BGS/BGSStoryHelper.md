@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "histoire + aide"
+role: "Choisit quelle quête lancer quand un événement arrive"
 parent: "BSTSingletonSDM<BGSStoryHelper>"
 categorie: "BGS"
 vtable: "0x145F26800"
@@ -9,12 +9,12 @@ vtable: "0x145F26800"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-histoire + aide
+Choisit quelle quête lancer quand un événement arrive.
 
 - Vtable IDA : `0x145F26800`
 - Vtable Cheat Engine : `Project76Profile.exe+5F26800`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

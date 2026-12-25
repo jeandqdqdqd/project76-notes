@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "affichage tête haute + « fatigue » + avertissement"
+role: "Affichage en jeu : la fatigue"
 parent: "HUDComponentBase"
 categorie: "Menus et interface"
 vtable: "0x1462FD828"
@@ -9,12 +9,12 @@ vtable: "0x1462FD828"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Menus et interface]]
 
-affichage tête haute + « fatigue » + avertissement
+Affichage en jeu : la fatigue.
 
 - Vtable IDA : `0x1462FD828`
 - Vtable Cheat Engine : `Project76Profile.exe+62FD828`
 - Fonctions dans la vtable : environ 8
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

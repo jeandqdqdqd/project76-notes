@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "mouvement + « planner » + définir + « arbitration »"
+role: "Départage plusieurs demandes de mouvement en même temps"
 parent: "IMovementInterface"
 categorie: "Déplacements"
 vtable: "0x146C12860"
@@ -9,12 +9,12 @@ vtable: "0x146C12860"
 
 Système : [[Déplacements et téléportation]] · Catégorie : [[Classes - Déplacements]]
 
-mouvement + « planner » + définir + « arbitration »
+Départage plusieurs demandes de mouvement en même temps.
 
 - Vtable IDA : `0x146C12860`
 - Vtable Cheat Engine : `Project76Profile.exe+6C12860`
 - Fonctions dans la vtable : environ 7
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

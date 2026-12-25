@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "donnée ajoutée + lumière/léger"
+role: "Donnée ajoutée à un objet : sa lumière"
 parent: "BSExtraData"
 categorie: "Données ajoutées (Extra)"
 vtable: "0x145EA5248"
@@ -9,12 +9,12 @@ vtable: "0x145EA5248"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - Données ajoutées (Extra)]]
 
-donnée ajoutée + lumière/léger
+Donnée ajoutée à un objet : sa lumière.
 
 - Vtable IDA : `0x145EA5248`
 - Vtable Cheat Engine : `Project76Profile.exe+5EA5248`
 - Fonctions dans la vtable : environ 8
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

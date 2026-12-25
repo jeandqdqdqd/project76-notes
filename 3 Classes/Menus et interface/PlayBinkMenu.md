@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "jouer + « bink » + menu"
+role: "Menu : une vidéo"
 parent: "GameMenuBase"
 categorie: "Menus et interface"
 vtable: "0x14634CA40"
@@ -9,12 +9,12 @@ vtable: "0x14634CA40"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Menus et interface]]
 
-jouer + « bink » + menu
+Menu : une vidéo.
 
 - Vtable IDA : `0x14634CA40`
 - Vtable Cheat Engine : `Project76Profile.exe+634CA40`
 - Fonctions dans la vtable : environ 23
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

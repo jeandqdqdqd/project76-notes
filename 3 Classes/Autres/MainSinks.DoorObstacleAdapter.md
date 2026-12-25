@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "principal + « sinks » + porte + obstacle + « adapter »"
+role: "Un obstacle qui gêne le déplacement des PNJ"
 parent: "BSTEventSink<TESOpenCloseEvent>"
 categorie: "Autres"
 vtable: "0x146488AE8"
@@ -10,12 +10,12 @@ aliases: ["MainSinks::DoorObstacleAdapter"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-principal + « sinks » + porte + obstacle + « adapter »
+Un obstacle qui gêne le déplacement des PNJ.
 
 - Vtable IDA : `0x146488AE8`
 - Vtable Cheat Engine : `Project76Profile.exe+6488AE8`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

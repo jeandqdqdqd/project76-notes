@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "shader graphique"
+role: "Un shader, ou ses réglages d'affichage"
 parent: "NiRefObject"
 categorie: "Graphismes"
 vtable: "0x146C66B28"
@@ -9,12 +9,12 @@ vtable: "0x146C66B28"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-shader graphique
+Un shader, ou ses réglages d'affichage.
 
 - Vtable IDA : `0x146C66B28`
 - Vtable Cheat Engine : `Project76Profile.exe+6C66B28`
 - Fonctions dans la vtable : environ 14
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

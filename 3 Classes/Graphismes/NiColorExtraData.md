@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "couleur + donnée ajoutée + données"
+role: "Moteur graphique : une valeur ajoutée à un modèle (nombre, texte, oui/non)"
 parent: "NiExtraData"
 categorie: "Graphismes"
 vtable: "0x146CD5B38"
@@ -9,12 +9,12 @@ vtable: "0x146CD5B38"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-couleur + donnée ajoutée + données
+Moteur graphique : une valeur ajoutée à un modèle (nombre, texte, oui/non).
 
 - Vtable IDA : `0x146CD5B38`
 - Vtable Cheat Engine : `Project76Profile.exe+6CD5B38`
 - Fonctions dans la vtable : environ 50
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "combat + projectile + superposition"
+role: "Affiche des informations de test à l'écran"
 parent: "BasicOverlay"
 categorie: "Combat et armes"
 vtable: "0x146206A18"
@@ -9,12 +9,12 @@ vtable: "0x146206A18"
 
 Système : [[Combat et armes]] · Catégorie : [[Classes - Combat et armes]]
 
-combat + projectile + superposition
+Affiche des informations de test à l'écran.
 
 - Vtable IDA : `0x146206A18`
 - Vtable Cheat Engine : `Project76Profile.exe+6206A18`
 - Fonctions dans la vtable : environ 15
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

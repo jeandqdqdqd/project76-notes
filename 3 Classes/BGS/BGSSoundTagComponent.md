@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "son + « tag » + composant"
+role: "Des étiquettes de sons d'animation (STAG)"
 parent: "BaseFormComponent"
 categorie: "BGS"
 vtable: "0x145E74B00"
@@ -9,12 +9,12 @@ vtable: "0x145E74B00"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-son + « tag » + composant
+Des étiquettes de sons d'animation (STAG).
 
 - Vtable IDA : `0x145E74B00`
 - Vtable Cheat Engine : `Project76Profile.exe+5E74B00`
 - Fonctions dans la vtable : environ 9
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

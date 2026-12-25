@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "réseau + interne + « host »"
+role: "Une partie du réseau du jeu"
 categorie: "Autres"
 vtable: "0x146CFB4C0"
 aliases: ["net::InternalHost"]
@@ -9,12 +9,12 @@ aliases: ["net::InternalHost"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-réseau + interne + « host »
+Une partie du réseau du jeu.
 
 - Vtable IDA : `0x146CFB4C0`
 - Vtable Cheat Engine : `Project76Profile.exe+6CFB4C0`
 - Fonctions dans la vtable : environ 6
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "événement + « detail » + « processor »"
+role: "Transmet des événements, ou gère des listes, dans le moteur"
 categorie: "Joueur, PNJ et IA"
 vtable: "0x145E3EA58"
 aliases: ["BSTEventDetail::IProcessor"]
@@ -9,12 +9,12 @@ aliases: ["BSTEventDetail::IProcessor"]
 
 Système : [[PNJ et IA]] · Catégorie : [[Classes - Joueur, PNJ et IA]]
 
-événement + « detail » + « processor »
+Transmet des événements, ou gère des listes, dans le moteur.
 
 - Vtable IDA : `0x145E3EA58`
 - Vtable Cheat Engine : `Project76Profile.exe+5E3EA58`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« calc » + conteneur + poids"
+role: "Calcule le poids d'un contenant"
 parent: "BGSInventoryList::InventoryWeightFunctor"
 categorie: "Autres"
 vtable: "0x145FCC780"
@@ -9,12 +9,12 @@ vtable: "0x145FCC780"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« calc » + conteneur + poids
+Calcule le poids d'un contenant.
 
 - Vtable IDA : `0x145FCC780`
 - Vtable Cheat Engine : `Project76Profile.exe+5FCC780`
 - Fonctions dans la vtable : environ 1
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

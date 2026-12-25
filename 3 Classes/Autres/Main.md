@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "principal"
+role: "La boucle principale du jeu : elle fait tourner tout le reste"
 parent: "BSTEventSink<PositionPlayerEvent>"
 categorie: "Autres"
 vtable: "0x14648C660"
@@ -9,12 +9,12 @@ vtable: "0x14648C660"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-principal
+La boucle principale du jeu : elle fait tourner tout le reste.
 
 - Vtable IDA : `0x14648C660`
 - Vtable Cheat Engine : `Project76Profile.exe+648C660`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

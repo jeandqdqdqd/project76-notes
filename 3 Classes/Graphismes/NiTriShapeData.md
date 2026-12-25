@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "triangle + forme + données"
+role: "Moteur graphique : un maillage de triangles"
 parent: "NiTriBasedGeomData"
 categorie: "Graphismes"
 vtable: "0x146CD46D0"
@@ -9,12 +9,12 @@ vtable: "0x146CD46D0"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-triangle + forme + données
+Moteur graphique : un maillage de triangles.
 
 - Vtable IDA : `0x146CD46D0`
 - Vtable Cheat Engine : `Project76Profile.exe+6CD46D0`
 - Fonctions dans la vtable : environ 55
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

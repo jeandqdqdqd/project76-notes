@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« setting »"
+role: "Un réglage du jeu : un nom et une valeur"
 categorie: "Autres"
 vtable: "0x145E3F618"
 ---
@@ -8,12 +8,12 @@ vtable: "0x145E3F618"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« setting »
+Un réglage du jeu : un nom et une valeur.
 
 - Vtable IDA : `0x145E3F618`
 - Vtable Cheat Engine : `Project76Profile.exe+5E3F618`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

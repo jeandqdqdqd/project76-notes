@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "comportement d'IA + déverrouiller"
+role: "Comportement de PNJ : déverrouille une porte"
 parent: "BGSProcedureTyped<BGSProcedureBase>"
 categorie: "BGS"
 vtable: "0x146156570"
@@ -9,12 +9,12 @@ vtable: "0x146156570"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-comportement d'IA + déverrouiller
+Comportement de PNJ : déverrouille une porte.
 
 - Vtable IDA : `0x146156570`
 - Vtable Cheat Engine : `Project76Profile.exe+6156570`
 - Fonctions dans la vtable : environ 36
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

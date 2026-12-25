@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "fiche + tableau"
+role: "Moteur graphique : une liste de fiches"
 parent: "modèle C++"
 categorie: "Graphismes"
 vtable: "0x145FD22C8"
@@ -9,12 +9,12 @@ vtable: "0x145FD22C8"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-fiche + tableau
+Moteur graphique : une liste de fiches.
 
 - Vtable IDA : `0x145FD22C8`
 - Vtable Cheat Engine : `Project76Profile.exe+5FD22C8`
 - Fonctions dans la vtable : environ 1
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

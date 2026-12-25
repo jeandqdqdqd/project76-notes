@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "retirer + « ragdoll » + gestion"
+role: "Réagit à : le retrait du ragdoll"
 parent: "IHandlerFunctor<Actor>"
 categorie: "Autres"
 vtable: "0x1464E2CC8"
@@ -9,12 +9,12 @@ vtable: "0x1464E2CC8"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-retirer + « ragdoll » + gestion
+Réagit à : le retrait du ragdoll.
 
 - Vtable IDA : `0x1464E2CC8`
 - Vtable Cheat Engine : `Project76Profile.exe+64E2CC8`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

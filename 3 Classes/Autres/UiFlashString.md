@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "interface + flash + texte"
+role: "Transporte des données entre le jeu et les menus"
 parent: "UiFlashValue"
 categorie: "Autres"
 vtable: "0x1461ABA18"
@@ -9,12 +9,12 @@ vtable: "0x1461ABA18"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-interface + flash + texte
+Transporte des données entre le jeu et les menus.
 
 - Vtable IDA : `0x1461ABA18`
 - Vtable Cheat Engine : `Project76Profile.exe+61ABA18`
 - Fonctions dans la vtable : environ 11
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "combat + comportement + arbre + cacher"
+role: "IA de combat : se cacher"
 parent: "CombatBehaviorTree"
 categorie: "Combat et armes"
 vtable: "0x14653C4B8"
@@ -9,12 +9,12 @@ vtable: "0x14653C4B8"
 
 Système : [[Combat et armes]] · Catégorie : [[Classes - Combat et armes]]
 
-combat + comportement + arbre + cacher
+IA de combat : se cacher.
 
 - Vtable IDA : `0x14653C4B8`
 - Vtable Cheat Engine : `Project76Profile.exe+653C4B8`
 - Fonctions dans la vtable : environ 1
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

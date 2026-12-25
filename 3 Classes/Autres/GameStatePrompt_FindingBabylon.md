@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "jeu + état + invite + « finding » + Babylon (mode de jeu)"
+role: "Un message d'attente affiché au joueur : connexion, chargement, file d'attente"
 parent: "GameStatePromptDataBase"
 categorie: "Autres"
 vtable: "0x1462CDFA8"
@@ -9,12 +9,12 @@ vtable: "0x1462CDFA8"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-jeu + état + invite + « finding » + Babylon (mode de jeu)
+Un message d'attente affiché au joueur : connexion, chargement, file d'attente.
 
 - Vtable IDA : `0x1462CDFA8`
 - Vtable Cheat Engine : `Project76Profile.exe+62CDFA8`
 - Fonctions dans la vtable : environ 13
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

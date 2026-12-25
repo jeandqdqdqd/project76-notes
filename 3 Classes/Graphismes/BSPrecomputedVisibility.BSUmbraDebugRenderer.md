@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« precomputed » + visibilité + « umbra » + test/débogage + « renderer »"
+role: "Un outil d'Umbra, qui évite de dessiner ce qui est caché"
 parent: "Umbra::DebugRenderer"
 categorie: "Graphismes"
 vtable: "0x146C64BD0"
@@ -10,12 +10,12 @@ aliases: ["BSPrecomputedVisibility::BSUmbraDebugRenderer"]
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-« precomputed » + visibilité + « umbra » + test/débogage + « renderer »
+Un outil d'Umbra, qui évite de dessiner ce qui est caché.
 
 - Vtable IDA : `0x146C64BD0`
 - Vtable Cheat Engine : `Project76Profile.exe+6C64BD0`
 - Fonctions dans la vtable : environ 6
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

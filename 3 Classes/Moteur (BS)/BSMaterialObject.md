@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "matériau + objet"
+role: "Une matière ajoutée sur un modèle, comme la neige (MATO)"
 categorie: "Moteur (BS)"
 vtable: "0x145FDA608"
 ---
@@ -8,12 +8,12 @@ vtable: "0x145FDA608"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Moteur (BS)]]
 
-matériau + objet
+Une matière ajoutée sur un modèle, comme la neige (MATO).
 
 - Vtable IDA : `0x145FDA608`
 - Vtable Cheat Engine : `Project76Profile.exe+5FDA608`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "texte + entrée + menu + « accepted »"
+role: "Action de l'interface : valider le texte saisi"
 parent: "TUIEventDispatcher<TextInputMenu_InputAccepted>"
 categorie: "Menus et interface"
 vtable: "0x146357810"
@@ -9,12 +9,12 @@ vtable: "0x146357810"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Menus et interface]]
 
-texte + entrée + menu + « accepted »
+Action de l'interface : valider le texte saisi.
 
 - Vtable IDA : `0x146357810`
 - Vtable Cheat Engine : `Project76Profile.exe+6357810`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "son + description + fiche"
+role: "La description d'un son : fichiers, volume, hauteur (SNDR)"
 parent: "TESForm"
 categorie: "BGS"
 vtable: "0x145FDF440"
@@ -9,12 +9,12 @@ vtable: "0x145FDF440"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-son + description + fiche
+La description d'un son : fichiers, volume, hauteur (SNDR).
 
 - Vtable IDA : `0x145FDF440`
 - Vtable Cheat Engine : `Project76Profile.exe+5FDF440`
 - Fonctions dans la vtable : environ 90
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

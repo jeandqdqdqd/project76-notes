@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« networked » + physique + impulsion + gestion"
+role: "Partage les poussées physiques par le réseau"
 parent: "BSTSingletonSDM<NetworkedPhysicsImpulseManager>"
 categorie: "Autres"
 vtable: "0x1461E1320"
@@ -9,12 +9,12 @@ vtable: "0x1461E1320"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« networked » + physique + impulsion + gestion
+Partage les poussées physiques par le réseau.
 
 - Vtable IDA : `0x1461E1320`
 - Vtable Cheat Engine : `Project76Profile.exe+61E1320`
 - Fonctions dans la vtable : environ 1
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

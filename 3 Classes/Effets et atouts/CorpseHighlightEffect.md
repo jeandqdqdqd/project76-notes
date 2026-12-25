@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "cadavre + surbrillance + effet"
+role: "Effet magique : fait briller un cadavre"
 parent: "ActiveEffect"
 categorie: "Effets et atouts"
 vtable: "0x1463722A8"
@@ -9,12 +9,12 @@ vtable: "0x1463722A8"
 
 Système : [[Perks, magie et effets]] · Catégorie : [[Classes - Effets et atouts]]
 
-cadavre + surbrillance + effet
+Effet magique : fait briller un cadavre.
 
 - Vtable IDA : `0x1463722A8`
 - Vtable Cheat Engine : `Project76Profile.exe+63722A8`
 - Fonctions dans la vtable : environ 30
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

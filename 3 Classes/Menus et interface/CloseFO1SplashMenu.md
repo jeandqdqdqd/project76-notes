@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "proche/fermer + « fo » + éclaboussure + menu"
+role: "Action de l'interface : ouvrir ou fermer l'annonce"
 parent: "TUIEventDispatcher<CloseFO1SplashMenu>"
 categorie: "Menus et interface"
 vtable: "0x1462954A8"
@@ -9,12 +9,12 @@ vtable: "0x1462954A8"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Menus et interface]]
 
-proche/fermer + « fo » + éclaboussure + menu
+Action de l'interface : ouvrir ou fermer l'annonce.
 
 - Vtable IDA : `0x1462954A8`
 - Vtable Cheat Engine : `Project76Profile.exe+62954A8`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

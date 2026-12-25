@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "objet placé + événement + rappel"
+role: "Fait une action quand un événement touche un objet placé"
 parent: "BSIntrusiveRefCounted"
 categorie: "Autres"
 vtable: "0x145F38A18"
@@ -10,12 +10,12 @@ aliases: ["REFREventCallbacks::IEventCallback"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-objet placé + événement + rappel
+Fait une action quand un événement touche un objet placé.
 
 - Vtable IDA : `0x145F38A18`
 - Vtable Cheat Engine : `Project76Profile.exe+5F38A18`
 - Fonctions dans la vtable : environ 5
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

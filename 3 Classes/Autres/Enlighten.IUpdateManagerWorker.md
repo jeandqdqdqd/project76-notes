@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "éclairage (Enlighten) + mise à jour + gestion + « worker »"
+role: "Une partie d'Enlighten, qui calcule la lumière indirecte"
 categorie: "Autres"
 vtable: "0x146D31350"
 aliases: ["Enlighten::IUpdateManagerWorker"]
@@ -9,12 +9,12 @@ aliases: ["Enlighten::IUpdateManagerWorker"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-éclairage (Enlighten) + mise à jour + gestion + « worker »
+Une partie d'Enlighten, qui calcule la lumière indirecte.
 
 - Vtable IDA : `0x146D31350`
 - Vtable Cheat Engine : `Project76Profile.exe+6D31350`
 - Fonctions dans la vtable : environ 50
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

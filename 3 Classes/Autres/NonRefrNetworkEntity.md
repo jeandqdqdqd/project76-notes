@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "non + objet placé + réseau + « entity »"
+role: "Une chose partagée qui n'est pas un objet placé, comme le ciel"
 parent: "NetworkEntity"
 categorie: "Autres"
 vtable: "0x1463DE048"
@@ -9,12 +9,12 @@ vtable: "0x1463DE048"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-non + objet placé + réseau + « entity »
+Une chose partagée qui n'est pas un objet placé, comme le ciel.
 
 - Vtable IDA : `0x1463DE048`
 - Vtable Cheat Engine : `Project76Profile.exe+63DE048`
 - Fonctions dans la vtable : environ 12
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

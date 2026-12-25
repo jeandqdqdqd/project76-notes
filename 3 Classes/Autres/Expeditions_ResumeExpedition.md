@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« expeditions » + « resume » + « expedition »"
+role: "Action de l'interface : reprendre une expédition"
 parent: "TUIEventDispatcher<Expeditions_ResumeExpedition>"
 categorie: "Autres"
 vtable: "0x1462ABA58"
@@ -9,12 +9,12 @@ vtable: "0x1462ABA58"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« expeditions » + « resume » + « expedition »
+Action de l'interface : reprendre une expédition.
 
 - Vtable IDA : `0x1462ABA58`
 - Vtable Cheat Engine : `Project76Profile.exe+62ABA58`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

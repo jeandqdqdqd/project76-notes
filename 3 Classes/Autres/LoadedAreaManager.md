@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "chargé + zone + gestion"
+role: "Gère la zone chargée autour du joueur"
 parent: "BSTSingletonSDM<LoadedAreaManager>"
 categorie: "Autres"
 vtable: "0x145EE3408"
@@ -9,12 +9,12 @@ vtable: "0x145EE3408"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-chargé + zone + gestion
+Gère la zone chargée autour du joueur.
 
 - Vtable IDA : `0x145EE3408`
 - Vtable Cheat Engine : `Project76Profile.exe+5EE3408`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

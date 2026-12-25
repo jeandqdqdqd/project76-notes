@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "Pip-Boy + spécial + données"
+role: "Données envoyées au Pip-Boy : les points S.P.E.C.I.A.L."
 parent: "PipboyDataGroup"
 categorie: "Pip-Boy"
 vtable: "0x14636C018"
@@ -9,12 +9,12 @@ vtable: "0x14636C018"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Pip-Boy]]
 
-Pip-Boy + spécial + données
+Données envoyées au Pip-Boy : les points S.P.E.C.I.A.L..
 
 - Vtable IDA : `0x14636C018`
 - Vtable Cheat Engine : `Project76Profile.exe+636C018`
 - Fonctions dans la vtable : environ 5
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

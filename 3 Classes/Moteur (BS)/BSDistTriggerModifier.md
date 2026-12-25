@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "distance + déclencheur/gâchette + modificateur"
+role: "Corrige une animation dans le graphe de comportement"
 parent: "hkbModifier"
 categorie: "Moteur (BS)"
 vtable: "0x14685AF70"
@@ -9,12 +9,12 @@ vtable: "0x14685AF70"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Moteur (BS)]]
 
-distance + déclencheur/gâchette + modificateur
+Corrige une animation dans le graphe de comportement.
 
 - Vtable IDA : `0x14685AF70`
 - Vtable Cheat Engine : `Project76Profile.exe+685AF70`
 - Fonctions dans la vtable : environ 25
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

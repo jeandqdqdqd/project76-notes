@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« owner » + « awareness » + composant"
+role: "Dit si un objet sait à qui il appartient"
 parent: "BaseFormComponent"
 categorie: "BGS"
 vtable: "0x145F65990"
@@ -9,12 +9,12 @@ vtable: "0x145F65990"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-« owner » + « awareness » + composant
+Dit si un objet sait à qui il appartient.
 
 - Vtable IDA : `0x145F65990`
 - Vtable Cheat Engine : `Project76Profile.exe+5F65990`
 - Fonctions dans la vtable : environ 11
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

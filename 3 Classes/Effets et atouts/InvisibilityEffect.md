@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« invisibility » + effet"
+role: "Effet magique : rend invisible"
 parent: "ValueModifierEffect"
 categorie: "Effets et atouts"
 vtable: "0x1463744D8"
@@ -9,12 +9,12 @@ vtable: "0x1463744D8"
 
 Système : [[Perks, magie et effets]] · Catégorie : [[Classes - Effets et atouts]]
 
-« invisibility » + effet
+Effet magique : rend invisible.
 
 - Vtable IDA : `0x1463744D8`
 - Vtable Cheat Engine : `Project76Profile.exe+63744D8`
 - Fonctions dans la vtable : environ 37
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

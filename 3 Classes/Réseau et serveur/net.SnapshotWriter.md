@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "réseau + état envoyé au réseau + « writer »"
+role: "Lit ou écrit l'état du monde envoyé par le réseau"
 categorie: "Réseau et serveur"
 vtable: "0x146D04858"
 aliases: ["net::SnapshotWriter"]
@@ -9,12 +9,12 @@ aliases: ["net::SnapshotWriter"]
 
 Système : [[Réseau et serveur]] · Catégorie : [[Classes - Réseau et serveur]]
 
-réseau + état envoyé au réseau + « writer »
+Lit ou écrit l'état du monde envoyé par le réseau.
 
 - Vtable IDA : `0x146D04858`
 - Vtable Cheat Engine : `Project76Profile.exe+6D04858`
 - Fonctions dans la vtable : environ 1
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

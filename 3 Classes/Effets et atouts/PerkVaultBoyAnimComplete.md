@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "atout + Abri (Vault) + Boy + animation + terminé"
+role: "Action de l'interface : signaler la fin de l'animation d'un atout"
 parent: "TUIEventDispatcher<PerkVaultBoyAnimComplete>"
 categorie: "Effets et atouts"
 vtable: "0x146310310"
@@ -9,12 +9,12 @@ vtable: "0x146310310"
 
 Système : [[Perks, magie et effets]] · Catégorie : [[Classes - Effets et atouts]]
 
-atout + Abri (Vault) + Boy + animation + terminé
+Action de l'interface : signaler la fin de l'animation d'un atout.
 
 - Vtable IDA : `0x146310310`
 - Vtable Cheat Engine : `Project76Profile.exe+6310310`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

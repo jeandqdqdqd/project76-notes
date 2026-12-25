@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "impact + données"
+role: "L'effet d'un impact selon la matière (IPCT, IPDS)"
 parent: "TESForm"
 categorie: "BGS"
 vtable: "0x145FD8940"
@@ -9,12 +9,12 @@ vtable: "0x145FD8940"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-impact + données
+L'effet d'un impact selon la matière (IPCT, IPDS).
 
 - Vtable IDA : `0x145FD8940`
 - Vtable Cheat Engine : `Project76Profile.exe+5FD8940`
 - Fonctions dans la vtable : environ 90
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

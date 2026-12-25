@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "carte + menu"
+role: "Menu : la carte"
 parent: "GameMenuBase"
 categorie: "Menus et interface"
 vtable: "0x14633DAF0"
@@ -9,12 +9,12 @@ vtable: "0x14633DAF0"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Menus et interface]]
 
-carte + menu
+Menu : la carte.
 
 - Vtable IDA : `0x14633DAF0`
 - Vtable Cheat Engine : `Project76Profile.exe+633DAF0`
 - Fonctions dans la vtable : environ 23
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "donnée ajoutée + objet placé + arme + son"
+role: "Donnée ajoutée à un objet : les sons de l'arme"
 parent: "BSExtraData"
 categorie: "Combat et armes"
 vtable: "0x145EA70C0"
@@ -9,12 +9,12 @@ vtable: "0x145EA70C0"
 
 Système : [[Combat et armes]] · Catégorie : [[Classes - Combat et armes]]
 
-donnée ajoutée + objet placé + arme + son
+Donnée ajoutée à un objet : les sons de l'arme.
 
 - Vtable IDA : `0x145EA70C0`
 - Vtable Cheat Engine : `Project76Profile.exe+5EA70C0`
 - Fonctions dans la vtable : environ 8
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

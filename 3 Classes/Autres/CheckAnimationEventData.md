@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "vérification + animation + événement + données"
+role: "Une partie du système d'animation"
 parent: "IAnimationEventDataForEachFunctor"
 categorie: "Autres"
 vtable: "0x146920AD8"
@@ -9,12 +9,12 @@ vtable: "0x146920AD8"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-vérification + animation + événement + données
+Une partie du système d'animation.
 
 - Vtable IDA : `0x146920AD8`
 - Vtable Cheat Engine : `Project76Profile.exe+6920AD8`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

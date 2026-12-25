@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« imagespace » + shader graphique + « temporal » + « aa »"
+role: "Effet d'image : le lissage des bords"
 parent: "BSImagespaceShaderLegacy"
 categorie: "Graphismes"
 vtable: "0x146C604E8"
@@ -9,12 +9,12 @@ vtable: "0x146C604E8"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-« imagespace » + shader graphique + « temporal » + « aa »
+Effet d'image : le lissage des bords.
 
 - Vtable IDA : `0x146C604E8`
 - Vtable Cheat Engine : `Project76Profile.exe+6C604E8`
 - Fonctions dans la vtable : environ 20
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

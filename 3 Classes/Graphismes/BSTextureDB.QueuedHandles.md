@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« exture » + « db » + en attente + référence"
+role: "Charge ou garde des textures"
 parent: "modèle C++"
 categorie: "Graphismes"
 vtable: "0x146A30778"
@@ -10,12 +10,12 @@ aliases: ["BSTextureDB::QueuedHandles"]
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-« exture » + « db » + en attente + référence
+Charge ou garde des textures.
 
 - Vtable IDA : `0x146A30778`
 - Vtable Cheat Engine : `Project76Profile.exe+6A30778`
 - Fonctions dans la vtable : environ 23
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

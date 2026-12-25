@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "capture d'écran + gestion"
+role: "Réagit à : la capture d'écran"
 parent: "BSInputEventUser"
 categorie: "Autres"
 vtable: "0x1465873C0"
@@ -9,12 +9,12 @@ vtable: "0x1465873C0"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-capture d'écran + gestion
+Réagit à : la capture d'écran.
 
 - Vtable IDA : `0x1465873C0`
 - Vtable Cheat Engine : `Project76Profile.exe+65873C0`
 - Fonctions dans la vtable : environ 9
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

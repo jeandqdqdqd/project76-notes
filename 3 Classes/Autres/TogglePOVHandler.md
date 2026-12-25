@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« toggle » + « pov » + gestion"
+role: "Réagit à : le changement de vue (1re ou 3e personne)"
 parent: "HeldStateHandler"
 categorie: "Autres"
 vtable: "0x1464D93A8"
@@ -9,12 +9,12 @@ vtable: "0x1464D93A8"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« toggle » + « pov » + gestion
+Réagit à : le changement de vue (1re ou 3e personne).
 
 - Vtable IDA : `0x1464D93A8`
 - Vtable Cheat Engine : `Project76Profile.exe+64D93A8`
 - Fonctions dans la vtable : environ 12
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

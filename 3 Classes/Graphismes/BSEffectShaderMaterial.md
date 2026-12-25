@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "effet + shader graphique + matériau"
+role: "Un shader : il calcule l'aspect d'une surface"
 parent: "BSShaderMaterial"
 categorie: "Graphismes"
 vtable: "0x1460747D8"
@@ -9,12 +9,12 @@ vtable: "0x1460747D8"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-effet + shader graphique + matériau
+Un shader : il calcule l'aspect d'une surface.
 
 - Vtable IDA : `0x1460747D8`
 - Vtable Cheat Engine : `Project76Profile.exe+60747D8`
 - Fonctions dans la vtable : environ 12
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« retarget » + actif/sur + supprimer + donnée ajoutée + données"
+role: "Remplace une cible quand elle est supprimée"
 parent: "NiExtraData"
 categorie: "BGS"
 vtable: "0x145E4F218"
@@ -9,12 +9,12 @@ vtable: "0x145E4F218"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-« retarget » + actif/sur + supprimer + donnée ajoutée + données
+Remplace une cible quand elle est supprimée.
 
 - Vtable IDA : `0x145E4F218`
 - Vtable Cheat Engine : `Project76Profile.exe+5E4F218`
 - Fonctions dans la vtable : environ 50
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "particule + tableau + attacher + « clear » + « emitter » + « policy »"
+role: "Fixe un élément sur un modèle : pièce d'arme, effet, objet"
 parent: "BGSParticleArrayAttach::EmitterPolicy"
 categorie: "BGS"
 vtable: "0x145EC7120"
@@ -10,12 +10,12 @@ aliases: ["BGSParticleArrayAttach::ClearEmitterPolicy"]
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-particule + tableau + attacher + « clear » + « emitter » + « policy »
+Fixe un élément sur un modèle : pièce d'arme, effet, objet.
 
 - Vtable IDA : `0x145EC7120`
 - Vtable Cheat Engine : `Project76Profile.exe+5EC7120`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

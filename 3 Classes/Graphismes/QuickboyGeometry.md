@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« quickboy » + géométrie"
+role: "Le modèle 3D du Pip-Boy ou de l'écran de l'armure assistée"
 parent: "BSTSingletonSDM<QuickboyGeometry>"
 categorie: "Graphismes"
 vtable: "0x14657F440"
@@ -9,12 +9,12 @@ vtable: "0x14657F440"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-« quickboy » + géométrie
+Le modèle 3D du Pip-Boy ou de l'écran de l'armure assistée.
 
 - Vtable IDA : `0x14657F440`
 - Vtable Cheat Engine : `Project76Profile.exe+657F440`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

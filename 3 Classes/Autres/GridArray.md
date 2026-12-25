@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "grille + tableau"
+role: "La grille des cellules chargées autour du joueur"
 categorie: "Autres"
 vtable: "0x145EE05E0"
 ---
@@ -8,12 +8,12 @@ vtable: "0x145EE05E0"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-grille + tableau
+La grille des cellules chargées autour du joueur.
 
 - Vtable IDA : `0x145EE05E0`
 - Vtable Cheat Engine : `Project76Profile.exe+5EE05E0`
 - Fonctions dans la vtable : environ 10
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

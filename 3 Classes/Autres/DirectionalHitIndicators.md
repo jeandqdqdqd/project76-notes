@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "directionnel + coup reçu/donné + « indicators »"
+role: "Affichage en jeu : d'où viennent les coups reçus"
 parent: "FlashDirectionalHitIndicators"
 categorie: "Autres"
 vtable: "0x14657F608"
@@ -9,12 +9,12 @@ vtable: "0x14657F608"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-directionnel + coup reçu/donné + « indicators »
+Affichage en jeu : d'où viennent les coups reçus.
 
 - Vtable IDA : `0x14657F608`
 - Vtable Cheat Engine : `Project76Profile.exe+657F608`
 - Fonctions dans la vtable : environ 8
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

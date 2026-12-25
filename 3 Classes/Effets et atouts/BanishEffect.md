@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« banish » + effet"
+role: "Effet magique : renvoie une créature invoquée"
 parent: "DemoralizeEffect"
 categorie: "Effets et atouts"
 vtable: "0x14637DD50"
@@ -9,12 +9,12 @@ vtable: "0x14637DD50"
 
 Système : [[Perks, magie et effets]] · Catégorie : [[Classes - Effets et atouts]]
 
-« banish » + effet
+Effet magique : renvoie une créature invoquée.
 
 - Vtable IDA : `0x14637DD50`
 - Vtable Cheat Engine : `Project76Profile.exe+637DD50`
 - Fonctions dans la vtable : environ 38
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

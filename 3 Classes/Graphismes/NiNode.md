@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "nœud"
+role: "Moteur graphique : un groupe d'objets affichés"
 parent: "NiAVObject"
 categorie: "Graphismes"
 vtable: "0x146CC8B58"
@@ -9,12 +9,12 @@ vtable: "0x146CC8B58"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-nœud
+Moteur graphique : un groupe d'objets affichés.
 
 - Vtable IDA : `0x146CC8B58`
 - Vtable Cheat Engine : `Project76Profile.exe+6CC8B58`
 - Fonctions dans la vtable : environ 75
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

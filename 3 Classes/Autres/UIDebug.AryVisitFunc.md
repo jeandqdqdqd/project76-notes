@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "interface + test/débogage + « ary » + « visit » + « func »"
+role: "Aide à tester l'interface"
 parent: "Scaleform::GFx::Value::ObjectInterface::ArrVisitor"
 categorie: "Autres"
 vtable: "0x146A52900"
@@ -10,12 +10,12 @@ aliases: ["UIDebug::AryVisitFunc"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-interface + test/débogage + « ary » + « visit » + « func »
+Aide à tester l'interface.
 
 - Vtable IDA : `0x146A52900`
 - Vtable Cheat Engine : `Project76Profile.exe+6A52900`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

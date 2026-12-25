@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "rapide + jouer + « activity » + espace + composant"
+role: "Les données d'une partie en jeu rapide"
 parent: "NetworkComponent"
 categorie: "Autres"
 vtable: "0x14622DE00"
@@ -9,12 +9,12 @@ vtable: "0x14622DE00"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-rapide + jouer + « activity » + espace + composant
+Les données d'une partie en jeu rapide.
 
 - Vtable IDA : `0x14622DE00`
 - Vtable Cheat Engine : `Project76Profile.exe+622DE00`
 - Fonctions dans la vtable : environ 15
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

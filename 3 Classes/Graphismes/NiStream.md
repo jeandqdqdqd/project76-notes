@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "flux"
+role: "Moteur graphique : la lecture d'un fichier .nif"
 categorie: "Graphismes"
 vtable: "0x146CCE730"
 ---
@@ -8,12 +8,12 @@ vtable: "0x146CCE730"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-flux
+Moteur graphique : la lecture d'un fichier .nif.
 
 - Vtable IDA : `0x146CCE730`
 - Vtable Cheat Engine : `Project76Profile.exe+6CCE730`
 - Fonctions dans la vtable : environ 23
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

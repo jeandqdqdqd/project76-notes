@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« summon » + créature + effet"
+role: "Effet magique : invoque une créature"
 parent: "ActiveEffect"
 categorie: "Effets et atouts"
 vtable: "0x14637D1C8"
@@ -9,12 +9,12 @@ vtable: "0x14637D1C8"
 
 Système : [[Perks, magie et effets]] · Catégorie : [[Classes - Effets et atouts]]
 
-« summon » + créature + effet
+Effet magique : invoque une créature.
 
 - Vtable IDA : `0x14637D1C8`
 - Vtable Cheat Engine : `Project76Profile.exe+637D1C8`
 - Fonctions dans la vtable : environ 30
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

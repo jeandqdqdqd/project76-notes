@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "objet + arme + données"
+role: "Les caractéristiques d'une arme précise, après modification"
 parent: "TESObjectWEAP::InstanceData"
 categorie: "TES"
 vtable: "0x145F88A10"
@@ -10,12 +10,12 @@ aliases: ["TESObjectWEAP::Data"]
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - TES]]
 
-objet + arme + données
+Les caractéristiques d'une arme précise, après modification.
 
 - Vtable IDA : `0x145F88A10`
 - Vtable Cheat Engine : `Project76Profile.exe+5F88A10`
 - Fonctions dans la vtable : environ 30
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

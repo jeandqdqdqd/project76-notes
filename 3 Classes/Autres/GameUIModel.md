@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "jeu + interface + modèle"
+role: "Données envoyées au menu : l'affichage en jeu"
 parent: "BSTSingletonSDM<GameUIModel>"
 categorie: "Autres"
 vtable: "0x1462EE648"
@@ -9,12 +9,12 @@ vtable: "0x1462EE648"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-jeu + interface + modèle
+Données envoyées au menu : l'affichage en jeu.
 
 - Vtable IDA : `0x1462EE648`
 - Vtable Cheat Engine : `Project76Profile.exe+62EE648`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

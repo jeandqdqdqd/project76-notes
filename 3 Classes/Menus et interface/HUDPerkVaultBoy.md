@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "affichage tête haute + atout + Abri (Vault) + Boy"
+role: "Affichage en jeu : l'image d'un atout"
 parent: "HUDComponentBase"
 categorie: "Menus et interface"
 vtable: "0x1463109A0"
@@ -9,12 +9,12 @@ vtable: "0x1463109A0"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Menus et interface]]
 
-affichage tête haute + atout + Abri (Vault) + Boy
+Affichage en jeu : l'image d'un atout.
 
 - Vtable IDA : `0x1463109A0`
 - Vtable Cheat Engine : `Project76Profile.exe+63109A0`
 - Fonctions dans la vtable : environ 8
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

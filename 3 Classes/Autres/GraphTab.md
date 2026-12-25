@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "graphe + onglet"
+role: "Affiche des informations de test à l'écran"
 parent: "WidgetTabGroup::Tab"
 categorie: "Autres"
 vtable: "0x146223C58"
@@ -9,12 +9,12 @@ vtable: "0x146223C58"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-graphe + onglet
+Affiche des informations de test à l'écran.
 
 - Vtable IDA : `0x146223C58`
 - Vtable Cheat Engine : `Project76Profile.exe+6223C58`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

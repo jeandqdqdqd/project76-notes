@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "achat + terminé + données"
+role: "Un achat en argent réel"
 parent: "IUIDataPayload"
 categorie: "Autres"
 vtable: "0x146340C30"
@@ -9,12 +9,12 @@ vtable: "0x146340C30"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-achat + terminé + données
+Un achat en argent réel.
 
 - Vtable IDA : `0x146340C30`
 - Vtable Cheat Engine : `Project76Profile.exe+6340C30`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

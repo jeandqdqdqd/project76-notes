@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "sauvegarde + commandes"
+role: "Action de l'interface : enregistrer les réglages"
 parent: "TUIEventDispatcher<SaveControls>"
 categorie: "Autres"
 vtable: "0x1462C8668"
@@ -9,12 +9,12 @@ vtable: "0x1462C8668"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-sauvegarde + commandes
+Action de l'interface : enregistrer les réglages.
 
 - Vtable IDA : `0x1462C8668`
 - Vtable Cheat Engine : `Project76Profile.exe+62C8668`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

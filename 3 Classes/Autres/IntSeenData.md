@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« int » + vu + données"
+role: "Les zones déjà découvertes de la carte"
 parent: "SeenData"
 categorie: "Autres"
 vtable: "0x146490C90"
@@ -9,12 +9,12 @@ vtable: "0x146490C90"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« int » + vu + données
+Les zones déjà découvertes de la carte.
 
 - Vtable IDA : `0x146490C90`
 - Vtable Cheat Engine : `Project76Profile.exe+6490C90`
 - Fonctions dans la vtable : environ 4
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "lunette + menu"
+role: "Menu : la lunette de visée"
 parent: "GameMenuBase"
 categorie: "Menus et interface"
 vtable: "0x1463354B8"
@@ -9,12 +9,12 @@ vtable: "0x1463354B8"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Menus et interface]]
 
-lunette + menu
+Menu : la lunette de visée.
 
 - Vtable IDA : `0x1463354B8`
 - Vtable Cheat Engine : `Project76Profile.exe+63354B8`
 - Fonctions dans la vtable : environ 23
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

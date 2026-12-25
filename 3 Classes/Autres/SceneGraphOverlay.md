@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "scène + graphe + superposition"
+role: "Affiche des informations de test à l'écran"
 parent: "BasicOverlay"
 categorie: "Autres"
 vtable: "0x146222578"
@@ -9,12 +9,12 @@ vtable: "0x146222578"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-scène + graphe + superposition
+Affiche des informations de test à l'écran.
 
 - Vtable IDA : `0x146222578`
 - Vtable Cheat Engine : `Project76Profile.exe+6222578`
 - Fonctions dans la vtable : environ 15
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

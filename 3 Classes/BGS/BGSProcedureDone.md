@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "comportement d'IA + « done »"
+role: "Comportement de PNJ : a terminé"
 parent: "BGSProcedureTyped<BGSProcedureBase>"
 categorie: "BGS"
 vtable: "0x14614D9B8"
@@ -9,12 +9,12 @@ vtable: "0x14614D9B8"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-comportement d'IA + « done »
+Comportement de PNJ : a terminé.
 
 - Vtable IDA : `0x14614D9B8`
 - Vtable Cheat Engine : `Project76Profile.exe+614D9B8`
 - Fonctions dans la vtable : environ 36
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

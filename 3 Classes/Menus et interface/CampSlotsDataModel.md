@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "C.A.M.P. + « slots » + données + modèle"
+role: "Données envoyées au menu : les emplacements de C.A.M.P."
 parent: "IUIDataModel"
 categorie: "Menus et interface"
 vtable: "0x1461A9310"
@@ -9,12 +9,12 @@ vtable: "0x1461A9310"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Menus et interface]]
 
-C.A.M.P. + « slots » + données + modèle
+Données envoyées au menu : les emplacements de C.A.M.P..
 
 - Vtable IDA : `0x1461A9310`
 - Vtable Cheat Engine : `Project76Profile.exe+61A9310`
 - Fonctions dans la vtable : environ 5
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

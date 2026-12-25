@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "joueur + « private » + statistiques + composant"
+role: "Une partie des données d'un objet, partagée ou mise à jour par le réseau"
 parent: "ObjectREFRNetworkEntityComponent"
 categorie: "Joueur, PNJ et IA"
 vtable: "0x1463EACB0"
@@ -9,12 +9,12 @@ vtable: "0x1463EACB0"
 
 Système : [[PNJ et IA]] · Catégorie : [[Classes - Joueur, PNJ et IA]]
 
-joueur + « private » + statistiques + composant
+Une partie des données d'un objet, partagée ou mise à jour par le réseau.
 
 - Vtable IDA : `0x1463EACB0`
 - Vtable Cheat Engine : `Project76Profile.exe+63EACB0`
 - Fonctions dans la vtable : environ 19
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

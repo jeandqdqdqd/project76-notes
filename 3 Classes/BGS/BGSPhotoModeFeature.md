@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "photo + mode + « feature »"
+role: "Un cadre, une pose ou un filtre du mode photo"
 parent: "TESForm"
 categorie: "BGS"
 vtable: "0x145F4D480"
@@ -9,12 +9,12 @@ vtable: "0x145F4D480"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-photo + mode + « feature »
+Un cadre, une pose ou un filtre du mode photo.
 
 - Vtable IDA : `0x145F4D480`
 - Vtable Cheat Engine : `Project76Profile.exe+5F4D480`
 - Fonctions dans la vtable : environ 90
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

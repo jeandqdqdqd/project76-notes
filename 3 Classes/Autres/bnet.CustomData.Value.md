@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« bnet » + personnalisé + données + valeur"
+role: "Une demande au compte Bethesda.net, ou sa réponse"
 categorie: "Autres"
 vtable: "0x14689FDC8"
 aliases: ["bnet::CustomData::Value"]
@@ -9,12 +9,12 @@ aliases: ["bnet::CustomData::Value"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« bnet » + personnalisé + données + valeur
+Une demande au compte Bethesda.net, ou sa réponse.
 
 - Vtable IDA : `0x14689FDC8`
 - Vtable Cheat Engine : `Project76Profile.exe+689FDC8`
 - Fonctions dans la vtable : environ 6
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "par défaut + message + boîte + rappel"
+role: "Réagit au bouton choisi dans un message"
 parent: "IMessageBoxCallback"
 categorie: "Autres"
 vtable: "0x145FEF3D0"
@@ -9,12 +9,12 @@ vtable: "0x145FEF3D0"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-par défaut + message + boîte + rappel
+Réagit au bouton choisi dans un message.
 
 - Vtable IDA : `0x145FEF3D0`
 - Vtable Cheat Engine : `Project76Profile.exe+5FEF3D0`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

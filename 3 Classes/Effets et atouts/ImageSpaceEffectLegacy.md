@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "image + espace + effet + « legacy »"
+role: "Effet d'image : la base des traitements de l'image"
 categorie: "Effets et atouts"
 vtable: "0x146CA2D08"
 ---
@@ -8,12 +8,12 @@ vtable: "0x146CA2D08"
 
 Système : [[Perks, magie et effets]] · Catégorie : [[Classes - Effets et atouts]]
 
-image + espace + effet + « legacy »
+Effet d'image : la base des traitements de l'image.
 
 - Vtable IDA : `0x146CA2D08`
 - Vtable Cheat Engine : `Project76Profile.exe+6CA2D08`
 - Fonctions dans la vtable : environ 15
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

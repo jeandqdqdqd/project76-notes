@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "donnée ajoutée + maître + lieu"
+role: "Donnée ajoutée à un objet : le lieu auquel il appartient"
 parent: "BSExtraData"
 categorie: "Données ajoutées (Extra)"
 vtable: "0x145EA5610"
@@ -9,12 +9,12 @@ vtable: "0x145EA5610"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - Données ajoutées (Extra)]]
 
-donnée ajoutée + maître + lieu
+Donnée ajoutée à un objet : le lieu auquel il appartient.
 
 - Vtable IDA : `0x145EA5610`
 - Vtable Cheat Engine : `Project76Profile.exe+5EA5610`
 - Fonctions dans la vtable : environ 8
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

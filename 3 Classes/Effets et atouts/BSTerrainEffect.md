@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« errain » + effet"
+role: "Un effet visuel du terrain"
 parent: "BSTempEffect"
 categorie: "Effets et atouts"
 vtable: "0x146165528"
@@ -9,12 +9,12 @@ vtable: "0x146165528"
 
 Système : [[Perks, magie et effets]] · Catégorie : [[Classes - Effets et atouts]]
 
-« errain » + effet
+Un effet visuel du terrain.
 
 - Vtable IDA : `0x146165528`
 - Vtable Cheat Engine : `Project76Profile.exe+6165528`
 - Fonctions dans la vtable : environ 65
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

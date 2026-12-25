@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« ragdoll » + « driver » + « singleton »"
+role: "Gère le passage en ragdoll"
 categorie: "Moteur (BS)"
 vtable: "0x146803A98"
 ---
@@ -8,12 +8,12 @@ vtable: "0x146803A98"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Moteur (BS)]]
 
-« ragdoll » + « driver » + « singleton »
+Gère le passage en ragdoll.
 
 - Vtable IDA : `0x146803A98`
 - Vtable Cheat Engine : `Project76Profile.exe+6803A98`
 - Fonctions dans la vtable : environ 4
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

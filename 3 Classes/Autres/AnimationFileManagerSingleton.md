@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "animation + fichier + gestion + « singleton »"
+role: "Une partie du système d'animation"
 parent: "IAnimationClipLoaderSingleton"
 categorie: "Autres"
 vtable: "0x146923248"
@@ -9,12 +9,12 @@ vtable: "0x146923248"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-animation + fichier + gestion + « singleton »
+Une partie du système d'animation.
 
 - Vtable IDA : `0x146923248`
 - Vtable Cheat Engine : `Project76Profile.exe+6923248`
 - Fonctions dans la vtable : environ 5
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« preview » + « transform »"
+role: "L'angle et la taille d'un objet montré dans un menu (TRNS)"
 parent: "BaseFormComponent"
 categorie: "BGS"
 vtable: "0x145E74380"
@@ -9,12 +9,12 @@ vtable: "0x145E74380"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-« preview » + « transform »
+L'angle et la taille d'un objet montré dans un menu (TRNS).
 
 - Vtable IDA : `0x145E74380`
 - Vtable Cheat Engine : `Project76Profile.exe+5E74380`
 - Fonctions dans la vtable : environ 9
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

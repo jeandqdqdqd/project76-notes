@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "quête + « dispenser » + « tracker »"
+role: "Suit les distributeurs de quêtes"
 parent: "modèle C++"
 categorie: "Autres"
 vtable: "0x145F3ED80"
@@ -9,12 +9,12 @@ vtable: "0x145F3ED80"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-quête + « dispenser » + « tracker »
+Suit les distributeurs de quêtes.
 
 - Vtable IDA : `0x145F3ED80`
 - Vtable Cheat Engine : `Project76Profile.exe+5F3ED80`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

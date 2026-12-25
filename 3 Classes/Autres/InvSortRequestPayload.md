@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« inv » + tri + demande + « payload »"
+role: "Les données jointes à une action de l'interface"
 parent: "IUIDataPayload"
 categorie: "Autres"
 vtable: "0x1463259D8"
@@ -9,12 +9,12 @@ vtable: "0x1463259D8"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« inv » + tri + demande + « payload »
+Les données jointes à une action de l'interface.
 
 - Vtable IDA : `0x1463259D8`
 - Vtable Cheat Engine : `Project76Profile.exe+63259D8`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

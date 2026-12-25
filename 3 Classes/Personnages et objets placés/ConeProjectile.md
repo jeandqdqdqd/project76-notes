@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "dispersion/cône + projectile"
+role: "Un projectile en cône"
 parent: "Projectile"
 categorie: "Personnages et objets placés"
 vtable: "0x1464EE0F0"
@@ -9,12 +9,12 @@ vtable: "0x1464EE0F0"
 
 Système : [[PNJ et IA]] · Catégorie : [[Classes - Personnages et objets placés]]
 
-dispersion/cône + projectile
+Un projectile en cône.
 
 - Vtable IDA : `0x1464EE0F0`
 - Vtable Cheat Engine : `Project76Profile.exe+64EE0F0`
 - Fonctions dans la vtable : environ 303
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

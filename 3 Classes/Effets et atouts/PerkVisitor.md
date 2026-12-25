@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "atout + parcours"
+role: "Parcourt ou vérifie les atouts d'un joueur"
 categorie: "Effets et atouts"
 vtable: "0x14602D818"
 ---
@@ -8,12 +8,12 @@ vtable: "0x14602D818"
 
 Système : [[Perks, magie et effets]] · Catégorie : [[Classes - Effets et atouts]]
 
-atout + parcours
+Parcourt ou vérifie les atouts d'un joueur.
 
 - Vtable IDA : `0x14602D818`
 - Vtable Cheat Engine : `Project76Profile.exe+602D818`
 - Fonctions dans la vtable : environ 1
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

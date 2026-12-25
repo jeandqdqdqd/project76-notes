@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "jeu + script + attente + événement + gestion"
+role: "Prévient les scripts Papyrus d'une attente"
 parent: "modèle C++"
 categorie: "Autres"
 vtable: "0x146613378"
@@ -10,12 +10,12 @@ aliases: ["GameScript::WaitEventHandler"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-jeu + script + attente + événement + gestion
+Prévient les scripts Papyrus d'une attente.
 
 - Vtable IDA : `0x146613378`
 - Vtable Cheat Engine : `Project76Profile.exe+6613378`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

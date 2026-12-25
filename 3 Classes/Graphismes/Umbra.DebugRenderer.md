@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« umbra » + test/débogage + « renderer »"
+role: "Un outil d'Umbra, qui évite de dessiner ce qui est caché"
 categorie: "Graphismes"
 vtable: "0x146C649F0"
 aliases: ["Umbra::DebugRenderer"]
@@ -9,12 +9,12 @@ aliases: ["Umbra::DebugRenderer"]
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-« umbra » + test/débogage + « renderer »
+Un outil d'Umbra, qui évite de dessiner ce qui est caché.
 
 - Vtable IDA : `0x146C649F0`
 - Vtable Cheat Engine : `Project76Profile.exe+6C649F0`
 - Fonctions dans la vtable : environ 6
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

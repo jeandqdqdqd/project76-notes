@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "attaque + données + fiche"
+role: "Les attaques possibles d'une race ou d'un PNJ"
 parent: "BaseFormComponent"
 categorie: "BGS"
 vtable: "0x145EBA270"
@@ -9,12 +9,12 @@ vtable: "0x145EBA270"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-attaque + données + fiche
+Les attaques possibles d'une race ou d'un PNJ.
 
 - Vtable IDA : `0x145EBA270`
 - Vtable Cheat Engine : `Project76Profile.exe+5EBA270`
 - Fonctions dans la vtable : environ 9
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

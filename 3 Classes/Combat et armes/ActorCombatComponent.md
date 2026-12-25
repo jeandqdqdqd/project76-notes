@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "personnage + combat + composant"
+role: "Une partie des données d'un objet, partagée ou mise à jour par le réseau"
 parent: "NonAuthObjectREFRNetworkEntityComponent<ActorCombatSnapshot>"
 categorie: "Combat et armes"
 vtable: "0x1463DFE98"
@@ -9,12 +9,12 @@ vtable: "0x1463DFE98"
 
 Système : [[Combat et armes]] · Catégorie : [[Classes - Combat et armes]]
 
-personnage + combat + composant
+Une partie des données d'un objet, partagée ou mise à jour par le réseau.
 
 - Vtable IDA : `0x1463DFE98`
 - Vtable Cheat Engine : `Project76Profile.exe+63DFE98`
 - Fonctions dans la vtable : environ 24
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

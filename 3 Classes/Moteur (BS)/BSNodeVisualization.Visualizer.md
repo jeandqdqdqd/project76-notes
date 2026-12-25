@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "nœud + « visualization » + « visualizer »"
+role: "Aide les développeurs à tester le jeu"
 categorie: "Moteur (BS)"
 vtable: "0x145EE6C40"
 aliases: ["BSNodeVisualization::Visualizer"]
@@ -9,12 +9,12 @@ aliases: ["BSNodeVisualization::Visualizer"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Moteur (BS)]]
 
-nœud + « visualization » + « visualizer »
+Aide les développeurs à tester le jeu.
 
 - Vtable IDA : `0x145EE6C40`
 - Vtable Cheat Engine : `Project76Profile.exe+5EE6C40`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "regard + à + modificateur + « singleton »"
+role: "Ajuste des os : pieds, mains, regard"
 categorie: "Moteur (BS)"
 vtable: "0x146847440"
 ---
@@ -8,12 +8,12 @@ vtable: "0x146847440"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Moteur (BS)]]
 
-regard + à + modificateur + « singleton »
+Ajuste des os : pieds, mains, regard.
 
 - Vtable IDA : `0x146847440`
 - Vtable Cheat Engine : `Project76Profile.exe+6847440`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« im » + interface + console"
+role: "Une fenêtre de test des développeurs (ImGui)"
 parent: "BSTEventSink<ConsoleLogAddEvent>"
 categorie: "Moteur (BS)"
 vtable: "0x1461F23C0"
@@ -9,12 +9,12 @@ vtable: "0x1461F23C0"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Moteur (BS)]]
 
-« im » + interface + console
+Une fenêtre de test des développeurs (ImGui).
 
 - Vtable IDA : `0x1461F23C0`
 - Vtable Cheat Engine : `Project76Profile.exe+61F23C0`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

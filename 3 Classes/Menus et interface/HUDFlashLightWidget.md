@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "affichage tête haute + flash + lumière/léger + « widget »"
+role: "Affichage en jeu : la lampe"
 parent: "HUDComponentBase"
 categorie: "Menus et interface"
 vtable: "0x14657F660"
@@ -9,12 +9,12 @@ vtable: "0x14657F660"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Menus et interface]]
 
-affichage tête haute + flash + lumière/léger + « widget »
+Affichage en jeu : la lampe.
 
 - Vtable IDA : `0x14657F660`
 - Vtable Cheat Engine : `Project76Profile.exe+657F660`
 - Fonctions dans la vtable : environ 8
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

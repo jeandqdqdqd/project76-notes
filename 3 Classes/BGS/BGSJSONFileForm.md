@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« json » + fichier + fiche"
+role: "Une fiche qui lit un fichier JSON"
 parent: "BaseFormComponent"
 categorie: "BGS"
 vtable: "0x145F44A00"
@@ -9,12 +9,12 @@ vtable: "0x145F44A00"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-« json » + fichier + fiche
+Une fiche qui lit un fichier JSON.
 
 - Vtable IDA : `0x145F44A00`
 - Vtable Cheat Engine : `Project76Profile.exe+5F44A00`
 - Fonctions dans la vtable : environ 10
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

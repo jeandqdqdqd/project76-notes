@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "particules + données"
+role: "Moteur graphique : un système de particules : fumée, étincelles, poussière"
 parent: "NiObject"
 categorie: "Graphismes"
 vtable: "0x146CD2278"
@@ -9,12 +9,12 @@ vtable: "0x146CD2278"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-particules + données
+Moteur graphique : un système de particules : fumée, étincelles, poussière.
 
 - Vtable IDA : `0x146CD2278`
 - Vtable Cheat Engine : `Project76Profile.exe+6CD2278`
 - Fonctions dans la vtable : environ 50
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

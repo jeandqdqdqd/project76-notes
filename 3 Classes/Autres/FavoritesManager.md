@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« favorites » + gestion"
+role: "Gère les favoris"
 parent: "BSTSingletonSDM<FavoritesManager>"
 categorie: "Autres"
 vtable: "0x14657B430"
@@ -9,12 +9,12 @@ vtable: "0x14657B430"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« favorites » + gestion
+Gère les favoris.
 
 - Vtable IDA : `0x14657B430`
 - Vtable Cheat Engine : `Project76Profile.exe+657B430`
 - Fonctions dans la vtable : environ 1
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

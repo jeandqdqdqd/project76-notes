@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "chat vocal (Vivox) + voix + « chat »"
+role: "Le chat vocal"
 parent: "BGSVoiceChat"
 categorie: "BGS"
 vtable: "0x14617FBA8"
@@ -9,12 +9,12 @@ vtable: "0x14617FBA8"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-chat vocal (Vivox) + voix + « chat »
+Le chat vocal.
 
 - Vtable IDA : `0x14617FBA8`
 - Vtable Cheat Engine : `Project76Profile.exe+617FBA8`
 - Fonctions dans la vtable : environ 31
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

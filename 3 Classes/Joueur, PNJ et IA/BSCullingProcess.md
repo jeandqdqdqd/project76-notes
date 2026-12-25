@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "suppression du non-visible + traitement"
+role: "Évite de dessiner ce qui n'est pas visible"
 parent: "NiCullingProcess"
 categorie: "Joueur, PNJ et IA"
 vtable: "0x146A3BFA8"
@@ -9,12 +9,12 @@ vtable: "0x146A3BFA8"
 
 Système : [[PNJ et IA]] · Catégorie : [[Classes - Joueur, PNJ et IA]]
 
-suppression du non-visible + traitement
+Évite de dessiner ce qui n'est pas visible.
 
 - Vtable IDA : `0x146A3BFA8`
 - Vtable Cheat Engine : `Project76Profile.exe+6A3BFA8`
 - Fonctions dans la vtable : environ 36
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

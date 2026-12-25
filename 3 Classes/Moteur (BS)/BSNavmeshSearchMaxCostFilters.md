@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "zone de marche + recherche + maximum + coût + filtre"
+role: "Cherche le meilleur endroit atteignable"
 parent: "BSNavmeshSearchFilters"
 categorie: "Moteur (BS)"
 vtable: "0x146173568"
@@ -9,12 +9,12 @@ vtable: "0x146173568"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Moteur (BS)]]
 
-zone de marche + recherche + maximum + coût + filtre
+Cherche le meilleur endroit atteignable.
 
 - Vtable IDA : `0x146173568`
 - Vtable Cheat Engine : `Project76Profile.exe+6173568`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

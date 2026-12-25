@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "caméra"
+role: "Moteur graphique : une caméra"
 parent: "NiAVObject"
 categorie: "Caméra"
 vtable: "0x146CCC018"
@@ -9,12 +9,12 @@ vtable: "0x146CCC018"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Caméra]]
 
-caméra
+Moteur graphique : une caméra.
 
 - Vtable IDA : `0x146CCC018`
 - Vtable Cheat Engine : `Project76Profile.exe+6CCC018`
 - Fonctions dans la vtable : environ 65
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

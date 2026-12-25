@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "position + données"
+role: "Des données ajoutées à un modèle 3D"
 parent: "NiExtraData"
 categorie: "Graphismes"
 vtable: "0x146CCC540"
@@ -9,12 +9,12 @@ vtable: "0x146CCC540"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-position + données
+Des données ajoutées à un modèle 3D.
 
 - Vtable IDA : `0x146CCC540`
 - Vtable Cheat Engine : `Project76Profile.exe+6CCC540`
 - Fonctions dans la vtable : environ 50
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

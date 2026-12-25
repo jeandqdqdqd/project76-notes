@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "obtenir + haut + fin + gestion"
+role: "Réagit à : le moment où le personnage se relève"
 parent: "IHandlerFunctor<Actor>"
 categorie: "Autres"
 vtable: "0x1464E2D28"
@@ -9,12 +9,12 @@ vtable: "0x1464E2D28"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-obtenir + haut + fin + gestion
+Réagit à : le moment où le personnage se relève.
 
 - Vtable IDA : `0x1464E2D28`
 - Vtable Cheat Engine : `Project76Profile.exe+64E2D28`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

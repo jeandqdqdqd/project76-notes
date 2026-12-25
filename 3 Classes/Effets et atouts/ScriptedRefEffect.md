@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« scripted » + objet placé + effet"
+role: "Un effet visuel posé sur un objet ou un personnage"
 parent: "ScriptEffect"
 categorie: "Effets et atouts"
 vtable: "0x14637AF80"
@@ -9,12 +9,12 @@ vtable: "0x14637AF80"
 
 Système : [[Perks, magie et effets]] · Catégorie : [[Classes - Effets et atouts]]
 
-« scripted » + objet placé + effet
+Un effet visuel posé sur un objet ou un personnage.
 
 - Vtable IDA : `0x14637AF80`
 - Vtable Cheat Engine : `Project76Profile.exe+637AF80`
 - Fonctions dans la vtable : environ 30
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

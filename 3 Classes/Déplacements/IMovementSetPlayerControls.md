@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "mouvement + définir + joueur + commandes"
+role: "Transforme les commandes du joueur en mouvement"
 parent: "IMovementInterface"
 categorie: "Déplacements"
 vtable: "0x145F20D30"
@@ -9,12 +9,12 @@ vtable: "0x145F20D30"
 
 Système : [[Déplacements et téléportation]] · Catégorie : [[Classes - Déplacements]]
 
-mouvement + définir + joueur + commandes
+Transforme les commandes du joueur en mouvement.
 
 - Vtable IDA : `0x145F20D30`
 - Vtable Cheat Engine : `Project76Profile.exe+5F20D30`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

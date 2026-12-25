@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "combat + comportement + arbre + fuite"
+role: "IA de combat : fuir"
 parent: "CombatBehaviorTree"
 categorie: "Combat et armes"
 vtable: "0x14653CC00"
@@ -9,12 +9,12 @@ vtable: "0x14653CC00"
 
 Système : [[Combat et armes]] · Catégorie : [[Classes - Combat et armes]]
 
-combat + comportement + arbre + fuite
+IA de combat : fuir.
 
 - Vtable IDA : `0x14653CC00`
 - Vtable Cheat Engine : `Project76Profile.exe+653CC00`
 - Fonctions dans la vtable : environ 1
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

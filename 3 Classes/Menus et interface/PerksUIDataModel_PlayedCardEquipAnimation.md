@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "atouts + interface + données + modèle + « played » + carte (atout) + équiper + animation"
+role: "Action de l'interface : retenir que l'animation d'une carte a été jouée"
 parent: "TUIEventDispatcher<PerksUIDataModel_PlayedCardEquipAnimation>"
 categorie: "Menus et interface"
 vtable: "0x1462B4C10"
@@ -9,12 +9,12 @@ vtable: "0x1462B4C10"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Menus et interface]]
 
-atouts + interface + données + modèle + « played » + carte (atout) + équiper + animation
+Action de l'interface : retenir que l'animation d'une carte a été jouée.
 
 - Vtable IDA : `0x1462B4C10`
 - Vtable Cheat Engine : `Project76Profile.exe+62B4C10`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

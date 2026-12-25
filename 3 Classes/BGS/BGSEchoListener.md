@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« echo » + écoute"
+role: "Est prévenu quand un son est répété en écho (supposé)"
 parent: "BSTSingletonSDM<BGSEchoListener>"
 categorie: "BGS"
 vtable: "0x145F4F660"
@@ -9,12 +9,12 @@ vtable: "0x145F4F660"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-« echo » + écoute
+Est prévenu quand un son est répété en écho (supposé).
 
 - Vtable IDA : `0x145F4F660`
 - Vtable Cheat Engine : `Project76Profile.exe+5F4F660`
 - Fonctions dans la vtable : environ 1
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

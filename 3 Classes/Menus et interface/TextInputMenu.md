@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "texte + entrée + menu"
+role: "Menu : la saisie de texte"
 parent: "GameMenuBase"
 categorie: "Menus et interface"
 vtable: "0x146357F90"
@@ -9,12 +9,12 @@ vtable: "0x146357F90"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Menus et interface]]
 
-texte + entrée + menu
+Menu : la saisie de texte.
 
 - Vtable IDA : `0x146357F90`
 - Vtable Cheat Engine : `Project76Profile.exe+6357F90`
 - Fonctions dans la vtable : environ 23
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

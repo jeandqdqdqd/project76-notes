@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "social + données + mise à jour + « recent » + joueurs"
+role: "Action de l'interface : mettre à jour les joueurs récents"
 parent: "TUIEventDispatcher<SocialData_UpdateRecentPlayers>"
 categorie: "Joueur, PNJ et IA"
 vtable: "0x1462D0448"
@@ -9,12 +9,12 @@ vtable: "0x1462D0448"
 
 Système : [[PNJ et IA]] · Catégorie : [[Classes - Joueur, PNJ et IA]]
 
-social + données + mise à jour + « recent » + joueurs
+Action de l'interface : mettre à jour les joueurs récents.
 
 - Vtable IDA : `0x1462D0448`
 - Vtable Cheat Engine : `Project76Profile.exe+62D0448`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

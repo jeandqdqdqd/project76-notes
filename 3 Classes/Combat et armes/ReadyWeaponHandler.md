@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "prêt + arme + gestion"
+role: "Réagit à : l'arme sortie ou rangée"
 parent: "PlayerInputHandler"
 categorie: "Combat et armes"
 vtable: "0x1464D9028"
@@ -9,12 +9,12 @@ vtable: "0x1464D9028"
 
 Système : [[Combat et armes]] · Catégorie : [[Classes - Combat et armes]]
 
-prêt + arme + gestion
+Réagit à : l'arme sortie ou rangée.
 
 - Vtable IDA : `0x1464D9028`
 - Vtable Cheat Engine : `Project76Profile.exe+64D9028`
 - Fonctions dans la vtable : environ 10
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

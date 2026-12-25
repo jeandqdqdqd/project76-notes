@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "compagnon + écoute"
+role: "Gère l'action proposée sur l'objet visé"
 parent: "IMultiActivateUser"
 categorie: "Autres"
 vtable: "0x14633ED20"
@@ -9,12 +9,12 @@ vtable: "0x14633ED20"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-compagnon + écoute
+Gère l'action proposée sur l'objet visé.
 
 - Vtable IDA : `0x14633ED20`
 - Vtable Cheat Engine : `Project76Profile.exe+633ED20`
 - Fonctions dans la vtable : environ 6
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

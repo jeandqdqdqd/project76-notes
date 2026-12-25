@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "affichage tête haute + lieu + « busy » + événement"
+role: "Action de l'interface : signaler l'annonce d'un lieu en cours"
 parent: "TUIEventDispatcher<HUD_LocationBusyEvent>"
 categorie: "Menus et interface"
 vtable: "0x14630BC08"
@@ -9,12 +9,12 @@ vtable: "0x14630BC08"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Menus et interface]]
 
-affichage tête haute + lieu + « busy » + événement
+Action de l'interface : signaler l'annonce d'un lieu en cours.
 
 - Vtable IDA : `0x14630BC08`
 - Vtable Cheat Engine : `Project76Profile.exe+630BC08`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

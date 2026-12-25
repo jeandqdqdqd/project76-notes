@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« validate » + race + posture + données + petite fonction"
+role: "Une partie du système d'animation"
 parent: "IRaceSubGraphDataFunctor"
 categorie: "Autres"
 vtable: "0x14606F330"
@@ -9,12 +9,12 @@ vtable: "0x14606F330"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« validate » + race + posture + données + petite fonction
+Une partie du système d'animation.
 
 - Vtable IDA : `0x14606F330`
 - Vtable Cheat Engine : `Project76Profile.exe+606F330`
 - Fonctions dans la vtable : environ 1
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

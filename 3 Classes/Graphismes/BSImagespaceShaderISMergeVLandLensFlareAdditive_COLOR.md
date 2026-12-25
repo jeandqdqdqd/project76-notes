@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« imagespace » + shader graphique + est + « merge » + atterrissage/terrain + objectif + « flare » + « additive » + couleur"
+role: "Effet d'image : les rayons de lumière visibles dans l'air"
 parent: "BSImagespaceShaderPixel"
 categorie: "Graphismes"
 vtable: "0x146C9FBD0"
@@ -9,12 +9,12 @@ vtable: "0x146C9FBD0"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-« imagespace » + shader graphique + est + « merge » + atterrissage/terrain + objectif + « flare » + « additive » + couleur
+Effet d'image : les rayons de lumière visibles dans l'air.
 
 - Vtable IDA : `0x146C9FBD0`
 - Vtable Cheat Engine : `Project76Profile.exe+6C9FBD0`
 - Fonctions dans la vtable : environ 17
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

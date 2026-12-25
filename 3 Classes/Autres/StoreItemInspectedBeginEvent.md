@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "boutique + objet + « inspected » + début + événement"
+role: "Action de l'interface : inspecter un article"
 parent: "TUIEventDispatcher<StoreItemInspectedBeginEvent>"
 categorie: "Autres"
 vtable: "0x1462D7538"
@@ -9,12 +9,12 @@ vtable: "0x1462D7538"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-boutique + objet + « inspected » + début + événement
+Action de l'interface : inspecter un article.
 
 - Vtable IDA : `0x1462D7538`
 - Vtable Cheat Engine : `Project76Profile.exe+62D7538`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

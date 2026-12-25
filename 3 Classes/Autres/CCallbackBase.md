@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "rappel + base"
+role: "Réagit au bouton choisi dans un message"
 categorie: "Autres"
 vtable: "0x146CAB018"
 ---
@@ -8,12 +8,12 @@ vtable: "0x146CAB018"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-rappel + base
+Réagit au bouton choisi dans un message.
 
 - Vtable IDA : `0x146CAB018`
 - Vtable Cheat Engine : `Project76Profile.exe+6CAB018`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

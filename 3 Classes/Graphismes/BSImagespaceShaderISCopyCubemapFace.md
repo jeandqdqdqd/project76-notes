@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« imagespace » + shader graphique + est + copie + « cubemap » + visage"
+role: "Effet d'image : les images de reflet"
 parent: "BSImagespaceShaderPixel"
 categorie: "Graphismes"
 vtable: "0x146CA3E48"
@@ -9,12 +9,12 @@ vtable: "0x146CA3E48"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-« imagespace » + shader graphique + est + copie + « cubemap » + visage
+Effet d'image : les images de reflet.
 
 - Vtable IDA : `0x146CA3E48`
 - Vtable Cheat Engine : `Project76Profile.exe+6CA3E48`
 - Fonctions dans la vtable : environ 17
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

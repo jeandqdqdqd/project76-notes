@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« ns » + atouts + menu + rang + haut + carte (atout) + confirmation + rappel"
+role: "Réponse du joueur à une question : améliorer une carte"
 parent: "IMessageBoxCallback"
 categorie: "Menus et interface"
 vtable: "0x1463461C8"
@@ -10,12 +10,12 @@ aliases: ["nsPerksMenu::RankUpCard_ConfirmCallback"]
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Menus et interface]]
 
-« ns » + atouts + menu + rang + haut + carte (atout) + confirmation + rappel
+Réponse du joueur à une question : améliorer une carte.
 
 - Vtable IDA : `0x1463461C8`
 - Vtable Cheat Engine : `Project76Profile.exe+63461C8`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

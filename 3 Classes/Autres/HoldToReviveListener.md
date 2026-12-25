@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "maintenir + vers + réanimation + écoute"
+role: "Gère l'action proposée sur l'objet visé"
 parent: "IMultiActivateUser"
 categorie: "Autres"
 vtable: "0x14633EE88"
@@ -9,12 +9,12 @@ vtable: "0x14633EE88"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-maintenir + vers + réanimation + écoute
+Gère l'action proposée sur l'objet visé.
 
 - Vtable IDA : `0x14633EE88`
 - Vtable Cheat Engine : `Project76Profile.exe+633EE88`
 - Fonctions dans la vtable : environ 6
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

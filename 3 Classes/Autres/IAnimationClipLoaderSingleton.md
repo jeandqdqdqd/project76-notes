@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "animation + chargeur/coupe + « loader » + « singleton »"
+role: "Une partie du système d'animation"
 categorie: "Autres"
 vtable: "0x146923208"
 ---
@@ -8,12 +8,12 @@ vtable: "0x146923208"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-animation + chargeur/coupe + « loader » + « singleton »
+Une partie du système d'animation.
 
 - Vtable IDA : `0x146923208`
 - Vtable Cheat Engine : `Project76Profile.exe+6923208`
 - Fonctions dans la vtable : environ 5
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

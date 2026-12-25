@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "donnée ajoutée + combat + « style »"
+role: "Donnée ajoutée à un objet : le style de combat remplacé"
 parent: "BSExtraData"
 categorie: "Combat et armes"
 vtable: "0x145E9B108"
@@ -9,12 +9,12 @@ vtable: "0x145E9B108"
 
 Système : [[Combat et armes]] · Catégorie : [[Classes - Combat et armes]]
 
-donnée ajoutée + combat + « style »
+Donnée ajoutée à un objet : le style de combat remplacé.
 
 - Vtable IDA : `0x145E9B108`
 - Vtable Cheat Engine : `Project76Profile.exe+5E9B108`
 - Fonctions dans la vtable : environ 8
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« instanced » + cellule du monde + gestion"
+role: "Gère les intérieurs propres à un joueur ou un groupe"
 parent: "BSTSingletonSDM<InstancedCellManager>"
 categorie: "Autres"
 vtable: "0x145EDC6E0"
@@ -9,12 +9,12 @@ vtable: "0x145EDC6E0"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« instanced » + cellule du monde + gestion
+Gère les intérieurs propres à un joueur ou un groupe.
 
 - Vtable IDA : `0x145EDC6E0`
 - Vtable Cheat Engine : `Project76Profile.exe+5EDC6E0`
 - Fonctions dans la vtable : environ 1
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "objet + en cours + donnée ajoutée"
+role: "Des données ajoutées à un modèle 3D"
 parent: "BSExtraData"
 categorie: "BGS"
 vtable: "0x145E5FDD8"
@@ -9,12 +9,12 @@ vtable: "0x145E5FDD8"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-objet + en cours + donnée ajoutée
+Des données ajoutées à un modèle 3D.
 
 - Vtable IDA : `0x145E5FDD8`
 - Vtable Cheat Engine : `Project76Profile.exe+5E5FDD8`
 - Fonctions dans la vtable : environ 8
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

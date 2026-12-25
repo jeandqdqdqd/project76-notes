@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "géométrie"
+role: "Un maillage à afficher, ou ses données"
 parent: "NiAVObject"
 categorie: "Graphismes"
 vtable: "0x146CCCA78"
@@ -9,12 +9,12 @@ vtable: "0x146CCCA78"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-géométrie
+Un maillage à afficher, ou ses données.
 
 - Vtable IDA : `0x146CCCA78`
 - Vtable Cheat Engine : `Project76Profile.exe+6CCCA78`
 - Fonctions dans la vtable : environ 74
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

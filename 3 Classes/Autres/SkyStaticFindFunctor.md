@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "ciel + fixe + trouver + petite fonction"
+role: "Cherche les décors du ciel"
 parent: "TESWeather::SkyStaticFunctor"
 categorie: "Autres"
 vtable: "0x14607AFC8"
@@ -9,12 +9,12 @@ vtable: "0x14607AFC8"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-ciel + fixe + trouver + petite fonction
+Cherche les décors du ciel.
 
 - Vtable IDA : `0x14607AFC8`
 - Vtable Cheat Engine : `Project76Profile.exe+607AFC8`
 - Fonctions dans la vtable : environ 1
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

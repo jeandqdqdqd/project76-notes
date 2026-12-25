@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« atx » + par défaut + objet"
+role: "Un objet dont le code du jeu a besoin directement"
 parent: "BGSDefaultObject"
 categorie: "BGS"
 vtable: "0x145F431A0"
@@ -9,12 +9,12 @@ vtable: "0x145F431A0"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-« atx » + par défaut + objet
+Un objet dont le code du jeu a besoin directement.
 
 - Vtable IDA : `0x145F431A0`
 - Vtable Cheat Engine : `Project76Profile.exe+5F431A0`
 - Fonctions dans la vtable : environ 90
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

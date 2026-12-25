@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« papyrus » + statistiques + interne + superposition"
+role: "Affiche ou garde les messages des scripts Papyrus"
 parent: "BasicOverlay"
 categorie: "Autres"
 vtable: "0x146220198"
@@ -10,12 +10,12 @@ aliases: ["PapyrusStatsInternal::PapyrusStatsOverlay"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« papyrus » + statistiques + interne + superposition
+Affiche ou garde les messages des scripts Papyrus.
 
 - Vtable IDA : `0x146220198`
 - Vtable Cheat Engine : `Project76Profile.exe+6220198`
 - Fonctions dans la vtable : environ 15
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

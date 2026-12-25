@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "modèle + « db » + en attente + référence"
+role: "Les modèles 3D en attente de chargement"
 parent: "BSModelDB::QueuedHandles"
 categorie: "TES"
 vtable: "0x145E56B78"
@@ -10,12 +10,12 @@ aliases: ["TESModelDB::TESQueuedHandles"]
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - TES]]
 
-modèle + « db » + en attente + référence
+Les modèles 3D en attente de chargement.
 
 - Vtable IDA : `0x145E56B78`
 - Vtable Cheat Engine : `Project76Profile.exe+5E56B78`
 - Fonctions dans la vtable : environ 23
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

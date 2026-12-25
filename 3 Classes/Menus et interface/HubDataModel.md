@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« hub » + données + modèle"
+role: "Données envoyées au menu : l'accueil"
 parent: "IUIDataModel"
 categorie: "Menus et interface"
 vtable: "0x1462A2878"
@@ -9,12 +9,12 @@ vtable: "0x1462A2878"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Menus et interface]]
 
-« hub » + données + modèle
+Données envoyées au menu : l'accueil.
 
 - Vtable IDA : `0x1462A2878`
 - Vtable Cheat Engine : `Project76Profile.exe+62A2878`
 - Fonctions dans la vtable : environ 5
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

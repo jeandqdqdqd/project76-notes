@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "réseau + « spammy » + session"
+role: "Une connexion au serveur"
 parent: "net::NetworkSession"
 categorie: "Autres"
 vtable: "0x146CF5A50"
@@ -10,12 +10,12 @@ aliases: ["net::SpammyNetworkSession"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-réseau + « spammy » + session
+Une connexion au serveur.
 
 - Vtable IDA : `0x146CF5A50`
 - Vtable Cheat Engine : `Project76Profile.exe+6CF5A50`
 - Fonctions dans la vtable : environ 5
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "ligne de vue + génération + « parallel » + tâche"
+role: "Calcule à l'avance ce qu'on peut voir depuis chaque endroit"
 categorie: "BGS"
 vtable: "0x146192628"
 ---
@@ -8,12 +8,12 @@ vtable: "0x146192628"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-ligne de vue + génération + « parallel » + tâche
+Calcule à l'avance ce qu'on peut voir depuis chaque endroit.
 
 - Vtable IDA : `0x146192628`
 - Vtable Cheat Engine : `Project76Profile.exe+6192628`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

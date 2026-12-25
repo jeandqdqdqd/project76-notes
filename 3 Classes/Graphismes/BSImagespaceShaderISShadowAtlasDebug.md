@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« imagespace » + shader graphique + est + ombre + « atlas » + test/débogage"
+role: "Effet d'image : les ombres"
 parent: "BSImagespaceShaderPixel"
 categorie: "Graphismes"
 vtable: "0x146CA1260"
@@ -9,12 +9,12 @@ vtable: "0x146CA1260"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-« imagespace » + shader graphique + est + ombre + « atlas » + test/débogage
+Effet d'image : les ombres.
 
 - Vtable IDA : `0x146CA1260`
 - Vtable Cheat Engine : `Project76Profile.exe+6CA1260`
 - Fonctions dans la vtable : environ 17
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

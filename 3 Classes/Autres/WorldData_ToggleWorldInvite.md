@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "monde + données + « toggle » + invitation"
+role: "Action de l'interface : choisir qui inviter"
 parent: "TUIEventDispatcher<WorldData_ToggleWorldInvite>"
 categorie: "Autres"
 vtable: "0x1462DE298"
@@ -9,12 +9,12 @@ vtable: "0x1462DE298"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-monde + données + « toggle » + invitation
+Action de l'interface : choisir qui inviter.
 
 - Vtable IDA : `0x1462DE298`
 - Vtable Cheat Engine : `Project76Profile.exe+62DE298`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

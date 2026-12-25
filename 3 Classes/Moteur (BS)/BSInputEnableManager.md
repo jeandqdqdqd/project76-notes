@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "entrée + activer + gestion"
+role: "Lit les commandes : clavier, souris ou manette"
 parent: "BSTSingletonSDM<BSInputEnableManager>"
 categorie: "Moteur (BS)"
 vtable: "0x146945960"
@@ -9,12 +9,12 @@ vtable: "0x146945960"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Moteur (BS)]]
 
-entrée + activer + gestion
+Lit les commandes : clavier, souris ou manette.
 
 - Vtable IDA : `0x146945960`
 - Vtable Cheat Engine : `Project76Profile.exe+6945960`
 - Fonctions dans la vtable : environ 1
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

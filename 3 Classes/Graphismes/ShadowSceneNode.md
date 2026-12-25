@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "ombre + scène + nœud"
+role: "Gère les lumières et les ombres d'une scène"
 parent: "NiNode"
 categorie: "Graphismes"
 vtable: "0x146C4C718"
@@ -9,12 +9,12 @@ vtable: "0x146C4C718"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-ombre + scène + nœud
+Gère les lumières et les ombres d'une scène.
 
 - Vtable IDA : `0x146C4C718`
 - Vtable Cheat Engine : `Project76Profile.exe+6C4C718`
 - Fonctions dans la vtable : environ 75
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

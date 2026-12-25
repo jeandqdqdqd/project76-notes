@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "droit d'accès (boutique) + correspondance + gestion + « cached » + en cours"
+role: "Gère les contenus débloqués"
 categorie: "Autres"
 vtable: "0x146228078"
 aliases: ["EntitlementMappingsManager::CachedMappings::EntitlementInstance"]
@@ -9,12 +9,12 @@ aliases: ["EntitlementMappingsManager::CachedMappings::EntitlementInstance"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-droit d'accès (boutique) + correspondance + gestion + « cached » + en cours
+Gère les contenus débloqués.
 
 - Vtable IDA : `0x146228078`
 - Vtable Cheat Engine : `Project76Profile.exe+6228078`
 - Fonctions dans la vtable : environ 1
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

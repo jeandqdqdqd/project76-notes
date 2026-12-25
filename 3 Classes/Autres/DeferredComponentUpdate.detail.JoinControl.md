@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« deferred » + composant + mise à jour + « detail » + rejoindre + contrôle"
+role: "Une partie des données d'un objet, partagée ou mise à jour par le réseau"
 categorie: "Autres"
 vtable: "0x1463BCF38"
 aliases: ["DeferredComponentUpdate::detail::JoinControl"]
@@ -9,12 +9,12 @@ aliases: ["DeferredComponentUpdate::detail::JoinControl"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« deferred » + composant + mise à jour + « detail » + rejoindre + contrôle
+Une partie des données d'un objet, partagée ou mise à jour par le réseau.
 
 - Vtable IDA : `0x1463BCF38`
 - Vtable Cheat Engine : `Project76Profile.exe+63BCF38`
 - Fonctions dans la vtable : environ 1
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

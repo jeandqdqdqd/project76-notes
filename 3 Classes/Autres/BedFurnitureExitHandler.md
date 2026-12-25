@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« bed » + meuble + sortie + gestion"
+role: "Réagit à : la sortie d'un lit"
 parent: "IHandlerFunctor<Actor>"
 categorie: "Autres"
 vtable: "0x1464E2808"
@@ -9,12 +9,12 @@ vtable: "0x1464E2808"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« bed » + meuble + sortie + gestion
+Réagit à : la sortie d'un lit.
 
 - Vtable IDA : `0x1464E2808`
 - Vtable Cheat Engine : `Project76Profile.exe+64E2808`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

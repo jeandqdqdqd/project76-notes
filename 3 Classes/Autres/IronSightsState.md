@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "mire métallique + viseur + état"
+role: "La caméra en visée"
 parent: "TESCameraState"
 categorie: "Autres"
 vtable: "0x146570988"
@@ -9,12 +9,12 @@ vtable: "0x146570988"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-mire métallique + viseur + état
+La caméra en visée.
 
 - Vtable IDA : `0x146570988`
 - Vtable Cheat Engine : `Project76Profile.exe+6570988`
 - Fonctions dans la vtable : environ 17
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

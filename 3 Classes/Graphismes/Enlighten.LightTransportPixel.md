@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "éclairage (Enlighten) + lumière/léger + transport + « pixel »"
+role: "Une partie d'Enlighten, qui calcule la lumière indirecte"
 parent: "Geo::IGeoSerialisable"
 categorie: "Graphismes"
 vtable: "0x146D28708"
@@ -10,12 +10,12 @@ aliases: ["Enlighten::LightTransportPixel"]
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-éclairage (Enlighten) + lumière/léger + transport + « pixel »
+Une partie d'Enlighten, qui calcule la lumière indirecte.
 
 - Vtable IDA : `0x146D28708`
 - Vtable Cheat Engine : `Project76Profile.exe+6D28708`
 - Fonctions dans la vtable : environ 4
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

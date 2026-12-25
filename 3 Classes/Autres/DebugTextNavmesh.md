@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "test/débogage + texte + zone de marche"
+role: "Page de test à l'écran : les surfaces de déplacement"
 parent: "IDebugTextPage"
 categorie: "Autres"
 vtable: "0x1461FDB30"
@@ -9,12 +9,12 @@ vtable: "0x1461FDB30"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-test/débogage + texte + zone de marche
+Page de test à l'écran : les surfaces de déplacement.
 
 - Vtable IDA : `0x1461FDB30`
 - Vtable Cheat Engine : `Project76Profile.exe+61FDB30`
 - Fonctions dans la vtable : environ 4
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

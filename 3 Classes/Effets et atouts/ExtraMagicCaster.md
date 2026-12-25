@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "donnée ajoutée + magie/effets + lanceur"
+role: "Donnée ajoutée à un objet : la magie lancée par l'objet"
 parent: "BSExtraData"
 categorie: "Effets et atouts"
 vtable: "0x145EA6DE8"
@@ -9,12 +9,12 @@ vtable: "0x145EA6DE8"
 
 Système : [[Perks, magie et effets]] · Catégorie : [[Classes - Effets et atouts]]
 
-donnée ajoutée + magie/effets + lanceur
+Donnée ajoutée à un objet : la magie lancée par l'objet.
 
 - Vtable IDA : `0x145EA6DE8`
 - Vtable Cheat Engine : `Project76Profile.exe+5EA6DE8`
 - Fonctions dans la vtable : environ 8
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

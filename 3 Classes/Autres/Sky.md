@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "ciel"
+role: "Le ciel : météo, nuages, soleil et lune"
 parent: "BSTEventSink<BSDynamicRegionChangeEvent>"
 categorie: "Autres"
 vtable: "0x14607AC48"
@@ -9,12 +9,12 @@ vtable: "0x14607AC48"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-ciel
+Le ciel : météo, nuages, soleil et lune.
 
 - Vtable IDA : `0x14607AC48`
 - Vtable Cheat Engine : `Project76Profile.exe+607AC48`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

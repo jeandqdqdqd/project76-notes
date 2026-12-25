@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "jeu + script + interne + ligne de vue + « direct » + événement + données"
+role: "Prévient les scripts quand un personnage en voit un autre"
 parent: "GameScript::Internal::LOSEventData"
 categorie: "Autres"
 vtable: "0x1465B4440"
@@ -10,12 +10,12 @@ aliases: ["GameScript::Internal::LOSDirectEventData"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-jeu + script + interne + ligne de vue + « direct » + événement + données
+Prévient les scripts quand un personnage en voit un autre.
 
 - Vtable IDA : `0x1465B4440`
 - Vtable Cheat Engine : `Project76Profile.exe+65B4440`
 - Fonctions dans la vtable : environ 8
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

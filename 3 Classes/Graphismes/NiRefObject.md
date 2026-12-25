@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "objet placé + objet"
+role: "Moteur graphique : la base des objets du moteur graphique"
 categorie: "Graphismes"
 vtable: "0x145E77598"
 ---
@@ -8,12 +8,12 @@ vtable: "0x145E77598"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-objet placé + objet
+Moteur graphique : la base des objets du moteur graphique.
 
 - Vtable IDA : `0x145E77598`
 - Vtable Cheat Engine : `Project76Profile.exe+5E77598`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

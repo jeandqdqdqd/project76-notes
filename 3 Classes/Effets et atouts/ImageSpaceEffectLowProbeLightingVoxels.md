@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "image + espace + effet + bas + sonde + éclairage + « voxels »"
+role: "Effet d'image : la lumière indirecte"
 parent: "ImageSpaceEffect"
 categorie: "Effets et atouts"
 vtable: "0x146C9EFB8"
@@ -9,12 +9,12 @@ vtable: "0x146C9EFB8"
 
 Système : [[Perks, magie et effets]] · Catégorie : [[Classes - Effets et atouts]]
 
-image + espace + effet + bas + sonde + éclairage + « voxels »
+Effet d'image : la lumière indirecte.
 
 - Vtable IDA : `0x146C9EFB8`
 - Vtable Cheat Engine : `Project76Profile.exe+6C9EFB8`
 - Fonctions dans la vtable : environ 6
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "étranger + interaction + menu"
+role: "Menu : l'interaction avec un autre joueur"
 parent: "GameMenuBase"
 categorie: "Menus et interface"
 vtable: "0x146354FA8"
@@ -9,12 +9,12 @@ vtable: "0x146354FA8"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Menus et interface]]
 
-étranger + interaction + menu
+Menu : l'interaction avec un autre joueur.
 
 - Vtable IDA : `0x146354FA8`
 - Vtable Cheat Engine : `Project76Profile.exe+6354FA8`
 - Fonctions dans la vtable : environ 23
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

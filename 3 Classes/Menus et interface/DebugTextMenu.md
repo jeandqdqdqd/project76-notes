@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "test/débogage + texte + menu"
+role: "Page de test à l'écran : le choix des pages"
 parent: "GameMenuBase"
 categorie: "Menus et interface"
 vtable: "0x146579F58"
@@ -9,12 +9,12 @@ vtable: "0x146579F58"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Menus et interface]]
 
-test/débogage + texte + menu
+Page de test à l'écran : le choix des pages.
 
 - Vtable IDA : `0x146579F58`
 - Vtable Cheat Engine : `Project76Profile.exe+6579F58`
 - Fonctions dans la vtable : environ 23
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

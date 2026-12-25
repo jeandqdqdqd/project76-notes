@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "plat + mémoire tampon + recyclage/ferraille + « allocator »"
+role: "Lit ou écrit des fichiers"
 parent: "flatbuffers::Allocator"
 categorie: "Moteur (BS)"
 vtable: "0x146A424E0"
@@ -9,12 +9,12 @@ vtable: "0x146A424E0"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Moteur (BS)]]
 
-plat + mémoire tampon + recyclage/ferraille + « allocator »
+Lit ou écrit des fichiers.
 
 - Vtable IDA : `0x146A424E0`
 - Vtable Cheat Engine : `Project76Profile.exe+6A424E0`
 - Fonctions dans la vtable : environ 4
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

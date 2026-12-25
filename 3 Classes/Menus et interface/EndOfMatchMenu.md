@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "fin + de + partie + menu"
+role: "Menu : la fin d'une partie"
 parent: "GameMenuBase"
 categorie: "Menus et interface"
 vtable: "0x146329EA0"
@@ -9,12 +9,12 @@ vtable: "0x146329EA0"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Menus et interface]]
 
-fin + de + partie + menu
+Menu : la fin d'une partie.
 
 - Vtable IDA : `0x146329EA0`
 - Vtable Cheat Engine : `Project76Profile.exe+6329EA0`
 - Fonctions dans la vtable : environ 23
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

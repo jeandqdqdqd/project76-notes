@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« sys » + « age » + mort + modificateur"
+role: "Fait disparaître les particules à la fin de leur vie"
 parent: "NiPSysModifier"
 categorie: "Graphismes"
 vtable: "0x146CE18A0"
@@ -9,12 +9,12 @@ vtable: "0x146CE18A0"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-« sys » + « age » + mort + modificateur
+Fait disparaître les particules à la fin de leur vie.
 
 - Vtable IDA : `0x146CE18A0`
 - Vtable Cheat Engine : `Project76Profile.exe+6CE18A0`
 - Fonctions dans la vtable : environ 51
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

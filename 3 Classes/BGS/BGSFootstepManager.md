@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« footstep » + gestion"
+role: "Les bruits de pas"
 parent: "BSTEventSource<BGSFootstepEvent>"
 categorie: "BGS"
 vtable: "0x1464B8AE8"
@@ -9,12 +9,12 @@ vtable: "0x1464B8AE8"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-« footstep » + gestion
+Les bruits de pas.
 
 - Vtable IDA : `0x1464B8AE8`
 - Vtable Cheat Engine : `Project76Profile.exe+64B8AE8`
 - Fonctions dans la vtable : environ 1
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

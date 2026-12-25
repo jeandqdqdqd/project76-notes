@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "événement + « dispatcher » + « backend »"
+role: "Transporte des données entre le jeu et les menus"
 parent: "BSGFxObject"
 categorie: "Autres"
 vtable: "0x146244340"
@@ -9,12 +9,12 @@ vtable: "0x146244340"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-événement + « dispatcher » + « backend »
+Transporte des données entre le jeu et les menus.
 
 - Vtable IDA : `0x146244340`
 - Vtable Cheat Engine : `Project76Profile.exe+6244340`
 - Fonctions dans la vtable : environ 1
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

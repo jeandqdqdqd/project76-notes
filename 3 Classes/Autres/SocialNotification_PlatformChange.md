@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "social + notification + plateforme + changement"
+role: "Action de l'interface : signaler une notification sociale montrée ou cachée"
 parent: "TUIEventDispatcher<SocialNotification_PlatformChange>"
 categorie: "Autres"
 vtable: "0x1462D5B18"
@@ -9,12 +9,12 @@ vtable: "0x1462D5B18"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-social + notification + plateforme + changement
+Action de l'interface : signaler une notification sociale montrée ou cachée.
 
 - Vtable IDA : `0x1462D5B18`
 - Vtable Cheat Engine : `Project76Profile.exe+62D5B18`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

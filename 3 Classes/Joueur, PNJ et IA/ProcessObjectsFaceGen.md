@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "traitement + objets + visage + génération"
+role: "Construit ou anime le visage d'un personnage"
 parent: "ProcessObjects"
 categorie: "Joueur, PNJ et IA"
 vtable: "0x146496320"
@@ -9,12 +9,12 @@ vtable: "0x146496320"
 
 Système : [[PNJ et IA]] · Catégorie : [[Classes - Joueur, PNJ et IA]]
 
-traitement + objets + visage + génération
+Construit ou anime le visage d'un personnage.
 
 - Vtable IDA : `0x146496320`
 - Vtable Cheat Engine : `Project76Profile.exe+6496320`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

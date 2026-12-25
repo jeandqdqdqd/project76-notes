@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "test/débogage + texte + PNJ + IA"
+role: "Page de test à l'écran : l'IA des PNJ"
 parent: "IDebugTextPage"
 categorie: "Autres"
 vtable: "0x146208918"
@@ -9,12 +9,12 @@ vtable: "0x146208918"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-test/débogage + texte + PNJ + IA
+Page de test à l'écran : l'IA des PNJ.
 
 - Vtable IDA : `0x146208918`
 - Vtable Cheat Engine : `Project76Profile.exe+6208918`
 - Fonctions dans la vtable : environ 4
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

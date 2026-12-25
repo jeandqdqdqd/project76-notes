@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "roulis/tirage + contrôleur"
+role: "Moteur graphique : la rotation d'un objet"
 parent: "NiFloatController"
 categorie: "Graphismes"
 vtable: "0x146CC0C98"
@@ -9,12 +9,12 @@ vtable: "0x146CC0C98"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-roulis/tirage + contrôleur
+Moteur graphique : la rotation d'un objet.
 
 - Vtable IDA : `0x146CC0C98`
 - Vtable Cheat Engine : `Project76Profile.exe+6CC0C98`
 - Fonctions dans la vtable : environ 56
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

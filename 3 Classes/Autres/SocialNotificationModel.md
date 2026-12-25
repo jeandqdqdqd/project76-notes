@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "social + notification + modèle"
+role: "Données envoyées au menu : les messages et notifications"
 parent: "IUIDataModel"
 categorie: "Autres"
 vtable: "0x1462D64F8"
@@ -9,12 +9,12 @@ vtable: "0x1462D64F8"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-social + notification + modèle
+Données envoyées au menu : les messages et notifications.
 
 - Vtable IDA : `0x1462D64F8`
 - Vtable Cheat Engine : `Project76Profile.exe+62D64F8`
 - Fonctions dans la vtable : environ 5
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

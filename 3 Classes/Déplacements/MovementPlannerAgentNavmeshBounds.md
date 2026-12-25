@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "mouvement + « planner » + « agent » + zone de marche + limites"
+role: "Garde un personnage sur la surface de déplacement"
 parent: "MovementAgent"
 categorie: "Déplacements"
 vtable: "0x146C15FB8"
@@ -9,12 +9,12 @@ vtable: "0x146C15FB8"
 
 Système : [[Déplacements et téléportation]] · Catégorie : [[Classes - Déplacements]]
 
-mouvement + « planner » + « agent » + zone de marche + limites
+Garde un personnage sur la surface de déplacement.
 
 - Vtable IDA : `0x146C15FB8`
 - Vtable Cheat Engine : `Project76Profile.exe+6C15FB8`
 - Fonctions dans la vtable : environ 15
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

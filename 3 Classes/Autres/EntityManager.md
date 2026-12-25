@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« entity » + gestion"
+role: "Gère les objets partagés par le réseau"
 parent: "BSTSingletonSDM<EntityManager>"
 categorie: "Autres"
 vtable: "0x145E5EA88"
@@ -9,12 +9,12 @@ vtable: "0x145E5EA88"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« entity » + gestion
+Gère les objets partagés par le réseau.
 
 - Vtable IDA : `0x145E5EA88`
 - Vtable Cheat Engine : `Project76Profile.exe+5E5EA88`
 - Fonctions dans la vtable : environ 1
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

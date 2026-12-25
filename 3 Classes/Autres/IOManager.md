@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« io » + gestion"
+role: "Charge les fichiers sans bloquer le jeu"
 parent: "modèle C++"
 categorie: "Autres"
 vtable: "0x146A2DAE0"
@@ -9,12 +9,12 @@ vtable: "0x146A2DAE0"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« io » + gestion
+Charge les fichiers sans bloquer le jeu.
 
 - Vtable IDA : `0x146A2DAE0`
 - Vtable Cheat Engine : `Project76Profile.exe+6A2DAE0`
 - Fonctions dans la vtable : environ 1
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

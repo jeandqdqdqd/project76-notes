@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "journal + sortie"
+role: "Écrit les messages du jeu dans un fichier, la console ou le réseau"
 categorie: "Autres"
 vtable: "0x145E62510"
 aliases: ["logging::LogOutput"]
@@ -9,12 +9,12 @@ aliases: ["logging::LogOutput"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-journal + sortie
+Écrit les messages du jeu dans un fichier, la console ou le réseau.
 
 - Vtable IDA : `0x145E62510`
 - Vtable Cheat Engine : `Project76Profile.exe+5E62510`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

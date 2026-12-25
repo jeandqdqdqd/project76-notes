@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "tête + suivi + arrêt + gestion"
+role: "Réagit à : le regard qui suit une cible, activé ou coupé"
 parent: "IHandlerFunctor<Actor>"
 categorie: "Autres"
 vtable: "0x1464E2888"
@@ -9,12 +9,12 @@ vtable: "0x1464E2888"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-tête + suivi + arrêt + gestion
+Réagit à : le regard qui suit une cible, activé ou coupé.
 
 - Vtable IDA : `0x1464E2888`
 - Vtable Cheat Engine : `Project76Profile.exe+64E2888`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "donnée ajoutée + modification + rang"
+role: "Donnée ajoutée à un objet : son rang"
 parent: "BSExtraData"
 categorie: "Données ajoutées (Extra)"
 vtable: "0x145E9B630"
@@ -9,12 +9,12 @@ vtable: "0x145E9B630"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - Données ajoutées (Extra)]]
 
-donnée ajoutée + modification + rang
+Donnée ajoutée à un objet : son rang.
 
 - Vtable IDA : `0x145E9B630`
 - Vtable Cheat Engine : `Project76Profile.exe+5E9B630`
 - Fonctions dans la vtable : environ 8
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

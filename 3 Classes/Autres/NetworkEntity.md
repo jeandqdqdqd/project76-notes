@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "réseau + « entity »"
+role: "Un objet partagé par le réseau"
 parent: "net::Entity"
 categorie: "Autres"
 vtable: "0x1463DC738"
@@ -9,12 +9,12 @@ vtable: "0x1463DC738"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-réseau + « entity »
+Un objet partagé par le réseau.
 
 - Vtable IDA : `0x1463DC738`
 - Vtable Cheat Engine : `Project76Profile.exe+63DC738`
 - Fonctions dans la vtable : environ 12
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

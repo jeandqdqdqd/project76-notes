@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« eligible » + niveau + composant"
+role: "Les niveaux permis pour un contenu"
 parent: "BaseFormComponent"
 categorie: "Autres"
 vtable: "0x145E74FA8"
@@ -9,12 +9,12 @@ vtable: "0x145E74FA8"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« eligible » + niveau + composant
+Les niveaux permis pour un contenu.
 
 - Vtable IDA : `0x145E74FA8`
 - Vtable Cheat Engine : `Project76Profile.exe+5E74FA8`
 - Fonctions dans la vtable : environ 9
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

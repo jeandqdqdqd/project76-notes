@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "vol + action + gestion"
+role: "Réagit à : une action en vol"
 parent: "IHandlerFunctor<Actor>"
 categorie: "Déplacements"
 vtable: "0x1464E29A8"
@@ -9,12 +9,12 @@ vtable: "0x1464E29A8"
 
 Système : [[Déplacements et téléportation]] · Catégorie : [[Classes - Déplacements]]
 
-vol + action + gestion
+Réagit à : une action en vol.
 
 - Vtable IDA : `0x1464E29A8`
 - Vtable Cheat Engine : `Project76Profile.exe+64E29A8`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

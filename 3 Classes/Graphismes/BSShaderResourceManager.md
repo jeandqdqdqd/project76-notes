@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "shader graphique + ressource + gestion"
+role: "Un shader, ou ses réglages d'affichage"
 parent: "IRendererResourceManager"
 categorie: "Graphismes"
 vtable: "0x146CA74B0"
@@ -9,12 +9,12 @@ vtable: "0x146CA74B0"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-shader graphique + ressource + gestion
+Un shader, ou ses réglages d'affichage.
 
 - Vtable IDA : `0x146CA74B0`
 - Vtable Cheat Engine : `Project76Profile.exe+6CA74B0`
 - Fonctions dans la vtable : environ 55
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

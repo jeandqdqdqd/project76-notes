@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« hot » + « loader »"
+role: "Recharge des fichiers pendant que le jeu tourne"
 parent: "BSTEventSink<BGSOnPlayerConnectionChangeEvent>"
 categorie: "Autres"
 vtable: "0x145E416A8"
@@ -9,12 +9,12 @@ vtable: "0x145E416A8"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« hot » + « loader »
+Recharge des fichiers pendant que le jeu tourne.
 
 - Vtable IDA : `0x145E416A8`
 - Vtable Cheat Engine : `Project76Profile.exe+5E416A8`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

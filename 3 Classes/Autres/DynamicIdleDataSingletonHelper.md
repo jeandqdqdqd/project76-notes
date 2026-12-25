@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "dynamique + inactivité + données + « singleton » + aide"
+role: "Une partie du système d'animation"
 parent: "BSTSingletonSDM<DynamicIdleDataSingletonHelper>"
 categorie: "Autres"
 vtable: "0x145E4FD58"
@@ -9,12 +9,12 @@ vtable: "0x145E4FD58"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-dynamique + inactivité + données + « singleton » + aide
+Une partie du système d'animation.
 
 - Vtable IDA : `0x145E4FD58`
 - Vtable Cheat Engine : `Project76Profile.exe+5E4FD58`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

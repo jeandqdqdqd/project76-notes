@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "éclairage (Enlighten) + modèle 3D + « simp » + sortie"
+role: "Une partie d'Enlighten, qui calcule la lumière indirecte"
 parent: "Geo::IGeoSerialisable"
 categorie: "Autres"
 vtable: "0x146D2FCA0"
@@ -10,12 +10,12 @@ aliases: ["Enlighten::IMeshSimpOutput"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-éclairage (Enlighten) + modèle 3D + « simp » + sortie
+Une partie d'Enlighten, qui calcule la lumière indirecte.
 
 - Vtable IDA : `0x146D2FCA0`
 - Vtable Cheat Engine : `Project76Profile.exe+6D2FCA0`
 - Fonctions dans la vtable : environ 27
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

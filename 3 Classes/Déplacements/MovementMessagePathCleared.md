@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "mouvement + message + chemin + « cleared »"
+role: "Prévient d'un changement de chemin : nouveau, fini ou raté"
 parent: "MovementMessagePathEvent"
 categorie: "Déplacements"
 vtable: "0x146C1B128"
@@ -9,12 +9,12 @@ vtable: "0x146C1B128"
 
 Système : [[Déplacements et téléportation]] · Catégorie : [[Classes - Déplacements]]
 
-mouvement + message + chemin + « cleared »
+Prévient d'un changement de chemin : nouveau, fini ou raté.
 
 - Vtable IDA : `0x146C1B128`
 - Vtable Cheat Engine : `Project76Profile.exe+6C1B128`
 - Fonctions dans la vtable : environ 7
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

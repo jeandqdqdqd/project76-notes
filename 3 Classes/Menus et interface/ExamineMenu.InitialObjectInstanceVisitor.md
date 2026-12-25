@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« examine » + menu + initial + objet + en cours + parcours"
+role: "Prépare l'objet montré à l'établi"
 categorie: "Menus et interface"
 vtable: "0x14632FBB0"
 aliases: ["ExamineMenu::InitialObjectInstanceVisitor"]
@@ -9,12 +9,12 @@ aliases: ["ExamineMenu::InitialObjectInstanceVisitor"]
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Menus et interface]]
 
-« examine » + menu + initial + objet + en cours + parcours
+Prépare l'objet montré à l'établi.
 
 - Vtable IDA : `0x14632FBB0`
 - Vtable Cheat Engine : `Project76Profile.exe+632FBB0`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

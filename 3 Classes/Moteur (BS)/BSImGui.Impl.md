@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« im » + interface + « impl »"
+role: "Une fenêtre de test des développeurs (ImGui)"
 parent: "BSInputEventSingleUser"
 categorie: "Moteur (BS)"
 vtable: "0x146A2F118"
@@ -10,12 +10,12 @@ aliases: ["BSImGui::Impl"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Moteur (BS)]]
 
-« im » + interface + « impl »
+Une fenêtre de test des développeurs (ImGui).
 
 - Vtable IDA : `0x146A2F118`
 - Vtable Cheat Engine : `Project76Profile.exe+6A2F118`
 - Fonctions dans la vtable : environ 1
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

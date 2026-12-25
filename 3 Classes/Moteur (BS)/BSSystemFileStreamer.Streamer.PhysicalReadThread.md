@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "système + fichier + « streamer » + physique + « read » + fil d'exécution"
+role: "Lit ou écrit des fichiers"
 parent: "BSSystemFileStreamer::Streamer::StreamerThread"
 categorie: "Moteur (BS)"
 vtable: "0x146CAC750"
@@ -10,12 +10,12 @@ aliases: ["BSSystemFileStreamer::Streamer::PhysicalReadThread"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Moteur (BS)]]
 
-système + fichier + « streamer » + physique + « read » + fil d'exécution
+Lit ou écrit des fichiers.
 
 - Vtable IDA : `0x146CAC750`
 - Vtable Cheat Engine : `Project76Profile.exe+6CAC750`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

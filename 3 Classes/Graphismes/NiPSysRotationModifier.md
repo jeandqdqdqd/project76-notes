@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« sys » + rotation + modificateur"
+role: "Fait tourner les particules"
 parent: "NiPSysModifier"
 categorie: "Graphismes"
 vtable: "0x146CE9F60"
@@ -9,12 +9,12 @@ vtable: "0x146CE9F60"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-« sys » + rotation + modificateur
+Fait tourner les particules.
 
 - Vtable IDA : `0x146CE9F60`
 - Vtable Cheat Engine : `Project76Profile.exe+6CE9F60`
 - Fonctions dans la vtable : environ 51
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

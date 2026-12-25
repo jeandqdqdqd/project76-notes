@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "test/débogage + texte + « caching »"
+role: "Page de test à l'écran : les caches"
 parent: "IDebugTextPage"
 categorie: "Autres"
 vtable: "0x146205270"
@@ -9,12 +9,12 @@ vtable: "0x146205270"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-test/débogage + texte + « caching »
+Page de test à l'écran : les caches.
 
 - Vtable IDA : `0x146205270`
 - Vtable Cheat Engine : `Project76Profile.exe+6205270`
 - Fonctions dans la vtable : environ 4
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

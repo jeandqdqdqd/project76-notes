@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "affichage tête haute + « meter »"
+role: "Affichage en jeu : une jauge"
 parent: "HUDMeterBase"
 categorie: "Menus et interface"
 vtable: "0x146306A70"
@@ -9,12 +9,12 @@ vtable: "0x146306A70"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Menus et interface]]
 
-affichage tête haute + « meter »
+Affichage en jeu : une jauge.
 
 - Vtable IDA : `0x146306A70`
 - Vtable Cheat Engine : `Project76Profile.exe+6306A70`
 - Fonctions dans la vtable : environ 11
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

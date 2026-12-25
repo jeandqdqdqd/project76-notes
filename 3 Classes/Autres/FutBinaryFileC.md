@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« fut » + « binary » + fichier"
+role: "Un fichier de mouvements de visage (FaceGen) (supposé)"
 categorie: "Autres"
 vtable: "0x14613C478"
 ---
@@ -8,12 +8,12 @@ vtable: "0x14613C478"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« fut » + « binary » + fichier
+Un fichier de mouvements de visage (FaceGen) (supposé).
 
 - Vtable IDA : `0x14613C478`
 - Vtable Cheat Engine : `Project76Profile.exe+613C478`
 - Fonctions dans la vtable : environ 12
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

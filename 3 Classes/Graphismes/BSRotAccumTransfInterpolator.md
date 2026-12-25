@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "rotation + « accum » + « transf » + « interpolator »"
+role: "Anime une partie d'un modèle"
 parent: "NiTransformInterpolator"
 categorie: "Graphismes"
 vtable: "0x146CC35F0"
@@ -9,12 +9,12 @@ vtable: "0x146CC35F0"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-rotation + « accum » + « transf » + « interpolator »
+Anime une partie d'un modèle.
 
 - Vtable IDA : `0x146CC35F0`
 - Vtable Cheat Engine : `Project76Profile.exe+6CC35F0`
 - Fonctions dans la vtable : environ 74
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "combat + partagé + objet"
+role: "Les informations partagées par l'IA pendant un combat"
 parent: "CombatObjectT<CombatSharedObject>"
 categorie: "Combat et armes"
 vtable: "0x1461C6038"
@@ -9,12 +9,12 @@ vtable: "0x1461C6038"
 
 Système : [[Combat et armes]] · Catégorie : [[Classes - Combat et armes]]
 
-combat + partagé + objet
+Les informations partagées par l'IA pendant un combat.
 
 - Vtable IDA : `0x1461C6038`
 - Vtable Cheat Engine : `Project76Profile.exe+61C6038`
 - Fonctions dans la vtable : environ 5
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

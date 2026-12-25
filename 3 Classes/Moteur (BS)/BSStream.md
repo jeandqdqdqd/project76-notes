@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "flux"
+role: "Lit ou écrit des fichiers"
 parent: "NiStream"
 categorie: "Moteur (BS)"
 vtable: "0x145FF97A0"
@@ -9,12 +9,12 @@ vtable: "0x145FF97A0"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Moteur (BS)]]
 
-flux
+Lit ou écrit des fichiers.
 
 - Vtable IDA : `0x145FF97A0`
 - Vtable Cheat Engine : `Project76Profile.exe+5FF97A0`
 - Fonctions dans la vtable : environ 23
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

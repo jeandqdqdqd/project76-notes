@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« absorb » + effet"
+role: "Effet magique : prend de la vie ou une statistique à la cible"
 parent: "ValueModifierEffect"
 categorie: "Effets et atouts"
 vtable: "0x14636EE70"
@@ -9,12 +9,12 @@ vtable: "0x14636EE70"
 
 Système : [[Perks, magie et effets]] · Catégorie : [[Classes - Effets et atouts]]
 
-« absorb » + effet
+Effet magique : prend de la vie ou une statistique à la cible.
 
 - Vtable IDA : `0x14636EE70`
 - Vtable Cheat Engine : `Project76Profile.exe+636EE70`
 - Fonctions dans la vtable : environ 37
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

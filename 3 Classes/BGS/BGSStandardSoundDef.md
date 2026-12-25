@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "standard + son + définition"
+role: "La description d'un son : fichiers, volume, hauteur (SNDR)"
 parent: "BGSSoundDescriptor"
 categorie: "BGS"
 vtable: "0x145FE0518"
@@ -9,12 +9,12 @@ vtable: "0x145FE0518"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-standard + son + définition
+La description d'un son : fichiers, volume, hauteur (SNDR).
 
 - Vtable IDA : `0x145FE0518`
 - Vtable Cheat Engine : `Project76Profile.exe+5FE0518`
 - Fonctions dans la vtable : environ 15
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

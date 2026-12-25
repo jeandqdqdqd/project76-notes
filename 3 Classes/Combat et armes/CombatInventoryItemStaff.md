@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "combat + inventaire + objet + « staff »"
+role: "Un objet que le PNJ peut choisir en combat : arme, grenade, soin"
 parent: "CombatInventoryItemMagic"
 categorie: "Combat et armes"
 vtable: "0x14651A740"
@@ -9,12 +9,12 @@ vtable: "0x14651A740"
 
 Système : [[Combat et armes]] · Catégorie : [[Classes - Combat et armes]]
 
-combat + inventaire + objet + « staff »
+Un objet que le PNJ peut choisir en combat : arme, grenade, soin.
 
 - Vtable IDA : `0x14651A740`
 - Vtable Cheat Engine : `Project76Profile.exe+651A740`
 - Fonctions dans la vtable : environ 24
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

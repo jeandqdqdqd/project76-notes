@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "performance + « metric » + gestion"
+role: "Mesure les performances"
 parent: "BSInputEventUser"
 categorie: "Autres"
 vtable: "0x146587300"
@@ -9,12 +9,12 @@ vtable: "0x146587300"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-performance + « metric » + gestion
+Mesure les performances.
 
 - Vtable IDA : `0x146587300`
 - Vtable Cheat Engine : `Project76Profile.exe+6587300`
 - Fonctions dans la vtable : environ 9
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

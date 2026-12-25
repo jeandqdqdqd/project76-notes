@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "social + notification + « shown »"
+role: "Action de l'interface : signaler une notification sociale montrée ou cachée"
 parent: "TUIEventDispatcher<SocialNotification_Shown>"
 categorie: "Autres"
 vtable: "0x1462D5998"
@@ -9,12 +9,12 @@ vtable: "0x1462D5998"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-social + notification + « shown »
+Action de l'interface : signaler une notification sociale montrée ou cachée.
 
 - Vtable IDA : `0x1462D5998`
 - Vtable Cheat Engine : `Project76Profile.exe+62D5998`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

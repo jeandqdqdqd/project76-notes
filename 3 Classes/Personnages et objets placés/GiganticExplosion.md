@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« gigantic » + explosion"
+role: "Une très grande explosion, sans doute nucléaire (supposé)"
 parent: "Explosion"
 categorie: "Personnages et objets placés"
 vtable: "0x1464EF7F8"
@@ -9,12 +9,12 @@ vtable: "0x1464EF7F8"
 
 Système : [[PNJ et IA]] · Catégorie : [[Classes - Personnages et objets placés]]
 
-« gigantic » + explosion
+Une très grande explosion, sans doute nucléaire (supposé).
 
 - Vtable IDA : `0x1464EF7F8`
 - Vtable Cheat Engine : `Project76Profile.exe+64EF7F8`
 - Fonctions dans la vtable : environ 268
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

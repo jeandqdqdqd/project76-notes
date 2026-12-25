@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« strip » + « sys » + données"
+role: "Affiche les particules en ruban"
 parent: "NiPSysData"
 categorie: "Graphismes"
 vtable: "0x146CDEFE0"
@@ -9,12 +9,12 @@ vtable: "0x146CDEFE0"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-« strip » + « sys » + données
+Affiche les particules en ruban.
 
 - Vtable IDA : `0x146CDEFE0`
 - Vtable Cheat Engine : `Project76Profile.exe+6CDEFE0`
 - Fonctions dans la vtable : environ 52
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

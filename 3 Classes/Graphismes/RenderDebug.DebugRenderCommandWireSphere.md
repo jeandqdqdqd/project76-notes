@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "rendu graphique + test/débogage + commande + « wire » + sphère"
+role: "Aide les développeurs à tester le jeu"
 parent: "RenderDebug::DebugRenderCommandTimedGeo"
 categorie: "Graphismes"
 vtable: "0x1464AD1B0"
@@ -10,12 +10,12 @@ aliases: ["RenderDebug::DebugRenderCommandWireSphere"]
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-rendu graphique + test/débogage + commande + « wire » + sphère
+Aide les développeurs à tester le jeu.
 
 - Vtable IDA : `0x1464AD1B0`
 - Vtable Cheat Engine : `Project76Profile.exe+64AD1B0`
 - Fonctions dans la vtable : environ 4
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

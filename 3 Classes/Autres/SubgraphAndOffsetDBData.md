@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« subgraph » + et + décalage + « db » + données"
+role: "Des données d'animation chargées"
 parent: "BSAnimationDBData"
 categorie: "Autres"
 vtable: "0x14691EF80"
@@ -9,12 +9,12 @@ vtable: "0x14691EF80"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« subgraph » + et + décalage + « db » + données
+Des données d'animation chargées.
 
 - Vtable IDA : `0x14691EF80`
 - Vtable Cheat Engine : `Project76Profile.exe+691EF80`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

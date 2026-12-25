@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« scaleform » + image + « loader » + texture"
+role: "Relie un menu Scaleform au jeu"
 parent: "Scaleform::Render::TextureImage"
 categorie: "Graphismes"
 vtable: "0x146A581C8"
@@ -10,12 +10,12 @@ aliases: ["BSScaleformImageLoader::BSTextureImage"]
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-« scaleform » + image + « loader » + texture
+Relie un menu Scaleform au jeu.
 
 - Vtable IDA : `0x146A581C8`
 - Vtable Cheat Engine : `Project76Profile.exe+6A581C8`
 - Fonctions dans la vtable : environ 29
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

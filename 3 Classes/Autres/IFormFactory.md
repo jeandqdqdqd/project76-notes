@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "fiche + fabrique"
+role: "Crée les fiches du jeu selon leur type"
 categorie: "Autres"
 vtable: "0x145E783D0"
 ---
@@ -8,12 +8,12 @@ vtable: "0x145E783D0"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-fiche + fabrique
+Crée les fiches du jeu selon leur type.
 
 - Vtable IDA : `0x145E783D0`
 - Vtable Cheat Engine : `Project76Profile.exe+5E783D0`
 - Fonctions dans la vtable : environ 8
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

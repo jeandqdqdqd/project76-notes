@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "réglages + interface + données + modèle"
+role: "Données envoyées au menu : les réglages"
 parent: "BSTSingletonSDM<SettingsUIDataModel>"
 categorie: "Menus et interface"
 vtable: "0x1462CBB30"
@@ -9,12 +9,12 @@ vtable: "0x1462CBB30"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Menus et interface]]
 
-réglages + interface + données + modèle
+Données envoyées au menu : les réglages.
 
 - Vtable IDA : `0x1462CBB30`
 - Vtable Cheat Engine : `Project76Profile.exe+62CBB30`
 - Fonctions dans la vtable : environ 5
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

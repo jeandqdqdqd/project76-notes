@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "membre + « ik » + modificateur + « utility » + lancer + information"
+role: "Ajuste des os : pieds, mains, regard"
 parent: "BSLimbIKModifierCastInfo"
 categorie: "Moteur (BS)"
 vtable: "0x146197B20"
@@ -9,12 +9,12 @@ vtable: "0x146197B20"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Moteur (BS)]]
 
-membre + « ik » + modificateur + « utility » + lancer + information
+Ajuste des os : pieds, mains, regard.
 
 - Vtable IDA : `0x146197B20`
 - Vtable Cheat Engine : `Project76Profile.exe+6197B20`
 - Fonctions dans la vtable : environ 1
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

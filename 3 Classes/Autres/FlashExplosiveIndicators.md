@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "flash + explosif + « indicators »"
+role: "Affichage en jeu : les grenades proches"
 parent: "HUDComponentBase"
 categorie: "Autres"
 vtable: "0x1463344C0"
@@ -9,12 +9,12 @@ vtable: "0x1463344C0"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-flash + explosif + « indicators »
+Affichage en jeu : les grenades proches.
 
 - Vtable IDA : `0x1463344C0`
 - Vtable Cheat Engine : `Project76Profile.exe+63344C0`
 - Fonctions dans la vtable : environ 8
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

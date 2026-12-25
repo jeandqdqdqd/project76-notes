@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "image + espace + effet + est + « histogram » + « visualize »"
+role: "Effet d'image : la mesure de la luminosité de l'image"
 parent: "ImageSpaceEffect"
 categorie: "Effets et atouts"
 vtable: "0x146CA1728"
@@ -9,12 +9,12 @@ vtable: "0x146CA1728"
 
 Système : [[Perks, magie et effets]] · Catégorie : [[Classes - Effets et atouts]]
 
-image + espace + effet + est + « histogram » + « visualize »
+Effet d'image : la mesure de la luminosité de l'image.
 
 - Vtable IDA : `0x146CA1728`
 - Vtable Cheat Engine : `Project76Profile.exe+6CA1728`
 - Fonctions dans la vtable : environ 6
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

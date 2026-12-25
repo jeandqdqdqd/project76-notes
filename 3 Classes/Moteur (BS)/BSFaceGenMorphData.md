@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "visage + génération + déformation + données"
+role: "Construit ou anime le visage d'un personnage"
 parent: "NiRefObject"
 categorie: "Moteur (BS)"
 vtable: "0x1461400D8"
@@ -9,12 +9,12 @@ vtable: "0x1461400D8"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Moteur (BS)]]
 
-visage + génération + déformation + données
+Construit ou anime le visage d'un personnage.
 
 - Vtable IDA : `0x1461400D8`
 - Vtable Cheat Engine : `Project76Profile.exe+61400D8`
 - Fonctions dans la vtable : environ 30
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "magie/effets + cible"
+role: "Ce qui peut recevoir un effet"
 categorie: "Effets et atouts"
 vtable: "0x146376E38"
 ---
@@ -8,12 +8,12 @@ vtable: "0x146376E38"
 
 Système : [[Perks, magie et effets]] · Catégorie : [[Classes - Effets et atouts]]
 
-magie/effets + cible
+Ce qui peut recevoir un effet.
 
 - Vtable IDA : `0x146376E38`
 - Vtable Cheat Engine : `Project76Profile.exe+6376E38`
 - Fonctions dans la vtable : environ 17
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "Pip-Boy + données + groupe"
+role: "Transporte des données entre le jeu et les menus"
 parent: "BSTEventSource<PipboyValueChangedEvent>"
 categorie: "Pip-Boy"
 vtable: "0x146364D20"
@@ -9,12 +9,12 @@ vtable: "0x146364D20"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Pip-Boy]]
 
-Pip-Boy + données + groupe
+Transporte des données entre le jeu et les menus.
 
 - Vtable IDA : `0x146364D20`
 - Vtable Cheat Engine : `Project76Profile.exe+6364D20`
 - Fonctions dans la vtable : environ 5
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

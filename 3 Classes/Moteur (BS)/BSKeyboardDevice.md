@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« keyboard » + « device »"
+role: "Lit les commandes : clavier, souris ou manette"
 parent: "BSInputDevice"
 categorie: "Moteur (BS)"
 vtable: "0x14694CC20"
@@ -9,12 +9,12 @@ vtable: "0x14694CC20"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Moteur (BS)]]
 
-« keyboard » + « device »
+Lit les commandes : clavier, souris ou manette.
 
 - Vtable IDA : `0x14694CC20`
 - Vtable Cheat Engine : `Project76Profile.exe+694CC20`
 - Fonctions dans la vtable : environ 7
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

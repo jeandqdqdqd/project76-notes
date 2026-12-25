@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "réseau + interne + « auth » + « stub » + supprimer + composant"
+role: "La base des objets partagés par le réseau"
 parent: "net::InternalAuthComponent"
 categorie: "Autres"
 vtable: "0x146D00E50"
@@ -10,12 +10,12 @@ aliases: ["net::InternalAuthStubDeleteComponent"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-réseau + interne + « auth » + « stub » + supprimer + composant
+La base des objets partagés par le réseau.
 
 - Vtable IDA : `0x146D00E50`
 - Vtable Cheat Engine : `Project76Profile.exe+6D00E50`
 - Fonctions dans la vtable : environ 1
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

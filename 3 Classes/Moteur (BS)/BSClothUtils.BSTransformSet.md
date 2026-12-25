@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "tissu + outils + « transform » + définir"
+role: "Gère les tissus en jeu"
 parent: "hclTransformSet"
 categorie: "Moteur (BS)"
 vtable: "0x14696C7C0"
@@ -10,12 +10,12 @@ aliases: ["BSClothUtils::BSTransformSet"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Moteur (BS)]]
 
-tissu + outils + « transform » + définir
+Gère les tissus en jeu.
 
 - Vtable IDA : `0x14696C7C0`
 - Vtable Cheat Engine : `Project76Profile.exe+696C7C0`
 - Fonctions dans la vtable : environ 6
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

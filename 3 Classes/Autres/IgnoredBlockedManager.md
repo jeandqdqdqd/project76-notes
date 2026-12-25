@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« ignored » + bloqué + gestion"
+role: "Gère les joueurs ignorés ou bloqués"
 parent: "BSTSingletonSDM<IgnoredBlockedManager>"
 categorie: "Autres"
 vtable: "0x146617F90"
@@ -9,12 +9,12 @@ vtable: "0x146617F90"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« ignored » + bloqué + gestion
+Gère les joueurs ignorés ou bloqués.
 
 - Vtable IDA : `0x146617F90`
 - Vtable Cheat Engine : `Project76Profile.exe+6617F90`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

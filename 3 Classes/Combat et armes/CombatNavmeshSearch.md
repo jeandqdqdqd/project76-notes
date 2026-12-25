@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "combat + zone de marche + recherche"
+role: "Cherche une position de combat"
 parent: "modèle C++"
 categorie: "Combat et armes"
 vtable: "0x146558E60"
@@ -9,12 +9,12 @@ vtable: "0x146558E60"
 
 Système : [[Combat et armes]] · Catégorie : [[Classes - Combat et armes]]
 
-combat + zone de marche + recherche
+Cherche une position de combat.
 
 - Vtable IDA : `0x146558E60`
 - Vtable Cheat Engine : `Project76Profile.exe+6558E60`
 - Fonctions dans la vtable : environ 10
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

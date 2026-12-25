@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« geo » + « ansi » + « allocator »"
+role: "Un outil de base d'Enlighten, la lumière indirecte : mémoire, fichiers, textures"
 parent: "Geo::MemoryAllocator"
 categorie: "Autres"
 vtable: "0x146D36480"
@@ -10,12 +10,12 @@ aliases: ["Geo::AnsiAllocator"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« geo » + « ansi » + « allocator »
+Un outil de base d'Enlighten, la lumière indirecte : mémoire, fichiers, textures.
 
 - Vtable IDA : `0x146D36480`
 - Vtable Cheat Engine : `Project76Profile.exe+6D36480`
 - Fonctions dans la vtable : environ 9
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

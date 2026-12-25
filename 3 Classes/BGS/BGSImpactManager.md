@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "impact + gestion"
+role: "L'effet d'un impact selon la matière (IPCT, IPDS)"
 parent: "BSTEventSink<BGSFootstepEvent>"
 categorie: "BGS"
 vtable: "0x14648C720"
@@ -9,12 +9,12 @@ vtable: "0x14648C720"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-impact + gestion
+L'effet d'un impact selon la matière (IPCT, IPDS).
 
 - Vtable IDA : `0x14648C720`
 - Vtable Cheat Engine : `Project76Profile.exe+648C720`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

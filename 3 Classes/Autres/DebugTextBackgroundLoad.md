@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "test/débogage + texte + arrière-plan + chargement"
+role: "Page de test à l'écran : les chargements en arrière-plan"
 parent: "IDebugTextPage"
 categorie: "Autres"
 vtable: "0x146204F08"
@@ -9,12 +9,12 @@ vtable: "0x146204F08"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-test/débogage + texte + arrière-plan + chargement
+Page de test à l'écran : les chargements en arrière-plan.
 
 - Vtable IDA : `0x146204F08`
 - Vtable Cheat Engine : `Project76Profile.exe+6204F08`
 - Fonctions dans la vtable : environ 4
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

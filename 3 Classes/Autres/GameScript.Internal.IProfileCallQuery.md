@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "jeu + script + interne + profil + « call » + requête"
+role: "Aide à tester les scripts Papyrus"
 categorie: "Autres"
 vtable: "0x1465B68C0"
 aliases: ["GameScript::Internal::IProfileCallQuery"]
@@ -9,12 +9,12 @@ aliases: ["GameScript::Internal::IProfileCallQuery"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-jeu + script + interne + profil + « call » + requête
+Aide à tester les scripts Papyrus.
 
 - Vtable IDA : `0x1465B68C0`
 - Vtable Cheat Engine : `Project76Profile.exe+65B68C0`
 - Fonctions dans la vtable : environ 4
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

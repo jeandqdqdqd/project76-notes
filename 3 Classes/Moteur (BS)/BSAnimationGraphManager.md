@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "animation + graphe + gestion"
+role: "Fait jouer les animations d'un personnage"
 parent: "BSTEventSink<BSAnimationGraphEvent>"
 categorie: "Moteur (BS)"
 vtable: "0x14691D018"
@@ -9,12 +9,12 @@ vtable: "0x14691D018"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Moteur (BS)]]
 
-animation + graphe + gestion
+Fait jouer les animations d'un personnage.
 
 - Vtable IDA : `0x14691D018`
 - Vtable Cheat Engine : `Project76Profile.exe+691D018`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« activator » + écoute"
+role: "Gère l'action proposée sur l'objet visé"
 parent: "IMultiActivateUser"
 categorie: "Autres"
 vtable: "0x14633EED0"
@@ -9,12 +9,12 @@ vtable: "0x14633EED0"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« activator » + écoute
+Gère l'action proposée sur l'objet visé.
 
 - Vtable IDA : `0x14633EED0`
 - Vtable Cheat Engine : `Project76Profile.exe+633EED0`
 - Fonctions dans la vtable : environ 6
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

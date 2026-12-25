@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« imagespace » + shader graphique + est + « histogram » + « read » + « cs »"
+role: "Effet d'image : la mesure de la luminosité de l'image"
 parent: "BSImagespaceShaderCompute"
 categorie: "Graphismes"
 vtable: "0x146CA4920"
@@ -9,12 +9,12 @@ vtable: "0x146CA4920"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-« imagespace » + shader graphique + est + « histogram » + « read » + « cs »
+Effet d'image : la mesure de la luminosité de l'image.
 
 - Vtable IDA : `0x146CA4920`
 - Vtable Cheat Engine : `Project76Profile.exe+6CA4920`
 - Fonctions dans la vtable : environ 17
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

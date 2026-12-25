@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« cp » + récompense + inspecter + « payload »"
+role: "Les données jointes à une action de l'interface"
 parent: "IUIDataPayload"
 categorie: "Autres"
 vtable: "0x146253728"
@@ -9,12 +9,12 @@ vtable: "0x146253728"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« cp » + récompense + inspecter + « payload »
+Les données jointes à une action de l'interface.
 
 - Vtable IDA : `0x146253728`
 - Vtable Cheat Engine : `Project76Profile.exe+6253728`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

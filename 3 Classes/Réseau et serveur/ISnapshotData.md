@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "état envoyé au réseau + données"
+role: "Réseau : une partie de l'état d'un objet, envoyée par le serveur"
 categorie: "Réseau et serveur"
 vtable: "0x145EA5110"
 ---
@@ -8,12 +8,12 @@ vtable: "0x145EA5110"
 
 Système : [[Réseau et serveur]] · Catégorie : [[Classes - Réseau et serveur]]
 
-état envoyé au réseau + données
+Réseau : une partie de l'état d'un objet, envoyée par le serveur.
 
 - Vtable IDA : `0x145EA5110`
 - Vtable Cheat Engine : `Project76Profile.exe+5EA5110`
 - Fonctions dans la vtable : environ 1
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

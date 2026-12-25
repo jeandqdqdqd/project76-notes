@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "mouvement + jouer + inactivité + résultat"
+role: "Choisit une animation adaptée au déplacement"
 categorie: "Déplacements"
 vtable: "0x146C07138"
 ---
@@ -8,12 +8,12 @@ vtable: "0x146C07138"
 
 Système : [[Déplacements et téléportation]] · Catégorie : [[Classes - Déplacements]]
 
-mouvement + jouer + inactivité + résultat
+Choisit une animation adaptée au déplacement.
 
 - Vtable IDA : `0x146C07138`
 - Vtable Cheat Engine : `Project76Profile.exe+6C07138`
 - Fonctions dans la vtable : environ 4
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

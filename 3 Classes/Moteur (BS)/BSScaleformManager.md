@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« scaleform » + gestion"
+role: "Fait tourner les menus Scaleform dans le jeu"
 parent: "BSTSingletonSDM<BSScaleformManager>"
 categorie: "Moteur (BS)"
 vtable: "0x146A537E8"
@@ -9,12 +9,12 @@ vtable: "0x146A537E8"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Moteur (BS)]]
 
-« scaleform » + gestion
+Fait tourner les menus Scaleform dans le jeu.
 
 - Vtable IDA : `0x146A537E8`
 - Vtable Cheat Engine : `Project76Profile.exe+6A537E8`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

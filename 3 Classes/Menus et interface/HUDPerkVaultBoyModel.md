@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "affichage tête haute + atout + Abri (Vault) + Boy + modèle"
+role: "Données envoyées au menu : l'image d'un atout qui s'active"
 parent: "BSTEventSink<HUDPerkVaultBoyData>"
 categorie: "Menus et interface"
 vtable: "0x146311338"
@@ -9,12 +9,12 @@ vtable: "0x146311338"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Menus et interface]]
 
-affichage tête haute + atout + Abri (Vault) + Boy + modèle
+Données envoyées au menu : l'image d'un atout qui s'active.
 
 - Vtable IDA : `0x146311338`
 - Vtable Cheat Engine : `Project76Profile.exe+6311338`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

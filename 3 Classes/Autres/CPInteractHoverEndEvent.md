@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« cp » + « interact » + survol + fin + événement"
+role: "Action de l'interface : regarder une récompense de saison"
 parent: "TUIEventDispatcher<CPInteractHoverEndEvent>"
 categorie: "Autres"
 vtable: "0x14624D320"
@@ -9,12 +9,12 @@ vtable: "0x14624D320"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« cp » + « interact » + survol + fin + événement
+Action de l'interface : regarder une récompense de saison.
 
 - Vtable IDA : `0x14624D320`
 - Vtable Cheat Engine : `Project76Profile.exe+624D320`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

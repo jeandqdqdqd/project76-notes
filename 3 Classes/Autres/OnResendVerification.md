@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "actif/sur + « resend » + « verification »"
+role: "Action de l'interface : renvoyer l'e-mail de vérification"
 parent: "TUIEventDispatcher<OnResendVerification>"
 categorie: "Autres"
 vtable: "0x1462C8AA8"
@@ -9,12 +9,12 @@ vtable: "0x1462C8AA8"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-actif/sur + « resend » + « verification »
+Action de l'interface : renvoyer l'e-mail de vérification.
 
 - Vtable IDA : `0x1462C8AA8`
 - Vtable Cheat Engine : `Project76Profile.exe+62C8AA8`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

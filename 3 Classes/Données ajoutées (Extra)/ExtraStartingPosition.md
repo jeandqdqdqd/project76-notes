@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "donnée ajoutée + départ + position"
+role: "Donnée ajoutée à un objet : sa position de départ"
 parent: "BSExtraData"
 categorie: "Données ajoutées (Extra)"
 vtable: "0x145E9A348"
@@ -9,12 +9,12 @@ vtable: "0x145E9A348"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - Données ajoutées (Extra)]]
 
-donnée ajoutée + départ + position
+Donnée ajoutée à un objet : sa position de départ.
 
 - Vtable IDA : `0x145E9A348`
 - Vtable Cheat Engine : `Project76Profile.exe+5E9A348`
 - Fonctions dans la vtable : environ 8
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

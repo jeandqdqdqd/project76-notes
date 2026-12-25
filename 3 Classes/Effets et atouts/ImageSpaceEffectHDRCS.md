@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "image + espace + effet + « hdrcs »"
+role: "Effet d'image : la gestion des fortes lumières (HDR)"
 parent: "ImageSpaceEffectLegacy"
 categorie: "Effets et atouts"
 vtable: "0x146CA3408"
@@ -9,12 +9,12 @@ vtable: "0x146CA3408"
 
 Système : [[Perks, magie et effets]] · Catégorie : [[Classes - Effets et atouts]]
 
-image + espace + effet + « hdrcs »
+Effet d'image : la gestion des fortes lumières (HDR).
 
 - Vtable IDA : `0x146CA3408`
 - Vtable Cheat Engine : `Project76Profile.exe+6CA3408`
 - Fonctions dans la vtable : environ 15
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

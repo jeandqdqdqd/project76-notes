@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "personnage + valeur + information"
+role: "La fiche d'une statistique de personnage (AVIF)"
 parent: "TESForm"
 categorie: "Autres fiches du jeu"
 vtable: "0x1461453E8"
@@ -9,12 +9,12 @@ vtable: "0x1461453E8"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - Autres fiches du jeu]]
 
-personnage + valeur + information
+La fiche d'une statistique de personnage (AVIF).
 
 - Vtable IDA : `0x1461453E8`
 - Vtable Cheat Engine : `Project76Profile.exe+61453E8`
 - Fonctions dans la vtable : environ 90
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

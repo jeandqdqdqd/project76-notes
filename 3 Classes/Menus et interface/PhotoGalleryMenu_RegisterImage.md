@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "photo + « gallery » + menu + « register » + image"
+role: "Action de l'interface : charger ou retirer une image"
 parent: "TUIEventDispatcher<PhotoGalleryMenu_RegisterImage>"
 categorie: "Menus et interface"
 vtable: "0x146346F88"
@@ -9,12 +9,12 @@ vtable: "0x146346F88"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Menus et interface]]
 
-photo + « gallery » + menu + « register » + image
+Action de l'interface : charger ou retirer une image.
 
 - Vtable IDA : `0x146346F88`
 - Vtable Cheat Engine : `Project76Profile.exe+6346F88`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

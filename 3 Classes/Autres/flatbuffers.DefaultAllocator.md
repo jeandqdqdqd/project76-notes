@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« flatbuffers » + par défaut + « allocator »"
+role: "Réserve de la mémoire pour le format d'échange FlatBuffers"
 parent: "flatbuffers::Allocator"
 categorie: "Autres"
 vtable: "0x146A4B4D0"
@@ -10,12 +10,12 @@ aliases: ["flatbuffers::DefaultAllocator"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« flatbuffers » + par défaut + « allocator »
+Réserve de la mémoire pour le format d'échange FlatBuffers.
 
 - Vtable IDA : `0x146A4B4D0`
 - Vtable Cheat Engine : `Project76Profile.exe+6A4B4D0`
 - Fonctions dans la vtable : environ 4
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

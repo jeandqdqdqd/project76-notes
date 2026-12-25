@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "dynamique + ligne"
+role: "Un maillage à afficher, ou ses données"
 parent: "BSLines"
 categorie: "Graphismes"
 vtable: "0x146CD4260"
@@ -9,12 +9,12 @@ vtable: "0x146CD4260"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-dynamique + ligne
+Un maillage à afficher, ou ses données.
 
 - Vtable IDA : `0x146CD4260`
 - Vtable Cheat Engine : `Project76Profile.exe+6CD4260`
 - Fonctions dans la vtable : environ 74
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

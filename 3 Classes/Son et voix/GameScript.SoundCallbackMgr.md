@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "jeu + script + son + rappel + « mgr »"
+role: "Relie les scripts Papyrus au jeu"
 parent: "modèle C++"
 categorie: "Son et voix"
 vtable: "0x1465B9640"
@@ -10,12 +10,12 @@ aliases: ["GameScript::SoundCallbackMgr"]
 
 Système : [[Son et voix]] · Catégorie : [[Classes - Son et voix]]
 
-jeu + script + son + rappel + « mgr »
+Relie les scripts Papyrus au jeu.
 
 - Vtable IDA : `0x1465B9640`
 - Vtable Cheat Engine : `Project76Profile.exe+65B9640`
 - Fonctions dans la vtable : environ 1
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

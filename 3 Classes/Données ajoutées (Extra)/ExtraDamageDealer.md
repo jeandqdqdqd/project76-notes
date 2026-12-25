@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "donnée ajoutée + dégâts + « dealer »"
+role: "Donnée ajoutée à un objet : qui lui a fait des dégâts"
 parent: "BSExtraData"
 categorie: "Données ajoutées (Extra)"
 vtable: "0x145EA5B38"
@@ -9,12 +9,12 @@ vtable: "0x145EA5B38"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - Données ajoutées (Extra)]]
 
-donnée ajoutée + dégâts + « dealer »
+Donnée ajoutée à un objet : qui lui a fait des dégâts.
 
 - Vtable IDA : `0x145EA5B38`
 - Vtable Cheat Engine : `Project76Profile.exe+5EA5B38`
 - Fonctions dans la vtable : environ 8
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

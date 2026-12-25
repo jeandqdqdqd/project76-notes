@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« multi » + activer + « user »"
+role: "Gère les objets qui proposent plusieurs actions"
 parent: "BSIntrusiveRefCounted"
 categorie: "Autres"
 vtable: "0x14633EC98"
@@ -9,12 +9,12 @@ vtable: "0x14633EC98"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« multi » + activer + « user »
+Gère les objets qui proposent plusieurs actions.
 
 - Vtable IDA : `0x14633EC98`
 - Vtable Cheat Engine : `Project76Profile.exe+633EC98`
 - Fonctions dans la vtable : environ 6
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

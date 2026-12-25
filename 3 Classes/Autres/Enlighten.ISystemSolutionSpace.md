@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "éclairage (Enlighten) + système + « solution » + espace"
+role: "Une partie d'Enlighten, qui calcule la lumière indirecte"
 parent: "Geo::IGeoReleasable"
 categorie: "Autres"
 vtable: "0x146D31540"
@@ -10,12 +10,12 @@ aliases: ["Enlighten::ISystemSolutionSpace"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-éclairage (Enlighten) + système + « solution » + espace
+Une partie d'Enlighten, qui calcule la lumière indirecte.
 
 - Vtable IDA : `0x146D31540`
 - Vtable Cheat Engine : `Project76Profile.exe+6D31540`
 - Fonctions dans la vtable : environ 6
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

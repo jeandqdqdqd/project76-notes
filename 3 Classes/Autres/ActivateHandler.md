@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "activer + gestion"
+role: "Réagit à : l'activation d'un objet"
 parent: "HeldStateHandler"
 categorie: "Autres"
 vtable: "0x1464D9098"
@@ -9,12 +9,12 @@ vtable: "0x1464D9098"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-activer + gestion
+Réagit à : l'activation d'un objet.
 
 - Vtable IDA : `0x1464D9098`
 - Vtable Cheat Engine : `Project76Profile.exe+64D9098`
 - Fonctions dans la vtable : environ 12
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

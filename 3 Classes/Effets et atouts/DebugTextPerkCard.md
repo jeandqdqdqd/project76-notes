@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "test/débogage + texte + atout + carte (atout)"
+role: "Page de test à l'écran : les cartes d'atout"
 parent: "IDebugTextPage"
 categorie: "Effets et atouts"
 vtable: "0x1461FEFB0"
@@ -9,12 +9,12 @@ vtable: "0x1461FEFB0"
 
 Système : [[Perks, magie et effets]] · Catégorie : [[Classes - Effets et atouts]]
 
-test/débogage + texte + atout + carte (atout)
+Page de test à l'écran : les cartes d'atout.
 
 - Vtable IDA : `0x1461FEFB0`
 - Vtable Cheat Engine : `Project76Profile.exe+61FEFB0`
 - Fonctions dans la vtable : environ 4
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

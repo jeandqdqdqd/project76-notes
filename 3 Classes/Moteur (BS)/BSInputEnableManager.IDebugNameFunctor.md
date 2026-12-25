@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "entrée + activer + gestion + test/débogage + nom + petite fonction"
+role: "Affiche des informations de test à l'écran"
 categorie: "Moteur (BS)"
 vtable: "0x145FAEA38"
 aliases: ["BSInputEnableManager::IDebugNameFunctor"]
@@ -9,12 +9,12 @@ aliases: ["BSInputEnableManager::IDebugNameFunctor"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Moteur (BS)]]
 
-entrée + activer + gestion + test/débogage + nom + petite fonction
+Affiche des informations de test à l'écran.
 
 - Vtable IDA : `0x145FAEA38`
 - Vtable Cheat Engine : `Project76Profile.exe+5FAEA38`
 - Fonctions dans la vtable : environ 1
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

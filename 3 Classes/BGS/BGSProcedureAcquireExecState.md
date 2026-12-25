@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "comportement d'IA + acquisition + en cours + état"
+role: "Comportement de PNJ : se procure un objet (état en cours)"
 parent: "BGSTypedItem<BGSProcedureAcquireExecState>"
 categorie: "BGS"
 vtable: "0x14614E258"
@@ -9,12 +9,12 @@ vtable: "0x14614E258"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-comportement d'IA + acquisition + en cours + état
+Comportement de PNJ : se procure un objet (état en cours).
 
 - Vtable IDA : `0x14614E258`
 - Vtable Cheat Engine : `Project76Profile.exe+614E258`
 - Fonctions dans la vtable : environ 9
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "apparence + menu + événement + aide"
+role: "Traite les actions de l'éditeur de visage"
 parent: "BSTSingletonSDM<LooksMenuEventHelper>"
 categorie: "Menus et interface"
 vtable: "0x146398DD8"
@@ -9,12 +9,12 @@ vtable: "0x146398DD8"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Menus et interface]]
 
-apparence + menu + événement + aide
+Traite les actions de l'éditeur de visage.
 
 - Vtable IDA : `0x146398DD8`
 - Vtable Cheat Engine : `Project76Profile.exe+6398DD8`
 - Fonctions dans la vtable : environ 1
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

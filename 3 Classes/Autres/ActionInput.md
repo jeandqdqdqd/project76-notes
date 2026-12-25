@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "action + entrée"
+role: "Une action demandée à un personnage : attaquer, sauter, activer"
 categorie: "Autres"
 vtable: "0x145EC6270"
 ---
@@ -8,12 +8,12 @@ vtable: "0x145EC6270"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-action + entrée
+Une action demandée à un personnage : attaquer, sauter, activer.
 
 - Vtable IDA : `0x145EC6270`
 - Vtable Cheat Engine : `Project76Profile.exe+5EC6270`
 - Fonctions dans la vtable : environ 4
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

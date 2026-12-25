@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« sys » + « collider »"
+role: "Fait rebondir les particules"
 parent: "NiObject"
 categorie: "Graphismes"
 vtable: "0x146CEC6A0"
@@ -9,12 +9,12 @@ vtable: "0x146CEC6A0"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-« sys » + « collider »
+Fait rebondir les particules.
 
 - Vtable IDA : `0x146CEC6A0`
 - Vtable Cheat Engine : `Project76Profile.exe+6CEC6A0`
 - Fonctions dans la vtable : environ 49
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

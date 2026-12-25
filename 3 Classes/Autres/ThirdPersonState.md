@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "troisième + personne + état"
+role: "La caméra à la troisième personne"
 parent: "TESCameraState"
 categorie: "Autres"
 vtable: "0x1461B8878"
@@ -9,12 +9,12 @@ vtable: "0x1461B8878"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-troisième + personne + état
+La caméra à la troisième personne.
 
 - Vtable IDA : `0x1461B8878`
 - Vtable Cheat Engine : `Project76Profile.exe+61B8878`
 - Fonctions dans la vtable : environ 26
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« ri » + forme"
+role: "Un maillage à afficher, ou ses données"
 parent: "BSGeometry"
 categorie: "Graphismes"
 vtable: "0x146CD0FC0"
@@ -9,12 +9,12 @@ vtable: "0x146CD0FC0"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-« ri » + forme
+Un maillage à afficher, ou ses données.
 
 - Vtable IDA : `0x146CD0FC0`
 - Vtable Cheat Engine : `Project76Profile.exe+6CD0FC0`
 - Fonctions dans la vtable : environ 74
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

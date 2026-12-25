@@ -11,21 +11,21 @@ Système : [[Réseau et serveur]]
 - [[AbortTransportToInstancedCellMsg]] : « abort » + transport + vers + « instanced » + cellule du monde + message
 - [[AcmReportMsg]] : « acm » + « report » + message
 - [[ActiveDuelClientMsg]] : actif + duel + client + message
-- [[ActiveDuelMessage]] : actif + duel + message
+- [[ActiveDuelMessage]] : Un message sur un duel entre joueurs
 - [[ActiveDuelServerMsg]] : actif + duel + serveur + message
-- [[ActiveEffectScriptObjectSnapshotComponent]] : actif + effet + script + objet + état envoyé au réseau + composant
-- [[ActiveEffectSnapshotComponent]] : actif + effet + état envoyé au réseau + composant
-- [[ActorCoreSnapshotComponent]] : personnage + « core » + état envoyé au réseau + composant
-- [[ActorPerksSnapshotComponent]] : personnage + atouts + état envoyé au réseau + composant
-- [[ActorProjectileSnapshotComponent]] : personnage + projectile + état envoyé au réseau + composant
-- [[ActorServerAuthSnapshotData]] : personnage + serveur + « auth » + état envoyé au réseau + données
-- [[ActorValuesSnapshotComponent]] : personnage + valeur + état envoyé au réseau + composant
-- [[ActorValuesSnapshotComponent.ActorValuesSnapshotData|ActorValuesSnapshotComponent::ActorValuesSnapshotData]] : personnage + valeur + état envoyé au réseau + composant + données
+- [[ActiveEffectScriptObjectSnapshotComponent]] : Réseau : une partie de l'état d'un objet, envoyée par le serveur
+- [[ActiveEffectSnapshotComponent]] : Réseau : une partie de l'état d'un objet, envoyée par le serveur
+- [[ActorCoreSnapshotComponent]] : Réseau : une partie de l'état d'un objet, envoyée par le serveur
+- [[ActorPerksSnapshotComponent]] : Réseau : une partie de l'état d'un objet, envoyée par le serveur
+- [[ActorProjectileSnapshotComponent]] : Réseau : une partie de l'état d'un objet, envoyée par le serveur
+- [[ActorServerAuthSnapshotData]] : Réseau : une partie de l'état d'un objet, envoyée par le serveur
+- [[ActorValuesSnapshotComponent]] : Réseau : une partie de l'état d'un objet, envoyée par le serveur
+- [[ActorValuesSnapshotComponent.ActorValuesSnapshotData|ActorValuesSnapshotComponent::ActorValuesSnapshotData]] : Réseau : une partie de l'état d'un objet, envoyée par le serveur
 - [[AddInstantEffectMessage]] : ajouter + « instant » + effet + message
 - [[AddMusicTypeOnClient]] : ajouter + musique + type + actif/sur + client
 - [[AddRadioStationMessage]] : ajouter + radio + « station » + message
-- [[AnimationDrivenSnapshotTweenerAgent]] : animation + « driven » + état envoyé au réseau + « tweener » + « agent »
-- [[AnimProgressSnapshotData]] : animation + progression + état envoyé au réseau + données
+- [[AnimationDrivenSnapshotTweenerAgent]] : Réseau : une partie de l'état d'un objet, envoyée par le serveur
+- [[AnimProgressSnapshotData]] : Réseau : une partie de l'état d'un objet, envoyée par le serveur
 - [[ApplyCategorySnapshotOnClient]] : « apply » + catégorie + état envoyé au réseau + actif/sur + client
 - [[ApplyIMODMsg]] : « apply » + « imod » + message
 - [[ArchiveValidation.ChallengeMsg|ArchiveValidation::ChallengeMsg]] : archive + validation + défi + message
@@ -48,18 +48,18 @@ Système : [[Réseau et serveur]]
 - [[BabylonStalemateMsg]] : Babylon (mode de jeu) + « stalemate » + message
 - [[BabylonTeamLossMsg]] : Babylon (mode de jeu) + équipe + perte + message
 - [[BaseGameNetworkMessage]] : Base des messages échangés avec le serveur
-- [[BaseRequestEquipUnequipItemsMsg]] : base + demande + équiper + déséquiper + objets + message
-- [[BehaviorSnapshotData]] : comportement + état envoyé au réseau + données
-- [[BGSBendableSpline.SnapshotComponent|BGSBendableSpline::SnapshotComponent]] : « bendable » + courbe + état envoyé au réseau + composant
+- [[BaseRequestEquipUnequipItemsMsg]] : Demande au serveur d'équiper ou de retirer des objets
+- [[BehaviorSnapshotData]] : Réseau : une partie de l'état d'un objet, envoyée par le serveur
+- [[BGSBendableSpline.SnapshotComponent|BGSBendableSpline::SnapshotComponent]] : Réseau : une partie de l'état d'un objet, envoyée par le serveur
 - [[BGSQuestObjectiveInstanceEvent.BatchedEventMsg|BGSQuestObjectiveInstanceEvent::BatchedEventMsg]] : quête + « objective » + en cours + événement + « batched » + message
 - [[BGSQuestObjectiveTimingsMsg]] : quête + « objective » + durée + message
-- [[BGSSaveGameServer.ILoadSerializer|BGSSaveGameServer::ILoadSerializer]] : sauvegarde + jeu + serveur + chargement + « serializer »
-- [[BGSSaveGameServer.Impl.MyThreadType|BGSSaveGameServer::Impl::MyThreadType]] : sauvegarde + jeu + serveur + « impl » + « my » + fil d'exécution + type
-- [[BGSSaveGameServer.ISaveSerializer|BGSSaveGameServer::ISaveSerializer]] : sauvegarde + jeu + serveur + « serializer »
-- [[BGSSaveGameServer.LoadState|BGSSaveGameServer::LoadState]] : sauvegarde + jeu + serveur + chargement + état
-- [[BGSSaveGameServer.SaveState|BGSSaveGameServer::SaveState]] : sauvegarde + jeu + serveur + état
-- [[BGSSaveGameServer.StateBase|BGSSaveGameServer::StateBase]] : sauvegarde + jeu + serveur + état + base
-- [[BGSSoundCategorySnapshot]] : son + catégorie + état envoyé au réseau
+- [[BGSSaveGameServer.ILoadSerializer|BGSSaveGameServer::ILoadSerializer]] : Enregistre ou relit une partie côté serveur
+- [[BGSSaveGameServer.Impl.MyThreadType|BGSSaveGameServer::Impl::MyThreadType]] : Enregistre ou relit une partie côté serveur
+- [[BGSSaveGameServer.ISaveSerializer|BGSSaveGameServer::ISaveSerializer]] : Enregistre ou relit une partie côté serveur
+- [[BGSSaveGameServer.LoadState|BGSSaveGameServer::LoadState]] : Enregistre ou relit une partie côté serveur
+- [[BGSSaveGameServer.SaveState|BGSSaveGameServer::SaveState]] : Enregistre ou relit une partie côté serveur
+- [[BGSSaveGameServer.StateBase|BGSSaveGameServer::StateBase]] : Enregistre ou relit une partie côté serveur
+- [[BGSSoundCategorySnapshot]] : Une partie du système de son
 - [[Blueprints.BlueprintReceiptMessage|Blueprints::BlueprintReceiptMessage]] : plan + « receipt » + message
 - [[Blueprints.CreateBlueprintMessage|Blueprints::CreateBlueprintMessage]] : plan + créer + message
 - [[Blueprints.DeleteBlueprintMessage|Blueprints::DeleteBlueprintMessage]] : plan + supprimer + message
@@ -68,9 +68,9 @@ Système : [[Réseau et serveur]]
 - [[Blueprints.RemoveBlueprintMessage|Blueprints::RemoveBlueprintMessage]] : plan + retirer + message
 - [[BreakLockpickMsg]] : casser + crochetage + message
 - [[BroadcastDisplayedSharedQuestsMsg]] : « broadcast » + « displayed » + partagé + quête + message
-- [[BSGeometryConstructorServer]] : géométrie + construction + serveur
-- [[BSSocketServer]] : « socket » + serveur
-- [[BSWebSocketServer]] : « web » + « socket » + serveur
+- [[BSGeometryConstructorServer]] : Un maillage à afficher, ou ses données
+- [[BSSocketServer]] : Une connexion réseau
+- [[BSWebSocketServer]] : Une connexion réseau
 - [[BuildPathForGuideEffect]] : construction + chemin + pour + « guide » + effet
 - [[CameraWeaponFireMsg]] : caméra + arme + tir/feu + message
 - [[CampCreationResultMsg]] : C.A.M.P. + création + résultat + message
@@ -80,8 +80,8 @@ Système : [[Réseau et serveur]]
 - [[CharacterNameChangeMsg]] : personnage + nom + changement + message
 - [[ChargenCompleteEventMsg]] : « chargen » + terminé + événement + message
 - [[ChargenMessage]] : « chargen » + message
-- [[CivetServer]] : « civet » + serveur
-- [[ClientPlayerCoreSnapshotComponent]] : client + joueur + « core » + état envoyé au réseau + composant
+- [[CivetServer]] : Un petit serveur web intégré, pour les outils de test
+- [[ClientPlayerCoreSnapshotComponent]] : Réseau : une partie de l'état d'un objet, envoyée par le serveur
 - [[ClientQuestActionRequestMsg]] : client + quête + action + demande + message
 - [[ClientSNREventUpdated]] : client + « snr » + événement + « updated »
 - [[ClientSpecificCollisionChangeMsg]] : client + « specific » + collision + changement + message
@@ -104,10 +104,10 @@ Système : [[Réseau et serveur]]
 - [[DebugPrintClientConsoleMessage]] : test/débogage + « print » + client + console + message
 - [[DebugSetClientConsoleTarget]] : test/débogage + définir + client + console + cible
 - [[DebugSetServerConsoleTarget]] : test/débogage + définir + serveur + console + cible
-- [[DebugTextServer]] : test/débogage + texte + serveur
+- [[DebugTextServer]] : Page de test à l'écran : le serveur
 - [[DestroyInputEnableLayerMsg]] : détruire + entrée + activer + « layer » + message
-- [[DestructibleObjectServerAuthSnapshotData]] : destructible + objet + serveur + « auth » + état envoyé au réseau + données
-- [[DestructibleObjectSnapshotComponent]] : destructible + objet + état envoyé au réseau + composant
+- [[DestructibleObjectServerAuthSnapshotData]] : Réseau : une partie de l'état d'un objet, envoyée par le serveur
+- [[DestructibleObjectSnapshotComponent]] : Réseau : une partie de l'état d'un objet, envoyée par le serveur
 - [[DialogueNetworkRM.AckHolotapeMessage|DialogueNetworkRM::AckHolotapeMessage]] : dialogue + réseau + « rm » + « ack » + holobande + message
 - [[DialogueNetworkRM.DialogueCameraMovementMsg|DialogueNetworkRM::DialogueCameraMovementMsg]] : dialogue + réseau + « rm » + caméra + mouvement + message
 - [[DialogueNetworkRM.EndPlayerDialogueMessage|DialogueNetworkRM::EndPlayerDialogueMessage]] : dialogue + réseau + « rm » + fin + joueur + message
@@ -136,15 +136,15 @@ Système : [[Réseau et serveur]]
 - [[EntitlementMappingsRefreshReceiptMsg]] : droit d'accès (boutique) + correspondance + actualiser + « receipt » + message
 - [[EvaluatePlayerActivationMsg]] : « evaluate » + joueur + « activation » + message
 - [[EvaluatePlayerActivationResultMsg]] : « evaluate » + joueur + « activation » + résultat + message
-- [[EventQuestSnapshotComponent]] : événement + quête + état envoyé au réseau + composant
+- [[EventQuestSnapshotComponent]] : Réseau : une partie de l'état d'un objet, envoyée par le serveur
 - [[ExitReviveMsg]] : sortie + réanimation + message
-- [[ExtraAdjustableSettings.SnapshotComponent|ExtraAdjustableSettings::SnapshotComponent]] : donnée ajoutée + « adjustable » + réglages + état envoyé au réseau + composant
-- [[ExtraDataCoreSnapshotComponent]] : donnée ajoutée + données + « core » + état envoyé au réseau + composant
-- [[ExtraKeypadDataSnapshotComponent]] : donnée ajoutée + clavier + données + état envoyé au réseau + composant
-- [[ExtraPlayerStorage.SnapshotComponent|ExtraPlayerStorage::SnapshotComponent]] : donnée ajoutée + joueur + « storage » + état envoyé au réseau + composant
-- [[ExtraPowerArmor.SnapshotComponent|ExtraPowerArmor::SnapshotComponent]] : donnée ajoutée + puissance + armure + état envoyé au réseau + composant
-- [[ExtraPowerArmorOwnership.SnapshotComponent|ExtraPowerArmorOwnership::SnapshotComponent]] : donnée ajoutée + puissance + armure + « ownership » + état envoyé au réseau + composant
-- [[ExtraPowerLinksSnapshotComponent]] : donnée ajoutée + puissance + « links » + état envoyé au réseau + composant
+- [[ExtraAdjustableSettings.SnapshotComponent|ExtraAdjustableSettings::SnapshotComponent]] : Réseau : ses réglages modifiables par le joueur
+- [[ExtraDataCoreSnapshotComponent]] : Réseau : une partie de l'état d'un objet, envoyée par le serveur
+- [[ExtraKeypadDataSnapshotComponent]] : Réseau : le code du clavier numérique
+- [[ExtraPlayerStorage.SnapshotComponent|ExtraPlayerStorage::SnapshotComponent]] : Réseau : le stockage du joueur (réserve, ferraille)
+- [[ExtraPowerArmor.SnapshotComponent|ExtraPowerArmor::SnapshotComponent]] : Réseau : l'armure assistée
+- [[ExtraPowerArmorOwnership.SnapshotComponent|ExtraPowerArmorOwnership::SnapshotComponent]] : Réseau : le propriétaire de l'armure assistée
+- [[ExtraPowerLinksSnapshotComponent]] : Réseau : ses câbles électriques
 - [[FailedToStartQuest]] : échoué + vers + début + quête
 - [[FastTravel.DenyFastTravelToMapMarkerMsg|FastTravel::DenyFastTravelToMapMarkerMsg]] : rapide + voyage + « deny » + vers + carte + marqueur + message
 - [[FastTravel.FastTravelStartedMsg|FastTravel::FastTravelStartedMsg]] : rapide + voyage + « started » + message
@@ -154,10 +154,10 @@ Système : [[Réseau et serveur]]
 - [[ForceClientActionMsg]] : force + client + action + message
 - [[ForceGetPerkCardChangesFromServerMsg]] : force + obtenir + atout + carte (atout) + changement + depuis + serveur + message
 - [[ForceUnequipItemMsg]] : force + déséquiper + objet + message
-- [[GameStatePrompt_SearchingForServer]] : jeu + état + invite + « searching » + pour + serveur
-- [[GameStatePrompt_ServerFound]] : jeu + état + invite + serveur + trouvé
-- [[GameStatePrompt_ServerUnresponsive]] : jeu + état + invite + serveur + « unresponsive »
-- [[GameStatePrompt_WaitingForServerOnInteraction]] : jeu + état + invite + attente + pour + serveur + actif/sur + interaction
+- [[GameStatePrompt_SearchingForServer]] : Un message d'attente affiché au joueur : connexion, chargement, file d'attente
+- [[GameStatePrompt_ServerFound]] : Un message d'attente affiché au joueur : connexion, chargement, file d'attente
+- [[GameStatePrompt_ServerUnresponsive]] : Un message d'attente affiché au joueur : connexion, chargement, file d'attente
+- [[GameStatePrompt_WaitingForServerOnInteraction]] : Un message d'attente affiché au joueur : connexion, chargement, file d'attente
 - [[GameValidationInfractionNotify]] : jeu + validation + « infraction » + « notify »
 - [[GetFullyEnabledActorCountOnServerMsg]] : obtenir + « fully » + activé + personnage + nombre + actif/sur + serveur + message
 - [[GetFullyEnabledActorResponseMsg]] : obtenir + « fully » + activé + personnage + réponse + message
@@ -175,7 +175,7 @@ Système : [[Réseau et serveur]]
 - [[HUDShowHitIndicatorMsg]] : affichage tête haute + afficher + coup reçu/donné + « indicator » + message
 - [[idNetNetworkDiagnostics]] : « id » + réseau + « diagnostics »
 - [[InitialClientInfoMsg]] : initial + client + information + message
-- [[ISnapshotData]] : état envoyé au réseau + données
+- [[ISnapshotData]] : Réseau : une partie de l'état d'un objet, envoyée par le serveur
 - [[KeycodeEvaluatedMsg]] : « keycode » + « evaluated » + message
 - [[KillClientPipboySounds]] : élimination + client + Pip-Boy + son
 - [[KillFeedMessage]] : élimination + « feed » + message
@@ -184,22 +184,22 @@ Système : [[Réseau et serveur]]
 - [[LoadedModulesMsg]] : chargé + « modules » + message
 - [[LoadingScreenTimeMsg]] : chargement + écran + temps + message
 - [[LockpickingCrimeCheckedMsg]] : « lockpicking » + crime + « checked » + message
-- [[LowPriorityActorValueSnapshotComponent]] : bas + priorité + personnage + valeur + état envoyé au réseau + composant
+- [[LowPriorityActorValueSnapshotComponent]] : Réseau : une partie de l'état d'un objet, envoyée par le serveur
 - [[MessageBoxNetwork.ClearHelpMessagesOnClient|MessageBoxNetwork::ClearHelpMessagesOnClient]] : message + boîte + réseau + « clear » + aide + actif/sur + client
 - [[MessageBoxNetwork.DisplayHelpMessageOnClient|MessageBoxNetwork::DisplayHelpMessageOnClient]] : message + boîte + réseau + affichage + aide + actif/sur + client
 - [[MessageBoxNetwork.ResetHelpMessageOnClient|MessageBoxNetwork::ResetHelpMessageOnClient]] : message + boîte + réseau + remise à zéro + aide + actif/sur + client
 - [[MessageBoxNetwork.UnshowHelpMessageOnClient|MessageBoxNetwork::UnshowHelpMessageOnClient]] : message + boîte + réseau + « unshow » + aide + actif/sur + client
 - [[ModifyStatChallengeMsg]] : « modify » + statistique + défi + message
-- [[MovementSnapshotData]] : mouvement + état envoyé au réseau + données
+- [[MovementSnapshotData]] : Réseau : une partie de l'état d'un objet, envoyée par le serveur
 - [[MysteriousSaviorMsg]] : mystérieux + « savior » + message
 - [[MysteriousStrangerMsg]] : mystérieux + étranger + message
-- [[net.NormalSnapshotReader|net::NormalSnapshotReader]] : réseau + normal + état envoyé au réseau + « reader »
-- [[net.NormalSnapshotWriter|net::NormalSnapshotWriter]] : réseau + normal + état envoyé au réseau + « writer »
-- [[net.SnapshotReader|net::SnapshotReader]] : réseau + état envoyé au réseau + « reader »
-- [[net.SnapshotWriter|net::SnapshotWriter]] : réseau + état envoyé au réseau + « writer »
+- [[net.NormalSnapshotReader|net::NormalSnapshotReader]] : Lit ou écrit l'état du monde envoyé par le réseau
+- [[net.NormalSnapshotWriter|net::NormalSnapshotWriter]] : Lit ou écrit l'état du monde envoyé par le réseau
+- [[net.SnapshotReader|net::SnapshotReader]] : Lit ou écrit l'état du monde envoyé par le réseau
+- [[net.SnapshotWriter|net::SnapshotWriter]] : Lit ou écrit l'état du monde envoyé par le réseau
 - [[NetPlayerDownMsg]] : réseau + joueur + bas + message
 - [[NetworkPathManagerHelpers.RequestShortPathBuild|NetworkPathManagerHelpers::RequestShortPathBuild]] : réseau + chemin + gestion + aide + demande + court + construction
-- [[NetworkQuestSnapshotComponent]] : réseau + quête + état envoyé au réseau + composant
+- [[NetworkQuestSnapshotComponent]] : Réseau : une partie de l'état d'un objet, envoyée par le serveur
 - [[NotifyBabylonPerkCardDeckReset]] : « notify » + Babylon (mode de jeu) + atout + carte (atout) + « deck » + remise à zéro
 - [[NotifyClientOfWaypoints]] : « notify » + client + de + « waypoints »
 - [[NotifyPlayerAddictionMsg]] : « notify » + joueur + « addiction » + message
@@ -212,17 +212,17 @@ Système : [[Réseau et serveur]]
 - [[OnBabylonNukeConfirmationMsg]] : actif/sur + Babylon (mode de jeu) + bombe nucléaire + « confirmation » + message
 - [[OnBabylonTargetingMapDoneMsg]] : actif/sur + Babylon (mode de jeu) + « targeting » + carte + « done » + message
 - [[OnTargetingMapDoneMsg]] : actif/sur + « targeting » + carte + « done » + message
-- [[PathSnapshotData]] : chemin + état envoyé au réseau + données
+- [[PathSnapshotData]] : Réseau : une partie de l'état d'un objet, envoyée par le serveur
 - [[PerformHitsOnActors]] : « perform » + coup reçu/donné + actif/sur + personnages
 - [[PerkCardChangesMsg]] : atout + carte (atout) + changement + message
-- [[PhysicsSnapshotComponent]] : physique + état envoyé au réseau + composant
+- [[PhysicsSnapshotComponent]] : Réseau : une partie de l'état d'un objet, envoyée par le serveur
 - [[PickIdealSpawnPointWithinStormZoneMsg]] : choix + « ideal » + apparition + point + « within » + tempête + zone + message
 - [[PlaceMapWaypointResultMsg]] : placer + carte + « waypoint » + résultat + message
 - [[PlayDistantLoopingSoundMsg]] : jouer + lointain + « looping » + son + message
 - [[PlayDistantSoundMsg]] : jouer + lointain + son + message
 - [[PlayerActivatedExplosionTimerMsg]] : joueur + « activated » + explosion + minuteur + message
 - [[PlayerCheatingEventToServer]] : joueur + « cheating » + événement + vers + serveur
-- [[PlayerCoreSnapshotComponent]] : joueur + « core » + état envoyé au réseau + composant
+- [[PlayerCoreSnapshotComponent]] : Réseau : une partie de l'état d'un objet, envoyée par le serveur
 - [[PlayerCurrencyUpdateNotificationMsg]] : joueur + monnaie + mise à jour + notification + message
 - [[PlayerDecorating.RequestDisplayDecorateItemInSlot|PlayerDecorating::RequestDisplayDecorateItemInSlot]] : joueur + « decorating » + demande + affichage + « decorate » + objet + dans + « slot »
 - [[PlayerDecorating.ShowDisplayAdditionsDisabledMsg|PlayerDecorating::ShowDisplayAdditionsDisabledMsg]] : joueur + « decorating » + afficher + affichage + « additions » + désactivé + message
@@ -234,8 +234,8 @@ Système : [[Réseau et serveur]]
 - [[PlayerMurderMsg]] : joueur + « murder » + message
 - [[PlayerPickedLockMsg]] : joueur + « picked » + verrouillage/serrure + message
 - [[PlayerPlacedBountyMsg]] : joueur + « placed » + prime + message
-- [[PlayerPrivateCoreSnapshotComponent]] : joueur + « private » + « core » + état envoyé au réseau + composant
-- [[PlayerPrivatePositionListSnapshotComponent]] : joueur + « private » + position + liste + état envoyé au réseau + composant
+- [[PlayerPrivateCoreSnapshotComponent]] : Réseau : une partie de l'état d'un objet, envoyée par le serveur
+- [[PlayerPrivatePositionListSnapshotComponent]] : Réseau : une partie de l'état d'un objet, envoyée par le serveur
 - [[PlayerQuestAutoTrackMsg]] : joueur + quête + automatique + suivi + message
 - [[PlayerSendBabylonLoadoutToServer]] : joueur + « send » + Babylon (mode de jeu) + « loadout » + vers + serveur
 - [[PlayerStartPickingLockMsg]] : joueur + début + « picking » + verrouillage/serrure + message
@@ -253,7 +253,7 @@ Système : [[Réseau et serveur]]
 - [[PowerArmorRequestExitOnServer]] : puissance + armure + demande + sortie + actif/sur + serveur
 - [[PowerArmorRequestExitResult]] : puissance + armure + demande + sortie + résultat
 - [[PredictKillDeniedMsg]] : « predict » + élimination + « denied » + message
-- [[ProjectilePhysicsSnapshotComponent]] : projectile + physique + état envoyé au réseau + composant
+- [[ProjectilePhysicsSnapshotComponent]] : Réseau : une partie de l'état d'un objet, envoyée par le serveur
 - [[PrototypeNetworkedUIEvent]] : « prototype » + « networked » + interface + événement
 - [[QuestFailedToStartMsg]] : quête + échoué + vers + début + message
 - [[QuickplayAnnounceMsg]] : partie rapide + « announce » + message
@@ -270,9 +270,9 @@ Système : [[Réseau et serveur]]
 - [[RefreshDistantLoopingSoundMsg]] : actualiser + lointain + « looping » + son + message
 - [[RefreshEntitlementMappingsMsg]] : actualiser + droit d'accès (boutique) + correspondance + message
 - [[RefrMovedMessage]] : objet placé + déplacé + message
-- [[RemoteServerActorBehaviorComponent]] : distant + serveur + personnage + comportement + composant
-- [[RemoteServerActorMotionComponent]] : distant + serveur + personnage + mouvement + composant
-- [[RemoteServerActorProjectileComponent]] : distant + serveur + personnage + projectile + composant
+- [[RemoteServerActorBehaviorComponent]] : Une partie des données d'un objet, partagée ou mise à jour par le réseau
+- [[RemoteServerActorMotionComponent]] : Une partie des données d'un objet, partagée ou mise à jour par le réseau
+- [[RemoteServerActorProjectileComponent]] : Une partie des données d'un objet, partagée ou mise à jour par le réseau
 - [[RemoveBlockLinkMsg]] : retirer + blocage + « link » + message
 - [[RemoveCategorySnapshotOnClient]] : retirer + catégorie + état envoyé au réseau + actif/sur + client
 - [[RemoveFriendshipLinkMsg]] : retirer + « friendship » + « link » + message
@@ -351,10 +351,10 @@ Système : [[Réseau et serveur]]
 - [[ResetPlayerAFKTimerMsg]] : remise à zéro + joueur + joueur inactif + minuteur + message
 - [[ResetVendorMsg]] : remise à zéro + vendeur + message
 - [[ReviveTargetMsg]] : réanimation + cible + message
-- [[ScriptObjectSnapshotComponent]] : script + objet + état envoyé au réseau + composant
-- [[ScriptObjectSnapshotComponent.ScriptObjectServerAuthSnapshotData|ScriptObjectSnapshotComponent::ScriptObjectServerAuthSnapshotData]] : script + objet + état envoyé au réseau + composant + serveur + « auth » + données
+- [[ScriptObjectSnapshotComponent]] : Réseau : une partie de l'état d'un objet, envoyée par le serveur
+- [[ScriptObjectSnapshotComponent.ScriptObjectServerAuthSnapshotData|ScriptObjectSnapshotComponent::ScriptObjectServerAuthSnapshotData]] : Réseau : une partie de l'état d'un objet, envoyée par le serveur
 - [[ScriptOverflowMessage]] : script + « overflow » + message
-- [[ScriptRMIMsg]] : script + « rmi » + message
+- [[ScriptRMIMsg]] : Appelle une fonction de script à travers le réseau
 - [[ScriptRMIMsgToClient]] : script + « rmi » + message + vers + client
 - [[ScriptRMIMsgToServer]] : script + « rmi » + message + vers + serveur
 - [[SeasonRankUpPurchasedMsg]] : saison + rang + haut + « purchased » + message
@@ -395,8 +395,8 @@ Système : [[Réseau et serveur]]
 - [[SendOnScreenMsg]] : « send » + actif/sur + écran + message
 - [[ServerFailToAutoEquipDueToPowerArmorMessage]] : serveur + échec + vers + automatique + équiper + « due » + puissance + armure + message
 - [[ServerForceCloseOpenMenu]] : serveur + force + proche/fermer + ouvrir + menu
-- [[ServerPromptDataModel]] : serveur + invite + données + modèle
-- [[ServerPromptDataModel.ServerPromptUIData|ServerPromptDataModel::ServerPromptUIData]] : serveur + invite + données + modèle + interface
+- [[ServerPromptDataModel]] : Données envoyées au menu : les messages du serveur
+- [[ServerPromptDataModel.ServerPromptUIData|ServerPromptDataModel::ServerPromptUIData]] : Un message du serveur, pour l'interface
 - [[ServerSetPipboyTuningMessage]] : serveur + définir + Pip-Boy + « tuning » + message
 - [[SetReceiversActive]] : définir + « receivers » + actif
 - [[SetupBlockLinksMsg]] : « setup » + blocage + « links » + message
@@ -406,11 +406,11 @@ Système : [[Réseau et serveur]]
 - [[ShowInsufficientOveerseerRankMsg]] : afficher + insuffisant + « oveerseer » + rang + message
 - [[ShowItemRemovedFromStashMsg]] : afficher + objet + « removed » + depuis + réserve + message
 - [[ShowTargetingMapRequestMsg]] : afficher + « targeting » + carte + demande + message
-- [[SkyWeathersSnapshotComponent]] : ciel + météo + état envoyé au réseau + composant
-- [[SnapshotFollowingPlannerHandlerAgent]] : état envoyé au réseau + « following » + « planner » + gestion + « agent »
-- [[SnapshotInterpolator]] : état envoyé au réseau + « interpolator »
-- [[SnapshotPlannerAgent]] : état envoyé au réseau + « planner » + « agent »
-- [[SnapshotTweenerAgent]] : état envoyé au réseau + « tweener » + « agent »
+- [[SkyWeathersSnapshotComponent]] : Réseau : une partie de l'état d'un objet, envoyée par le serveur
+- [[SnapshotFollowingPlannerHandlerAgent]] : Réseau : une partie de l'état d'un objet, envoyée par le serveur
+- [[SnapshotInterpolator]] : Réseau : une partie de l'état d'un objet, envoyée par le serveur
+- [[SnapshotPlannerAgent]] : Réseau : une partie de l'état d'un objet, envoyée par le serveur
+- [[SnapshotTweenerAgent]] : Réseau : une partie de l'état d'un objet, envoyée par le serveur
 - [[StartLargeDataTransferMsg]] : début + grand + données + « transfer » + message
 - [[StashActivatorInteraction.RequestUnassignItem|StashActivatorInteraction::RequestUnassignItem]] : réserve + « activator » + interaction + demande + « unassign » + objet
 - [[StopDialogueMsg]] : arrêt + dialogue + message
@@ -423,12 +423,12 @@ Système : [[Réseau et serveur]]
 - [[SyncGameTime]] : synchronisation + jeu + temps
 - [[SyncLearnedRecipesMsg]] : synchronisation + « learned » + « recipes » + message
 - [[SyncTaggedForSearchComponentsMsg]] : synchronisation + « tagged » + pour + recherche + composants + message
-- [[TeamHealthSnapshotComponent]] : équipe + vie + état envoyé au réseau + composant
+- [[TeamHealthSnapshotComponent]] : Réseau : une partie de l'état d'un objet, envoyée par le serveur
 - [[TeamLeaderLeftInstanceCancelMsg]] : équipe + « leader » + gauche + en cours + annuler + message
 - [[TeamLeaderLeftInstanceMsg]] : équipe + « leader » + gauche + en cours + message
 - [[TeammateStartedDailyContentMsg]] : coéquipier + « started » + « daily » + contenu + message
-- [[TeamSnapshotComponent]] : équipe + état envoyé au réseau + composant
-- [[TeamVoiceChatDataSnapshotComponent]] : équipe + voix + « chat » + données + état envoyé au réseau + composant
+- [[TeamSnapshotComponent]] : Réseau : une partie de l'état d'un objet, envoyée par le serveur
+- [[TeamVoiceChatDataSnapshotComponent]] : Réseau : une partie de l'état d'un objet, envoyée par le serveur
 - [[TerminalNet.NotifyTerminalCloseMessage|TerminalNet::NotifyTerminalCloseMessage]] : terminal + réseau + « notify » + proche/fermer + message
 - [[TerminalNet.RequestLoadHolotapeMessage|TerminalNet::RequestLoadHolotapeMessage]] : terminal + réseau + demande + chargement + holobande + message
 - [[TerminalNet.RequestServerEvalMessage|TerminalNet::RequestServerEvalMessage]] : terminal + réseau + demande + serveur + « eval » + message
@@ -506,7 +506,7 @@ Système : [[Réseau et serveur]]
 - [[WorkshopNetwork.ScrapStoredItemMessage|WorkshopNetwork::ScrapStoredItemMessage]] : atelier + réseau + recyclage/ferraille + « stored » + objet + message
 - [[WorkshopNetwork.SelectItemMessage|WorkshopNetwork::SelectItemMessage]] : atelier + réseau + sélection + objet + message
 - [[WorkshopNetwork.ShelterScrapAllMessage|WorkshopNetwork::ShelterScrapAllMessage]] : atelier + réseau + abri + recyclage/ferraille + tout + message
-- [[WorkshopNetwork.SnapshotComponent|WorkshopNetwork::SnapshotComponent]] : atelier + réseau + état envoyé au réseau + composant
+- [[WorkshopNetwork.SnapshotComponent|WorkshopNetwork::SnapshotComponent]] : Réseau : une partie de l'état d'un objet, envoyée par le serveur
 - [[WorkshopNetwork.StoredItemTransactionMessage|WorkshopNetwork::StoredItemTransactionMessage]] : atelier + réseau + « stored » + objet + « transaction » + message
 - [[WorkshopNetwork.StoreItemMessage|WorkshopNetwork::StoreItemMessage]] : atelier + réseau + boutique + objet + message
 - [[WorkshopNetwork.WorkshopModeMessage|WorkshopNetwork::WorkshopModeMessage]] : atelier + réseau + mode + message

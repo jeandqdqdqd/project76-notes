@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "script + interne + « code » + « tasklet »"
+role: "Une partie de la machine qui exécute les scripts Papyrus"
 parent: "BSScript::Internal::IFuncCallQuery"
 categorie: "Moteur (BS)"
 vtable: "0x146C347C0"
@@ -10,12 +10,12 @@ aliases: ["BSScript::Internal::CodeTasklet"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Moteur (BS)]]
 
-script + interne + « code » + « tasklet »
+Une partie de la machine qui exécute les scripts Papyrus.
 
 - Vtable IDA : `0x146C347C0`
 - Vtable Cheat Engine : `Project76Profile.exe+6C347C0`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

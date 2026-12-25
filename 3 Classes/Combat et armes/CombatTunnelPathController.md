@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "combat + tunnel + chemin + contrôleur"
+role: "Choisit comment un PNJ se déplace en combat"
 parent: "CombatPathController"
 categorie: "Combat et armes"
 vtable: "0x1461E0100"
@@ -9,12 +9,12 @@ vtable: "0x1461E0100"
 
 Système : [[Combat et armes]] · Catégorie : [[Classes - Combat et armes]]
 
-combat + tunnel + chemin + contrôleur
+Choisit comment un PNJ se déplace en combat.
 
 - Vtable IDA : `0x1461E0100`
 - Vtable Cheat Engine : `Project76Profile.exe+61E0100`
 - Fonctions dans la vtable : environ 12
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

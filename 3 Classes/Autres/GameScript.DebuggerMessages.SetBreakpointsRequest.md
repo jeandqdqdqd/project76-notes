@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "jeu + script + « debugger » + message + définir + « breakpoints » + demande"
+role: "Un message échangé avec le débogueur de scripts Papyrus"
 parent: "GameScript::DebuggerMessages::Request"
 categorie: "Autres"
 vtable: "0x146590C20"
@@ -10,12 +10,12 @@ aliases: ["GameScript::DebuggerMessages::SetBreakpointsRequest"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-jeu + script + « debugger » + message + définir + « breakpoints » + demande
+Un message échangé avec le débogueur de scripts Papyrus.
 
 - Vtable IDA : `0x146590C20`
 - Vtable Cheat Engine : `Project76Profile.exe+6590C20`
 - Fonctions dans la vtable : environ 5
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

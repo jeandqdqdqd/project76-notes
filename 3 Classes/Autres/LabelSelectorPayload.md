@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« label » + choix + « payload »"
+role: "Les données jointes à une action de l'interface"
 parent: "IUIDataPayload"
 categorie: "Autres"
 vtable: "0x1463613B0"
@@ -9,12 +9,12 @@ vtable: "0x1463613B0"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« label » + choix + « payload »
+Les données jointes à une action de l'interface.
 
 - Vtable IDA : `0x1463613B0`
 - Vtable Cheat Engine : `Project76Profile.exe+63613B0`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

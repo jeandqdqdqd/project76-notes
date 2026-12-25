@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« daily » + « ops » + données + modèle"
+role: "Données envoyées au menu : les opérations quotidiennes"
 parent: "IUIDataModel"
 categorie: "Menus et interface"
 vtable: "0x14625DAA0"
@@ -9,12 +9,12 @@ vtable: "0x14625DAA0"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Menus et interface]]
 
-« daily » + « ops » + données + modèle
+Données envoyées au menu : les opérations quotidiennes.
 
 - Vtable IDA : `0x14625DAA0`
 - Vtable Cheat Engine : `Project76Profile.exe+625DAA0`
 - Fonctions dans la vtable : environ 5
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

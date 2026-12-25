@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« generic » + données"
+role: "Transporte des données entre le jeu et les menus"
 parent: "iSelectedQuestData"
 categorie: "Autres"
 vtable: "0x146221778"
@@ -9,12 +9,12 @@ vtable: "0x146221778"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« generic » + données
+Transporte des données entre le jeu et les menus.
 
 - Vtable IDA : `0x146221778`
 - Vtable Cheat Engine : `Project76Profile.exe+6221778`
 - Fonctions dans la vtable : environ 4
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

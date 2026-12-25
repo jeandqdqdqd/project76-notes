@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "combat + inventaire + objet + torche"
+role: "Un objet que le PNJ peut choisir en combat : arme, grenade, soin"
 parent: "CombatInventoryItem"
 categorie: "Combat et armes"
 vtable: "0x146512720"
@@ -9,12 +9,12 @@ vtable: "0x146512720"
 
 Système : [[Combat et armes]] · Catégorie : [[Classes - Combat et armes]]
 
-combat + inventaire + objet + torche
+Un objet que le PNJ peut choisir en combat : arme, grenade, soin.
 
 - Vtable IDA : `0x146512720`
 - Vtable Cheat Engine : `Project76Profile.exe+6512720`
 - Fonctions dans la vtable : environ 22
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

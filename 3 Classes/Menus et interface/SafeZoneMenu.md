@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "sûr + zone + menu"
+role: "Menu : le réglage des bords de l'écran"
 parent: "GameMenuBase"
 categorie: "Menus et interface"
 vtable: "0x146587CF0"
@@ -9,12 +9,12 @@ vtable: "0x146587CF0"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Menus et interface]]
 
-sûr + zone + menu
+Menu : le réglage des bords de l'écran.
 
 - Vtable IDA : `0x146587CF0`
 - Vtable Cheat Engine : `Project76Profile.exe+6587CF0`
 - Fonctions dans la vtable : environ 23
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

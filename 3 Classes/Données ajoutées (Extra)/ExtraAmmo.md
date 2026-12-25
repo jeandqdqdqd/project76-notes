@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "donnée ajoutée + munitions"
+role: "Donnée ajoutée à un objet : les munitions chargées dans l'arme"
 parent: "BSExtraData"
 categorie: "Données ajoutées (Extra)"
 vtable: "0x145E9B058"
@@ -9,12 +9,12 @@ vtable: "0x145E9B058"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - Données ajoutées (Extra)]]
 
-donnée ajoutée + munitions
+Donnée ajoutée à un objet : les munitions chargées dans l'arme.
 
 - Vtable IDA : `0x145E9B058`
 - Vtable Cheat Engine : `Project76Profile.exe+5E9B058`
 - Fonctions dans la vtable : environ 8
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

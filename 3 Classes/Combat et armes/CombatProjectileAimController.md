@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "combat + projectile + visée + contrôleur"
+role: "Gère la visée d'un PNJ"
 parent: "CombatAimController"
 categorie: "Combat et armes"
 vtable: "0x1464FE0F0"
@@ -9,12 +9,12 @@ vtable: "0x1464FE0F0"
 
 Système : [[Combat et armes]] · Catégorie : [[Classes - Combat et armes]]
 
-combat + projectile + visée + contrôleur
+Gère la visée d'un PNJ.
 
 - Vtable IDA : `0x1464FE0F0`
 - Vtable Cheat Engine : `Project76Profile.exe+64FE0F0`
 - Fonctions dans la vtable : environ 20
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

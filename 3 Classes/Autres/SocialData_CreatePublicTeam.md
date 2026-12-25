@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "social + données + créer + public + équipe"
+role: "Action de l'interface : créer, changer ou rejoindre une équipe publique"
 parent: "TUIEventDispatcher<SocialData_CreatePublicTeam>"
 categorie: "Autres"
 vtable: "0x1462D0A68"
@@ -9,12 +9,12 @@ vtable: "0x1462D0A68"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-social + données + créer + public + équipe
+Action de l'interface : créer, changer ou rejoindre une équipe publique.
 
 - Vtable IDA : `0x1462D0A68`
 - Vtable Cheat Engine : `Project76Profile.exe+62D0A68`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

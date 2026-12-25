@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "atelier + client + « my » + « blue » + « print » + construction"
+role: "L'atelier vu par ton jeu, en lien avec le serveur"
 parent: "BSTEventSink<VATSClearedEvent>"
 categorie: "Atelier et CAMP"
 vtable: "0x145F10C30"
@@ -10,12 +10,12 @@ aliases: ["WorkshopClient::MyBluePrintBuilder"]
 
 Système : [[CAMP et atelier]] · Catégorie : [[Classes - Atelier et CAMP]]
 
-atelier + client + « my » + « blue » + « print » + construction
+L'atelier vu par ton jeu, en lien avec le serveur.
 
 - Vtable IDA : `0x145F10C30`
 - Vtable Cheat Engine : `Project76Profile.exe+5F10C30`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

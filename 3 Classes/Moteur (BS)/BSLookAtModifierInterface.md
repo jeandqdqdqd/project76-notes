@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "regard + à + modificateur + « interface »"
+role: "Ajuste des os : pieds, mains, regard"
 parent: "BSILookAtModifierSingleton"
 categorie: "Moteur (BS)"
 vtable: "0x1461AE720"
@@ -9,12 +9,12 @@ vtable: "0x1461AE720"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Moteur (BS)]]
 
-regard + à + modificateur + « interface »
+Ajuste des os : pieds, mains, regard.
 
 - Vtable IDA : `0x1461AE720`
 - Vtable Cheat Engine : `Project76Profile.exe+61AE720`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "personnage + menu + nouveau"
+role: "Action de l'interface : créer un personnage"
 parent: "TUIEventDispatcher<CharacterMenu_NewCharacter>"
 categorie: "Menus et interface"
 vtable: "0x1462DE4E0"
@@ -9,12 +9,12 @@ vtable: "0x1462DE4E0"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Menus et interface]]
 
-personnage + menu + nouveau
+Action de l'interface : créer un personnage.
 
 - Vtable IDA : `0x1462DE4E0`
 - Vtable Cheat Engine : `Project76Profile.exe+62DE4E0`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

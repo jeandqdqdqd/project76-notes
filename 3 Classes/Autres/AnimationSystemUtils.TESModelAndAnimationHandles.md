@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "animation + système + outils + modèle + et + référence"
+role: "Une partie du système d'animation"
 parent: "TESModelDB::TESQueuedHandles"
 categorie: "Autres"
 vtable: "0x145E56C88"
@@ -10,12 +10,12 @@ aliases: ["AnimationSystemUtils::TESModelAndAnimationHandles"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-animation + système + outils + modèle + et + référence
+Une partie du système d'animation.
 
 - Vtable IDA : `0x145E56C88`
 - Vtable Cheat Engine : `Project76Profile.exe+5E56C88`
 - Fonctions dans la vtable : environ 24
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

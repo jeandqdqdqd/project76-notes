@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "joueur + distributeur + menu"
+role: "Menu : le commerce entre joueurs"
 parent: "GameMenuBase"
 categorie: "Menus et interface"
 vtable: "0x14634F4C0"
@@ -9,12 +9,12 @@ vtable: "0x14634F4C0"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Menus et interface]]
 
-joueur + distributeur + menu
+Menu : le commerce entre joueurs.
 
 - Vtable IDA : `0x14634F4C0`
 - Vtable Cheat Engine : `Project76Profile.exe+634F4C0`
 - Fonctions dans la vtable : environ 23
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

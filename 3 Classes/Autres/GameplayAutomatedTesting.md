@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "jeu + « automated » + « testing »"
+role: "Lance des tests automatiques du jeu"
 parent: "BSTSingletonSDM<GameplayAutomatedTesting>"
 categorie: "Autres"
 vtable: "0x146229320"
@@ -9,12 +9,12 @@ vtable: "0x146229320"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-jeu + « automated » + « testing »
+Lance des tests automatiques du jeu.
 
 - Vtable IDA : `0x146229320`
 - Vtable Cheat Engine : `Project76Profile.exe+6229320`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

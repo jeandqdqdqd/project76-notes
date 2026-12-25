@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« null » + chemin + construction + « tracker »"
+role: "Construit ou cherche un chemin"
 parent: "IPathBuilderTracker"
 categorie: "Déplacements"
 vtable: "0x146C031D0"
@@ -9,12 +9,12 @@ vtable: "0x146C031D0"
 
 Système : [[Déplacements et téléportation]] · Catégorie : [[Classes - Déplacements]]
 
-« null » + chemin + construction + « tracker »
+Construit ou cherche un chemin.
 
 - Vtable IDA : `0x146C031D0`
 - Vtable Cheat Engine : `Project76Profile.exe+6C031D0`
 - Fonctions dans la vtable : environ 4
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "donnée ajoutée + « scripted » + animation + « dependence »"
+role: "Donnée ajoutée à un objet : l'état de ses animations"
 parent: "BSExtraData"
 categorie: "Données ajoutées (Extra)"
 vtable: "0x145EA6D38"
@@ -9,12 +9,12 @@ vtable: "0x145EA6D38"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - Données ajoutées (Extra)]]
 
-donnée ajoutée + « scripted » + animation + « dependence »
+Donnée ajoutée à un objet : l'état de ses animations.
 
 - Vtable IDA : `0x145EA6D38`
 - Vtable Cheat Engine : `Project76Profile.exe+5EA6D38`
 - Fonctions dans la vtable : environ 8
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

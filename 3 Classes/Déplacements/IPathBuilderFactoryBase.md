@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "chemin + construction + fabrique + base"
+role: "Construit ou cherche un chemin"
 categorie: "Déplacements"
 vtable: "0x145F1FE28"
 ---
@@ -8,12 +8,12 @@ vtable: "0x145F1FE28"
 
 Système : [[Déplacements et téléportation]] · Catégorie : [[Classes - Déplacements]]
 
-chemin + construction + fabrique + base
+Construit ou cherche un chemin.
 
 - Vtable IDA : `0x145F1FE28`
 - Vtable Cheat Engine : `Project76Profile.exe+5F1FE28`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

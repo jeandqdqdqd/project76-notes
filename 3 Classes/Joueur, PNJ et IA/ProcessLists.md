@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "traitement + liste"
+role: "La liste de tous les PNJ actifs, triés par distance et importance"
 parent: "BSTEventSink<PositionPlayerEvent>"
 categorie: "Joueur, PNJ et IA"
 vtable: "0x1464CFB68"
@@ -9,12 +9,12 @@ vtable: "0x1464CFB68"
 
 Système : [[PNJ et IA]] · Catégorie : [[Classes - Joueur, PNJ et IA]]
 
-traitement + liste
+La liste de tous les PNJ actifs, triés par distance et importance.
 
 - Vtable IDA : `0x1464CFB68`
 - Vtable Cheat Engine : `Project76Profile.exe+64CFB68`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

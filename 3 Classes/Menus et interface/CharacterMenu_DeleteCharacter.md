@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "personnage + menu + supprimer"
+role: "Action de l'interface : supprimer un personnage"
 parent: "TUIEventDispatcher<CharacterMenu_DeleteCharacter>"
 categorie: "Menus et interface"
 vtable: "0x1462DE660"
@@ -9,12 +9,12 @@ vtable: "0x1462DE660"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Menus et interface]]
 
-personnage + menu + supprimer
+Action de l'interface : supprimer un personnage.
 
 - Vtable IDA : `0x1462DE660`
 - Vtable Cheat Engine : `Project76Profile.exe+62DE660`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

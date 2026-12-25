@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "déplacement + demande + sûr + droit + ligne"
+role: "Demande un déplacement simple : ligne droite, rotation ou arrêt"
 parent: "PathingRequestClosePoint"
 categorie: "Déplacements"
 vtable: "0x146175CD8"
@@ -9,12 +9,12 @@ vtable: "0x146175CD8"
 
 Système : [[Déplacements et téléportation]] · Catégorie : [[Classes - Déplacements]]
 
-déplacement + demande + sûr + droit + ligne
+Demande un déplacement simple : ligne droite, rotation ou arrêt.
 
 - Vtable IDA : `0x146175CD8`
 - Vtable Cheat Engine : `Project76Profile.exe+6175CD8`
 - Fonctions dans la vtable : environ 13
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

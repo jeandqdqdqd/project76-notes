@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« ordered » + nœud"
+role: "Un groupe d'objets affichés"
 parent: "BSNiNode"
 categorie: "Graphismes"
 vtable: "0x146C7FC98"
@@ -9,12 +9,12 @@ vtable: "0x146C7FC98"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-« ordered » + nœud
+Un groupe d'objets affichés.
 
 - Vtable IDA : `0x146C7FC98`
 - Vtable Cheat Engine : `Project76Profile.exe+6C7FC98`
 - Fonctions dans la vtable : environ 75
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

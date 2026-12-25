@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« vis » + contrôleur"
+role: "Moteur graphique : la visibilité d'un objet, animée"
 parent: "NiBoolInterpController"
 categorie: "Graphismes"
 vtable: "0x146CC26B8"
@@ -9,12 +9,12 @@ vtable: "0x146CC26B8"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-« vis » + contrôleur
+Moteur graphique : la visibilité d'un objet, animée.
 
 - Vtable IDA : `0x146CC26B8`
 - Vtable Cheat Engine : `Project76Profile.exe+6CC26B8`
 - Fonctions dans la vtable : environ 71
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

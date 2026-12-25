@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "test/débogage + texte + magie/effets"
+role: "Page de test à l'écran : les effets magiques"
 parent: "IDebugTextPage"
 categorie: "Effets et atouts"
 vtable: "0x146207C30"
@@ -9,12 +9,12 @@ vtable: "0x146207C30"
 
 Système : [[Perks, magie et effets]] · Catégorie : [[Classes - Effets et atouts]]
 
-test/débogage + texte + magie/effets
+Page de test à l'écran : les effets magiques.
 
 - Vtable IDA : `0x146207C30`
 - Vtable Cheat Engine : `Project76Profile.exe+6207C30`
 - Fonctions dans la vtable : environ 4
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

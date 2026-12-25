@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "client + « auth » + comportement + composant"
+role: "Une partie des données d'un objet, partagée ou mise à jour par le réseau"
 parent: "ActorBehaviorComponent"
 categorie: "Autres"
 vtable: "0x1463B7C68"
@@ -9,12 +9,12 @@ vtable: "0x1463B7C68"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-client + « auth » + comportement + composant
+Une partie des données d'un objet, partagée ou mise à jour par le réseau.
 
 - Vtable IDA : `0x1463B7C68`
 - Vtable Cheat Engine : `Project76Profile.exe+63B7C68`
 - Fonctions dans la vtable : environ 20
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

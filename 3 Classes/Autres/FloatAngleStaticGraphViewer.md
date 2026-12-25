@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« float » + angle + fixe + graphe + « viewer »"
+role: "Affiche des informations de test à l'écran"
 parent: "StaticGraphViewer"
 categorie: "Autres"
 vtable: "0x14621DEF0"
@@ -9,12 +9,12 @@ vtable: "0x14621DEF0"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« float » + angle + fixe + graphe + « viewer »
+Affiche des informations de test à l'écran.
 
 - Vtable IDA : `0x14621DEF0`
 - Vtable Cheat Engine : `Project76Profile.exe+621DEF0`
 - Fonctions dans la vtable : environ 5
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

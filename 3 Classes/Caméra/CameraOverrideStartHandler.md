@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "caméra + remplacer + début + gestion"
+role: "Réagit à : la caméra imposée"
 parent: "IHandlerFunctor<Actor>"
 categorie: "Caméra"
 vtable: "0x1464E26A8"
@@ -9,12 +9,12 @@ vtable: "0x1464E26A8"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Caméra]]
 
-caméra + remplacer + début + gestion
+Réagit à : la caméra imposée.
 
 - Vtable IDA : `0x1464E26A8`
 - Vtable Cheat Engine : `Project76Profile.exe+64E26A8`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

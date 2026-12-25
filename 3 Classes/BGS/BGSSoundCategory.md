@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "son + catégorie"
+role: "Une catégorie de sons, réglable (SNCT)"
 parent: "TESForm"
 categorie: "BGS"
 vtable: "0x145FDEAF0"
@@ -9,12 +9,12 @@ vtable: "0x145FDEAF0"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-son + catégorie
+Une catégorie de sons, réglable (SNCT).
 
 - Vtable IDA : `0x145FDEAF0`
 - Vtable Cheat Engine : `Project76Profile.exe+5FDEAF0`
 - Fonctions dans la vtable : environ 90
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "jeu + état + invite + entrée + événement + zone"
+role: "Un message d'attente affiché au joueur : connexion, chargement, file d'attente"
 parent: "GameStatePromptDataBase"
 categorie: "Autres"
 vtable: "0x1462CD790"
@@ -9,12 +9,12 @@ vtable: "0x1462CD790"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-jeu + état + invite + entrée + événement + zone
+Un message d'attente affiché au joueur : connexion, chargement, file d'attente.
 
 - Vtable IDA : `0x1462CD790`
 - Vtable Cheat Engine : `Project76Profile.exe+62CD790`
 - Fonctions dans la vtable : environ 13
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

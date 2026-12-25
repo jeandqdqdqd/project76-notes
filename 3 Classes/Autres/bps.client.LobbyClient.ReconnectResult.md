@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« bps » + client + « lobby » + « reconnect » + résultat"
+role: "Réponse du service des salons de joueurs de Bethesda"
 parent: "modèle C++"
 categorie: "Autres"
 vtable: "0x14690B438"
@@ -10,12 +10,12 @@ aliases: ["bps::client::LobbyClient::ReconnectResult"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« bps » + client + « lobby » + « reconnect » + résultat
+Réponse du service des salons de joueurs de Bethesda.
 
 - Vtable IDA : `0x14690B438`
 - Vtable Cheat Engine : `Project76Profile.exe+690B438`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

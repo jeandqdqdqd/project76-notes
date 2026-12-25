@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "commande + effet"
+role: "Effet magique : prend le contrôle de la cible"
 parent: "ActiveEffect"
 categorie: "Effets et atouts"
 vtable: "0x146371E80"
@@ -9,12 +9,12 @@ vtable: "0x146371E80"
 
 Système : [[Perks, magie et effets]] · Catégorie : [[Classes - Effets et atouts]]
 
-commande + effet
+Effet magique : prend le contrôle de la cible.
 
 - Vtable IDA : `0x146371E80`
 - Vtable Cheat Engine : `Project76Profile.exe+6371E80`
 - Fonctions dans la vtable : environ 30
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

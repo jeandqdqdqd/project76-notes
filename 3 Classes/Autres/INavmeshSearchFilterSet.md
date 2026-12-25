@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "zone de marche + recherche + filtre + définir"
+role: "Construit ou cherche un chemin"
 categorie: "Autres"
 vtable: "0x146C08FF0"
 ---
@@ -8,12 +8,12 @@ vtable: "0x146C08FF0"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-zone de marche + recherche + filtre + définir
+Construit ou cherche un chemin.
 
 - Vtable IDA : `0x146C08FF0`
 - Vtable Cheat Engine : `Project76Profile.exe+6C08FF0`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "point + lumière/léger"
+role: "Moteur graphique : une lumière ponctuelle, comme une ampoule"
 parent: "NiLight"
 categorie: "Graphismes"
 vtable: "0x146CCFE48"
@@ -9,12 +9,12 @@ vtable: "0x146CCFE48"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-point + lumière/léger
+Moteur graphique : une lumière ponctuelle, comme une ampoule.
 
 - Vtable IDA : `0x146CCFE48`
 - Vtable Cheat Engine : `Project76Profile.exe+6CCFE48`
 - Fonctions dans la vtable : environ 65
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

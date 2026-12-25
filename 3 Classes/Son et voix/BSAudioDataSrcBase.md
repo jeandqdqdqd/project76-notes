@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "son + données + « src » + base"
+role: "Une partie du système de son"
 parent: "BSIntrusiveRefCounted"
 categorie: "Son et voix"
 vtable: "0x1469431B8"
@@ -9,12 +9,12 @@ vtable: "0x1469431B8"
 
 Système : [[Son et voix]] · Catégorie : [[Classes - Son et voix]]
 
-son + données + « src » + base
+Une partie du système de son.
 
 - Vtable IDA : `0x1469431B8`
 - Vtable Cheat Engine : `Project76Profile.exe+69431B8`
 - Fonctions dans la vtable : environ 4
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

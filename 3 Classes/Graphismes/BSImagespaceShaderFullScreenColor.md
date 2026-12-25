@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« imagespace » + shader graphique + plein + écran + couleur"
+role: "Effet d'image : une couleur sur tout l'écran"
 parent: "BSImagespaceShaderLegacy"
 categorie: "Graphismes"
 vtable: "0x146C57778"
@@ -9,12 +9,12 @@ vtable: "0x146C57778"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-« imagespace » + shader graphique + plein + écran + couleur
+Effet d'image : une couleur sur tout l'écran.
 
 - Vtable IDA : `0x146C57778`
 - Vtable Cheat Engine : `Project76Profile.exe+6C57778`
 - Fonctions dans la vtable : environ 20
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

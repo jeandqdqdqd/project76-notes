@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "particules + onglet + base"
+role: "Affiche des informations de test à l'écran"
 parent: "WidgetTabGroup::Tab"
 categorie: "Graphismes"
 vtable: "0x146220500"
@@ -9,12 +9,12 @@ vtable: "0x146220500"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-particules + onglet + base
+Affiche des informations de test à l'écran.
 
 - Vtable IDA : `0x146220500`
 - Vtable Cheat Engine : `Project76Profile.exe+6220500`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "en attente + tête"
+role: "Charge un élément du monde sans bloquer le jeu"
 parent: "BSFaceGenPendingHeadData"
 categorie: "Autres"
 vtable: "0x145EAD900"
@@ -9,12 +9,12 @@ vtable: "0x145EAD900"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-en attente + tête
+Charge un élément du monde sans bloquer le jeu.
 
 - Vtable IDA : `0x145EAD900`
 - Vtable Cheat Engine : `Project76Profile.exe+5EAD900`
 - Fonctions dans la vtable : environ 13
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

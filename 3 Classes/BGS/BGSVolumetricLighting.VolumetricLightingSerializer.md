@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "volumétrique + éclairage + « serializer »"
+role: "Les rayons de lumière dans l'air (VOLI)"
 parent: "modèle C++"
 categorie: "BGS"
 vtable: "0x145F68580"
@@ -10,12 +10,12 @@ aliases: ["BGSVolumetricLighting::VolumetricLightingSerializer"]
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-volumétrique + éclairage + « serializer »
+Les rayons de lumière dans l'air (VOLI).
 
 - Vtable IDA : `0x145F68580`
 - Vtable Cheat Engine : `Project76Profile.exe+5F68580`
 - Fonctions dans la vtable : environ 4
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

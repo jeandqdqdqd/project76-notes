@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« guide » + effet"
+role: "Effet magique : montre le chemin"
 parent: "ActiveEffect"
 categorie: "Effets et atouts"
 vtable: "0x146373E08"
@@ -9,12 +9,12 @@ vtable: "0x146373E08"
 
 Système : [[Perks, magie et effets]] · Catégorie : [[Classes - Effets et atouts]]
 
-« guide » + effet
+Effet magique : montre le chemin.
 
 - Vtable IDA : `0x146373E08`
 - Vtable Cheat Engine : `Project76Profile.exe+6373E08`
 - Fonctions dans la vtable : environ 30
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

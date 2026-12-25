@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« null » + « impl » + son"
+role: "Une partie du système de son"
 parent: "BSAudio"
 categorie: "Son et voix"
 vtable: "0x14693EEB0"
@@ -9,12 +9,12 @@ vtable: "0x14693EEB0"
 
 Système : [[Son et voix]] · Catégorie : [[Classes - Son et voix]]
 
-« null » + « impl » + son
+Une partie du système de son.
 
 - Vtable IDA : `0x14693EEB0`
 - Vtable Cheat Engine : `Project76Profile.exe+693EEB0`
 - Fonctions dans la vtable : environ 14
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

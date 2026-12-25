@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "rechargement + état + changement + gestion"
+role: "Réagit quand cet état change : le rechargement"
 parent: "IHandlerFunctor<Actor>"
 categorie: "Autres"
 vtable: "0x1464E3048"
@@ -9,12 +9,12 @@ vtable: "0x1464E3048"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-rechargement + état + changement + gestion
+Réagit quand cet état change : le rechargement.
 
 - Vtable IDA : `0x1464E3048`
 - Vtable Cheat Engine : `Project76Profile.exe+64E3048`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

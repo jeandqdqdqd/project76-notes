@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "rechargement + shader graphique"
+role: "Un shader, ou ses réglages d'affichage"
 categorie: "Graphismes"
 vtable: "0x146C4EC90"
 ---
@@ -8,12 +8,12 @@ vtable: "0x146C4EC90"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-rechargement + shader graphique
+Un shader, ou ses réglages d'affichage.
 
 - Vtable IDA : `0x146C4EC90`
 - Vtable Cheat Engine : `Project76Profile.exe+6C4EC90`
 - Fonctions dans la vtable : environ 1
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

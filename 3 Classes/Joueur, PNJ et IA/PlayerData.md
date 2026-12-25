@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "joueur + données"
+role: "Les données d'un joueur ou du personnage choisi"
 parent: "IUIDataPayload"
 categorie: "Joueur, PNJ et IA"
 vtable: "0x146284A50"
@@ -9,12 +9,12 @@ vtable: "0x146284A50"
 
 Système : [[PNJ et IA]] · Catégorie : [[Classes - Joueur, PNJ et IA]]
 
-joueur + données
+Les données d'un joueur ou du personnage choisi.
 
 - Vtable IDA : `0x146284A50`
 - Vtable Cheat Engine : `Project76Profile.exe+6284A50`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

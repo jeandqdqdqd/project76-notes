@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "magie/effets + cible + après + création + « modification »"
+role: "Cherche ou parcourt des effets magiques"
 categorie: "Effets et atouts"
 vtable: "0x146371C38"
 aliases: ["MagicTarget::IPostCreationModification"]
@@ -9,12 +9,12 @@ aliases: ["MagicTarget::IPostCreationModification"]
 
 Système : [[Perks, magie et effets]] · Catégorie : [[Classes - Effets et atouts]]
 
-magie/effets + cible + après + création + « modification »
+Cherche ou parcourt des effets magiques.
 
 - Vtable IDA : `0x146371C38`
 - Vtable Cheat Engine : `Project76Profile.exe+6371C38`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

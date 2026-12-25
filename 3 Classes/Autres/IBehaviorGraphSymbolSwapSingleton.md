@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "comportement + graphe + « symbol » + échange + « singleton »"
+role: "Une partie du système d'animation"
 categorie: "Autres"
 vtable: "0x1468405C8"
 ---
@@ -8,12 +8,12 @@ vtable: "0x1468405C8"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-comportement + graphe + « symbol » + échange + « singleton »
+Une partie du système d'animation.
 
 - Vtable IDA : `0x1468405C8`
 - Vtable Cheat Engine : `Project76Profile.exe+68405C8`
 - Fonctions dans la vtable : environ 6
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

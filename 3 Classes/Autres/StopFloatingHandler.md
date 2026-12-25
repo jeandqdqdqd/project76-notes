@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "arrêt + flottant + gestion"
+role: "Réagit à : la flottaison dans l'eau"
 parent: "IHandlerFunctor<Actor>"
 categorie: "Autres"
 vtable: "0x1464E2E68"
@@ -9,12 +9,12 @@ vtable: "0x1464E2E68"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-arrêt + flottant + gestion
+Réagit à : la flottaison dans l'eau.
 
 - Vtable IDA : `0x1464E2E68`
 - Vtable Cheat Engine : `Project76Profile.exe+64E2E68`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

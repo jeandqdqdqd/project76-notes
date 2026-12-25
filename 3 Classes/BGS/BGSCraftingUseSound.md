@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "fabrication + utilisation + son"
+role: "Un son lié à un objet : fabriquer, casser, ramasser"
 parent: "BaseFormComponent"
 categorie: "BGS"
 vtable: "0x145E72028"
@@ -9,12 +9,12 @@ vtable: "0x145E72028"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-fabrication + utilisation + son
+Un son lié à un objet : fabriquer, casser, ramasser.
 
 - Vtable IDA : `0x145E72028`
 - Vtable Cheat Engine : `Project76Profile.exe+5E72028`
 - Fonctions dans la vtable : environ 9
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

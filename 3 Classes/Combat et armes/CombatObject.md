@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "combat + objet"
+role: "La base des éléments de l'IA de combat"
 parent: "CombatObjectT<CombatObject>"
 categorie: "Combat et armes"
 vtable: "0x1461C33A8"
@@ -9,12 +9,12 @@ vtable: "0x1461C33A8"
 
 Système : [[Combat et armes]] · Catégorie : [[Classes - Combat et armes]]
 
-combat + objet
+La base des éléments de l'IA de combat.
 
 - Vtable IDA : `0x1461C33A8`
 - Vtable Cheat Engine : `Project76Profile.exe+61C33A8`
 - Fonctions dans la vtable : environ 5
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

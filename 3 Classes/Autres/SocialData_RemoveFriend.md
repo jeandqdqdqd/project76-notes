@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "social + données + retirer + ami"
+role: "Action de l'interface : retirer un ami"
 parent: "TUIEventDispatcher<SocialData_RemoveFriend>"
 categorie: "Autres"
 vtable: "0x1462D06A0"
@@ -9,12 +9,12 @@ vtable: "0x1462D06A0"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-social + données + retirer + ami
+Action de l'interface : retirer un ami.
 
 - Vtable IDA : `0x1462D06A0`
 - Vtable Cheat Engine : `Project76Profile.exe+62D06A0`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

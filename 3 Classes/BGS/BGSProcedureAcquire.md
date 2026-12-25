@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "comportement d'IA + acquisition"
+role: "Comportement de PNJ : se procure un objet"
 parent: "BGSProcedureTyped<BGSProcedureBase>"
 categorie: "BGS"
 vtable: "0x14614E090"
@@ -9,12 +9,12 @@ vtable: "0x14614E090"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-comportement d'IA + acquisition
+Comportement de PNJ : se procure un objet.
 
 - Vtable IDA : `0x14614E090`
 - Vtable Cheat Engine : `Project76Profile.exe+614E090`
 - Fonctions dans la vtable : environ 36
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

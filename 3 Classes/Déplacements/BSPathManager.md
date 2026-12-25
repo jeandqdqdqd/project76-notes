@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "chemin + gestion"
+role: "Gère les demandes de chemin"
 parent: "BSTSingletonExplicit<BSPathManager>"
 categorie: "Déplacements"
 vtable: "0x1461E3DD0"
@@ -9,12 +9,12 @@ vtable: "0x1461E3DD0"
 
 Système : [[Déplacements et téléportation]] · Catégorie : [[Classes - Déplacements]]
 
-chemin + gestion
+Gère les demandes de chemin.
 
 - Vtable IDA : `0x1461E3DD0`
 - Vtable Cheat Engine : `Project76Profile.exe+61E3DD0`
 - Fonctions dans la vtable : environ 15
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

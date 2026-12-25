@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "actif + effet + script + objet + état envoyé au réseau + composant"
+role: "Réseau : une partie de l'état d'un objet, envoyée par le serveur"
 parent: "ScriptObjectSnapshotComponent"
 categorie: "Réseau et serveur"
 vtable: "0x14639FAF8"
@@ -9,12 +9,12 @@ vtable: "0x14639FAF8"
 
 Système : [[Réseau et serveur]] · Catégorie : [[Classes - Réseau et serveur]]
 
-actif + effet + script + objet + état envoyé au réseau + composant
+Réseau : une partie de l'état d'un objet, envoyée par le serveur.
 
 - Vtable IDA : `0x14639FAF8`
 - Vtable Cheat Engine : `Project76Profile.exe+639FAF8`
 - Fonctions dans la vtable : environ 15
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "photo + « gallery » + menu + supprimer"
+role: "Action de l'interface : supprimer une photo"
 parent: "TUIEventDispatcher<PhotoGalleryMenu_DeletePhoto>"
 categorie: "Menus et interface"
 vtable: "0x146347118"
@@ -9,12 +9,12 @@ vtable: "0x146347118"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Menus et interface]]
 
-photo + « gallery » + menu + supprimer
+Action de l'interface : supprimer une photo.
 
 - Vtable IDA : `0x146347118`
 - Vtable Cheat Engine : `Project76Profile.exe+6347118`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

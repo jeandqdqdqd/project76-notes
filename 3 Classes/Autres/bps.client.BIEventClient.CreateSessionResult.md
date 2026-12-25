@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« bps » + client + « bi » + événement + créer + session + résultat"
+role: "Réponse du service des statistiques d'usage de Bethesda"
 parent: "modèle C++"
 categorie: "Autres"
 vtable: "0x1468F4B40"
@@ -10,12 +10,12 @@ aliases: ["bps::client::BIEventClient::CreateSessionResult"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« bps » + client + « bi » + événement + créer + session + résultat
+Réponse du service des statistiques d'usage de Bethesda.
 
 - Vtable IDA : `0x1468F4B40`
 - Vtable Cheat Engine : `Project76Profile.exe+68F4B40`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

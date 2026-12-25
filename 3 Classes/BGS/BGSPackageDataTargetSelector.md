@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "comportement d'IA + données + cible + choix"
+role: "Un réglage d'un comportement de PNJ : nombre, lieu, cible ou sujet"
 parent: "BGSPackageDataPointerTemplate<IPackageData>"
 categorie: "BGS"
 vtable: "0x146148840"
@@ -9,12 +9,12 @@ vtable: "0x146148840"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-comportement d'IA + données + cible + choix
+Un réglage d'un comportement de PNJ : nombre, lieu, cible ou sujet.
 
 - Vtable IDA : `0x146148840`
 - Vtable Cheat Engine : `Project76Profile.exe+6148840`
 - Fonctions dans la vtable : environ 16
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

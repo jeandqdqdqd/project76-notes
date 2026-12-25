@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "réseau + composant"
+role: "Une partie des données partagées d'un objet"
 parent: "net::Component"
 categorie: "Autres"
 vtable: "0x1463DB228"
@@ -9,12 +9,12 @@ vtable: "0x1463DB228"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-réseau + composant
+Une partie des données partagées d'un objet.
 
 - Vtable IDA : `0x1463DB228`
 - Vtable Cheat Engine : `Project76Profile.exe+63DB228`
 - Fonctions dans la vtable : environ 15
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "passe + par + cible + déclencheur/gâchette + modificateur + « interface »"
+role: "Corrige une animation dans le graphe de comportement"
 parent: "BSIPassByTargetTriggerModifierSingleton"
 categorie: "Moteur (BS)"
 vtable: "0x1464EA6D8"
@@ -9,12 +9,12 @@ vtable: "0x1464EA6D8"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Moteur (BS)]]
 
-passe + par + cible + déclencheur/gâchette + modificateur + « interface »
+Corrige une animation dans le graphe de comportement.
 
 - Vtable IDA : `0x1464EA6D8`
 - Vtable Cheat Engine : `Project76Profile.exe+64EA6D8`
 - Fonctions dans la vtable : environ 4
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

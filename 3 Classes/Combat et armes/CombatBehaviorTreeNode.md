@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "combat + comportement + arbre + nœud"
+role: "IA de combat : un point de l'arbre"
 categorie: "Combat et armes"
 vtable: "0x14652ACE8"
 ---
@@ -8,12 +8,12 @@ vtable: "0x14652ACE8"
 
 Système : [[Combat et armes]] · Catégorie : [[Classes - Combat et armes]]
 
-combat + comportement + arbre + nœud
+IA de combat : un point de l'arbre.
 
 - Vtable IDA : `0x14652ACE8`
 - Vtable Cheat Engine : `Project76Profile.exe+652ACE8`
 - Fonctions dans la vtable : environ 11
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

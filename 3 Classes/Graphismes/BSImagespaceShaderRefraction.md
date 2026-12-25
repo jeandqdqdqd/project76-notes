@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« imagespace » + shader graphique + « refraction »"
+role: "Effet d'image : la déformation de l'image (chaleur, verre)"
 parent: "BSImagespaceShaderLegacy"
 categorie: "Graphismes"
 vtable: "0x146C5F0B8"
@@ -9,12 +9,12 @@ vtable: "0x146C5F0B8"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-« imagespace » + shader graphique + « refraction »
+Effet d'image : la déformation de l'image (chaleur, verre).
 
 - Vtable IDA : `0x146C5F0B8`
 - Vtable Cheat Engine : `Project76Profile.exe+6C5F0B8`
 - Fonctions dans la vtable : environ 20
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

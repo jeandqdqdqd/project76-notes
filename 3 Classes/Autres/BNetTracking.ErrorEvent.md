@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "réseau + suivi + erreur + événement"
+role: "Envoie une mesure ou un événement aux développeurs"
 parent: "BNetTracking::TrackerEvent"
 categorie: "Autres"
 vtable: "0x1461A4128"
@@ -10,12 +10,12 @@ aliases: ["BNetTracking::ErrorEvent"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-réseau + suivi + erreur + événement
+Envoie une mesure ou un événement aux développeurs.
 
 - Vtable IDA : `0x1461A4128`
 - Vtable Cheat Engine : `Project76Profile.exe+61A4128`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

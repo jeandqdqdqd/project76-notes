@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "comportement d'IA + arbre + objet"
+role: "Une partie des comportements automatiques des PNJ"
 categorie: "Autres"
 vtable: "0x14614A890"
 ---
@@ -8,12 +8,12 @@ vtable: "0x14614A890"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-comportement d'IA + arbre + objet
+Une partie des comportements automatiques des PNJ.
 
 - Vtable IDA : `0x14614A890`
 - Vtable Cheat Engine : `Project76Profile.exe+614A890`
 - Fonctions dans la vtable : environ 19
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

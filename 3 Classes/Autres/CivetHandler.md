@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« civet » + gestion"
+role: "Un petit serveur web intégré, pour les outils de test"
 categorie: "Autres"
 vtable: "0x146D3A990"
 ---
@@ -8,12 +8,12 @@ vtable: "0x146D3A990"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« civet » + gestion
+Un petit serveur web intégré, pour les outils de test.
 
 - Vtable IDA : `0x146D3A990`
 - Vtable Cheat Engine : `Project76Profile.exe+6D3A990`
 - Fonctions dans la vtable : environ 8
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

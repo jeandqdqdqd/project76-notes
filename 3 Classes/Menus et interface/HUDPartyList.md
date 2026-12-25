@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "affichage tête haute + « party » + liste"
+role: "Affichage en jeu : l'équipe"
 parent: "HUDComponentBase"
 categorie: "Menus et interface"
 vtable: "0x1462FC258"
@@ -9,12 +9,12 @@ vtable: "0x1462FC258"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Menus et interface]]
 
-affichage tête haute + « party » + liste
+Affichage en jeu : l'équipe.
 
 - Vtable IDA : `0x1462FC258`
 - Vtable Cheat Engine : `Project76Profile.exe+62FC258`
 - Fonctions dans la vtable : environ 8
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

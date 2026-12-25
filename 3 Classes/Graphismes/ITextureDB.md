@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "texture + « db »"
+role: "Charge ou garde des textures"
 categorie: "Graphismes"
 vtable: "0x146A305C8"
 ---
@@ -8,12 +8,12 @@ vtable: "0x146A305C8"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-texture + « db »
+Charge ou garde des textures.
 
 - Vtable IDA : `0x146A305C8`
 - Vtable Cheat Engine : `Project76Profile.exe+6A305C8`
 - Fonctions dans la vtable : environ 4
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

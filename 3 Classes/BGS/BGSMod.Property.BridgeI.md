@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "modification + « property » + « bridge »"
+role: "Une modification d'objet, ou ce qu'elle change (OMOD)"
 categorie: "BGS"
 vtable: "0x145F5B388"
 aliases: ["BGSMod::Property::BridgeI"]
@@ -9,12 +9,12 @@ aliases: ["BGSMod::Property::BridgeI"]
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-modification + « property » + « bridge »
+Une modification d'objet, ou ce qu'elle change (OMOD).
 
 - Vtable IDA : `0x145F5B388`
 - Vtable Cheat Engine : `Project76Profile.exe+5F5B388`
 - Fonctions dans la vtable : environ 11
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

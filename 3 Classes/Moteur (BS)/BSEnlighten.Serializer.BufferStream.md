@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "éclairage (Enlighten) + « serializer » + mémoire tampon + flux"
+role: "Une partie d'Enlighten, qui calcule la lumière indirecte"
 parent: "BSEnlighten::Serializer::Stream"
 categorie: "Moteur (BS)"
 vtable: "0x146C6F5E0"
@@ -10,12 +10,12 @@ aliases: ["BSEnlighten::Serializer::BufferStream"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Moteur (BS)]]
 
-éclairage (Enlighten) + « serializer » + mémoire tampon + flux
+Une partie d'Enlighten, qui calcule la lumière indirecte.
 
 - Vtable IDA : `0x146C6F5E0`
 - Vtable Cheat Engine : `Project76Profile.exe+6C6F5E0`
 - Fonctions dans la vtable : environ 16
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

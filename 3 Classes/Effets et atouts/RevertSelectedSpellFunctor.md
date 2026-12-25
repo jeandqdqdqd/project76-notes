@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« revert » + sélectionné + sort/effet + petite fonction"
+role: "Cherche ou parcourt des effets magiques"
 parent: "SaveLoadMagicCasterVisitor"
 categorie: "Effets et atouts"
 vtable: "0x1464A8A30"
@@ -9,12 +9,12 @@ vtable: "0x1464A8A30"
 
 Système : [[Perks, magie et effets]] · Catégorie : [[Classes - Effets et atouts]]
 
-« revert » + sélectionné + sort/effet + petite fonction
+Cherche ou parcourt des effets magiques.
 
 - Vtable IDA : `0x1464A8A30`
 - Vtable Cheat Engine : `Project76Profile.exe+64A8A30`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

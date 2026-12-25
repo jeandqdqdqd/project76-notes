@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "shader graphique + matériau"
+role: "Un shader, ou ses réglages d'affichage"
 parent: "BSIntrusiveRefCounted"
 categorie: "Graphismes"
 vtable: "0x146C6BB70"
@@ -9,12 +9,12 @@ vtable: "0x146C6BB70"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-shader graphique + matériau
+Un shader, ou ses réglages d'affichage.
 
 - Vtable IDA : `0x146C6BB70`
 - Vtable Cheat Engine : `Project76Profile.exe+6C6BB70`
 - Fonctions dans la vtable : environ 12
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

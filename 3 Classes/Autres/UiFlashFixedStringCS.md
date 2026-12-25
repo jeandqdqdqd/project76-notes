@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "interface + flash + « fixed » + texte + « cs »"
+role: "Transporte des données entre le jeu et les menus"
 parent: "UiFlashValue"
 categorie: "Autres"
 vtable: "0x14627FBF8"
@@ -9,12 +9,12 @@ vtable: "0x14627FBF8"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-interface + flash + « fixed » + texte + « cs »
+Transporte des données entre le jeu et les menus.
 
 - Vtable IDA : `0x14627FBF8`
 - Vtable Cheat Engine : `Project76Profile.exe+627FBF8`
 - Fonctions dans la vtable : environ 11
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "fiche + fabrique + parcours"
+role: "Crée les fiches du jeu selon leur type"
 categorie: "Autres"
 vtable: "0x145EC0258"
 aliases: ["IFormFactory::IFactoryVisitor"]
@@ -9,12 +9,12 @@ aliases: ["IFormFactory::IFactoryVisitor"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-fiche + fabrique + parcours
+Crée les fiches du jeu selon leur type.
 
 - Vtable IDA : `0x145EC0258`
 - Vtable Cheat Engine : `Project76Profile.exe+5EC0258`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

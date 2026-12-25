@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "comportement d'IA + manger + en cours + état"
+role: "Comportement de PNJ : mange (état en cours)"
 parent: "BGSTypedItem<BGSProcedureEatExecState>"
 categorie: "BGS"
 vtable: "0x14614B990"
@@ -9,12 +9,12 @@ vtable: "0x14614B990"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-comportement d'IA + manger + en cours + état
+Comportement de PNJ : mange (état en cours).
 
 - Vtable IDA : `0x14614B990`
 - Vtable Cheat Engine : `Project76Profile.exe+614B990`
 - Fonctions dans la vtable : environ 9
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

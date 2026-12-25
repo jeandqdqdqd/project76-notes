@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "éclaboussure + « goto » + boutique"
+role: "Action de l'interface : ouvrir un lien ou la boutique depuis l'annonce"
 parent: "TUIEventDispatcher<SplashGotoStore>"
 categorie: "Autres"
 vtable: "0x1462956F0"
@@ -9,12 +9,12 @@ vtable: "0x1462956F0"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-éclaboussure + « goto » + boutique
+Action de l'interface : ouvrir un lien ou la boutique depuis l'annonce.
 
 - Vtable IDA : `0x1462956F0`
 - Vtable Cheat Engine : `Project76Profile.exe+62956F0`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

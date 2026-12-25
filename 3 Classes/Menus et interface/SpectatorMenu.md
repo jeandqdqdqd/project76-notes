@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "spectateur + menu"
+role: "Menu : le mode spectateur"
 parent: "GameMenuBase"
 categorie: "Menus et interface"
 vtable: "0x1463531E8"
@@ -9,12 +9,12 @@ vtable: "0x1463531E8"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Menus et interface]]
 
-spectateur + menu
+Menu : le mode spectateur.
 
 - Vtable IDA : `0x1463531E8`
 - Vtable Cheat Engine : `Project76Profile.exe+63531E8`
 - Fonctions dans la vtable : environ 23
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

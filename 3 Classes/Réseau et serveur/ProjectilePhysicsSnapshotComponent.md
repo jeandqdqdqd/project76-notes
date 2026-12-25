@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "projectile + physique + état envoyé au réseau + composant"
+role: "Réseau : une partie de l'état d'un objet, envoyée par le serveur"
 parent: "PhysicsSnapshotComponent"
 categorie: "Réseau et serveur"
 vtable: "0x1463EEBA8"
@@ -9,12 +9,12 @@ vtable: "0x1463EEBA8"
 
 Système : [[Réseau et serveur]] · Catégorie : [[Classes - Réseau et serveur]]
 
-projectile + physique + état envoyé au réseau + composant
+Réseau : une partie de l'état d'un objet, envoyée par le serveur.
 
 - Vtable IDA : `0x1463EEBA8`
 - Vtable Cheat Engine : `Project76Profile.exe+63EEBA8`
 - Fonctions dans la vtable : environ 22
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

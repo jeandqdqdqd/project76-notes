@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "terminal + course + résultats + rappel"
+role: "Réponse du joueur à un message : utiliser un terminal"
 parent: "REFREventCallbacks::IEventCallback"
 categorie: "Autres"
 vtable: "0x146356C80"
@@ -9,12 +9,12 @@ vtable: "0x146356C80"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-terminal + course + résultats + rappel
+Réponse du joueur à un message : utiliser un terminal.
 
 - Vtable IDA : `0x146356C80`
 - Vtable Cheat Engine : `Project76Profile.exe+6356C80`
 - Fonctions dans la vtable : environ 5
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

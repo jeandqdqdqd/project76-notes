@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "donnée ajoutée + groupe + contrainte"
+role: "Donnée ajoutée à un objet : ses liaisons physiques"
 parent: "BSExtraData"
 categorie: "Données ajoutées (Extra)"
 vtable: "0x145EA6CE0"
@@ -9,12 +9,12 @@ vtable: "0x145EA6CE0"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - Données ajoutées (Extra)]]
 
-donnée ajoutée + groupe + contrainte
+Donnée ajoutée à un objet : ses liaisons physiques.
 
 - Vtable IDA : `0x145EA6CE0`
 - Vtable Cheat Engine : `Project76Profile.exe+5EA6CE0`
 - Fonctions dans la vtable : environ 8
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

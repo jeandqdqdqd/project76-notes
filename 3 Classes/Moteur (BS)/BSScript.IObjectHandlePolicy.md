@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "script + objet + référence + « policy »"
+role: "Une partie de la machine qui exécute les scripts Papyrus"
 categorie: "Moteur (BS)"
 vtable: "0x1465C0250"
 aliases: ["BSScript::IObjectHandlePolicy"]
@@ -9,12 +9,12 @@ aliases: ["BSScript::IObjectHandlePolicy"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Moteur (BS)]]
 
-script + objet + référence + « policy »
+Une partie de la machine qui exécute les scripts Papyrus.
 
 - Vtable IDA : `0x1465C0250`
 - Vtable Cheat Engine : `Project76Profile.exe+65C0250`
 - Fonctions dans la vtable : environ 17
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

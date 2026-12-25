@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "point + « viewer »"
+role: "Moteur graphique : l'affichage d'une valeur, pour les tests"
 parent: "DebugVariableViewerExpandAsGraph<NiPoint3>"
 categorie: "Graphismes"
 vtable: "0x14621DA20"
@@ -9,12 +9,12 @@ vtable: "0x14621DA20"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-point + « viewer »
+Moteur graphique : l'affichage d'une valeur, pour les tests.
 
 - Vtable IDA : `0x14621DA20`
 - Vtable Cheat Engine : `Project76Profile.exe+621DA20`
 - Fonctions dans la vtable : environ 6
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "affichage tête haute + rapide + conteneur + données + modèle"
+role: "Données envoyées au menu : le butin rapide"
 parent: "BSInputEventUser"
 categorie: "Menus et interface"
 vtable: "0x146314018"
@@ -9,12 +9,12 @@ vtable: "0x146314018"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Menus et interface]]
 
-affichage tête haute + rapide + conteneur + données + modèle
+Données envoyées au menu : le butin rapide.
 
 - Vtable IDA : `0x146314018`
 - Vtable Cheat Engine : `Project76Profile.exe+6314018`
 - Fonctions dans la vtable : environ 9
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

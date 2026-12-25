@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "puissance + armure + modification + menu"
+role: "Menu : la modification d'une armure assistée"
 parent: "ExamineMenu"
 categorie: "Menus et interface"
 vtable: "0x14634FF40"
@@ -9,12 +9,12 @@ vtable: "0x14634FF40"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Menus et interface]]
 
-puissance + armure + modification + menu
+Menu : la modification d'une armure assistée.
 
 - Vtable IDA : `0x14634FF40`
 - Vtable Cheat Engine : `Project76Profile.exe+634FF40`
 - Fonctions dans la vtable : environ 80
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "données + gestion + archive + « registration » + écoute"
+role: "Est prévenu quand une archive de données est ajoutée"
 parent: "modèle C++"
 categorie: "TES"
 vtable: "0x145EB6D40"
@@ -10,12 +10,12 @@ aliases: ["TESDataHandler::ArchiveRegistrationListener"]
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - TES]]
 
-données + gestion + archive + « registration » + écoute
+Est prévenu quand une archive de données est ajoutée.
 
 - Vtable IDA : `0x145EB6D40`
 - Vtable Cheat Engine : `Project76Profile.exe+5EB6D40`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

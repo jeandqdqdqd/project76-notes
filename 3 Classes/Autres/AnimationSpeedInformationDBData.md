@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "animation + vitesse + « information » + « db » + données"
+role: "Une partie du système d'animation"
 parent: "AnimationSpeedInformation"
 categorie: "Autres"
 vtable: "0x14691FF68"
@@ -9,12 +9,12 @@ vtable: "0x14691FF68"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-animation + vitesse + « information » + « db » + données
+Une partie du système d'animation.
 
 - Vtable IDA : `0x14691FF68`
 - Vtable Cheat Engine : `Project76Profile.exe+691FF68`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

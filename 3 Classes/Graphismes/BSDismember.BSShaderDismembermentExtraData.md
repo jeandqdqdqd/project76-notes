@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« dismember » + shader graphique + « dismemberment » + donnée ajoutée + données"
+role: "Un shader, ou ses réglages d'affichage"
 parent: "NiExtraData"
 categorie: "Graphismes"
 vtable: "0x146C6B8E8"
@@ -10,12 +10,12 @@ aliases: ["BSDismember::BSShaderDismembermentExtraData"]
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-« dismember » + shader graphique + « dismemberment » + donnée ajoutée + données
+Un shader, ou ses réglages d'affichage.
 
 - Vtable IDA : `0x146C6B8E8`
 - Vtable Cheat Engine : `Project76Profile.exe+6C6B8E8`
 - Fonctions dans la vtable : environ 50
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

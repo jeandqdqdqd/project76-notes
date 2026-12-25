@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "affichage tête haute + « crosshair »"
+role: "Affichage en jeu : le viseur"
 parent: "HUDComponentBase"
 categorie: "Menus et interface"
 vtable: "0x1462F82B0"
@@ -9,12 +9,12 @@ vtable: "0x1462F82B0"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Menus et interface]]
 
-affichage tête haute + « crosshair »
+Affichage en jeu : le viseur.
 
 - Vtable IDA : `0x1462F82B0`
 - Vtable Cheat Engine : `Project76Profile.exe+62F82B0`
 - Fonctions dans la vtable : environ 8
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "script + objet + « processor »"
+role: "Une partie de la machine qui exécute les scripts Papyrus"
 categorie: "Joueur, PNJ et IA"
 vtable: "0x146C2FF88"
 aliases: ["BSScript::IObjectProcessor"]
@@ -9,12 +9,12 @@ aliases: ["BSScript::IObjectProcessor"]
 
 Système : [[PNJ et IA]] · Catégorie : [[Classes - Joueur, PNJ et IA]]
 
-script + objet + « processor »
+Une partie de la machine qui exécute les scripts Papyrus.
 
 - Vtable IDA : `0x146C2FF88`
 - Vtable Cheat Engine : `Project76Profile.exe+6C2FF88`
 - Fonctions dans la vtable : environ 4
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

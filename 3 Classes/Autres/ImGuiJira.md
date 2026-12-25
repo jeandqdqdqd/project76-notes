@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« im » + interface + « jira »"
+role: "Envoie un rapport de bug à l'outil des développeurs"
 parent: "BSImGuiTabWindow<ImGuiJira>"
 categorie: "Autres"
 vtable: "0x1461A55F0"
@@ -9,12 +9,12 @@ vtable: "0x1461A55F0"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« im » + interface + « jira »
+Envoie un rapport de bug à l'outil des développeurs.
 
 - Vtable IDA : `0x1461A55F0`
 - Vtable Cheat Engine : `Project76Profile.exe+61A55F0`
 - Fonctions dans la vtable : environ 5
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

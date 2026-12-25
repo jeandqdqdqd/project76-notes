@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "établi + outils + « recipe » + état + remplaçant"
+role: "Des données de fabrication"
 parent: "modèle C++"
 categorie: "Autres"
 vtable: "0x14639D0B8"
@@ -10,12 +10,12 @@ aliases: ["WorkbenchUtils::RecipeConditionsProxy"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-établi + outils + « recipe » + état + remplaçant
+Des données de fabrication.
 
 - Vtable IDA : `0x14639D0B8`
 - Vtable Cheat Engine : `Project76Profile.exe+639D0B8`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

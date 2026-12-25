@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "scène + action + radio"
+role: "Étape d'une scène : une radio joue"
 parent: "BGSSceneAction"
 categorie: "BGS"
 vtable: "0x146032120"
@@ -9,12 +9,12 @@ vtable: "0x146032120"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-scène + action + radio
+Étape d'une scène : une radio joue.
 
 - Vtable IDA : `0x146032120`
 - Vtable Cheat Engine : `Project76Profile.exe+6032120`
 - Fonctions dans la vtable : environ 18
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

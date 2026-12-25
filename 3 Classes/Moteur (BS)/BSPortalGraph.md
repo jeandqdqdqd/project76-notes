@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« portal » + graphe"
+role: "Le lien entre pièces et portes, pour ne dessiner que ce qu'on voit"
 parent: "NiRefObject"
 categorie: "Moteur (BS)"
 vtable: "0x146A35F90"
@@ -9,12 +9,12 @@ vtable: "0x146A35F90"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Moteur (BS)]]
 
-« portal » + graphe
+Le lien entre pièces et portes, pour ne dessiner que ce qu'on voit.
 
 - Vtable IDA : `0x146A35F90`
 - Vtable Cheat Engine : `Project76Profile.exe+6A35F90`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

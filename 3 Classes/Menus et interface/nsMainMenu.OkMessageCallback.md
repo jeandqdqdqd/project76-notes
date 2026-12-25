@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« ns » + principal + menu + « ok » + message + rappel"
+role: "Réagit au bouton choisi dans un message"
 parent: "IMessageBoxCallback"
 categorie: "Menus et interface"
 vtable: "0x146586070"
@@ -10,12 +10,12 @@ aliases: ["nsMainMenu::OkMessageCallback"]
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Menus et interface]]
 
-« ns » + principal + menu + « ok » + message + rappel
+Réagit au bouton choisi dans un message.
 
 - Vtable IDA : `0x146586070`
 - Vtable Cheat Engine : `Project76Profile.exe+6586070`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

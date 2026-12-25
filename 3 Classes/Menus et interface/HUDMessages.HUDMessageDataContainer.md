@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "affichage tête haute + message + données + conteneur"
+role: "Le contenu d'un message affiché en jeu"
 parent: "IUIDataPayload"
 categorie: "Menus et interface"
 vtable: "0x146305040"
@@ -10,12 +10,12 @@ aliases: ["HUDMessages::HUDMessageDataContainer"]
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Menus et interface]]
 
-affichage tête haute + message + données + conteneur
+Le contenu d'un message affiché en jeu.
 
 - Vtable IDA : `0x146305040`
 - Vtable Cheat Engine : `Project76Profile.exe+6305040`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

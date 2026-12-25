@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "texte + entrée + menu + début + « edit »"
+role: "Action de l'interface : commencer ou finir la saisie d'un texte"
 parent: "TUIEventDispatcher<TextInputMenu_StartEditText>"
 categorie: "Menus et interface"
 vtable: "0x146357428"
@@ -9,12 +9,12 @@ vtable: "0x146357428"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Menus et interface]]
 
-texte + entrée + menu + début + « edit »
+Action de l'interface : commencer ou finir la saisie d'un texte.
 
 - Vtable IDA : `0x146357428`
 - Vtable Cheat Engine : `Project76Profile.exe+6357428`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

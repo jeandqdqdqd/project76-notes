@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "texture + interface + valeur"
+role: "Transporte des données entre le jeu et les menus"
 parent: "StringUIValue"
 categorie: "Graphismes"
 vtable: "0x1462E6840"
@@ -9,12 +9,12 @@ vtable: "0x1462E6840"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-texture + interface + valeur
+Transporte des données entre le jeu et les menus.
 
 - Vtable IDA : `0x1462E6840`
 - Vtable Cheat Engine : `Project76Profile.exe+62E6840`
 - Fonctions dans la vtable : environ 19
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

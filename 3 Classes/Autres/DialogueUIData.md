@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "dialogue + interface + données"
+role: "Des données de dialogue pour l'interface"
 parent: "IUIDataModel"
 categorie: "Autres"
 vtable: "0x1462606B8"
@@ -9,12 +9,12 @@ vtable: "0x1462606B8"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-dialogue + interface + données
+Des données de dialogue pour l'interface.
 
 - Vtable IDA : `0x1462606B8`
 - Vtable Cheat Engine : `Project76Profile.exe+62606B8`
 - Fonctions dans la vtable : environ 5
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

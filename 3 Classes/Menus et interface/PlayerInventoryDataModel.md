@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "joueur + inventaire + données + modèle"
+role: "Données envoyées au menu : l'inventaire"
 parent: "IUIDataModel"
 categorie: "Menus et interface"
 vtable: "0x1462C5718"
@@ -9,12 +9,12 @@ vtable: "0x1462C5718"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Menus et interface]]
 
-joueur + inventaire + données + modèle
+Données envoyées au menu : l'inventaire.
 
 - Vtable IDA : `0x1462C5718`
 - Vtable Cheat Engine : `Project76Profile.exe+62C5718`
 - Fonctions dans la vtable : environ 5
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "annonce à l'écran + événement + fondu + sortie"
+role: "Action de l'interface : finir l'affichage d'une grande annonce"
 parent: "TUIEventDispatcher<FanfareEvent_FadeOut>"
 categorie: "Autres"
 vtable: "0x14630B688"
@@ -9,12 +9,12 @@ vtable: "0x14630B688"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-annonce à l'écran + événement + fondu + sortie
+Action de l'interface : finir l'affichage d'une grande annonce.
 
 - Vtable IDA : `0x14630B688`
 - Vtable Cheat Engine : `Project76Profile.exe+630B688`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

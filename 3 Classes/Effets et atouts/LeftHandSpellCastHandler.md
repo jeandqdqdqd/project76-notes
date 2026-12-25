@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "gauche + main + sort/effet + lancer + gestion"
+role: "Réagit à : un sort lancé (reste de Skyrim)"
 parent: "IHandlerFunctor<Actor>"
 categorie: "Effets et atouts"
 vtable: "0x1464E25C8"
@@ -9,12 +9,12 @@ vtable: "0x1464E25C8"
 
 Système : [[Perks, magie et effets]] · Catégorie : [[Classes - Effets et atouts]]
 
-gauche + main + sort/effet + lancer + gestion
+Réagit à : un sort lancé (reste de Skyrim).
 
 - Vtable IDA : `0x1464E25C8`
 - Vtable Cheat Engine : `Project76Profile.exe+64E25C8`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

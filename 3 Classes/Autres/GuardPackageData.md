@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "garde + comportement d'IA + données"
+role: "Les données d'un comportement de PNJ"
 parent: "TESPackageData"
 categorie: "Autres"
 vtable: "0x1464DE868"
@@ -9,12 +9,12 @@ vtable: "0x1464DE868"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-garde + comportement d'IA + données
+Les données d'un comportement de PNJ.
 
 - Vtable IDA : `0x1464DE868`
 - Vtable Cheat Engine : `Project76Profile.exe+64DE868`
 - Fonctions dans la vtable : environ 6
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

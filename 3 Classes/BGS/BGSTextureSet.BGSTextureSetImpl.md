@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "texture + définir + « impl »"
+role: "Un groupe de textures (TXST)"
 parent: "BSTextureSet"
 categorie: "BGS"
 vtable: "0x145FE0FC8"
@@ -10,12 +10,12 @@ aliases: ["BGSTextureSet::BGSTextureSetImpl"]
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-texture + définir + « impl »
+Un groupe de textures (TXST).
 
 - Vtable IDA : `0x145FE0FC8`
 - Vtable Cheat Engine : `Project76Profile.exe+5FE0FC8`
 - Fonctions dans la vtable : environ 53
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "mouvement + requête + vol"
+role: "Gère le déplacement en vol"
 parent: "IMovementInterface"
 categorie: "Déplacements"
 vtable: "0x146C13840"
@@ -9,12 +9,12 @@ vtable: "0x146C13840"
 
 Système : [[Déplacements et téléportation]] · Catégorie : [[Classes - Déplacements]]
 
-mouvement + requête + vol
+Gère le déplacement en vol.
 
 - Vtable IDA : `0x146C13840`
 - Vtable Cheat Engine : `Project76Profile.exe+6C13840`
 - Fonctions dans la vtable : environ 1
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

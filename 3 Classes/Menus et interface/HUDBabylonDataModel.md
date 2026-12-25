@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "affichage tête haute + Babylon (mode de jeu) + données + modèle"
+role: "Données envoyées au menu : l'affichage de Nuclear Winter"
 parent: "BSTEventSink<QuickplayAnnouncementEvent>"
 categorie: "Menus et interface"
 vtable: "0x1462F5670"
@@ -9,12 +9,12 @@ vtable: "0x1462F5670"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Menus et interface]]
 
-affichage tête haute + Babylon (mode de jeu) + données + modèle
+Données envoyées au menu : l'affichage de Nuclear Winter.
 
 - Vtable IDA : `0x1462F5670`
 - Vtable Cheat Engine : `Project76Profile.exe+62F5670`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

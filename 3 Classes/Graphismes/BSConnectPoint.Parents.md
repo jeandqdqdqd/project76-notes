@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "connexion + point + « parents »"
+role: "Fixe un élément sur un modèle : pièce d'arme, effet, objet"
 parent: "NiExtraData"
 categorie: "Graphismes"
 vtable: "0x14696D448"
@@ -10,12 +10,12 @@ aliases: ["BSConnectPoint::Parents"]
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-connexion + point + « parents »
+Fixe un élément sur un modèle : pièce d'arme, effet, objet.
 
 - Vtable IDA : `0x14696D448`
 - Vtable Cheat Engine : `Project76Profile.exe+696D448`
 - Fonctions dans la vtable : environ 50
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

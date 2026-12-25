@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "inventaire + « scoring » + petite fonction"
+role: "Note les objets d'un inventaire pour choisir le meilleur"
 categorie: "Autres"
 vtable: "0x145FCBC50"
 ---
@@ -8,12 +8,12 @@ vtable: "0x145FCBC50"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-inventaire + « scoring » + petite fonction
+Note les objets d'un inventaire pour choisir le meilleur.
 
 - Vtable IDA : `0x145FCBC50`
 - Vtable Cheat Engine : `Project76Profile.exe+5FCBC50`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

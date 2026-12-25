@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "script + mémoire + page + « policy »"
+role: "Gère la mémoire des scripts Papyrus"
 categorie: "Moteur (BS)"
 vtable: "0x146C29930"
 aliases: ["BSScript::IMemoryPagePolicy"]
@@ -9,12 +9,12 @@ aliases: ["BSScript::IMemoryPagePolicy"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Moteur (BS)]]
 
-script + mémoire + page + « policy »
+Gère la mémoire des scripts Papyrus.
 
 - Vtable IDA : `0x146C29930`
 - Vtable Cheat Engine : `Project76Profile.exe+6C29930`
 - Fonctions dans la vtable : environ 6
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

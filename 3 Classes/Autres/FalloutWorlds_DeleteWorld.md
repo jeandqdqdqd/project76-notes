@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« fallout » + monde + supprimer"
+role: "Action de l'interface : supprimer un monde personnalisé"
 parent: "TUIEventDispatcher<FalloutWorlds_DeleteWorld>"
 categorie: "Autres"
 vtable: "0x146261A88"
@@ -9,12 +9,12 @@ vtable: "0x146261A88"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« fallout » + monde + supprimer
+Action de l'interface : supprimer un monde personnalisé.
 
 - Vtable IDA : `0x146261A88`
 - Vtable Cheat Engine : `Project76Profile.exe+6261A88`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

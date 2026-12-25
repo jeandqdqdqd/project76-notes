@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "vol + « cruising » + gestion"
+role: "Réagit à : le vol normal"
 parent: "IHandlerFunctor<Actor>"
 categorie: "Déplacements"
 vtable: "0x1464E2908"
@@ -9,12 +9,12 @@ vtable: "0x1464E2908"
 
 Système : [[Déplacements et téléportation]] · Catégorie : [[Classes - Déplacements]]
 
-vol + « cruising » + gestion
+Réagit à : le vol normal.
 
 - Vtable IDA : `0x1464E2908`
 - Vtable Cheat Engine : `Project76Profile.exe+64E2908`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« loadout » + données + gestion"
+role: "Gère les tenues ou configurations enregistrées"
 parent: "BSTSingletonSDM<LoadoutDataManager>"
 categorie: "Autres"
 vtable: "0x14622D0D8"
@@ -9,12 +9,12 @@ vtable: "0x14622D0D8"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« loadout » + données + gestion
+Gère les tenues ou configurations enregistrées.
 
 - Vtable IDA : `0x14622D0D8`
 - Vtable Cheat Engine : `Project76Profile.exe+622D0D8`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

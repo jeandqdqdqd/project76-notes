@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "modification + gestion + « priv » + supprimer + « library » + confirmation + rappel"
+role: "Réponse du joueur à une question : supprimer des mods"
 parent: "IMessageBoxCallback"
 categorie: "Autres"
 vtable: "0x14633C158"
@@ -10,12 +10,12 @@ aliases: ["ModManager_Priv::DeleteLibraryMod_ConfirmCallback"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-modification + gestion + « priv » + supprimer + « library » + confirmation + rappel
+Réponse du joueur à une question : supprimer des mods.
 
 - Vtable IDA : `0x14633C158`
 - Vtable Cheat Engine : `Project76Profile.exe+633C158`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

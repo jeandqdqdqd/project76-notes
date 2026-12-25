@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« radial » + gestion"
+role: "La roue des favoris et ses cases"
 parent: "BSTSingletonSDM<RadialManager>"
 categorie: "Autres"
 vtable: "0x1463163A8"
@@ -9,12 +9,12 @@ vtable: "0x1463163A8"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« radial » + gestion
+La roue des favoris et ses cases.
 
 - Vtable IDA : `0x1463163A8`
 - Vtable Cheat Engine : `Project76Profile.exe+63163A8`
 - Fonctions dans la vtable : environ 1
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

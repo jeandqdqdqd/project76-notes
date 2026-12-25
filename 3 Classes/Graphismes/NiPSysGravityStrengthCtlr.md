@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« sys » + gravité + force + « ctlr »"
+role: "Attire les particules"
 parent: "NiPSysModifierFloatCtlr"
 categorie: "Graphismes"
 vtable: "0x146CE7190"
@@ -9,12 +9,12 @@ vtable: "0x146CE7190"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-« sys » + gravité + force + « ctlr »
+Attire les particules.
 
 - Vtable IDA : `0x146CE7190`
 - Vtable Cheat Engine : `Project76Profile.exe+6CE7190`
 - Fonctions dans la vtable : environ 73
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

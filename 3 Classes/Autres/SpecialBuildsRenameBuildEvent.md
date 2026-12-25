@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "spécial + construction + « rename » + événement"
+role: "Action de l'interface : renommer une configuration S.P.E.C.I.A.L."
 parent: "TUIEventDispatcher<SpecialBuildsRenameBuildEvent>"
 categorie: "Autres"
 vtable: "0x146291778"
@@ -9,12 +9,12 @@ vtable: "0x146291778"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-spécial + construction + « rename » + événement
+Action de l'interface : renommer une configuration S.P.E.C.I.A.L..
 
 - Vtable IDA : `0x146291778`
 - Vtable Cheat Engine : `Project76Profile.exe+6291778`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

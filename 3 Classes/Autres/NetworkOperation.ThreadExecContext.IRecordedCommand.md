@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "réseau + « operation » + fil d'exécution + en cours + contexte + « recorded » + commande"
+role: "Fait tourner des calculs en parallèle"
 categorie: "Autres"
 vtable: "0x145E55128"
 aliases: ["NetworkOperation::ThreadExecContext::IRecordedCommand"]
@@ -9,12 +9,12 @@ aliases: ["NetworkOperation::ThreadExecContext::IRecordedCommand"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-réseau + « operation » + fil d'exécution + en cours + contexte + « recorded » + commande
+Fait tourner des calculs en parallèle.
 
 - Vtable IDA : `0x145E55128`
 - Vtable Cheat Engine : `Project76Profile.exe+5E55128`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

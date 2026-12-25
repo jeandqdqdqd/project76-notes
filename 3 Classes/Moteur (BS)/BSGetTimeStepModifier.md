@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "obtenir + temps + pas/étape + modificateur"
+role: "Corrige une animation dans le graphe de comportement"
 parent: "hkbModifier"
 categorie: "Moteur (BS)"
 vtable: "0x14685B5D8"
@@ -9,12 +9,12 @@ vtable: "0x14685B5D8"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Moteur (BS)]]
 
-obtenir + temps + pas/étape + modificateur
+Corrige une animation dans le graphe de comportement.
 
 - Vtable IDA : `0x14685B5D8`
 - Vtable Cheat Engine : `Project76Profile.exe+685B5D8`
 - Fonctions dans la vtable : environ 25
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

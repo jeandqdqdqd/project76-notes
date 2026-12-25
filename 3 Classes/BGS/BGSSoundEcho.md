@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "son + « echo »"
+role: "Un écho"
 parent: "TESBoundAnimObject"
 categorie: "BGS"
 vtable: "0x145F4FA08"
@@ -9,12 +9,12 @@ vtable: "0x145F4FA08"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-son + « echo »
+Un écho.
 
 - Vtable IDA : `0x145F4FA08`
 - Vtable Cheat Engine : `Project76Profile.exe+5F4FA08`
 - Fonctions dans la vtable : environ 132
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

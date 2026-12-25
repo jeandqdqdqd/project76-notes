@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "inventaire + mise à jour + données"
+role: "Un changement dans l'inventaire"
 parent: "IUIMessageData"
 categorie: "Autres"
 vtable: "0x14658B398"
@@ -9,12 +9,12 @@ vtable: "0x14658B398"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-inventaire + mise à jour + données
+Un changement dans l'inventaire.
 
 - Vtable IDA : `0x14658B398`
 - Vtable Cheat Engine : `Project76Profile.exe+658B398`
 - Fonctions dans la vtable : environ 4
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

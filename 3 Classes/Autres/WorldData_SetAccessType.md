@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "monde + données + définir + accès + type"
+role: "Action de l'interface : choisir qui peut entrer dans le monde"
 parent: "TUIEventDispatcher<WorldData_SetAccessType>"
 categorie: "Autres"
 vtable: "0x1462DE420"
@@ -9,12 +9,12 @@ vtable: "0x1462DE420"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-monde + données + définir + accès + type
+Action de l'interface : choisir qui peut entrer dans le monde.
 
 - Vtable IDA : `0x1462DE420`
 - Vtable Cheat Engine : `Project76Profile.exe+62DE420`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

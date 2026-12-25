@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« edit » + « fallout » + monde + données + modèle"
+role: "Données envoyées au menu : les mondes personnalisés"
 parent: "IUIDataModel"
 categorie: "Menus et interface"
 vtable: "0x1462658F8"
@@ -9,12 +9,12 @@ vtable: "0x1462658F8"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Menus et interface]]
 
-« edit » + « fallout » + monde + données + modèle
+Données envoyées au menu : les mondes personnalisés.
 
 - Vtable IDA : `0x1462658F8`
 - Vtable Cheat Engine : `Project76Profile.exe+62658F8`
 - Fonctions dans la vtable : environ 5
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

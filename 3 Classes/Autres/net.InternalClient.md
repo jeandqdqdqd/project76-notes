@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "réseau + interne + client"
+role: "Une partie du réseau du jeu"
 parent: "net::InternalHost"
 categorie: "Autres"
 vtable: "0x146CFE3A8"
@@ -10,12 +10,12 @@ aliases: ["net::InternalClient"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-réseau + interne + client
+Une partie du réseau du jeu.
 
 - Vtable IDA : `0x146CFE3A8`
 - Vtable Cheat Engine : `Project76Profile.exe+6CFE3A8`
 - Fonctions dans la vtable : environ 6
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

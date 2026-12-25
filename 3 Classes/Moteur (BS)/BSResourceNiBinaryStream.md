@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "ressource + « binary » + flux"
+role: "Lit ou écrit des fichiers"
 parent: "NiBinaryStream"
 categorie: "Moteur (BS)"
 vtable: "0x146CC9890"
@@ -9,12 +9,12 @@ vtable: "0x146CC9890"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Moteur (BS)]]
 
-ressource + « binary » + flux
+Lit ou écrit des fichiers.
 
 - Vtable IDA : `0x146CC9890`
 - Vtable Cheat Engine : `Project76Profile.exe+6CC9890`
 - Fonctions dans la vtable : environ 7
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

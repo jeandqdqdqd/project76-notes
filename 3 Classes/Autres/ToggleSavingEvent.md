@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« toggle » + « saving » + événement"
+role: "Action de l'interface : montrer ou cacher l'icône de sauvegarde"
 parent: "TUIEventDispatcher<ToggleSavingEvent>"
 categorie: "Autres"
 vtable: "0x146248A90"
@@ -9,12 +9,12 @@ vtable: "0x146248A90"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« toggle » + « saving » + événement
+Action de l'interface : montrer ou cacher l'icône de sauvegarde.
 
 - Vtable IDA : `0x146248A90`
 - Vtable Cheat Engine : `Project76Profile.exe+6248A90`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

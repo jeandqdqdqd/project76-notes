@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« iui » + données + « payload »"
+role: "Transporte des données entre le jeu et les menus"
 categorie: "Autres"
 vtable: "0x14618E8E8"
 ---
@@ -8,12 +8,12 @@ vtable: "0x14618E8E8"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« iui » + données + « payload »
+Transporte des données entre le jeu et les menus.
 
 - Vtable IDA : `0x14618E8E8`
 - Vtable Cheat Engine : `Project76Profile.exe+618E8E8`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

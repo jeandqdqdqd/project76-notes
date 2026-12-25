@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "comportement d'IA + arbre + « simultaneous » + en cours + état"
+role: "Comportement de PNJ : fait plusieurs actions en même temps (état en cours)"
 parent: "BGSTypedItem<BGSProcedureTreeSimultaneousExecState>"
 categorie: "BGS"
 vtable: "0x14614B590"
@@ -9,12 +9,12 @@ vtable: "0x14614B590"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-comportement d'IA + arbre + « simultaneous » + en cours + état
+Comportement de PNJ : fait plusieurs actions en même temps (état en cours).
 
 - Vtable IDA : `0x14614B590`
 - Vtable Cheat Engine : `Project76Profile.exe+614B590`
 - Fonctions dans la vtable : environ 9
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

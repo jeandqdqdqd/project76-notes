@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "donnée ajoutée + compagnon"
+role: "Donnée ajoutée à un objet : les compagnons qui le suivent"
 parent: "BSExtraData"
 categorie: "Données ajoutées (Extra)"
 vtable: "0x145E9A088"
@@ -9,12 +9,12 @@ vtable: "0x145E9A088"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - Données ajoutées (Extra)]]
 
-donnée ajoutée + compagnon
+Donnée ajoutée à un objet : les compagnons qui le suivent.
 
 - Vtable IDA : `0x145E9A088`
 - Vtable Cheat Engine : `Project76Profile.exe+5E9A088`
 - Fonctions dans la vtable : environ 8
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

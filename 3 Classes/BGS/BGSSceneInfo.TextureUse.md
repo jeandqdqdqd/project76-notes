@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "scène + information + texture + utilisation"
+role: "Des informations sur ce qui est affiché"
 parent: "BSShaderProperty::ForEachVisitor"
 categorie: "BGS"
 vtable: "0x145ED7FA8"
@@ -10,12 +10,12 @@ aliases: ["BGSSceneInfo::TextureUse"]
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-scène + information + texture + utilisation
+Des informations sur ce qui est affiché.
 
 - Vtable IDA : `0x145ED7FA8`
 - Vtable Cheat Engine : `Project76Profile.exe+5ED7FA8`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

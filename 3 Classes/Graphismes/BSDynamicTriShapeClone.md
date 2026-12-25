@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "dynamique + triangle + forme + « clone »"
+role: "Un maillage à afficher, ou ses données"
 parent: "BSGeometry"
 categorie: "Graphismes"
 vtable: "0x146CCD700"
@@ -9,12 +9,12 @@ vtable: "0x146CCD700"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-dynamique + triangle + forme + « clone »
+Un maillage à afficher, ou ses données.
 
 - Vtable IDA : `0x146CCD700`
 - Vtable Cheat Engine : `Project76Profile.exe+6CCD700`
 - Fonctions dans la vtable : environ 74
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

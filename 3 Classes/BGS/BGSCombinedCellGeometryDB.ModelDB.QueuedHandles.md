@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "combiné + cellule du monde + géométrie + « db » + modèle + en attente + référence"
+role: "Charge des modèles 3D"
 parent: "modèle C++"
 categorie: "BGS"
 vtable: "0x145F8F788"
@@ -10,12 +10,12 @@ aliases: ["BGSCombinedCellGeometryDB::ModelDB::QueuedHandles"]
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-combiné + cellule du monde + géométrie + « db » + modèle + en attente + référence
+Charge des modèles 3D.
 
 - Vtable IDA : `0x145F8F788`
 - Vtable Cheat Engine : `Project76Profile.exe+5F8F788`
 - Fonctions dans la vtable : environ 23
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "réseau + interne + « peer »"
+role: "Une partie du réseau du jeu"
 parent: "net::NetworkConnectionConsumer"
 categorie: "Autres"
 vtable: "0x146CF99D0"
@@ -10,12 +10,12 @@ aliases: ["net::InternalPeer"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-réseau + interne + « peer »
+Une partie du réseau du jeu.
 
 - Vtable IDA : `0x146CF99D0`
 - Vtable Cheat Engine : `Project76Profile.exe+6CF99D0`
 - Fonctions dans la vtable : environ 7
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

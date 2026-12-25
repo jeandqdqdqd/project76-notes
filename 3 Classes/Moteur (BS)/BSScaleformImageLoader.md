@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« scaleform » + image + « loader »"
+role: "Relie un menu Scaleform au jeu"
 parent: "Scaleform::GFx::ImageCreator"
 categorie: "Moteur (BS)"
 vtable: "0x146A582E8"
@@ -9,12 +9,12 @@ vtable: "0x146A582E8"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Moteur (BS)]]
 
-« scaleform » + image + « loader »
+Relie un menu Scaleform au jeu.
 
 - Vtable IDA : `0x146A582E8`
 - Vtable Cheat Engine : `Project76Profile.exe+6A582E8`
 - Fonctions dans la vtable : environ 6
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

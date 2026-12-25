@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "déplacement + demande + apparition + point + carte"
+role: "Cherche des points d'apparition"
 parent: "PathingRequest"
 categorie: "Déplacements"
 vtable: "0x145F262F8"
@@ -9,12 +9,12 @@ vtable: "0x145F262F8"
 
 Système : [[Déplacements et téléportation]] · Catégorie : [[Classes - Déplacements]]
 
-déplacement + demande + apparition + point + carte
+Cherche des points d'apparition.
 
 - Vtable IDA : `0x145F262F8`
 - Vtable Cheat Engine : `Project76Profile.exe+5F262F8`
 - Fonctions dans la vtable : environ 13
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

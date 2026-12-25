@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "regard + « ik » + « note »"
+role: "Anime une partie d'un modèle"
 parent: "BSAnimNote"
 categorie: "Graphismes"
 vtable: "0x146CC3250"
@@ -9,12 +9,12 @@ vtable: "0x146CC3250"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-regard + « ik » + « note »
+Anime une partie d'un modèle.
 
 - Vtable IDA : `0x146CC3250`
 - Vtable Cheat Engine : `Project76Profile.exe+6CC3250`
 - Fonctions dans la vtable : environ 47
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

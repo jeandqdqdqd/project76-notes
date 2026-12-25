@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« fallout » + monde + personnage + menu"
+role: "Menu : le choix du personnage dans Fallout Worlds"
 parent: "GameMenuBase"
 categorie: "Menus et interface"
 vtable: "0x146332648"
@@ -9,12 +9,12 @@ vtable: "0x146332648"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Menus et interface]]
 
-« fallout » + monde + personnage + menu
+Menu : le choix du personnage dans Fallout Worlds.
 
 - Vtable IDA : `0x146332648`
 - Vtable Cheat Engine : `Project76Profile.exe+6332648`
 - Fonctions dans la vtable : environ 23
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

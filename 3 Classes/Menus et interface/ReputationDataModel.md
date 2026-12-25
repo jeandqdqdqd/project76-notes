@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« reputation » + données + modèle"
+role: "Données envoyées au menu : la réputation"
 parent: "IUIDataModel"
 categorie: "Menus et interface"
 vtable: "0x14628D200"
@@ -9,12 +9,12 @@ vtable: "0x14628D200"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Menus et interface]]
 
-« reputation » + données + modèle
+Données envoyées au menu : la réputation.
 
 - Vtable IDA : `0x14628D200`
 - Vtable Cheat Engine : `Project76Profile.exe+628D200`
 - Fonctions dans la vtable : environ 5
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

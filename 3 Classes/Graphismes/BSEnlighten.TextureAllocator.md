@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "éclairage (Enlighten) + texture + « allocator »"
+role: "Une partie d'Enlighten, qui calcule la lumière indirecte"
 parent: "Enlighten::IGpuTextureAllocator"
 categorie: "Graphismes"
 vtable: "0x146C47D58"
@@ -10,12 +10,12 @@ aliases: ["BSEnlighten::TextureAllocator"]
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-éclairage (Enlighten) + texture + « allocator »
+Une partie d'Enlighten, qui calcule la lumière indirecte.
 
 - Vtable IDA : `0x146C47D58`
 - Vtable Cheat Engine : `Project76Profile.exe+6C47D58`
 - Fonctions dans la vtable : environ 5
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« multi » + cible + « tread » + « transf » + contrôleur"
+role: "Anime une partie d'un modèle"
 parent: "NiInterpController"
 categorie: "Graphismes"
 vtable: "0x146CB2690"
@@ -9,12 +9,12 @@ vtable: "0x146CB2690"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-« multi » + cible + « tread » + « transf » + contrôleur
+Anime une partie d'un modèle.
 
 - Vtable IDA : `0x146CB2690`
 - Vtable Cheat Engine : `Project76Profile.exe+6CB2690`
 - Fonctions dans la vtable : environ 69
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

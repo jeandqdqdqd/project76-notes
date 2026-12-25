@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "joueur + commandes"
+role: "Lit les commandes du joueur"
 parent: "BSInputEventReceiver"
 categorie: "Joueur, PNJ et IA"
 vtable: "0x1464D8A80"
@@ -9,12 +9,12 @@ vtable: "0x1464D8A80"
 
 Système : [[PNJ et IA]] · Catégorie : [[Classes - Joueur, PNJ et IA]]
 
-joueur + commandes
+Lit les commandes du joueur.
 
 - Vtable IDA : `0x1464D8A80`
 - Vtable Cheat Engine : `Project76Profile.exe+64D8A80`
 - Fonctions dans la vtable : environ 1
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

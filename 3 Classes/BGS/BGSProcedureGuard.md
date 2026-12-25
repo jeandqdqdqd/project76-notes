@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "comportement d'IA + garde"
+role: "Comportement de PNJ : garde un endroit"
 parent: "BGSProcedureTyped<BGSProcedureBase>"
 categorie: "BGS"
 vtable: "0x146154638"
@@ -9,12 +9,12 @@ vtable: "0x146154638"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-comportement d'IA + garde
+Comportement de PNJ : garde un endroit.
 
 - Vtable IDA : `0x146154638`
 - Vtable Cheat Engine : `Project76Profile.exe+6154638`
 - Fonctions dans la vtable : environ 36
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

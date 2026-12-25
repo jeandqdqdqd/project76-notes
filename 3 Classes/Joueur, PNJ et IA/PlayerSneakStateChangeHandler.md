@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "joueur + discrétion + état + changement + gestion"
+role: "Réagit quand cet état change : la discrétion du joueur"
 parent: "IHandlerFunctor<Actor>"
 categorie: "Joueur, PNJ et IA"
 vtable: "0x1464E3248"
@@ -9,12 +9,12 @@ vtable: "0x1464E3248"
 
 Système : [[PNJ et IA]] · Catégorie : [[Classes - Joueur, PNJ et IA]]
 
-joueur + discrétion + état + changement + gestion
+Réagit quand cet état change : la discrétion du joueur.
 
 - Vtable IDA : `0x1464E3248`
 - Vtable Cheat Engine : `Project76Profile.exe+64E3248`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "jeu + script + « debugger » + message + pile + « trace » + réponse"
+role: "Un message échangé avec le débogueur de scripts Papyrus"
 parent: "GameScript::DebuggerMessages::Response"
 categorie: "Autres"
 vtable: "0x1465926A8"
@@ -10,12 +10,12 @@ aliases: ["GameScript::DebuggerMessages::StackTraceResponse"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-jeu + script + « debugger » + message + pile + « trace » + réponse
+Un message échangé avec le débogueur de scripts Papyrus.
 
 - Vtable IDA : `0x1465926A8`
 - Vtable Cheat Engine : `Project76Profile.exe+65926A8`
 - Fonctions dans la vtable : environ 4
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

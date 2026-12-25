@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "nuage"
+role: "Un élément du ciel : soleil, lune, étoiles, nuages, air ou pluie"
 parent: "SkyObject"
 categorie: "Autres"
 vtable: "0x146076718"
@@ -9,12 +9,12 @@ vtable: "0x146076718"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-nuage
+Un élément du ciel : soleil, lune, étoiles, nuages, air ou pluie.
 
 - Vtable IDA : `0x146076718`
 - Vtable Cheat Engine : `Project76Profile.exe+6076718`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

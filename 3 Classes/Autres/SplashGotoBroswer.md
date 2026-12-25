@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "éclaboussure + « goto » + « broswer »"
+role: "Action de l'interface : ouvrir un lien ou la boutique depuis l'annonce"
 parent: "TUIEventDispatcher<SplashGotoBroswer>"
 categorie: "Autres"
 vtable: "0x146295630"
@@ -9,12 +9,12 @@ vtable: "0x146295630"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-éclaboussure + « goto » + « broswer »
+Action de l'interface : ouvrir un lien ou la boutique depuis l'annonce.
 
 - Vtable IDA : `0x146295630`
 - Vtable Cheat Engine : `Project76Profile.exe+6295630`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

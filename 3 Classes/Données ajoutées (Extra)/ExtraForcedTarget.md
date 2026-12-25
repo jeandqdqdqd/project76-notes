@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "donnée ajoutée + « forced » + cible"
+role: "Donnée ajoutée à un objet : la cible imposée"
 parent: "BSExtraData"
 categorie: "Données ajoutées (Extra)"
 vtable: "0x145E9B790"
@@ -9,12 +9,12 @@ vtable: "0x145E9B790"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - Données ajoutées (Extra)]]
 
-donnée ajoutée + « forced » + cible
+Donnée ajoutée à un objet : la cible imposée.
 
 - Vtable IDA : `0x145E9B790`
 - Vtable Cheat Engine : `Project76Profile.exe+5E9B790`
 - Fonctions dans la vtable : environ 8
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

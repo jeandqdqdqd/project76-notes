@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "éclairage (Enlighten) + mise à jour + lumière/léger + « batch » + commande"
+role: "Une partie d'Enlighten, qui calcule la lumière indirecte"
 parent: "Enlighten::Command"
 categorie: "Graphismes"
 vtable: "0x146C47BB8"
@@ -10,12 +10,12 @@ aliases: ["Enlighten::UpdateLightBatchCommand"]
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-éclairage (Enlighten) + mise à jour + lumière/léger + « batch » + commande
+Une partie d'Enlighten, qui calcule la lumière indirecte.
 
 - Vtable IDA : `0x146C47BB8`
 - Vtable Cheat Engine : `Project76Profile.exe+6C47BB8`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

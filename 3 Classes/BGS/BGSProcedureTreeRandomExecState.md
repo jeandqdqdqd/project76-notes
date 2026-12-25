@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "comportement d'IA + arbre + hasard + en cours + état"
+role: "Comportement de PNJ : choisit au hasard (état en cours)"
 parent: "BGSTypedItem<BGSProcedureTreeRandomExecState>"
 categorie: "BGS"
 vtable: "0x14614B800"
@@ -9,12 +9,12 @@ vtable: "0x14614B800"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-comportement d'IA + arbre + hasard + en cours + état
+Comportement de PNJ : choisit au hasard (état en cours).
 
 - Vtable IDA : `0x14614B800`
 - Vtable Cheat Engine : `Project76Profile.exe+614B800`
 - Fonctions dans la vtable : environ 10
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "combat + magie/effets + objet + compétence + « checker »"
+role: "Les données d'un effet utilisé en combat"
 parent: "MagicItemTraversalFunctor"
 categorie: "Combat et armes"
 vtable: "0x1465200E0"
@@ -9,12 +9,12 @@ vtable: "0x1465200E0"
 
 Système : [[Combat et armes]] · Catégorie : [[Classes - Combat et armes]]
 
-combat + magie/effets + objet + compétence + « checker »
+Les données d'un effet utilisé en combat.
 
 - Vtable IDA : `0x1465200E0`
 - Vtable Cheat Engine : `Project76Profile.exe+65200E0`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

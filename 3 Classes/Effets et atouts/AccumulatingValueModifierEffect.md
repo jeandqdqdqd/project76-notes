@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« accumulating » + valeur + modificateur + effet"
+role: "Effet magique : change une statistique de plus en plus"
 parent: "ValueModifierEffect"
 categorie: "Effets et atouts"
 vtable: "0x14636F188"
@@ -9,12 +9,12 @@ vtable: "0x14636F188"
 
 Système : [[Perks, magie et effets]] · Catégorie : [[Classes - Effets et atouts]]
 
-« accumulating » + valeur + modificateur + effet
+Effet magique : change une statistique de plus en plus.
 
 - Vtable IDA : `0x14636F188`
 - Vtable Cheat Engine : `Project76Profile.exe+636F188`
 - Fonctions dans la vtable : environ 37
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

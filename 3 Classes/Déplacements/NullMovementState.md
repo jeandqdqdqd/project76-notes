@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« null » + mouvement + état"
+role: "Version vide ou de suivi, utilisée pour les tests ou par défaut"
 parent: "IMovementState"
 categorie: "Déplacements"
 vtable: "0x146C05738"
@@ -9,12 +9,12 @@ vtable: "0x146C05738"
 
 Système : [[Déplacements et téléportation]] · Catégorie : [[Classes - Déplacements]]
 
-« null » + mouvement + état
+Version vide ou de suivi, utilisée pour les tests ou par défaut.
 
 - Vtable IDA : `0x146C05738`
 - Vtable Cheat Engine : `Project76Profile.exe+6C05738`
 - Fonctions dans la vtable : environ 38
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "vérification + ligne + de + vue/viseur + filtre + divers"
+role: "Choisit ce qui bloque ou non la vue"
 parent: "BSPathing::CheckLineOfSightFilter"
 categorie: "Autres"
 vtable: "0x14637D1A8"
@@ -9,12 +9,12 @@ vtable: "0x14637D1A8"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-vérification + ligne + de + vue/viseur + filtre + divers
+Choisit ce qui bloque ou non la vue.
 
 - Vtable IDA : `0x14637D1A8`
 - Vtable Cheat Engine : `Project76Profile.exe+637D1A8`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

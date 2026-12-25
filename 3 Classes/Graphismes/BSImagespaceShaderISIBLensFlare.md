@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« imagespace » + shader graphique + « isib » + objectif + « flare »"
+role: "Effet d'image : l'éblouissement de l'objectif"
 parent: "BSImagespaceShaderPixel"
 categorie: "Graphismes"
 vtable: "0x146C9E768"
@@ -9,12 +9,12 @@ vtable: "0x146C9E768"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-« imagespace » + shader graphique + « isib » + objectif + « flare »
+Effet d'image : l'éblouissement de l'objectif.
 
 - Vtable IDA : `0x146C9E768`
 - Vtable Cheat Engine : `Project76Profile.exe+6C9E768`
 - Fonctions dans la vtable : environ 17
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

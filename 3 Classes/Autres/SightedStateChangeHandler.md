@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "au viseur + état + changement + gestion"
+role: "Réagit quand cet état change : la visée"
 parent: "IHandlerFunctor<Actor>"
 categorie: "Autres"
 vtable: "0x1464E3088"
@@ -9,12 +9,12 @@ vtable: "0x1464E3088"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-au viseur + état + changement + gestion
+Réagit quand cet état change : la visée.
 
 - Vtable IDA : `0x1464E3088`
 - Vtable Cheat Engine : `Project76Profile.exe+64E3088`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "automatique + caméra libre + état"
+role: "La caméra qui tourne seule quand tu ne fais rien"
 parent: "TESCameraState"
 categorie: "Autres"
 vtable: "0x1465707D0"
@@ -9,12 +9,12 @@ vtable: "0x1465707D0"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-automatique + caméra libre + état
+La caméra qui tourne seule quand tu ne fais rien.
 
 - Vtable IDA : `0x1465707D0`
 - Vtable Cheat Engine : `Project76Profile.exe+65707D0`
 - Fonctions dans la vtable : environ 17
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

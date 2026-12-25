@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "mouvement + gestion + « agent »"
+role: "Transforme le mouvement voulu en animation et en vitesse"
 parent: "IPipelineStageInterface"
 categorie: "Déplacements"
 vtable: "0x1464B5088"
@@ -9,12 +9,12 @@ vtable: "0x1464B5088"
 
 Système : [[Déplacements et téléportation]] · Catégorie : [[Classes - Déplacements]]
 
-mouvement + gestion + « agent »
+Transforme le mouvement voulu en animation et en vitesse.
 
 - Vtable IDA : `0x1464B5088`
 - Vtable Cheat Engine : `Project76Profile.exe+64B5088`
 - Fonctions dans la vtable : environ 4
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

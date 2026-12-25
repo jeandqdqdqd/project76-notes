@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "automatique + déplacer + gestion"
+role: "Réagit à : la marche automatique"
 parent: "PlayerInputHandler"
 categorie: "Autres"
 vtable: "0x1464D9138"
@@ -9,12 +9,12 @@ vtable: "0x1464D9138"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-automatique + déplacer + gestion
+Réagit à : la marche automatique.
 
 - Vtable IDA : `0x1464D9138`
 - Vtable Cheat Engine : `Project76Profile.exe+64D9138`
 - Fonctions dans la vtable : environ 10
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

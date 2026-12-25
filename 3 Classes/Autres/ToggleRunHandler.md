@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« toggle » + course + gestion"
+role: "Réagit à : la course"
 parent: "PlayerInputHandler"
 categorie: "Autres"
 vtable: "0x1464D91A8"
@@ -9,12 +9,12 @@ vtable: "0x1464D91A8"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« toggle » + course + gestion
+Réagit à : la course.
 
 - Vtable IDA : `0x1464D91A8`
 - Vtable Cheat Engine : `Project76Profile.exe+64D91A8`
 - Fonctions dans la vtable : environ 10
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

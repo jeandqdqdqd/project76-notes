@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "éclairage (Enlighten) + lumière/léger + transport + sortie"
+role: "Une partie d'Enlighten, qui calcule la lumière indirecte"
 parent: "Enlighten::ILightTransportOutput"
 categorie: "Graphismes"
 vtable: "0x146D28870"
@@ -10,12 +10,12 @@ aliases: ["Enlighten::LightTransportOutput"]
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-éclairage (Enlighten) + lumière/léger + transport + sortie
+Une partie d'Enlighten, qui calcule la lumière indirecte.
 
 - Vtable IDA : `0x146D28870`
 - Vtable Cheat Engine : `Project76Profile.exe+6D28870`
 - Fonctions dans la vtable : environ 12
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

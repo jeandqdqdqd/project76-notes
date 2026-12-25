@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "donnée ajoutée + cellule du monde + image + espace"
+role: "Donnée ajoutée à un objet : les réglages d'image de la cellule"
 parent: "BSExtraData"
 categorie: "Données ajoutées (Extra)"
 vtable: "0x145E823C8"
@@ -9,12 +9,12 @@ vtable: "0x145E823C8"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - Données ajoutées (Extra)]]
 
-donnée ajoutée + cellule du monde + image + espace
+Donnée ajoutée à un objet : les réglages d'image de la cellule.
 
 - Vtable IDA : `0x145E823C8`
 - Vtable Cheat Engine : `Project76Profile.exe+5E823C8`
 - Fonctions dans la vtable : environ 8
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

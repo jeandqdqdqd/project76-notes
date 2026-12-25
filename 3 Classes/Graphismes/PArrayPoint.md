@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "tableau + point"
+role: "Un point d'où sort une particule"
 parent: "NiExtraData"
 categorie: "Graphismes"
 vtable: "0x146A39378"
@@ -9,12 +9,12 @@ vtable: "0x146A39378"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Classes - Graphismes]]
 
-tableau + point
+Un point d'où sort une particule.
 
 - Vtable IDA : `0x146A39378`
 - Vtable Cheat Engine : `Project76Profile.exe+6A39378`
 - Fonctions dans la vtable : environ 50
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

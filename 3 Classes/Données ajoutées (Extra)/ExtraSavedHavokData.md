@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "donnée ajoutée + « saved » + physique (Havok) + données"
+role: "Donnée ajoutée à un objet : sa physique"
 parent: "BSExtraData"
 categorie: "Données ajoutées (Extra)"
 vtable: "0x145EA62A8"
@@ -9,12 +9,12 @@ vtable: "0x145EA62A8"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - Données ajoutées (Extra)]]
 
-donnée ajoutée + « saved » + physique (Havok) + données
+Donnée ajoutée à un objet : sa physique.
 
 - Vtable IDA : `0x145EA62A8`
 - Vtable Cheat Engine : `Project76Profile.exe+5EA62A8`
 - Fonctions dans la vtable : environ 8
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

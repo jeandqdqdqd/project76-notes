@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« trap » + cible + entrée"
+role: "Un piège ou une zone, et ce qui se trouve dedans (supposé)"
 parent: "TargetEntry"
 categorie: "Autres"
 vtable: "0x146073008"
@@ -9,12 +9,12 @@ vtable: "0x146073008"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« trap » + cible + entrée
+Un piège ou une zone, et ce qui se trouve dedans (supposé).
 
 - Vtable IDA : `0x146073008`
 - Vtable Cheat Engine : `Project76Profile.exe+6073008`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

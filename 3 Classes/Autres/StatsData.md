@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "statistiques + données"
+role: "Les statistiques générales du joueur (ennemis tués, distance…)"
 parent: "iSelectedActorData"
 categorie: "Autres"
 vtable: "0x14621A740"
@@ -9,12 +9,12 @@ vtable: "0x14621A740"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-statistiques + données
+Les statistiques générales du joueur (ennemis tués, distance…).
 
 - Vtable IDA : `0x14621A740`
 - Vtable Cheat Engine : `Project76Profile.exe+621A740`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

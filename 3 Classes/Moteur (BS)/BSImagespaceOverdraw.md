@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« imagespace » + « overdraw »"
+role: "Effet d'image : la base des traitements de l'image"
 parent: "BSImagespaceShaderLegacy"
 categorie: "Moteur (BS)"
 vtable: "0x146C622A0"
@@ -9,12 +9,12 @@ vtable: "0x146C622A0"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Moteur (BS)]]
 
-« imagespace » + « overdraw »
+Effet d'image : la base des traitements de l'image.
 
 - Vtable IDA : `0x146C622A0`
 - Vtable Cheat Engine : `Project76Profile.exe+6C622A0`
 - Fonctions dans la vtable : environ 20
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

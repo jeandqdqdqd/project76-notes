@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "déplacement + demande + cacher"
+role: "Cherche un endroit où se cacher"
 parent: "PathingRequest"
 categorie: "Déplacements"
 vtable: "0x1461754A8"
@@ -9,12 +9,12 @@ vtable: "0x1461754A8"
 
 Système : [[Déplacements et téléportation]] · Catégorie : [[Classes - Déplacements]]
 
-déplacement + demande + cacher
+Cherche un endroit où se cacher.
 
 - Vtable IDA : `0x1461754A8`
 - Vtable Cheat Engine : `Project76Profile.exe+61754A8`
 - Fonctions dans la vtable : environ 13
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

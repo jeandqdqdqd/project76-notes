@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« expeditions » + voyage + « whitesprings »"
+role: "Action de l'interface : aller au Whitespring"
 parent: "TUIEventDispatcher<Expeditions_TravelWhitesprings>"
 categorie: "Autres"
 vtable: "0x1462AB888"
@@ -9,12 +9,12 @@ vtable: "0x1462AB888"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« expeditions » + voyage + « whitesprings »
+Action de l'interface : aller au Whitespring.
 
 - Vtable IDA : `0x1462AB888`
 - Vtable Cheat Engine : `Project76Profile.exe+62AB888`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

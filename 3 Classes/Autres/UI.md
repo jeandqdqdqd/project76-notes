@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "interface"
+role: "Gère tous les menus ouverts et leur ordre"
 parent: "BSTSingletonSDM<UI>"
 categorie: "Autres"
 vtable: "0x146A4E4E0"
@@ -9,12 +9,12 @@ vtable: "0x146A4E4E0"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-interface
+Gère tous les menus ouverts et leur ordre.
 
 - Vtable IDA : `0x146A4E4E0`
 - Vtable Cheat Engine : `Project76Profile.exe+6A4E4E0`
 - Fonctions dans la vtable : environ 1
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

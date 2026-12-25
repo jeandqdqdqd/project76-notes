@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "comportement d'IA + utilisation + magie/effets"
+role: "Comportement de PNJ : utilise un sort ou un effet"
 parent: "BGSProcedureTyped<BGSProcedureBase>"
 categorie: "BGS"
 vtable: "0x14615D0D8"
@@ -9,12 +9,12 @@ vtable: "0x14615D0D8"
 
 Système : [[Fiches du jeu]] · Catégorie : [[Classes - BGS]]
 
-comportement d'IA + utilisation + magie/effets
+Comportement de PNJ : utilise un sort ou un effet.
 
 - Vtable IDA : `0x14615D0D8`
 - Vtable Cheat Engine : `Project76Profile.exe+615D0D8`
 - Fonctions dans la vtable : environ 36
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

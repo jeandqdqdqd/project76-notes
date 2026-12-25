@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« bps » + client + « lobby » + mise à jour + résultat"
+role: "Réponse du service des salons de joueurs de Bethesda"
 parent: "modèle C++"
 categorie: "Autres"
 vtable: "0x14690AE38"
@@ -10,12 +10,12 @@ aliases: ["bps::client::LobbyClient::LobbyUpdateResult"]
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-« bps » + client + « lobby » + mise à jour + résultat
+Réponse du service des salons de joueurs de Bethesda.
 
 - Vtable IDA : `0x14690AE38`
 - Vtable Cheat Engine : `Project76Profile.exe+690AE38`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

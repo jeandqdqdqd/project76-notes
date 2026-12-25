@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "animation + chargeur/coupe + données + « singleton »"
+role: "Une partie du système d'animation"
 parent: "BSTSingletonSDM<AnimationClipDataSingleton>"
 categorie: "Autres"
 vtable: "0x14691FC08"
@@ -9,12 +9,12 @@ vtable: "0x14691FC08"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-animation + chargeur/coupe + données + « singleton »
+Une partie du système d'animation.
 
 - Vtable IDA : `0x14691FC08`
 - Vtable Cheat Engine : `Project76Profile.exe+691FC08`
 - Fonctions dans la vtable : environ 2
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

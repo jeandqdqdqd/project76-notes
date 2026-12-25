@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "mémoire + gestion + fichier + fabrique"
+role: "Gère la mémoire du jeu"
 parent: "BSTSingletonExplicit<IMemoryManagerFileFactory>"
 categorie: "Autres"
 vtable: "0x14648F148"
@@ -9,12 +9,12 @@ vtable: "0x14648F148"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-mémoire + gestion + fichier + fabrique
+Gère la mémoire du jeu.
 
 - Vtable IDA : `0x14648F148`
 - Vtable Cheat Engine : `Project76Profile.exe+648F148`
 - Fonctions dans la vtable : environ 4
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

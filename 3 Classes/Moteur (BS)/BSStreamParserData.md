@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "flux + « parser » + données"
+role: "Lit ou écrit des fichiers"
 categorie: "Moteur (BS)"
 vtable: "0x14648C580"
 ---
@@ -8,12 +8,12 @@ vtable: "0x14648C580"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Moteur (BS)]]
 
-flux + « parser » + données
+Lit ou écrit des fichiers.
 
 - Vtable IDA : `0x14648C580`
 - Vtable Cheat Engine : `Project76Profile.exe+648C580`
 - Fonctions dans la vtable : environ 4
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

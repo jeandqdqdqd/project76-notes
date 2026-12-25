@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "zone de marche + information + recherche"
+role: "Construit ou cherche un chemin"
 parent: "modèle C++"
 categorie: "Moteur (BS)"
 vtable: "0x146C09588"
@@ -9,12 +9,12 @@ vtable: "0x146C09588"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Moteur (BS)]]
 
-zone de marche + information + recherche
+Construit ou cherche un chemin.
 
 - Vtable IDA : `0x146C09588`
 - Vtable Cheat Engine : `Project76Profile.exe+6C09588`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

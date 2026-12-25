@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "test/débogage + connexion + composant"
+role: "Aide les développeurs à tester le jeu"
 categorie: "Autres"
 vtable: "0x14646EA48"
 ---
@@ -8,12 +8,12 @@ vtable: "0x14646EA48"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Autres]]
 
-test/débogage + connexion + composant
+Aide les développeurs à tester le jeu.
 
 - Vtable IDA : `0x14646EA48`
 - Vtable Cheat Engine : `Project76Profile.exe+646EA48`
 - Fonctions dans la vtable : environ 5
-- Sûreté de l’explication : Mot à mot
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "« seventy » + « six » + menu + supprimer + sélection"
+role: "Action de l'interface : supprimer la sélection"
 parent: "TUIEventDispatcher<SeventySixMenu_DeleteSelection>"
 categorie: "Menus et interface"
 vtable: "0x146244F00"
@@ -9,12 +9,12 @@ vtable: "0x146244F00"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Classes - Menus et interface]]
 
-« seventy » + « six » + menu + supprimer + sélection
+Action de l'interface : supprimer la sélection.
 
 - Vtable IDA : `0x146244F00`
 - Vtable Cheat Engine : `Project76Profile.exe+6244F00`
 - Fonctions dans la vtable : environ 3
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 

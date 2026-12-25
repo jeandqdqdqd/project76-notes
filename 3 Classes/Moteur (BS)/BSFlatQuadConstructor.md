@@ -1,6 +1,6 @@
 ---
 type: "classe"
-role: "plat + « quad » + construction"
+role: "Crée une forme simple à afficher : boîte, sphère, flèche"
 parent: "BSShapeConstructor"
 categorie: "Moteur (BS)"
 vtable: "0x145E586A8"
@@ -9,12 +9,12 @@ vtable: "0x145E586A8"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Classes - Moteur (BS)]]
 
-plat + « quad » + construction
+Crée une forme simple à afficher : boîte, sphère, flèche.
 
 - Vtable IDA : `0x145E586A8`
 - Vtable Cheat Engine : `Project76Profile.exe+5E586A8`
 - Fonctions dans la vtable : environ 8
-- Sûreté de l’explication : Mot à mot, incomplet
+- Sûreté de l’explication : D'après le nom
 
 ## Famille
 
