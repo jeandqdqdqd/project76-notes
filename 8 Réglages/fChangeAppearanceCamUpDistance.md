@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Général : changement + apparence + caméra + haut + distance"
+role: "Général, écart, apparence, caméra : distance vers le haut"
 valeur: "128"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8066468"
@@ -11,7 +11,7 @@ categorie: "Caméra"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Caméra]]
 
-Général : changement + apparence + caméra + haut + distance
+Général, écart, apparence, caméra : distance vers le haut
 
 - Nom complet : `fChangeAppearanceCamUpDistance:General`
 - Valeur dans le jeu : **128**

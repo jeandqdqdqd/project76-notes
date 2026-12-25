@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + cible + « recently » + vu + temps"
+role: "Combat des PNJ : durée la dernière fois déjà vue de la cible"
 valeur: "15"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8000720"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + cible + « recently » + vu + temps
+Combat des PNJ : durée la dernière fois déjà vue de la cible
 
 - Nom complet : `fCombatTargetRecentlySeenTime`
 - Valeur dans le jeu : **15**

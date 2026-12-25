@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "« pain » + délai"
+role: "Délai de la douleur"
 valeur: "1.5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8018A70"
@@ -11,7 +11,7 @@ categorie: "Autres"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Autres]]
 
-« pain » + délai
+Délai de la douleur
 
 - Nom complet : `fPainDelay`
 - Valeur dans le jeu : **1.5**

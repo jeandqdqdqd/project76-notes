@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + attaque + frappe + angle + multiplicateur"
+role: "Combat des PNJ, attaque, coup : multiplicateur d'angle"
 valeur: "0.67"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8000E80"
@@ -11,7 +11,7 @@ categorie: "Combat"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Combat]]
 
-combat + attaque + frappe + angle + multiplicateur
+Combat des PNJ, attaque, coup : multiplicateur d'angle
 
 - Nom complet : `fCombatAttackStrikeAngleMult`
 - Valeur dans le jeu : **0.67**

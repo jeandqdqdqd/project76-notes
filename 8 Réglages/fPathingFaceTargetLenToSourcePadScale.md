@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Chemins des PNJ : déplacement + visage + cible + « len » + vers + « source » + « pad » + échelle"
+role: "Chemins des PNJ, visage, cible, longueur : échelle de marge vers la source"
 valeur: "1.25"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+816C800"
@@ -11,7 +11,7 @@ categorie: "Déplacement des PNJ"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - Déplacement des PNJ]]
 
-Chemins des PNJ : déplacement + visage + cible + « len » + vers + « source » + « pad » + échelle
+Chemins des PNJ, visage, cible, longueur : échelle de marge vers la source
 
 - Nom complet : `fPathingFaceTargetLenToSourcePadScale:Pathfinding`
 - Valeur dans le jeu : **1.25**

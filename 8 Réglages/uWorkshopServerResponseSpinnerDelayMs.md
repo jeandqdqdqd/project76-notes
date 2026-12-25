@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Atelier : atelier + serveur + réponse + « spinner » + délai + millisecondes"
+role: "Atelier, serveur, réaction : délai de rotation, en millisecondes"
 valeur: "1000"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+8049E40"
@@ -12,7 +12,7 @@ serveur: "Lié au serveur"
 
 Système : [[CAMP et atelier]] · Catégorie : [[Réglages - Atelier et CAMP]]
 
-Atelier : atelier + serveur + réponse + « spinner » + délai + millisecondes
+Atelier, serveur, réaction : délai de rotation, en millisecondes
 
 - Nom complet : `uWorkshopServerResponseSpinnerDelayMs:Workshop`
 - Valeur dans le jeu : **1000**

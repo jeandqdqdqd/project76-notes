@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + maintenir + idéal + portée + recalcul du chemin + temps"
+role: "Combat des PNJ, garder la bonne distance : durée des chemins"
 valeur: "2.5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80034C0"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + maintenir + idéal + portée + recalcul du chemin + temps
+Combat des PNJ, garder la bonne distance : durée des chemins
 
 - Nom complet : `fCombatMaintainOptimalRangeRepathTime`
 - Valeur dans le jeu : **2.5**

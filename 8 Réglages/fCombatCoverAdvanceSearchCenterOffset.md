@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + couverture + avancer + recherche + centre + décalage"
+role: "Combat des PNJ, à couvert, approche, recherche : décalage du centre"
 valeur: "512"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80060E0"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + couverture + avancer + recherche + centre + décalage
+Combat des PNJ, à couvert, approche, recherche : décalage du centre
 
 - Nom complet : `fCombatCoverAdvanceSearchCenterOffset`
 - Valeur dans le jeu : **512**

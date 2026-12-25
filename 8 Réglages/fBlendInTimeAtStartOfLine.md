@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "mélange + dans + temps + à + début + de + ligne"
+role: "Transition dans durée sur début : la parole"
 valeur: "0.2"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+802BCB0"
@@ -11,7 +11,7 @@ categorie: "Autres"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Autres]]
 
-mélange + dans + temps + à + début + de + ligne
+Transition dans durée sur début : la parole
 
 - Nom complet : `fBlendInTimeAtStartOfLine`
 - Valeur dans le jeu : **0.2**

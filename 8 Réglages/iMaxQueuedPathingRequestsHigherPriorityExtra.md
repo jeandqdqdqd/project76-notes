@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Chemins des PNJ : maximum + « queued » + déplacement + demandes + « higher » + priorité + supplémentaire"
+role: "Chemins des PNJ, liste : priorité haute maximum en plus de demande"
 valeur: "20"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+81699C0"
@@ -11,7 +11,7 @@ categorie: "Déplacement des PNJ"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - Déplacement des PNJ]]
 
-Chemins des PNJ : maximum + « queued » + déplacement + demandes + « higher » + priorité + supplémentaire
+Chemins des PNJ, liste : priorité haute maximum en plus de demande
 
 - Nom complet : `iMaxQueuedPathingRequestsHigherPriorityExtra:Pathfinding`
 - Valeur dans le jeu : **20**

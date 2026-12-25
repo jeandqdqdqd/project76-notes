@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Animation : os + détail à distance + distance + échelle"
+role: "Animation, os, détail au loin : échelle de distance"
 valeur: "1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80F4DD8"
@@ -11,7 +11,7 @@ categorie: "Animation et physique"
 
 Système : [[Animation et physique]] · Catégorie : [[Réglages - Animation et physique]]
 
-Animation : os + détail à distance + distance + échelle
+Animation, os, détail au loin : échelle de distance
 
 - Nom complet : `fBoneLODDistanceScale:Animation`
 - Valeur dans le jeu : **1**

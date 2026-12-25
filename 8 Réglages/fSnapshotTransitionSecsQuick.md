@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Son : état envoyé au réseau + transition + secondes + rapide"
+role: "Son, états envoyés par le réseau : transition rapide, en secondes"
 valeur: "0.125"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+804BE60"
@@ -11,7 +11,7 @@ categorie: "Son et voix"
 
 Système : [[Son et voix]] · Catégorie : [[Réglages - Son et voix]]
 
-Son : état envoyé au réseau + transition + secondes + rapide
+Son, états envoyés par le réseau : transition rapide, en secondes
 
 - Nom complet : `fSnapshotTransitionSecsQuick:Audio`
 - Valeur dans le jeu : **0.125**

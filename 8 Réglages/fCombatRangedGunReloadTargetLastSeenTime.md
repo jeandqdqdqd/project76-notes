@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + à distance + arme à feu + rechargement + cible + dernier + vu + temps"
+role: "Combat des PNJ, arme à feu, rechargement : durée la dernière fois déjà vue de la cible"
 valeur: "1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8002060"
@@ -11,7 +11,7 @@ categorie: "Armes"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armes]]
 
-combat + à distance + arme à feu + rechargement + cible + dernier + vu + temps
+Combat des PNJ, arme à feu, rechargement : durée la dernière fois déjà vue de la cible
 
 - Nom complet : `fCombatRangedGunReloadTargetLastSeenTime`
 - Valeur dans le jeu : **1**

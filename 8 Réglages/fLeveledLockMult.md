@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "selon le niveau + verrouillage/serrure + multiplicateur"
+role: "Niveau : multiplicateur de verrouillage"
 valeur: "1.5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FD3078"
@@ -11,7 +11,7 @@ categorie: "Autres"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Autres]]
 
-selon le niveau + verrouillage/serrure + multiplicateur
+Niveau : multiplicateur de verrouillage
 
 - Nom complet : `fLeveledLockMult`
 - Valeur dans le jeu : **1.5**

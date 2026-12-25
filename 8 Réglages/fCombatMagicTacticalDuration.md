@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + magie/effets + « tactical » + durée"
+role: "Combat des PNJ, effets magiques : durée tactique"
 valeur: "30"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80072E0"
@@ -11,7 +11,7 @@ categorie: "Combat"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Combat]]
 
-combat + magie/effets + « tactical » + durée
+Combat des PNJ, effets magiques : durée tactique
 
 - Nom complet : `fCombatMagicTacticalDuration`
 - Valeur dans le jeu : **30**

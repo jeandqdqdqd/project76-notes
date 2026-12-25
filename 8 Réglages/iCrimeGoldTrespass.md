@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "crime + or + intrusion"
+role: "Crimes, argent : l'intrusion"
 valeur: "5"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+8017CF0"
@@ -11,7 +11,7 @@ categorie: "Crimes et relations"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - Crimes et relations]]
 
-crime + or + intrusion
+Crimes, argent : l'intrusion
 
 - Nom complet : `iCrimeGoldTrespass`
 - Valeur dans le jeu : **5**

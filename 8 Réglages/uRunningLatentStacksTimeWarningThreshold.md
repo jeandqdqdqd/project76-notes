@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Scripts : course + « latent » + piles + temps + avertissement + seuil"
+role: "Scripts, course, cumul en attente, durée : seuil d'alerte"
 valeur: "5000"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+806AD38"
@@ -11,7 +11,7 @@ categorie: "Technique et tests"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Technique et tests]]
 
-Scripts : course + « latent » + piles + temps + avertissement + seuil
+Scripts, course, cumul en attente, durée : seuil d'alerte
 
 - Nom complet : `uRunningLatentStacksTimeWarningThreshold:Papyrus`
 - Valeur dans le jeu : **5000**

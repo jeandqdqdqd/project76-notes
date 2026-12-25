@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "voyage + distance + par + « currency »"
+role: "Distance de voyage par l'argent"
 valeur: "10000"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8019C50"
@@ -11,7 +11,7 @@ categorie: "Monde et météo"
 
 Système : [[Monde et lieux]] · Catégorie : [[Réglages - Monde et météo]]
 
-voyage + distance + par + « currency »
+Distance de voyage par l'argent
 
 - Nom complet : `fTravelDistancePerCurrency`
 - Valeur dans le jeu : **10000**

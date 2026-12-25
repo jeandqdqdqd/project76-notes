@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Interface : personnage + génération + os + « tint » + balayage + temps"
+role: "Interface, personnages, création, os, teinte : durée de balayage"
 valeur: "1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8171930"
@@ -11,7 +11,7 @@ categorie: "Interface et Pip-Boy"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Réglages - Interface et Pip-Boy]]
 
-Interface : personnage + génération + os + « tint » + balayage + temps
+Interface, personnages, création, os, teinte : durée de balayage
 
 - Nom complet : `fCharGenBoneTintScanTime:Interface`
 - Valeur dans le jeu : **1**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Affichage : soleil + mise à jour + seuil"
+role: "Affichage, soleil : seuil de mise à jour"
 valeur: "0.5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8171470"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Affichage : soleil + mise à jour + seuil
+Affichage, soleil : seuil de mise à jour
 
 - Nom complet : `fSunUpdateThreshold:Display`
 - Valeur dans le jeu : **0.5**

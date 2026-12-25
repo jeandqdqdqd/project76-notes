@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Chemins des PNJ : préféré + triangle + multiplicateur"
+role: "Chemins des PNJ : multiplicateur des modèles 3D voulus"
 valeur: "0.01"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+816B050"
@@ -11,7 +11,7 @@ categorie: "Déplacement des PNJ"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - Déplacement des PNJ]]
 
-Chemins des PNJ : préféré + triangle + multiplicateur
+Chemins des PNJ : multiplicateur des modèles 3D voulus
 
 - Nom complet : `fPreferredTriangleMultiplier:Pathfinding`
 - Valeur dans le jeu : **0.01**

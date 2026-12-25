@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "« ballistic » + projectile + chemin + choix + segment + joueur"
+role: "Trajectoire, projectiles, chemins, choix, parties : le joueur"
 valeur: "32"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+800F4D0"
@@ -11,7 +11,7 @@ categorie: "Déplacement des PNJ"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - Déplacement des PNJ]]
 
-« ballistic » + projectile + chemin + choix + segment + joueur
+Trajectoire, projectiles, chemins, choix, parties : le joueur
 
 - Nom complet : `iBallisticProjectilePathPickSegmentsPlayer`
 - Valeur dans le jeu : **32**

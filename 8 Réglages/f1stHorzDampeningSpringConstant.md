@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Caméra : 1 + « st » + « horz » + amortissement + souplesse + « constant »"
+role: "Caméra, statistiques, « Horz » : effet ressort fixe d'adoucissement (n° 1)"
 valeur: "0.0001"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8065930"
@@ -11,7 +11,7 @@ categorie: "Caméra"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Caméra]]
 
-Caméra : 1 + « st » + « horz » + amortissement + souplesse + « constant »
+Caméra, statistiques, « Horz » : effet ressort fixe d'adoucissement (n° 1)
 
 - Nom complet : `f1stHorzDampeningSpringConstant:Camera`
 - Valeur dans le jeu : **0.0001**

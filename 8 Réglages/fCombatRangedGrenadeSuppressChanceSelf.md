@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + à distance + grenade + « suppress » + chance + « self »"
+role: "Combat des PNJ, à distance, grenades, soi-même : chance de tir de couverture"
 valeur: "0.5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8002860"
@@ -11,7 +11,7 @@ categorie: "Armes"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armes]]
 
-combat + à distance + grenade + « suppress » + chance + « self »
+Combat des PNJ, à distance, grenades, soi-même : chance de tir de couverture
 
 - Nom complet : `fCombatRangedGrenadeSuppressChanceSelf`
 - Valeur dans le jeu : **0.5**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + « surround » + distance + minimum"
+role: "Combat des PNJ : distance minimum d'encerclement"
 valeur: "128"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8002CC0"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + « surround » + distance + minimum
+Combat des PNJ : distance minimum d'encerclement
 
 - Nom complet : `fCombatSurroundDistanceMin`
 - Valeur dans le jeu : **128**

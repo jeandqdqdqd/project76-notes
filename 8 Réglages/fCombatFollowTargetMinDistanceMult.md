@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + suivre + cible + minimum + distance + multiplicateur"
+role: "Combat des PNJ, suivre la cible : multiplicateur de distance minimum"
 valeur: "0.5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+800A9A0"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + suivre + cible + minimum + distance + multiplicateur
+Combat des PNJ, suivre la cible : multiplicateur de distance minimum
 
 - Nom complet : `fCombatFollowTargetMinDistanceMult`
 - Valeur dans le jeu : **0.5**

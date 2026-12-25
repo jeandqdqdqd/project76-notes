@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Mode Babylon : tempête + mur + transparence + fondu + arrêt"
+role: "Mode Babylon, tempête, murs, désactivation : atténuation d'opacité"
 valeur: "0.12"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8172310"
@@ -11,7 +11,7 @@ categorie: "Modes de jeu"
 
 Système : [[Événements et modes de jeu]] · Catégorie : [[Réglages - Modes de jeu]]
 
-Mode Babylon : tempête + mur + transparence + fondu + arrêt
+Mode Babylon, tempête, murs, désactivation : atténuation d'opacité
 
 - Nom complet : `fStormWallAlphaFadeOff:Babylon`
 - Valeur dans le jeu : **0.12**

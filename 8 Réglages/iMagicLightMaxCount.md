@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "magie/effets + lumière/léger + maximum + nombre"
+role: "Effets magiques : nombre maximum de la lumière"
 valeur: "4"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+801D6D8"
@@ -11,7 +11,7 @@ categorie: "Magie, chimie et effets"
 
 Système : [[Perks, magie et effets]] · Catégorie : [[Réglages - Magie, chimie et effets]]
 
-magie/effets + lumière/léger + maximum + nombre
+Effets magiques : nombre maximum de la lumière
 
 - Nom complet : `iMagicLightMaxCount`
 - Valeur dans le jeu : **4**

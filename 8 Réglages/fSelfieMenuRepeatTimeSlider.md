@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Interface : selfie + menu + répétition + temps + « slider »"
+role: "Interface, mode photo, menus, jauge : durée de répétition"
 valeur: "0.025"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80489F8"
@@ -11,7 +11,7 @@ categorie: "Interface et Pip-Boy"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Réglages - Interface et Pip-Boy]]
 
-Interface : selfie + menu + répétition + temps + « slider »
+Interface, mode photo, menus, jauge : durée de répétition
 
 - Nom complet : `fSelfieMenuRepeatTimeSlider:Interface`
 - Valeur dans le jeu : **0.025**

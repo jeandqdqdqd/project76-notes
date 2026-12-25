@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Commandes : souris + absolu + sensibilité + Y"
+role: "Commandes, souris : sensibilité à ne pas dépasser, axe Y"
 valeur: "4"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+80FE700"
@@ -11,7 +11,7 @@ categorie: "Commandes"
 
 Système : [[Joueur]] · Catégorie : [[Réglages - Commandes]]
 
-Commandes : souris + absolu + sensibilité + Y
+Commandes, souris : sensibilité à ne pas dépasser, axe Y
 
 - Nom complet : `iMouseAbsoluteSensitivityY:Controls`
 - Valeur dans le jeu : **4**

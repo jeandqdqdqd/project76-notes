@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Terrain : détail à distance + atterrissage/terrain + « spec » + puissance"
+role: "Terrain, détail au loin, atterrissage, reflets brillants : énergie"
 valeur: "0.22"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8171850"
@@ -11,7 +11,7 @@ categorie: "Monde et météo"
 
 Système : [[Monde et lieux]] · Catégorie : [[Réglages - Monde et météo]]
 
-Terrain : détail à distance + atterrissage/terrain + « spec » + puissance
+Terrain, détail au loin, atterrissage, reflets brillants : énergie
 
 - Nom complet : `fLODLandSpecPower:TerrainManager`
 - Valeur dans le jeu : **0.22**

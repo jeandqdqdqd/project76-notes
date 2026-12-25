@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + inventaire + torche + équiper + portée"
+role: "Combat des PNJ, choix de l'équipement, lampe : portée d'équipement"
 valeur: "256"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8008400"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + inventaire + torche + équiper + portée
+Combat des PNJ, choix de l'équipement, lampe : portée d'équipement
 
 - Nom complet : `fCombatInventoryTorchEquipRange`
 - Valeur dans le jeu : **256**

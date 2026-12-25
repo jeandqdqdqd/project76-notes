@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "WorkshopSkipHitZForgiveness : atelier"
+role: "WorkshopSkipHitZForgiveness : l'atelier"
 valeur: "0.2"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FDFF28"
@@ -11,7 +11,7 @@ categorie: "Atelier et CAMP"
 
 Système : [[CAMP et atelier]] · Catégorie : [[Réglages - Atelier et CAMP]]
 
-WorkshopSkipHitZForgiveness : atelier
+WorkshopSkipHitZForgiveness : l'atelier
 
 - Nom complet : `fWorkshop:WorkshopSkipHitZForgiveness`
 - Valeur dans le jeu : **0.2**

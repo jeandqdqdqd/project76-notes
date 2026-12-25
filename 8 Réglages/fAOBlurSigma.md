@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Affichage : « ao » + flou + « sigma »"
+role: "Affichage, ombre douce, flou : « Sigma »"
 valeur: "1.5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8171050"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Affichage : « ao » + flou + « sigma »
+Affichage, ombre douce, flou : « Sigma »
 
 - Nom complet : `fAOBlurSigma:Display`
 - Valeur dans le jeu : **1.5**

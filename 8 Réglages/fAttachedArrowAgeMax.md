@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "« attached » + flèche + « age » + maximum"
+role: "Liaison, flèches : l'âge maximum"
 valeur: "10"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FD3678"
@@ -11,7 +11,7 @@ categorie: "Armes"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armes]]
 
-« attached » + flèche + « age » + maximum
+Liaison, flèches : l'âge maximum
 
 - Nom complet : `fAttachedArrowAgeMax`
 - Valeur dans le jeu : **10**

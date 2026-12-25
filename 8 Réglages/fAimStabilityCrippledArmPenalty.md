@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "visée + « stability » + estropié + bras + pénalité"
+role: "Visée, stabilité, membres blessés : pénalité des membres"
 valeur: "-0.2"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8014E50"
@@ -11,7 +11,7 @@ categorie: "Armure et dégâts"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armure et dégâts]]
 
-visée + « stability » + estropié + bras + pénalité
+Visée, stabilité, membres blessés : pénalité des membres
 
 - Nom complet : `fAimStabilityCrippledArmPenalty`
 - Valeur dans le jeu : **-0.2**

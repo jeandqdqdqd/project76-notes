@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Général : introduction + « sequence » + priorité"
+role: "Général, introduction : priorité de la série"
 valeur: "3"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+8169478"
@@ -11,7 +11,7 @@ categorie: "Technique et tests"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Technique et tests]]
 
-Général : introduction + « sequence » + priorité
+Général, introduction : priorité de la série
 
 - Nom complet : `iIntroSequencePriority:General`
 - Valeur dans le jeu : **3**

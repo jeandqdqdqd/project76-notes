@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "atout + grenade + trajectoire + courbe + segment + longueur"
+role: "Atouts, grenades, trajectoire, courbe du chemin : longueur des parties"
 valeur: "1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8013870"
@@ -11,7 +11,7 @@ categorie: "Armes"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armes]]
 
-atout + grenade + trajectoire + courbe + segment + longueur
+Atouts, grenades, trajectoire, courbe du chemin : longueur des parties
 
 - Nom complet : `fPerkGrenadeTrajectorySplineSegmentLength`
 - Valeur dans le jeu : **1**

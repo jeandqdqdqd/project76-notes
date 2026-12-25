@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "détection + couverture + vertical + distance + multiplicateur"
+role: "Détection, à couvert, à la verticale : multiplicateur de distance"
 valeur: "2"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFB7A8"
@@ -11,7 +11,7 @@ categorie: "Discrétion et détection"
 
 Système : [[Discrétion]] · Catégorie : [[Réglages - Discrétion et détection]]
 
-détection + couverture + vertical + distance + multiplicateur
+Détection, à couvert, à la verticale : multiplicateur de distance
 
 - Nom complet : `fDetectionCoverVerticalDistanceMult`
 - Valeur dans le jeu : **2**

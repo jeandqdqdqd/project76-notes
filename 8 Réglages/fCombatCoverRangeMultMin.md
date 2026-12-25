@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + couverture + portée + multiplicateur + minimum"
+role: "Combat des PNJ, à couvert : multiplicateur de portée minimum"
 valeur: "1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8005320"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + couverture + portée + multiplicateur + minimum
+Combat des PNJ, à couvert : multiplicateur de portée minimum
 
 - Nom complet : `fCombatCoverRangeMultMin`
 - Valeur dans le jeu : **1**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "saut + chute + hauteur + exposant"
+role: "Saut, chute : coefficient de hauteur"
 valeur: "1.45"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8017710"
@@ -11,7 +11,7 @@ categorie: "Joueur"
 
 Système : [[Joueur]] · Catégorie : [[Réglages - Joueur]]
 
-saut + chute + hauteur + exposant
+Saut, chute : coefficient de hauteur
 
 - Nom complet : `fJumpFallHeightExponent`
 - Valeur dans le jeu : **1.45**

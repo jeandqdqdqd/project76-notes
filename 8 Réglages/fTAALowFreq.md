@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Affichage : « taa » + bas + « freq »"
+role: "Affichage : rythme bas du lissage des bords"
 valeur: "0.5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8171AB0"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Affichage : « taa » + bas + « freq »
+Affichage : rythme bas du lissage des bords
 
 - Nom complet : `fTAALowFreq:Display`
 - Valeur dans le jeu : **0.5**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "saut + chute + hauteur + minimum"
+role: "Saut : hauteur minimum de chute"
 valeur: "700"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80176F0"
@@ -11,7 +11,7 @@ categorie: "Joueur"
 
 Système : [[Joueur]] · Catégorie : [[Réglages - Joueur]]
 
-saut + chute + hauteur + minimum
+Saut : hauteur minimum de chute
 
 - Nom complet : `fJumpFallHeightMin`
 - Valeur dans le jeu : **700**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Chemins des PNJ : « expensive » + porte + coût"
+role: "Chemins des PNJ, portes : prix"
 valeur: "30000"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8031278"
@@ -11,7 +11,7 @@ categorie: "Déplacement des PNJ"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - Déplacement des PNJ]]
 
-Chemins des PNJ : « expensive » + porte + coût
+Chemins des PNJ, portes : prix
 
 - Nom complet : `fExpensiveDoorCost:Pathfinding`
 - Valeur dans le jeu : **30000**

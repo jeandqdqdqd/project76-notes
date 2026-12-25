@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Affichage : « ib » + objectif + reflets + « bloomradius »"
+role: "Affichage, « IB », éblouissement : « Bloomradius »"
 valeur: "2"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+81742F8"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Affichage : « ib » + objectif + reflets + « bloomradius »
+Affichage, « IB », éblouissement : « Bloomradius »
 
 - Nom complet : `uIBLensFlaresBloomradius:Display`
 - Valeur dans le jeu : **2**

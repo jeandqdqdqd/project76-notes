@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "LightingShader : « refraction » + détail à distance + fondu + début"
+role: "LightingShader, reflets, début : atténuation de détail au loin"
 valeur: "0.025"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+81719D0"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-LightingShader : « refraction » + détail à distance + fondu + début
+LightingShader, reflets, début : atténuation de détail au loin
 
 - Nom complet : `fRefractionLODFadeStart:LightingShader`
 - Valeur dans le jeu : **0.025**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "IA + maintenir + par défaut + tête + suivi + minuteur"
+role: "PNJ, maintien : minuteur par défaut du regard qui suit une cible"
 valeur: "5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFD248"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-IA + maintenir + par défaut + tête + suivi + minuteur
+PNJ, maintien : minuteur par défaut du regard qui suit une cible
 
 - Nom complet : `fAIHoldDefaultHeadTrackTimer`
 - Valeur dans le jeu : **5**

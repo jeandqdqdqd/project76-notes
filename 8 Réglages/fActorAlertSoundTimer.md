@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "personnage + alerte + son + minuteur"
+role: "Personnages, alerte : minuteur des sons"
 valeur: "2"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFB268"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-personnage + alerte + son + minuteur
+Personnages, alerte : minuteur des sons
 
 - Nom complet : `fActorAlertSoundTimer`
 - Valeur dans le jeu : **2**

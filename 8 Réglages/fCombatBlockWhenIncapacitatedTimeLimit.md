@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + blocage + quand + « incapacitated » + temps + limite"
+role: "Combat des PNJ, parade pendant état à terre : limite de durée"
 valeur: "1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80014C0"
@@ -11,7 +11,7 @@ categorie: "Combat"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Combat]]
 
-combat + blocage + quand + « incapacitated » + temps + limite
+Combat des PNJ, parade pendant état à terre : limite de durée
 
 - Nom complet : `fCombatBlockWhenIncapacitatedTimeLimit`
 - Valeur dans le jeu : **1**

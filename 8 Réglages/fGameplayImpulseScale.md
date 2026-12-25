@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "jeu + impulsion + échelle"
+role: "Jeu : échelle de poussée"
 valeur: "5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8019470"
@@ -11,7 +11,7 @@ categorie: "Animation et physique"
 
 Système : [[Animation et physique]] · Catégorie : [[Réglages - Animation et physique]]
 
-jeu + impulsion + échelle
+Jeu : échelle de poussée
 
 - Nom complet : `fGameplayImpulseScale`
 - Valeur dans le jeu : **5**

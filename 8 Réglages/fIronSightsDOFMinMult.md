@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "visée au viseur + flou d'arrière-plan + minimum + multiplicateur"
+role: "Visée dans le viseur : multiplicateur minimum de flou de profondeur"
 valeur: "0.125"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8010270"
@@ -11,7 +11,7 @@ categorie: "Caméra"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Caméra]]
 
-visée au viseur + flou d'arrière-plan + minimum + multiplicateur
+Visée dans le viseur : multiplicateur minimum de flou de profondeur
 
 - Nom complet : `fIronSightsDOFMinMult`
 - Valeur dans le jeu : **0.125**

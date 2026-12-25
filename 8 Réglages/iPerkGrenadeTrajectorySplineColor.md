@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "atout + grenade + trajectoire + courbe + couleur"
+role: "Atouts, grenades, trajectoire : couleur de la courbe du chemin"
 valeur: "7076989"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+8013830"
@@ -11,7 +11,7 @@ categorie: "Armes"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armes]]
 
-atout + grenade + trajectoire + courbe + couleur
+Atouts, grenades, trajectoire : couleur de la courbe du chemin
 
 - Nom complet : `iPerkGrenadeTrajectorySplineColor`
 - Valeur dans le jeu : **7076989**

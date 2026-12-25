@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "IA + spectateur + « remember » + menace + minuteur"
+role: "PNJ, mode spectateur, « Remember » : minuteur de la menace"
 valeur: "5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFC8A8"
@@ -11,7 +11,7 @@ categorie: "Modes de jeu"
 
 Système : [[Événements et modes de jeu]] · Catégorie : [[Réglages - Modes de jeu]]
 
-IA + spectateur + « remember » + menace + minuteur
+PNJ, mode spectateur, « Remember » : minuteur de la menace
 
 - Nom complet : `fAISpectatorRememberThreatTimer`
 - Valeur dans le jeu : **5**

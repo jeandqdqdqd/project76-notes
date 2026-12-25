@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Animation : visage + animation + distance + échelle + « slope »"
+role: "Animation, visage, animations, distance : pente d'échelle"
 valeur: "10"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80F4ED8"
@@ -11,7 +11,7 @@ categorie: "Animation et physique"
 
 Système : [[Animation et physique]] · Catégorie : [[Réglages - Animation et physique]]
 
-Animation : visage + animation + distance + échelle + « slope »
+Animation, visage, animations, distance : pente d'échelle
 
 - Nom complet : `fFaceAnimDistanceScaleSlope:Animation`
 - Valeur dans le jeu : **10**

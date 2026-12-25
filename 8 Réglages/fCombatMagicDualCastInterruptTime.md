@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + magie/effets + double + lancer + interruption + temps"
+role: "Combat des PNJ, effets magiques, lancement double : durée d'interruption"
 valeur: "2.5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8007320"
@@ -11,7 +11,7 @@ categorie: "Combat"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Combat]]
 
-combat + magie/effets + double + lancer + interruption + temps
+Combat des PNJ, effets magiques, lancement double : durée d'interruption
 
 - Nom complet : `fCombatMagicDualCastInterruptTime`
 - Valeur dans le jeu : **2.5**

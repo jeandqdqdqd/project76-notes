@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "heures + vers + réapparition + personnages"
+role: "Les personnages avant réapparition, en heures"
 valeur: "5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FE8278"
@@ -11,7 +11,7 @@ categorie: "Joueur"
 
 Système : [[Joueur]] · Catégorie : [[Réglages - Joueur]]
 
-heures + vers + réapparition + personnages
+Les personnages avant réapparition, en heures
 
 - Nom complet : `fHoursToRespawnActors`
 - Valeur dans le jeu : **5**

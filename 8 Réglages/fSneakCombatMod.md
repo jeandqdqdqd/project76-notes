@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "discrétion + combat + modification"
+role: "Discrétion : correction en combat"
 valeur: "-0.4"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFC988"
@@ -11,7 +11,7 @@ categorie: "Combat"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Combat]]
 
-discrétion + combat + modification
+Discrétion : correction en combat
 
 - Nom complet : `fSneakCombatMod`
 - Valeur dans le jeu : **-0.4**

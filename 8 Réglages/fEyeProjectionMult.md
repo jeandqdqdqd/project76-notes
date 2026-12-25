@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "œil + « projection » + multiplicateur"
+role: "Yeux : multiplicateur de projection"
 valeur: "0.25"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+802B810"
@@ -11,7 +11,7 @@ categorie: "Autres"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Autres]]
 
-œil + « projection » + multiplicateur
+Yeux : multiplicateur de projection
 
 - Nom complet : `fEyeProjectionMult`
 - Valeur dans le jeu : **0.25**

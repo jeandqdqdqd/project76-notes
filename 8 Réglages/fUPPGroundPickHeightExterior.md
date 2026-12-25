@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "UserPlacedPackin : « upp » + sol + choix + hauteur + extérieur"
+role: "Constructions prêtes à poser, sol, en extérieur : hauteur de choix"
 valeur: "512"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FD9E28"
@@ -11,7 +11,7 @@ categorie: "Atelier et CAMP"
 
 Système : [[CAMP et atelier]] · Catégorie : [[Réglages - Atelier et CAMP]]
 
-UserPlacedPackin : « upp » + sol + choix + hauteur + extérieur
+Constructions prêtes à poser, sol, en extérieur : hauteur de choix
 
 - Nom complet : `fUPPGroundPickHeightExterior:UserPlacedPackin`
 - Valeur dans le jeu : **512**

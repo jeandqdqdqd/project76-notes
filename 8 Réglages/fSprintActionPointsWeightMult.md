@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "sprint + points d'action + poids + multiplicateur"
+role: "Sprint, points d'action (PA) : multiplicateur de poids"
 valeur: "0"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+801BCD8"
@@ -11,7 +11,7 @@ categorie: "Joueur"
 
 Système : [[Joueur]] · Catégorie : [[Réglages - Joueur]]
 
-sprint + points d'action + poids + multiplicateur
+Sprint, points d'action (PA) : multiplicateur de poids
 
 - Nom complet : `fSprintActionPointsWeightMult`
 - Valeur dans le jeu : **0**

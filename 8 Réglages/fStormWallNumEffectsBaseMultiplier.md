@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Mode Babylon : tempête + mur + nombre + effets + base + multiplicateur"
+role: "Mode Babylon, tempête, murs, nombre : multiplicateur de base des effets"
 valeur: "0.001"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+803FBA8"
@@ -11,7 +11,7 @@ categorie: "Modes de jeu"
 
 Système : [[Événements et modes de jeu]] · Catégorie : [[Réglages - Modes de jeu]]
 
-Mode Babylon : tempête + mur + nombre + effets + base + multiplicateur
+Mode Babylon, tempête, murs, nombre : multiplicateur de base des effets
 
 - Nom complet : `fStormWallNumEffectsBaseMultiplier:Babylon`
 - Valeur dans le jeu : **0.001**

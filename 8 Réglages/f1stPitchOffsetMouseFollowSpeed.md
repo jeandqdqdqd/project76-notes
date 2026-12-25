@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Caméra : 1 + « st » + inclinaison/hauteur du son + décalage + souris + suivre + vitesse"
+role: "Caméra, statistiques, inclinaison, décalage, souris : vitesse de suivi (n° 1)"
 valeur: "15"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8065A30"
@@ -11,7 +11,7 @@ categorie: "Caméra"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Caméra]]
 
-Caméra : 1 + « st » + inclinaison/hauteur du son + décalage + souris + suivre + vitesse
+Caméra, statistiques, inclinaison, décalage, souris : vitesse de suivi (n° 1)
 
 - Nom complet : `f1stPitchOffsetMouseFollowSpeed:Camera`
 - Valeur dans le jeu : **15**

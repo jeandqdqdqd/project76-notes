@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "« received » + équipe + rejoindre + demande + expiration + délai + secondes"
+role: "Réception, équipe, entrée, demande : délai de délai avant abandon, en secondes"
 valeur: "45"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8027840"
@@ -11,7 +11,7 @@ categorie: "Réseau et serveur"
 
 Système : [[Réseau et serveur]] · Catégorie : [[Réglages - Réseau et serveur]]
 
-« received » + équipe + rejoindre + demande + expiration + délai + secondes
+Réception, équipe, entrée, demande : délai de délai avant abandon, en secondes
 
 - Nom complet : `fReceivedTeamJoinRequestExpirationDelaySeconds`
 - Valeur dans le jeu : **45**

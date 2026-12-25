@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "atelier + « contest » + rayon"
+role: "Atelier : rayon du combat entre joueurs"
 valeur: "512"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FDE540"
@@ -11,7 +11,7 @@ categorie: "Atelier et CAMP"
 
 Système : [[CAMP et atelier]] · Catégorie : [[Réglages - Atelier et CAMP]]
 
-atelier + « contest » + rayon
+Atelier : rayon du combat entre joueurs
 
 - Nom complet : `fWorkshopContestRadius`
 - Valeur dans le jeu : **512**

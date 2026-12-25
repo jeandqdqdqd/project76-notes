@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + ajustement + portée + mémoire tampon + distance"
+role: "Combat des PNJ, correction, portée : distance de réserve"
 valeur: "64"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8003820"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + ajustement + portée + mémoire tampon + distance
+Combat des PNJ, correction, portée : distance de réserve
 
 - Nom complet : `fCombatAdjustRangeBufferDistance`
 - Valeur dans le jeu : **64**

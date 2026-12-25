@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Traces au mur/sol : maximum + « skin » + trace au mur/sol + par + personnage"
+role: "Traces au mur/sol, peau : les traces (sang, impacts) par les personnages maximum"
 valeur: "25"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+7FD6E08"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Traces au mur/sol : maximum + « skin » + trace au mur/sol + par + personnage
+Traces au mur/sol, peau : les traces (sang, impacts) par les personnages maximum
 
 - Nom complet : `uMaxSkinDecalPerActor:Decals`
 - Valeur dans le jeu : **25**

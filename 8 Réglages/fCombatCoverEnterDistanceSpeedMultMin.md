@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + couverture + entrée + distance + vitesse + multiplicateur + minimum"
+role: "Combat des PNJ, à couvert, entrée, distance : multiplicateur de vitesse minimum"
 valeur: "0.33"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8005560"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + couverture + entrée + distance + vitesse + multiplicateur + minimum
+Combat des PNJ, à couvert, entrée, distance : multiplicateur de vitesse minimum
 
 - Nom complet : `fCombatCoverEnterDistanceSpeedMultMin`
 - Valeur dans le jeu : **0.33**

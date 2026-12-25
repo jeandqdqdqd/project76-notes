@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Général : préchargement + joueur + vol + monture + chemin + cellules du monde + grille + taille"
+role: "Général, chargement, joueur, vol, monture, chemins, cellules (zones du monde) : taille de la grille"
 valeur: "3"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+805D9C8"
@@ -11,7 +11,7 @@ categorie: "Déplacement des PNJ"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - Déplacement des PNJ]]
 
-Général : préchargement + joueur + vol + monture + chemin + cellules du monde + grille + taille
+Général, chargement, joueur, vol, monture, chemins, cellules (zones du monde) : taille de la grille
 
 - Nom complet : `iPreloadPlayerFlyMountPathCellsGridSize:General`
 - Valeur dans le jeu : **3**

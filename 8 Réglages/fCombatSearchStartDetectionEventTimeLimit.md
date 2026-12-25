@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + recherche + début + détection + événement + temps + limite"
+role: "Combat des PNJ, recherche de la cible, début, bruits repérés : limite de durée"
 valeur: "5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+800A140"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + recherche + début + détection + événement + temps + limite
+Combat des PNJ, recherche de la cible, début, bruits repérés : limite de durée
 
 - Nom complet : `fCombatSearchStartDetectionEventTimeLimit`
 - Valeur dans le jeu : **5**

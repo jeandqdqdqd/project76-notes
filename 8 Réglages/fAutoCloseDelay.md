@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Général : automatique + proche/fermer + délai"
+role: "Général : délai de près automatique"
 valeur: "0.5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FD4BF8"
@@ -11,7 +11,7 @@ categorie: "Technique et tests"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Technique et tests]]
 
-Général : automatique + proche/fermer + délai
+Général : délai de près automatique
 
 - Nom complet : `fAutoCloseDelay:General`
 - Valeur dans le jeu : **0.5**

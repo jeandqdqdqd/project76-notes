@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + à distance + arme à feu + précision + minimum + tir/feu + dispersion/cône + taille"
+role: "Combat des PNJ, arme à feu, précision, tir : taille minimum de cône"
 valeur: "0.1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8002220"
@@ -11,7 +11,7 @@ categorie: "Armes"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armes]]
 
-combat + à distance + arme à feu + précision + minimum + tir/feu + dispersion/cône + taille
+Combat des PNJ, arme à feu, précision, tir : taille minimum de cône
 
 - Nom complet : `fCombatRangedGunAccuracyMinFireConeSize`
 - Valeur dans le jeu : **0.1**

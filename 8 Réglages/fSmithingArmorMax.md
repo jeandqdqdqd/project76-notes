@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "forge (Skyrim) + armure + maximum"
+role: "Fabrication : armure maximum"
 valeur: "1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+801BC58"
@@ -11,7 +11,7 @@ categorie: "Fabrication et objets"
 
 Système : [[Inventaire et objets]] · Catégorie : [[Réglages - Fabrication et objets]]
 
-forge (Skyrim) + armure + maximum
+Fabrication : armure maximum
 
 - Nom complet : `fSmithingArmorMax`
 - Valeur dans le jeu : **1**

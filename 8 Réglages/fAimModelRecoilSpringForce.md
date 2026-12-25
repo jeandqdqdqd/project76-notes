@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "visée + modèle + recul + souplesse + force"
+role: "Visée de l'arme, recul : force d'effet ressort"
 valeur: "3000"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8036320"
@@ -11,7 +11,7 @@ categorie: "Armes"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armes]]
 
-visée + modèle + recul + souplesse + force
+Visée de l'arme, recul : force d'effet ressort
 
 - Nom complet : `fAimModelRecoilSpringForce`
 - Valeur dans le jeu : **3000**

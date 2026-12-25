@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "membre + dégâts + base"
+role: "Les membres blessés de base"
 valeur: "0"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8014F70"
@@ -11,7 +11,7 @@ categorie: "Armure et dégâts"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armure et dégâts]]
 
-membre + dégâts + base
+Les membres blessés de base
 
 - Nom complet : `fLimbDamageBase`
 - Valeur dans le jeu : **0**

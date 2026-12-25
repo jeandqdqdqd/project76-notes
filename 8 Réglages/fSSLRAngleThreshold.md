@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "SSLR : « sslr » + angle + seuil"
+role: "SSLR, reflets : seuil d'angle"
 valeur: "0.2"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8171790"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-SSLR : « sslr » + angle + seuil
+SSLR, reflets : seuil d'angle
 
 - Nom complet : `fSSLRAngleThreshold:SSLR`
 - Valeur dans le jeu : **0.2**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "distance + fondu + personnage + automatique + chargement + porte"
+role: "Personnages, chargement automatique, portes : atténuation de distance"
 valeur: "150"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8019A50"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-distance + fondu + personnage + automatique + chargement + porte
+Personnages, chargement automatique, portes : atténuation de distance
 
 - Nom complet : `fDistanceFadeActorAutoLoadDoor`
 - Valeur dans le jeu : **150**

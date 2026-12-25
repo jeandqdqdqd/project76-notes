@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "« fg » + clignement + droite + œil + déformation + indice"
+role: "« FG », clignotement, à droite, yeux : numéro de la forme du visage"
 valeur: "41"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+802BC50"
@@ -11,7 +11,7 @@ categorie: "Autres"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Autres]]
 
-« fg » + clignement + droite + œil + déformation + indice
+« FG », clignotement, à droite, yeux : numéro de la forme du visage
 
 - Nom complet : `uFGBlinkRightEyeMorphIndex`
 - Valeur dans le jeu : **41**

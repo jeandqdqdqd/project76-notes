@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Chemins des PNJ : attente + vers + pause + tâche + avertissement"
+role: "Chemins des PNJ, tâches de fond, alerte : attente avant pause"
 valeur: "1000"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+8169B60"
@@ -11,7 +11,7 @@ categorie: "Déplacement des PNJ"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - Déplacement des PNJ]]
 
-Chemins des PNJ : attente + vers + pause + tâche + avertissement
+Chemins des PNJ, tâches de fond, alerte : attente avant pause
 
 - Nom complet : `uWaitingToPauseTaskWarn:Pathfinding`
 - Valeur dans le jeu : **1000**

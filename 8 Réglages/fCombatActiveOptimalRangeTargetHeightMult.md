@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + actif + idéal + portée + cible + hauteur + multiplicateur"
+role: "Combat des PNJ, activation, portée idéale, cible : multiplicateur de hauteur"
 valeur: "2"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8002FE0"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + actif + idéal + portée + cible + hauteur + multiplicateur
+Combat des PNJ, activation, portée idéale, cible : multiplicateur de hauteur
 
 - Nom complet : `fCombatActiveOptimalRangeTargetHeightMult`
 - Valeur dans le jeu : **2**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "atout + carte (atout) + recyclage/ferraille + global + valeur + multiplicateur"
+role: "Atouts, cartes d'atout, recyclage : multiplicateur de valeur en général"
 valeur: "2"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FE11B0"
@@ -11,7 +11,7 @@ categorie: "Fabrication et objets"
 
 Système : [[Inventaire et objets]] · Catégorie : [[Réglages - Fabrication et objets]]
 
-atout + carte (atout) + recyclage/ferraille + global + valeur + multiplicateur
+Atouts, cartes d'atout, recyclage : multiplicateur de valeur en général
 
 - Nom complet : `fPerkCardScrapGlobalValueMult`
 - Valeur dans le jeu : **2**

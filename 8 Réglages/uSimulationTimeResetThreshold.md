@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Mouvement en réseau : « simulation » + temps + remise à zéro + seuil"
+role: "Mouvement en réseau, simulation, durée : seuil de remise à zéro"
 valeur: "800"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+816A1B8"
@@ -11,7 +11,7 @@ categorie: "Réseau et serveur"
 
 Système : [[Réseau et serveur]] · Catégorie : [[Réglages - Réseau et serveur]]
 
-Mouvement en réseau : « simulation » + temps + remise à zéro + seuil
+Mouvement en réseau, simulation, durée : seuil de remise à zéro
 
 - Nom complet : `uSimulationTimeResetThreshold:NetworkMotion`
 - Valeur dans le jeu : **800**

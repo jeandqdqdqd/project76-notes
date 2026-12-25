@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Affichage : « ib » + objectif + reflets + « bloomint »"
+role: "Affichage, « IB », éblouissement : « Bloomint »"
 valeur: "0"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+81742D8"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Affichage : « ib » + objectif + reflets + « bloomint »
+Affichage, « IB », éblouissement : « Bloomint »
 
 - Nom complet : `fIBLensFlaresBloomint:Display`
 - Valeur dans le jeu : **0**

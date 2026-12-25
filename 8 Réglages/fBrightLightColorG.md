@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Général : clair + lumière/léger + couleur + G"
+role: "Général, luminosité : couleur de la lumière, part de vert"
 valeur: "1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8171A50"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Général : clair + lumière/léger + couleur + G
+Général, luminosité : couleur de la lumière, part de vert
 
 - Nom complet : `fBrightLightColorG:General`
 - Valeur dans le jeu : **1**

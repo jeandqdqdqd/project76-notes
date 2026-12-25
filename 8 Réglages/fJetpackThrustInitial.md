@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "jetpack + « thrust » + initial"
+role: "Jetpack : poussée au départ"
 valeur: "768"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FDA148"
@@ -11,7 +11,7 @@ categorie: "Autres"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Autres]]
 
-jetpack + « thrust » + initial
+Jetpack : poussée au départ
 
 - Nom complet : `fJetpackThrustInitial`
 - Valeur dans le jeu : **768**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "joueur contre joueur + vie + supplémentaire + multiplicateur"
+role: "Combat entre joueurs : multiplicateur en plus de la vie"
 valeur: "0.5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8013B50"
@@ -11,7 +11,7 @@ categorie: "Modes de jeu"
 
 Système : [[Événements et modes de jeu]] · Catégorie : [[Réglages - Modes de jeu]]
 
-joueur contre joueur + vie + supplémentaire + multiplicateur
+Combat entre joueurs : multiplicateur en plus de la vie
 
 - Nom complet : `fPVPHealthExtraMult`
 - Valeur dans le jeu : **0.5**

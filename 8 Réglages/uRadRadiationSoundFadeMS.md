@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Interface : radiations + « radiation » + son + fondu + millisecondes"
+role: "Interface, rayon, radiations : atténuation des sons, en millisecondes"
 valeur: "250"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+8045098"
@@ -11,7 +11,7 @@ categorie: "Interface et Pip-Boy"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Réglages - Interface et Pip-Boy]]
 
-Interface : radiations + « radiation » + son + fondu + millisecondes
+Interface, rayon, radiations : atténuation des sons, en millisecondes
 
 - Nom complet : `uRadRadiationSoundFadeMS:Interface`
 - Valeur dans le jeu : **250**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Général : secondes + avant + inactivité"
+role: "Général : avant les animations d'attente, en secondes"
 valeur: "120"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8040338"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-Général : secondes + avant + inactivité
+Général : avant les animations d'attente, en secondes
 
 - Nom complet : `fSecsBeforeIdle:General`
 - Valeur dans le jeu : **120**

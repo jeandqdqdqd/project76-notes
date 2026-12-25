@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "mine + délai + minimum"
+role: "Délai minimum des mines et pièges"
 valeur: "0.2"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8011650"
@@ -11,7 +11,7 @@ categorie: "Autres"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Autres]]
 
-mine + délai + minimum
+Délai minimum des mines et pièges
 
 - Nom complet : `fMinesDelayMin`
 - Valeur dans le jeu : **0.2**

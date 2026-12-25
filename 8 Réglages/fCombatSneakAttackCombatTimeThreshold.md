@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + discrétion + attaque + temps + seuil"
+role: "Combat des PNJ, attaque furtive, en combat : seuil de durée"
 valeur: "0.25"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8012230"
@@ -11,7 +11,7 @@ categorie: "Combat"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Combat]]
 
-combat + discrétion + attaque + temps + seuil
+Combat des PNJ, attaque furtive, en combat : seuil de durée
 
 - Nom complet : `fCombatSneakAttackCombatTimeThreshold`
 - Valeur dans le jeu : **0.25**

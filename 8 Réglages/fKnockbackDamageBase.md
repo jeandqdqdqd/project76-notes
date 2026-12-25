@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "« knockback » + dégâts + base"
+role: "Dégâts de base de déséquilibre"
 valeur: "0"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8012990"
@@ -11,7 +11,7 @@ categorie: "Armure et dégâts"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armure et dégâts]]
 
-« knockback » + dégâts + base
+Dégâts de base de déséquilibre
 
 - Nom complet : `fKnockbackDamageBase`
 - Valeur dans le jeu : **0**

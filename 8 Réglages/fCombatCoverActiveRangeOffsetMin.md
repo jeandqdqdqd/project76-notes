@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + couverture + actif + portée + décalage + minimum"
+role: "Combat des PNJ, à couvert, activation : décalage minimum de portée"
 valeur: "0"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80053E0"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + couverture + actif + portée + décalage + minimum
+Combat des PNJ, à couvert, activation : décalage minimum de portée
 
 - Nom complet : `fCombatCoverActiveRangeOffsetMin`
 - Valeur dans le jeu : **0**

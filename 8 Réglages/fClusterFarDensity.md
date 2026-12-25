@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Affichage : groupe + loin + densité"
+role: "Affichage, groupe : densité de loin"
 valeur: "0.5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+816EC88"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Affichage : groupe + loin + densité
+Affichage, groupe : densité de loin
 
 - Nom complet : `fClusterFarDensity:Display`
 - Valeur dans le jeu : **0.5**

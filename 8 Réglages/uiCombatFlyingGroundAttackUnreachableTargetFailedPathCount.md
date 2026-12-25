@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "I + combat + en vol + sol + attaque + inaccessible + cible + échoué + chemin + nombre"
+role: "Combat des PNJ, en vol, sol, attaque, hors d'atteinte, cible, échec : nombre des chemins"
 valeur: "3"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+80070E0"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-I + combat + en vol + sol + attaque + inaccessible + cible + échoué + chemin + nombre
+Combat des PNJ, en vol, sol, attaque, hors d'atteinte, cible, échec : nombre des chemins
 
 - Nom complet : `uiCombatFlyingGroundAttackUnreachableTargetFailedPathCount`
 - Valeur dans le jeu : **3**

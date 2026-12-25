@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Pip-Boy + « activity » + mise à jour + délai"
+role: "Pip-Boy, activité : délai de mise à jour"
 valeur: "20"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80482C0"
@@ -11,7 +11,7 @@ categorie: "Interface et Pip-Boy"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Réglages - Interface et Pip-Boy]]
 
-Pip-Boy + « activity » + mise à jour + délai
+Pip-Boy, activité : délai de mise à jour
 
 - Nom complet : `fPipboyActivityUpdateDelay`
 - Valeur dans le jeu : **20**

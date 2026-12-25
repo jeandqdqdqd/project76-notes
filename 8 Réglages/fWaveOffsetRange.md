@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Herbe : vague + décalage + portée"
+role: "Herbe, vagues d'ennemis : portée de décalage"
 valeur: "1.75"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FE3788"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Herbe : vague + décalage + portée
+Herbe, vagues d'ennemis : portée de décalage
 
 - Nom complet : `fWaveOffsetRange:Grass`
 - Valeur dans le jeu : **1.75**

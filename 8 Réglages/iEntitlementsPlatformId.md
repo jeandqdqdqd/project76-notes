@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Compte Bethesda.net : « entitlements » + plateforme + « id »"
+role: "Compte Bethesda.net, contenus débloqués : identifiant de la plateforme"
 valeur: "0"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+80F3DD8"
@@ -11,7 +11,7 @@ categorie: "Réseau et serveur"
 
 Système : [[Réseau et serveur]] · Catégorie : [[Réglages - Réseau et serveur]]
 
-Compte Bethesda.net : « entitlements » + plateforme + « id »
+Compte Bethesda.net, contenus débloqués : identifiant de la plateforme
 
 - Nom complet : `iEntitlementsPlatformId:Bethesda.net`
 - Valeur dans le jeu : **0**

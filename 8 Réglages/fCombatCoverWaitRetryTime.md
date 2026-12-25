@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + couverture + attente + réessayer + temps"
+role: "Combat des PNJ, à couvert, attente : durée d'essais"
 valeur: "0.25"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80056C0"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + couverture + attente + réessayer + temps
+Combat des PNJ, à couvert, attente : durée d'essais
 
 - Nom complet : `fCombatCoverWaitRetryTime`
 - Valeur dans le jeu : **0.25**

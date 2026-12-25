@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Démembrement : nombre + pas/étape"
+role: "Démembrement : étape de nombre"
 valeur: "8"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+7FE1518"
@@ -11,7 +11,7 @@ categorie: "Combat"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Combat]]
 
-Démembrement : nombre + pas/étape
+Démembrement : étape de nombre
 
 - Nom complet : `iNumSteps:Dismemberment`
 - Valeur dans le jeu : **8**

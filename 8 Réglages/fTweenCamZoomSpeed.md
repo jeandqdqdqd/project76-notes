@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Caméra : menu rapide + caméra + zoom + vitesse"
+role: "Caméra, transition douce : vitesse du zoom"
 valeur: "25"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8066A70"
@@ -11,7 +11,7 @@ categorie: "Caméra"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Caméra]]
 
-Caméra : menu rapide + caméra + zoom + vitesse
+Caméra, transition douce : vitesse du zoom
 
 - Nom complet : `fTweenCamZoomSpeed:Camera`
 - Valeur dans le jeu : **25**

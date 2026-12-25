@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + maintenir + idéal + portée + minimum + « backward » + distance"
+role: "Combat des PNJ, garder la bonne distance : distance minimum vers l'arrière"
 valeur: "64"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8003400"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + maintenir + idéal + portée + minimum + « backward » + distance
+Combat des PNJ, garder la bonne distance : distance minimum vers l'arrière
 
 - Nom complet : `fCombatMaintainOptimalRangeMinBackwardDistance`
 - Valeur dans le jeu : **64**

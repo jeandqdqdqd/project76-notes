@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Général : maître + fichier + avant + chargement + « mb »"
+role: "Général, difficulté, fichiers, chargement : octets"
 valeur: "40"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FD4970"
@@ -11,7 +11,7 @@ categorie: "Technique et tests"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Technique et tests]]
 
-Général : maître + fichier + avant + chargement + « mb »
+Général, difficulté, fichiers, chargement : octets
 
 - Nom complet : `fMasterFilePreLoadMB:General`
 - Valeur dans le jeu : **40**

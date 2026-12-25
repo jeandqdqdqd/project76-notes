@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + charge/ruée + « sideswipe » + recharge + rayon"
+role: "Combat des PNJ, charge, sur le côté : rayon de recharge"
 valeur: "280"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80046E0"
@@ -11,7 +11,7 @@ categorie: "Combat"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Combat]]
 
-combat + charge/ruée + « sideswipe » + recharge + rayon
+Combat des PNJ, charge, sur le côté : rayon de recharge
 
 - Nom complet : `fCombatChargingSideswipeRechargeRadius`
 - Valeur dans le jeu : **280**

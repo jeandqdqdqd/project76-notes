@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "abris + tutoriel + indice"
+role: "Abris : numéro des conseils"
 valeur: "144"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+80292E0"
@@ -11,7 +11,7 @@ categorie: "Atelier et CAMP"
 
 Système : [[CAMP et atelier]] · Catégorie : [[Réglages - Atelier et CAMP]]
 
-abris + tutoriel + indice
+Abris : numéro des conseils
 
 - Nom complet : `iSheltersTutorialIndex`
 - Valeur dans le jeu : **144**

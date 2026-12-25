@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "réparation + maximum"
+role: "Usure et réparation maximum"
 valeur: "2"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80182B0"
@@ -11,7 +11,7 @@ categorie: "Fabrication et objets"
 
 Système : [[Inventaire et objets]] · Catégorie : [[Réglages - Fabrication et objets]]
 
-réparation + maximum
+Usure et réparation maximum
 
 - Nom complet : `fRepairMax`
 - Valeur dans le jeu : **2**

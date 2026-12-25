@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + cible + choix + idéal + portée + multiplicateur"
+role: "Combat des PNJ, choix de la cible : multiplicateur de portée idéale"
 valeur: "0.5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+800B6E0"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + cible + choix + idéal + portée + multiplicateur
+Combat des PNJ, choix de la cible : multiplicateur de portée idéale
 
 - Nom complet : `fCombatTargetSelectorOptimalRangeMult`
 - Valeur dans le jeu : **0.5**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + acquisition + objet + cible + vu + « recently » + temps"
+role: "Combat des PNJ, ramassage d'un objet : durée déjà vue la dernière fois de la cible"
 valeur: "5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+800B140"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + acquisition + objet + cible + vu + « recently » + temps
+Combat des PNJ, ramassage d'un objet : durée déjà vue la dernière fois de la cible
 
 - Nom complet : `fCombatAcquireObjectTargetSeenRecentlyTime`
 - Valeur dans le jeu : **5**

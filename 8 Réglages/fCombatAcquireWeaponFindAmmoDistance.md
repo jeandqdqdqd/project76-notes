@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + acquisition + arme + trouver + munitions + distance"
+role: "Combat des PNJ, ramassage d'une arme, recherche : distance des munitions"
 valeur: "384"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+800B180"
@@ -11,7 +11,7 @@ categorie: "Armes"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armes]]
 
-combat + acquisition + arme + trouver + munitions + distance
+Combat des PNJ, ramassage d'une arme, recherche : distance des munitions
 
 - Nom complet : `fCombatAcquireWeaponFindAmmoDistance`
 - Valeur dans le jeu : **384**

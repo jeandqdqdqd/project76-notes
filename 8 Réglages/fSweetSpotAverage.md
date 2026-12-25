@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "« sweet » + repérage + moyenne"
+role: "Zone idéale : valeur en moyenne"
 valeur: "60"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+801B8B8"
@@ -11,7 +11,7 @@ categorie: "Autres"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Autres]]
 
-« sweet » + repérage + moyenne
+Zone idéale : valeur en moyenne
 
 - Nom complet : `fSweetSpotAverage`
 - Valeur dans le jeu : **60**

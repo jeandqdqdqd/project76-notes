@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + couverture + actif + portée + multiplicateur + maximum"
+role: "Combat des PNJ, à couvert, activation : multiplicateur de portée maximum"
 valeur: "1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80053C0"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + couverture + actif + portée + multiplicateur + maximum
+Combat des PNJ, à couvert, activation : multiplicateur de portée maximum
 
 - Nom complet : `fCombatCoverActiveRangeMultMax`
 - Valeur dans le jeu : **1**

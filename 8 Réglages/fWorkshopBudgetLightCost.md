@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "atelier + budget + lumière/léger + coût"
+role: "Atelier, budget : prix de la lumière"
 valeur: "1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FDF008"
@@ -11,7 +11,7 @@ categorie: "Atelier et CAMP"
 
 Système : [[CAMP et atelier]] · Catégorie : [[Réglages - Atelier et CAMP]]
 
-atelier + budget + lumière/léger + coût
+Atelier, budget : prix de la lumière
 
 - Nom complet : `fWorkshopBudgetLightCost`
 - Valeur dans le jeu : **1**

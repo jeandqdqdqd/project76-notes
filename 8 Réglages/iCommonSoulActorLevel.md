@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "« common » + âme (Skyrim) + personnage + niveau"
+role: "Âmes (reste de Skyrim) communs : niveau des personnages"
 valeur: "16"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+801DF78"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-« common » + âme (Skyrim) + personnage + niveau
+Âmes (reste de Skyrim) communs : niveau des personnages
 
 - Nom complet : `iCommonSoulActorLevel`
 - Valeur dans le jeu : **16**

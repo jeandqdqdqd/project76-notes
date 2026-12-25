@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Mouvement en réseau : « bezier » + interpolation + contrôle + nombre"
+role: "Mouvement en réseau, courbe, transition douce : nombre des commandes"
 valeur: "5"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+816B930"
@@ -11,7 +11,7 @@ categorie: "Réseau et serveur"
 
 Système : [[Réseau et serveur]] · Catégorie : [[Réglages - Réseau et serveur]]
 
-Mouvement en réseau : « bezier » + interpolation + contrôle + nombre
+Mouvement en réseau, courbe, transition douce : nombre des commandes
 
 - Nom complet : `uBezierInterpolationControlCount:NetworkMotion`
 - Valeur dans le jeu : **5**

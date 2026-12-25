@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "ImageSpace : objectif + « flare » + atténuation + portée"
+role: "ImageSpace, éblouissement : portée d'atténuation"
 valeur: "256"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+81713F0"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-ImageSpace : objectif + « flare » + atténuation + portée
+ImageSpace, éblouissement : portée d'atténuation
 
 - Nom complet : `fLensFlareFalloffRange:ImageSpace`
 - Valeur dans le jeu : **256**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "dialogue + menu + joueur + lent + bas + multiplicateur"
+role: "Dialogues, menus, joueur : multiplicateur de ralentissement"
 valeur: "1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80196D0"
@@ -11,7 +11,7 @@ categorie: "Dialogues et quêtes"
 
 Système : [[Quêtes et dialogues]] · Catégorie : [[Réglages - Dialogues et quêtes]]
 
-dialogue + menu + joueur + lent + bas + multiplicateur
+Dialogues, menus, joueur : multiplicateur de ralentissement
 
 - Nom complet : `fDialogueMenuPlayerSlowDownMult`
 - Valeur dans le jeu : **1**

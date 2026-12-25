@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Affichage : par défaut + champ de vision"
+role: "Affichage : champ de vision par défaut"
 valeur: "80"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+816D648"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Affichage : par défaut + champ de vision
+Affichage : champ de vision par défaut
 
 - Nom complet : `fDefaultFOV:Display`
 - Valeur dans le jeu : **80**

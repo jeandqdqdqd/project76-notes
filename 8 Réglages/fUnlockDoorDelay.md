@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Interface : déverrouiller + porte + délai"
+role: "Interface, verrouillage : délai des portes"
 valeur: "1.5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8067E40"
@@ -11,7 +11,7 @@ categorie: "Interface et Pip-Boy"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Réglages - Interface et Pip-Boy]]
 
-Interface : déverrouiller + porte + délai
+Interface, verrouillage : délai des portes
 
 - Nom complet : `fUnlockDoorDelay:Interface`
 - Valeur dans le jeu : **1.5**

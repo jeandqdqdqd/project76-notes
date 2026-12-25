@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "recherche de distance + « leader » + « losh » + échelle + « sc »"
+role: "Portée, chef ou propriétaire, « SC » : échelle de « LOSH »"
 valeur: "1.5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FCDB08"
@@ -11,7 +11,7 @@ categorie: "Autres"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Autres]]
 
-recherche de distance + « leader » + « losh » + échelle + « sc »
+Portée, chef ou propriétaire, « SC » : échelle de « LOSH »
 
 - Nom complet : `fRangingLeaderLOSHScaleSC`
 - Valeur dans le jeu : **1.5**

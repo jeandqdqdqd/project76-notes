@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Pip-Boy : Pip-Boy + souris + rotation + vitesse"
+role: "Pip-Boy, souris : vitesse de rotation"
 valeur: "0.000125"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+804A840"
@@ -11,7 +11,7 @@ categorie: "Interface et Pip-Boy"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Réglages - Interface et Pip-Boy]]
 
-Pip-Boy : Pip-Boy + souris + rotation + vitesse
+Pip-Boy, souris : vitesse de rotation
 
 - Nom complet : `fPipboyMouseRotateSpeed:Pipboy`
 - Valeur dans le jeu : **0.000125**

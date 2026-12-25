@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "IA + inactivité + animation + grand + créature + distance + multiplicateur"
+role: "PNJ, animations d'attente, créatures grands : multiplicateur de distance"
 valeur: "3"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFDBA8"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-IA + inactivité + animation + grand + créature + distance + multiplicateur
+PNJ, animations d'attente, créatures grands : multiplicateur de distance
 
 - Nom complet : `fAIIdleAnimationLargeCreatureDistanceMult`
 - Valeur dans le jeu : **3**

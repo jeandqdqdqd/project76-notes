@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Cheveux : cheveux + secondes + « spec » + échelle"
+role: "Cheveux : échelle des reflets brillants, en secondes"
 valeur: "1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8171CF0"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Cheveux : cheveux + secondes + « spec » + échelle
+Cheveux : échelle des reflets brillants, en secondes
 
 - Nom complet : `fHairSecSpecScale:HairLighting`
 - Valeur dans le jeu : **1**

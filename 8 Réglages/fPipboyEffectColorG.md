@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Pip-Boy : Pip-Boy + effet + couleur + G"
+role: "Pip-Boy : couleur des effets, part de vert"
 valeur: "1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+81710B0"
@@ -11,7 +11,7 @@ categorie: "Interface et Pip-Boy"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Réglages - Interface et Pip-Boy]]
 
-Pip-Boy : Pip-Boy + effet + couleur + G
+Pip-Boy : couleur des effets, part de vert
 
 - Nom complet : `fPipboyEffectColorG:Pipboy`
 - Valeur dans le jeu : **1**

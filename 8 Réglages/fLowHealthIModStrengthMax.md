@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Affichage : bas + vie + I + modification + force + maximum"
+role: "Affichage, vie basse : force maximum de correction (I)"
 valeur: "1.5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+805E3E8"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Affichage : bas + vie + I + modification + force + maximum
+Affichage, vie basse : force maximum de correction (I)
 
 - Nom complet : `fLowHealthIModStrengthMax:Display`
 - Valeur dans le jeu : **1.5**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + couverture + bord + visée + cap + intérieur + angle + maximum"
+role: "Combat des PNJ, à couvert, bord, visée, direction : angle maximum côté intérieur"
 valeur: "30"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80050A0"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + couverture + bord + visée + cap + intérieur + angle + maximum
+Combat des PNJ, à couvert, bord, visée, direction : angle maximum côté intérieur
 
 - Nom complet : `fCombatCoverEdgeAimHeadingInnerAngleMax`
 - Valeur dans le jeu : **30**

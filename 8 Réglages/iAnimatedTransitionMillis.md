@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Caméra : « animated » + transition + « millis »"
+role: "Caméra, animations : transition, en millisecondes"
 valeur: "1000"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+8066288"
@@ -11,7 +11,7 @@ categorie: "Caméra"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Caméra]]
 
-Caméra : « animated » + transition + « millis »
+Caméra, animations : transition, en millisecondes
 
 - Nom complet : `iAnimatedTransitionMillis:Camera`
 - Valeur dans le jeu : **1000**

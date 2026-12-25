@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + menace + « setup » + chemin + fin + temps"
+role: "Combat des PNJ, danger, préparation, chemins : l'heure de fin"
 valeur: "10"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8009100"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + menace + « setup » + chemin + fin + temps
+Combat des PNJ, danger, préparation, chemins : l'heure de fin
 
 - Nom complet : `fCombatThreatSetupPathEndTime`
 - Valeur dans le jeu : **10**

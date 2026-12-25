@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "détection + visuel + distance + angle"
+role: "Détection, visibilité : angle de distance"
 valeur: "30"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFB5A8"
@@ -11,7 +11,7 @@ categorie: "Discrétion et détection"
 
 Système : [[Discrétion]] · Catégorie : [[Réglages - Discrétion et détection]]
 
-détection + visuel + distance + angle
+Détection, visibilité : angle de distance
 
 - Nom complet : `fDetectionVisualDistanceAngle`
 - Valeur dans le jeu : **30**

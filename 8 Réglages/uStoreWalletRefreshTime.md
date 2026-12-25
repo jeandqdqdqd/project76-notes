@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "boutique + « wallet » + actualiser + temps"
+role: "Commerce, sac : durée de mise à jour"
 valeur: "300"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+8027F20"
@@ -11,7 +11,7 @@ categorie: "Autres"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Autres]]
 
-boutique + « wallet » + actualiser + temps
+Commerce, sac : durée de mise à jour
 
 - Nom complet : `uStoreWalletRefreshTime`
 - Valeur dans le jeu : **300**

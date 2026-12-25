@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "magie/effets + protection magique + puissance + maximum + multiplicateur"
+role: "Effets magiques, protection : multiplicateur maximum d'énergie"
 valeur: "0"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+801E138"
@@ -11,7 +11,7 @@ categorie: "Armure et dégâts"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armure et dégâts]]
 
-magie/effets + protection magique + puissance + maximum + multiplicateur
+Effets magiques, protection : multiplicateur maximum d'énergie
 
 - Nom complet : `fMagicWardPowerMaxMult`
 - Valeur dans le jeu : **0**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "visée + modèle + tir/feu + dispersion/cône + angle + limite + minimum"
+role: "Visée de l'arme, tir, cône : limite minimum d'angle"
 valeur: "20"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8036440"
@@ -11,7 +11,7 @@ categorie: "Armes"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armes]]
 
-visée + modèle + tir/feu + dispersion/cône + angle + limite + minimum
+Visée de l'arme, tir, cône : limite minimum d'angle
 
 - Nom complet : `fAimModelFireConeAngleLimitMin`
 - Valeur dans le jeu : **20**

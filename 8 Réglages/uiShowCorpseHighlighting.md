@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Affichage : I + afficher + cadavre + « highlighting »"
+role: "Affichage, corps : surbrillance"
 valeur: "2"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+8042F10"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Affichage : I + afficher + cadavre + « highlighting »
+Affichage, corps : surbrillance
 
 - Nom complet : `uiShowCorpseHighlighting:Display`
 - Valeur dans le jeu : **2**

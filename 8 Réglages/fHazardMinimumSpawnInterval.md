@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "danger + minimum + apparition + intervalle"
+role: "Zones dangereuses : rythme minimum d'apparition"
 valeur: "0.1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FE2350"
@@ -11,7 +11,7 @@ categorie: "Monde et météo"
 
 Système : [[Monde et lieux]] · Catégorie : [[Réglages - Monde et météo]]
 
-danger + minimum + apparition + intervalle
+Zones dangereuses : rythme minimum d'apparition
 
 - Nom complet : `fHazardMinimumSpawnInterval`
 - Valeur dans le jeu : **0.1**

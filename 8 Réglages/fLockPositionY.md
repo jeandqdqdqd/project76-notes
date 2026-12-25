@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Interface : verrouillage/serrure + position + Y"
+role: "Interface : position de verrouillage, axe Y"
 valeur: "-10"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8067F20"
@@ -11,7 +11,7 @@ categorie: "Interface et Pip-Boy"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Réglages - Interface et Pip-Boy]]
 
-Interface : verrouillage/serrure + position + Y
+Interface : position de verrouillage, axe Y
 
 - Nom complet : `fLockPositionY:Interface`
 - Valeur dans le jeu : **-10**

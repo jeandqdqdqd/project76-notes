@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Combat : cible + « finder » + atténuation + bordure + minimum + portée"
+role: "Combat, cible, recherche, atténuation : portée minimum du bord"
 valeur: "0.01"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8036168"
@@ -11,7 +11,7 @@ categorie: "Combat"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Combat]]
 
-Combat : cible + « finder » + atténuation + bordure + minimum + portée
+Combat, cible, recherche, atténuation : portée minimum du bord
 
 - Nom complet : `fTargetFinderFalloffBorderMinRange:Combat`
 - Valeur dans le jeu : **0.01**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + contournement + lieu + grille + taille"
+role: "Combat des PNJ, contournement, lieu : taille de la grille"
 valeur: "32"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8003BE0"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + contournement + lieu + grille + taille
+Combat des PNJ, contournement, lieu : taille de la grille
 
 - Nom complet : `fCombatFlankingLocationGridSize`
 - Valeur dans le jeu : **32**

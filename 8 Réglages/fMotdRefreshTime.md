@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "« motd » + actualiser + temps"
+role: "Message du jour : durée de mise à jour"
 valeur: "600"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8027C40"
@@ -11,7 +11,7 @@ categorie: "Autres"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Autres]]
 
-« motd » + actualiser + temps
+Message du jour : durée de mise à jour
 
 - Nom complet : `fMotdRefreshTime`
 - Valeur dans le jeu : **600**

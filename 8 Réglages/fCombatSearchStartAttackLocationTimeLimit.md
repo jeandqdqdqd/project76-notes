@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + recherche + début + attaque + lieu + temps + limite"
+role: "Combat des PNJ, recherche de la cible, début, attaque, lieu : limite de durée"
 valeur: "10"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+800A100"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + recherche + début + attaque + lieu + temps + limite
+Combat des PNJ, recherche de la cible, début, attaque, lieu : limite de durée
 
 - Nom complet : `fCombatSearchStartAttackLocationTimeLimit`
 - Valeur dans le jeu : **10**

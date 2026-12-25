@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "mélange + dans + temps + à + début + de + ligne + « generated » + lèvres"
+role: "Transition dans durée sur début, parole, création : les lèvres"
 valeur: "0.3"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+802BC70"
@@ -11,7 +11,7 @@ categorie: "Autres"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Autres]]
 
-mélange + dans + temps + à + début + de + ligne + « generated » + lèvres
+Transition dans durée sur début, parole, création : les lèvres
 
 - Nom complet : `fBlendInTimeAtStartOfLineGeneratedLips`
 - Valeur dans le jeu : **0.3**

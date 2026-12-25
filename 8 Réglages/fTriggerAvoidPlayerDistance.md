@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "déclencheur/gâchette + éviter + joueur + distance"
+role: "Déclenchement, esquive : distance du joueur"
 valeur: "400"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFB248"
@@ -11,7 +11,7 @@ categorie: "Déplacement des PNJ"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - Déplacement des PNJ]]
 
-déclencheur/gâchette + éviter + joueur + distance
+Déclenchement, esquive : distance du joueur
 
 - Nom complet : `fTriggerAvoidPlayerDistance`
 - Valeur dans le jeu : **400**

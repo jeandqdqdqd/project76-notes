@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "lumière/léger + niveau + « muzzle » + flash + temps + seuil"
+role: "Lumière, niveau, canon, clignotement : seuil de durée"
 valeur: "1.5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFAEC8"
@@ -11,7 +11,7 @@ categorie: "Joueur"
 
 Système : [[Joueur]] · Catégorie : [[Réglages - Joueur]]
 
-lumière/léger + niveau + « muzzle » + flash + temps + seuil
+Lumière, niveau, canon, clignotement : seuil de durée
 
 - Nom complet : `fLightLevelMuzzleFlashTimeThreshold`
 - Valeur dans le jeu : **1.5**

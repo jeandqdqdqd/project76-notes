@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "membre + armure + dégâts + réduction + expérience"
+role: "Membres, armure, dégâts : expérience de baisse"
 valeur: "0.365"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8014FD0"
@@ -11,7 +11,7 @@ categorie: "Armure et dégâts"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armure et dégâts]]
 
-membre + armure + dégâts + réduction + expérience
+Membres, armure, dégâts : expérience de baisse
 
 - Nom complet : `fLimbArmorDmgReductionExp`
 - Valeur dans le jeu : **0.365**

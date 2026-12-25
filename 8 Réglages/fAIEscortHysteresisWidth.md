@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "IA + « escort » + « hysteresis » + largeur"
+role: "PNJ, escorte : largeur de marge avant de changer d'avis"
 valeur: "50"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFCF88"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-IA + « escort » + « hysteresis » + largeur
+PNJ, escorte : largeur de marge avant de changer d'avis
 
 - Nom complet : `fAIEscortHysteresisWidth`
 - Valeur dans le jeu : **50**

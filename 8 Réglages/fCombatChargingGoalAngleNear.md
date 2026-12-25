@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + charge/ruée + but + angle + proche"
+role: "Combat des PNJ, charge, de près : angle de la destination"
 valeur: "180"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8004420"
@@ -11,7 +11,7 @@ categorie: "Combat"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Combat]]
 
-combat + charge/ruée + but + angle + proche
+Combat des PNJ, charge, de près : angle de la destination
 
 - Nom complet : `fCombatChargingGoalAngleNear`
 - Valeur dans le jeu : **180**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + magie/effets + « bound » + objet + distance"
+role: "Combat des PNJ, effets magiques, limite : distance des objets"
 valeur: "1024"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8007880"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + magie/effets + « bound » + objet + distance
+Combat des PNJ, effets magiques, limite : distance des objets
 
 - Nom complet : `fCombatMagicBoundItemDistance`
 - Valeur dans le jeu : **1024**

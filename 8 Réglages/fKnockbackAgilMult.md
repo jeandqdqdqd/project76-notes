@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "« knockback » + « agil » + multiplicateur"
+role: "Déséquilibre : multiplicateur de l'agilité"
 valeur: "-0.008"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8012970"
@@ -11,7 +11,7 @@ categorie: "Autres"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Autres]]
 
-« knockback » + « agil » + multiplicateur
+Déséquilibre : multiplicateur de l'agilité
 
 - Nom complet : `fKnockbackAgilMult`
 - Valeur dans le jeu : **-0.008**

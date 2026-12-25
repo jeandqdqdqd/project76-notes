@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Commandes : verrouillage/serrure + vers + marche + temps"
+role: "Commandes : durée de verrouillage avant marche"
 valeur: "0.5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FE05C8"
@@ -11,7 +11,7 @@ categorie: "Commandes"
 
 Système : [[Joueur]] · Catégorie : [[Réglages - Commandes]]
 
-Commandes : verrouillage/serrure + vers + marche + temps
+Commandes : durée de verrouillage avant marche
 
 - Nom complet : `fLockToWalkTime:Controls`
 - Valeur dans le jeu : **0.5**

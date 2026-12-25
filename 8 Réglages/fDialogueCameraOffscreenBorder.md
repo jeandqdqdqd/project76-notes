@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Dialogue : dialogue + caméra + hors écran + bordure"
+role: "Dialogues, caméra, hors de l'écran : le bord"
 valeur: "0.1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80357E8"
@@ -11,7 +11,7 @@ categorie: "Dialogues et quêtes"
 
 Système : [[Quêtes et dialogues]] · Catégorie : [[Réglages - Dialogues et quêtes]]
 
-Dialogue : dialogue + caméra + hors écran + bordure
+Dialogues, caméra, hors de l'écran : le bord
 
 - Nom complet : `fDialogueCameraOffscreenBorder:Dialogue`
 - Valeur dans le jeu : **0.1**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + à distance + arme à feu + tir de couverture + tir/feu + dernier + vu + temps"
+role: "Combat des PNJ, arme à feu, tir de couverture : durée la dernière fois déjà vue de tir"
 valeur: "4"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8001EA0"
@@ -11,7 +11,7 @@ categorie: "Armes"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armes]]
 
-combat + à distance + arme à feu + tir de couverture + tir/feu + dernier + vu + temps
+Combat des PNJ, arme à feu, tir de couverture : durée la dernière fois déjà vue de tir
 
 - Nom complet : `fCombatRangedGunSuppressiveFireLastSeenTime`
 - Valeur dans le jeu : **4**

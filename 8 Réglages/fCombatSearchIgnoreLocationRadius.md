@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + recherche + ignorer + lieu + rayon"
+role: "Combat des PNJ, recherche de la cible, sans tenir compte : rayon du lieu"
 valeur: "384"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8009BE0"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + recherche + ignorer + lieu + rayon
+Combat des PNJ, recherche de la cible, sans tenir compte : rayon du lieu
 
 - Nom complet : `fCombatSearchIgnoreLocationRadius`
 - Valeur dans le jeu : **384**

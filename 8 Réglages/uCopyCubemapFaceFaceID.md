@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Affichage : copie + « cubemap » + visage + « id »"
+role: "Affichage, doubles, images de reflet : identifiant du visage"
 valeur: "0"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+8174FC8"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Affichage : copie + « cubemap » + visage + « id »
+Affichage, doubles, images de reflet : identifiant du visage
 
 - Nom complet : `uCopyCubemapFaceFaceID:Display`
 - Valeur dans le jeu : **0**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + précision + cible + perdu + multiplicateur"
+role: "Combat des PNJ, précision, cible : multiplicateur de perte"
 valeur: "0"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8010C90"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + précision + cible + perdu + multiplicateur
+Combat des PNJ, précision, cible : multiplicateur de perte
 
 - Nom complet : `fCombatAccuracyTargetLostMult`
 - Valeur dans le jeu : **0**

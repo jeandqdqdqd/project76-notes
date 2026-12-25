@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "explosion + trace au mur/sol + minimum + objet + taille"
+role: "Explosions, traces (sang, impacts) : taille minimum des objets"
 valeur: "64"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8019310"
@@ -11,7 +11,7 @@ categorie: "Armes"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armes]]
 
-explosion + trace au mur/sol + minimum + objet + taille
+Explosions, traces (sang, impacts) : taille minimum des objets
 
 - Nom complet : `fExplosionDecalMinObjectSize`
 - Valeur dans le jeu : **64**

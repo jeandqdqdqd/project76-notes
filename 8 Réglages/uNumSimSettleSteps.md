@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Tissus : nombre + « sim » + « settle » + pas/étape"
+role: "Tissus, nombre, simulation : étape du calme"
 valeur: "10"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+8100EA8"
@@ -11,7 +11,7 @@ categorie: "Animation et physique"
 
 Système : [[Animation et physique]] · Catégorie : [[Réglages - Animation et physique]]
 
-Tissus : nombre + « sim » + « settle » + pas/étape
+Tissus, nombre, simulation : étape du calme
 
 - Nom complet : `uNumSimSettleSteps:Cloth`
 - Valeur dans le jeu : **10**

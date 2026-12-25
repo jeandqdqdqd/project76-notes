@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Caméra : monde + maximum + inclinaison/hauteur du son"
+role: "Caméra : inclinaison maximum du monde"
 valeur: "75"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8035FD8"
@@ -11,7 +11,7 @@ categorie: "Caméra"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Caméra]]
 
-Caméra : monde + maximum + inclinaison/hauteur du son
+Caméra : inclinaison maximum du monde
 
 - Nom complet : `fWorldMaxPitch:Camera`
 - Valeur dans le jeu : **75**

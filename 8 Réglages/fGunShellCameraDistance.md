@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "arme à feu + « shell » + caméra + distance"
+role: "Armes à feu, douilles : distance de la caméra"
 valeur: "512"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80110F0"
@@ -11,7 +11,7 @@ categorie: "Caméra"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Caméra]]
 
-arme à feu + « shell » + caméra + distance
+Armes à feu, douilles : distance de la caméra
 
 - Nom complet : `fGunShellCameraDistance`
 - Valeur dans le jeu : **512**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Éclairage : caméra + mouvement + seuil + pour + « cube » + carte"
+role: "Éclairage, caméra : seuil de déplacement pour les images de reflet"
 valeur: "50"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+816EE18"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Éclairage : caméra + mouvement + seuil + pour + « cube » + carte
+Éclairage, caméra : seuil de déplacement pour les images de reflet
 
 - Nom complet : `fCameraMovementThresholdForCubeMaps:Enlighten`
 - Valeur dans le jeu : **50**

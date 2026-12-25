@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + trouver + attaque + lieu + rebord + hauteur"
+role: "Combat des PNJ, d'où attaquer : hauteur d'escalade"
 valeur: "128"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80081C0"
@@ -11,7 +11,7 @@ categorie: "Combat"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Combat]]
 
-combat + trouver + attaque + lieu + rebord + hauteur
+Combat des PNJ, d'où attaquer : hauteur d'escalade
 
 - Nom complet : `fCombatFindAttackLocationLedgeHeight`
 - Valeur dans le jeu : **128**

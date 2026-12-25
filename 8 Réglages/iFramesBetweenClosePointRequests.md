@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "IA : image + entre + proche/fermer + point + demandes"
+role: "IA, images entre de près, points : demande"
 valeur: "10"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+802F6D8"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-IA : image + entre + proche/fermer + point + demandes
+IA, images entre de près, points : demande
 
 - Nom complet : `iFramesBetweenClosePointRequests:AI`
 - Valeur dans le jeu : **10**

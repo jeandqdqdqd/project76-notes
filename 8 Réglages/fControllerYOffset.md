@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Animation : manette + Y + décalage"
+role: "Animation : décalage de la manette, axe Y"
 valeur: "0.5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8060D18"
@@ -11,7 +11,7 @@ categorie: "Animation et physique"
 
 Système : [[Animation et physique]] · Catégorie : [[Réglages - Animation et physique]]
 
-Animation : manette + Y + décalage
+Animation : décalage de la manette, axe Y
 
 - Nom complet : `fControllerYOffset:Animation`
 - Valeur dans le jeu : **0.5**

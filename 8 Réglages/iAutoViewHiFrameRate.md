@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Affichage : automatique + vue + « hi » + image + taux/rythme"
+role: "Affichage, regard automatique : les images par seconde hauts"
 valeur: "40"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+812C678"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Affichage : automatique + vue + « hi » + image + taux/rythme
+Affichage, regard automatique : les images par seconde hauts
 
 - Nom complet : `iAutoViewHiFrameRate:Display`
 - Valeur dans le jeu : **40**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + charge/ruée + retourner + lancer + vérification + rayon"
+role: "Combat des PNJ, charge, changement, lancer : rayon de vérification"
 valeur: "5000"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80048C0"
@@ -11,7 +11,7 @@ categorie: "Combat"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Combat]]
 
-combat + charge/ruée + retourner + lancer + vérification + rayon
+Combat des PNJ, charge, changement, lancer : rayon de vérification
 
 - Nom complet : `fCombatChargingFlipThrowCheckRadius`
 - Valeur dans le jeu : **5000**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + charge/ruée + « withdraw » + tourner + coût + multiplicateur"
+role: "Combat des PNJ, charge, repli, virage : multiplicateur de prix"
 valeur: "4"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8004860"
@@ -11,7 +11,7 @@ categorie: "Combat"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Combat]]
 
-combat + charge/ruée + « withdraw » + tourner + coût + multiplicateur
+Combat des PNJ, charge, repli, virage : multiplicateur de prix
 
 - Nom complet : `fCombatChargingWithdrawTurnCostMult`
 - Valeur dans le jeu : **4**

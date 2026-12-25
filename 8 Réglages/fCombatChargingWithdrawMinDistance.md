@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + charge/ruée + « withdraw » + minimum + distance"
+role: "Combat des PNJ, charge : distance minimum de repli"
 valeur: "128"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8004820"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + charge/ruée + « withdraw » + minimum + distance
+Combat des PNJ, charge : distance minimum de repli
 
 - Nom complet : `fCombatChargingWithdrawMinDistance`
 - Valeur dans le jeu : **128**

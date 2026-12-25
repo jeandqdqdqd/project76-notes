@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "points d'action + puissance + attaque + multiplicateur"
+role: "Points d'action (PA) : multiplicateur d'attaque puissante"
 valeur: "1.5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+802C688"
@@ -11,7 +11,7 @@ categorie: "Armure et dégâts"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armure et dégâts]]
 
-points d'action + puissance + attaque + multiplicateur
+Points d'action (PA) : multiplicateur d'attaque puissante
 
 - Nom complet : `fActionPointsPowerAttackMult`
 - Valeur dans le jeu : **1.5**

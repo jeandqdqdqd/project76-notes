@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Chemins des PNJ : déplacement + grand + personnage + rayon"
+role: "Chemins des PNJ : rayon des personnages grands"
 valeur: "80"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+816B030"
@@ -11,7 +11,7 @@ categorie: "Déplacement des PNJ"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - Déplacement des PNJ]]
 
-Chemins des PNJ : déplacement + grand + personnage + rayon
+Chemins des PNJ : rayon des personnages grands
 
 - Nom complet : `fPathingLargeActorRadius:Pathfinding`
 - Valeur dans le jeu : **80**

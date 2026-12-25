@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + à distance + contournement + minimum + distance"
+role: "Combat des PNJ, à distance : distance minimum de contournement"
 valeur: "384"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8003A60"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + à distance + contournement + minimum + distance
+Combat des PNJ, à distance : distance minimum de contournement
 
 - Nom complet : `fCombatRangedFlankMinDistance`
 - Valeur dans le jeu : **384**

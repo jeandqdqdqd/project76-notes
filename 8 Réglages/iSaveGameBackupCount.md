@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Sauvegarde : sauvegarde + jeu + « backup » + nombre"
+role: "Sauvegarde, sauvegardes, jeu : nombre de la copie de secours"
 valeur: "5"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+8058950"
@@ -11,7 +11,7 @@ categorie: "Technique et tests"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Technique et tests]]
 
-Sauvegarde : sauvegarde + jeu + « backup » + nombre
+Sauvegarde, sauvegardes, jeu : nombre de la copie de secours
 
 - Nom complet : `iSaveGameBackupCount:SaveGame`
 - Valeur dans le jeu : **5**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Éclairage (test) : éclairage (Enlighten) + ciel + « cubemap » + échelle"
+role: "Éclairage (test), lumière indirecte, ciel : échelle des images de reflet"
 valeur: "1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+816E5F8"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Éclairage (test) : éclairage (Enlighten) + ciel + « cubemap » + échelle
+Éclairage (test), lumière indirecte, ciel : échelle des images de reflet
 
 - Nom complet : `fEnlightenSkyCubemapScale:EnlightenDebug`
 - Valeur dans le jeu : **1**

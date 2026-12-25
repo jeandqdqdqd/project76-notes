@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "hasard + porte + distance"
+role: "Distance au hasard des portes"
 valeur: "150"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FE4330"
@@ -11,7 +11,7 @@ categorie: "Monde et météo"
 
 Système : [[Monde et lieux]] · Catégorie : [[Réglages - Monde et météo]]
 
-hasard + porte + distance
+Distance au hasard des portes
 
 - Nom complet : `fRandomDoorDistance`
 - Valeur dans le jeu : **150**

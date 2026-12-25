@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + menace + vue + dispersion/cône"
+role: "Combat des PNJ, danger : cône de regard"
 valeur: "120"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8008F80"
@@ -11,7 +11,7 @@ categorie: "Armes"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armes]]
 
-combat + menace + vue + dispersion/cône
+Combat des PNJ, danger : cône de regard
 
 - Nom complet : `fCombatThreatViewCone`
 - Valeur dans le jeu : **120**

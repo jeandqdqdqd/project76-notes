@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Commandes : cheval + limite + angle"
+role: "Commandes, monture (reste de Skyrim) : angle de limite"
 valeur: "10"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+805E248"
@@ -11,7 +11,7 @@ categorie: "Commandes"
 
 Système : [[Joueur]] · Catégorie : [[Réglages - Commandes]]
 
-Commandes : cheval + limite + angle
+Commandes, monture (reste de Skyrim) : angle de limite
 
 - Nom complet : `fHorseClampAngle:Controls`
 - Valeur dans le jeu : **10**

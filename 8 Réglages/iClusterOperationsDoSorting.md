@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Affichage : groupe + opérations + « do » + « sorting »"
+role: "Affichage, groupe, opérations, réalisation : tri"
 valeur: "0"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+8173E20"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Affichage : groupe + opérations + « do » + « sorting »
+Affichage, groupe, opérations, réalisation : tri
 
 - Nom complet : `iClusterOperationsDoSorting:Display`
 - Valeur dans le jeu : **0**

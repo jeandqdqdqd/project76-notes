@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Pip-Boy : Pip-Boy + scintillement + fréquence"
+role: "Pip-Boy : rythme de clignotement"
 valeur: "22"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+804A4E0"
@@ -11,7 +11,7 @@ categorie: "Interface et Pip-Boy"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Réglages - Interface et Pip-Boy]]
 
-Pip-Boy : Pip-Boy + scintillement + fréquence
+Pip-Boy : rythme de clignotement
 
 - Nom complet : `fPipboyFlickerFrequency:Pipboy`
 - Valeur dans le jeu : **22**

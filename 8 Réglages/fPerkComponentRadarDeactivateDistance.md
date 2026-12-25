@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "atout + composant + « radar » + « deactivate » + distance"
+role: "Atouts, composants, radar : distance de désactivation"
 valeur: "96"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8019F90"
@@ -11,7 +11,7 @@ categorie: "Joueur"
 
 Système : [[Joueur]] · Catégorie : [[Réglages - Joueur]]
 
-atout + composant + « radar » + « deactivate » + distance
+Atouts, composants, radar : distance de désactivation
 
 - Nom complet : `fPerkComponentRadarDeactivateDistance`
 - Valeur dans le jeu : **96**

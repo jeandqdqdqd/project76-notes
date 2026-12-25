@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "IA + « voicefile » + fondu + sortie"
+role: "PNJ : disparition progressive de « Voicefile »"
 valeur: "250"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+7FFD788"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-IA + « voicefile » + fondu + sortie
+PNJ : disparition progressive de « Voicefile »
 
 - Nom complet : `iAIVoicefileFadeOut`
 - Valeur dans le jeu : **250**

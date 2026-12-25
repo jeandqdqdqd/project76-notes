@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "physique + dégâts + 3"
+role: "Physique : dégâts (n° 3)"
 valeur: "100"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8011DD0"
@@ -11,7 +11,7 @@ categorie: "Armure et dégâts"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armure et dégâts]]
 
-physique + dégâts + 3
+Physique : dégâts (n° 3)
 
 - Nom complet : `fPhysicsDamage3Damage`
 - Valeur dans le jeu : **100**

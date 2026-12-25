@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "arme + précision + champ de vision + « normalization » + minimum"
+role: "Armes, mise à l'échelle : champ de vision minimum de précision"
 valeur: "0"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8013D90"
@@ -11,7 +11,7 @@ categorie: "Caméra"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Caméra]]
 
-arme + précision + champ de vision + « normalization » + minimum
+Armes, mise à l'échelle : champ de vision minimum de précision
 
 - Nom complet : `fWeaponAccuracyFOVNormalizationMin`
 - Valeur dans le jeu : **0**

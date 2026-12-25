@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Client : client + « realtime » + « metrics » + « spike » + image + seuil"
+role: "Ton jeu (client), en temps réel, mesures techniques, pics : seuil des images"
 valeur: "10"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+804F8C0"
@@ -11,7 +11,7 @@ categorie: "Réseau et serveur"
 
 Système : [[Réseau et serveur]] · Catégorie : [[Réglages - Réseau et serveur]]
 
-Client : client + « realtime » + « metrics » + « spike » + image + seuil
+Ton jeu (client), en temps réel, mesures techniques, pics : seuil des images
 
 - Nom complet : `uClientRealtimeMetricsSpikeFrameThreshold:Client`
 - Valeur dans le jeu : **10**

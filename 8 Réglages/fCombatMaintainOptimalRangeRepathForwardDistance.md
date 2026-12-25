@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + maintenir + idéal + portée + recalcul du chemin + avant + distance"
+role: "Combat des PNJ, garder la bonne distance, chemins : distance vers l'avant"
 valeur: "128"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8003460"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + maintenir + idéal + portée + recalcul du chemin + avant + distance
+Combat des PNJ, garder la bonne distance, chemins : distance vers l'avant
 
 - Nom complet : `fCombatMaintainOptimalRangeRepathForwardDistance`
 - Valeur dans le jeu : **128**

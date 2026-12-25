@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "« debris » + maximum + nombre"
+role: "Nombre maximum des objets destructibles"
 valeur: "25"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+8011190"
@@ -11,7 +11,7 @@ categorie: "Autres"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Autres]]
 
-« debris » + maximum + nombre
+Nombre maximum des objets destructibles
 
 - Nom complet : `iDebrisMaxCount`
 - Valeur dans le jeu : **25**

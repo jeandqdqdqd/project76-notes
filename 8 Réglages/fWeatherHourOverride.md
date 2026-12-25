@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "météo + heure + remplacer"
+role: "Météo : remplacement, en heures"
 valeur: "-1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFA510"
@@ -11,7 +11,7 @@ categorie: "Monde et météo"
 
 Système : [[Monde et lieux]] · Catégorie : [[Réglages - Monde et météo]]
 
-météo + heure + remplacer
+Météo : remplacement, en heures
 
 - Nom complet : `fWeatherHourOverride`
 - Valeur dans le jeu : **-1**

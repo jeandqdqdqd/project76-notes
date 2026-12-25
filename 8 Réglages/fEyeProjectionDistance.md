@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "œil + « projection » + distance"
+role: "Yeux : distance de projection"
 valeur: "600"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+802BAF0"
@@ -11,7 +11,7 @@ categorie: "Autres"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Autres]]
 
-œil + « projection » + distance
+Yeux : distance de projection
 
 - Nom complet : `fEyeProjectionDistance`
 - Valeur dans le jeu : **600**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "discrétion + en vol + distance + multiplicateur"
+role: "Discrétion, vol : multiplicateur de distance"
 valeur: "3"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFB0C8"
@@ -11,7 +11,7 @@ categorie: "Discrétion et détection"
 
 Système : [[Discrétion]] · Catégorie : [[Réglages - Discrétion et détection]]
 
-discrétion + en vol + distance + multiplicateur
+Discrétion, vol : multiplicateur de distance
 
 - Nom complet : `fSneakFlyingDistanceMult`
 - Valeur dans le jeu : **3**

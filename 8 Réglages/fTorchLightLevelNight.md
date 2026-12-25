@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "torche + lumière/léger + niveau + nuit"
+role: "Lampe, nuit : niveau de la lumière"
 valeur: "1.2"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8017F50"
@@ -11,7 +11,7 @@ categorie: "Joueur"
 
 Système : [[Joueur]] · Catégorie : [[Réglages - Joueur]]
 
-torche + lumière/léger + niveau + nuit
+Lampe, nuit : niveau de la lumière
 
 - Nom complet : `fTorchLightLevelNight`
 - Valeur dans le jeu : **1.2**

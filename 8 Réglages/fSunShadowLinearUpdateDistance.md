@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Affichage : soleil + ombre + linéaire + mise à jour + distance"
+role: "Affichage, soleil, ombres : distance de mise à jour linéaire"
 valeur: "0.01"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8171BB0"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Affichage : soleil + ombre + linéaire + mise à jour + distance
+Affichage, soleil, ombres : distance de mise à jour linéaire
 
 - Nom complet : `fSunShadowLinearUpdateDistance:Display`
 - Valeur dans le jeu : **0.01**

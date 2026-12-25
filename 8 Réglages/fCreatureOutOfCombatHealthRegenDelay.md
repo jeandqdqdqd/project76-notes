@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "créature + sortie + de + combat + vie + régénération + délai"
+role: "Créatures, hors combat, vie : délai de récupération"
 valeur: "15"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8018F90"
@@ -11,7 +11,7 @@ categorie: "Combat"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Combat]]
 
-créature + sortie + de + combat + vie + régénération + délai
+Créatures, hors combat, vie : délai de récupération
 
 - Nom complet : `fCreatureOutOfCombatHealthRegenDelay`
 - Valeur dans le jeu : **15**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "attaque + file d'attente + seuil + secondes"
+role: "Attaque : seuil de la liste, en secondes"
 valeur: "0.1667"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8060200"
@@ -11,7 +11,7 @@ categorie: "Autres"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Autres]]
 
-attaque + file d'attente + seuil + secondes
+Attaque : seuil de la liste, en secondes
 
 - Nom complet : `fAttackQueueThresholdSec`
 - Valeur dans le jeu : **0.1667**

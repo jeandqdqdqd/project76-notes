@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Interface : « total » + quête + vers + affichage"
+role: "Interface : les quêtes avant affichage au total"
 valeur: "12"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+8034D10"
@@ -11,7 +11,7 @@ categorie: "Interface et Pip-Boy"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Réglages - Interface et Pip-Boy]]
 
-Interface : « total » + quête + vers + affichage
+Interface : les quêtes avant affichage au total
 
 - Nom complet : `iTotalQuestsToDisplay:Interface`
 - Valeur dans le jeu : **12**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "« fatigue » + points d'action + minimum"
+role: "Fatigue : les points d'action (PA) minimum"
 valeur: "0"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFF338"
@@ -11,7 +11,7 @@ categorie: "Autres"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Autres]]
 
-« fatigue » + points d'action + minimum
+Fatigue : les points d'action (PA) minimum
 
 - Nom complet : `fFatigueAPMin`
 - Valeur dans le jeu : **0**

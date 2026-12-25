@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "UserPlacedPackin : « upp » + sol + choix + décalage"
+role: "Constructions prêtes à poser, sol : décalage de choix"
 valeur: "16"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FD9DE8"
@@ -11,7 +11,7 @@ categorie: "Atelier et CAMP"
 
 Système : [[CAMP et atelier]] · Catégorie : [[Réglages - Atelier et CAMP]]
 
-UserPlacedPackin : « upp » + sol + choix + décalage
+Constructions prêtes à poser, sol : décalage de choix
 
 - Nom complet : `fUPPGroundPickOffset:UserPlacedPackin`
 - Valeur dans le jeu : **16**

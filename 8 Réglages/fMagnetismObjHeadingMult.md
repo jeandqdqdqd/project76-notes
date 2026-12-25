@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Combat : aide à la visée + objet + cap + multiplicateur"
+role: "Combat, aide à la visée, objets : multiplicateur de direction"
 valeur: "0.3"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+805EC88"
@@ -11,7 +11,7 @@ categorie: "Combat"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Combat]]
 
-Combat : aide à la visée + objet + cap + multiplicateur
+Combat, aide à la visée, objets : multiplicateur de direction
 
 - Nom complet : `fMagnetismObjHeadingMult:Combat`
 - Valeur dans le jeu : **0.3**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Chemins des PNJ : maximum + « queued » + déplacement + demandes"
+role: "Chemins des PNJ, liste : demande maximum"
 valeur: "40"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+81699A0"
@@ -11,7 +11,7 @@ categorie: "Déplacement des PNJ"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - Déplacement des PNJ]]
 
-Chemins des PNJ : maximum + « queued » + déplacement + demandes
+Chemins des PNJ, liste : demande maximum
 
 - Nom complet : `iMaxQueuedPathingRequests:Pathfinding`
 - Valeur dans le jeu : **40**

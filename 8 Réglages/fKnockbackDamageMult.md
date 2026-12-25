@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "« knockback » + dégâts + multiplicateur"
+role: "Déséquilibre : multiplicateur de dégâts"
 valeur: "5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80129B0"
@@ -11,7 +11,7 @@ categorie: "Armure et dégâts"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armure et dégâts]]
 
-« knockback » + dégâts + multiplicateur
+Déséquilibre : multiplicateur de dégâts
 
 - Nom complet : `fKnockbackDamageMult`
 - Valeur dans le jeu : **5**

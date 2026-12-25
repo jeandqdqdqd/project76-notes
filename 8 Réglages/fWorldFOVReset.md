@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Affichage : monde + champ de vision + remise à zéro"
+role: "Affichage, remise à zéro : champ de vision du monde"
 valeur: "80"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8042D10"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Affichage : monde + champ de vision + remise à zéro
+Affichage, remise à zéro : champ de vision du monde
 
 - Nom complet : `fWorldFOVReset:Display`
 - Valeur dans le jeu : **80**

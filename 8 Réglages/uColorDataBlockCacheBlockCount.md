@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Détail à distance : couleur + données + blocage + cache + nombre"
+role: "Détail à distance, couleur, données, parade : nombre des données gardées"
 valeur: "128"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+7FE0A90"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Détail à distance : couleur + données + blocage + cache + nombre
+Détail à distance, couleur, données, parade : nombre des données gardées
 
 - Nom complet : `uColorDataBlockCacheBlockCount:LODTerrain`
 - Valeur dans le jeu : **128**

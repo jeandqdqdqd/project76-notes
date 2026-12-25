@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + maximum + projectile + portée"
+role: "Combat des PNJ : portée maximum des projectiles"
 valeur: "6400"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8000460"
@@ -11,7 +11,7 @@ categorie: "Armes"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armes]]
 
-combat + maximum + projectile + portée
+Combat des PNJ : portée maximum des projectiles
 
 - Nom complet : `fCombatMaximumProjectileRange`
 - Valeur dans le jeu : **6400**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Affichage : bas + vie + I + modification + force + minimum"
+role: "Affichage, vie basse : force minimum de correction (I)"
 valeur: "0.8"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+805E3C8"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Affichage : bas + vie + I + modification + force + minimum
+Affichage, vie basse : force minimum de correction (I)
 
 - Nom complet : `fLowHealthIModStrengthMin:Display`
 - Valeur dans le jeu : **0.8**

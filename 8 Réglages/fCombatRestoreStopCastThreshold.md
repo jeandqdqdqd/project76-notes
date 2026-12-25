@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + restaurer + arrêt + lancer + seuil"
+role: "Combat des PNJ, récupération, fin : seuil de lancement"
 valeur: "0.25"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8007680"
@@ -11,7 +11,7 @@ categorie: "Combat"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Combat]]
 
-combat + restaurer + arrêt + lancer + seuil
+Combat des PNJ, récupération, fin : seuil de lancement
 
 - Nom complet : `fCombatRestoreStopCastThreshold`
 - Valeur dans le jeu : **0.25**

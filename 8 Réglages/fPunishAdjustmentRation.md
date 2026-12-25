@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Mouvement en réseau : « punish » + ajustement + « ration »"
+role: "Mouvement en réseau, rations : correction de punition"
 valeur: "0.1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+816A178"
@@ -11,7 +11,7 @@ categorie: "Réseau et serveur"
 
 Système : [[Réseau et serveur]] · Catégorie : [[Réglages - Réseau et serveur]]
 
-Mouvement en réseau : « punish » + ajustement + « ration »
+Mouvement en réseau, rations : correction de punition
 
 - Nom complet : `fPunishAdjustmentRation:NetworkMotion`
 - Valeur dans le jeu : **0.1**

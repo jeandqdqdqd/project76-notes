@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + autre + cible + « attraction » + maximum + portée"
+role: "Combat des PNJ, cible à part : portée maximum de ce qui attire les PNJ"
 valeur: "2048"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+800C320"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + autre + cible + « attraction » + maximum + portée
+Combat des PNJ, cible à part : portée maximum de ce qui attire les PNJ
 
 - Nom complet : `fCombatAlternateTargetAttractionMaximumRange`
 - Valeur dans le jeu : **2048**

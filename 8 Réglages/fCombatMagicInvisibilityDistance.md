@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + magie/effets + « invisibility » + distance"
+role: "Combat des PNJ, effets magiques : distance de l'invisibilité"
 valeur: "1024"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8007840"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + magie/effets + « invisibility » + distance
+Combat des PNJ, effets magiques : distance de l'invisibilité
 
 - Nom complet : `fCombatMagicInvisibilityDistance`
 - Valeur dans le jeu : **1024**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "atelier + budget + base + coût"
+role: "Atelier : prix de base de budget"
 valeur: "1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FDEFC8"
@@ -11,7 +11,7 @@ categorie: "Atelier et CAMP"
 
 Système : [[CAMP et atelier]] · Catégorie : [[Réglages - Atelier et CAMP]]
 
-atelier + budget + base + coût
+Atelier : prix de base de budget
 
 - Nom complet : `fWorkshopBudgetBaseCost`
 - Valeur dans le jeu : **1**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "visée au viseur + flou d'arrière-plan + portée"
+role: "Visée dans le viseur : portée de flou de profondeur"
 valeur: "3800"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8010210"
@@ -11,7 +11,7 @@ categorie: "Caméra"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Caméra]]
 
-visée au viseur + flou d'arrière-plan + portée
+Visée dans le viseur : portée de flou de profondeur
 
 - Nom complet : `fIronSightsDOFRange`
 - Valeur dans le jeu : **3800**

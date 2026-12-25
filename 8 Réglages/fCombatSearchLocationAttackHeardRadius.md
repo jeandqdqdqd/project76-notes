@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + recherche + lieu + attaque + « heard » + rayon"
+role: "Combat des PNJ, recherche de la cible, lieu, attaque : rayon des bruits entendus"
 valeur: "512"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8009E00"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + recherche + lieu + attaque + « heard » + rayon
+Combat des PNJ, recherche de la cible, lieu, attaque : rayon des bruits entendus
 
 - Nom complet : `fCombatSearchLocationAttackHeardRadius`
 - Valeur dans le jeu : **512**

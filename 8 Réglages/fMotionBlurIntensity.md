@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "mouvement + flou + intensité"
+role: "Intensité de flou de mouvement"
 valeur: "50"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFB8C8"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-mouvement + flou + intensité
+Intensité de flou de mouvement
 
 - Nom complet : `fMotionBlurIntensity`
 - Valeur dans le jeu : **50**

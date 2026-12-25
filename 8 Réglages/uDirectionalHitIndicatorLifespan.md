@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "directionnel + coup reçu/donné + « indicator » + « lifespan »"
+role: "Direction, impact : durée de l'indicateur"
 valeur: "1000"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+8044088"
@@ -11,7 +11,7 @@ categorie: "Autres"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Autres]]
 
-directionnel + coup reçu/donné + « indicator » + « lifespan »
+Direction, impact : durée de l'indicateur
 
 - Nom complet : `uDirectionalHitIndicatorLifespan`
 - Valeur dans le jeu : **1000**

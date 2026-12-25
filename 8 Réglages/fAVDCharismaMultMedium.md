@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "valeur du personnage + charisme + multiplicateur + moyen"
+role: "Statistiques calculées : multiplicateur moyen du charisme"
 valeur: "15"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFC328"
@@ -11,7 +11,7 @@ categorie: "Joueur"
 
 Système : [[Joueur]] · Catégorie : [[Réglages - Joueur]]
 
-valeur du personnage + charisme + multiplicateur + moyen
+Statistiques calculées : multiplicateur moyen du charisme
 
 - Nom complet : `fAVDCharismaMultMedium`
 - Valeur dans le jeu : **15**

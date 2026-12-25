@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "personnage + téléportation + fondu + secondes"
+role: "Personnages : atténuation de voyage, en secondes"
 valeur: "0.6667"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFBAC8"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-personnage + téléportation + fondu + secondes
+Personnages : atténuation de voyage, en secondes
 
 - Nom complet : `fActorTeleportFadeSeconds`
 - Valeur dans le jeu : **0.6667**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + couverture + lieu + mise à jour + personnage + rayon + multiplicateur"
+role: "Combat des PNJ, à couvert, lieu, mise à jour, personnages : multiplicateur de rayon"
 valeur: "4"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8005180"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + couverture + lieu + mise à jour + personnage + rayon + multiplicateur
+Combat des PNJ, à couvert, lieu, mise à jour, personnages : multiplicateur de rayon
 
 - Nom complet : `fCombatCoverLocationUpdateActorRadiusMult`
 - Valeur dans le jeu : **4**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "connexion + file d'attente + intervalle + invite + temps + secondes"
+role: "Compte, liste, rythme : durée des messages à l'écran, en secondes"
 valeur: "60"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+8022AA0"
@@ -11,7 +11,7 @@ categorie: "Interface et Pip-Boy"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Réglages - Interface et Pip-Boy]]
 
-connexion + file d'attente + intervalle + invite + temps + secondes
+Compte, liste, rythme : durée des messages à l'écran, en secondes
 
 - Nom complet : `uLoginQueueIntervalPromptTimeSec`
 - Valeur dans le jeu : **60**

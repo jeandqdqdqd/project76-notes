@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "« lethal » + radiations"
+role: "Les radiations mortelle"
 valeur: "1000"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8019C90"
@@ -11,7 +11,7 @@ categorie: "Magie, chimie et effets"
 
 Système : [[Perks, magie et effets]] · Catégorie : [[Réglages - Magie, chimie et effets]]
 
-« lethal » + radiations
+Les radiations mortelle
 
 - Nom complet : `fLethalRads`
 - Valeur dans le jeu : **1000**

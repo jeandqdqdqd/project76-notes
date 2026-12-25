@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Affichage : flou d'arrière-plan + « focal » + distance"
+role: "Affichage, flou de profondeur : distance de la mise au point"
 valeur: "5000"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8172DA0"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Affichage : flou d'arrière-plan + « focal » + distance
+Affichage, flou de profondeur : distance de la mise au point
 
 - Nom complet : `fDOFFocalDistance:Display`
 - Valeur dans le jeu : **5000**

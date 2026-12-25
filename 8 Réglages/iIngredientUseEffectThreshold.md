@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "ingrédient + utilisation + effet + seuil"
+role: "Ressources, utilisation : seuil des effets"
 valeur: "25"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+7FD1870"
@@ -11,7 +11,7 @@ categorie: "Fabrication et objets"
 
 Système : [[Inventaire et objets]] · Catégorie : [[Réglages - Fabrication et objets]]
 
-ingrédient + utilisation + effet + seuil
+Ressources, utilisation : seuil des effets
 
 - Nom complet : `iIngredientUseEffectThreshold`
 - Valeur dans le jeu : **25**

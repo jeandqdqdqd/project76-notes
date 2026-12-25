@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + charge/ruée + « relent » + temps"
+role: "Combat des PNJ, charge : durée de repli"
 valeur: "5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8004780"
@@ -11,7 +11,7 @@ categorie: "Combat"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Combat]]
 
-combat + charge/ruée + « relent » + temps
+Combat des PNJ, charge : durée de repli
 
 - Nom complet : `fCombatChargingRelentTime`
 - Valeur dans le jeu : **5**

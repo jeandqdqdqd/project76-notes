@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + visée + projectile + tir de couverture + tir/feu + « pullback » + distance"
+role: "Combat des PNJ, visée, projectiles, tir de couverture : distance de « Pullback »"
 valeur: "16"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8007D40"
@@ -11,7 +11,7 @@ categorie: "Armes"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armes]]
 
-combat + visée + projectile + tir de couverture + tir/feu + « pullback » + distance
+Combat des PNJ, visée, projectiles, tir de couverture : distance de « Pullback »
 
 - Nom complet : `fCombatAimProjectileSuppressiveFirePullbackDistance`
 - Valeur dans le jeu : **16**

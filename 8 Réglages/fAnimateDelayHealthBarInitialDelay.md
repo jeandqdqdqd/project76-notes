@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "animation + délai + vie + barre + initial"
+role: "Vie, jauge : délai au départ des animations"
 valeur: "0.5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFD928"
@@ -11,7 +11,7 @@ categorie: "Armure et dégâts"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armure et dégâts]]
 
-animation + délai + vie + barre + initial
+Vie, jauge : délai au départ des animations
 
 - Nom complet : `fAnimateDelayHealthBarInitialDelay`
 - Valeur dans le jeu : **0.5**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "magie/effets + maladie + « transfer » + multiplicateur"
+role: "Effets magiques, poison : multiplicateur de transfert"
 valeur: "1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+801D818"
@@ -11,7 +11,7 @@ categorie: "Magie, chimie et effets"
 
 Système : [[Perks, magie et effets]] · Catégorie : [[Réglages - Magie, chimie et effets]]
 
-magie/effets + maladie + « transfer » + multiplicateur
+Effets magiques, poison : multiplicateur de transfert
 
 - Nom complet : `fMagicDiseaseTransferMult`
 - Valeur dans le jeu : **1**

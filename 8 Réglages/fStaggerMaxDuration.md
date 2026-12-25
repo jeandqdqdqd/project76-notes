@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "déséquilibre + maximum + durée"
+role: "Déséquilibre : durée maximum"
 valeur: "3"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8012410"
@@ -11,7 +11,7 @@ categorie: "Animation et physique"
 
 Système : [[Animation et physique]] · Catégorie : [[Réglages - Animation et physique]]
 
-déséquilibre + maximum + durée
+Déséquilibre : durée maximum
 
 - Nom complet : `fStaggerMaxDuration`
 - Valeur dans le jeu : **3**

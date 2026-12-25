@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Caméra : « advanced » + libre + caméra + terrain + mode + vitesse + échelle"
+role: "Caméra, libre avancé, terrain, mode : échelle de vitesse"
 valeur: "0.05"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8065BF0"
@@ -11,7 +11,7 @@ categorie: "Caméra"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Caméra]]
 
-Caméra : « advanced » + libre + caméra + terrain + mode + vitesse + échelle
+Caméra, libre avancé, terrain, mode : échelle de vitesse
 
 - Nom complet : `fAdvancedFreeCameraTerrainModeSpeedScale:Camera`
 - Valeur dans le jeu : **0.05**

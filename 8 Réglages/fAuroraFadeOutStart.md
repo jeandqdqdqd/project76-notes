@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "« aurora » + fondu + sortie + début"
+role: "Début : disparition progressive de « Aurora »"
 valeur: "5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFA210"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-« aurora » + fondu + sortie + début
+Début : disparition progressive de « Aurora »
 
 - Nom complet : `fAuroraFadeOutStart`
 - Valeur dans le jeu : **5**

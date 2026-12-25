@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Météo : soleil + base + taille"
+role: "Météo, soleil : taille de base"
 valeur: "425"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFA730"
@@ -11,7 +11,7 @@ categorie: "Monde et météo"
 
 Système : [[Monde et lieux]] · Catégorie : [[Réglages - Monde et météo]]
 
-Météo : soleil + base + taille
+Météo, soleil : taille de base
 
 - Nom complet : `fSunBaseSize:Weather`
 - Valeur dans le jeu : **425**

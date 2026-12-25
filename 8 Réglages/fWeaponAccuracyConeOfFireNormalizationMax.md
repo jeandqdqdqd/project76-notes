@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "arme + précision + dispersion/cône + de + tir/feu + « normalization » + maximum"
+role: "Armes, tir, mise à l'échelle : cône maximum de précision"
 valeur: "20"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8013D30"
@@ -11,7 +11,7 @@ categorie: "Armes"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armes]]
 
-arme + précision + dispersion/cône + de + tir/feu + « normalization » + maximum
+Armes, tir, mise à l'échelle : cône maximum de précision
 
 - Nom complet : `fWeaponAccuracyConeOfFireNormalizationMax`
 - Valeur dans le jeu : **20**

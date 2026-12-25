@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Général : joueur + vol + monture + haut + « queued » + objet placé + nombre"
+role: "Général, joueur, vol, monture, liste haute : nombre des objets placés"
 valeur: "200"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+805DA28"
@@ -11,7 +11,7 @@ categorie: "Joueur"
 
 Système : [[Joueur]] · Catégorie : [[Réglages - Joueur]]
 
-Général : joueur + vol + monture + haut + « queued » + objet placé + nombre
+Général, joueur, vol, monture, liste haute : nombre des objets placés
 
 - Nom complet : `iPlayerFlyMountHighQueuedRefCount:General`
 - Valeur dans le jeu : **200**

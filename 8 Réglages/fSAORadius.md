@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Affichage : « sao » + rayon"
+role: "Affichage : rayon de l'ombre douce"
 valeur: "108.2"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8171290"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Affichage : « sao » + rayon
+Affichage : rayon de l'ombre douce
 
 - Nom complet : `fSAORadius:Display`
 - Valeur dans le jeu : **108.2**

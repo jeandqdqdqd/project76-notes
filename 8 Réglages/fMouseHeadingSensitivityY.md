@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Commandes : souris + cap + sensibilité + Y"
+role: "Commandes, souris : sensibilité de direction, axe Y"
 valeur: "0.03"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+805FEA0"
@@ -11,7 +11,7 @@ categorie: "Commandes"
 
 Système : [[Joueur]] · Catégorie : [[Réglages - Commandes]]
 
-Commandes : souris + cap + sensibilité + Y
+Commandes, souris : sensibilité de direction, axe Y
 
 - Nom complet : `fMouseHeadingSensitivityY:Controls`
 - Valeur dans le jeu : **0.03**

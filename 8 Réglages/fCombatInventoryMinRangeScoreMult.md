@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + inventaire + minimum + portée + score + multiplicateur"
+role: "Combat des PNJ, choix de l'équipement, portée : multiplicateur de note minimum"
 valeur: "0.1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8008480"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + inventaire + minimum + portée + score + multiplicateur
+Combat des PNJ, choix de l'équipement, portée : multiplicateur de note minimum
 
 - Nom complet : `fCombatInventoryMinRangeScoreMult`
 - Valeur dans le jeu : **0.1**

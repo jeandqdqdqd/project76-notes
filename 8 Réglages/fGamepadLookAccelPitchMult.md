@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Commandes : manette + regard + accélération + inclinaison/hauteur du son + multiplicateur"
+role: "Commandes, manette, regard, accélération : multiplicateur d'inclinaison"
 valeur: "3"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+805FFC0"
@@ -11,7 +11,7 @@ categorie: "Commandes"
 
 Système : [[Joueur]] · Catégorie : [[Réglages - Commandes]]
 
-Commandes : manette + regard + accélération + inclinaison/hauteur du son + multiplicateur
+Commandes, manette, regard, accélération : multiplicateur d'inclinaison
 
 - Nom complet : `fGamepadLookAccelPitchMult:Controls`
 - Valeur dans le jeu : **3**

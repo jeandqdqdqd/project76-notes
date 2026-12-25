@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "flèche + tremblement + courbe"
+role: "Arc et flèches : courbe de balancement"
 valeur: "1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FE2B08"
@@ -11,7 +11,7 @@ categorie: "Armes"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armes]]
 
-flèche + tremblement + courbe
+Arc et flèches : courbe de balancement
 
 - Nom complet : `fArrowWobbleCurve`
 - Valeur dans le jeu : **1**

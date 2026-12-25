@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Interface : passer + initial + quête + « tracker » + animation + « millis »"
+role: "Interface, sans tenir compte, quêtes, suivi : les animations au départ, en millisecondes"
 valeur: "30000"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+8032D78"
@@ -11,7 +11,7 @@ categorie: "Interface et Pip-Boy"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Réglages - Interface et Pip-Boy]]
 
-Interface : passer + initial + quête + « tracker » + animation + « millis »
+Interface, sans tenir compte, quêtes, suivi : les animations au départ, en millisecondes
 
 - Nom complet : `uSkipInitialQuestTrackerAnim_Millis:Interface`
 - Valeur dans le jeu : **30000**

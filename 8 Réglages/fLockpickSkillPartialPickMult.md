@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "crochetage + compétence + partiel + choix + multiplicateur"
+role: "Crochetage, compétences : multiplicateur de choix partiel"
 valeur: "0.015"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+801B938"
@@ -11,7 +11,7 @@ categorie: "Joueur"
 
 Système : [[Joueur]] · Catégorie : [[Réglages - Joueur]]
 
-crochetage + compétence + partiel + choix + multiplicateur
+Crochetage, compétences : multiplicateur de choix partiel
 
 - Nom complet : `fLockpickSkillPartialPickMult`
 - Valeur dans le jeu : **0.015**

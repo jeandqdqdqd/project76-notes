@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Atelier : atelier + courbe + maximum + « slack »"
+role: "Atelier, courbe du chemin : les câbles maximum"
 valeur: "0.15"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FDAC40"
@@ -11,7 +11,7 @@ categorie: "Atelier et CAMP"
 
 Système : [[CAMP et atelier]] · Catégorie : [[Réglages - Atelier et CAMP]]
 
-Atelier : atelier + courbe + maximum + « slack »
+Atelier, courbe du chemin : les câbles maximum
 
 - Nom complet : `fWorkshopSplineMaxSlack:Workshop`
 - Valeur dans le jeu : **0.15**

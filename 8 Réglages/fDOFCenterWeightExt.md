@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Affichage : flou d'arrière-plan + centre + poids + « ext »"
+role: "Affichage, flou de profondeur : poids externe du centre"
 valeur: "3"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8172F20"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Affichage : flou d'arrière-plan + centre + poids + « ext »
+Affichage, flou de profondeur : poids externe du centre
 
 - Nom complet : `fDOFCenterWeightExt:Display`
 - Valeur dans le jeu : **3**

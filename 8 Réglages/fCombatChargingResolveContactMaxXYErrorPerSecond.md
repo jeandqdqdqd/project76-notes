@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + charge/ruée + « resolve » + « contact » + maximum + « xy » + erreur + par + second"
+role: "Combat des PNJ, charge, mise à jour, contact, par seconde : les erreurs maximum, axes X et Y"
 valeur: "25"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80048A0"
@@ -11,7 +11,7 @@ categorie: "Combat"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Combat]]
 
-combat + charge/ruée + « resolve » + « contact » + maximum + « xy » + erreur + par + second
+Combat des PNJ, charge, mise à jour, contact, par seconde : les erreurs maximum, axes X et Y
 
 - Nom complet : `fCombatChargingResolveContactMaxXYErrorPerSecond`
 - Valeur dans le jeu : **25**

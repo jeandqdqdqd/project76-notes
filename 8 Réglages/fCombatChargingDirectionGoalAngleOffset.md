@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + charge/ruée + direction + but + angle + décalage"
+role: "Combat des PNJ, charge, direction, destination : décalage d'angle"
 valeur: "15"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8004360"
@@ -11,7 +11,7 @@ categorie: "Combat"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Combat]]
 
-combat + charge/ruée + direction + but + angle + décalage
+Combat des PNJ, charge, direction, destination : décalage d'angle
 
 - Nom complet : `fCombatChargingDirectionGoalAngleOffset`
 - Valeur dans le jeu : **15**

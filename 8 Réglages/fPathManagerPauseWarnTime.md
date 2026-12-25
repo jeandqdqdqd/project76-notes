@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Chemins des PNJ : chemin + gestionnaire + pause + avertissement + temps"
+role: "Chemins des PNJ, gestion, pause : durée d'alerte"
 valeur: "2"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8169960"
@@ -11,7 +11,7 @@ categorie: "Déplacement des PNJ"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - Déplacement des PNJ]]
 
-Chemins des PNJ : chemin + gestionnaire + pause + avertissement + temps
+Chemins des PNJ, gestion, pause : durée d'alerte
 
 - Nom complet : `fPathManagerPauseWarnTime:Pathfinding`
 - Valeur dans le jeu : **2**

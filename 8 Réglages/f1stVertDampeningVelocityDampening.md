@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Caméra : 1 + « st » + « vert » + amortissement + vitesse"
+role: "Caméra, statistiques, à la verticale : vitesse d'adoucissement (n° 1)"
 valeur: "0.6"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8065910"
@@ -11,7 +11,7 @@ categorie: "Caméra"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Caméra]]
 
-Caméra : 1 + « st » + « vert » + amortissement + vitesse
+Caméra, statistiques, à la verticale : vitesse d'adoucissement (n° 1)
 
 - Nom complet : `f1stVertDampeningVelocityDampening:Camera`
 - Valeur dans le jeu : **0.6**

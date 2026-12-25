@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + déplacement + obtenir + chemin + distance + seuil"
+role: "Combat des PNJ, chemin, obtention, chemins : seuil de distance"
 valeur: "128"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+800A440"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + déplacement + obtenir + chemin + distance + seuil
+Combat des PNJ, chemin, obtention, chemins : seuil de distance
 
 - Nom complet : `fCombatPathingGetPathDistanceThreshold`
 - Valeur dans le jeu : **128**

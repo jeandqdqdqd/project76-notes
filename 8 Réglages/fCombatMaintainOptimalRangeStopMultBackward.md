@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + maintenir + idéal + portée + arrêt + multiplicateur + « backward »"
+role: "Combat des PNJ, garder la bonne distance, vers l'arrière : multiplicateur de fin"
 valeur: "0.25"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80036A0"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + maintenir + idéal + portée + arrêt + multiplicateur + « backward »
+Combat des PNJ, garder la bonne distance, vers l'arrière : multiplicateur de fin
 
 - Nom complet : `fCombatMaintainOptimalRangeStopMultBackward`
 - Valeur dans le jeu : **0.25**

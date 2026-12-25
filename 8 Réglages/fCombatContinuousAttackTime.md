@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + continu + attaque + temps"
+role: "Combat des PNJ : durée d'attaque continu"
 valeur: "1.5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80010C0"
@@ -11,7 +11,7 @@ categorie: "Combat"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Combat]]
 
-combat + continu + attaque + temps
+Combat des PNJ : durée d'attaque continu
 
 - Nom complet : `fCombatContinuousAttackTime`
 - Valeur dans le jeu : **1.5**

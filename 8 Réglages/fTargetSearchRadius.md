@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "cible + recherche + rayon"
+role: "Rayon de recherche de la cible"
 valeur: "20000"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+802FA40"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-cible + recherche + rayon
+Rayon de recherche de la cible
 
 - Nom complet : `fTargetSearchRadius`
 - Valeur dans le jeu : **20000**

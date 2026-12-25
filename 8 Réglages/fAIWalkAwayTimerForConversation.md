@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "IA + marche + loin + minuteur + pour + conversation"
+role: "PNJ, marche : minuteur de loin pour les dialogues"
 valeur: "2"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFC728"
@@ -11,7 +11,7 @@ categorie: "Dialogues et quêtes"
 
 Système : [[Quêtes et dialogues]] · Catégorie : [[Réglages - Dialogues et quêtes]]
 
-IA + marche + loin + minuteur + pour + conversation
+PNJ, marche : minuteur de loin pour les dialogues
 
 - Nom complet : `fAIWalkAwayTimerForConversation`
 - Valeur dans le jeu : **2**

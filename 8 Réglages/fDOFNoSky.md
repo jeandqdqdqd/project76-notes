@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Affichage : flou d'arrière-plan + sans + ciel"
+role: "Affichage, flou de profondeur : sans le ciel"
 valeur: "0"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8172E40"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Affichage : flou d'arrière-plan + sans + ciel
+Affichage, flou de profondeur : sans le ciel
 
 - Nom complet : `fDOFNoSky:Display`
 - Valeur dans le jeu : **0**

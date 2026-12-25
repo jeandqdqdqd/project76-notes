@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + inaccessible + cible + joueur + score + multiplicateur"
+role: "Combat des PNJ, hors d'atteinte, cible, joueur : multiplicateur de note"
 valeur: "2"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+800B680"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + inaccessible + cible + joueur + score + multiplicateur
+Combat des PNJ, hors d'atteinte, cible, joueur : multiplicateur de note
 
 - Nom complet : `fCombatUnreachableTargetPlayerScoreMult`
 - Valeur dans le jeu : **2**

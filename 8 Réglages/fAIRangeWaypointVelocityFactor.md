@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "IA + portée + « waypoint » + vitesse + facteur"
+role: "PNJ, portée, repères : coefficient de vitesse"
 valeur: "2"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFECE8"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-IA + portée + « waypoint » + vitesse + facteur
+PNJ, portée, repères : coefficient de vitesse
 
 - Nom complet : `fAIRangeWaypointVelocityFactor`
 - Valeur dans le jeu : **2**

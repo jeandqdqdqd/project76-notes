@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "« missile » + ignorer + proche + collision + distance"
+role: "Projectiles, sans tenir compte, de près : distance des collisions"
 valeur: "300"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8012C70"
@@ -11,7 +11,7 @@ categorie: "Animation et physique"
 
 Système : [[Animation et physique]] · Catégorie : [[Réglages - Animation et physique]]
 
-« missile » + ignorer + proche + collision + distance
+Projectiles, sans tenir compte, de près : distance des collisions
 
 - Nom complet : `fMissileIgnoreNearCollisionDist`
 - Valeur dans le jeu : **300**

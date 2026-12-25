@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + acquisition + objet + recherche + échoué + délai"
+role: "Combat des PNJ, ramassage d'un objet, recherche : délai d'échec"
 valeur: "5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+800B0E0"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + acquisition + objet + recherche + échoué + délai
+Combat des PNJ, ramassage d'un objet, recherche : délai d'échec
 
 - Nom complet : `fCombatAcquireObjectSearchFailedDelay`
 - Valeur dans le jeu : **5**

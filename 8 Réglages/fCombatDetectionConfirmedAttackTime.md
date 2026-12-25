@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + détection + « confirmed » + attaque + temps"
+role: "Combat des PNJ, détection : durée d'attaque confirmé"
 valeur: "3"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8009740"
@@ -11,7 +11,7 @@ categorie: "Combat"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Combat]]
 
-combat + détection + « confirmed » + attaque + temps
+Combat des PNJ, détection : durée d'attaque confirmé
 
 - Nom complet : `fCombatDetectionConfirmedAttackTime`
 - Valeur dans le jeu : **3**

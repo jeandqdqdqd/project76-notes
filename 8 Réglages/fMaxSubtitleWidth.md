@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Interface : maximum + sous-titre + largeur"
+role: "Interface : largeur maximum des sous-titres"
 valeur: "1000"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80452F8"
@@ -11,7 +11,7 @@ categorie: "Interface et Pip-Boy"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Réglages - Interface et Pip-Boy]]
 
-Interface : maximum + sous-titre + largeur
+Interface : largeur maximum des sous-titres
 
 - Nom complet : `fMaxSubtitleWidth:Interface`
 - Valeur dans le jeu : **1000**

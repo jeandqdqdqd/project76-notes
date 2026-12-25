@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + charge/ruée + lieu + grille + taille"
+role: "Combat des PNJ, charge, lieu : taille de la grille"
 valeur: "32"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8004280"
@@ -11,7 +11,7 @@ categorie: "Combat"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Combat]]
 
-combat + charge/ruée + lieu + grille + taille
+Combat des PNJ, charge, lieu : taille de la grille
 
 - Nom complet : `fCombatChargingLocationGridSize`
 - Valeur dans le jeu : **32**

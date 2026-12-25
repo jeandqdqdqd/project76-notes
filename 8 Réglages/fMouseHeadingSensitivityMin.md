@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Commandes : souris + cap + sensibilité + minimum"
+role: "Commandes, souris : sensibilité minimum de direction"
 valeur: "0.01"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80429D0"
@@ -11,7 +11,7 @@ categorie: "Commandes"
 
 Système : [[Joueur]] · Catégorie : [[Réglages - Commandes]]
 
-Commandes : souris + cap + sensibilité + minimum
+Commandes, souris : sensibilité minimum de direction
 
 - Nom complet : `fMouseHeadingSensitivityMin:Controls`
 - Valeur dans le jeu : **0.01**

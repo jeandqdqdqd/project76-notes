@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "magie/effets + après + affichage/dégainer + lancer + délai"
+role: "Effets magiques : délai de lancement après le rendu"
 valeur: "1.5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+801DEB8"
@@ -11,7 +11,7 @@ categorie: "Magie, chimie et effets"
 
 Système : [[Perks, magie et effets]] · Catégorie : [[Réglages - Magie, chimie et effets]]
 
-magie/effets + après + affichage/dégainer + lancer + délai
+Effets magiques : délai de lancement après le rendu
 
 - Nom complet : `fMagicPostDrawCastDelay`
 - Valeur dans le jeu : **1.5**

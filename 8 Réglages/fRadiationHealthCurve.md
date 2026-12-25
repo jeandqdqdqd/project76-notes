@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "« radiation » + vie + courbe"
+role: "Radiations : courbe de la vie"
 valeur: "1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFF398"
@@ -11,7 +11,7 @@ categorie: "Armure et dégâts"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armure et dégâts]]
 
-« radiation » + vie + courbe
+Radiations : courbe de la vie
 
 - Nom complet : `fRadiationHealthCurve`
 - Valeur dans le jeu : **1**

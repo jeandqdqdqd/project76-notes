@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "déplacer + personnage + course + base"
+role: "Déplacement, personnages : course de base"
 valeur: "370"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+801AD90"
@@ -11,7 +11,7 @@ categorie: "Joueur"
 
 Système : [[Joueur]] · Catégorie : [[Réglages - Joueur]]
 
-déplacer + personnage + course + base
+Déplacement, personnages : course de base
 
 - Nom complet : `fMoveCharRunBase`
 - Valeur dans le jeu : **370**

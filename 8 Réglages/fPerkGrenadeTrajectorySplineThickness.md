@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "atout + grenade + trajectoire + courbe + « thickness »"
+role: "Atouts, grenades, trajectoire : largeur de la courbe du chemin"
 valeur: "2"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80138B0"
@@ -11,7 +11,7 @@ categorie: "Armes"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armes]]
 
-atout + grenade + trajectoire + courbe + « thickness »
+Atouts, grenades, trajectoire : largeur de la courbe du chemin
 
 - Nom complet : `fPerkGrenadeTrajectorySplineThickness`
 - Valeur dans le jeu : **2**

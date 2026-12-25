@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "modèle + référence + effet + maximum + attente + temps"
+role: "Modèles 3D, objets placés, effets : durée maximum d'attente"
 valeur: "3"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+801DED8"
@@ -11,7 +11,7 @@ categorie: "Magie, chimie et effets"
 
 Système : [[Perks, magie et effets]] · Catégorie : [[Réglages - Magie, chimie et effets]]
 
-modèle + référence + effet + maximum + attente + temps
+Modèles 3D, objets placés, effets : durée maximum d'attente
 
 - Nom complet : `fModelReferenceEffectMaxWaitTime`
 - Valeur dans le jeu : **3**

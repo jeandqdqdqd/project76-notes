@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Commandes : rechargement + prêt + délai"
+role: "Commandes, rechargement : délai de préparation"
 valeur: "0.4"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80600C0"
@@ -11,7 +11,7 @@ categorie: "Commandes"
 
 Système : [[Joueur]] · Catégorie : [[Réglages - Commandes]]
 
-Commandes : rechargement + prêt + délai
+Commandes, rechargement : délai de préparation
 
 - Nom complet : `fReloadReadyDelay:Controls`
 - Valeur dans le jeu : **0.4**

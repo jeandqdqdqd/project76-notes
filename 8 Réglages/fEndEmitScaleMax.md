@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "PSysLOD : fin + « emit » + échelle + maximum"
+role: "PSysLOD, fin : échelle maximum de lueur"
 valeur: "0.16"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+81741B8"
@@ -11,7 +11,7 @@ categorie: "Autres"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Autres]]
 
-PSysLOD : fin + « emit » + échelle + maximum
+PSysLOD, fin : échelle maximum de lueur
 
 - Nom complet : `fEndEmitScaleMax:PSysLOD`
 - Valeur dans le jeu : **0.16**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + trouver + attaque + lieu + minimum + distance"
+role: "Combat des PNJ, d'où attaquer : distance minimum"
 valeur: "16"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80081E0"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + trouver + attaque + lieu + minimum + distance
+Combat des PNJ, d'où attaquer : distance minimum
 
 - Nom complet : `fCombatFindAttackLocationMinimumDistance`
 - Valeur dans le jeu : **16**

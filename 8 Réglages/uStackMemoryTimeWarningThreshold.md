@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Scripts : pile + mémoire + temps + avertissement + seuil"
+role: "Scripts, cumul, mémoire, durée : seuil d'alerte"
 valeur: "5000"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+806AD18"
@@ -11,7 +11,7 @@ categorie: "Technique et tests"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Technique et tests]]
 
-Scripts : pile + mémoire + temps + avertissement + seuil
+Scripts, cumul, mémoire, durée : seuil d'alerte
 
 - Nom complet : `uStackMemoryTimeWarningThreshold:Papyrus`
 - Valeur dans le jeu : **5000**

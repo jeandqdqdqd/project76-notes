@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "par défaut + « ll » + « keyword » + chance"
+role: "« LL » : chance par défaut des mots-clés"
 valeur: "50"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+7FD6970"
@@ -11,7 +11,7 @@ categorie: "Autres"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Autres]]
 
-par défaut + « ll » + « keyword » + chance
+« LL » : chance par défaut des mots-clés
 
 - Nom complet : `iDefaultLLKeywordChance`
 - Valeur dans le jeu : **50**

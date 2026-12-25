@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Chemins des PNJ : vol + atterrissage + recherche + début + distance"
+role: "Chemins des PNJ, vol, atterrissage, recherche : distance de début"
 valeur: "4096"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+805D2C0"
@@ -11,7 +11,7 @@ categorie: "Déplacement des PNJ"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - Déplacement des PNJ]]
 
-Chemins des PNJ : vol + atterrissage + recherche + début + distance
+Chemins des PNJ, vol, atterrissage, recherche : distance de début
 
 - Nom complet : `fFlightLandingSearchStartDist:Pathfinding`
 - Valeur dans le jeu : **4096**

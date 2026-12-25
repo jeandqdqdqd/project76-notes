@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "magie/effets + zone + base + coût + multiplicateur"
+role: "Effets magiques, zone : multiplicateur de prix de base"
 valeur: "0"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+801D098"
@@ -11,7 +11,7 @@ categorie: "Magie, chimie et effets"
 
 Système : [[Perks, magie et effets]] · Catégorie : [[Réglages - Magie, chimie et effets]]
 
-magie/effets + zone + base + coût + multiplicateur
+Effets magiques, zone : multiplicateur de prix de base
 
 - Nom complet : `fMagicAreaBaseCostMult`
 - Valeur dans le jeu : **0**

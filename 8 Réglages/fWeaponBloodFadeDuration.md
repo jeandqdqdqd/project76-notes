@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "arme + sang + fondu + durée"
+role: "Armes, sang : durée d'atténuation"
 valeur: "60"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80302D0"
@@ -11,7 +11,7 @@ categorie: "Armes"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armes]]
 
-arme + sang + fondu + durée
+Armes, sang : durée d'atténuation
 
 - Nom complet : `fWeaponBloodFadeDuration`
 - Valeur dans le jeu : **60**

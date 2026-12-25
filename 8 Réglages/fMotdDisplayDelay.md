@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "« motd » + affichage + délai"
+role: "Message du jour : délai d'affichage"
 valeur: "5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8027C60"
@@ -11,7 +11,7 @@ categorie: "Interface et Pip-Boy"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Réglages - Interface et Pip-Boy]]
 
-« motd » + affichage + délai
+Message du jour : délai d'affichage
 
 - Nom complet : `fMotdDisplayDelay`
 - Valeur dans le jeu : **5**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + menace + projectile + cache + vitesse + temps"
+role: "Combat des PNJ, danger, projectiles, données gardées : durée de vitesse"
 valeur: "0.1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8008FC0"
@@ -11,7 +11,7 @@ categorie: "Armes"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armes]]
 
-combat + menace + projectile + cache + vitesse + temps
+Combat des PNJ, danger, projectiles, données gardées : durée de vitesse
 
 - Nom complet : `fCombatThreatProjectileCacheVelocityTime`
 - Valeur dans le jeu : **0.1**

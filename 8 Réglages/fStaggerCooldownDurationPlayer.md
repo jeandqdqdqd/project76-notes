@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "déséquilibre + temps de recharge + durée + joueur"
+role: "Déséquilibre, joueur : durée de temps de repos"
 valeur: "15"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8012450"
@@ -11,7 +11,7 @@ categorie: "Joueur"
 
 Système : [[Joueur]] · Catégorie : [[Réglages - Joueur]]
 
-déséquilibre + temps de recharge + durée + joueur
+Déséquilibre, joueur : durée de temps de repos
 
 - Nom complet : `fStaggerCooldownDurationPlayer`
 - Valeur dans le jeu : **15**

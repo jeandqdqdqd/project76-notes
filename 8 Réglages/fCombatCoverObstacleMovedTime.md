@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + couverture + obstacle + « moved » + temps"
+role: "Combat des PNJ, à couvert, obstacles : durée de déplacement"
 valeur: "1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8004F40"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + couverture + obstacle + « moved » + temps
+Combat des PNJ, à couvert, obstacles : durée de déplacement
 
 - Nom complet : `fCombatCoverObstacleMovedTime`
 - Valeur dans le jeu : **1**

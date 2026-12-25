@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "météo + par défaut + « thunder » + minimum + délai"
+role: "Météo : délai par défaut minimum du tonnerre"
 valeur: "9"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFA110"
@@ -11,7 +11,7 @@ categorie: "Monde et météo"
 
 Système : [[Monde et lieux]] · Catégorie : [[Réglages - Monde et météo]]
 
-météo + par défaut + « thunder » + minimum + délai
+Météo : délai par défaut minimum du tonnerre
 
 - Nom complet : `fWeatherDefaultThunderMinDelay`
 - Valeur dans le jeu : **9**

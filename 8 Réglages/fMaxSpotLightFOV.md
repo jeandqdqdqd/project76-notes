@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Général : maximum + repérage + lumière/léger + champ de vision"
+role: "Général, lumière en cône : champ de vision maximum de la lumière"
 valeur: "175"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FE90A8"
@@ -11,7 +11,7 @@ categorie: "Caméra"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Caméra]]
 
-Général : maximum + repérage + lumière/léger + champ de vision
+Général, lumière en cône : champ de vision maximum de la lumière
 
 - Nom complet : `fMaxSpotLightFOV:General`
 - Valeur dans le jeu : **175**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "dialogue + changement + taux/rythme + champ de vision"
+role: "Dialogues, écart : champ de vision de rythme"
 valeur: "0.2"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80196B0"
@@ -11,7 +11,7 @@ categorie: "Dialogues et quêtes"
 
 Système : [[Quêtes et dialogues]] · Catégorie : [[Réglages - Dialogues et quêtes]]
 
-dialogue + changement + taux/rythme + champ de vision
+Dialogues, écart : champ de vision de rythme
 
 - Nom complet : `fDialogueChangeRateFOV`
 - Valeur dans le jeu : **0.2**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "« addiction » + usage + « monitor » + seuil"
+role: "Dépendance, utilisation : seuil des mesures techniques"
 valeur: "70"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+801DDD8"
@@ -11,7 +11,7 @@ categorie: "Magie, chimie et effets"
 
 Système : [[Perks, magie et effets]] · Catégorie : [[Réglages - Magie, chimie et effets]]
 
-« addiction » + usage + « monitor » + seuil
+Dépendance, utilisation : seuil des mesures techniques
 
 - Nom complet : `fAddictionUsageMonitorThreshold`
 - Valeur dans le jeu : **70**

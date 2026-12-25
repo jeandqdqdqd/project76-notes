@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Chemins des PNJ : éviter + préféré + triangle + multiplicateur"
+role: "Chemins des PNJ, esquive : multiplicateur des modèles 3D voulus"
 valeur: "3"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+816B070"
@@ -11,7 +11,7 @@ categorie: "Déplacement des PNJ"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - Déplacement des PNJ]]
 
-Chemins des PNJ : éviter + préféré + triangle + multiplicateur
+Chemins des PNJ, esquive : multiplicateur des modèles 3D voulus
 
 - Nom complet : `fAvoidPreferredTriangleMultiplier:Pathfinding`
 - Valeur dans le jeu : **3**

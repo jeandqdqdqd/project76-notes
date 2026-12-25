@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + couverture + attaque + maximum + attente + temps"
+role: "Combat des PNJ, à couvert, attaque : durée maximum d'attente"
 valeur: "4"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8005820"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + couverture + attaque + maximum + attente + temps
+Combat des PNJ, à couvert, attaque : durée maximum d'attente
 
 - Nom complet : `fCombatCoverAttackMaxWaitTime`
 - Valeur dans le jeu : **4**

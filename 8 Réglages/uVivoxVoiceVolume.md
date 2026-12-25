@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Voix : chat vocal (Vivox) + voix + volume"
+role: "Voix : le volume"
 valeur: "100"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+8031E90"
@@ -11,7 +11,7 @@ categorie: "Son et voix"
 
 Système : [[Son et voix]] · Catégorie : [[Réglages - Son et voix]]
 
-Voix : chat vocal (Vivox) + voix + volume
+Voix : le volume
 
 - Nom complet : `uVivoxVoiceVolume:Voice`
 - Valeur dans le jeu : **100**

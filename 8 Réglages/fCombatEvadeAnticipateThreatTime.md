@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + esquive + anticiper + menace + temps"
+role: "Combat des PNJ, esquive, anticipation : durée de la menace"
 valeur: "1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8008E80"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + esquive + anticiper + menace + temps
+Combat des PNJ, esquive, anticipation : durée de la menace
 
 - Nom complet : `fCombatEvadeAnticipateThreatTime`
 - Valeur dans le jeu : **1**

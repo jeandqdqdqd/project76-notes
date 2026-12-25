@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Client : lointain + son + délai dépassé + « looping » + secondes"
+role: "Client, de loin, répétition : délai avant abandon des sons, en secondes"
 valeur: "0.5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+804FB88"
@@ -11,7 +11,7 @@ categorie: "Réseau et serveur"
 
 Système : [[Réseau et serveur]] · Catégorie : [[Réglages - Réseau et serveur]]
 
-Client : lointain + son + délai dépassé + « looping » + secondes
+Client, de loin, répétition : délai avant abandon des sons, en secondes
 
 - Nom complet : `fDistantSoundTimeoutLoopingSoundSeconds:Client`
 - Valeur dans le jeu : **0.5**

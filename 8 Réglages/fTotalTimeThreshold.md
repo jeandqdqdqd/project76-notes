@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Chemins des PNJ : « total » + temps + seuil"
+role: "Chemins des PNJ : seuil de durée au total"
 valeur: "1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+816BA78"
@@ -11,7 +11,7 @@ categorie: "Déplacement des PNJ"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - Déplacement des PNJ]]
 
-Chemins des PNJ : « total » + temps + seuil
+Chemins des PNJ : seuil de durée au total
 
 - Nom complet : `fTotalTimeThreshold:Pathfinding`
 - Valeur dans le jeu : **1**

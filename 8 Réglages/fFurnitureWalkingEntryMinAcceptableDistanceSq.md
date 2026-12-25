@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Animation : meuble + marche + « entry » + minimum + acceptable + distance + « sq »"
+role: "Animation, meubles, marche, « Sq » : distance permise minimum d'entrée"
 valeur: "60"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+805D430"
@@ -11,7 +11,7 @@ categorie: "Animation et physique"
 
 Système : [[Animation et physique]] · Catégorie : [[Réglages - Animation et physique]]
 
-Animation : meuble + marche + « entry » + minimum + acceptable + distance + « sq »
+Animation, meubles, marche, « Sq » : distance permise minimum d'entrée
 
 - Nom complet : `fFurnitureWalkingEntryMinAcceptableDistanceSq:Animation`
 - Valeur dans le jeu : **60**

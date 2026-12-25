@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + couverture + attente + vérification + ligne de vue + temps"
+role: "Combat des PNJ, à couvert, attente, vérification : durée de ligne de vue"
 valeur: "2"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8005760"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + couverture + attente + vérification + ligne de vue + temps
+Combat des PNJ, à couvert, attente, vérification : durée de ligne de vue
 
 - Nom complet : `fCombatCoverWaitCheckLOSTime`
 - Valeur dans le jeu : **2**

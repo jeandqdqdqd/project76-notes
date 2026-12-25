@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "potion + T + 3 + « cal » + chargeur + multiplicateur"
+role: "Chems, « Cal » : multiplicateur d'intensité (n° 3) (T)"
 valeur: "0.003"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80184F0"
@@ -11,7 +11,7 @@ categorie: "Magie, chimie et effets"
 
 Système : [[Perks, magie et effets]] · Catégorie : [[Réglages - Magie, chimie et effets]]
 
-potion + T + 3 + « cal » + chargeur + multiplicateur
+Chems, « Cal » : multiplicateur d'intensité (n° 3) (T)
 
 - Nom complet : `fPotionT3CalMagMult`
 - Valeur dans le jeu : **0.003**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Caméra : dépassement/au-dessus + épaule + position + X"
+role: "Caméra à la troisième personne : position, axe X"
 valeur: "0"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80666A8"
@@ -11,7 +11,7 @@ categorie: "Caméra"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Caméra]]
 
-Caméra : dépassement/au-dessus + épaule + position + X
+Caméra à la troisième personne : position, axe X
 
 - Nom complet : `fOverShoulderPosX:Camera`
 - Valeur dans le jeu : **0**

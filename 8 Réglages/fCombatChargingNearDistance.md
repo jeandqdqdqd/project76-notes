@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + charge/ruée + proche + distance"
+role: "Combat des PNJ, charge : distance de près"
 valeur: "384"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8004440"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + charge/ruée + proche + distance
+Combat des PNJ, charge : distance de près
 
 - Nom complet : `fCombatChargingNearDistance`
 - Valeur dans le jeu : **384**

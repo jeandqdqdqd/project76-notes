@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "magie/effets + explosion + puissance + base"
+role: "Effets magiques, explosions : énergie de base"
 valeur: "100"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+801D358"
@@ -11,7 +11,7 @@ categorie: "Armes"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armes]]
 
-magie/effets + explosion + puissance + base
+Effets magiques, explosions : énergie de base
 
 - Nom complet : `fMagicExplosionPowerBase`
 - Valeur dans le jeu : **100**

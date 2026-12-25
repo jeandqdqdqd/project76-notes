@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Interface : social + notification + durée + secondes + normal + chargement"
+role: "Interface, menu social, chargement normal : durée des notifications, en secondes"
 valeur: "10"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+80432D8"
@@ -11,7 +11,7 @@ categorie: "Interface et Pip-Boy"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Réglages - Interface et Pip-Boy]]
 
-Interface : social + notification + durée + secondes + normal + chargement
+Interface, menu social, chargement normal : durée des notifications, en secondes
 
 - Nom complet : `uSocialNotification_DurationSecsNormalLoad:Interface`
 - Valeur dans le jeu : **10**

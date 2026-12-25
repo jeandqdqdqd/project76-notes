@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "soleil + transparence + « trans » + temps"
+role: "Soleil, opacité : durée de « Trans »"
 valeur: "0.15"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFA7B0"
@@ -11,7 +11,7 @@ categorie: "Monde et météo"
 
 Système : [[Monde et lieux]] · Catégorie : [[Réglages - Monde et météo]]
 
-soleil + transparence + « trans » + temps
+Soleil, opacité : durée de « Trans »
 
 - Nom complet : `fSunAlphaTransTime`
 - Valeur dans le jeu : **0.15**

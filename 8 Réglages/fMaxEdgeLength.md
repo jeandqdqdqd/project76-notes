@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Chemins des PNJ : maximum + bord + longueur"
+role: "Chemins des PNJ : longueur maximum du bord"
 valeur: "512"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+816B0D0"
@@ -11,7 +11,7 @@ categorie: "Déplacement des PNJ"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - Déplacement des PNJ]]
 
-Chemins des PNJ : maximum + bord + longueur
+Chemins des PNJ : longueur maximum du bord
 
 - Nom complet : `fMaxEdgeLength:Pathfinding`
 - Valeur dans le jeu : **512**

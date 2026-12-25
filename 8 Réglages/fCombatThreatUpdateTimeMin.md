@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + menace + mise à jour + temps + minimum"
+role: "Combat des PNJ, danger : durée minimum de mise à jour"
 valeur: "0.125"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8008FE0"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + menace + mise à jour + temps + minimum
+Combat des PNJ, danger : durée minimum de mise à jour
 
 - Nom complet : `fCombatThreatUpdateTimeMin`
 - Valeur dans le jeu : **0.125**

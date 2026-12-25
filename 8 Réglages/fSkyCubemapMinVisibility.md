@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Éclairage (test) : ciel + « cubemap » + minimum + visibilité"
+role: "Éclairage (test), ciel, images de reflet : visibilité minimum"
 valeur: "0.1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+816E618"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Éclairage (test) : ciel + « cubemap » + minimum + visibilité
+Éclairage (test), ciel, images de reflet : visibilité minimum
 
 - Nom complet : `fSkyCubemapMinVisibility:EnlightenDebug`
 - Valeur dans le jeu : **0.1**

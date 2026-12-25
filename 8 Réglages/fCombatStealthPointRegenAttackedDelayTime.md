@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + discrétion + point + régénération + attaqué + délai + temps"
+role: "Combat des PNJ, discrétion, points, récupération, attaque : durée de délai"
 valeur: "20"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8009440"
@@ -11,7 +11,7 @@ categorie: "Combat"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Combat]]
 
-combat + discrétion + point + régénération + attaqué + délai + temps
+Combat des PNJ, discrétion, points, récupération, attaque : durée de délai
 
 - Nom complet : `fCombatStealthPointRegenAttackedDelayTime`
 - Valeur dans le jeu : **20**

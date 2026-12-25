@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "affichage + portée + minimum + multiplicateur"
+role: "Décalage : multiplicateur de portée minimum"
 valeur: "0"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8013B70"
@@ -11,7 +11,7 @@ categorie: "Autres"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Autres]]
 
-affichage + portée + minimum + multiplicateur
+Décalage : multiplicateur de portée minimum
 
 - Nom complet : `fDispRangeMinRangeMult`
 - Valeur dans le jeu : **0**

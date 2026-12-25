@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "flèche + minimum + arc + vitesse"
+role: "Arc et flèches : vitesse minimum des flèches"
 valeur: "0.7"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8012BD0"
@@ -11,7 +11,7 @@ categorie: "Armes"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armes]]
 
-flèche + minimum + arc + vitesse
+Arc et flèches : vitesse minimum des flèches
 
 - Nom complet : `fArrowMinBowVelocity`
 - Valeur dans le jeu : **0.7**

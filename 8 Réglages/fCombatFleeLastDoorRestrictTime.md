@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + fuite + dernier + porte + restreindre + temps"
+role: "Combat des PNJ, fuite, portes la dernière fois : durée de limite"
 valeur: "30"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8008880"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + fuite + dernier + porte + restreindre + temps
+Combat des PNJ, fuite, portes la dernière fois : durée de limite
 
 - Nom complet : `fCombatFleeLastDoorRestrictTime`
 - Valeur dans le jeu : **30**

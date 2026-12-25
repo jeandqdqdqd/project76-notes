@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + distance"
+role: "Combat des PNJ : distance"
 valeur: "141"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8012870"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + distance
+Combat des PNJ : distance
 
 - Nom complet : `fCombatDistance`
 - Valeur dans le jeu : **141**

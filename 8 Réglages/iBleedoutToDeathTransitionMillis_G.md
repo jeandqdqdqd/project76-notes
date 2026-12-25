@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Caméra : agonie + vers + mort + transition + « millis » + G"
+role: "Caméra, à terre : transition vers la mort, part de vert, en millisecondes"
 valeur: "2500"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+80662A8"
@@ -11,7 +11,7 @@ categorie: "Caméra"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Caméra]]
 
-Caméra : agonie + vers + mort + transition + « millis » + G
+Caméra, à terre : transition vers la mort, part de vert, en millisecondes
 
 - Nom complet : `iBleedoutToDeathTransitionMillis_G:Camera`
 - Valeur dans le jeu : **2500**

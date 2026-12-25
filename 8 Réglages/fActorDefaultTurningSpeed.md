@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "personnage + par défaut + « turning » + vitesse"
+role: "Personnages : vitesse par défaut de virage"
 valeur: "6.2832"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFD888"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-personnage + par défaut + « turning » + vitesse
+Personnages : vitesse par défaut de virage
 
 - Nom complet : `fActorDefaultTurningSpeed`
 - Valeur dans le jeu : **6.2832**

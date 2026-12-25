@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "atout + grenade + trajectoire + visée + distance"
+role: "Atouts, grenades, trajectoire : distance de visée"
 valeur: "8192"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80138F0"
@@ -11,7 +11,7 @@ categorie: "Armes"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armes]]
 
-atout + grenade + trajectoire + visée + distance
+Atouts, grenades, trajectoire : distance de visée
 
 - Nom complet : `fPerkGrenadeTrajectoryAimDistance`
 - Valeur dans le jeu : **8192**

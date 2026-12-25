@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Interface : expiré + quête + minuteur + secondes"
+role: "Interface, délai avant abandon : minuteur des quêtes, en secondes"
 valeur: "5"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+8034D30"
@@ -11,7 +11,7 @@ categorie: "Interface et Pip-Boy"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Réglages - Interface et Pip-Boy]]
 
-Interface : expiré + quête + minuteur + secondes
+Interface, délai avant abandon : minuteur des quêtes, en secondes
 
 - Nom complet : `iExpiredQuestTimerSeconds:Interface`
 - Valeur dans le jeu : **5**

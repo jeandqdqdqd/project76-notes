@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Atelier : lâcher + mode + lancer + distance"
+role: "Atelier, objets lâchés, mode : distance de lancement"
 valeur: "1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FDE948"
@@ -11,7 +11,7 @@ categorie: "Atelier et CAMP"
 
 Système : [[CAMP et atelier]] · Catégorie : [[Réglages - Atelier et CAMP]]
 
-Atelier : lâcher + mode + lancer + distance
+Atelier, objets lâchés, mode : distance de lancement
 
 - Nom complet : `fDropModeCastDist:Workshop`
 - Valeur dans le jeu : **1**

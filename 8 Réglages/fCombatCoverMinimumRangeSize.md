@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + couverture + minimum + portée + taille"
+role: "Combat des PNJ, à couvert : taille minimum de portée"
 valeur: "128"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8005480"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + couverture + minimum + portée + taille
+Combat des PNJ, à couvert : taille minimum de portée
 
 - Nom complet : `fCombatCoverMinimumRangeSize`
 - Valeur dans le jeu : **128**

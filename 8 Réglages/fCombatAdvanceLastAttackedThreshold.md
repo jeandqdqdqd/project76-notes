@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + avancer + dernier + attaqué + seuil"
+role: "Combat des PNJ, avancer : seuil d'attaque la dernière fois"
 valeur: "10"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8002980"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + avancer + dernier + attaqué + seuil
+Combat des PNJ, avancer : seuil d'attaque la dernière fois
 
 - Nom complet : `fCombatAdvanceLastAttackedThreshold`
 - Valeur dans le jeu : **10**

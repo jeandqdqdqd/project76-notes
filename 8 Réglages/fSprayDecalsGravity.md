@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "dispersion + traces au mur/sol + gravité"
+role: "Jet, traces (sang, impacts) : la trajectoire"
 valeur: "128"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FD7000"
@@ -11,7 +11,7 @@ categorie: "Autres"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Autres]]
 
-dispersion + traces au mur/sol + gravité
+Jet, traces (sang, impacts) : la trajectoire
 
 - Nom complet : `fSprayDecalsGravity`
 - Valeur dans le jeu : **128**

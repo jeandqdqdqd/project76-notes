@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Interface : apparence + menu + tête + souris + inclinaison/hauteur du son + échelle"
+role: "Interface, éditeur de visage, tête, souris : échelle d'inclinaison"
 valeur: "0.11"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8046CE0"
@@ -11,7 +11,7 @@ categorie: "Interface et Pip-Boy"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Réglages - Interface et Pip-Boy]]
 
-Interface : apparence + menu + tête + souris + inclinaison/hauteur du son + échelle
+Interface, éditeur de visage, tête, souris : échelle d'inclinaison
 
 - Nom complet : `fLooksMenuHeadMousePitchScale:Interface`
 - Valeur dans le jeu : **0.11**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Atelier : « bulldoze » + herbe + mémoire tampon + distance"
+role: "Atelier, déblayage, végétation : distance de réserve"
 valeur: "50"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FDF118"
@@ -11,7 +11,7 @@ categorie: "Atelier et CAMP"
 
 Système : [[CAMP et atelier]] · Catégorie : [[Réglages - Atelier et CAMP]]
 
-Atelier : « bulldoze » + herbe + mémoire tampon + distance
+Atelier, déblayage, végétation : distance de réserve
 
 - Nom complet : `fBulldozeGrassBufferDistance:Workshop`
 - Valeur dans le jeu : **50**

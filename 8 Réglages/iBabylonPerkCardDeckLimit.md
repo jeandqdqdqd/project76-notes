@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Babylon (mode de jeu) + atout + carte (atout) + « deck » + limite"
+role: "Nuclear Winter, cartes d'atout : limite de « Deck »"
 valeur: "7"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+8028D60"
@@ -11,7 +11,7 @@ categorie: "Modes de jeu"
 
 Système : [[Événements et modes de jeu]] · Catégorie : [[Réglages - Modes de jeu]]
 
-Babylon (mode de jeu) + atout + carte (atout) + « deck » + limite
+Nuclear Winter, cartes d'atout : limite de « Deck »
 
 - Nom complet : `iBabylonPerkCardDeckLimit`
 - Valeur dans le jeu : **7**

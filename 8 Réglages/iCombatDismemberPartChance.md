@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + « dismember » + partie + chance"
+role: "Combat des PNJ, membre arraché : chance des parties"
 valeur: "20"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+8012F90"
@@ -11,7 +11,7 @@ categorie: "Combat"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Combat]]
 
-combat + « dismember » + partie + chance
+Combat des PNJ, membre arraché : chance des parties
 
 - Nom complet : `iCombatDismemberPartChance`
 - Valeur dans le jeu : **20**

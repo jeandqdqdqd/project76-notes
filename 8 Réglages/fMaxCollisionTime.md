@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Chemins des PNJ : maximum + collision + temps"
+role: "Chemins des PNJ : durée maximum des collisions"
 valeur: "1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+816BBC0"
@@ -11,7 +11,7 @@ categorie: "Déplacement des PNJ"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - Déplacement des PNJ]]
 
-Chemins des PNJ : maximum + collision + temps
+Chemins des PNJ : durée maximum des collisions
 
 - Nom complet : `fMaxCollisionTime:Pathfinding`
 - Valeur dans le jeu : **1**

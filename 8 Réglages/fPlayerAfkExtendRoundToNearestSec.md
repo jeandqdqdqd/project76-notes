@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Interface : joueur + joueur inactif + « extend » + « round » + vers + « nearest » + secondes"
+role: "Interface, joueur, inactivité du joueur, extension : la manche avant de près, en secondes"
 valeur: "60"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80226C0"
@@ -11,7 +11,7 @@ categorie: "Interface et Pip-Boy"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Réglages - Interface et Pip-Boy]]
 
-Interface : joueur + joueur inactif + « extend » + « round » + vers + « nearest » + secondes
+Interface, joueur, inactivité du joueur, extension : la manche avant de près, en secondes
 
 - Nom complet : `fPlayerAfkExtendRoundToNearestSec:Interface`
 - Valeur dans le jeu : **60**

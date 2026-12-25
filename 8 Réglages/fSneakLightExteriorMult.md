@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "discrétion + lumière/léger + extérieur + multiplicateur"
+role: "Discrétion, lumière : multiplicateur en extérieur"
 valeur: "0.5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFADE8"
@@ -11,7 +11,7 @@ categorie: "Discrétion et détection"
 
 Système : [[Discrétion]] · Catégorie : [[Réglages - Discrétion et détection]]
 
-discrétion + lumière/léger + extérieur + multiplicateur
+Discrétion, lumière : multiplicateur en extérieur
 
 - Nom complet : `fSneakLightExteriorMult`
 - Valeur dans le jeu : **0.5**

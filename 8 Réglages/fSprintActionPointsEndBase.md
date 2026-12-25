@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "sprint + points d'action + fin + base"
+role: "Sprint, points d'action (PA) : fin de base"
 valeur: "1.05"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+801BCF8"
@@ -11,7 +11,7 @@ categorie: "Joueur"
 
 Système : [[Joueur]] · Catégorie : [[Réglages - Joueur]]
 
-sprint + points d'action + fin + base
+Sprint, points d'action (PA) : fin de base
 
 - Nom complet : `fSprintActionPointsEndBase`
 - Valeur dans le jeu : **1.05**

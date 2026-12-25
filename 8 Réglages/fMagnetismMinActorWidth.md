@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Combat : aide à la visée + minimum + personnage + largeur"
+role: "Combat, aide à la visée : largeur minimum des personnages"
 valeur: "60"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+805E988"
@@ -11,7 +11,7 @@ categorie: "Combat"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Combat]]
 
-Combat : aide à la visée + minimum + personnage + largeur
+Combat, aide à la visée : largeur minimum des personnages
 
 - Nom complet : `fMagnetismMinActorWidth:Combat`
 - Valeur dans le jeu : **60**

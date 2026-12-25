@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + à couvert + chemin + « backtrack » + distance"
+role: "Combat des PNJ, à couvert : distance de « Backtrack »"
 valeur: "64"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80069C0"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + à couvert + chemin + « backtrack » + distance
+Combat des PNJ, à couvert : distance de « Backtrack »
 
 - Nom complet : `fCombatCoveredPathBacktrackDistance`
 - Valeur dans le jeu : **64**

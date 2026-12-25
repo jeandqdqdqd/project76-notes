@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "IA + marqueur + destination + rayon"
+role: "PNJ, repères : rayon de la destination"
 valeur: "32"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFC868"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-IA + marqueur + destination + rayon
+PNJ, repères : rayon de la destination
 
 - Nom complet : `fAIMarkerDestinationRadius`
 - Valeur dans le jeu : **32**

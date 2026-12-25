@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + à distance + grenade + lancer + chance + multiplicateur + « limited »"
+role: "Combat des PNJ, à distance, grenades, lancer, chance, multiplicateur : limite"
 valeur: "0.25"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80026E0"
@@ -11,7 +11,7 @@ categorie: "Armes"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armes]]
 
-combat + à distance + grenade + lancer + chance + multiplicateur + « limited »
+Combat des PNJ, à distance, grenades, lancer, chance, multiplicateur : limite
 
 - Nom complet : `fCombatRangedGrenadeThrowChanceMultLimited`
 - Valeur dans le jeu : **0.25**

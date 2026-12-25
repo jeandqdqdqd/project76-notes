@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "« re » + équiper + armure + temps"
+role: "« Re », équipement : durée d'armure"
 valeur: "1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFDAA8"
@@ -11,7 +11,7 @@ categorie: "Armure et dégâts"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armure et dégâts]]
 
-« re » + équiper + armure + temps
+« Re », équipement : durée d'armure
 
 - Nom complet : `fReEquipArmorTime`
 - Valeur dans le jeu : **1**

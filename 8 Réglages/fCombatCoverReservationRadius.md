@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + couverture + « reservation » + rayon"
+role: "Combat des PNJ, à couvert : rayon de la réservation"
 valeur: "24"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8004D00"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + couverture + « reservation » + rayon
+Combat des PNJ, à couvert : rayon de la réservation
 
 - Nom complet : `fCombatCoverReservationRadius`
 - Valeur dans le jeu : **24**

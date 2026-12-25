@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Herbe : minimum + herbe + taille"
+role: "Herbe : taille minimum de la végétation"
 valeur: "20"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+7FD7228"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Herbe : minimum + herbe + taille
+Herbe : taille minimum de la végétation
 
 - Nom complet : `iMinGrassSize:Grass`
 - Valeur dans le jeu : **20**

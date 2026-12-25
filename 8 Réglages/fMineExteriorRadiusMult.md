@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "mine + extérieur + rayon + multiplicateur"
+role: "Mines et pièges, en extérieur : multiplicateur de rayon"
 valeur: "1.6"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80114F0"
@@ -11,7 +11,7 @@ categorie: "Armes"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armes]]
 
-mine + extérieur + rayon + multiplicateur
+Mines et pièges, en extérieur : multiplicateur de rayon
 
 - Nom complet : `fMineExteriorRadiusMult`
 - Valeur dans le jeu : **1.6**

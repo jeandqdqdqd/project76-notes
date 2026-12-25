@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Caméra : monde + hauteur + ajustement + force"
+role: "Caméra, monde, hauteur : force de correction"
 valeur: "4"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8036018"
@@ -11,7 +11,7 @@ categorie: "Caméra"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Caméra]]
 
-Caméra : monde + hauteur + ajustement + force
+Caméra, monde, hauteur : force de correction
 
 - Nom complet : `fWorldHeightAdjustmentForce:Camera`
 - Valeur dans le jeu : **4**

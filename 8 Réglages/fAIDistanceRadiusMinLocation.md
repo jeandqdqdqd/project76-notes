@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "IA + distance + rayon + minimum + lieu"
+role: "PNJ, lieu : rayon minimum de distance"
 valeur: "100"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFD548"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-IA + distance + rayon + minimum + lieu
+PNJ, lieu : rayon minimum de distance
 
 - Nom complet : `fAIDistanceRadiusMinLocation`
 - Valeur dans le jeu : **100**

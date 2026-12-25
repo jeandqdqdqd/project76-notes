@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Animation : manette + Y + vitesse"
+role: "Animation : vitesse de la manette, axe Y"
 valeur: "1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8060CB8"
@@ -11,7 +11,7 @@ categorie: "Animation et physique"
 
 Système : [[Animation et physique]] · Catégorie : [[Réglages - Animation et physique]]
 
-Animation : manette + Y + vitesse
+Animation : vitesse de la manette, axe Y
 
 - Nom complet : `fControllerYSpeed:Animation`
 - Valeur dans le jeu : **1**

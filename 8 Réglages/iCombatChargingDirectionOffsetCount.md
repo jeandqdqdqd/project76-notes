@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + charge/ruée + direction + décalage + nombre"
+role: "Combat des PNJ, charge, direction : nombre de décalage"
 valeur: "2"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+8004340"
@@ -11,7 +11,7 @@ categorie: "Combat"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Combat]]
 
-combat + charge/ruée + direction + décalage + nombre
+Combat des PNJ, charge, direction : nombre de décalage
 
 - Nom complet : `iCombatChargingDirectionOffsetCount`
 - Valeur dans le jeu : **2**

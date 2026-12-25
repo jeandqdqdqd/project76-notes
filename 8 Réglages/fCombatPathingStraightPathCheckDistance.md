@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + déplacement + droit + chemin + vérification + distance"
+role: "Combat des PNJ, chemin, en ligne droite, chemins : distance de vérification"
 valeur: "384"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+800A660"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + déplacement + droit + chemin + vérification + distance
+Combat des PNJ, chemin, en ligne droite, chemins : distance de vérification
 
 - Nom complet : `fCombatPathingStraightPathCheckDistance`
 - Valeur dans le jeu : **384**

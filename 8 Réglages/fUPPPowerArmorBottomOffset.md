@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "UserPlacedPackin : « upp » + armure assistée + « bottom » + décalage"
+role: "Constructions prêtes à poser, armure assistée : décalage du bas"
 valeur: "32"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FD9F08"
@@ -11,7 +11,7 @@ categorie: "Atelier et CAMP"
 
 Système : [[CAMP et atelier]] · Catégorie : [[Réglages - Atelier et CAMP]]
 
-UserPlacedPackin : « upp » + armure assistée + « bottom » + décalage
+Constructions prêtes à poser, armure assistée : décalage du bas
 
 - Nom complet : `fUPPPowerArmorBottomOffset:UserPlacedPackin`
 - Valeur dans le jeu : **32**

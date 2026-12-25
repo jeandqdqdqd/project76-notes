@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "obtenir + matériau + choix + hauteur + décalage"
+role: "Obtention, matières, choix : décalage de hauteur"
 valeur: "64"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FD40B8"
@@ -11,7 +11,7 @@ categorie: "Autres"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Autres]]
 
-obtenir + matériau + choix + hauteur + décalage
+Obtention, matières, choix : décalage de hauteur
 
 - Nom complet : `fGetMaterialPickHeightOffset`
 - Valeur dans le jeu : **64**

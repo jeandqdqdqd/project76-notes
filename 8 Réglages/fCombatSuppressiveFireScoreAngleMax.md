@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + tir de couverture + tir/feu + score + angle + maximum"
+role: "Combat des PNJ, tir de couverture : angle maximum de note"
 valeur: "4"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+800C0E0"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + tir de couverture + tir/feu + score + angle + maximum
+Combat des PNJ, tir de couverture : angle maximum de note
 
 - Nom complet : `fCombatSuppressiveFireScoreAngleMax`
 - Valeur dans le jeu : **4**

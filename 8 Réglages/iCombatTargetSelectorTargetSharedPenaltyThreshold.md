@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + cible + choix + partagé + pénalité + seuil"
+role: "Combat des PNJ, choix de la cible, partage : seuil de pénalité"
 valeur: "2"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+800B960"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + cible + choix + partagé + pénalité + seuil
+Combat des PNJ, choix de la cible, partage : seuil de pénalité
 
 - Nom complet : `iCombatTargetSelectorTargetSharedPenaltyThreshold`
 - Valeur dans le jeu : **2**

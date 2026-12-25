@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Interface : inventaire + 3 + D + objet + position + Y + décalage"
+role: "Interface, inventaire, objets : décalage de position, axe Y (n° 3) (D)"
 valeur: "-40"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80676D8"
@@ -11,7 +11,7 @@ categorie: "Interface et Pip-Boy"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Réglages - Interface et Pip-Boy]]
 
-Interface : inventaire + 3 + D + objet + position + Y + décalage
+Interface, inventaire, objets : décalage de position, axe Y (n° 3) (D)
 
 - Nom complet : `fInventory3DItemPosYOffset:Interface`
 - Valeur dans le jeu : **-40**

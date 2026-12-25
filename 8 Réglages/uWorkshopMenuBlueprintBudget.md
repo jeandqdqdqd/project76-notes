@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "atelier + menu + plan + budget"
+role: "Atelier, menus : budget des plans"
 valeur: "50"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+7FDE620"
@@ -11,7 +11,7 @@ categorie: "Atelier et CAMP"
 
 Système : [[CAMP et atelier]] · Catégorie : [[Réglages - Atelier et CAMP]]
 
-atelier + menu + plan + budget
+Atelier, menus : budget des plans
 
 - Nom complet : `uWorkshopMenuBlueprintBudget`
 - Valeur dans le jeu : **50**

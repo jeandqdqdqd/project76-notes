@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Chemins des PNJ : physique (Havok) + tâche + « stale » + délai dépassé + millisecondes"
+role: "Chemins des PNJ, physique : délai avant abandon ancien des tâches de fond, en millisecondes"
 valeur: "5000"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+8169BE0"
@@ -11,7 +11,7 @@ categorie: "Déplacement des PNJ"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - Déplacement des PNJ]]
 
-Chemins des PNJ : physique (Havok) + tâche + « stale » + délai dépassé + millisecondes
+Chemins des PNJ, physique : délai avant abandon ancien des tâches de fond, en millisecondes
 
 - Nom complet : `uHavokTaskStaleTimeoutMs:Pathfinding`
 - Valeur dans le jeu : **5000**

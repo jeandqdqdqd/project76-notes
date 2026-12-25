@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Interface : interface + plat + modèle + déplacement + X"
+role: "Interface, à plat, modèles 3D : le déplacement, axe X"
 valeur: "0"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8043860"
@@ -11,7 +11,7 @@ categorie: "Interface et Pip-Boy"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Réglages - Interface et Pip-Boy]]
 
-Interface : interface + plat + modèle + déplacement + X
+Interface, à plat, modèles 3D : le déplacement, axe X
 
 - Nom complet : `fUIFlatModel_TranslateX:Interface`
 - Valeur dans le jeu : **0**

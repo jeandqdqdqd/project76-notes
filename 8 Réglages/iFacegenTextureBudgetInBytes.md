@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Général : « facegen » + texture + budget + dans + « bytes »"
+role: "Général, visage : budget des textures dans octets"
 valeur: "67108864"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+805BBE8"
@@ -11,7 +11,7 @@ categorie: "Atelier et CAMP"
 
 Système : [[CAMP et atelier]] · Catégorie : [[Réglages - Atelier et CAMP]]
 
-Général : « facegen » + texture + budget + dans + « bytes »
+Général, visage : budget des textures dans octets
 
 - Nom complet : `iFacegenTextureBudgetInBytes:General`
 - Valeur dans le jeu : **67108864**

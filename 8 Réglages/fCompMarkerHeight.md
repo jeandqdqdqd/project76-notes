@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Interface : « comp » + marqueur + hauteur"
+role: "Interface, « Comp » : hauteur des repères"
 valeur: "18"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80443E0"
@@ -11,7 +11,7 @@ categorie: "Interface et Pip-Boy"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Réglages - Interface et Pip-Boy]]
 
-Interface : « comp » + marqueur + hauteur
+Interface, « Comp » : hauteur des repères
 
 - Nom complet : `fCompMarkerHeight:Interface`
 - Valeur dans le jeu : **18**

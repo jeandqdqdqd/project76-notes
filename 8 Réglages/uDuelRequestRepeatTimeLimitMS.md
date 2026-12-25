@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "duel + demande + répétition + temps + limite + millisecondes"
+role: "Combat entre joueurs, demande, répétition : limite de durée, en millisecondes"
 valeur: "10000"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+8022A20"
@@ -11,7 +11,7 @@ categorie: "Modes de jeu"
 
 Système : [[Événements et modes de jeu]] · Catégorie : [[Réglages - Modes de jeu]]
 
-duel + demande + répétition + temps + limite + millisecondes
+Combat entre joueurs, demande, répétition : limite de durée, en millisecondes
 
 - Nom complet : `uDuelRequestRepeatTimeLimitMS`
 - Valeur dans le jeu : **10000**

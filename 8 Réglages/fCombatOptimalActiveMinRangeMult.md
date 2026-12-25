@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + idéal + actif + minimum + portée + multiplicateur"
+role: "Combat des PNJ, activation idéale : multiplicateur de portée minimum"
 valeur: "0.33"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8002FA0"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + idéal + actif + minimum + portée + multiplicateur
+Combat des PNJ, activation idéale : multiplicateur de portée minimum
 
 - Nom complet : `fCombatOptimalActiveMinRangeMult`
 - Valeur dans le jeu : **0.33**

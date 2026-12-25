@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "ouvrir + social + bouton + maintenir + durée + secondes"
+role: "Ouverture, menu social, touches : durée de maintien, en secondes"
 valeur: "0.5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8023600"
@@ -11,7 +11,7 @@ categorie: "Autres"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Autres]]
 
-ouvrir + social + bouton + maintenir + durée + secondes
+Ouverture, menu social, touches : durée de maintien, en secondes
 
 - Nom complet : `fOpenSocialButtonHoldDurationSec`
 - Valeur dans le jeu : **0.5**

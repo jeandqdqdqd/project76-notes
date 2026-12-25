@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "crime + or + attaque"
+role: "Crimes, argent : attaque"
 valeur: "40"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+8017C70"
@@ -11,7 +11,7 @@ categorie: "Crimes et relations"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - Crimes et relations]]
 
-crime + or + attaque
+Crimes, argent : attaque
 
 - Nom complet : `iCrimeGoldAttack`
 - Valeur dans le jeu : **40**

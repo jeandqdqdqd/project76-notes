@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "I + maximum + « merged » + coup reçu/donné + nombre"
+role: "Nombre maximum d'impact groupé"
 valeur: "12"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+80612E0"
@@ -11,7 +11,7 @@ categorie: "Autres"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Autres]]
 
-I + maximum + « merged » + coup reçu/donné + nombre
+Nombre maximum d'impact groupé
 
 - Nom complet : `uiMaxMergedHitCount`
 - Valeur dans le jeu : **12**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Affichage : « sm » + objet + « rejection » + division"
+role: "Affichage, ombres, objets, refus : la séparation"
 valeur: "2"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+816FC98"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Affichage : « sm » + objet + « rejection » + division
+Affichage, ombres, objets, refus : la séparation
 
 - Nom complet : `uSMObjRejectionSplit:Display`
 - Valeur dans le jeu : **2**

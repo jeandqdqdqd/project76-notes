@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + couverture + minimum + actif + portée"
+role: "Combat des PNJ, à couvert : portée minimum d'activation"
 valeur: "192"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8005460"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + couverture + minimum + actif + portée
+Combat des PNJ, à couvert : portée minimum d'activation
 
 - Nom complet : `fCombatCoverMinimumActiveRange`
 - Valeur dans le jeu : **192**

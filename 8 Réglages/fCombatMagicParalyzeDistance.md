@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + magie/effets + « paralyze » + distance"
+role: "Combat des PNJ, effets magiques : distance de la paralysie"
 valeur: "384"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80079A0"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + magie/effets + « paralyze » + distance
+Combat des PNJ, effets magiques : distance de la paralysie
 
 - Nom complet : `fCombatMagicParalyzeDistance`
 - Valeur dans le jeu : **384**

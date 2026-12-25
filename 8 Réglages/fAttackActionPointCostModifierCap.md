@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "attaque + points d'action + coût + modificateur + plafond"
+role: "Attaque, points d'action (PA), prix : limite de correction"
 valeur: "0.9"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FE4A08"
@@ -11,7 +11,7 @@ categorie: "Joueur"
 
 Système : [[Joueur]] · Catégorie : [[Réglages - Joueur]]
 
-attaque + points d'action + coût + modificateur + plafond
+Attaque, points d'action (PA), prix : limite de correction
 
 - Nom complet : `fAttackActionPointCostModifierCap`
 - Valeur dans le jeu : **0.9**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Météo : pluie + objet caché + carte + résolution"
+role: "Météo, pluie, masquage, carte : la qualité d'image"
 valeur: "512"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+8171D90"
@@ -11,7 +11,7 @@ categorie: "Monde et météo"
 
 Système : [[Monde et lieux]] · Catégorie : [[Réglages - Monde et météo]]
 
-Météo : pluie + objet caché + carte + résolution
+Météo, pluie, masquage, carte : la qualité d'image
 
 - Nom complet : `iRainOcclusionMapResolution:Weather`
 - Valeur dans le jeu : **512**

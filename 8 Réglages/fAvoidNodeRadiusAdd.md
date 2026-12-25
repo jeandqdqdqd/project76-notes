@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Chemins des PNJ : éviter + nœud + rayon + ajouter"
+role: "Chemins des PNJ, esquive, ajout : rayon des points"
 valeur: "11"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+816BFA8"
@@ -11,7 +11,7 @@ categorie: "Déplacement des PNJ"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - Déplacement des PNJ]]
 
-Chemins des PNJ : éviter + nœud + rayon + ajouter
+Chemins des PNJ, esquive, ajout : rayon des points
 
 - Nom complet : `fAvoidNodeRadiusAdd:Pathfinding`
 - Valeur dans le jeu : **11**

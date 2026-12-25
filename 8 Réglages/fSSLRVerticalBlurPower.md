@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "SSLR : « sslr » + vertical + flou + puissance"
+role: "SSLR, reflets, à la verticale, flou : énergie"
 valeur: "10"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+81717D0"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-SSLR : « sslr » + vertical + flou + puissance
+SSLR, reflets, à la verticale, flou : énergie
 
 - Nom complet : `fSSLRVerticalBlurPower:SSLR`
 - Valeur dans le jeu : **10**

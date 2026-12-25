@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + couverture + « entered » + « recently » + temps"
+role: "Combat des PNJ, à couvert, entrée : durée la dernière fois à couvert"
 valeur: "1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8005620"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + couverture + « entered » + « recently » + temps
+Combat des PNJ, à couvert, entrée : durée la dernière fois à couvert
 
 - Nom complet : `fCombatCoverEnteredCoverRecentlyTime`
 - Valeur dans le jeu : **1**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Interface : monde + liste + actualiser"
+role: "Interface, monde, liste : mise à jour"
 valeur: "30"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8043688"
@@ -11,7 +11,7 @@ categorie: "Interface et Pip-Boy"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Réglages - Interface et Pip-Boy]]
 
-Interface : monde + liste + actualiser
+Interface, monde, liste : mise à jour
 
 - Nom complet : `fWorldListRefresh:Interface`
 - Valeur dans le jeu : **30**

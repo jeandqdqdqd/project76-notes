@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "TAC : chargement progressif + joueur + vitesse"
+role: "Test de toutes les zones, chargement progressif : vitesse du joueur"
 valeur: "500"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FCFEB0"
@@ -11,7 +11,7 @@ categorie: "Modes de jeu"
 
 Système : [[Événements et modes de jeu]] · Catégorie : [[Réglages - Modes de jeu]]
 
-TAC : chargement progressif + joueur + vitesse
+Test de toutes les zones, chargement progressif : vitesse du joueur
 
 - Nom complet : `fStreamingPlayerSpeed:TAC`
 - Valeur dans le jeu : **500**

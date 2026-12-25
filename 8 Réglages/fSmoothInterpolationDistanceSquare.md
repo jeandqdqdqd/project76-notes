@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Mouvement en réseau : « smooth » + interpolation + distance + « square »"
+role: "Mouvement en réseau, adoucissement, carré : distance de transition douce"
 valeur: "2250000.0"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8057E88"
@@ -11,7 +11,7 @@ categorie: "Réseau et serveur"
 
 Système : [[Réseau et serveur]] · Catégorie : [[Réglages - Réseau et serveur]]
 
-Mouvement en réseau : « smooth » + interpolation + distance + « square »
+Mouvement en réseau, adoucissement, carré : distance de transition douce
 
 - Nom complet : `fSmoothInterpolationDistanceSquare:NetworkMotion`
 - Valeur dans le jeu : **2250000.0**

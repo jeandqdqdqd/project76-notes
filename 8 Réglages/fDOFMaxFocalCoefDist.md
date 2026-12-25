@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Affichage : flou d'arrière-plan + maximum + « focal » + « coef » + distance"
+role: "Affichage, flou de profondeur, mise au point : distance maximum de coefficient"
 valeur: "15000"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8172EA0"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Affichage : flou d'arrière-plan + maximum + « focal » + « coef » + distance
+Affichage, flou de profondeur, mise au point : distance maximum de coefficient
 
 - Nom complet : `fDOFMaxFocalCoefDist:Display`
 - Valeur dans le jeu : **15000**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Interface : « aesthetic » + « mask » + « tuning » + facteur"
+role: "Interface, « Aesthetic », masque : coefficient de l'ajustement"
 valeur: "1.15"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8043EF8"
@@ -11,7 +11,7 @@ categorie: "Interface et Pip-Boy"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Réglages - Interface et Pip-Boy]]
 
-Interface : « aesthetic » + « mask » + « tuning » + facteur
+Interface, « Aesthetic », masque : coefficient de l'ajustement
 
 - Nom complet : `fAestheticMaskTuningFactor:Interface`
 - Valeur dans le jeu : **1.15**

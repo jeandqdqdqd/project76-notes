@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "saut + chute + hauteur + multiplicateur + PNJ"
+role: "Saut, chute, PNJ : multiplicateur de hauteur"
 valeur: "0.1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8017790"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-saut + chute + hauteur + multiplicateur + PNJ
+Saut, chute, PNJ : multiplicateur de hauteur
 
 - Nom complet : `fJumpFallHeightMultNPC`
 - Valeur dans le jeu : **0.1**

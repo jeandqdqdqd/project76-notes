@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Affichage : par défaut + « leaf » + « amplitude » + objet placé"
+role: "Affichage, objets placés : intensité par défaut de la végétation"
 valeur: "10"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8171150"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Affichage : par défaut + « leaf » + « amplitude » + objet placé
+Affichage, objets placés : intensité par défaut de la végétation
 
 - Nom complet : `fDefaultLeafAmplitudeRef:Display`
 - Valeur dans le jeu : **10**

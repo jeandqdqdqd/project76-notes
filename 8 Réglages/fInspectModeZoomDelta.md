@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Interface : inspecter + mode + zoom + écart"
+role: "Interface, inspection d'objet, mode : écart du zoom"
 valeur: "20"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80462B8"
@@ -11,7 +11,7 @@ categorie: "Interface et Pip-Boy"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Réglages - Interface et Pip-Boy]]
 
-Interface : inspecter + mode + zoom + écart
+Interface, inspection d'objet, mode : écart du zoom
 
 - Nom complet : `fInspectModeZoomDelta:Interface`
 - Valeur dans le jeu : **20**

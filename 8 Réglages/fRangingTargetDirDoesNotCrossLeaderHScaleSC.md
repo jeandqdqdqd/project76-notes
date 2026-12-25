@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "recherche de distance + cible + direction + « does » + pas + croisement + « leader » + H + échelle + « sc »"
+role: "Portée, cible, direction, réalisation sans le chef ou propriétaire croisée, « SC » : échelle (H)"
 valeur: "4"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FCDB48"
@@ -11,7 +11,7 @@ categorie: "Autres"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Autres]]
 
-recherche de distance + cible + direction + « does » + pas + croisement + « leader » + H + échelle + « sc »
+Portée, cible, direction, réalisation sans le chef ou propriétaire croisée, « SC » : échelle (H)
 
 - Nom complet : `fRangingTargetDirDoesNotCrossLeaderHScaleSC`
 - Valeur dans le jeu : **4**

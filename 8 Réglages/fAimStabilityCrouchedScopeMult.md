@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "visée + « stability » + « crouched » + lunette + multiplicateur"
+role: "Visée, stabilité, accroupi : multiplicateur du zoom"
 valeur: "1.05"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8014E70"
@@ -11,7 +11,7 @@ categorie: "Armes"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armes]]
 
-visée + « stability » + « crouched » + lunette + multiplicateur
+Visée, stabilité, accroupi : multiplicateur du zoom
 
 - Nom complet : `fAimStabilityCrouchedScopeMult`
 - Valeur dans le jeu : **1.05**

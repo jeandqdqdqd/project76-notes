@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Animation : joueur + personnage + affichage/dégainer + « sheathe » + délai dépassé"
+role: "Animation, joueur, personnages, rendu : délai avant abandon d'arme rangée"
 valeur: "3"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+805DC48"
@@ -11,7 +11,7 @@ categorie: "Animation et physique"
 
 Système : [[Animation et physique]] · Catégorie : [[Réglages - Animation et physique]]
 
-Animation : joueur + personnage + affichage/dégainer + « sheathe » + délai dépassé
+Animation, joueur, personnages, rendu : délai avant abandon d'arme rangée
 
 - Nom complet : `fPlayerCharacterDrawSheatheTimeout:Animation`
 - Valeur dans le jeu : **3**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + « yield » + réessayer + temps"
+role: "Combat des PNJ, don : durée d'essais"
 valeur: "600"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+800FEF0"
@@ -11,7 +11,7 @@ categorie: "Combat"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Combat]]
 
-combat + « yield » + réessayer + temps
+Combat des PNJ, don : durée d'essais
 
 - Nom complet : `fCombatYieldRetryTime`
 - Valeur dans le jeu : **600**

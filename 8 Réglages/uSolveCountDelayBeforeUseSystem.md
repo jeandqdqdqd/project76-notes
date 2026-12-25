@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Éclairage : « solve » + nombre + délai + avant + utilisation + système"
+role: "Éclairage, calcul, gestion : délai de nombre avant utilisation"
 valeur: "1"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+8172AB0"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Éclairage : « solve » + nombre + délai + avant + utilisation + système
+Éclairage, calcul, gestion : délai de nombre avant utilisation
 
 - Nom complet : `uSolveCountDelayBeforeUseSystem:Enlighten`
 - Valeur dans le jeu : **1**

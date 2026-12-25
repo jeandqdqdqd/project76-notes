@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "joueur + couverture + coup d'œil + temps"
+role: "Joueur, à couvert : durée de coup d'œil hors de l'abri"
 valeur: "0.25"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8013670"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-joueur + couverture + coup d'œil + temps
+Joueur, à couvert : durée de coup d'œil hors de l'abri
 
 - Nom complet : `fPlayerCoverPeekTime`
 - Valeur dans le jeu : **0.25**

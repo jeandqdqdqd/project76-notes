@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "crochetage + compétence + « sweet » + repérage + base"
+role: "Crochetage, compétences : la zone idéale de base"
 valeur: "0.2"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+801B858"
@@ -11,7 +11,7 @@ categorie: "Joueur"
 
 Système : [[Joueur]] · Catégorie : [[Réglages - Joueur]]
 
-crochetage + compétence + « sweet » + repérage + base
+Crochetage, compétences : la zone idéale de base
 
 - Nom complet : `fLockpickSkillSweetSpotBase`
 - Valeur dans le jeu : **0.2**

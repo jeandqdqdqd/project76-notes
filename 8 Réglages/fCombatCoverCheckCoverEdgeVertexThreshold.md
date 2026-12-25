@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + couverture + vérification + bord + « vertex » + seuil"
+role: "Combat des PNJ, à couvert, vérification, bord : seuil des modèles 3D"
 valeur: "4"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8005160"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + couverture + vérification + bord + « vertex » + seuil
+Combat des PNJ, à couvert, vérification, bord : seuil des modèles 3D
 
 - Nom complet : `fCombatCoverCheckCoverEdgeVertexThreshold`
 - Valeur dans le jeu : **4**

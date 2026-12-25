@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + éviter + menace + score + pourcentage"
+role: "Combat des PNJ, esquive : note de la menace, en pourcentage"
 valeur: "0.5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8008A20"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + éviter + menace + score + pourcentage
+Combat des PNJ, esquive : note de la menace, en pourcentage
 
 - Nom complet : `fCombatAvoidThreatThreatScorePercentage`
 - Valeur dans le jeu : **0.5**

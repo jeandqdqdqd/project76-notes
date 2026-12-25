@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "par défaut + « relaunch » + intervalle"
+role: "Rythme par défaut de remise à zéro"
 valeur: "0.25"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FE2AE8"
@@ -11,7 +11,7 @@ categorie: "Autres"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Autres]]
 
-par défaut + « relaunch » + intervalle
+Rythme par défaut de remise à zéro
 
 - Nom complet : `fDefaultRelaunchInterval`
 - Valeur dans le jeu : **0.25**

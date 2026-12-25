@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Chemins des PNJ : téléportation + demande + personnage + rayon"
+role: "Chemins des PNJ, voyage, demande : rayon des personnages"
 valeur: "5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+805FAD8"
@@ -11,7 +11,7 @@ categorie: "Déplacement des PNJ"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - Déplacement des PNJ]]
 
-Chemins des PNJ : téléportation + demande + personnage + rayon
+Chemins des PNJ, voyage, demande : rayon des personnages
 
 - Nom complet : `fWarpRequestActorRadius:Pathfinding`
 - Valeur dans le jeu : **5**

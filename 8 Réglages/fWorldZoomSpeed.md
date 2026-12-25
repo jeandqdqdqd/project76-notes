@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Caméra : monde + zoom + vitesse"
+role: "Caméra, monde : vitesse du zoom"
 valeur: "2"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8035F38"
@@ -11,7 +11,7 @@ categorie: "Caméra"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Caméra]]
 
-Caméra : monde + zoom + vitesse
+Caméra, monde : vitesse du zoom
 
 - Nom complet : `fWorldZoomSpeed:Camera`
 - Valeur dans le jeu : **2**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "« proportional » + réparation + modificateur"
+role: "Coefficient : correction d'usure et réparation"
 valeur: "0.6"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FE2258"
@@ -11,7 +11,7 @@ categorie: "Fabrication et objets"
 
 Système : [[Inventaire et objets]] · Catégorie : [[Réglages - Fabrication et objets]]
 
-« proportional » + réparation + modificateur
+Coefficient : correction d'usure et réparation
 
 - Nom complet : `fProportionalRepairModifier`
 - Valeur dans le jeu : **0.6**

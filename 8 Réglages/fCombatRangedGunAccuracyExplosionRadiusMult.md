@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + à distance + arme à feu + précision + explosion + rayon + multiplicateur"
+role: "Combat des PNJ, arme à feu, précision, explosions : multiplicateur de rayon"
 valeur: "0.5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8002180"
@@ -11,7 +11,7 @@ categorie: "Armes"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armes]]
 
-combat + à distance + arme à feu + précision + explosion + rayon + multiplicateur
+Combat des PNJ, arme à feu, précision, explosions : multiplicateur de rayon
 
 - Nom complet : `fCombatRangedGunAccuracyExplosionRadiusMult`
 - Valeur dans le jeu : **0.5**

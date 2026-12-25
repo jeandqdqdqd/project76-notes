@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Chemins des PNJ : activer + porte + échoué + minuteur"
+role: "Chemins des PNJ, activation, portes : minuteur d'échec"
 valeur: "5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+805D2A0"
@@ -11,7 +11,7 @@ categorie: "Déplacement des PNJ"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - Déplacement des PNJ]]
 
-Chemins des PNJ : activer + porte + échoué + minuteur
+Chemins des PNJ, activation, portes : minuteur d'échec
 
 - Nom complet : `fActivateDoorFailedTimer:Pathing`
 - Valeur dans le jeu : **5**

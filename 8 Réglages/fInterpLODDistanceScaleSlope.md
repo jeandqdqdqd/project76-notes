@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Animation : interpolation + détail à distance + distance + échelle + « slope »"
+role: "Animation, transition douce, détail au loin, distance : pente d'échelle"
 valeur: "0.045"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80F4F18"
@@ -11,7 +11,7 @@ categorie: "Animation et physique"
 
 Système : [[Animation et physique]] · Catégorie : [[Réglages - Animation et physique]]
 
-Animation : interpolation + détail à distance + distance + échelle + « slope »
+Animation, transition douce, détail au loin, distance : pente d'échelle
 
 - Nom complet : `fInterpLODDistanceScaleSlope:Animation`
 - Valeur dans le jeu : **0.045**

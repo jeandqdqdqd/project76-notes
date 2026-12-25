@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "cap + marqueur + angle + tolérance"
+role: "Direction, repères : marge d'erreur d'angle"
 valeur: "5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFE888"
@@ -11,7 +11,7 @@ categorie: "Interface et Pip-Boy"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Réglages - Interface et Pip-Boy]]
 
-cap + marqueur + angle + tolérance
+Direction, repères : marge d'erreur d'angle
 
 - Nom complet : `fHeadingMarkerAngleTolerance`
 - Valeur dans le jeu : **5**

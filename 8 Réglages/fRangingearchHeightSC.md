@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "« rangingearch » + hauteur + « sc »"
+role: "« SC » : hauteur de portée"
 valeur: "64"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FCDA68"
@@ -11,7 +11,7 @@ categorie: "Autres"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Autres]]
 
-« rangingearch » + hauteur + « sc »
+« SC » : hauteur de portée
 
 - Nom complet : `fRangingearchHeightSC`
 - Valeur dans le jeu : **64**

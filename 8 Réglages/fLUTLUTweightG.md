@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Affichage : « lutlu » + « tweight » + G"
+role: "Affichage : poids de « LUTLU », part de vert"
 valeur: "0.25"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8174C00"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Affichage : « lutlu » + « tweight » + G
+Affichage : poids de « LUTLU », part de vert
 
 - Nom complet : `fLUTLUTweightG:Display`
 - Valeur dans le jeu : **0.25**

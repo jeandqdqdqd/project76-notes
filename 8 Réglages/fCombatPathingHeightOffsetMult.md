@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + déplacement + hauteur + décalage + multiplicateur"
+role: "Combat des PNJ, chemin, hauteur : multiplicateur de décalage"
 valeur: "3"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+800A560"
@@ -11,7 +11,7 @@ categorie: "Combat"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Combat]]
 
-combat + déplacement + hauteur + décalage + multiplicateur
+Combat des PNJ, chemin, hauteur : multiplicateur de décalage
 
 - Nom complet : `fCombatPathingHeightOffsetMult`
 - Valeur dans le jeu : **3**

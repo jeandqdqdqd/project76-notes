@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "déséquilibre + blocage + décalage"
+role: "Déséquilibre : décalage de parade"
 valeur: "2"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+8011370"
@@ -11,7 +11,7 @@ categorie: "Animation et physique"
 
 Système : [[Animation et physique]] · Catégorie : [[Réglages - Animation et physique]]
 
-déséquilibre + blocage + décalage
+Déséquilibre : décalage de parade
 
 - Nom complet : `iStaggerBlockOffset`
 - Valeur dans le jeu : **2**

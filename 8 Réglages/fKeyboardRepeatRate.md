@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Commandes : « keyboard » + répétition + taux/rythme"
+role: "Commandes, clavier : rythme de répétition"
 valeur: "0.05"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80684E8"
@@ -11,7 +11,7 @@ categorie: "Commandes"
 
 Système : [[Joueur]] · Catégorie : [[Réglages - Commandes]]
 
-Commandes : « keyboard » + répétition + taux/rythme
+Commandes, clavier : rythme de répétition
 
 - Nom complet : `fKeyboardRepeatRate:Controls`
 - Valeur dans le jeu : **0.05**

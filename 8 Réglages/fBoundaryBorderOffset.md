@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Partie rapide : limite + bordure + décalage"
+role: "Partie rapide, limite de la zone : décalage du bord"
 valeur: "-30"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+803EF08"
@@ -11,7 +11,7 @@ categorie: "Réseau et serveur"
 
 Système : [[Réseau et serveur]] · Catégorie : [[Réglages - Réseau et serveur]]
 
-Partie rapide : limite + bordure + décalage
+Partie rapide, limite de la zone : décalage du bord
 
 - Nom complet : `fBoundaryBorderOffset:QuickPlay`
 - Valeur dans le jeu : **-30**

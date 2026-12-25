@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Météo : vent + vitesse + « highest » + haut + multiplicateur"
+role: "Météo, vent : multiplicateur haut de vitesse maximum"
 valeur: "1.5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFA390"
@@ -11,7 +11,7 @@ categorie: "Monde et météo"
 
 Système : [[Monde et lieux]] · Catégorie : [[Réglages - Monde et météo]]
 
-Météo : vent + vitesse + « highest » + haut + multiplicateur
+Météo, vent : multiplicateur haut de vitesse maximum
 
 - Nom complet : `fWindSpeedHighestHighMultiplier:Weather`
 - Valeur dans le jeu : **1.5**

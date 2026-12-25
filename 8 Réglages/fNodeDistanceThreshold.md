@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Chemins des PNJ : nœud + distance + seuil"
+role: "Chemins des PNJ, points : seuil de distance"
 valeur: "25"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8060448"
@@ -11,7 +11,7 @@ categorie: "Déplacement des PNJ"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - Déplacement des PNJ]]
 
-Chemins des PNJ : nœud + distance + seuil
+Chemins des PNJ, points : seuil de distance
 
 - Nom complet : `fNodeDistanceThreshold:Pathfinding`
 - Valeur dans le jeu : **25**

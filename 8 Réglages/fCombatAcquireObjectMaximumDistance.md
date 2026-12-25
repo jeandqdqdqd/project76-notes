@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + acquisition + objet + maximum + distance"
+role: "Combat des PNJ, ramassage d'un objet : distance maximum"
 valeur: "6144"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+800AE00"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + acquisition + objet + maximum + distance
+Combat des PNJ, ramassage d'un objet : distance maximum
 
 - Nom complet : `fCombatAcquireObjectMaximumDistance`
 - Valeur dans le jeu : **6144**

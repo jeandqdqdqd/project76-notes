@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "regard + à + déclencheur/gâchette + mise à jour + fréquence + secondes"
+role: "Regard des personnages, déclenchement : rythme de mise à jour, en secondes"
 valeur: "1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+805DF08"
@@ -11,7 +11,7 @@ categorie: "Autres"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Autres]]
 
-regard + à + déclencheur/gâchette + mise à jour + fréquence + secondes
+Regard des personnages, déclenchement : rythme de mise à jour, en secondes
 
 - Nom complet : `fLookAtTriggerUpdateFrequencySeconds`
 - Valeur dans le jeu : **1**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + recherche + lieu + couverture + distance + maximum"
+role: "Combat des PNJ, recherche de la cible, lieu : distance maximum à couvert"
 valeur: "1280"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8009C80"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + recherche + lieu + couverture + distance + maximum
+Combat des PNJ, recherche de la cible, lieu : distance maximum à couvert
 
 - Nom complet : `fCombatSearchLocationCoverDistanceMax`
 - Valeur dans le jeu : **1280**

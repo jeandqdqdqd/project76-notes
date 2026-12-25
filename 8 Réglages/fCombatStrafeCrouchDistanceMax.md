@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + pas de côté + accroupi + distance + maximum"
+role: "Combat des PNJ, déplacement de côté : distance maximum accroupi"
 valeur: "192"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8003160"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + pas de côté + accroupi + distance + maximum
+Combat des PNJ, déplacement de côté : distance maximum accroupi
 
 - Nom complet : `fCombatStrafeCrouchDistanceMax`
 - Valeur dans le jeu : **192**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "ami + coup reçu/donné + minuteur"
+role: "Alliés : minuteur d'impact"
 valeur: "10"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFC548"
@@ -11,7 +11,7 @@ categorie: "Autres"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Autres]]
 
-ami + coup reçu/donné + minuteur
+Alliés : minuteur d'impact
 
 - Nom complet : `fFriendHitTimer`
 - Valeur dans le jeu : **10**

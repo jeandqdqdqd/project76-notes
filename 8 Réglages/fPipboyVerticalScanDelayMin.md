@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Pip-Boy : Pip-Boy + vertical + balayage + délai + minimum"
+role: "Pip-Boy, à la verticale : délai minimum de balayage"
 valeur: "3"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+804A5C0"
@@ -11,7 +11,7 @@ categorie: "Interface et Pip-Boy"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Réglages - Interface et Pip-Boy]]
 
-Pip-Boy : Pip-Boy + vertical + balayage + délai + minimum
+Pip-Boy, à la verticale : délai minimum de balayage
 
 - Nom complet : `fPipboyVerticalScanDelayMin:Pipboy`
 - Valeur dans le jeu : **3**

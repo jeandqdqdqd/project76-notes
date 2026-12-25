@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "valeur du personnage + charisme + base + facile"
+role: "Statistiques calculées : le charisme de base facile"
 valeur: "-35"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFC2A8"
@@ -11,7 +11,7 @@ categorie: "Joueur"
 
 Système : [[Joueur]] · Catégorie : [[Réglages - Joueur]]
 
-valeur du personnage + charisme + base + facile
+Statistiques calculées : le charisme de base facile
 
 - Nom complet : `fAVDCharismaBaseEasy`
 - Valeur dans le jeu : **-35**

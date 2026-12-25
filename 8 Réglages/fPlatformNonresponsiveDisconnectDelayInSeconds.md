@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "plateforme + « nonresponsive » + déconnexion + délai + dans + secondes"
+role: "Plateforme, « Nonresponsive » : délai de séparation, en secondes"
 valeur: "60"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80222C0"
@@ -11,7 +11,7 @@ categorie: "Réseau et serveur"
 
 Système : [[Réseau et serveur]] · Catégorie : [[Réglages - Réseau et serveur]]
 
-plateforme + « nonresponsive » + déconnexion + délai + dans + secondes
+Plateforme, « Nonresponsive » : délai de séparation, en secondes
 
 - Nom complet : `fPlatformNonresponsiveDisconnectDelayInSeconds`
 - Valeur dans le jeu : **60**

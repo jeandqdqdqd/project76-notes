@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Détail à distance : objet + détail à distance + maximum"
+role: "Détail à distance, objets : détail au loin maximum"
 valeur: "30"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8042C30"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Détail à distance : objet + détail à distance + maximum
+Détail à distance, objets : détail au loin maximum
 
 - Nom complet : `fObjectLODMax:LOD`
 - Valeur dans le jeu : **30**

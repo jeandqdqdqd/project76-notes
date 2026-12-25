@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "« sweet » + repérage + très + dur"
+role: "Zone idéale : valeur très stricte"
 valeur: "20"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+801B8F8"
@@ -11,7 +11,7 @@ categorie: "Autres"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Autres]]
 
-« sweet » + repérage + très + dur
+Zone idéale : valeur très stricte
 
 - Nom complet : `fSweetSpotVeryHard`
 - Valeur dans le jeu : **20**

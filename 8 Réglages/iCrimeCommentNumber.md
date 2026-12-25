@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "crime + commentaire + nombre"
+role: "Crimes : nombre des commentaires"
 valeur: "2"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+7FFBA48"
@@ -11,7 +11,7 @@ categorie: "Crimes et relations"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - Crimes et relations]]
 
-crime + commentaire + nombre
+Crimes : nombre des commentaires
 
 - Nom complet : `iCrimeCommentNumber`
 - Valeur dans le jeu : **2**

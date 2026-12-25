@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Caméra : selfie + caméra + rotation + vitesse"
+role: "Caméra, mode photo : vitesse de rotation"
 valeur: "1.25"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8035CB0"
@@ -11,7 +11,7 @@ categorie: "Caméra"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Caméra]]
 
-Caméra : selfie + caméra + rotation + vitesse
+Caméra, mode photo : vitesse de rotation
 
 - Nom complet : `fSelfieCameraRotationSpeed:Camera`
 - Valeur dans le jeu : **1.25**

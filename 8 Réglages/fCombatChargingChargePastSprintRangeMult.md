@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + charge/ruée + charge + « past » + sprint + portée + multiplicateur"
+role: "Combat des PNJ, charge, sprint la dernière fois : multiplicateur de portée"
 valeur: "3"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8004B00"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + charge/ruée + charge + « past » + sprint + portée + multiplicateur
+Combat des PNJ, charge, sprint la dernière fois : multiplicateur de portée
 
 - Nom complet : `fCombatChargingChargePastSprintRangeMult`
 - Valeur dans le jeu : **3**

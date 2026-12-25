@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Physique : fondu + dans + « allowance » + pour + « unposed » + « ragdolls »"
+role: "Physique, ragdolls : marge d'apparition progressive pour « Unposed »"
 valeur: "5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+805D4F0"
@@ -11,7 +11,7 @@ categorie: "Animation et physique"
 
 Système : [[Animation et physique]] · Catégorie : [[Réglages - Animation et physique]]
 
-Physique : fondu + dans + « allowance » + pour + « unposed » + « ragdolls »
+Physique, ragdolls : marge d'apparition progressive pour « Unposed »
 
 - Nom complet : `fFadeInAllowanceForUnposedRagdolls:Havok`
 - Valeur dans le jeu : **5**

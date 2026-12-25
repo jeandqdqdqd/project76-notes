@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "poids transportable + vers + capacité + vitesse + pénalité + rapport"
+role: "Charge portée avant limite, vitesse : coefficient de pénalité"
 valeur: "4"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8017BD0"
@@ -11,7 +11,7 @@ categorie: "Joueur"
 
 Système : [[Joueur]] · Catégorie : [[Réglages - Joueur]]
 
-poids transportable + vers + capacité + vitesse + pénalité + rapport
+Charge portée avant limite, vitesse : coefficient de pénalité
 
 - Nom complet : `fCarryWeightToCapacitySpeedPenaltyRatio`
 - Valeur dans le jeu : **4**

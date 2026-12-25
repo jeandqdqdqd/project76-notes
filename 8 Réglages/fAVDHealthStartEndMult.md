@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "valeur du personnage + vie + début + fin + multiplicateur"
+role: "Statistiques calculées, vie, début : multiplicateur de fin"
 valeur: "5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFF3B8"
@@ -11,7 +11,7 @@ categorie: "Armure et dégâts"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armure et dégâts]]
 
-valeur du personnage + vie + début + fin + multiplicateur
+Statistiques calculées, vie, début : multiplicateur de fin
 
 - Nom complet : `fAVDHealthStartEndMult`
 - Valeur dans le jeu : **5**

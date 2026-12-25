@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Combat : cible + « finder » + atténuation + bordure + hauteur"
+role: "Combat, cible, recherche, atténuation : hauteur du bord"
 valeur: "50"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8036208"
@@ -11,7 +11,7 @@ categorie: "Combat"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Combat]]
 
-Combat : cible + « finder » + atténuation + bordure + hauteur
+Combat, cible, recherche, atténuation : hauteur du bord
 
 - Nom complet : `fTargetFinderFalloffBorderHeight:Combat`
 - Valeur dans le jeu : **50**

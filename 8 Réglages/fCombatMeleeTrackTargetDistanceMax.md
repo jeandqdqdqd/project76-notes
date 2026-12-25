@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + corps à corps + suivi + cible + distance + maximum"
+role: "Combat des PNJ, attaque, suivi : distance maximum de la cible"
 valeur: "512"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8001200"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + corps à corps + suivi + cible + distance + maximum
+Combat des PNJ, attaque, suivi : distance maximum de la cible
 
 - Nom complet : `fCombatMeleeTrackTargetDistanceMax`
 - Valeur dans le jeu : **512**

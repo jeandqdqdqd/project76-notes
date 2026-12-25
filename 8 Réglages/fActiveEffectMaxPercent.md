@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "actif + effet + maximum + pourcentage"
+role: "Activation : les effets maximum, en pourcentage"
 valeur: "1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8022BE0"
@@ -11,7 +11,7 @@ categorie: "Magie, chimie et effets"
 
 Système : [[Perks, magie et effets]] · Catégorie : [[Réglages - Magie, chimie et effets]]
 
-actif + effet + maximum + pourcentage
+Activation : les effets maximum, en pourcentage
 
 - Nom complet : `fActiveEffectMaxPercent`
 - Valeur dans le jeu : **1**

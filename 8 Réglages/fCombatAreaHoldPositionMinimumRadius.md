@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + zone + maintenir + position + minimum + rayon"
+role: "Combat des PNJ, zone, maintien : rayon minimum de position"
 valeur: "256"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+800B480"
@@ -11,7 +11,7 @@ categorie: "Combat"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Combat]]
 
-combat + zone + maintenir + position + minimum + rayon
+Combat des PNJ, zone, maintien : rayon minimum de position
 
 - Nom complet : `fCombatAreaHoldPositionMinimumRadius`
 - Valeur dans le jeu : **256**

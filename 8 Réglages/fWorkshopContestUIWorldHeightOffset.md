@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "atelier + « contest » + interface + monde + hauteur + décalage"
+role: "Atelier, combat entre joueurs, interface, monde : décalage de hauteur"
 valeur: "130"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80456B0"
@@ -11,7 +11,7 @@ categorie: "Atelier et CAMP"
 
 Système : [[CAMP et atelier]] · Catégorie : [[Réglages - Atelier et CAMP]]
 
-atelier + « contest » + interface + monde + hauteur + décalage
+Atelier, combat entre joueurs, interface, monde : décalage de hauteur
 
 - Nom complet : `fWorkshopContestUIWorldHeightOffset`
 - Valeur dans le jeu : **130**

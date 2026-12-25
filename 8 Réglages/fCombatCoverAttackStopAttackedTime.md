@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + couverture + attaque + arrêt + attaqué + temps"
+role: "Combat des PNJ, à couvert, attaque : durée de fin"
 valeur: "0.5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80058C0"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + couverture + attaque + arrêt + attaqué + temps
+Combat des PNJ, à couvert, attaque : durée de fin
 
 - Nom complet : `fCombatCoverAttackStopAttackedTime`
 - Valeur dans le jeu : **0.5**

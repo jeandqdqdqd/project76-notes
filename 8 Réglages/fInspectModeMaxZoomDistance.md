@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Interface : inspecter + mode + maximum + zoom + distance"
+role: "Interface, inspection d'objet, mode : distance maximum du zoom"
 valeur: "42.5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80462D8"
@@ -11,7 +11,7 @@ categorie: "Interface et Pip-Boy"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Réglages - Interface et Pip-Boy]]
 
-Interface : inspecter + mode + maximum + zoom + distance
+Interface, inspection d'objet, mode : distance maximum du zoom
 
 - Nom complet : `fInspectModeMaxZoomDistance:Interface`
 - Valeur dans le jeu : **42.5**

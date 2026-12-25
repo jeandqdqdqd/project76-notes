@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "dialogue + intelligent + caméra + vérification + hauteur + décalage"
+role: "Dialogues, « Smart », caméra, vérification : décalage de hauteur"
 valeur: "-6"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8019930"
@@ -11,7 +11,7 @@ categorie: "Dialogues et quêtes"
 
 Système : [[Quêtes et dialogues]] · Catégorie : [[Réglages - Dialogues et quêtes]]
 
-dialogue + intelligent + caméra + vérification + hauteur + décalage
+Dialogues, « Smart », caméra, vérification : décalage de hauteur
 
 - Nom complet : `fDialogueSmartCameraCheckHeightOffset`
 - Valeur dans le jeu : **-6**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Détail à distance : personnage + détail à distance + maximum"
+role: "Détail à distance, personnages : détail au loin maximum"
 valeur: "15"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8042CB0"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Détail à distance : personnage + détail à distance + maximum
+Détail à distance, personnages : détail au loin maximum
 
 - Nom complet : `fActorLODMax:LOD`
 - Valeur dans le jeu : **15**

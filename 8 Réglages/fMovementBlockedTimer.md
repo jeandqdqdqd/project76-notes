@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Chemins des PNJ : mouvement + bloqué + minuteur"
+role: "Chemins des PNJ, déplacement : minuteur de parade"
 valeur: "0.005"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+805D3F0"
@@ -11,7 +11,7 @@ categorie: "Déplacement des PNJ"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - Déplacement des PNJ]]
 
-Chemins des PNJ : mouvement + bloqué + minuteur
+Chemins des PNJ, déplacement : minuteur de parade
 
 - Nom complet : `fMovementBlockedTimer:Pathfinding`
 - Valeur dans le jeu : **0.005**

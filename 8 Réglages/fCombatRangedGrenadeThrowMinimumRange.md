@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + à distance + grenade + lancer + minimum + portée"
+role: "Combat des PNJ, à distance, grenades : portée minimum de lancer"
 valeur: "512"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80027C0"
@@ -11,7 +11,7 @@ categorie: "Armes"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armes]]
 
-combat + à distance + grenade + lancer + minimum + portée
+Combat des PNJ, à distance, grenades : portée minimum de lancer
 
 - Nom complet : `fCombatRangedGrenadeThrowMinimumRange`
 - Valeur dans le jeu : **512**

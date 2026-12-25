@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + déplacement + lieu + centre + décalage + multiplicateur"
+role: "Combat des PNJ, chemin, lieu, du centre : multiplicateur de décalage"
 valeur: "0.02"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+800A2A0"
@@ -11,7 +11,7 @@ categorie: "Combat"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Combat]]
 
-combat + déplacement + lieu + centre + décalage + multiplicateur
+Combat des PNJ, chemin, lieu, du centre : multiplicateur de décalage
 
 - Nom complet : `fCombatPathingLocationCenterOffsetMult`
 - Valeur dans le jeu : **0.02**

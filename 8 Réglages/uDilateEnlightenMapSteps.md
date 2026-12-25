@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Affichage : « dilate » + éclairage (Enlighten) + carte + pas/étape"
+role: "Affichage, « Dilate », lumière indirecte : étape de la carte"
 valeur: "4"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+8173C18"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Affichage : « dilate » + éclairage (Enlighten) + carte + pas/étape
+Affichage, « Dilate », lumière indirecte : étape de la carte
 
 - Nom complet : `uDilateEnlightenMapSteps:Display`
 - Valeur dans le jeu : **4**

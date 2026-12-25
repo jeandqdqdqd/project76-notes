@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + éviter + menace + « calculate » + score + temps"
+role: "Combat des PNJ, esquive, calcul, menace : durée de note"
 valeur: "2"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8008AC0"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + éviter + menace + « calculate » + score + temps
+Combat des PNJ, esquive, calcul, menace : durée de note
 
 - Nom complet : `fCombatAvoidThreatCalculateThreatScoreTime`
 - Valeur dans le jeu : **2**

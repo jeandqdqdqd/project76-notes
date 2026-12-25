@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Chemins des PNJ : téléportation + maximum + temps"
+role: "Chemins des PNJ : durée maximum de voyage"
 valeur: "4"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+805FB18"
@@ -11,7 +11,7 @@ categorie: "Déplacement des PNJ"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - Déplacement des PNJ]]
 
-Chemins des PNJ : téléportation + maximum + temps
+Chemins des PNJ : durée maximum de voyage
 
 - Nom complet : `fWarpMaxTime:Pathfinding`
 - Valeur dans le jeu : **4**

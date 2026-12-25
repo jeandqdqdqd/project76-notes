@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "maintenir + vers + réanimation + temps"
+role: "Maintien avant réanimation : durée de maintien"
 valeur: "3"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8028CE0"
@@ -11,7 +11,7 @@ categorie: "Autres"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Autres]]
 
-maintenir + vers + réanimation + temps
+Maintien avant réanimation : durée de maintien
 
 - Nom complet : `fHoldToReviveHoldTime`
 - Valeur dans le jeu : **3**

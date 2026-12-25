@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Affichage : « ib » + objectif + reflets + global + intensité"
+role: "Affichage, « IB » : intensité en général de l'éblouissement"
 valeur: "0.25"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8174278"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Affichage : « ib » + objectif + reflets + global + intensité
+Affichage, « IB » : intensité en général de l'éblouissement
 
 - Nom complet : `fIBLensFlaresGlobalIntensity:Display`
 - Valeur dans le jeu : **0.25**

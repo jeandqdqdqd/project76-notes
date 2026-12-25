@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + menace + vérification + lieu + temps"
+role: "Combat des PNJ, danger, vérification : durée du lieu"
 valeur: "3"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80090C0"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + menace + vérification + lieu + temps
+Combat des PNJ, danger, vérification : durée du lieu
 
 - Nom complet : `fCombatThreatCheckLocationTime`
 - Valeur dans le jeu : **3**

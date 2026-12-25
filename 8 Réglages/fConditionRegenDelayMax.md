@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "état + régénération + délai + maximum"
+role: "État : délai maximum de récupération"
 valeur: "60"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFF0D8"
@@ -11,7 +11,7 @@ categorie: "Autres"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Autres]]
 
-état + régénération + délai + maximum
+État : délai maximum de récupération
 
 - Nom complet : `fConditionRegenDelayMax`
 - Valeur dans le jeu : **60**

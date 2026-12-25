@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Combat : projectile + proche + raté + temps de recharge + millisecondes"
+role: "Combat, projectiles : temps de repos manquant de près, en millisecondes"
 valeur: "250"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+8061550"
@@ -11,7 +11,7 @@ categorie: "Combat"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Combat]]
 
-Combat : projectile + proche + raté + temps de recharge + millisecondes
+Combat, projectiles : temps de repos manquant de près, en millisecondes
 
 - Nom complet : `uProjectileNearMissCooldownMS:Combat`
 - Valeur dans le jeu : **250**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + anticiper + temps"
+role: "Combat des PNJ : durée d'anticipation"
 valeur: "0.5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8000440"
@@ -11,7 +11,7 @@ categorie: "Combat"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Combat]]
 
-combat + anticiper + temps
+Combat des PNJ : durée d'anticipation
 
 - Nom complet : `fCombatAnticipateTime`
 - Valeur dans le jeu : **0.5**

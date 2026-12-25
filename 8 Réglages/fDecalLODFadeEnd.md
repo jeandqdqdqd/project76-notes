@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "LightingShader : trace au mur/sol + détail à distance + fondu + fin"
+role: "LightingShader, traces (sang, impacts), fin : atténuation de détail au loin"
 valeur: "0.06"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+81719B0"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-LightingShader : trace au mur/sol + détail à distance + fondu + fin
+LightingShader, traces (sang, impacts), fin : atténuation de détail au loin
 
 - Nom complet : `fDecalLODFadeEnd:LightingShader`
 - Valeur dans le jeu : **0.06**

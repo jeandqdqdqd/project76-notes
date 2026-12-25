@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + suivre + cible + voulu + but + angle"
+role: "Combat des PNJ, suivre la cible : angle de la destination voulue"
 valeur: "135"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+800A920"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + suivre + cible + voulu + but + angle
+Combat des PNJ, suivre la cible : angle de la destination voulue
 
 - Nom complet : `fCombatFollowTargetDesiredGoalAngle`
 - Valeur dans le jeu : **135**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "« wortalchmult »"
+role: "« Wortalchmult »"
 valeur: "1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+801D658"
@@ -11,7 +11,7 @@ categorie: "Autres"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Autres]]
 
-« wortalchmult »
+« Wortalchmult »
 
 - Nom complet : `fWortalchmult`
 - Valeur dans le jeu : **1**

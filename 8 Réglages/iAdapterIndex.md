@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Affichage : « adapter » + indice"
+role: "Affichage : numéro d'adaptation"
 valeur: "0"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+80FEDA8"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Affichage : « adapter » + indice
+Affichage : numéro d'adaptation
 
 - Nom complet : `iAdapterIndex:Display`
 - Valeur dans le jeu : **0**

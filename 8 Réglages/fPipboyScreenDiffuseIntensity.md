@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Affichage : Pip-Boy + écran + diffuse + intensité"
+role: "Affichage, Pip-Boy, écran : intensité de couleur de surface"
 valeur: "0.15"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+804A3A0"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Affichage : Pip-Boy + écran + diffuse + intensité
+Affichage, Pip-Boy, écran : intensité de couleur de surface
 
 - Nom complet : `fPipboyScreenDiffuseIntensity:Display`
 - Valeur dans le jeu : **0.15**

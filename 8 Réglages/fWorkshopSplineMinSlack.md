@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Atelier : atelier + courbe + minimum + « slack »"
+role: "Atelier, courbe du chemin : les câbles minimum"
 valeur: "0.05"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FDAC20"
@@ -11,7 +11,7 @@ categorie: "Atelier et CAMP"
 
 Système : [[CAMP et atelier]] · Catégorie : [[Réglages - Atelier et CAMP]]
 
-Atelier : atelier + courbe + minimum + « slack »
+Atelier, courbe du chemin : les câbles minimum
 
 - Nom complet : `fWorkshopSplineMinSlack:Workshop`
 - Valeur dans le jeu : **0.05**

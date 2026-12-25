@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "expérience + base"
+role: "Expérience : valeur de base"
 valeur: "200"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+801AE50"
@@ -11,7 +11,7 @@ categorie: "Joueur"
 
 Système : [[Joueur]] · Catégorie : [[Réglages - Joueur]]
 
-expérience + base
+Expérience : valeur de base
 
 - Nom complet : `iXPBase`
 - Valeur dans le jeu : **200**

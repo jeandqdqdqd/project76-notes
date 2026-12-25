@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "IA : « standing » + entrée + seulement + poids + multiplicateur"
+role: "IA, debout, entrée, uniquement : multiplicateur de poids"
 valeur: "0.5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+802E8C8"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-IA : « standing » + entrée + seulement + poids + multiplicateur
+IA, debout, entrée, uniquement : multiplicateur de poids
 
 - Nom complet : `fStandingEnterOnlyWeightMultiplier:AI`
 - Valeur dans le jeu : **0.5**

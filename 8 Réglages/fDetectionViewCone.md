@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "détection + vue + dispersion/cône"
+role: "Détection : cône de regard"
 valeur: "190"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFB188"
@@ -11,7 +11,7 @@ categorie: "Discrétion et détection"
 
 Système : [[Discrétion]] · Catégorie : [[Réglages - Discrétion et détection]]
 
-détection + vue + dispersion/cône
+Détection : cône de regard
 
 - Nom complet : `fDetectionViewCone`
 - Valeur dans le jeu : **190**

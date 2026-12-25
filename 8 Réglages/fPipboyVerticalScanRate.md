@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Pip-Boy : Pip-Boy + vertical + balayage + taux/rythme"
+role: "Pip-Boy, à la verticale : rythme de balayage"
 valeur: "0.5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+804A5A0"
@@ -11,7 +11,7 @@ categorie: "Interface et Pip-Boy"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Réglages - Interface et Pip-Boy]]
 
-Pip-Boy : Pip-Boy + vertical + balayage + taux/rythme
+Pip-Boy, à la verticale : rythme de balayage
 
 - Nom complet : `fPipboyVerticalScanRate:Pipboy`
 - Valeur dans le jeu : **0.5**

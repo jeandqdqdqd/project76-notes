@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Commandes : autre + meuble + sortie + délai"
+role: "Commandes, meubles à part : délai de sortie"
 valeur: "0.4"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8060180"
@@ -11,7 +11,7 @@ categorie: "Commandes"
 
 Système : [[Joueur]] · Catégorie : [[Réglages - Commandes]]
 
-Commandes : autre + meuble + sortie + délai
+Commandes, meubles à part : délai de sortie
 
 - Nom complet : `fAlternateFurnitureExitDelay:Controls`
 - Valeur dans le jeu : **0.4**

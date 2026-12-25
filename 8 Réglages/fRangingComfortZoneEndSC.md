@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "recherche de distance + « comfort » + zone + fin + « sc »"
+role: "Calme, zone, fin, « SC » : portée"
 valeur: "640"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FCDB88"
@@ -11,7 +11,7 @@ categorie: "Autres"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Autres]]
 
-recherche de distance + « comfort » + zone + fin + « sc »
+Calme, zone, fin, « SC » : portée
 
 - Nom complet : `fRangingComfortZoneEndSC`
 - Valeur dans le jeu : **640**

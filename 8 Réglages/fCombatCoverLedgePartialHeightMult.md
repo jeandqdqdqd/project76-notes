@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + couverture + rebord + partiel + hauteur + multiplicateur"
+role: "Combat des PNJ, à couvert, escalade : multiplicateur de hauteur partielle"
 valeur: "0.5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8004D80"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + couverture + rebord + partiel + hauteur + multiplicateur
+Combat des PNJ, à couvert, escalade : multiplicateur de hauteur partielle
 
 - Nom complet : `fCombatCoverLedgePartialHeightMult`
 - Valeur dans le jeu : **0.5**

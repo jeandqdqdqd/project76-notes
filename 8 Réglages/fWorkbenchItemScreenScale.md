@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Interface : établi + objet + écran + échelle"
+role: "Interface, atelier, objets : échelle de l'écran"
 valeur: "1.5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8049C70"
@@ -11,7 +11,7 @@ categorie: "Interface et Pip-Boy"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Réglages - Interface et Pip-Boy]]
 
-Interface : établi + objet + écran + échelle
+Interface, atelier, objets : échelle de l'écran
 
 - Nom complet : `fWorkbenchItemScreenScale:Interface`
 - Valeur dans le jeu : **1.5**

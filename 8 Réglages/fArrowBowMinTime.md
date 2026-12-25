@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "flèche + arc + minimum + temps"
+role: "Arc et flèches : durée minimum des flèches"
 valeur: "0.8"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8012B10"
@@ -11,7 +11,7 @@ categorie: "Armes"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armes]]
 
-flèche + arc + minimum + temps
+Arc et flèches : durée minimum des flèches
 
 - Nom complet : `fArrowBowMinTime`
 - Valeur dans le jeu : **0.8**

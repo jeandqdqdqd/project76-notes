@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "valeur du personnage + poids transportable + multiplicateur"
+role: "Statistiques calculées : multiplicateur de la charge portée"
 valeur: "5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFF2F8"
@@ -11,7 +11,7 @@ categorie: "Joueur"
 
 Système : [[Joueur]] · Catégorie : [[Réglages - Joueur]]
 
-valeur du personnage + poids transportable + multiplicateur
+Statistiques calculées : multiplicateur de la charge portée
 
 - Nom complet : `fAVDCarryWeightMult`
 - Valeur dans le jeu : **5**

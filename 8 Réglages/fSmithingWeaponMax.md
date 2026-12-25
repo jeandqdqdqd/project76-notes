@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "forge (Skyrim) + arme + maximum"
+role: "Fabrication : les armes maximum"
 valeur: "1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+801BC18"
@@ -11,7 +11,7 @@ categorie: "Armes"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armes]]
 
-forge (Skyrim) + arme + maximum
+Fabrication : les armes maximum
 
 - Nom complet : `fSmithingWeaponMax`
 - Valeur dans le jeu : **1**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Chemins des PNJ : maximum + décalage + depuis + chemin + vers + ignorer + au carré"
+role: "Chemins des PNJ, carré : décalage maximum depuis les chemins avant sans tenir compte"
 valeur: "400"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+816ABF0"
@@ -11,7 +11,7 @@ categorie: "Déplacement des PNJ"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - Déplacement des PNJ]]
 
-Chemins des PNJ : maximum + décalage + depuis + chemin + vers + ignorer + au carré
+Chemins des PNJ, carré : décalage maximum depuis les chemins avant sans tenir compte
 
 - Nom complet : `fMaxOffsetFromPathToIgnoreSqr:Pathfinding`
 - Valeur dans le jeu : **400**

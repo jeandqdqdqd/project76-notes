@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "crime + or + « murder »"
+role: "Crimes, argent : mise à mort"
 valeur: "1000"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+8017C90"
@@ -11,7 +11,7 @@ categorie: "Crimes et relations"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - Crimes et relations]]
 
-crime + or + « murder »
+Crimes, argent : mise à mort
 
 - Nom complet : `iCrimeGoldMurder`
 - Valeur dans le jeu : **1000**

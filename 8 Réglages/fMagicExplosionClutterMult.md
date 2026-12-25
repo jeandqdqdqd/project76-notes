@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "magie/effets + explosion + petits objets + multiplicateur"
+role: "Effets magiques, explosions : multiplicateur des objets destructibles"
 valeur: "6.5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+801D418"
@@ -11,7 +11,7 @@ categorie: "Armes"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armes]]
 
-magie/effets + explosion + petits objets + multiplicateur
+Effets magiques, explosions : multiplicateur des objets destructibles
 
 - Nom complet : `fMagicExplosionClutterMult`
 - Valeur dans le jeu : **6.5**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "IA + force + salutation + minuteur"
+role: "PNJ, force : minuteur de salutation"
 valeur: "3"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFD1A8"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-IA + force + salutation + minuteur
+PNJ, force : minuteur de salutation
 
 - Nom complet : `fAIForceGreetingTimer`
 - Valeur dans le jeu : **3**

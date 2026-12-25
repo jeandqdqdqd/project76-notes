@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "partiel + estropier + « av »"
+role: "Membres blessés partiels : les statistiques"
 valeur: "30"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+80137B0"
@@ -11,7 +11,7 @@ categorie: "Armure et dégâts"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armure et dégâts]]
 
-partiel + estropier + « av »
+Membres blessés partiels : les statistiques
 
 - Nom complet : `iPartialCrippleAV`
 - Valeur dans le jeu : **30**

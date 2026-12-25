@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Interface : « note » + distance"
+role: "Interface : distance des livres et notes"
 valeur: "36"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8066B88"
@@ -11,7 +11,7 @@ categorie: "Interface et Pip-Boy"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Réglages - Interface et Pip-Boy]]
 
-Interface : « note » + distance
+Interface : distance des livres et notes
 
 - Nom complet : `fNoteDistance:Interface`
 - Valeur dans le jeu : **36**

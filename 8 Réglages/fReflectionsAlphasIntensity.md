@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Affichage : reflets + transparence + intensité"
+role: "Affichage, reflets : intensité d'opacité"
 valeur: "1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8174D80"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Affichage : reflets + transparence + intensité
+Affichage, reflets : intensité d'opacité
 
 - Nom complet : `fReflectionsAlphasIntensity:Display`
 - Valeur dans le jeu : **1**

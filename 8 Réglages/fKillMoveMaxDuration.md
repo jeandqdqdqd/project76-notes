@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "élimination + déplacer + maximum + durée"
+role: "Mise à mort : durée maximum de déplacement"
 valeur: "10"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80123F0"
@@ -11,7 +11,7 @@ categorie: "Autres"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Autres]]
 
-élimination + déplacer + maximum + durée
+Mise à mort : durée maximum de déplacement
 
 - Nom complet : `fKillMoveMaxDuration`
 - Valeur dans le jeu : **10**

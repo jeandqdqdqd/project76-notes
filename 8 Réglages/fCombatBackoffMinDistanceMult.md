@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + « backoff » + minimum + distance + multiplicateur"
+role: "Combat des PNJ, recul : multiplicateur de distance minimum"
 valeur: "0.75"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8002C80"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + « backoff » + minimum + distance + multiplicateur
+Combat des PNJ, recul : multiplicateur de distance minimum
 
 - Nom complet : `fCombatBackoffMinDistanceMult`
 - Valeur dans le jeu : **0.75**

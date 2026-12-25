@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + maintenir + idéal + portée + recalcul du chemin + minimum + distance"
+role: "Combat des PNJ, garder la bonne distance : distance minimum des chemins"
 valeur: "192"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80034A0"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + maintenir + idéal + portée + recalcul du chemin + minimum + distance
+Combat des PNJ, garder la bonne distance : distance minimum des chemins
 
 - Nom complet : `fCombatMaintainOptimalRangeRepathMinDistance`
 - Valeur dans le jeu : **192**

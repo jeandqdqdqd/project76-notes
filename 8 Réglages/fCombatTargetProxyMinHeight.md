@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + cible + remplaçant + minimum + hauteur"
+role: "Combat des PNJ, cible : hauteur minimum de remplaçant"
 valeur: "32"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+800C040"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + cible + remplaçant + minimum + hauteur
+Combat des PNJ, cible : hauteur minimum de remplaçant
 
 - Nom complet : `fCombatTargetProxyMinHeight`
 - Valeur dans le jeu : **32**

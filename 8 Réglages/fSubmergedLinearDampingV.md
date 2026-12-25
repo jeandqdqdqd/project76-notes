@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "sous l'eau + linéaire + amortissement + V"
+role: "Adoucissement linéaire de l'eau (V)"
 valeur: "4"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8018690"
@@ -11,7 +11,7 @@ categorie: "Autres"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Autres]]
 
-sous l'eau + linéaire + amortissement + V
+Adoucissement linéaire de l'eau (V)
 
 - Nom complet : `fSubmergedLinearDampingV`
 - Valeur dans le jeu : **4**

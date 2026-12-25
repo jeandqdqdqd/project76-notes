@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Affichage : proche + 1 + « st » + personne + distance"
+role: "Affichage, de près, statistiques : distance des personnages (n° 1)"
 valeur: "1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+812C5D8"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Affichage : proche + 1 + « st » + personne + distance
+Affichage, de près, statistiques : distance des personnages (n° 1)
 
 - Nom complet : `fNear1stPersonDistance:Display`
 - Valeur dans le jeu : **1**

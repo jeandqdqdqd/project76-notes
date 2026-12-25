@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Affichage : Pip-Boy + cible + hauteur"
+role: "Affichage, Pip-Boy : hauteur de la cible"
 valeur: "700"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+8170480"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Affichage : Pip-Boy + cible + hauteur
+Affichage, Pip-Boy : hauteur de la cible
 
 - Nom complet : `uPipboyTargetHeight:Display`
 - Valeur dans le jeu : **700**

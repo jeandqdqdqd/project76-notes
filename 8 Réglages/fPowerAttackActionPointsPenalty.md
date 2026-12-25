@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "puissance + attaque + points d'action + pénalité"
+role: "Attaque puissante : pénalité des points d'action (PA)"
 valeur: "5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8014D90"
@@ -11,7 +11,7 @@ categorie: "Armure et dégâts"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armure et dégâts]]
 
-puissance + attaque + points d'action + pénalité
+Attaque puissante : pénalité des points d'action (PA)
 
 - Nom complet : `fPowerAttackActionPointsPenalty`
 - Valeur dans le jeu : **5**

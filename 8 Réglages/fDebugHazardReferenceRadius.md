@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Test : test/débogage + danger + référence + rayon"
+role: "Tests, zones dangereuses : rayon des objets placés"
 valeur: "1000"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+803AC50"
@@ -11,7 +11,7 @@ categorie: "Technique et tests"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Technique et tests]]
 
-Test : test/débogage + danger + référence + rayon
+Tests, zones dangereuses : rayon des objets placés
 
 - Nom complet : `fDebugHazardReferenceRadius:Debug`
 - Valeur dans le jeu : **1000**

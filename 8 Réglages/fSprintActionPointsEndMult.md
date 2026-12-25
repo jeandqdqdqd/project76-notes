@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "sprint + points d'action + fin + multiplicateur"
+role: "Sprint, points d'action (PA) : multiplicateur de fin"
 valeur: "-0.02"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+801BD18"
@@ -11,7 +11,7 @@ categorie: "Joueur"
 
 Système : [[Joueur]] · Catégorie : [[Réglages - Joueur]]
 
-sprint + points d'action + fin + multiplicateur
+Sprint, points d'action (PA) : multiplicateur de fin
 
 - Nom complet : `fSprintActionPointsEndMult`
 - Valeur dans le jeu : **-0.02**

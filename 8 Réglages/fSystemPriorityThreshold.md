@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Éclairage : système + priorité + seuil"
+role: "Éclairage, gestion : seuil de priorité"
 valeur: "2"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+816E438"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Éclairage : système + priorité + seuil
+Éclairage, gestion : seuil de priorité
 
 - Nom complet : `fSystemPriorityThreshold:Enlighten`
 - Valeur dans le jeu : **2**

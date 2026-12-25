@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Plateforme : ami + gestionnaire + « backoff » + réessayer + taux/rythme"
+role: "Plateforme, alliés, gestion, attente avant un nouvel essai : rythme d'essais"
 valeur: "300"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+806BBF0"
@@ -11,7 +11,7 @@ categorie: "Réseau et serveur"
 
 Système : [[Réseau et serveur]] · Catégorie : [[Réglages - Réseau et serveur]]
 
-Plateforme : ami + gestionnaire + « backoff » + réessayer + taux/rythme
+Plateforme, alliés, gestion, attente avant un nouvel essai : rythme d'essais
 
 - Nom complet : `fFriendManagerBackoffRetryRate:Platform`
 - Valeur dans le jeu : **300**

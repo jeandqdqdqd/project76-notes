@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Affichage : « adaptative » + lumière/léger + minimum + distance + seuil"
+role: "Affichage, lumière dynamique : seuil de distance minimum"
 valeur: "2.5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8172688"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Affichage : « adaptative » + lumière/léger + minimum + distance + seuil
+Affichage, lumière dynamique : seuil de distance minimum
 
 - Nom complet : `fAdaptativeLightMinDistanceThreshold:Display`
 - Valeur dans le jeu : **2.5**

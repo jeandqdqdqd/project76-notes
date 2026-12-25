@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "arme + sang + « lifetime »"
+role: "Armes : durée du sang"
 valeur: "10"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80302B0"
@@ -11,7 +11,7 @@ categorie: "Armes"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armes]]
 
-arme + sang + « lifetime »
+Armes : durée du sang
 
 - Nom complet : `fWeaponBloodLifetime`
 - Valeur dans le jeu : **10**

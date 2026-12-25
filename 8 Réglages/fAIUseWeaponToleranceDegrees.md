@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "IA + utilisation + arme + tolérance + degrés"
+role: "PNJ, utilisation : marge d'erreur des armes, en degrés"
 valeur: "70"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFDC28"
@@ -11,7 +11,7 @@ categorie: "Armes"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armes]]
 
-IA + utilisation + arme + tolérance + degrés
+PNJ, utilisation : marge d'erreur des armes, en degrés
 
 - Nom complet : `fAIUseWeaponToleranceDegrees`
 - Valeur dans le jeu : **70**

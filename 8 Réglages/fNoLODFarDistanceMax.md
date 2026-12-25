@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Affichage : sans + détail à distance + loin + distance + maximum"
+role: "Affichage : distance maximum de loin sans détail au loin"
 valeur: "10240"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+812C578"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Affichage : sans + détail à distance + loin + distance + maximum
+Affichage : distance maximum de loin sans détail au loin
 
 - Nom complet : `fNoLODFarDistanceMax:Display`
 - Valeur dans le jeu : **10240**

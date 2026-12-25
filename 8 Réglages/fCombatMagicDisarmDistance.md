@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + magie/effets + « disarm » + distance"
+role: "Combat des PNJ, effets magiques : distance de désarmement"
 valeur: "256"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8007760"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + magie/effets + « disarm » + distance
+Combat des PNJ, effets magiques : distance de désarmement
 
 - Nom complet : `fCombatMagicDisarmDistance`
 - Valeur dans le jeu : **256**

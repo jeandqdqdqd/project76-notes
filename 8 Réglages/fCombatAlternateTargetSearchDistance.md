@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + autre + cible + recherche + distance"
+role: "Combat des PNJ, cible à part : distance de recherche"
 valeur: "512"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+800C2A0"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + autre + cible + recherche + distance
+Combat des PNJ, cible à part : distance de recherche
 
 - Nom complet : `fCombatAlternateTargetSearchDistance`
 - Valeur dans le jeu : **512**

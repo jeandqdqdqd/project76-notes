@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "verrouillage/serrure + maximum + angle"
+role: "Angle maximum de verrouillage"
 valeur: "90"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8067EE0"
@@ -11,7 +11,7 @@ categorie: "Autres"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Autres]]
 
-verrouillage/serrure + maximum + angle
+Angle maximum de verrouillage
 
 - Nom complet : `fLockMaxAngle`
 - Valeur dans le jeu : **90**

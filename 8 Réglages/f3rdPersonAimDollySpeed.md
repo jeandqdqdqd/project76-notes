@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Caméra : 3 + « rd » + personne + visée + travelling + vitesse"
+role: "Caméra, « rd », personnages, visée : vitesse de recul de la caméra (n° 3)"
 valeur: "6"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8066908"
@@ -11,7 +11,7 @@ categorie: "Caméra"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Caméra]]
 
-Caméra : 3 + « rd » + personne + visée + travelling + vitesse
+Caméra, « rd », personnages, visée : vitesse de recul de la caméra (n° 3)
 
 - Nom complet : `f3rdPersonAimDollySpeed:Camera`
 - Valeur dans le jeu : **6**

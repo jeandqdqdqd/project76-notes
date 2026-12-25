@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + changement + traitement + visage + cible + distance"
+role: "Combat des PNJ, écart, tâches de fond, visage : distance de la cible"
 valeur: "256"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8000900"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + changement + traitement + visage + cible + distance
+Combat des PNJ, écart, tâches de fond, visage : distance de la cible
 
 - Nom complet : `fCombatChangeProcessFaceTargetDistance`
 - Valeur dans le jeu : **256**

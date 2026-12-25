@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + à couvert + chemin + tir de couverture + tir/feu + silencieux + temps + limite"
+role: "Combat des PNJ, à couvert, tir de couverture, silencieux : limite de durée"
 valeur: "5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8006A80"
@@ -11,7 +11,7 @@ categorie: "Déplacement des PNJ"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - Déplacement des PNJ]]
 
-combat + à couvert + chemin + tir de couverture + tir/feu + silencieux + temps + limite
+Combat des PNJ, à couvert, tir de couverture, silencieux : limite de durée
 
 - Nom complet : `fCombatCoveredPathSuppressiveFireSuppressorTimeLimit`
 - Valeur dans le jeu : **5**

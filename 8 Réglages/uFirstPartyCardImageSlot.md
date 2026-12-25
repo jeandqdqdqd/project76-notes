@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Général : premier + « party » + carte (atout) + image + « slot »"
+role: "Général, premier, équipe, cartes d'atout, image : l'emplacement"
 valeur: "1"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+8043498"
@@ -11,7 +11,7 @@ categorie: "Joueur"
 
 Système : [[Joueur]] · Catégorie : [[Réglages - Joueur]]
 
-Général : premier + « party » + carte (atout) + image + « slot »
+Général, premier, équipe, cartes d'atout, image : l'emplacement
 
 - Nom complet : `uFirstPartyCardImageSlot:General`
 - Valeur dans le jeu : **1**

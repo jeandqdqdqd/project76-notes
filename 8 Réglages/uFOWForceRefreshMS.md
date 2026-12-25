@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "FOWorlds : « fow » + force + actualiser + millisecondes"
+role: "FOWorlds, mondes personnalisés, mise à jour : force, en millisecondes"
 valeur: "300000"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+8040C98"
@@ -11,7 +11,7 @@ categorie: "Monde et météo"
 
 Système : [[Monde et lieux]] · Catégorie : [[Réglages - Monde et météo]]
 
-FOWorlds : « fow » + force + actualiser + millisecondes
+FOWorlds, mondes personnalisés, mise à jour : force, en millisecondes
 
 - Nom complet : `uFOWForceRefreshMS:FOWorlds`
 - Valeur dans le jeu : **300000**

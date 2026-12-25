@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Mouvement en réseau : personnage + par défaut + mouvement + « simulation » + délai"
+role: "Mouvement en réseau, personnages, déplacement : délai par défaut de la simulation"
 valeur: "100"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+816A0F8"
@@ -11,7 +11,7 @@ categorie: "Réseau et serveur"
 
 Système : [[Réseau et serveur]] · Catégorie : [[Réglages - Réseau et serveur]]
 
-Mouvement en réseau : personnage + par défaut + mouvement + « simulation » + délai
+Mouvement en réseau, personnages, déplacement : délai par défaut de la simulation
 
 - Nom complet : `uActorDefaultMotionSimulationDelay:NetworkMotion`
 - Valeur dans le jeu : **100**

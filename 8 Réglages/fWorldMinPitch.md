@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Caméra : monde + minimum + inclinaison/hauteur du son"
+role: "Caméra : inclinaison minimum du monde"
 valeur: "15"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8035FB8"
@@ -11,7 +11,7 @@ categorie: "Caméra"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Caméra]]
 
-Caméra : monde + minimum + inclinaison/hauteur du son
+Caméra : inclinaison minimum du monde
 
 - Nom complet : `fWorldMinPitch:Camera`
 - Valeur dans le jeu : **15**

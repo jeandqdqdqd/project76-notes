@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Météo : test + vent + angle"
+role: "Météo, tests : angle du vent"
 valeur: "90"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFA470"
@@ -11,7 +11,7 @@ categorie: "Monde et météo"
 
 Système : [[Monde et lieux]] · Catégorie : [[Réglages - Monde et météo]]
 
-Météo : test + vent + angle
+Météo, tests : angle du vent
 
 - Nom complet : `fTestWindAngle:Weather`
 - Valeur dans le jeu : **90**

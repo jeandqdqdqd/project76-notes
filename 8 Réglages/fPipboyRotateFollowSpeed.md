@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Pip-Boy : Pip-Boy + rotation + suivre + vitesse"
+role: "Pip-Boy, rotation : vitesse de suivi"
 valeur: "1.1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+804A340"
@@ -11,7 +11,7 @@ categorie: "Interface et Pip-Boy"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Réglages - Interface et Pip-Boy]]
 
-Pip-Boy : Pip-Boy + rotation + suivre + vitesse
+Pip-Boy, rotation : vitesse de suivi
 
 - Nom complet : `fPipboyRotateFollowSpeed:Pipboy`
 - Valeur dans le jeu : **1.1**

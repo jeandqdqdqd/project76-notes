@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + à distance + arme à feu + au viseur + dernier + vu + temps"
+role: "Combat des PNJ, arme à feu : durée la dernière fois déjà vue de visée"
 valeur: "5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8001F80"
@@ -11,7 +11,7 @@ categorie: "Armes"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armes]]
 
-combat + à distance + arme à feu + au viseur + dernier + vu + temps
+Combat des PNJ, arme à feu : durée la dernière fois déjà vue de visée
 
 - Nom complet : `fCombatRangedGunSightedLastSeenTime`
 - Valeur dans le jeu : **5**

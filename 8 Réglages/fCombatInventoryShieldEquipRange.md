@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + inventaire + bouclier + équiper + portée"
+role: "Combat des PNJ, choix de l'équipement, protection : portée d'équipement"
 valeur: "256"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80083E0"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + inventaire + bouclier + équiper + portée
+Combat des PNJ, choix de l'équipement, protection : portée d'équipement
 
 - Nom complet : `fCombatInventoryShieldEquipRange`
 - Valeur dans le jeu : **256**

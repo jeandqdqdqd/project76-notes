@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "atelier + budget + catégorie + personnage"
+role: "Atelier, personnages : type de budget"
 valeur: "9"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FDEF68"
@@ -11,7 +11,7 @@ categorie: "Atelier et CAMP"
 
 Système : [[CAMP et atelier]] · Catégorie : [[Réglages - Atelier et CAMP]]
 
-atelier + budget + catégorie + personnage
+Atelier, personnages : type de budget
 
 - Nom complet : `fWorkshopBudgetCategoryActor`
 - Valeur dans le jeu : **9**

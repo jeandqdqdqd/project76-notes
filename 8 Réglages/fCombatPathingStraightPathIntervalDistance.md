@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + déplacement + droit + chemin + intervalle + distance"
+role: "Combat des PNJ, chemin, en ligne droite, chemins : distance de rythme"
 valeur: "32"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+800A6E0"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + déplacement + droit + chemin + intervalle + distance
+Combat des PNJ, chemin, en ligne droite, chemins : distance de rythme
 
 - Nom complet : `fCombatPathingStraightPathIntervalDistance`
 - Valeur dans le jeu : **32**

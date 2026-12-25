@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Caméra : « tether » + caméra + vitesse"
+role: "Caméra, distance d'attache : vitesse de la caméra"
 valeur: "5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8065CD0"
@@ -11,7 +11,7 @@ categorie: "Caméra"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Caméra]]
 
-Caméra : « tether » + caméra + vitesse
+Caméra, distance d'attache : vitesse de la caméra
 
 - Nom complet : `fTetherCamSpeed:Camera`
 - Valeur dans le jeu : **5**

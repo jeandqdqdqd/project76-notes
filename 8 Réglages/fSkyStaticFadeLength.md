@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Météo : ciel + fixe + fondu + longueur"
+role: "Météo, ciel : longueur d'atténuation immobile"
 valeur: "1000"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFA2D0"
@@ -11,7 +11,7 @@ categorie: "Monde et météo"
 
 Système : [[Monde et lieux]] · Catégorie : [[Réglages - Monde et météo]]
 
-Météo : ciel + fixe + fondu + longueur
+Météo, ciel : longueur d'atténuation immobile
 
 - Nom complet : `fSkyStaticFadeLength:Weather`
 - Valeur dans le jeu : **1000**

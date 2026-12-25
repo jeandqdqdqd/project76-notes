@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Combat : mort + force + « cleared »"
+role: "Combat, mort, suppression : force"
 valeur: "1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+805D280"
@@ -11,7 +11,7 @@ categorie: "Combat"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Combat]]
 
-Combat : mort + force + « cleared »
+Combat, mort, suppression : force
 
 - Nom complet : `fDeathForceCleared:Combat`
 - Valeur dans le jeu : **1**

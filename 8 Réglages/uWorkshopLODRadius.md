@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Atelier : atelier + détail à distance + rayon"
+role: "Atelier : rayon de détail au loin"
 valeur: "6"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+7FE0128"
@@ -11,7 +11,7 @@ categorie: "Atelier et CAMP"
 
 Système : [[CAMP et atelier]] · Catégorie : [[Réglages - Atelier et CAMP]]
 
-Atelier : atelier + détail à distance + rayon
+Atelier : rayon de détail au loin
 
 - Nom complet : `uWorkshopLODRadius:Workshop`
 - Valeur dans le jeu : **6**

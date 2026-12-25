@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Caméra : cheval + « dismount » + orientation + « correction »"
+role: "Caméra, monture (reste de Skyrim) : correction de rotation gauche-droite"
 valeur: "0.32"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80662C8"
@@ -11,7 +11,7 @@ categorie: "Caméra"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Caméra]]
 
-Caméra : cheval + « dismount » + orientation + « correction »
+Caméra, monture (reste de Skyrim) : correction de rotation gauche-droite
 
 - Nom complet : `fHorseDismountYawCorrection:Camera`
 - Valeur dans le jeu : **0.32**

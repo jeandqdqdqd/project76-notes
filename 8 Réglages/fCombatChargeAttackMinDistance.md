@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + charge + attaque + minimum + distance"
+role: "Combat des PNJ, charge : distance minimum d'attaque"
 valeur: "192"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8001060"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + charge + attaque + minimum + distance
+Combat des PNJ, charge : distance minimum d'attaque
 
 - Nom complet : `fCombatChargeAttackMinDistance`
 - Valeur dans le jeu : **192**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "« knockback » + « agil » + base"
+role: "Déséquilibre : l'agilité de base"
 valeur: "1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8012950"
@@ -11,7 +11,7 @@ categorie: "Autres"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Autres]]
 
-« knockback » + « agil » + base
+Déséquilibre : l'agilité de base
 
 - Nom complet : `fKnockbackAgilBase`
 - Valeur dans le jeu : **1**

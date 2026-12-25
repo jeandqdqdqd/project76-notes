@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "détection + couverture + vertical + décalage"
+role: "Détection, à couvert : décalage à la verticale"
 valeur: "18"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFB748"
@@ -11,7 +11,7 @@ categorie: "Discrétion et détection"
 
 Système : [[Discrétion]] · Catégorie : [[Réglages - Discrétion et détection]]
 
-détection + couverture + vertical + décalage
+Détection, à couvert : décalage à la verticale
 
 - Nom complet : `fDetectionCoverVerticalOffset`
 - Valeur dans le jeu : **18**

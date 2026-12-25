@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Paysage : « scr » + espace + erreur + seuil"
+role: "Paysage, « Scr », espace : seuil des erreurs"
 valeur: "3"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FE0D08"
@@ -11,7 +11,7 @@ categorie: "Monde et météo"
 
 Système : [[Monde et lieux]] · Catégorie : [[Réglages - Monde et météo]]
 
-Paysage : « scr » + espace + erreur + seuil
+Paysage, « Scr », espace : seuil des erreurs
 
 - Nom complet : `fScrSpaceErrorThreshold:Landscape`
 - Valeur dans le jeu : **3**

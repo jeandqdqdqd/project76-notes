@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Affichage : flou d'arrière-plan + maximum + mélange + rapport"
+role: "Affichage, flou de profondeur : coefficient maximum de transition"
 valeur: "10"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8172FA0"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Affichage : flou d'arrière-plan + maximum + mélange + rapport
+Affichage, flou de profondeur : coefficient maximum de transition
 
 - Nom complet : `fDOFMaxBlendRatio:Display`
 - Valeur dans le jeu : **10**

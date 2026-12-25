@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + à distance + contournement + minimum + mouvement + angle"
+role: "Combat des PNJ, à distance, contournement : angle minimum de déplacement"
 valeur: "15"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8003AC0"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + à distance + contournement + minimum + mouvement + angle
+Combat des PNJ, à distance, contournement : angle minimum de déplacement
 
 - Nom complet : `fCombatRangedFlankMinMovementAngle`
 - Valeur dans le jeu : **15**

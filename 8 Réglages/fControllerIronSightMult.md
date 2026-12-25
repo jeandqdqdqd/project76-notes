@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Animation : manette + mire métallique + vue/viseur + multiplicateur"
+role: "Animation, manette : multiplicateur de visée dans le viseur"
 valeur: "0.45"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8060CD8"
@@ -11,7 +11,7 @@ categorie: "Animation et physique"
 
 Système : [[Animation et physique]] · Catégorie : [[Réglages - Animation et physique]]
 
-Animation : manette + mire métallique + vue/viseur + multiplicateur
+Animation, manette : multiplicateur de visée dans le viseur
 
 - Nom complet : `fControllerIronSightMult:Animation`
 - Valeur dans le jeu : **0.45**

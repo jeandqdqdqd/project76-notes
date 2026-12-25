@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Interface : manette + curseur + vitesse"
+role: "Interface, manette : vitesse du curseur"
 valeur: "1400"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+81327B0"
@@ -11,7 +11,7 @@ categorie: "Interface et Pip-Boy"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Réglages - Interface et Pip-Boy]]
 
-Interface : manette + curseur + vitesse
+Interface, manette : vitesse du curseur
 
 - Nom complet : `fGamepadCursorSpeed:Interface`
 - Valeur dans le jeu : **1400**

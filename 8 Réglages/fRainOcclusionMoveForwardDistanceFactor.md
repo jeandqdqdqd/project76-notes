@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Affichage : pluie + objet caché + déplacer + avant + distance + facteur"
+role: "Affichage, pluie, masquage, déplacement, vers l'avant : coefficient de distance"
 valeur: "0.25"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+816F338"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Affichage : pluie + objet caché + déplacer + avant + distance + facteur
+Affichage, pluie, masquage, déplacement, vers l'avant : coefficient de distance
 
 - Nom complet : `fRainOcclusionMoveForwardDistanceFactor:Display`
 - Valeur dans le jeu : **0.25**

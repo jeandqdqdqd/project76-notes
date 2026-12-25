@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "affichage + portée + maximum + multiplicateur"
+role: "Décalage : multiplicateur de portée maximum"
 valeur: "0.0468"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8013B90"
@@ -11,7 +11,7 @@ categorie: "Autres"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Autres]]
 
-affichage + portée + maximum + multiplicateur
+Décalage : multiplicateur de portée maximum
 
 - Nom complet : `fDispRangeMaxRangeMult`
 - Valeur dans le jeu : **0.0468**

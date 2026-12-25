@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "« radial » + menu + zone morte"
+role: "Zone morte des menus en cercle"
 valeur: "0.25"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80279E0"
@@ -11,7 +11,7 @@ categorie: "Interface et Pip-Boy"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Réglages - Interface et Pip-Boy]]
 
-« radial » + menu + zone morte
+Zone morte des menus en cercle
 
 - Nom complet : `fRadialMenuDeadzone`
 - Valeur dans le jeu : **0.25**

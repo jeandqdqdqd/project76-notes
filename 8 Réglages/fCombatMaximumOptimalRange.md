@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + maximum + idéal + portée"
+role: "Combat des PNJ : portée idéale maximum"
 valeur: "4096"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80004A0"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + maximum + idéal + portée
+Combat des PNJ : portée idéale maximum
 
 - Nom complet : `fCombatMaximumOptimalRange`
 - Valeur dans le jeu : **4096**

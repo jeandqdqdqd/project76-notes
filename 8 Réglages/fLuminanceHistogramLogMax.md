@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Affichage : luminosité + « histogram » + journal + maximum"
+role: "Affichage, mesure de luminosité, journal technique : luminosité maximum"
 valeur: "16"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+81727C8"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Affichage : luminosité + « histogram » + journal + maximum
+Affichage, mesure de luminosité, journal technique : luminosité maximum
 
 - Nom complet : `fLuminanceHistogramLogMax:Display`
 - Valeur dans le jeu : **16**

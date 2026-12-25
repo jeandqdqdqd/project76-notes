@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "détection + événement + lumière/léger + niveau + extérieur"
+role: "Détection, événements, en extérieur : niveau de la lumière"
 valeur: "100"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+7FFB3E8"
@@ -11,7 +11,7 @@ categorie: "Discrétion et détection"
 
 Système : [[Discrétion]] · Catégorie : [[Réglages - Discrétion et détection]]
 
-détection + événement + lumière/léger + niveau + extérieur
+Détection, événements, en extérieur : niveau de la lumière
 
 - Nom complet : `iDetectEventLightLevelExterior`
 - Valeur dans le jeu : **100**

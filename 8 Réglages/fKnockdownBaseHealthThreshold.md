@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "mise à terre + base + vie + seuil"
+role: "Déséquilibre : seuil de base de la vie"
 valeur: "75"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8012F50"
@@ -11,7 +11,7 @@ categorie: "Armure et dégâts"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armure et dégâts]]
 
-mise à terre + base + vie + seuil
+Déséquilibre : seuil de base de la vie
 
 - Nom complet : `fKnockdownBaseHealthThreshold`
 - Valeur dans le jeu : **75**

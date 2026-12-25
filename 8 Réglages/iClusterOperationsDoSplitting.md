@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Affichage : groupe + opérations + « do » + « splitting »"
+role: "Affichage, groupe, opérations, réalisation : la séparation"
 valeur: "0"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+8173E40"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Affichage : groupe + opérations + « do » + « splitting »
+Affichage, groupe, opérations, réalisation : la séparation
 
 - Nom complet : `iClusterOperationsDoSplitting:Display`
 - Valeur dans le jeu : **0**

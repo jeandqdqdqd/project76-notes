@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + « bound » + arme + dégâts par seconde + bonus"
+role: "Combat des PNJ, limite, armes : bonus des dégâts par seconde"
 valeur: "100000"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8013270"
@@ -11,7 +11,7 @@ categorie: "Armes"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armes]]
 
-combat + « bound » + arme + dégâts par seconde + bonus
+Combat des PNJ, limite, armes : bonus des dégâts par seconde
 
 - Nom complet : `fCombatBoundWeaponDPSBonus`
 - Valeur dans le jeu : **100000**

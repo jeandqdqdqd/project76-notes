@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "jetpack + « thrust » + « sustained »"
+role: "Jetpack : poussée continu"
 valeur: "85"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FDA168"
@@ -11,7 +11,7 @@ categorie: "Autres"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Autres]]
 
-jetpack + « thrust » + « sustained »
+Jetpack : poussée continu
 
 - Nom complet : `fJetpackThrustSustained`
 - Valeur dans le jeu : **85**

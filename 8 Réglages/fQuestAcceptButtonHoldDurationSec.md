@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "quête + accepter + bouton + maintenir + durée + secondes"
+role: "Quêtes, acceptation, touches : durée de maintien, en secondes"
 valeur: "2"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8022BC0"
@@ -11,7 +11,7 @@ categorie: "Dialogues et quêtes"
 
 Système : [[Quêtes et dialogues]] · Catégorie : [[Réglages - Dialogues et quêtes]]
 
-quête + accepter + bouton + maintenir + durée + secondes
+Quêtes, acceptation, touches : durée de maintien, en secondes
 
 - Nom complet : `fQuestAcceptButtonHoldDurationSec`
 - Valeur dans le jeu : **2**

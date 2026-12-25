@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + acquisition + objet + désarmé + temps"
+role: "Combat des PNJ, ramassage d'un objet : durée de désarmement"
 valeur: "30"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+800AF20"
@@ -11,7 +11,7 @@ categorie: "Combat"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Combat]]
 
-combat + acquisition + objet + désarmé + temps
+Combat des PNJ, ramassage d'un objet : durée de désarmement
 
 - Nom complet : `fCombatAcquireObjectDisarmedTime`
 - Valeur dans le jeu : **30**

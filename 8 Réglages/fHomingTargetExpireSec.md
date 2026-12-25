@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "« homing » + cible + expiration + secondes"
+role: "« Homing » : délai avant abandon de la cible, en secondes"
 valeur: "5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80101B0"
@@ -11,7 +11,7 @@ categorie: "Autres"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Autres]]
 
-« homing » + cible + expiration + secondes
+« Homing » : délai avant abandon de la cible, en secondes
 
 - Nom complet : `fHomingTargetExpireSec`
 - Valeur dans le jeu : **5**

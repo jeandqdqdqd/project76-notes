@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + couverture + escalade + hauteur + écart + « above »"
+role: "Combat des PNJ, à couvert, escalade : écart de hauteur"
 valeur: "64"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80051A0"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + couverture + escalade + hauteur + écart + « above »
+Combat des PNJ, à couvert, escalade : écart de hauteur
 
 - Nom complet : `fCombatCoverMantleHeightDeltaAbove`
 - Valeur dans le jeu : **64**

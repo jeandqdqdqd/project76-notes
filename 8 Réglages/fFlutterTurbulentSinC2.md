@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Arbres : battement + « turbulent » + « sin » + C + 2"
+role: "Arbres, tissus, remous : « Sin » (n° 2) (C)"
 valeur: "0"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+802C3B0"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Arbres : battement + « turbulent » + « sin » + C + 2
+Arbres, tissus, remous : « Sin » (n° 2) (C)
 
 - Nom complet : `fFlutterTurbulentSinC2:Trees`
 - Valeur dans le jeu : **0**

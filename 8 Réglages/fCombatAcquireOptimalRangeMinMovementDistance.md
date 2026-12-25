@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + acquisition + idéal + portée + minimum + mouvement + distance"
+role: "Combat des PNJ, acquisition, portée idéale : distance minimum de déplacement"
 valeur: "256"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80036C0"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + acquisition + idéal + portée + minimum + mouvement + distance
+Combat des PNJ, acquisition, portée idéale : distance minimum de déplacement
 
 - Nom complet : `fCombatAcquireOptimalRangeMinMovementDistance`
 - Valeur dans le jeu : **256**

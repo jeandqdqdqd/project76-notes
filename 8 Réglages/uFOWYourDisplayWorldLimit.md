@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "FOWorlds : « fow » + « your » + affichage + monde + limite"
+role: "FOWorlds, mondes personnalisés, joueur, affichage : limite du monde"
 valeur: "10"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+8040C78"
@@ -11,7 +11,7 @@ categorie: "Monde et météo"
 
 Système : [[Monde et lieux]] · Catégorie : [[Réglages - Monde et météo]]
 
-FOWorlds : « fow » + « your » + affichage + monde + limite
+FOWorlds, mondes personnalisés, joueur, affichage : limite du monde
 
 - Nom complet : `uFOWYourDisplayWorldLimit:FOWorlds`
 - Valeur dans le jeu : **10**

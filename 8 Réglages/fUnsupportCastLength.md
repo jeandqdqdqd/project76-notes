@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Physique : « unsupport » + lancer + longueur"
+role: "Physique, « Unsupport » : longueur de lancement"
 valeur: "1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+81275B8"
@@ -11,7 +11,7 @@ categorie: "Animation et physique"
 
 Système : [[Animation et physique]] · Catégorie : [[Réglages - Animation et physique]]
 
-Physique : « unsupport » + lancer + longueur
+Physique, « Unsupport » : longueur de lancement
 
 - Nom complet : `fUnsupportCastLength:HAVOK`
 - Valeur dans le jeu : **1**

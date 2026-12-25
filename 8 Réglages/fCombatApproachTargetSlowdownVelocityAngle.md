@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + approche + cible + ralentissement + vitesse + angle"
+role: "Combat des PNJ, approche, cible, ralentissement : angle de vitesse"
 valeur: "45"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+800A8C0"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + approche + cible + ralentissement + vitesse + angle
+Combat des PNJ, approche, cible, ralentissement : angle de vitesse
 
 - Nom complet : `fCombatApproachTargetSlowdownVelocityAngle`
 - Valeur dans le jeu : **45**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "I + combat + charge/ruée + recalcul du chemin + seuil + « go » + « direct »"
+role: "Combat des PNJ, charge, départ : seuil directe des chemins"
 valeur: "3"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+8004580"
@@ -11,7 +11,7 @@ categorie: "Combat"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Combat]]
 
-I + combat + charge/ruée + recalcul du chemin + seuil + « go » + « direct »
+Combat des PNJ, charge, départ : seuil directe des chemins
 
 - Nom complet : `uiCombatChargingRepathThresholdGoDirect`
 - Valeur dans le jeu : **3**

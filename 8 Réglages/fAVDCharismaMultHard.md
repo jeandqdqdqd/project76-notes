@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "valeur du personnage + charisme + multiplicateur + dur"
+role: "Statistiques calculées : multiplicateur strict du charisme"
 valeur: "15"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFC348"
@@ -11,7 +11,7 @@ categorie: "Joueur"
 
 Système : [[Joueur]] · Catégorie : [[Réglages - Joueur]]
 
-valeur du personnage + charisme + multiplicateur + dur
+Statistiques calculées : multiplicateur strict du charisme
 
 - Nom complet : `fAVDCharismaMultHard`
 - Valeur dans le jeu : **15**

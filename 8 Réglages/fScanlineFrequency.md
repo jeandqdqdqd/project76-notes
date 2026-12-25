@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Pip-Boy : « scanline » + fréquence"
+role: "Pip-Boy : rythme de balayage"
 valeur: "200"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+804A320"
@@ -11,7 +11,7 @@ categorie: "Interface et Pip-Boy"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Réglages - Interface et Pip-Boy]]
 
-Pip-Boy : « scanline » + fréquence
+Pip-Boy : rythme de balayage
 
 - Nom complet : `fScanlineFrequency:Pipboy`
 - Valeur dans le jeu : **200**

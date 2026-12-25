@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Caméra : établi + caméra + inclinaison/hauteur du son"
+role: "Caméra, atelier : inclinaison de la caméra"
 valeur: "0.5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8065E28"
@@ -11,7 +11,7 @@ categorie: "Caméra"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Caméra]]
 
-Caméra : établi + caméra + inclinaison/hauteur du son
+Caméra, atelier : inclinaison de la caméra
 
 - Nom complet : `fWorkbenchCameraPitch:Camera`
 - Valeur dans le jeu : **0.5**

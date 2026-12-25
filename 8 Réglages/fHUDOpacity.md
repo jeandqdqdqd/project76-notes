@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "affichage tête haute + opacité"
+role: "Affichage en jeu : opacité"
 valeur: "1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8042F30"
@@ -11,7 +11,7 @@ categorie: "Interface et Pip-Boy"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Réglages - Interface et Pip-Boy]]
 
-affichage tête haute + opacité
+Affichage en jeu : opacité
 
 - Nom complet : `fHUDOpacity`
 - Valeur dans le jeu : **1**

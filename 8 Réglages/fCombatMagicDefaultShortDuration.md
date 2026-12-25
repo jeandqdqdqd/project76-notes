@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + magie/effets + par défaut + court + durée"
+role: "Combat des PNJ, effets magiques : durée courte par défaut"
 valeur: "15"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8007280"
@@ -11,7 +11,7 @@ categorie: "Combat"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Combat]]
 
-combat + magie/effets + par défaut + court + durée
+Combat des PNJ, effets magiques : durée courte par défaut
 
 - Nom complet : `fCombatMagicDefaultShortDuration`
 - Valeur dans le jeu : **15**

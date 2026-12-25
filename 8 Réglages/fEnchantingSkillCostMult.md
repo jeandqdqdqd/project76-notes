@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "enchantement + compétence + coût + multiplicateur"
+role: "Enchantement, compétences : multiplicateur de prix"
 valeur: "3"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+801BB78"
@@ -11,7 +11,7 @@ categorie: "Fabrication et objets"
 
 Système : [[Inventaire et objets]] · Catégorie : [[Réglages - Fabrication et objets]]
 
-enchantement + compétence + coût + multiplicateur
+Enchantement, compétences : multiplicateur de prix
 
 - Nom complet : `fEnchantingSkillCostMult`
 - Valeur dans le jeu : **3**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "« decorate » + coût"
+role: "Prix de la décoration"
 valeur: "1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FDE4A0"
@@ -11,7 +11,7 @@ categorie: "Autres"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Autres]]
 
-« decorate » + coût
+Prix de la décoration
 
 - Nom complet : `fDecorateCost`
 - Valeur dans le jeu : **1**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "détection + ligne de vue + distance + angle"
+role: "Détection, ligne de vue : angle de distance"
 valeur: "45"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFB6C8"
@@ -11,7 +11,7 @@ categorie: "Discrétion et détection"
 
 Système : [[Discrétion]] · Catégorie : [[Réglages - Discrétion et détection]]
 
-détection + ligne de vue + distance + angle
+Détection, ligne de vue : angle de distance
 
 - Nom complet : `fDetectionLOSDistanceAngle`
 - Valeur dans le jeu : **45**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Général : par défaut + courbe + couleur + G"
+role: "Général : couleur par défaut de la courbe du chemin, part de vert"
 valeur: "0.1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FE20E8"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Général : par défaut + courbe + couleur + G
+Général : couleur par défaut de la courbe du chemin, part de vert
 
 - Nom complet : `fDefaultSplineColorG:General`
 - Valeur dans le jeu : **0.1**

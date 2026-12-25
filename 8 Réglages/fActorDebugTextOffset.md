@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Mouvement en réseau : personnage + test/débogage + texte + décalage"
+role: "Mouvement en réseau, personnages, tests : décalage du texte"
 valeur: "100"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+804F640"
@@ -11,7 +11,7 @@ categorie: "Réseau et serveur"
 
 Système : [[Réseau et serveur]] · Catégorie : [[Réglages - Réseau et serveur]]
 
-Mouvement en réseau : personnage + test/débogage + texte + décalage
+Mouvement en réseau, personnages, tests : décalage du texte
 
 - Nom complet : `fActorDebugTextOffset:NetworkMotion`
 - Valeur dans le jeu : **100**

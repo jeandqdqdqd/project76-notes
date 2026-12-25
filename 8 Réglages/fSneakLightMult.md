@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "discrétion + lumière/léger + multiplicateur"
+role: "Discrétion : multiplicateur de la lumière"
 valeur: "0.33"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFADC8"
@@ -11,7 +11,7 @@ categorie: "Discrétion et détection"
 
 Système : [[Discrétion]] · Catégorie : [[Réglages - Discrétion et détection]]
 
-discrétion + lumière/léger + multiplicateur
+Discrétion : multiplicateur de la lumière
 
 - Nom complet : `fSneakLightMult`
 - Valeur dans le jeu : **0.33**

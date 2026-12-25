@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "rapide + marche + interpolation + entre + et + course"
+role: "Marche rapide : transition douce entre marche et course"
 valeur: "0.1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFD8E8"
@@ -11,7 +11,7 @@ categorie: "Joueur"
 
 Système : [[Joueur]] · Catégorie : [[Réglages - Joueur]]
 
-rapide + marche + interpolation + entre + et + course
+Marche rapide : transition douce entre marche et course
 
 - Nom complet : `fFastWalkInterpolationBetweenWalkAndRun`
 - Valeur dans le jeu : **0.1**

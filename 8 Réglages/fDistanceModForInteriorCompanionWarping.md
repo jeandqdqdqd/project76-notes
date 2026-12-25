@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Chemins des PNJ : distance + modification + pour + intérieur + compagnon + téléportation"
+role: "Chemins des PNJ, compagnons, voyage : correction de distance pour en intérieur"
 valeur: "0.5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8035408"
@@ -11,7 +11,7 @@ categorie: "Déplacement des PNJ"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - Déplacement des PNJ]]
 
-Chemins des PNJ : distance + modification + pour + intérieur + compagnon + téléportation
+Chemins des PNJ, compagnons, voyage : correction de distance pour en intérieur
 
 - Nom complet : `fDistanceModForInteriorCompanionWarping:Pathfinding`
 - Valeur dans le jeu : **0.5**

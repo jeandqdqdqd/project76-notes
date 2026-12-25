@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + groupe + mise à jour + temps"
+role: "Combat des PNJ, groupe : durée de mise à jour"
 valeur: "1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8000AA0"
@@ -11,7 +11,7 @@ categorie: "Combat"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Combat]]
 
-combat + groupe + mise à jour + temps
+Combat des PNJ, groupe : durée de mise à jour
 
 - Nom complet : `fCombatGroupUpdateTime`
 - Valeur dans le jeu : **1**

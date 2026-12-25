@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Terrain : caméra + « above » + maximum + hauteur + seuil"
+role: "Terrain, caméra : seuil de hauteur maximum"
 valeur: "2048"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80319A8"
@@ -11,7 +11,7 @@ categorie: "Monde et météo"
 
 Système : [[Monde et lieux]] · Catégorie : [[Réglages - Monde et météo]]
 
-Terrain : caméra + « above » + maximum + hauteur + seuil
+Terrain, caméra : seuil de hauteur maximum
 
 - Nom complet : `fCameraAboveMaxHeightThreshold:TerrainManager`
 - Valeur dans le jeu : **2048**

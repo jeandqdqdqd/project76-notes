@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Caméra : spectateur + caméra + minimum + angle"
+role: "Caméra, mode spectateur : angle minimum de la caméra"
 valeur: "15"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8035D48"
@@ -11,7 +11,7 @@ categorie: "Caméra"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Caméra]]
 
-Caméra : spectateur + caméra + minimum + angle
+Caméra, mode spectateur : angle minimum de la caméra
 
 - Nom complet : `fSpectatorCameraMinAngle:Camera`
 - Valeur dans le jeu : **15**

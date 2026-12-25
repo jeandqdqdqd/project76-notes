@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + attaque + quand + « incapacitated » + temps + limite"
+role: "Combat des PNJ, attaque : limite de durée pendant état à terre"
 valeur: "1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8001000"
@@ -11,7 +11,7 @@ categorie: "Combat"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Combat]]
 
-combat + attaque + quand + « incapacitated » + temps + limite
+Combat des PNJ, attaque : limite de durée pendant état à terre
 
 - Nom complet : `fCombatAttackWhenIncapacitatedTimeLimit`
 - Valeur dans le jeu : **1**

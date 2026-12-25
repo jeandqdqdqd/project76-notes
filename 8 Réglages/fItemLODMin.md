@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Détail à distance : objet + détail à distance + minimum"
+role: "Détail à distance, objets : détail au loin minimum"
 valeur: "2.5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8042C50"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Détail à distance : objet + détail à distance + minimum
+Détail à distance, objets : détail au loin minimum
 
 - Nom complet : `fItemLODMin:LOD`
 - Valeur dans le jeu : **2.5**

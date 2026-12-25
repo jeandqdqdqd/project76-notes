@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "par défaut + œil + niveau"
+role: "Niveau par défaut des yeux"
 valeur: "118"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8021E00"
@@ -11,7 +11,7 @@ categorie: "Joueur"
 
 Système : [[Joueur]] · Catégorie : [[Réglages - Joueur]]
 
-par défaut + œil + niveau
+Niveau par défaut des yeux
 
 - Nom complet : `fDefaultEyeLevel`
 - Valeur dans le jeu : **118**

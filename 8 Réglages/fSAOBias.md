@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Affichage : « sao » + biais"
+role: "Affichage : petit décalage de l'ombre douce"
 valeur: "0.6"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+81712B0"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Affichage : « sao » + biais
+Affichage : petit décalage de l'ombre douce
 
 - Nom complet : `fSAOBias:Display`
 - Valeur dans le jeu : **0.6**

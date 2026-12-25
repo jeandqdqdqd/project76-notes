@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "« reverse » + direction + seuil"
+role: "Vers l'arrière : seuil de direction"
 valeur: "0.3"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+805FC60"
@@ -11,7 +11,7 @@ categorie: "Autres"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Autres]]
 
-« reverse » + direction + seuil
+Vers l'arrière : seuil de direction
 
 - Nom complet : `fReverseDirThreshold`
 - Valeur dans le jeu : **0.3**

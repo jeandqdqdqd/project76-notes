@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Affichage : « ib » + objectif + reflets + « lrange »"
+role: "Affichage, « IB », éblouissement : « Lrange »"
 valeur: "1.2"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8174298"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Affichage : « ib » + objectif + reflets + « lrange »
+Affichage, « IB », éblouissement : « Lrange »
 
 - Nom complet : `fIBLensFlaresLrange:Display`
 - Valeur dans le jeu : **1.2**

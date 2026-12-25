@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "magie/effets + double + lancer + coût + multiplicateur"
+role: "Effets magiques, lancement double : multiplicateur de prix"
 valeur: "2.8"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+801E1F8"
@@ -11,7 +11,7 @@ categorie: "Magie, chimie et effets"
 
 Système : [[Perks, magie et effets]] · Catégorie : [[Réglages - Magie, chimie et effets]]
 
-magie/effets + double + lancer + coût + multiplicateur
+Effets magiques, lancement double : multiplicateur de prix
 
 - Nom complet : `fMagicDualCastingCostMult`
 - Valeur dans le jeu : **2.8**

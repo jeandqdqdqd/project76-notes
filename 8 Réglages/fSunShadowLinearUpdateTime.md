@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Affichage : soleil + ombre + linéaire + mise à jour + temps"
+role: "Affichage, soleil, ombres : durée de mise à jour linéaire"
 valeur: "1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8171B90"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Affichage : soleil + ombre + linéaire + mise à jour + temps
+Affichage, soleil, ombres : durée de mise à jour linéaire
 
 - Nom complet : `fSunShadowLinearUpdateTime:Display`
 - Valeur dans le jeu : **1**

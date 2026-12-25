@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "« barter » + « buy » + maximum"
+role: "Commerce : achat et vente maximum"
 valeur: "0.75"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFC448"
@@ -11,7 +11,7 @@ categorie: "Fabrication et objets"
 
 Système : [[Inventaire et objets]] · Catégorie : [[Réglages - Fabrication et objets]]
 
-« barter » + « buy » + maximum
+Commerce : achat et vente maximum
 
 - Nom complet : `fBarterBuyMax`
 - Valeur dans le jeu : **0.75**

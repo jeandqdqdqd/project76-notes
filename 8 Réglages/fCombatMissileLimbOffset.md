@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + « missile » + membre + décalage"
+role: "Combat des PNJ, projectiles : décalage des membres"
 valeur: "4"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+800F690"
@@ -11,7 +11,7 @@ categorie: "Combat"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Combat]]
 
-combat + « missile » + membre + décalage
+Combat des PNJ, projectiles : décalage des membres
 
 - Nom complet : `fCombatMissileLimbOffset`
 - Valeur dans le jeu : **4**

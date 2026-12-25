@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Caméra : « vertibird » + caméra libre + mode + minimum + distance"
+role: "Caméra, Vertibird, inactivité du joueur : distance minimum de mode"
 valeur: "975"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80665E8"
@@ -11,7 +11,7 @@ categorie: "Caméra"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Caméra]]
 
-Caméra : « vertibird » + caméra libre + mode + minimum + distance
+Caméra, Vertibird, inactivité du joueur : distance minimum de mode
 
 - Nom complet : `fVertibirdVanityModeMinDist:Camera`
 - Valeur dans le jeu : **975**

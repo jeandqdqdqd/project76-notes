@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "maximum + « tagged » + pour + recherche + composants"
+role: "Mots-clés pour recherche : les composants maximum"
 valeur: "50"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+8022C60"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-maximum + « tagged » + pour + recherche + composants
+Mots-clés pour recherche : les composants maximum
 
 - Nom complet : `uMaxTaggedForSearchComponents`
 - Valeur dans le jeu : **50**

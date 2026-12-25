@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Animation : meuble + animation + début + délai dépassé"
+role: "Animation, meubles, animations : délai avant abandon de début"
 valeur: "10"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+805D470"
@@ -11,7 +11,7 @@ categorie: "Animation et physique"
 
 Système : [[Animation et physique]] · Catégorie : [[Réglages - Animation et physique]]
 
-Animation : meuble + animation + début + délai dépassé
+Animation, meubles, animations : délai avant abandon de début
 
 - Nom complet : `fFurnitureAnimationStartTimeout:Animation`
 - Valeur dans le jeu : **10**

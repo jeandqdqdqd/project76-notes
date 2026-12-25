@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "réparation + compétence + maximum"
+role: "Usure et réparation : les compétences maximum"
 valeur: "10"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8018310"
@@ -11,7 +11,7 @@ categorie: "Fabrication et objets"
 
 Système : [[Inventaire et objets]] · Catégorie : [[Réglages - Fabrication et objets]]
 
-réparation + compétence + maximum
+Usure et réparation : les compétences maximum
 
 - Nom complet : `fRepairSkillMax`
 - Valeur dans le jeu : **10**

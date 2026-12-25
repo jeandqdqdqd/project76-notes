@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + couverture + contournement + membre + nombre"
+role: "Combat des PNJ, à couvert, contournement : nombre des membres du groupe"
 valeur: "2"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+8006300"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + couverture + contournement + membre + nombre
+Combat des PNJ, à couvert, contournement : nombre des membres du groupe
 
 - Nom complet : `iCombatCoverFlankMemberCount`
 - Valeur dans le jeu : **2**

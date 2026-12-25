@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Affichage : par défaut + monde + champ de vision"
+role: "Affichage : champ de vision par défaut du monde"
 valeur: "80"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+812C5F8"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Affichage : par défaut + monde + champ de vision
+Affichage : champ de vision par défaut du monde
 
 - Nom complet : `fDefaultWorldFOV:Display`
 - Valeur dans le jeu : **80**

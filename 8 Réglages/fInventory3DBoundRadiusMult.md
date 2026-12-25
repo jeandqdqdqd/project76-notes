@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Interface : inventaire + 3 + D + « bound » + rayon + multiplicateur"
+role: "Interface, inventaire, limite : multiplicateur de rayon (n° 3) (D)"
 valeur: "0.01"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8067AF8"
@@ -11,7 +11,7 @@ categorie: "Interface et Pip-Boy"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Réglages - Interface et Pip-Boy]]
 
-Interface : inventaire + 3 + D + « bound » + rayon + multiplicateur
+Interface, inventaire, limite : multiplicateur de rayon (n° 3) (D)
 
 - Nom complet : `fInventory3DBoundRadiusMult:Interface`
 - Valeur dans le jeu : **0.01**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + contournement + distraire + mise à jour + distance"
+role: "Combat des PNJ, contournement, distraction : distance de mise à jour"
 valeur: "256"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80041C0"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + contournement + distraire + mise à jour + distance
+Combat des PNJ, contournement, distraction : distance de mise à jour
 
 - Nom complet : `fCombatFlankingDistractUpdateDistance`
 - Valeur dans le jeu : **256**

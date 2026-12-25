@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "projectile + ligne de vue + force + multiplicateur"
+role: "Projectiles, ligne de vue : multiplicateur de force"
 valeur: "0.75"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+800F550"
@@ -11,7 +11,7 @@ categorie: "Armes"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armes]]
 
-projectile + ligne de vue + force + multiplicateur
+Projectiles, ligne de vue : multiplicateur de force
 
 - Nom complet : `fProjectileLOSForceMult`
 - Valeur dans le jeu : **0.75**

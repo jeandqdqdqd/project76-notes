@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "IA + tête + suivi + rester + dans + décalage + maximum"
+role: "PNJ, regard qui suit une cible : maintien dans décalage maximum"
 valeur: "2"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFD2C8"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-IA + tête + suivi + rester + dans + décalage + maximum
+PNJ, regard qui suit une cible : maintien dans décalage maximum
 
 - Nom complet : `fAIHeadTrackStayInOffsetMax`
 - Valeur dans le jeu : **2**

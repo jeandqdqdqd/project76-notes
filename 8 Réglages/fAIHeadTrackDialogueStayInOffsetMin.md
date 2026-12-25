@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "IA + tête + suivi + dialogue + rester + dans + décalage + minimum"
+role: "PNJ, regard qui suit une cible, dialogues : maintien dans décalage minimum"
 valeur: "1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFD368"
@@ -11,7 +11,7 @@ categorie: "Dialogues et quêtes"
 
 Système : [[Quêtes et dialogues]] · Catégorie : [[Réglages - Dialogues et quêtes]]
 
-IA + tête + suivi + dialogue + rester + dans + décalage + minimum
+PNJ, regard qui suit une cible, dialogues : maintien dans décalage minimum
 
 - Nom complet : `fAIHeadTrackDialogueStayInOffsetMin`
 - Valeur dans le jeu : **1**

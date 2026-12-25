@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + recherche + vérification + interruption + délai + temps"
+role: "Combat des PNJ, recherche de la cible, vérification, interruption : durée de délai"
 valeur: "0.5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8009B20"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + recherche + vérification + interruption + délai + temps
+Combat des PNJ, recherche de la cible, vérification, interruption : durée de délai
 
 - Nom complet : `fCombatSearchCheckInterruptDelayTime`
 - Valeur dans le jeu : **0.5**

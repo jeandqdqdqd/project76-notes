@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Atelier : atelier + minimum + « bound » + hauteur"
+role: "Atelier : hauteur minimum de limite"
 valeur: "32"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FE0358"
@@ -11,7 +11,7 @@ categorie: "Atelier et CAMP"
 
 Système : [[CAMP et atelier]] · Catégorie : [[Réglages - Atelier et CAMP]]
 
-Atelier : atelier + minimum + « bound » + hauteur
+Atelier : hauteur minimum de limite
 
 - Nom complet : `fWorkshopMinimumBoundHeight:Workshop`
 - Valeur dans le jeu : **32**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + déplacement + téléportation + coût"
+role: "Combat des PNJ, chemin : prix de voyage"
 valeur: "384"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+800AD80"
@@ -11,7 +11,7 @@ categorie: "Combat"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Combat]]
 
-combat + déplacement + téléportation + coût
+Combat des PNJ, chemin : prix de voyage
 
 - Nom complet : `fCombatPathingTeleportCost`
 - Valeur dans le jeu : **384**

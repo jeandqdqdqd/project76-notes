@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "butin + « joy » + épique + « collection » + niveau + autorisé + « below »"
+role: "Butin, manette, rare : niveau permis du groupe"
 valeur: "8"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+7FD0360"
@@ -11,7 +11,7 @@ categorie: "Fabrication et objets"
 
 Système : [[Inventaire et objets]] · Catégorie : [[Réglages - Fabrication et objets]]
 
-butin + « joy » + épique + « collection » + niveau + autorisé + « below »
+Butin, manette, rare : niveau permis du groupe
 
 - Nom complet : `iLootJoyEpicCollectionLevelsAllowedBelow`
 - Valeur dans le jeu : **8**

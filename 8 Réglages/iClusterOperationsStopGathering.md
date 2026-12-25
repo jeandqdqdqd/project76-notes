@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Affichage : groupe + opérations + arrêt + « gathering »"
+role: "Affichage, groupe, opérations, fin : « Gathering »"
 valeur: "0"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+8173DA0"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Affichage : groupe + opérations + arrêt + « gathering »
+Affichage, groupe, opérations, fin : « Gathering »
 
 - Nom complet : `iClusterOperationsStopGathering:Display`
 - Valeur dans le jeu : **0**

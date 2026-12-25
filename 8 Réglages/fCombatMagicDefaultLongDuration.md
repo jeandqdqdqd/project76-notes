@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + magie/effets + par défaut + long + durée"
+role: "Combat des PNJ, effets magiques : durée longue par défaut"
 valeur: "30"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8007260"
@@ -11,7 +11,7 @@ categorie: "Combat"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Combat]]
 
-combat + magie/effets + par défaut + long + durée
+Combat des PNJ, effets magiques : durée longue par défaut
 
 - Nom complet : `fCombatMagicDefaultLongDuration`
 - Valeur dans le jeu : **30**

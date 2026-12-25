@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "physique + dégâts + 1"
+role: "Physique : dégâts (n° 1)"
 valeur: "1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8011D90"
@@ -11,7 +11,7 @@ categorie: "Armure et dégâts"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armure et dégâts]]
 
-physique + dégâts + 1
+Physique : dégâts (n° 1)
 
 - Nom complet : `fPhysicsDamage1Damage`
 - Valeur dans le jeu : **1**

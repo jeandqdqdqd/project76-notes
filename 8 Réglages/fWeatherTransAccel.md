@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "météo + « trans » + accélération"
+role: "Météo : accélération de « Trans »"
 valeur: "16"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFA090"
@@ -11,7 +11,7 @@ categorie: "Monde et météo"
 
 Système : [[Monde et lieux]] · Catégorie : [[Réglages - Monde et météo]]
 
-météo + « trans » + accélération
+Météo : accélération de « Trans »
 
 - Nom complet : `fWeatherTransAccel`
 - Valeur dans le jeu : **16**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "SSLR : « sslr » + intensité"
+role: "SSLR : intensité des reflets"
 valeur: "1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8171750"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-SSLR : « sslr » + intensité
+SSLR : intensité des reflets
 
 - Nom complet : `fSSLRIntensity:SSLR`
 - Valeur dans le jeu : **1**

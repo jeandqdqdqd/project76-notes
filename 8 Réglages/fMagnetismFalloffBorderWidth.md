@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Combat : aide à la visée + atténuation + bordure + largeur"
+role: "Combat, aide à la visée, atténuation : largeur du bord"
 valeur: "100"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+805E9C8"
@@ -11,7 +11,7 @@ categorie: "Combat"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Combat]]
 
-Combat : aide à la visée + atténuation + bordure + largeur
+Combat, aide à la visée, atténuation : largeur du bord
 
 - Nom complet : `fMagnetismFalloffBorderWidth:Combat`
 - Valeur dans le jeu : **100**

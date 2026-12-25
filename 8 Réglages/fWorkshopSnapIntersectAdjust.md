@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Atelier : atelier + accrochage + « intersect » + ajustement"
+role: "Atelier, alignement : correction de chevauchement"
 valeur: "4"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FDECB8"
@@ -11,7 +11,7 @@ categorie: "Atelier et CAMP"
 
 Système : [[CAMP et atelier]] · Catégorie : [[Réglages - Atelier et CAMP]]
 
-Atelier : atelier + accrochage + « intersect » + ajustement
+Atelier, alignement : correction de chevauchement
 
 - Nom complet : `fWorkshopSnapIntersectAdjust:Workshop`
 - Valeur dans le jeu : **4**

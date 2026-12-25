@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Commandes : verrouillage/serrure + temps de recharge + depuis + course + temps"
+role: "Commandes : temps de repos de verrouillage depuis le temps de fonctionnement"
 valeur: "0.1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FE05E8"
@@ -11,7 +11,7 @@ categorie: "Commandes"
 
 Système : [[Joueur]] · Catégorie : [[Réglages - Commandes]]
 
-Commandes : verrouillage/serrure + temps de recharge + depuis + course + temps
+Commandes : temps de repos de verrouillage depuis le temps de fonctionnement
 
 - Nom complet : `fLockCooldownFromRunTime:Controls`
 - Valeur dans le jeu : **0.1**

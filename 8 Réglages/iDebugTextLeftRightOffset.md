@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Affichage : test/débogage + texte + gauche + droite + décalage"
+role: "Affichage, tests, texte, à gauche : décalage à droite"
 valeur: "10"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+8039B20"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Affichage : test/débogage + texte + gauche + droite + décalage
+Affichage, tests, texte, à gauche : décalage à droite
 
 - Nom complet : `iDebugTextLeftRightOffset:Display`
 - Valeur dans le jeu : **10**

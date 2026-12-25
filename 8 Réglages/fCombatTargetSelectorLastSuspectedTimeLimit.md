@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + cible + choix + dernier + « suspected » + temps + limite"
+role: "Combat des PNJ, choix de la cible, soupçon la dernière fois : limite de durée"
 valeur: "30"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+800B760"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + cible + choix + dernier + « suspected » + temps + limite
+Combat des PNJ, choix de la cible, soupçon la dernière fois : limite de durée
 
 - Nom complet : `fCombatTargetSelectorLastSuspectedTimeLimit`
 - Valeur dans le jeu : **30**

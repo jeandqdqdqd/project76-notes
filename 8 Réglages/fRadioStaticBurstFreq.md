@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Pip-Boy : radio + fixe + rafale + « freq »"
+role: "Pip-Boy, radio : rythme de rafale immobile"
 valeur: "0.05"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+804AB30"
@@ -11,7 +11,7 @@ categorie: "Interface et Pip-Boy"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Réglages - Interface et Pip-Boy]]
 
-Pip-Boy : radio + fixe + rafale + « freq »
+Pip-Boy, radio : rythme de rafale immobile
 
 - Nom complet : `fRadioStaticBurstFreq:Pipboy`
 - Valeur dans le jeu : **0.05**

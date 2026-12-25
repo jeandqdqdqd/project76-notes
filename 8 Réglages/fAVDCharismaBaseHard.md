@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "valeur du personnage + charisme + base + dur"
+role: "Statistiques calculées : le charisme de base strict"
 valeur: "-65"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFC2E8"
@@ -11,7 +11,7 @@ categorie: "Joueur"
 
 Système : [[Joueur]] · Catégorie : [[Réglages - Joueur]]
 
-valeur du personnage + charisme + base + dur
+Statistiques calculées : le charisme de base strict
 
 - Nom complet : `fAVDCharismaBaseHard`
 - Valeur dans le jeu : **-65**

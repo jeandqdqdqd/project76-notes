@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Réseau : réseau + « tick » + images par seconde"
+role: "Réseau, « Tick » : les images par seconde"
 valeur: "60"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+804DBB8"
@@ -11,7 +11,7 @@ categorie: "Réseau et serveur"
 
 Système : [[Réseau et serveur]] · Catégorie : [[Réglages - Réseau et serveur]]
 
-Réseau : réseau + « tick » + images par seconde
+Réseau, « Tick » : les images par seconde
 
 - Nom complet : `uNetworkTickFPS:Network`
 - Valeur dans le jeu : **60**

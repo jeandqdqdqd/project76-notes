@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Caméra : 1 + « st » + inclinaison/hauteur du son + décalage + souris + maximum + « lag »"
+role: "Caméra, statistiques, inclinaison, décalage : délai maximum de la souris (n° 1)"
 valeur: "4"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8065A50"
@@ -11,7 +11,7 @@ categorie: "Caméra"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Caméra]]
 
-Caméra : 1 + « st » + inclinaison/hauteur du son + décalage + souris + maximum + « lag »
+Caméra, statistiques, inclinaison, décalage : délai maximum de la souris (n° 1)
 
 - Nom complet : `f1stPitchOffsetMouseMaxLag:Camera`
 - Valeur dans le jeu : **4**

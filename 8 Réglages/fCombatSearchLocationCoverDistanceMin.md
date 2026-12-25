@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + recherche + lieu + couverture + distance + minimum"
+role: "Combat des PNJ, recherche de la cible, lieu : distance minimum à couvert"
 valeur: "768"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8009C60"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + recherche + lieu + couverture + distance + minimum
+Combat des PNJ, recherche de la cible, lieu : distance minimum à couvert
 
 - Nom complet : `fCombatSearchLocationCoverDistanceMin`
 - Valeur dans le jeu : **768**

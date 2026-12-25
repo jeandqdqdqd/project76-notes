@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "explosion + éclaboussure + rayon"
+role: "Explosions : rayon de l'écran d'annonce"
 valeur: "250"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8019290"
@@ -11,7 +11,7 @@ categorie: "Armes"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armes]]
 
-explosion + éclaboussure + rayon
+Explosions : rayon de l'écran d'annonce
 
 - Nom complet : `fExplosionSplashRadius`
 - Valeur dans le jeu : **250**

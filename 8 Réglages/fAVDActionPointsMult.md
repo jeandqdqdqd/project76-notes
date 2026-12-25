@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "valeur du personnage + points d'action + multiplicateur"
+role: "Statistiques calculées : multiplicateur des points d'action (PA)"
 valeur: "10"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFF2B8"
@@ -11,7 +11,7 @@ categorie: "Joueur"
 
 Système : [[Joueur]] · Catégorie : [[Réglages - Joueur]]
 
-valeur du personnage + points d'action + multiplicateur
+Statistiques calculées : multiplicateur des points d'action (PA)
 
 - Nom complet : `fAVDActionPointsMult`
 - Valeur dans le jeu : **10**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + zone + standard + attaqué + mise à jour + temps"
+role: "Combat des PNJ, zone, attaque normal : durée de mise à jour"
 valeur: "1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+800B360"
@@ -11,7 +11,7 @@ categorie: "Combat"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Combat]]
 
-combat + zone + standard + attaqué + mise à jour + temps
+Combat des PNJ, zone, attaque normal : durée de mise à jour
 
 - Nom complet : `fCombatAreaStandardAttackedUpdateTime`
 - Valeur dans le jeu : **1**

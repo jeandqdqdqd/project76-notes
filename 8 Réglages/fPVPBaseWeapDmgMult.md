@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "joueur contre joueur + base + arme + dégâts + multiplicateur"
+role: "Combat entre joueurs, armes : multiplicateur de dégâts de base"
 valeur: "0"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8013AD0"
@@ -11,7 +11,7 @@ categorie: "Modes de jeu"
 
 Système : [[Événements et modes de jeu]] · Catégorie : [[Réglages - Modes de jeu]]
 
-joueur contre joueur + base + arme + dégâts + multiplicateur
+Combat entre joueurs, armes : multiplicateur de dégâts de base
 
 - Nom complet : `fPVPBaseWeapDmgMult`
 - Valeur dans le jeu : **0**

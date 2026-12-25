@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Son : eau + son + « axis » + « sample » + points"
+role: "Son, eau, axe, échantillons : points"
 valeur: "8"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+8032218"
@@ -11,7 +11,7 @@ categorie: "Son et voix"
 
 Système : [[Son et voix]] · Catégorie : [[Réglages - Son et voix]]
 
-Son : eau + son + « axis » + « sample » + points
+Son, eau, axe, échantillons : points
 
 - Nom complet : `uWaterAudioAxisSamplePoints:Audio`
 - Valeur dans le jeu : **8**

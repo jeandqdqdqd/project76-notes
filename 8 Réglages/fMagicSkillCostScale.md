@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "magie/effets + compétence + coût + échelle"
+role: "Effets magiques, compétences : échelle de prix"
 valeur: "0.5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+801DC78"
@@ -11,7 +11,7 @@ categorie: "Magie, chimie et effets"
 
 Système : [[Perks, magie et effets]] · Catégorie : [[Réglages - Magie, chimie et effets]]
 
-magie/effets + compétence + coût + échelle
+Effets magiques, compétences : échelle de prix
 
 - Nom complet : `fMagicSkillCostScale`
 - Valeur dans le jeu : **0.5**

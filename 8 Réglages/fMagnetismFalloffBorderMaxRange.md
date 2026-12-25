@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Combat : aide à la visée + atténuation + bordure + maximum + portée"
+role: "Combat, aide à la visée, atténuation : portée maximum du bord"
 valeur: "6000"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+805EA68"
@@ -11,7 +11,7 @@ categorie: "Combat"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Combat]]
 
-Combat : aide à la visée + atténuation + bordure + maximum + portée
+Combat, aide à la visée, atténuation : portée maximum du bord
 
 - Nom complet : `fMagnetismFalloffBorderMaxRange:Combat`
 - Valeur dans le jeu : **6000**

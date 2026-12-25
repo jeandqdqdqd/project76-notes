@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + détection + perdu + temps + limite"
+role: "Combat des PNJ, détection, perte : limite de durée"
 valeur: "10"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8009620"
@@ -11,7 +11,7 @@ categorie: "Combat"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Combat]]
 
-combat + détection + perdu + temps + limite
+Combat des PNJ, détection, perte : limite de durée
 
 - Nom complet : `fCombatDetectionLostTimeLimit`
 - Valeur dans le jeu : **10**

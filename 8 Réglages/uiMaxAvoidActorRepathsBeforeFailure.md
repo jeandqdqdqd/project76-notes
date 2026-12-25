@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Chemins des PNJ : I + maximum + éviter + personnage + recalcul du chemin + avant + échec"
+role: "Chemins des PNJ, esquive, personnages : les chemins avant échec maximum"
 valeur: "3"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+816BFE8"
@@ -11,7 +11,7 @@ categorie: "Déplacement des PNJ"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - Déplacement des PNJ]]
 
-Chemins des PNJ : I + maximum + éviter + personnage + recalcul du chemin + avant + échec
+Chemins des PNJ, esquive, personnages : les chemins avant échec maximum
 
 - Nom complet : `uiMaxAvoidActorRepathsBeforeFailure:Pathfinding`
 - Valeur dans le jeu : **3**

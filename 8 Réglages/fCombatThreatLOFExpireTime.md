@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + menace + « lof » + expiration + temps"
+role: "Combat des PNJ, danger, ligne de vue : durée de délai avant abandon"
 valeur: "0.25"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80092E0"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + menace + « lof » + expiration + temps
+Combat des PNJ, danger, ligne de vue : durée de délai avant abandon
 
 - Nom complet : `fCombatThreatLOFExpireTime`
 - Valeur dans le jeu : **0.25**

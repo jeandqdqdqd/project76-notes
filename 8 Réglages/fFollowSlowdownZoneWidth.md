@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "suivre + ralentissement + zone + largeur"
+role: "Suivi, ralentissement : largeur de la zone"
 valeur: "150"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFE6A8"
@@ -11,7 +11,7 @@ categorie: "Autres"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Autres]]
 
-suivre + ralentissement + zone + largeur
+Suivi, ralentissement : largeur de la zone
 
 - Nom complet : `fFollowSlowdownZoneWidth`
 - Valeur dans le jeu : **150**

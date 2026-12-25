@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Caméra : agonie + transition + « millis »"
+role: "Caméra, à terre : transition, en millisecondes"
 valeur: "500"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+8066268"
@@ -11,7 +11,7 @@ categorie: "Caméra"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Caméra]]
 
-Caméra : agonie + transition + « millis »
+Caméra, à terre : transition, en millisecondes
 
 - Nom complet : `iBleedoutTransitionMillis:Camera`
 - Valeur dans le jeu : **500**

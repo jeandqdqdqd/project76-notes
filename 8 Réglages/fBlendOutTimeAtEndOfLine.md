@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "mélange + sortie + temps + à + fin + de + ligne"
+role: "Transition, parole : durée en sortie sur fin"
 valeur: "0.6"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+802BD90"
@@ -11,7 +11,7 @@ categorie: "Autres"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Autres]]
 
-mélange + sortie + temps + à + fin + de + ligne
+Transition, parole : durée en sortie sur fin
 
 - Nom complet : `fBlendOutTimeAtEndOfLine`
 - Valeur dans le jeu : **0.6**

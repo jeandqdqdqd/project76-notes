@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "impact + shader graphique + maximum + distance"
+role: "Impact : distance maximum des shaders"
 valeur: "5000"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+801ADF0"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-impact + shader graphique + maximum + distance
+Impact : distance maximum des shaders
 
 - Nom complet : `fImpactShaderMaxDistance`
 - Valeur dans le jeu : **5000**

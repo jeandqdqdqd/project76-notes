@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Physique : flottant + objet + début + « bob » + à + sous l'eau + pourcentage"
+role: "Physique, flottement, objets, début : balancement sur l'eau, en pourcentage"
 valeur: "0.25"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8032328"
@@ -11,7 +11,7 @@ categorie: "Animation et physique"
 
 Système : [[Animation et physique]] · Catégorie : [[Réglages - Animation et physique]]
 
-Physique : flottant + objet + début + « bob » + à + sous l'eau + pourcentage
+Physique, flottement, objets, début : balancement sur l'eau, en pourcentage
 
 - Nom complet : `fFloatingObjectStartBobAtSubmergedPercent:Havok`
 - Valeur dans le jeu : **0.25**

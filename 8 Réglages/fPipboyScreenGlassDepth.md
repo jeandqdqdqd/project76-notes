@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Affichage : Pip-Boy + écran + verre + profondeur"
+role: "Affichage, Pip-Boy, écran : profondeur du verre"
 valeur: "0.4"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8171650"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Affichage : Pip-Boy + écran + verre + profondeur
+Affichage, Pip-Boy, écran : profondeur du verre
 
 - Nom complet : `fPipboyScreenGlassDepth:Display`
 - Valeur dans le jeu : **0.4**

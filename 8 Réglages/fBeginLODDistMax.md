@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "PSysLOD : « begin » + détail à distance + distance + maximum"
+role: "PSysLOD, début : distance maximum de détail au loin"
 valeur: "0.456"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8174178"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-PSysLOD : « begin » + détail à distance + distance + maximum
+PSysLOD, début : distance maximum de détail au loin
 
 - Nom complet : `fBeginLODDistMax:PSysLOD`
 - Valeur dans le jeu : **0.456**

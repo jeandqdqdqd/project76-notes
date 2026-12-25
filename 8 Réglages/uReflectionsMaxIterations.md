@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Affichage : reflets + maximum + « iterations »"
+role: "Affichage : étape maximum des reflets"
 valeur: "16"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+8174D20"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Affichage : reflets + maximum + « iterations »
+Affichage : étape maximum des reflets
 
 - Nom complet : `uReflectionsMaxIterations:Display`
 - Valeur dans le jeu : **16**

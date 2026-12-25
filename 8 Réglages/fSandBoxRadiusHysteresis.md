@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "« sand » + boîte + rayon + « hysteresis »"
+role: "Marge avant de changer d'avis : rayon de vie libre des PNJ"
 valeur: "250"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFE0C8"
@@ -11,7 +11,7 @@ categorie: "Autres"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Autres]]
 
-« sand » + boîte + rayon + « hysteresis »
+Marge avant de changer d'avis : rayon de vie libre des PNJ
 
 - Nom complet : `fSandBoxRadiusHysteresis`
 - Valeur dans le jeu : **250**

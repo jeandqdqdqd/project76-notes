@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + maintenir + idéal + portée + lieu + nombre"
+role: "Combat des PNJ, garder la bonne distance : nombre du lieu"
 valeur: "5"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+8003420"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + maintenir + idéal + portée + lieu + nombre
+Combat des PNJ, garder la bonne distance : nombre du lieu
 
 - Nom complet : `iCombatMaintainOptimalRangeLocationCount`
 - Valeur dans le jeu : **5**

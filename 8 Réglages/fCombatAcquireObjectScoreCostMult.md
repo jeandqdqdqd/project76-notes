@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + acquisition + objet + score + coût + multiplicateur"
+role: "Combat des PNJ, ramassage d'un objet, note : multiplicateur de prix"
 valeur: "4096"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+800AF80"
@@ -11,7 +11,7 @@ categorie: "Combat"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Combat]]
 
-combat + acquisition + objet + score + coût + multiplicateur
+Combat des PNJ, ramassage d'un objet, note : multiplicateur de prix
 
 - Nom complet : `fCombatAcquireObjectScoreCostMult`
 - Valeur dans le jeu : **4096**

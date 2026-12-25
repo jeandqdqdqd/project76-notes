@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + magie/effets + « buff » + durée"
+role: "Combat des PNJ, effets magiques : durée d'effet sur le personnage"
 valeur: "30"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8007300"
@@ -11,7 +11,7 @@ categorie: "Combat"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Combat]]
 
-combat + magie/effets + « buff » + durée
+Combat des PNJ, effets magiques : durée d'effet sur le personnage
 
 - Nom complet : `fCombatMagicBuffDuration`
 - Valeur dans le jeu : **30**

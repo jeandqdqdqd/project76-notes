@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Caméra : caméra + « recovery » + multiplicateur"
+role: "Caméra : multiplicateur de récupération"
 valeur: "0.9"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80667C8"
@@ -11,7 +11,7 @@ categorie: "Caméra"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Caméra]]
 
-Caméra : caméra + « recovery » + multiplicateur
+Caméra : multiplicateur de récupération
 
 - Nom complet : `fCameraRecoveryMult:Camera`
 - Valeur dans le jeu : **0.9**

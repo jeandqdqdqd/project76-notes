@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "IA + « randomize » + initial + lieu + minimum + rayon"
+role: "PNJ : rayon au hasard au départ minimum du lieu"
 valeur: "200"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFCF08"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-IA + « randomize » + initial + lieu + minimum + rayon
+PNJ : rayon au hasard au départ minimum du lieu
 
 - Nom complet : `fAIRandomizeInitialLocationMinRadius`
 - Valeur dans le jeu : **200**

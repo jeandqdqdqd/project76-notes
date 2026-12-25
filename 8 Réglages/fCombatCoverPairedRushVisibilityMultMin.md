@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + couverture + à deux + ruée + visibilité + multiplicateur + minimum"
+role: "Combat des PNJ, à couvert, à deux, charge : multiplicateur minimum de visibilité"
 valeur: "0"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8006480"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + couverture + à deux + ruée + visibilité + multiplicateur + minimum
+Combat des PNJ, à couvert, à deux, charge : multiplicateur minimum de visibilité
 
 - Nom complet : `fCombatCoverPairedRushVisibilityMultMin`
 - Valeur dans le jeu : **0**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Imagespace : « radial » + flou + niveau"
+role: "Imagespace : niveau de flou en cercle"
 valeur: "0"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+8171350"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Imagespace : « radial » + flou + niveau
+Imagespace : niveau de flou en cercle
 
 - Nom complet : `iRadialBlurLevel:Imagespace`
 - Valeur dans le jeu : **0**

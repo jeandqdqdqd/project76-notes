@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "équipe + invitation + type + par défaut"
+role: "Équipe : type par défaut des invitations"
 valeur: "1"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+80277C0"
@@ -11,7 +11,7 @@ categorie: "Autres"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Autres]]
 
-équipe + invitation + type + par défaut
+Équipe : type par défaut des invitations
 
 - Nom complet : `iTeamInviteTypeDefault`
 - Valeur dans le jeu : **1**

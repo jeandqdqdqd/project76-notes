@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "affichage tête haute + « element » + affichage + temps"
+role: "Affichage en jeu, éléments : durée d'affichage"
 valeur: "5000"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+8067428"
@@ -11,7 +11,7 @@ categorie: "Interface et Pip-Boy"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Réglages - Interface et Pip-Boy]]
 
-affichage tête haute + « element » + affichage + temps
+Affichage en jeu, éléments : durée d'affichage
 
 - Nom complet : `iHUDElementDisplayTime`
 - Valeur dans le jeu : **5000**

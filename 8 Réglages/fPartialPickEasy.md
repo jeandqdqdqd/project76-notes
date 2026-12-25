@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "partiel + choix + facile"
+role: "Choix partiel facile"
 valeur: "45"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+801B958"
@@ -11,7 +11,7 @@ categorie: "Autres"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Autres]]
 
-partiel + choix + facile
+Choix partiel facile
 
 - Nom complet : `fPartialPickEasy`
 - Valeur dans le jeu : **45**

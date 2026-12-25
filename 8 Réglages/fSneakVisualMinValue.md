@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "discrétion + visuel + minimum + valeur"
+role: "Discrétion : valeur minimum de visibilité"
 valeur: "25"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFABC8"
@@ -11,7 +11,7 @@ categorie: "Discrétion et détection"
 
 Système : [[Discrétion]] · Catégorie : [[Réglages - Discrétion et détection]]
 
-discrétion + visuel + minimum + valeur
+Discrétion : valeur minimum de visibilité
 
 - Nom complet : `fSneakVisualMinValue`
 - Valeur dans le jeu : **25**

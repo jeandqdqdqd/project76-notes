@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "épique + butin + minimum + zone + niveau + base"
+role: "Rare, butin : niveau minimum de base de la zone"
 valeur: "0"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FD6870"
@@ -11,7 +11,7 @@ categorie: "Fabrication et objets"
 
 Système : [[Inventaire et objets]] · Catégorie : [[Réglages - Fabrication et objets]]
 
-épique + butin + minimum + zone + niveau + base
+Rare, butin : niveau minimum de base de la zone
 
 - Nom complet : `fEpicLootMinZoneLevelBase`
 - Valeur dans le jeu : **0**

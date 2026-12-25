@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + cible + choix + derrière + dernier + attaque + temps"
+role: "Combat des PNJ, choix de la cible, vers l'arrière : durée d'attaque la dernière fois"
 valeur: "5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+800B9C0"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + cible + choix + derrière + dernier + attaque + temps
+Combat des PNJ, choix de la cible, vers l'arrière : durée d'attaque la dernière fois
 
 - Nom complet : `fCombatTargetSelectorTargetBehindLastAttackTime`
 - Valeur dans le jeu : **5**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + menace + grenade + début + temps"
+role: "Combat des PNJ, danger, grenades : l'heure de début"
 valeur: "0.5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80091E0"
@@ -11,7 +11,7 @@ categorie: "Armes"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armes]]
 
-combat + menace + grenade + début + temps
+Combat des PNJ, danger, grenades : l'heure de début
 
 - Nom complet : `fCombatThreatGrenadeStartTime`
 - Valeur dans le jeu : **0.5**

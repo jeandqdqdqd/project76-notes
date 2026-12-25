@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "vie + endurance + multiplicateur"
+role: "Vie : multiplicateur de la fatigue"
 valeur: "0"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFF3D8"
@@ -11,7 +11,7 @@ categorie: "Armure et dégâts"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armure et dégâts]]
 
-vie + endurance + multiplicateur
+Vie : multiplicateur de la fatigue
 
 - Nom complet : `fHealthEnduranceMult`
 - Valeur dans le jeu : **0**

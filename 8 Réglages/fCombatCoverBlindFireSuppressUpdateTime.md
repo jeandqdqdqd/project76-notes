@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + couverture + aveugle + tir/feu + « suppress » + mise à jour + temps"
+role: "Combat des PNJ, à couvert, aveuglement, tir, tir de couverture : durée de mise à jour"
 valeur: "0.25"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8005B80"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + couverture + aveugle + tir/feu + « suppress » + mise à jour + temps
+Combat des PNJ, à couvert, aveuglement, tir, tir de couverture : durée de mise à jour
 
 - Nom complet : `fCombatCoverBlindFireSuppressUpdateTime`
 - Valeur dans le jeu : **0.25**

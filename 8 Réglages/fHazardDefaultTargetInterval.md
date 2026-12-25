@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "danger + par défaut + cible + intervalle"
+role: "Zones dangereuses : rythme par défaut de la cible"
 valeur: "0.25"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FE2330"
@@ -11,7 +11,7 @@ categorie: "Autres"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Autres]]
 
-danger + par défaut + cible + intervalle
+Zones dangereuses : rythme par défaut de la cible
 
 - Nom complet : `fHazardDefaultTargetInterval`
 - Valeur dans le jeu : **0.25**

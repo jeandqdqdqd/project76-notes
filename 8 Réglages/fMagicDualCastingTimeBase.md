@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "magie/effets + double + lancer + temps + base"
+role: "Effets magiques : durée de base de lancement double"
 valeur: "0"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+801E158"
@@ -11,7 +11,7 @@ categorie: "Magie, chimie et effets"
 
 Système : [[Perks, magie et effets]] · Catégorie : [[Réglages - Magie, chimie et effets]]
 
-magie/effets + double + lancer + temps + base
+Effets magiques : durée de base de lancement double
 
 - Nom complet : `fMagicDualCastingTimeBase`
 - Valeur dans le jeu : **0**

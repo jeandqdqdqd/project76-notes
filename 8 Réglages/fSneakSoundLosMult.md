@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "discrétion + son + ligne de vue + multiplicateur"
+role: "Discrétion, sons : multiplicateur de ligne de vue"
 valeur: "0.4"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFAD88"
@@ -11,7 +11,7 @@ categorie: "Discrétion et détection"
 
 Système : [[Discrétion]] · Catégorie : [[Réglages - Discrétion et détection]]
 
-discrétion + son + ligne de vue + multiplicateur
+Discrétion, sons : multiplicateur de ligne de vue
 
 - Nom complet : `fSneakSoundLosMult`
 - Valeur dans le jeu : **0.4**

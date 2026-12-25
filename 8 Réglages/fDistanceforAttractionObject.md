@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "« distancefor » + « attraction » + objet"
+role: "Ce qui attire les PNJ, objets : distance"
 valeur: "1000"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFC908"
@@ -11,7 +11,7 @@ categorie: "Autres"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Autres]]
 
-« distancefor » + « attraction » + objet
+Ce qui attire les PNJ, objets : distance
 
 - Nom complet : `fDistanceforAttractionObject`
 - Valeur dans le jeu : **1000**

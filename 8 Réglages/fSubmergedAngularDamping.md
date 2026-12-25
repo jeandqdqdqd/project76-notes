@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "sous l'eau + angulaire + amortissement"
+role: "Eau : adoucissement d'angle"
 valeur: "0.75"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80186B0"
@@ -11,7 +11,7 @@ categorie: "Autres"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Autres]]
 
-sous l'eau + angulaire + amortissement
+Eau : adoucissement d'angle
 
 - Nom complet : `fSubmergedAngularDamping`
 - Valeur dans le jeu : **0.75**

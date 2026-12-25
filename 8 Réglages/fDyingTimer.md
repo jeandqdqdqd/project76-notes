@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "« dying » + minuteur"
+role: "Minuteur de la mort"
 valeur: "12"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFDA88"
@@ -11,7 +11,7 @@ categorie: "Autres"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Autres]]
 
-« dying » + minuteur
+Minuteur de la mort
 
 - Nom complet : `fDyingTimer`
 - Valeur dans le jeu : **12**

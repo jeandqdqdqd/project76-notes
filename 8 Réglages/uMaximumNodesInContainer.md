@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Général : maximum + nœud + dans + conteneur"
+role: "Général : les points dans les contenants maximum"
 valeur: "512"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+7FE8828"
@@ -11,7 +11,7 @@ categorie: "Fabrication et objets"
 
 Système : [[Inventaire et objets]] · Catégorie : [[Réglages - Fabrication et objets]]
 
-Général : maximum + nœud + dans + conteneur
+Général : les points dans les contenants maximum
 
 - Nom complet : `uMaximumNodesInContainer:General`
 - Valeur dans le jeu : **512**

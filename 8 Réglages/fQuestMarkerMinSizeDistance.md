@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "quête + marqueur + minimum + taille + distance"
+role: "Quêtes, repères : distance minimum de taille"
 valeur: "150"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8021340"
@@ -11,7 +11,7 @@ categorie: "Dialogues et quêtes"
 
 Système : [[Quêtes et dialogues]] · Catégorie : [[Réglages - Dialogues et quêtes]]
 
-quête + marqueur + minimum + taille + distance
+Quêtes, repères : distance minimum de taille
 
 - Nom complet : `fQuestMarkerMinSizeDistance`
 - Valeur dans le jeu : **150**

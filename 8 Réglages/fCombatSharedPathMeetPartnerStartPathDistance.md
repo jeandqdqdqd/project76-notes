@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + partagé + chemin + « meet » + partenaire + début + distance"
+role: "Combat des PNJ, partage, chemins, rencontre, à deux : distance de début"
 valeur: "96"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8006CC0"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + partagé + chemin + « meet » + partenaire + début + distance
+Combat des PNJ, partage, chemins, rencontre, à deux : distance de début
 
 - Nom complet : `fCombatSharedPathMeetPartnerStartPathDistance`
 - Valeur dans le jeu : **96**

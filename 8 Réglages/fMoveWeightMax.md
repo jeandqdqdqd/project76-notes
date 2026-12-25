@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "déplacer + poids + maximum"
+role: "Poids maximum de déplacement"
 valeur: "60"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+801AC90"
@@ -11,7 +11,7 @@ categorie: "Autres"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Autres]]
 
-déplacer + poids + maximum
+Poids maximum de déplacement
 
 - Nom complet : `fMoveWeightMax`
 - Valeur dans le jeu : **60**

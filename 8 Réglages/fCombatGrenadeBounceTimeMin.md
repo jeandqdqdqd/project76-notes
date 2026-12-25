@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + grenade + rebond + temps + minimum"
+role: "Combat des PNJ, grenade : durée minimum de rebond"
 valeur: "0.5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8013CD0"
@@ -11,7 +11,7 @@ categorie: "Armes"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armes]]
 
-combat + grenade + rebond + temps + minimum
+Combat des PNJ, grenade : durée minimum de rebond
 
 - Nom complet : `fCombatGrenadeBounceTimeMin`
 - Valeur dans le jeu : **0.5**

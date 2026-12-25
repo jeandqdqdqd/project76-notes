@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + escalade + collision + requête + distance"
+role: "Combat des PNJ, escalade, collisions : distance de vérification"
 valeur: "64"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80052A0"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + escalade + collision + requête + distance
+Combat des PNJ, escalade, collisions : distance de vérification
 
 - Nom complet : `fCombatMantleCollisionQueryDistance`
 - Valeur dans le jeu : **64**

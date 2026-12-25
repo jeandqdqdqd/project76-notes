@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + autre + cible + minimum + portée"
+role: "Combat des PNJ : portée minimum de la cible à part"
 valeur: "512"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+800C260"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + autre + cible + minimum + portée
+Combat des PNJ : portée minimum de la cible à part
 
 - Nom complet : `fCombatAlternateTargetMinimumRange`
 - Valeur dans le jeu : **512**

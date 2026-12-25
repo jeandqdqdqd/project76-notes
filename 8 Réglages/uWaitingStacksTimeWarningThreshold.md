@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Scripts : attente + piles + temps + avertissement + seuil"
+role: "Scripts, attente, cumul, durée : seuil d'alerte"
 valeur: "5000"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+806AC98"
@@ -11,7 +11,7 @@ categorie: "Technique et tests"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Technique et tests]]
 
-Scripts : attente + piles + temps + avertissement + seuil
+Scripts, attente, cumul, durée : seuil d'alerte
 
 - Nom complet : `uWaitingStacksTimeWarningThreshold:Papyrus`
 - Valeur dans le jeu : **5000**

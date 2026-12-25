@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "magie/effets + lanceur + joueur + compétence + coût + multiplicateur"
+role: "Effets magiques, lancement, PC, compétences : multiplicateur de prix"
 valeur: "1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+801D158"
@@ -11,7 +11,7 @@ categorie: "Magie, chimie et effets"
 
 Système : [[Perks, magie et effets]] · Catégorie : [[Réglages - Magie, chimie et effets]]
 
-magie/effets + lanceur + joueur + compétence + coût + multiplicateur
+Effets magiques, lancement, PC, compétences : multiplicateur de prix
 
 - Nom complet : `fMagicCasterPCSkillCostMult`
 - Valeur dans le jeu : **1**

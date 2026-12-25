@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Plateforme : remplacer + « catalog » + « id »"
+role: "Plateforme, remplacement : identifiant de « Catalog »"
 valeur: "4294967295"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+803E938"
@@ -11,7 +11,7 @@ categorie: "Réseau et serveur"
 
 Système : [[Réseau et serveur]] · Catégorie : [[Réglages - Réseau et serveur]]
 
-Plateforme : remplacer + « catalog » + « id »
+Plateforme, remplacement : identifiant de « Catalog »
 
 - Nom complet : `uOverrideCatalogId:Platform`
 - Valeur dans le jeu : **4294967295**

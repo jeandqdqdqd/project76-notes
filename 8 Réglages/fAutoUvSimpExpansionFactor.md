@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "EnlightenExport : automatique + « uv » + « simp » + « expansion » + facteur"
+role: "EnlightenExport, image collée sur le modèle automatique : coefficient d'extension simplifiée"
 valeur: "0.6"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8170D80"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-EnlightenExport : automatique + « uv » + « simp » + « expansion » + facteur
+EnlightenExport, image collée sur le modèle automatique : coefficient d'extension simplifiée
 
 - Nom complet : `fAutoUvSimpExpansionFactor:EnlightenExport`
 - Valeur dans le jeu : **0.6**

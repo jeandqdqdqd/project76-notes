@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "TIMING : fréquence"
+role: "TIMING : rythme"
 valeur: "1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+803E480"
@@ -11,7 +11,7 @@ categorie: "Technique et tests"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Technique et tests]]
 
-TIMING : fréquence
+TIMING : rythme
 
 - Nom complet : `fFrequency:TIMING`
 - Valeur dans le jeu : **1**

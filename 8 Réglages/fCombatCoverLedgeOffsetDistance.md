@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + couverture + rebord + décalage + distance"
+role: "Combat des PNJ, à couvert, escalade : distance de décalage"
 valeur: "128"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8004D60"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + couverture + rebord + décalage + distance
+Combat des PNJ, à couvert, escalade : distance de décalage
 
 - Nom complet : `fCombatCoverLedgeOffsetDistance`
 - Valeur dans le jeu : **128**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + couverture + attaqué + depuis + « recently »"
+role: "Combat des PNJ, à couvert : attaque depuis à couvert la dernière fois"
 valeur: "0.5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8005A00"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + couverture + attaqué + depuis + « recently »
+Combat des PNJ, à couvert : attaque depuis à couvert la dernière fois
 
 - Nom complet : `fCombatCoverAttackedFromCoverRecently`
 - Valeur dans le jeu : **0.5**

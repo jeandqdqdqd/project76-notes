@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Détail à distance : détail à distance + fondu + sortie + multiplicateur + personnages"
+role: "Détail au loin, personnages : multiplicateur de disparition progressive"
 valeur: "5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FD4158"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Détail à distance : détail à distance + fondu + sortie + multiplicateur + personnages
+Détail au loin, personnages : multiplicateur de disparition progressive
 
 - Nom complet : `fLODFadeOutMultActors:LOD`
 - Valeur dans le jeu : **5**

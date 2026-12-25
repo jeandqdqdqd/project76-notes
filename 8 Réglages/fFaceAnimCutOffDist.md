@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Animation : visage + animation + « cut » + arrêt + distance"
+role: "Animation, visage, animations : distance de coupure"
 valeur: "500"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80F4E98"
@@ -11,7 +11,7 @@ categorie: "Animation et physique"
 
 Système : [[Animation et physique]] · Catégorie : [[Réglages - Animation et physique]]
 
-Animation : visage + animation + « cut » + arrêt + distance
+Animation, visage, animations : distance de coupure
 
 - Nom complet : `fFaceAnimCutOffDist:Animation`
 - Valeur dans le jeu : **500**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + couverture + entrée + sprint + distance + maximum"
+role: "Combat des PNJ, à couvert, entrée : distance maximum de sprint"
 valeur: "768"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8005600"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + couverture + entrée + sprint + distance + maximum
+Combat des PNJ, à couvert, entrée : distance maximum de sprint
 
 - Nom complet : `fCombatCoverEnterSprintDistanceMax`
 - Valeur dans le jeu : **768**

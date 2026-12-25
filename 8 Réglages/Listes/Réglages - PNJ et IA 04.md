@@ -7,203 +7,203 @@ Retour : [[Réglages - PNJ et IA]]
 
 | Nom | À quoi ça sert | Valeur | Adresse Cheat Engine | Serveur ? |
 |---|---|---|---|---|
-| [[fCombatDistance]] | combat + distance | 141 | `Project76Profile.exe+8012870` |  |
-| [[fCombatDistanceMin]] | combat + distance + minimum | 400 | `Project76Profile.exe+8012ED0` |  |
-| `fCombatDiveBombSlowDownDistance` | combat + « dive » + « bomb » + lent + bas + distance | 1024 | `Project76Profile.exe+8006CE0` |  |
-| `fCombatDodgeAcceptableThreatScoreMult` | combat + esquive + acceptable + menace + score + multiplicateur | 0.5 | `Project76Profile.exe+8008D40` |  |
-| `fCombatDodgeAnimationDistanceOffset` | combat + esquive + animation + distance + décalage | -16 | `Project76Profile.exe+8008D60` |  |
-| [[fCombatDodgeAnticipateThreatTime]] | combat + esquive + anticiper + menace + temps | 2 | `Project76Profile.exe+8008CC0` |  |
-| [[fCombatDodgeBufferDistance]] | combat + esquive + mémoire tampon + distance | 64 | `Project76Profile.exe+8008D20` |  |
-| `fCombatDodgeCheckThreatTime` | combat + esquive + vérification + menace + temps | 0.1 | `Project76Profile.exe+8008DA0` |  |
-| `fCombatEffectiveDistanceAnticipateTime` | combat + « effective » + distance + anticiper + temps | 1 | `Project76Profile.exe+80007C0` |  |
-| `fCombatEvadeAcceptableThreatScoreMult` | combat + esquive + acceptable + menace + score + multiplicateur | 0.75 | `Project76Profile.exe+8008E40` |  |
-| `fCombatEvadeAnimationDistanceOffset` | combat + esquive + animation + distance + décalage | -16 | `Project76Profile.exe+8008F60` |  |
-| [[fCombatEvadeAnticipateThreatTime]] | combat + esquive + anticiper + menace + temps | 1 | `Project76Profile.exe+8008E80` |  |
-| [[fCombatEvadeDistance]] | combat + esquive + distance | 256 | `Project76Profile.exe+8008EA0` |  |
-| `fCombatEvadeMinDistanceMult` | combat + esquive + minimum + distance + multiplicateur | 0.5 | `Project76Profile.exe+8008EC0` |  |
-| `fCombatEvadeMinPathDistance` | combat + esquive + minimum + chemin + distance | 256 | `Project76Profile.exe+8008E60` |  |
-| `fCombatEvadeRestartPathDistance` | combat + esquive + redémarrage + chemin + distance | 64 | `Project76Profile.exe+8008EE0` |  |
-| `fCombatEvadeThreatAngle` | combat + esquive + menace + angle | 20 | `Project76Profile.exe+8008F00` |  |
-| [[fCombatFallbackDistanceMax]] | combat + repli + distance + maximum | 256 | `Project76Profile.exe+8002A20` |  |
-| `fCombatFallbackDistanceMin` | combat + repli + distance + minimum | 96 | `Project76Profile.exe+8002A00` |  |
-| `fCombatFallbackMinMovementDistance` | combat + repli + minimum + mouvement + distance | 64 | `Project76Profile.exe+8002A40` |  |
-| [[fCombatFindAllyAttackLocationDistanceMax]] | combat + trouver + allié + attaque + lieu + distance + maximum | 4096 | `Project76Profile.exe+8008240` |  |
-| [[fCombatFindAllyAttackLocationDistanceMin]] | combat + trouver + allié + attaque + lieu + distance + minimum | 256 | `Project76Profile.exe+8008220` |  |
-| `fCombatFindAttackLocationAvoidTargetCost` | combat + trouver + attaque + lieu + éviter + cible + coût | 2 | `Project76Profile.exe+80081A0` |  |
-| `fCombatFindAttackLocationAvoidTargetRadius` | combat + trouver + attaque + lieu + éviter + cible + rayon | 256 | `Project76Profile.exe+8008180` |  |
-| `fCombatFindAttackLocationFindPartnerDistance` | combat + trouver + attaque + lieu + partenaire + distance | 768 | `Project76Profile.exe+8008160` |  |
-| [[fCombatFindAttackLocationGoalHeuristicOutsideRangeMult]] | combat + trouver + attaque + lieu + but + estimation + dehors + portée + multiplicateur | 2 | `Project76Profile.exe+80080C0` |  |
-| [[fCombatFindAttackLocationGoalHeuristicOutsideRangePenalty]] | combat + trouver + attaque + lieu + but + estimation + dehors + portée + pénalité | 1024 | `Project76Profile.exe+80080E0` |  |
-| [[fCombatFindAttackLocationMinimumDistance]] | combat + trouver + attaque + lieu + minimum + distance | 16 | `Project76Profile.exe+80081E0` |  |
-| `fCombatFindAttackLocationNearTargetDistance` | combat + trouver + attaque + lieu + proche + cible + distance | 512 | `Project76Profile.exe+8008060` |  |
-| `fCombatFindAttackLocationSearchDistanceMax` | combat + trouver + attaque + lieu + recherche + distance + maximum | 4096 | `Project76Profile.exe+8008140` |  |
-| `fCombatFindAttackLocationSearchDistanceMid` | combat + trouver + attaque + lieu + recherche + distance + moyen | 2048 | `Project76Profile.exe+8008120` |  |
-| `fCombatFindAttackLocationSearchDistanceMin` | combat + trouver + attaque + lieu + recherche + distance + minimum | 1024 | `Project76Profile.exe+8008100` |  |
-| `fCombatFindLateralAttackLocationDistanceMax` | combat + trouver + latéral + attaque + lieu + distance + maximum | 512 | `Project76Profile.exe+80080A0` |  |
-| `fCombatFindLateralAttackLocationDistanceMin` | combat + trouver + latéral + attaque + lieu + distance + minimum | 64 | `Project76Profile.exe+8008080` |  |
-| `fCombatFindPartnerUsingCoverScoreMult` | combat + trouver + partenaire + « using » + couverture + score + multiplicateur | 0.1 | `Project76Profile.exe+800C360` |  |
-| `fCombatFindValidLocationMinDistance` | combat + trouver + valable + lieu + minimum + distance | 128 | `Project76Profile.exe+8000980` |  |
-| `fCombatFlankingAngleOffset` | combat + contournement + angle + décalage | 22.5 | `Project76Profile.exe+8003C20` |  |
-| [[fCombatFlankingAngleOffsetCostMult]] | combat + contournement + angle + décalage + coût + multiplicateur | 10 | `Project76Profile.exe+8003BC0` |  |
-| `fCombatFlankingAngleOffsetMax` | combat + contournement + angle + décalage + maximum | 30 | `Project76Profile.exe+8003C40` |  |
-| [[fCombatFlankingDirectionDistanceMult]] | combat + contournement + direction + distance + multiplicateur | 0.2 | `Project76Profile.exe+8003C00` |  |
-| `fCombatFlankingDirectionDistancePercentMult` | combat + contournement + direction + distance + pourcentage + multiplicateur | 1 | `Project76Profile.exe+8003D40` |  |
-| `fCombatFlankingDirectionDistancePercentRange` | combat + contournement + direction + distance + pourcentage + portée | 0.5 | `Project76Profile.exe+8003D20` |  |
-| [[fCombatFlankingDirectionGoalAngleOffset]] | combat + contournement + direction + but + angle + décalage | 15 | `Project76Profile.exe+8003CC0` |  |
-| `fCombatFlankingDirectionMult` | combat + contournement + direction + multiplicateur | 10 | `Project76Profile.exe+8003D00` |  |
-| [[fCombatFlankingDirectionOffsetCostMult]] | combat + contournement + direction + décalage + coût + multiplicateur | 5 | `Project76Profile.exe+8003BA0` |  |
-| `fCombatFlankingDirectionRotateAngleOffset` | combat + contournement + direction + rotation + angle + décalage | 15 | `Project76Profile.exe+8003CE0` |  |
-| `fCombatFlankingDirectionStartAngleCost` | combat + contournement + direction + début + angle + coût | 256 | `Project76Profile.exe+8003DA0` |  |
-| `fCombatFlankingDirectionStartAngleMax` | combat + contournement + direction + début + angle + maximum | 30 | `Project76Profile.exe+8003D80` |  |
-| `fCombatFlankingDirectionStartAngleMin` | combat + contournement + direction + début + angle + minimum | 15 | `Project76Profile.exe+8003D60` |  |
-| `fCombatFlankingDisableAttackTime` | combat + contournement + désactiver + attaque + temps | 1 | `Project76Profile.exe+8004040` |  |
-| `fCombatFlankingDistanceMax` | combat + contournement + distance + maximum | 1024 | `Project76Profile.exe+8003B40` |  |
-| `fCombatFlankingDistanceMin` | combat + contournement + distance + minimum | 64 | `Project76Profile.exe+8003B20` |  |
-| `fCombatFlankingDistractChanceMax` | combat + contournement + distraire + chance + maximum | 1 | `Project76Profile.exe+80040E0` |  |
-| `fCombatFlankingDistractChanceMin` | combat + contournement + distraire + chance + minimum | 0.33 | `Project76Profile.exe+80040C0` |  |
-| `fCombatFlankingDistractDistanceMax` | combat + contournement + distraire + distance + maximum | 512 | `Project76Profile.exe+8004160` |  |
-| `fCombatFlankingDistractDistanceMin` | combat + contournement + distraire + distance + minimum | 64 | `Project76Profile.exe+8004140` |  |
-| `fCombatFlankingDistractSwitchDirectionChance` | combat + contournement + distraire + changer + direction + chance | 0.5 | `Project76Profile.exe+80041E0` |  |
-| `fCombatFlankingDistractTargetLifeTimeMax` | combat + contournement + distraire + cible + « life » + temps + maximum | 20 | `Project76Profile.exe+8004120` |  |
-| `fCombatFlankingDistractTargetLifeTimeMin` | combat + contournement + distraire + cible + « life » + temps + minimum | 4 | `Project76Profile.exe+8004100` |  |
-| [[fCombatFlankingDistractUpdateDistance]] | combat + contournement + distraire + mise à jour + distance | 256 | `Project76Profile.exe+80041C0` |  |
-| `fCombatFlankingDistractUpdateTime` | combat + contournement + distraire + mise à jour + temps | 0.5 | `Project76Profile.exe+8004180` |  |
-| [[fCombatFlankingDistractUpdateTimeMax]] | combat + contournement + distraire + mise à jour + temps + maximum | 5 | `Project76Profile.exe+80041A0` |  |
-| `fCombatFlankingGoalAngleFarMax` | combat + contournement + but + angle + loin + maximum | 30 | `Project76Profile.exe+8003DE0` |  |
-| `fCombatFlankingGoalAngleFarMaxDistance` | combat + contournement + but + angle + loin + maximum + distance | 1024 | `Project76Profile.exe+8003E20` |  |
-| `fCombatFlankingGoalAngleFarMin` | combat + contournement + but + angle + loin + minimum | 10 | `Project76Profile.exe+8003DC0` |  |
-| `fCombatFlankingGoalAngleFarMinDistance` | combat + contournement + but + angle + loin + minimum + distance | 384 | `Project76Profile.exe+8003E00` |  |
-| [[fCombatFlankingGoalAngleNear]] | combat + contournement + but + angle + proche | 180 | `Project76Profile.exe+8003E40` |  |
-| `fCombatFlankingGoalCheckDistanceMax` | combat + contournement + but + vérification + distance + maximum | 512 | `Project76Profile.exe+8003F60` |  |
-| `fCombatFlankingGoalCheckDistanceMin` | combat + contournement + but + vérification + distance + minimum | 256 | `Project76Profile.exe+8003F40` |  |
-| [[fCombatFlankingGoalCheckDistanceMult]] | combat + contournement + but + vérification + distance + multiplicateur | 0.75 | `Project76Profile.exe+8003F20` |  |
-| [[fCombatFlankingLocationGridSize]] | combat + contournement + lieu + grille + taille | 32 | `Project76Profile.exe+8003BE0` |  |
-| `fCombatFlankingMaxTurnAngleGoal` | combat + contournement + maximum + tourner + angle + but | 75 | `Project76Profile.exe+8004020` |  |
-| `fCombatFlankingMaxTurnAngleMax` | combat + contournement + maximum + tourner + angle | 60 | `Project76Profile.exe+8004000` |  |
-| `fCombatFlankingMaxTurnAngleMin` | combat + contournement + maximum + tourner + angle + minimum | 45 | `Project76Profile.exe+8003FE0` |  |
-| `fCombatFlankingMaxTurnAngleRange` | combat + contournement + maximum + tourner + angle + portée | 180 | `Project76Profile.exe+8003FA0` |  |
-| `fCombatFlankingMaxTurnAngleStart` | combat + contournement + maximum + tourner + angle + début | 15 | `Project76Profile.exe+8003FC0` |  |
-| [[fCombatFlankingNearDistance]] | combat + contournement + proche + distance | 384 | `Project76Profile.exe+8003E60` |  |
-| `fCombatFlankingRotateAngle` | combat + contournement + rotation + angle | 135 | `Project76Profile.exe+8003F80` |  |
-| [[fCombatFlankingStalkRange]] | combat + contournement + « stalk » + portée | 256 | `Project76Profile.exe+8004060` |  |
-| [[fCombatFlankingStalkTimeMax]] | combat + contournement + « stalk » + temps + maximum | 10 | `Project76Profile.exe+80040A0` |  |
-| `fCombatFlankingStalkTimeMin` | combat + contournement + « stalk » + temps + minimum | 0.01 | `Project76Profile.exe+8004080` |  |
-| `fCombatFlankingStepDistanceGoalMultMax` | combat + contournement + pas/étape + distance + but + multiplicateur + maximum | 0.25 | `Project76Profile.exe+8003EC0` |  |
-| `fCombatFlankingStepDistanceGoalMultMin` | combat + contournement + pas/étape + distance + but + multiplicateur + minimum | 0.1 | `Project76Profile.exe+8003EA0` |  |
-| `fCombatFlankingStepDistanceMax` | combat + contournement + pas/étape + distance + maximum | 384 | `Project76Profile.exe+8003F00` |  |
-| `fCombatFlankingStepDistanceMin` | combat + contournement + pas/étape + distance + minimum | 96 | `Project76Profile.exe+8003EE0` |  |
-| [[fCombatFlankingStepDistanceMult]] | combat + contournement + pas/étape + distance + multiplicateur | 0.33 | `Project76Profile.exe+8003E80` |  |
-| `fCombatFlankingVarianceMax` | combat + contournement + variation + maximum | 0.5 | `Project76Profile.exe+8003B80` |  |
-| `fCombatFlankingVarianceMin` | combat + contournement + variation + minimum | 0 | `Project76Profile.exe+8003B60` |  |
-| `fCombatFleeAllyDistanceMax` | combat + fuite + allié + distance + maximum | 4096 | `Project76Profile.exe+80086E0` |  |
-| `fCombatFleeAllyDistanceMin` | combat + fuite + allié + distance + minimum | 1536 | `Project76Profile.exe+80086C0` |  |
-| `fCombatFleeAllyRadius` | combat + fuite + allié + rayon | 64 | `Project76Profile.exe+8008700` |  |
-| `fCombatFleeCoverDistanceMax` | combat + fuite + couverture + distance + maximum | 2048 | `Project76Profile.exe+80087A0` |  |
-| `fCombatFleeCoverDistanceMin` | combat + fuite + couverture + distance + minimum | 1024 | `Project76Profile.exe+8008780` |  |
-| `fCombatFleeCoverSearchDistance` | combat + fuite + couverture + recherche + distance | 4096 | `Project76Profile.exe+80087E0` |  |
-| `fCombatFleeCoverSearchRadius` | combat + fuite + couverture + recherche + rayon | 3072 | `Project76Profile.exe+80087C0` |  |
-| `fCombatFleeDistanceExterior` | combat + fuite + distance + extérieur | 4096 | `Project76Profile.exe+8008820` |  |
-| `fCombatFleeDistanceInterior` | combat + fuite + distance + intérieur | 2048 | `Project76Profile.exe+8008800` |  |
-| `fCombatFleeDoorDistanceMax` | combat + fuite + porte + distance + maximum | 1024 | `Project76Profile.exe+8008740` |  |
-| `fCombatFleeDoorTargetCheckDistance` | combat + fuite + porte + cible + vérification + distance | 128 | `Project76Profile.exe+8008760` |  |
-| `fCombatFleeInitialDoorRestrictChance` | combat + fuite + initial + porte + restreindre + chance | 0.75 | `Project76Profile.exe+80088C0` | Peut-être |
-| [[fCombatFleeLastDoorRestrictTime]] | combat + fuite + dernier + porte + restreindre + temps | 30 | `Project76Profile.exe+8008880` |  |
-| `fCombatFleePanicChance` | combat + fuite + « panic » + chance | 0.5 | `Project76Profile.exe+80088E0` | Peut-être |
-| `fCombatFleeTargetAvoidRadius` | combat + fuite + cible + éviter + rayon | 256 | `Project76Profile.exe+8008840` |  |
-| `fCombatFleeTargetGatherRadius` | combat + fuite + cible + « gather » + rayon | 3072 | `Project76Profile.exe+8008860` |  |
-| `fCombatFleeUseDoorChance` | combat + fuite + utilisation + porte + chance | 0.33 | `Project76Profile.exe+8008720` |  |
-| `fCombatFleeUseDoorRestrictTime` | combat + fuite + utilisation + porte + restreindre + temps | 15 | `Project76Profile.exe+80088A0` | Peut-être |
-| `fCombatFlightEffectiveDistance` | combat + vol + « effective » + distance | 512 | `Project76Profile.exe+80006A0` |  |
-| `fCombatFlightMinimumRange` | combat + vol + minimum + portée | 1536 | `Project76Profile.exe+8000680` |  |
-| `fCombatFlyingAttackTargetDistanceThreshold` | combat + en vol + attaque + cible + distance + seuil | 256 | `Project76Profile.exe+80071E0` | Peut-être |
-| [[fCombatFlyingGroundAttackSearchMul]] | combat + en vol + sol + attaque + recherche + « mul » | 3 | `Project76Profile.exe+8007120` |  |
-| `fCombatFlyingGroundAttackSearchMult` | combat + en vol + sol + attaque + recherche + multiplicateur | 3 | `Project76Profile.exe+8007080` |  |
-| `fCombatFollowTargetAccelerationMult` | combat + suivre + cible + accélération + multiplicateur | 5 | `Project76Profile.exe+800AA00` |  |
-| [[fCombatFollowTargetAvoidDistanceMult]] | combat + suivre + cible + éviter + distance + multiplicateur | 1 | `Project76Profile.exe+800A980` |  |
-| `fCombatFollowTargetCheckNearPathDistance` | combat + suivre + cible + vérification + proche + chemin + distance | 96 | `Project76Profile.exe+800AB00` |  |
-| [[fCombatFollowTargetCheckNearPathDistanceThreshold]] | combat + suivre + cible + vérification + proche + chemin + distance + seuil | 64 | `Project76Profile.exe+800AB20` |  |
-| `fCombatFollowTargetDecelerationMult` | combat + suivre + cible + décélération + multiplicateur | 5 | `Project76Profile.exe+800AA20` |  |
-| [[fCombatFollowTargetDesiredGoalAngle]] | combat + suivre + cible + voulu + but + angle | 135 | `Project76Profile.exe+800A920` |  |
-| `fCombatFollowTargetLeaderMatchSpeedTime` | combat + suivre + cible + « leader » + partie + vitesse + temps | 1 | `Project76Profile.exe+800AA60` |  |
-| `fCombatFollowTargetMatchAimDistanceMax` | combat + suivre + cible + partie + visée + distance + maximum | 1024 | `Project76Profile.exe+800AAE0` |  |
-| `fCombatFollowTargetMatchAimDistanceMin` | combat + suivre + cible + partie + visée + distance + minimum | 768 | `Project76Profile.exe+800AAC0` |  |
-| `fCombatFollowTargetMatchSpeedTime` | combat + suivre + cible + partie + vitesse + temps | 0.5 | `Project76Profile.exe+800AA40` |  |
-| `fCombatFollowTargetMatchStanceDistanceMax` | combat + suivre + cible + partie + posture + distance + maximum | 256 | `Project76Profile.exe+800AAA0` |  |
-| `fCombatFollowTargetMatchStanceDistanceMin` | combat + suivre + cible + partie + posture + distance + minimum | 128 | `Project76Profile.exe+800AA80` |  |
-| [[fCombatFollowTargetMinDistanceMult]] | combat + suivre + cible + minimum + distance + multiplicateur | 0.5 | `Project76Profile.exe+800A9A0` |  |
-| `fCombatFollowTargetRetryTime` | combat + suivre + cible + réessayer + temps | 3 | `Project76Profile.exe+800A9C0` |  |
-| `fCombatFollowTargetStationaryDistanceOffset` | combat + suivre + cible + « stationary » + distance + décalage | 192 | `Project76Profile.exe+800AB60` |  |
-| `fCombatFollowTargetStationarySpeedThreshold` | combat + suivre + cible + « stationary » + vitesse + seuil | 64 | `Project76Profile.exe+800AB40` |  |
-| `fCombatFollowTargetUpdateTime` | combat + suivre + cible + mise à jour + temps | 0.1 | `Project76Profile.exe+800A9E0` |  |
-| `fCombatGroupMemberKilledCommentDistance` | combat + groupe + membre + tué + commentaire + distance | 1024 | `Project76Profile.exe+8000AE0` |  |
-| `fCombatGroupMemberKilledGlanceDistance` | combat + groupe + membre + tué + coup d'œil + distance | 256 | `Project76Profile.exe+8000B00` |  |
-| `fCombatGuardFollowBufferDistance` | combat + garde + suivre + mémoire tampon + distance | 384 | `Project76Profile.exe+800F850` | Peut-être |
-| [[fCombatHideAttackedTimeThreshold]] | combat + cacher + attaqué + temps + seuil | 1 | `Project76Profile.exe+8000820` |  |
-| `fCombatHideFailedTargetDistance` | combat + cacher + échoué + cible + distance | 128 | `Project76Profile.exe+8008900` |  |
-| `fCombatHideFailedTargetLOSDistance` | combat + cacher + échoué + cible + ligne de vue + distance | 384 | `Project76Profile.exe+8008920` |  |
-| [[fCombatHidePlayerTeammateDistanceMax]] | combat + cacher + joueur + coéquipier + distance + maximum | 384 | `Project76Profile.exe+8008980` |  |
-| [[fCombatHidePlayerTeammateDistanceMid]] | combat + cacher + joueur + coéquipier + distance + moyen | 256 | `Project76Profile.exe+8008960` |  |
-| `fCombatHidePlayerTeammateDistanceMin` | combat + cacher + joueur + coéquipier + distance + minimum | 192 | `Project76Profile.exe+8008940` |  |
-| `fCombatHideUnreachableLocationDistance` | combat + cacher + inaccessible + lieu + distance | 128 | `Project76Profile.exe+8000840` |  |
-| [[fCombatHideUnreachableLocationDistancePlayer]] | combat + cacher + inaccessible + lieu + distance + joueur | 1536 | `Project76Profile.exe+8000860` |  |
-| `fCombatHideUnreachableLocationTargetDistanceMult` | combat + cacher + inaccessible + lieu + cible + distance + multiplicateur | 1 | `Project76Profile.exe+8000880` |  |
-| `fCombatHoverOptimalRangeBufferDistance` | combat + survol + idéal + portée + mémoire tampon + distance | 256 | `Project76Profile.exe+8006E40` | Peut-être |
-| `fCombatHoverStrafeDistanceMin` | combat + survol + pas de côté + distance + minimum | 3000 | `Project76Profile.exe+8006F40` | Peut-être |
-| `fCombatInventoryDesiredRangeScoreMultMax` | combat + inventaire + voulu + portée + score + multiplicateur + maximum | 10 | `Project76Profile.exe+80084E0` |  |
-| `fCombatInventoryDesiredRangeScoreMultMid` | combat + inventaire + voulu + portée + score + multiplicateur + moyen | 2 | `Project76Profile.exe+80084C0` |  |
-| `fCombatInventoryDesiredRangeScoreMultMin` | combat + inventaire + voulu + portée + score + multiplicateur + minimum | 1.5 | `Project76Profile.exe+80084A0` |  |
-| `fCombatInventoryMaxRangeEquippedBonus` | combat + inventaire + maximum + portée + équipé + bonus | 384 | `Project76Profile.exe+8008440` |  |
-| [[fCombatInventoryMaxRangeScoreMult]] | combat + inventaire + maximum + portée + score + multiplicateur | 0.1 | `Project76Profile.exe+8008460` |  |
-| [[fCombatInventoryMeleeEquipRange]] | combat + inventaire + corps à corps + équiper + portée | 256 | `Project76Profile.exe+8008380` |  |
-| [[fCombatInventoryMinRangeScoreMult]] | combat + inventaire + minimum + portée + score + multiplicateur | 0.1 | `Project76Profile.exe+8008480` |  |
-| `fCombatInventoryMinRangeUnequippedBonus` | combat + inventaire + minimum + portée + « unequipped » + bonus | 256 | `Project76Profile.exe+8008420` |  |
-| [[fCombatInventoryOptimalRangeCollisionOffset]] | combat + inventaire + idéal + portée + collision + décalage | 1 | `Project76Profile.exe+8008540` |  |
-| [[fCombatInventoryOptimalRangeMultMin]] | combat + inventaire + idéal + portée + multiplicateur + minimum | 128 | `Project76Profile.exe+8008520` |  |
-| [[fCombatInventoryOptimalRangePercent]] | combat + inventaire + idéal + portée + pourcentage | 0.5 | `Project76Profile.exe+8008500` |  |
-| `fCombatInventoryRangedScoreMult` | combat + inventaire + à distance + score + multiplicateur | 2 | `Project76Profile.exe+8008660` |  |
-| [[fCombatInventoryShieldEquipRange]] | combat + inventaire + bouclier + équiper + portée | 256 | `Project76Profile.exe+80083E0` |  |
-| [[fCombatInventoryThrownEquipRange]] | combat + inventaire + « thrown » + équiper + portée | 512 | `Project76Profile.exe+80083C0` |  |
-| [[fCombatInventoryTorchEquipRange]] | combat + inventaire + torche + équiper + portée | 256 | `Project76Profile.exe+8008400` |  |
-| `fCombatLandingSearchDistance` | combat + atterrissage + recherche + distance | 6000 | `Project76Profile.exe+8007160` |  |
-| `fCombatLandingZoneDistance` | combat + atterrissage + zone + distance | 6000 | `Project76Profile.exe+8007140` |  |
-| `fCombatLocationTargetRadiusMin` | combat + lieu + cible + rayon + minimum | 10 | `Project76Profile.exe+800F830` | Peut-être |
-| `fCombatLowFleeingTargetHitPercent` | combat + bas + « fleeing » + cible + coup reçu/donné + pourcentage | 0.25 | `Project76Profile.exe+800FFD0` | Peut-être |
-| `fCombatLowMaxAttackDistance` | combat + bas + maximum + attaque + distance | 2048 | `Project76Profile.exe+800FFF0` |  |
-| `fCombatLowTargetHitPercent` | combat + bas + cible + coup reçu/donné + pourcentage | 0.5 | `Project76Profile.exe+800FFB0` | Peut-être |
-| [[fCombatMagicArmorDistanceMax]] | combat + magie/effets + armure + distance + maximum | 512 | `Project76Profile.exe+80078E0` |  |
-| [[fCombatMagicArmorDistanceMin]] | combat + magie/effets + armure + distance + minimum | 256 | `Project76Profile.exe+80078C0` |  |
-| [[fCombatMagicBoundItemDistance]] | combat + magie/effets + « bound » + objet + distance | 1024 | `Project76Profile.exe+8007880` |  |
-| [[fCombatMagicCloakDistanceMax]] | combat + magie/effets + « cloak » + distance + maximum | 384 | `Project76Profile.exe+80077E0` |  |
-| [[fCombatMagicCloakDistanceMin]] | combat + magie/effets + « cloak » + distance + minimum | 128 | `Project76Profile.exe+80077C0` |  |
-| [[fCombatMagicDisarmDistance]] | combat + magie/effets + « disarm » + distance | 256 | `Project76Profile.exe+8007760` |  |
-| [[fCombatMagicInvisibilityDistance]] | combat + magie/effets + « invisibility » + distance | 1024 | `Project76Profile.exe+8007840` |  |
-| [[fCombatMagicParalyzeDistance]] | combat + magie/effets + « paralyze » + distance | 384 | `Project76Profile.exe+80079A0` |  |
-| `fCombatMagicReanimateDistance` | combat + magie/effets + « reanimate » + distance | 1024 | `Project76Profile.exe+8007940` |  |
-| `fCombatMagicStaggerDistance` | combat + magie/effets + déséquilibre + distance | 256 | `Project76Profile.exe+8007700` |  |
-| `fCombatMagicTargetEffectMinCastTime` | combat + magie/effets + cible + effet + minimum + lancer + temps | 10 | `Project76Profile.exe+8007900` | Peut-être |
-| `fCombatMagicWardAttackRangeDistance` | combat + magie/effets + protection magique + attaque + portée + distance | 384 | `Project76Profile.exe+8007600` |  |
-| [[fCombatMaintainOptimalRangeCheckPathTime]] | combat + maintenir + idéal + portée + vérification + chemin + temps | 0.5 | `Project76Profile.exe+8003620` |  |
-| `fCombatMaintainOptimalRangeDelayTime` | combat + maintenir + idéal + portée + délai + temps | 3 | `Project76Profile.exe+8003660` |  |
-| `fCombatMaintainOptimalRangeDistanceMin` | combat + maintenir + idéal + portée + distance + minimum | 64 | `Project76Profile.exe+8003640` |  |
-| `fCombatMaintainOptimalRangeFullSpeedRadius` | combat + maintenir + idéal + portée + plein + vitesse + rayon | 1536 | `Project76Profile.exe+8003600` |  |
-| `fCombatMaintainOptimalRangeLateralAimAngleMax` | combat + maintenir + idéal + portée + latéral + visée + angle + maximum | 12 | `Project76Profile.exe+8003540` |  |
-| `fCombatMaintainOptimalRangeLateralAimAngleMin` | combat + maintenir + idéal + portée + latéral + visée + angle + minimum | 4 | `Project76Profile.exe+8003520` |  |
-| `fCombatMaintainOptimalRangeLateralHeadingAngle` | combat + maintenir + idéal + portée + latéral + cap + angle | 1 | `Project76Profile.exe+8003580` | Peut-être |
-| `fCombatMaintainOptimalRangeLateralRotateMult` | combat + maintenir + idéal + portée + latéral + rotation + multiplicateur | 2 | `Project76Profile.exe+8003560` |  |
-| `fCombatMaintainOptimalRangeLocationWidthMult` | combat + maintenir + idéal + portée + lieu + largeur + multiplicateur | 2 | `Project76Profile.exe+8003440` |  |
-| `fCombatMaintainOptimalRangeMaxBackwardAngle` | combat + maintenir + idéal + portée + maximum + « backward » + angle | 60 | `Project76Profile.exe+80033C0` |  |
-| `fCombatMaintainOptimalRangeMaxForwardAngle` | combat + maintenir + idéal + portée + maximum + avant + angle | 30 | `Project76Profile.exe+80033A0` |  |
-| [[fCombatMaintainOptimalRangeMinBackwardDistance]] | combat + maintenir + idéal + portée + minimum + « backward » + distance | 64 | `Project76Profile.exe+8003400` |  |
-| [[fCombatMaintainOptimalRangeMinForwardDistance]] | combat + maintenir + idéal + portée + minimum + avant + distance | 512 | `Project76Profile.exe+80033E0` |  |
-| `fCombatMaintainOptimalRangeOffsetAngle` | combat + maintenir + idéal + portée + décalage + angle | 8 | `Project76Profile.exe+80034E0` |  |
-| `fCombatMaintainOptimalRangeOffsetMaxRotateMult` | combat + maintenir + idéal + portée + décalage + maximum + rotation + multiplicateur | 0.5 | `Project76Profile.exe+8003500` |  |
-| `fCombatMaintainOptimalRangeRepathBackwardDistance` | combat + maintenir + idéal + portée + recalcul du chemin + « backward » + distance | 256 | `Project76Profile.exe+8003480` | Peut-être |
-| [[fCombatMaintainOptimalRangeRepathForwardDistance]] | combat + maintenir + idéal + portée + recalcul du chemin + avant + distance | 128 | `Project76Profile.exe+8003460` |  |
-| [[fCombatMaintainOptimalRangeRepathMinDistance]] | combat + maintenir + idéal + portée + recalcul du chemin + minimum + distance | 192 | `Project76Profile.exe+80034A0` |  |
-| [[fCombatMaintainOptimalRangeRepathTime]] | combat + maintenir + idéal + portée + recalcul du chemin + temps | 2.5 | `Project76Profile.exe+80034C0` |  |
-| [[fCombatMaintainOptimalRangeStopMultBackward]] | combat + maintenir + idéal + portée + arrêt + multiplicateur + « backward » | 0.25 | `Project76Profile.exe+80036A0` |  |
-| [[fCombatMaintainOptimalRangeStopMultForward]] | combat + maintenir + idéal + portée + arrêt + multiplicateur + avant | 0.75 | `Project76Profile.exe+8003680` |  |
-| `fCombatMaintainOptimalRangeSwitchDirectionAimAngle` | combat + maintenir + idéal + portée + changer + direction + visée + angle | 1 | `Project76Profile.exe+80035A0` |  |
-| [[fCombatMaintainOptimalRangeSwitchDirectionAngle]] | combat + maintenir + idéal + portée + changer + direction + angle | 2 | `Project76Profile.exe+80035C0` |  |
-| [[fCombatMaintainOptimalRangeSwitchDirectionThresholdAngle]] | combat + maintenir + idéal + portée + changer + direction + seuil + angle | 1 | `Project76Profile.exe+80035E0` |  |
-| [[fCombatMantleCollisionQueryDistance]] | combat + escalade + collision + requête + distance | 64 | `Project76Profile.exe+80052A0` |  |
+| [[fCombatDistance]] | Combat des PNJ : distance | 141 | `Project76Profile.exe+8012870` |  |
+| [[fCombatDistanceMin]] | Combat des PNJ : distance minimum | 400 | `Project76Profile.exe+8012ED0` |  |
+| `fCombatDiveBombSlowDownDistance` | Combat des PNJ, attaque en piqué : distance de ralentissement | 1024 | `Project76Profile.exe+8006CE0` |  |
+| `fCombatDodgeAcceptableThreatScoreMult` | Combat des PNJ, esquive, menace permise : multiplicateur de note | 0.5 | `Project76Profile.exe+8008D40` |  |
+| `fCombatDodgeAnimationDistanceOffset` | Combat des PNJ, esquive, animations : décalage de distance | -16 | `Project76Profile.exe+8008D60` |  |
+| [[fCombatDodgeAnticipateThreatTime]] | Combat des PNJ, esquive, anticipation : durée de la menace | 2 | `Project76Profile.exe+8008CC0` |  |
+| [[fCombatDodgeBufferDistance]] | Combat des PNJ, esquive : distance de réserve | 64 | `Project76Profile.exe+8008D20` |  |
+| `fCombatDodgeCheckThreatTime` | Combat des PNJ, esquive, vérification : durée de la menace | 0.1 | `Project76Profile.exe+8008DA0` |  |
+| `fCombatEffectiveDistanceAnticipateTime` | Combat des PNJ, distance réelle : durée d'anticipation | 1 | `Project76Profile.exe+80007C0` |  |
+| `fCombatEvadeAcceptableThreatScoreMult` | Combat des PNJ, esquive, menace permise : multiplicateur de note | 0.75 | `Project76Profile.exe+8008E40` |  |
+| `fCombatEvadeAnimationDistanceOffset` | Combat des PNJ, esquive, animations : décalage de distance | -16 | `Project76Profile.exe+8008F60` |  |
+| [[fCombatEvadeAnticipateThreatTime]] | Combat des PNJ, esquive, anticipation : durée de la menace | 1 | `Project76Profile.exe+8008E80` |  |
+| [[fCombatEvadeDistance]] | Combat des PNJ, esquive : distance | 256 | `Project76Profile.exe+8008EA0` |  |
+| `fCombatEvadeMinDistanceMult` | Combat des PNJ, esquive : multiplicateur de distance minimum | 0.5 | `Project76Profile.exe+8008EC0` |  |
+| `fCombatEvadeMinPathDistance` | Combat des PNJ, esquive : distance minimum des chemins | 256 | `Project76Profile.exe+8008E60` |  |
+| `fCombatEvadeRestartPathDistance` | Combat des PNJ, esquive, remise à zéro : distance des chemins | 64 | `Project76Profile.exe+8008EE0` |  |
+| `fCombatEvadeThreatAngle` | Combat des PNJ, esquive : angle de la menace | 20 | `Project76Profile.exe+8008F00` |  |
+| [[fCombatFallbackDistanceMax]] | Combat des PNJ, recul : distance maximum | 256 | `Project76Profile.exe+8002A20` |  |
+| `fCombatFallbackDistanceMin` | Combat des PNJ, recul : distance minimum | 96 | `Project76Profile.exe+8002A00` |  |
+| `fCombatFallbackMinMovementDistance` | Combat des PNJ, recul : distance minimum de déplacement | 64 | `Project76Profile.exe+8002A40` |  |
+| [[fCombatFindAllyAttackLocationDistanceMax]] | Combat des PNJ, recherche, alliés, attaque : distance maximum du lieu | 4096 | `Project76Profile.exe+8008240` |  |
+| [[fCombatFindAllyAttackLocationDistanceMin]] | Combat des PNJ, recherche, alliés, attaque : distance minimum du lieu | 256 | `Project76Profile.exe+8008220` |  |
+| `fCombatFindAttackLocationAvoidTargetCost` | Combat des PNJ, d'où attaquer, esquive : prix de la cible | 2 | `Project76Profile.exe+80081A0` |  |
+| `fCombatFindAttackLocationAvoidTargetRadius` | Combat des PNJ, d'où attaquer, esquive : rayon de la cible | 256 | `Project76Profile.exe+8008180` |  |
+| `fCombatFindAttackLocationFindPartnerDistance` | Combat des PNJ, d'où attaquer, recherche : distance à deux | 768 | `Project76Profile.exe+8008160` |  |
+| [[fCombatFindAttackLocationGoalHeuristicOutsideRangeMult]] | Combat des PNJ, d'où attaquer, destination, estimation, en extérieur : multiplicateur de portée | 2 | `Project76Profile.exe+80080C0` |  |
+| [[fCombatFindAttackLocationGoalHeuristicOutsideRangePenalty]] | Combat des PNJ, d'où attaquer, destination, estimation, en extérieur : pénalité de portée | 1024 | `Project76Profile.exe+80080E0` |  |
+| [[fCombatFindAttackLocationMinimumDistance]] | Combat des PNJ, d'où attaquer : distance minimum | 16 | `Project76Profile.exe+80081E0` |  |
+| `fCombatFindAttackLocationNearTargetDistance` | Combat des PNJ, d'où attaquer, de près : distance de la cible | 512 | `Project76Profile.exe+8008060` |  |
+| `fCombatFindAttackLocationSearchDistanceMax` | Combat des PNJ, d'où attaquer : distance maximum de recherche | 4096 | `Project76Profile.exe+8008140` |  |
+| `fCombatFindAttackLocationSearchDistanceMid` | Combat des PNJ, d'où attaquer : distance moyenne de recherche | 2048 | `Project76Profile.exe+8008120` |  |
+| `fCombatFindAttackLocationSearchDistanceMin` | Combat des PNJ, d'où attaquer : distance minimum de recherche | 1024 | `Project76Profile.exe+8008100` |  |
+| `fCombatFindLateralAttackLocationDistanceMax` | Combat des PNJ, recherche, sur le côté, attaque : distance maximum du lieu | 512 | `Project76Profile.exe+80080A0` |  |
+| `fCombatFindLateralAttackLocationDistanceMin` | Combat des PNJ, recherche, sur le côté, attaque : distance minimum du lieu | 64 | `Project76Profile.exe+8008080` |  |
+| `fCombatFindPartnerUsingCoverScoreMult` | Combat des PNJ, recherche, à deux, utilisation, à couvert : multiplicateur de note | 0.1 | `Project76Profile.exe+800C360` |  |
+| `fCombatFindValidLocationMinDistance` | Combat des PNJ, recherche : distance minimum du lieu permis | 128 | `Project76Profile.exe+8000980` |  |
+| `fCombatFlankingAngleOffset` | Combat des PNJ, contournement : décalage d'angle | 22.5 | `Project76Profile.exe+8003C20` |  |
+| [[fCombatFlankingAngleOffsetCostMult]] | Combat des PNJ, contournement, angle, décalage : multiplicateur de prix | 10 | `Project76Profile.exe+8003BC0` |  |
+| `fCombatFlankingAngleOffsetMax` | Combat des PNJ, contournement : décalage maximum d'angle | 30 | `Project76Profile.exe+8003C40` |  |
+| [[fCombatFlankingDirectionDistanceMult]] | Combat des PNJ, contournement, direction : multiplicateur de distance | 0.2 | `Project76Profile.exe+8003C00` |  |
+| `fCombatFlankingDirectionDistancePercentMult` | Combat des PNJ, contournement, direction : multiplicateur de distance, en pourcentage | 1 | `Project76Profile.exe+8003D40` |  |
+| `fCombatFlankingDirectionDistancePercentRange` | Combat des PNJ, contournement, direction : portée de distance, en pourcentage | 0.5 | `Project76Profile.exe+8003D20` |  |
+| [[fCombatFlankingDirectionGoalAngleOffset]] | Combat des PNJ, contournement, direction, destination : décalage d'angle | 15 | `Project76Profile.exe+8003CC0` |  |
+| `fCombatFlankingDirectionMult` | Combat des PNJ, contournement : multiplicateur de direction | 10 | `Project76Profile.exe+8003D00` |  |
+| [[fCombatFlankingDirectionOffsetCostMult]] | Combat des PNJ, contournement, direction, décalage : multiplicateur de prix | 5 | `Project76Profile.exe+8003BA0` |  |
+| `fCombatFlankingDirectionRotateAngleOffset` | Combat des PNJ, contournement, direction, rotation : décalage d'angle | 15 | `Project76Profile.exe+8003CE0` |  |
+| `fCombatFlankingDirectionStartAngleCost` | Combat des PNJ, contournement, direction, début : prix d'angle | 256 | `Project76Profile.exe+8003DA0` |  |
+| `fCombatFlankingDirectionStartAngleMax` | Combat des PNJ, contournement, direction : angle maximum de début | 30 | `Project76Profile.exe+8003D80` |  |
+| `fCombatFlankingDirectionStartAngleMin` | Combat des PNJ, contournement, direction : angle minimum de début | 15 | `Project76Profile.exe+8003D60` |  |
+| `fCombatFlankingDisableAttackTime` | Combat des PNJ, contournement, désactivation : durée d'attaque | 1 | `Project76Profile.exe+8004040` |  |
+| `fCombatFlankingDistanceMax` | Combat des PNJ, contournement : distance maximum | 1024 | `Project76Profile.exe+8003B40` |  |
+| `fCombatFlankingDistanceMin` | Combat des PNJ, contournement : distance minimum | 64 | `Project76Profile.exe+8003B20` |  |
+| `fCombatFlankingDistractChanceMax` | Combat des PNJ, contournement : chance maximum de distraction | 1 | `Project76Profile.exe+80040E0` |  |
+| `fCombatFlankingDistractChanceMin` | Combat des PNJ, contournement : chance minimum de distraction | 0.33 | `Project76Profile.exe+80040C0` |  |
+| `fCombatFlankingDistractDistanceMax` | Combat des PNJ, contournement : distance maximum de distraction | 512 | `Project76Profile.exe+8004160` |  |
+| `fCombatFlankingDistractDistanceMin` | Combat des PNJ, contournement : distance minimum de distraction | 64 | `Project76Profile.exe+8004140` |  |
+| `fCombatFlankingDistractSwitchDirectionChance` | Combat des PNJ, contournement, distraction, changement : chance de direction | 0.5 | `Project76Profile.exe+80041E0` |  |
+| `fCombatFlankingDistractTargetLifeTimeMax` | Combat des PNJ, contournement, distraction : durée maximum de la cible | 20 | `Project76Profile.exe+8004120` |  |
+| `fCombatFlankingDistractTargetLifeTimeMin` | Combat des PNJ, contournement, distraction : durée minimum de la cible | 4 | `Project76Profile.exe+8004100` |  |
+| [[fCombatFlankingDistractUpdateDistance]] | Combat des PNJ, contournement, distraction : distance de mise à jour | 256 | `Project76Profile.exe+80041C0` |  |
+| `fCombatFlankingDistractUpdateTime` | Combat des PNJ, contournement, distraction : durée de mise à jour | 0.5 | `Project76Profile.exe+8004180` |  |
+| [[fCombatFlankingDistractUpdateTimeMax]] | Combat des PNJ, contournement, distraction : durée maximum de mise à jour | 5 | `Project76Profile.exe+80041A0` |  |
+| `fCombatFlankingGoalAngleFarMax` | Combat des PNJ, contournement, de loin : angle maximum de la destination | 30 | `Project76Profile.exe+8003DE0` |  |
+| `fCombatFlankingGoalAngleFarMaxDistance` | Combat des PNJ, contournement, destination, angle : distance maximum de loin | 1024 | `Project76Profile.exe+8003E20` |  |
+| `fCombatFlankingGoalAngleFarMin` | Combat des PNJ, contournement, de loin : angle minimum de la destination | 10 | `Project76Profile.exe+8003DC0` |  |
+| `fCombatFlankingGoalAngleFarMinDistance` | Combat des PNJ, contournement, destination, angle : distance minimum de loin | 384 | `Project76Profile.exe+8003E00` |  |
+| [[fCombatFlankingGoalAngleNear]] | Combat des PNJ, contournement, de près : angle de la destination | 180 | `Project76Profile.exe+8003E40` |  |
+| `fCombatFlankingGoalCheckDistanceMax` | Combat des PNJ, contournement, destination : distance maximum de vérification | 512 | `Project76Profile.exe+8003F60` |  |
+| `fCombatFlankingGoalCheckDistanceMin` | Combat des PNJ, contournement, destination : distance minimum de vérification | 256 | `Project76Profile.exe+8003F40` |  |
+| [[fCombatFlankingGoalCheckDistanceMult]] | Combat des PNJ, contournement, destination, vérification : multiplicateur de distance | 0.75 | `Project76Profile.exe+8003F20` |  |
+| [[fCombatFlankingLocationGridSize]] | Combat des PNJ, contournement, lieu : taille de la grille | 32 | `Project76Profile.exe+8003BE0` |  |
+| `fCombatFlankingMaxTurnAngleGoal` | Combat des PNJ, contournement, destination : angle maximum de virage | 75 | `Project76Profile.exe+8004020` |  |
+| `fCombatFlankingMaxTurnAngleMax` | Combat des PNJ, contournement : angle maximum de virage | 60 | `Project76Profile.exe+8004000` |  |
+| `fCombatFlankingMaxTurnAngleMin` | Combat des PNJ, contournement : angle maximum minimum de virage | 45 | `Project76Profile.exe+8003FE0` |  |
+| `fCombatFlankingMaxTurnAngleRange` | Combat des PNJ, contournement, virage : portée maximum d'angle | 180 | `Project76Profile.exe+8003FA0` |  |
+| `fCombatFlankingMaxTurnAngleStart` | Combat des PNJ, contournement, début : angle maximum de virage | 15 | `Project76Profile.exe+8003FC0` |  |
+| [[fCombatFlankingNearDistance]] | Combat des PNJ, contournement : distance de près | 384 | `Project76Profile.exe+8003E60` |  |
+| `fCombatFlankingRotateAngle` | Combat des PNJ, contournement : angle de rotation | 135 | `Project76Profile.exe+8003F80` |  |
+| [[fCombatFlankingStalkRange]] | Combat des PNJ, contournement : portée de poursuite | 256 | `Project76Profile.exe+8004060` |  |
+| [[fCombatFlankingStalkTimeMax]] | Combat des PNJ, contournement : durée maximum de poursuite | 10 | `Project76Profile.exe+80040A0` |  |
+| `fCombatFlankingStalkTimeMin` | Combat des PNJ, contournement : durée minimum de poursuite | 0.01 | `Project76Profile.exe+8004080` |  |
+| `fCombatFlankingStepDistanceGoalMultMax` | Combat des PNJ, contournement, étape, distance : multiplicateur maximum de la destination | 0.25 | `Project76Profile.exe+8003EC0` |  |
+| `fCombatFlankingStepDistanceGoalMultMin` | Combat des PNJ, contournement, étape, distance : multiplicateur minimum de la destination | 0.1 | `Project76Profile.exe+8003EA0` |  |
+| `fCombatFlankingStepDistanceMax` | Combat des PNJ, contournement : distance maximum d'étape | 384 | `Project76Profile.exe+8003F00` |  |
+| `fCombatFlankingStepDistanceMin` | Combat des PNJ, contournement : distance minimum d'étape | 96 | `Project76Profile.exe+8003EE0` |  |
+| [[fCombatFlankingStepDistanceMult]] | Combat des PNJ, contournement, étape : multiplicateur de distance | 0.33 | `Project76Profile.exe+8003E80` |  |
+| `fCombatFlankingVarianceMax` | Combat des PNJ, contournement : écart maximum | 0.5 | `Project76Profile.exe+8003B80` |  |
+| `fCombatFlankingVarianceMin` | Combat des PNJ, contournement : écart minimum | 0 | `Project76Profile.exe+8003B60` |  |
+| `fCombatFleeAllyDistanceMax` | Combat des PNJ, fuite : distance maximum des alliés | 4096 | `Project76Profile.exe+80086E0` |  |
+| `fCombatFleeAllyDistanceMin` | Combat des PNJ, fuite : distance minimum des alliés | 1536 | `Project76Profile.exe+80086C0` |  |
+| `fCombatFleeAllyRadius` | Combat des PNJ, fuite : rayon des alliés | 64 | `Project76Profile.exe+8008700` |  |
+| `fCombatFleeCoverDistanceMax` | Combat des PNJ, fuite : distance maximum à couvert | 2048 | `Project76Profile.exe+80087A0` |  |
+| `fCombatFleeCoverDistanceMin` | Combat des PNJ, fuite : distance minimum à couvert | 1024 | `Project76Profile.exe+8008780` |  |
+| `fCombatFleeCoverSearchDistance` | Combat des PNJ, fuite, à couvert : distance de recherche | 4096 | `Project76Profile.exe+80087E0` |  |
+| `fCombatFleeCoverSearchRadius` | Combat des PNJ, fuite : rayon de recherche à couvert | 3072 | `Project76Profile.exe+80087C0` |  |
+| `fCombatFleeDistanceExterior` | Combat des PNJ, fuite, en extérieur : distance | 4096 | `Project76Profile.exe+8008820` |  |
+| `fCombatFleeDistanceInterior` | Combat des PNJ, fuite, en intérieur : distance | 2048 | `Project76Profile.exe+8008800` |  |
+| `fCombatFleeDoorDistanceMax` | Combat des PNJ, fuite : distance maximum des portes | 1024 | `Project76Profile.exe+8008740` |  |
+| `fCombatFleeDoorTargetCheckDistance` | Combat des PNJ, fuite, portes, cible : distance de vérification | 128 | `Project76Profile.exe+8008760` |  |
+| `fCombatFleeInitialDoorRestrictChance` | Combat des PNJ, fuite, portes : chance au départ de limite | 0.75 | `Project76Profile.exe+80088C0` | Peut-être |
+| [[fCombatFleeLastDoorRestrictTime]] | Combat des PNJ, fuite, portes la dernière fois : durée de limite | 30 | `Project76Profile.exe+8008880` |  |
+| `fCombatFleePanicChance` | Combat des PNJ, fuite : chance de la peur | 0.5 | `Project76Profile.exe+80088E0` | Peut-être |
+| `fCombatFleeTargetAvoidRadius` | Combat des PNJ, fuite, cible : rayon d'esquive | 256 | `Project76Profile.exe+8008840` |  |
+| `fCombatFleeTargetGatherRadius` | Combat des PNJ, fuite, cible : rayon de ramassage | 3072 | `Project76Profile.exe+8008860` |  |
+| `fCombatFleeUseDoorChance` | Combat des PNJ, fuite, utilisation : chance des portes | 0.33 | `Project76Profile.exe+8008720` |  |
+| `fCombatFleeUseDoorRestrictTime` | Combat des PNJ, fuite, utilisation, portes : durée de limite | 15 | `Project76Profile.exe+80088A0` | Peut-être |
+| `fCombatFlightEffectiveDistance` | Combat des PNJ, en vol : distance réelle | 512 | `Project76Profile.exe+80006A0` |  |
+| `fCombatFlightMinimumRange` | Combat des PNJ, en vol : portée minimum | 1536 | `Project76Profile.exe+8000680` |  |
+| `fCombatFlyingAttackTargetDistanceThreshold` | Combat des PNJ, en vol, attaque, cible : seuil de distance | 256 | `Project76Profile.exe+80071E0` | Peut-être |
+| [[fCombatFlyingGroundAttackSearchMul]] | Combat des PNJ, en vol, sol, attaque : multiplicateur de recherche | 3 | `Project76Profile.exe+8007120` |  |
+| `fCombatFlyingGroundAttackSearchMult` | Combat des PNJ, en vol, sol, attaque : multiplicateur de recherche | 3 | `Project76Profile.exe+8007080` |  |
+| `fCombatFollowTargetAccelerationMult` | Combat des PNJ, suivre la cible : multiplicateur d'accélération | 5 | `Project76Profile.exe+800AA00` |  |
+| [[fCombatFollowTargetAvoidDistanceMult]] | Combat des PNJ, suivre la cible, esquive : multiplicateur de distance | 1 | `Project76Profile.exe+800A980` |  |
+| `fCombatFollowTargetCheckNearPathDistance` | Combat des PNJ, suivre la cible, vérification, de près : distance des chemins | 96 | `Project76Profile.exe+800AB00` |  |
+| [[fCombatFollowTargetCheckNearPathDistanceThreshold]] | Combat des PNJ, suivre la cible, vérification, de près, chemins : seuil de distance | 64 | `Project76Profile.exe+800AB20` |  |
+| `fCombatFollowTargetDecelerationMult` | Combat des PNJ, suivre la cible : multiplicateur de ralentissement | 5 | `Project76Profile.exe+800AA20` |  |
+| [[fCombatFollowTargetDesiredGoalAngle]] | Combat des PNJ, suivre la cible : angle de la destination voulue | 135 | `Project76Profile.exe+800A920` |  |
+| `fCombatFollowTargetLeaderMatchSpeedTime` | Combat des PNJ, suivre la cible, chef ou propriétaire, partie : durée de vitesse | 1 | `Project76Profile.exe+800AA60` |  |
+| `fCombatFollowTargetMatchAimDistanceMax` | Combat des PNJ, suivre la cible, partie : distance maximum de visée | 1024 | `Project76Profile.exe+800AAE0` |  |
+| `fCombatFollowTargetMatchAimDistanceMin` | Combat des PNJ, suivre la cible, partie : distance minimum de visée | 768 | `Project76Profile.exe+800AAC0` |  |
+| `fCombatFollowTargetMatchSpeedTime` | Combat des PNJ, suivre la cible, partie : durée de vitesse | 0.5 | `Project76Profile.exe+800AA40` |  |
+| `fCombatFollowTargetMatchStanceDistanceMax` | Combat des PNJ, suivre la cible, partie : distance maximum de la posture | 256 | `Project76Profile.exe+800AAA0` |  |
+| `fCombatFollowTargetMatchStanceDistanceMin` | Combat des PNJ, suivre la cible, partie : distance minimum de la posture | 128 | `Project76Profile.exe+800AA80` |  |
+| [[fCombatFollowTargetMinDistanceMult]] | Combat des PNJ, suivre la cible : multiplicateur de distance minimum | 0.5 | `Project76Profile.exe+800A9A0` |  |
+| `fCombatFollowTargetRetryTime` | Combat des PNJ, suivre la cible : durée d'essais | 3 | `Project76Profile.exe+800A9C0` |  |
+| `fCombatFollowTargetStationaryDistanceOffset` | Combat des PNJ, suivre la cible : décalage de distance immobile | 192 | `Project76Profile.exe+800AB60` |  |
+| `fCombatFollowTargetStationarySpeedThreshold` | Combat des PNJ, suivre la cible : seuil de vitesse immobile | 64 | `Project76Profile.exe+800AB40` |  |
+| `fCombatFollowTargetUpdateTime` | Combat des PNJ, suivre la cible : durée de mise à jour | 0.1 | `Project76Profile.exe+800A9E0` |  |
+| `fCombatGroupMemberKilledCommentDistance` | Combat des PNJ, groupe, membres du groupe, mise à mort : distance des commentaires | 1024 | `Project76Profile.exe+8000AE0` |  |
+| `fCombatGroupMemberKilledGlanceDistance` | Combat des PNJ, groupe, membres du groupe, mise à mort : distance de regard | 256 | `Project76Profile.exe+8000B00` |  |
+| `fCombatGuardFollowBufferDistance` | Combat des PNJ, gardes, suivi : distance de réserve | 384 | `Project76Profile.exe+800F850` | Peut-être |
+| [[fCombatHideAttackedTimeThreshold]] | Combat des PNJ, se cacher, attaque : seuil de durée | 1 | `Project76Profile.exe+8000820` |  |
+| `fCombatHideFailedTargetDistance` | Combat des PNJ, se cacher, échec : distance de la cible | 128 | `Project76Profile.exe+8008900` |  |
+| `fCombatHideFailedTargetLOSDistance` | Combat des PNJ, se cacher, échec, cible : distance de ligne de vue | 384 | `Project76Profile.exe+8008920` |  |
+| [[fCombatHidePlayerTeammateDistanceMax]] | Combat des PNJ, se cacher, joueur : distance maximum de l'équipe | 384 | `Project76Profile.exe+8008980` |  |
+| [[fCombatHidePlayerTeammateDistanceMid]] | Combat des PNJ, se cacher, joueur : distance moyenne de l'équipe | 256 | `Project76Profile.exe+8008960` |  |
+| `fCombatHidePlayerTeammateDistanceMin` | Combat des PNJ, se cacher, joueur : distance minimum de l'équipe | 192 | `Project76Profile.exe+8008940` |  |
+| `fCombatHideUnreachableLocationDistance` | Combat des PNJ, se cacher, hors d'atteinte : distance du lieu | 128 | `Project76Profile.exe+8000840` |  |
+| [[fCombatHideUnreachableLocationDistancePlayer]] | Combat des PNJ, se cacher, hors d'atteinte, joueur : distance du lieu | 1536 | `Project76Profile.exe+8000860` |  |
+| `fCombatHideUnreachableLocationTargetDistanceMult` | Combat des PNJ, se cacher, hors d'atteinte, lieu, cible : multiplicateur de distance | 1 | `Project76Profile.exe+8000880` |  |
+| `fCombatHoverOptimalRangeBufferDistance` | Combat des PNJ, en vol, portée idéale : distance de réserve | 256 | `Project76Profile.exe+8006E40` | Peut-être |
+| `fCombatHoverStrafeDistanceMin` | Combat des PNJ, en vol : distance minimum de déplacement de côté | 3000 | `Project76Profile.exe+8006F40` | Peut-être |
+| `fCombatInventoryDesiredRangeScoreMultMax` | Combat des PNJ, choix de l'équipement, portée voulue : multiplicateur de note maximum | 10 | `Project76Profile.exe+80084E0` |  |
+| `fCombatInventoryDesiredRangeScoreMultMid` | Combat des PNJ, choix de l'équipement, portée voulue : multiplicateur moyen de note | 2 | `Project76Profile.exe+80084C0` |  |
+| `fCombatInventoryDesiredRangeScoreMultMin` | Combat des PNJ, choix de l'équipement, portée voulue : multiplicateur de note minimum | 1.5 | `Project76Profile.exe+80084A0` |  |
+| `fCombatInventoryMaxRangeEquippedBonus` | Combat des PNJ, choix de l'équipement, portée : bonus maximum d'équipement | 384 | `Project76Profile.exe+8008440` |  |
+| [[fCombatInventoryMaxRangeScoreMult]] | Combat des PNJ, choix de l'équipement, portée : multiplicateur de note maximum | 0.1 | `Project76Profile.exe+8008460` |  |
+| [[fCombatInventoryMeleeEquipRange]] | Combat des PNJ, choix de l'équipement, au corps à corps : portée d'équipement | 256 | `Project76Profile.exe+8008380` |  |
+| [[fCombatInventoryMinRangeScoreMult]] | Combat des PNJ, choix de l'équipement, portée : multiplicateur de note minimum | 0.1 | `Project76Profile.exe+8008480` |  |
+| `fCombatInventoryMinRangeUnequippedBonus` | Combat des PNJ, choix de l'équipement, portée : bonus minimum d'équipement | 256 | `Project76Profile.exe+8008420` |  |
+| [[fCombatInventoryOptimalRangeCollisionOffset]] | Combat des PNJ, choix de l'équipement, portée idéale : décalage des collisions | 1 | `Project76Profile.exe+8008540` |  |
+| [[fCombatInventoryOptimalRangeMultMin]] | Combat des PNJ, choix de l'équipement : multiplicateur de portée idéale minimum | 128 | `Project76Profile.exe+8008520` |  |
+| [[fCombatInventoryOptimalRangePercent]] | Combat des PNJ, choix de l'équipement : portée idéale, en pourcentage | 0.5 | `Project76Profile.exe+8008500` |  |
+| `fCombatInventoryRangedScoreMult` | Combat des PNJ, choix de l'équipement, à distance : multiplicateur de note | 2 | `Project76Profile.exe+8008660` |  |
+| [[fCombatInventoryShieldEquipRange]] | Combat des PNJ, choix de l'équipement, protection : portée d'équipement | 256 | `Project76Profile.exe+80083E0` |  |
+| [[fCombatInventoryThrownEquipRange]] | Combat des PNJ, choix de l'équipement, lancer : portée d'équipement | 512 | `Project76Profile.exe+80083C0` |  |
+| [[fCombatInventoryTorchEquipRange]] | Combat des PNJ, choix de l'équipement, lampe : portée d'équipement | 256 | `Project76Profile.exe+8008400` |  |
+| `fCombatLandingSearchDistance` | Combat des PNJ, atterrissage : distance de recherche | 6000 | `Project76Profile.exe+8007160` |  |
+| `fCombatLandingZoneDistance` | Combat des PNJ, atterrissage : distance de la zone | 6000 | `Project76Profile.exe+8007140` |  |
+| `fCombatLocationTargetRadiusMin` | Combat des PNJ, lieu : rayon minimum de la cible | 10 | `Project76Profile.exe+800F830` | Peut-être |
+| `fCombatLowFleeingTargetHitPercent` | Combat des PNJ, fuite bas, cible : impact, en pourcentage | 0.25 | `Project76Profile.exe+800FFD0` | Peut-être |
+| `fCombatLowMaxAttackDistance` | Combat des PNJ : distance maximum d'attaque bas | 2048 | `Project76Profile.exe+800FFF0` |  |
+| `fCombatLowTargetHitPercent` | Combat des PNJ, cible basse : impact, en pourcentage | 0.5 | `Project76Profile.exe+800FFB0` | Peut-être |
+| [[fCombatMagicArmorDistanceMax]] | Combat des PNJ, effets magiques : distance maximum d'armure | 512 | `Project76Profile.exe+80078E0` |  |
+| [[fCombatMagicArmorDistanceMin]] | Combat des PNJ, effets magiques : distance minimum d'armure | 256 | `Project76Profile.exe+80078C0` |  |
+| [[fCombatMagicBoundItemDistance]] | Combat des PNJ, effets magiques, limite : distance des objets | 1024 | `Project76Profile.exe+8007880` |  |
+| [[fCombatMagicCloakDistanceMax]] | Combat des PNJ, effets magiques : distance maximum de l'invisibilité | 384 | `Project76Profile.exe+80077E0` |  |
+| [[fCombatMagicCloakDistanceMin]] | Combat des PNJ, effets magiques : distance minimum de l'invisibilité | 128 | `Project76Profile.exe+80077C0` |  |
+| [[fCombatMagicDisarmDistance]] | Combat des PNJ, effets magiques : distance de désarmement | 256 | `Project76Profile.exe+8007760` |  |
+| [[fCombatMagicInvisibilityDistance]] | Combat des PNJ, effets magiques : distance de l'invisibilité | 1024 | `Project76Profile.exe+8007840` |  |
+| [[fCombatMagicParalyzeDistance]] | Combat des PNJ, effets magiques : distance de la paralysie | 384 | `Project76Profile.exe+80079A0` |  |
+| `fCombatMagicReanimateDistance` | Combat des PNJ, effets magiques : distance de l'invocation | 1024 | `Project76Profile.exe+8007940` |  |
+| `fCombatMagicStaggerDistance` | Combat des PNJ, effets magiques : distance de déséquilibre | 256 | `Project76Profile.exe+8007700` |  |
+| `fCombatMagicTargetEffectMinCastTime` | Combat des PNJ, effets magiques, cible : durée minimum de lancement | 10 | `Project76Profile.exe+8007900` | Peut-être |
+| `fCombatMagicWardAttackRangeDistance` | Combat des PNJ, effets magiques, protection, attaque : distance de portée | 384 | `Project76Profile.exe+8007600` |  |
+| [[fCombatMaintainOptimalRangeCheckPathTime]] | Combat des PNJ, garder la bonne distance, vérification : durée des chemins | 0.5 | `Project76Profile.exe+8003620` |  |
+| `fCombatMaintainOptimalRangeDelayTime` | Combat des PNJ, garder la bonne distance : durée de délai | 3 | `Project76Profile.exe+8003660` |  |
+| `fCombatMaintainOptimalRangeDistanceMin` | Combat des PNJ, garder la bonne distance : distance minimum | 64 | `Project76Profile.exe+8003640` |  |
+| `fCombatMaintainOptimalRangeFullSpeedRadius` | Combat des PNJ, garder la bonne distance : rayon au total de vitesse | 1536 | `Project76Profile.exe+8003600` |  |
+| `fCombatMaintainOptimalRangeLateralAimAngleMax` | Combat des PNJ, garder la bonne distance, sur le côté : angle maximum de visée | 12 | `Project76Profile.exe+8003540` |  |
+| `fCombatMaintainOptimalRangeLateralAimAngleMin` | Combat des PNJ, garder la bonne distance, sur le côté : angle minimum de visée | 4 | `Project76Profile.exe+8003520` |  |
+| `fCombatMaintainOptimalRangeLateralHeadingAngle` | Combat des PNJ, garder la bonne distance, sur le côté : angle de direction | 1 | `Project76Profile.exe+8003580` | Peut-être |
+| `fCombatMaintainOptimalRangeLateralRotateMult` | Combat des PNJ, garder la bonne distance, sur le côté : multiplicateur de rotation | 2 | `Project76Profile.exe+8003560` |  |
+| `fCombatMaintainOptimalRangeLocationWidthMult` | Combat des PNJ, garder la bonne distance, lieu : multiplicateur de largeur | 2 | `Project76Profile.exe+8003440` |  |
+| `fCombatMaintainOptimalRangeMaxBackwardAngle` | Combat des PNJ, garder la bonne distance : angle maximum vers l'arrière | 60 | `Project76Profile.exe+80033C0` |  |
+| `fCombatMaintainOptimalRangeMaxForwardAngle` | Combat des PNJ, garder la bonne distance : angle maximum vers l'avant | 30 | `Project76Profile.exe+80033A0` |  |
+| [[fCombatMaintainOptimalRangeMinBackwardDistance]] | Combat des PNJ, garder la bonne distance : distance minimum vers l'arrière | 64 | `Project76Profile.exe+8003400` |  |
+| [[fCombatMaintainOptimalRangeMinForwardDistance]] | Combat des PNJ, garder la bonne distance : distance minimum vers l'avant | 512 | `Project76Profile.exe+80033E0` |  |
+| `fCombatMaintainOptimalRangeOffsetAngle` | Combat des PNJ, garder la bonne distance : angle de décalage | 8 | `Project76Profile.exe+80034E0` |  |
+| `fCombatMaintainOptimalRangeOffsetMaxRotateMult` | Combat des PNJ, garder la bonne distance, décalage : multiplicateur de rotation maximum | 0.5 | `Project76Profile.exe+8003500` |  |
+| `fCombatMaintainOptimalRangeRepathBackwardDistance` | Combat des PNJ, garder la bonne distance, chemins : distance vers l'arrière | 256 | `Project76Profile.exe+8003480` | Peut-être |
+| [[fCombatMaintainOptimalRangeRepathForwardDistance]] | Combat des PNJ, garder la bonne distance, chemins : distance vers l'avant | 128 | `Project76Profile.exe+8003460` |  |
+| [[fCombatMaintainOptimalRangeRepathMinDistance]] | Combat des PNJ, garder la bonne distance : distance minimum des chemins | 192 | `Project76Profile.exe+80034A0` |  |
+| [[fCombatMaintainOptimalRangeRepathTime]] | Combat des PNJ, garder la bonne distance : durée des chemins | 2.5 | `Project76Profile.exe+80034C0` |  |
+| [[fCombatMaintainOptimalRangeStopMultBackward]] | Combat des PNJ, garder la bonne distance, vers l'arrière : multiplicateur de fin | 0.25 | `Project76Profile.exe+80036A0` |  |
+| [[fCombatMaintainOptimalRangeStopMultForward]] | Combat des PNJ, garder la bonne distance, vers l'avant : multiplicateur de fin | 0.75 | `Project76Profile.exe+8003680` |  |
+| `fCombatMaintainOptimalRangeSwitchDirectionAimAngle` | Combat des PNJ, garder la bonne distance, changement, direction : angle de visée | 1 | `Project76Profile.exe+80035A0` |  |
+| [[fCombatMaintainOptimalRangeSwitchDirectionAngle]] | Combat des PNJ, garder la bonne distance, changement : angle de direction | 2 | `Project76Profile.exe+80035C0` |  |
+| [[fCombatMaintainOptimalRangeSwitchDirectionThresholdAngle]] | Combat des PNJ, garder la bonne distance, changement, direction : angle de seuil | 1 | `Project76Profile.exe+80035E0` |  |
+| [[fCombatMantleCollisionQueryDistance]] | Combat des PNJ, escalade, collisions : distance de vérification | 64 | `Project76Profile.exe+80052A0` |  |

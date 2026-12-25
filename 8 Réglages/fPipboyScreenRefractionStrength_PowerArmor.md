@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Affichage : Pip-Boy + écran + « refraction » + force + armure assistée"
+role: "Affichage, Pip-Boy, écran, armure assistée : force des reflets"
 valeur: "0"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8171630"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Affichage : Pip-Boy + écran + « refraction » + force + armure assistée
+Affichage, Pip-Boy, écran, armure assistée : force des reflets
 
 - Nom complet : `fPipboyScreenRefractionStrength_PowerArmor:Display`
 - Valeur dans le jeu : **0**

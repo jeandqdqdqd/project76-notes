@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "magie/effets + double + lancer + « effectiveness » + multiplicateur"
+role: "Effets magiques, lancement double : multiplicateur d'efficacité"
 valeur: "0"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+801E1B8"
@@ -11,7 +11,7 @@ categorie: "Magie, chimie et effets"
 
 Système : [[Perks, magie et effets]] · Catégorie : [[Réglages - Magie, chimie et effets]]
 
-magie/effets + double + lancer + « effectiveness » + multiplicateur
+Effets magiques, lancement double : multiplicateur d'efficacité
 
 - Nom complet : `fMagicDualCastingEffectivenessMult`
 - Valeur dans le jeu : **0**

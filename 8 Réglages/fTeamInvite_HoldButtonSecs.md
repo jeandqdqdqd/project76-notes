@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "équipe + invitation + maintenir + bouton + secondes"
+role: "Équipe, invitations, maintien : les touches, en secondes"
 valeur: "0.75"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+804ADE8"
@@ -11,7 +11,7 @@ categorie: "Autres"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Autres]]
 
-équipe + invitation + maintenir + bouton + secondes
+Équipe, invitations, maintien : les touches, en secondes
 
 - Nom complet : `fTeamInvite_HoldButtonSecs`
 - Valeur dans le jeu : **0.75**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "sous l'eau + linéaire + amortissement + H"
+role: "Adoucissement linéaire de l'eau (H)"
 valeur: "2"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8018670"
@@ -11,7 +11,7 @@ categorie: "Autres"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Autres]]
 
-sous l'eau + linéaire + amortissement + H
+Adoucissement linéaire de l'eau (H)
 
 - Nom complet : `fSubmergedLinearDampingH`
 - Valeur dans le jeu : **2**

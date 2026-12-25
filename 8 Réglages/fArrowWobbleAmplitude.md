@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "flèche + tremblement + « amplitude »"
+role: "Arc et flèches : intensité de balancement"
 valeur: "0.1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FE2B48"
@@ -11,7 +11,7 @@ categorie: "Armes"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armes]]
 
-flèche + tremblement + « amplitude »
+Arc et flèches : intensité de balancement
 
 - Nom complet : `fArrowWobbleAmplitude`
 - Valeur dans le jeu : **0.1**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + charge/ruée + « aoe » + attaque + proche/fermer + « enough » + rapport"
+role: "Combat des PNJ, charge, effet de zone, attaque : coefficient meilleur de près"
 valeur: "0.75"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8004620"
@@ -11,7 +11,7 @@ categorie: "Combat"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Combat]]
 
-combat + charge/ruée + « aoe » + attaque + proche/fermer + « enough » + rapport
+Combat des PNJ, charge, effet de zone, attaque : coefficient meilleur de près
 
 - Nom complet : `fCombatChargingAOEAttackCloseEnoughRatio`
 - Valeur dans le jeu : **0.75**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "magie/effets + « barrier » + espacement"
+role: "Effets magiques : espace de la protection"
 valeur: "25"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+801DE58"
@@ -11,7 +11,7 @@ categorie: "Magie, chimie et effets"
 
 Système : [[Perks, magie et effets]] · Catégorie : [[Réglages - Magie, chimie et effets]]
 
-magie/effets + « barrier » + espacement
+Effets magiques : espace de la protection
 
 - Nom complet : `fMagicBarrierSpacing`
 - Valeur dans le jeu : **25**

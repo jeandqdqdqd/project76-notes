@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Atelier : atelier + shader graphique + « outline » + « thickness »"
+role: "Atelier, shaders : largeur du contour"
 valeur: "1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FDF3D8"
@@ -11,7 +11,7 @@ categorie: "Atelier et CAMP"
 
 Système : [[CAMP et atelier]] · Catégorie : [[Réglages - Atelier et CAMP]]
 
-Atelier : atelier + shader graphique + « outline » + « thickness »
+Atelier, shaders : largeur du contour
 
 - Nom complet : `fWorkshopShaderOutlineThickness:Workshop`
 - Valeur dans le jeu : **1**

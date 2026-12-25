@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Caméra : menu rapide + caméra + rotation + angle"
+role: "Caméra, transition douce : angle de rotation"
 valeur: "0.05"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80669F0"
@@ -11,7 +11,7 @@ categorie: "Caméra"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Caméra]]
 
-Caméra : menu rapide + caméra + rotation + angle
+Caméra, transition douce : angle de rotation
 
 - Nom complet : `fTweenCamRotAngle:Camera`
 - Valeur dans le jeu : **0.05**

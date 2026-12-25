@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Chemins des PNJ : obstacle + gestionnaire + minimum + largeur"
+role: "Chemins des PNJ, obstacles : largeur minimum de la gestion"
 valeur: "16"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8030D70"
@@ -11,7 +11,7 @@ categorie: "Déplacement des PNJ"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - Déplacement des PNJ]]
 
-Chemins des PNJ : obstacle + gestionnaire + minimum + largeur
+Chemins des PNJ, obstacles : largeur minimum de la gestion
 
 - Nom complet : `fObstacleManagerMinWidth:Pathfinding`
 - Valeur dans le jeu : **16**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Combat : minimum + sang + dégâts"
+role: "Combat : dégâts minimum du sang"
 valeur: "1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+805C3E0"
@@ -11,7 +11,7 @@ categorie: "Combat"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Combat]]
 
-Combat : minimum + sang + dégâts
+Combat : dégâts minimum du sang
 
 - Nom complet : `fMinBloodDamage:Combat`
 - Valeur dans le jeu : **1**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Affichage : ombre + carte + résolution"
+role: "Affichage, ombres, carte : la qualité d'image"
 valeur: "1024"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+8171450"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Affichage : ombre + carte + résolution
+Affichage, ombres, carte : la qualité d'image
 
 - Nom complet : `iShadowMapResolution:Display`
 - Valeur dans le jeu : **1024**

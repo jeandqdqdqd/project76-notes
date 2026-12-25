@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Animation : « approximate » + distance + vers + marche + vitesse + depuis + « standing »"
+role: "Animation, vitesse de marche depuis debout : distance approchée"
 valeur: "25"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+805D450"
@@ -11,7 +11,7 @@ categorie: "Animation et physique"
 
 Système : [[Animation et physique]] · Catégorie : [[Réglages - Animation et physique]]
 
-Animation : « approximate » + distance + vers + marche + vitesse + depuis + « standing »
+Animation, vitesse de marche depuis debout : distance approchée
 
 - Nom complet : `fApproximateDistanceToWalkSpeedFromStanding:Animation`
 - Valeur dans le jeu : **25**

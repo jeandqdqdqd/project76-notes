@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "« summoned » + créature + fondu + sortie + secondes"
+role: "Invocation : disparition progressive des créatures, en secondes"
 valeur: "1.5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFBB28"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-« summoned » + créature + fondu + sortie + secondes
+Invocation : disparition progressive des créatures, en secondes
 
 - Nom complet : `fSummonedCreatureFadeOutSeconds`
 - Valeur dans le jeu : **1.5**

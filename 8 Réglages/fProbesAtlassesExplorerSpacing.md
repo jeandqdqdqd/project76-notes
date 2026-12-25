@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Éclairage : sonde + « atlasses » + « explorer » + espacement"
+role: "Éclairage, points de lumière, textures regroupées : espace de « Explorer »"
 valeur: "50"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8173D00"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Éclairage : sonde + « atlasses » + « explorer » + espacement
+Éclairage, points de lumière, textures regroupées : espace de « Explorer »
 
 - Nom complet : `fProbesAtlassesExplorerSpacing:Enlighten`
 - Valeur dans le jeu : **50**

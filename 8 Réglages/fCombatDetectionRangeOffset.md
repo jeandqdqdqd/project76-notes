@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + détection + portée + décalage"
+role: "Combat des PNJ, détection : décalage de portée"
 valeur: "96"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8000A00"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + détection + portée + décalage
+Combat des PNJ, détection : décalage de portée
 
 - Nom complet : `fCombatDetectionRangeOffset`
 - Valeur dans le jeu : **96**

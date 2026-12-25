@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "atout + grenade + trajectoire + début + « tangent » + fin + longueur"
+role: "Atouts, grenades, trajectoire, début, relief : longueur de fin"
 valeur: "50"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80139B0"
@@ -11,7 +11,7 @@ categorie: "Armes"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armes]]
 
-atout + grenade + trajectoire + début + « tangent » + fin + longueur
+Atouts, grenades, trajectoire, début, relief : longueur de fin
 
 - Nom complet : `fPerkGrenadeTrajectoryStartTangentEndLength`
 - Valeur dans le jeu : **50**

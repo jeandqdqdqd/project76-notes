@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Chemins des PNJ : pause + réessayer + journal + intervalle"
+role: "Chemins des PNJ, pause, essais : rythme du journal technique"
 valeur: "100"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+8169A40"
@@ -11,7 +11,7 @@ categorie: "Déplacement des PNJ"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - Déplacement des PNJ]]
 
-Chemins des PNJ : pause + réessayer + journal + intervalle
+Chemins des PNJ, pause, essais : rythme du journal technique
 
 - Nom complet : `uPauseRetryLogInterval:Pathfinding`
 - Valeur dans le jeu : **100**

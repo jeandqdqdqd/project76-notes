@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + recherche + lieu + retirer + score + seuil"
+role: "Combat des PNJ, recherche de la cible, lieu, suppression : seuil de note"
 valeur: "-30"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+800A020"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + recherche + lieu + retirer + score + seuil
+Combat des PNJ, recherche de la cible, lieu, suppression : seuil de note
 
 - Nom complet : `fCombatSearchLocationRemoveScoreThreshold`
 - Valeur dans le jeu : **-30**

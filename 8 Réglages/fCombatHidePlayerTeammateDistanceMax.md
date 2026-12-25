@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + cacher + joueur + coéquipier + distance + maximum"
+role: "Combat des PNJ, se cacher, joueur : distance maximum de l'équipe"
 valeur: "384"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8008980"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + cacher + joueur + coéquipier + distance + maximum
+Combat des PNJ, se cacher, joueur : distance maximum de l'équipe
 
 - Nom complet : `fCombatHidePlayerTeammateDistanceMax`
 - Valeur dans le jeu : **384**

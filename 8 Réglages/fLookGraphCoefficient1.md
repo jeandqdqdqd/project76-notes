@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Commandes : regard + graphe + « coefficient » + 1"
+role: "Commandes, regard : coefficient du graphe d'animation (n° 1)"
 valeur: "0.115141"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+805FF00"
@@ -11,7 +11,7 @@ categorie: "Commandes"
 
 Système : [[Joueur]] · Catégorie : [[Réglages - Commandes]]
 
-Commandes : regard + graphe + « coefficient » + 1
+Commandes, regard : coefficient du graphe d'animation (n° 1)
 
 - Nom complet : `fLookGraphCoefficient1:Controls`
 - Valeur dans le jeu : **0.115141**

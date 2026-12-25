@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + détection + « suspected » + connu + temps + limite"
+role: "Combat des PNJ, détection, soupçon : limite de durée déjà vue"
 valeur: "5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80096E0"
@@ -11,7 +11,7 @@ categorie: "Combat"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Combat]]
 
-combat + détection + « suspected » + connu + temps + limite
+Combat des PNJ, détection, soupçon : limite de durée déjà vue
 
 - Nom complet : `fCombatDetectionSuspectedKnownTimeLimit`
 - Valeur dans le jeu : **5**

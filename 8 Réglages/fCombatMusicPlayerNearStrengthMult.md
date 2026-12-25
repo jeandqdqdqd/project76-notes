@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + musique + joueur + proche + force + multiplicateur"
+role: "Musique de combat, joueur, de près : multiplicateur de force"
 valeur: "1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+800FE70"
@@ -11,7 +11,7 @@ categorie: "Combat"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Combat]]
 
-combat + musique + joueur + proche + force + multiplicateur
+Musique de combat, joueur, de près : multiplicateur de force
 
 - Nom complet : `fCombatMusicPlayerNearStrengthMult`
 - Valeur dans le jeu : **1**

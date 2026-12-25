@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + trouver + attaque + lieu + touche/clé + angle"
+role: "Combat des PNJ, d'où attaquer : angle du clavier"
 valeur: "5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8008200"
@@ -11,7 +11,7 @@ categorie: "Combat"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Combat]]
 
-combat + trouver + attaque + lieu + touche/clé + angle
+Combat des PNJ, d'où attaquer : angle du clavier
 
 - Nom complet : `fCombatFindAttackLocationKeyAngle`
 - Valeur dans le jeu : **5**

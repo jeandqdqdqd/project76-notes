@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "crime + or + « pickpocket »"
+role: "Crimes, argent : vol à la tire"
 valeur: "25"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+8017CD0"
@@ -11,7 +11,7 @@ categorie: "Discrétion et détection"
 
 Système : [[Discrétion]] · Catégorie : [[Réglages - Discrétion et détection]]
 
-crime + or + « pickpocket »
+Crimes, argent : vol à la tire
 
 - Nom complet : `iCrimeGoldPickpocket`
 - Valeur dans le jeu : **25**

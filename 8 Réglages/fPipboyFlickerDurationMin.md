@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Pip-Boy : Pip-Boy + scintillement + durée + minimum"
+role: "Pip-Boy : durée minimum de clignotement"
 valeur: "0.1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+804A560"
@@ -11,7 +11,7 @@ categorie: "Interface et Pip-Boy"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Réglages - Interface et Pip-Boy]]
 
-Pip-Boy : Pip-Boy + scintillement + durée + minimum
+Pip-Boy : durée minimum de clignotement
 
 - Nom complet : `fPipboyFlickerDurationMin:Pipboy`
 - Valeur dans le jeu : **0.1**

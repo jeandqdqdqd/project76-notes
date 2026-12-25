@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + contournement + direction + décalage + nombre"
+role: "Combat des PNJ, contournement, direction : nombre de décalage"
 valeur: "2"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+8003CA0"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + contournement + direction + décalage + nombre
+Combat des PNJ, contournement, direction : nombre de décalage
 
 - Nom complet : `iCombatFlankingDirectionOffsetCount`
 - Valeur dans le jeu : **2**

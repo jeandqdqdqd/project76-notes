@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Chemins des PNJ : maximum + pourcentage + voulu + « orientation » + angle + vers + menu rapide"
+role: "Chemins des PNJ, transition douce : angle maximum de direction voulue, en pourcentage"
 valeur: "1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+816AC10"
@@ -11,7 +11,7 @@ categorie: "Déplacement des PNJ"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - Déplacement des PNJ]]
 
-Chemins des PNJ : maximum + pourcentage + voulu + « orientation » + angle + vers + menu rapide
+Chemins des PNJ, transition douce : angle maximum de direction voulue, en pourcentage
 
 - Nom complet : `fMaxPercentDesiredOrientationAngleToTween:Pathfinding`
 - Valeur dans le jeu : **1**

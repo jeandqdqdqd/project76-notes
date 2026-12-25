@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "détection + ligne de vue + distance + multiplicateur + extérieur"
+role: "Détection, ligne de vue, en extérieur : multiplicateur de distance"
 valeur: "0.5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFB6E8"
@@ -11,7 +11,7 @@ categorie: "Discrétion et détection"
 
 Système : [[Discrétion]] · Catégorie : [[Réglages - Discrétion et détection]]
 
-détection + ligne de vue + distance + multiplicateur + extérieur
+Détection, ligne de vue, en extérieur : multiplicateur de distance
 
 - Nom complet : `fDetectionLOSDistanceMultExterior`
 - Valeur dans le jeu : **0.5**

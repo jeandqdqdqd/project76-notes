@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + détection + attaque + copie + distance + seuil"
+role: "Combat des PNJ, détection, attaque, doubles : seuil de distance"
 valeur: "192"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80097E0"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + détection + attaque + copie + distance + seuil
+Combat des PNJ, détection, attaque, doubles : seuil de distance
 
 - Nom complet : `fCombatDetectionAttackDuplicateDistanceThreshold`
 - Valeur dans le jeu : **192**

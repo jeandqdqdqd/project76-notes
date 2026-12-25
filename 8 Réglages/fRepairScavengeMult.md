@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "réparation + « scavenge » + multiplicateur"
+role: "Usure et réparation : multiplicateur de recherche"
 valeur: "0.05"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80182D0"
@@ -11,7 +11,7 @@ categorie: "Fabrication et objets"
 
 Système : [[Inventaire et objets]] · Catégorie : [[Réglages - Fabrication et objets]]
 
-réparation + « scavenge » + multiplicateur
+Usure et réparation : multiplicateur de recherche
 
 - Nom complet : `fRepairScavengeMult`
 - Valeur dans le jeu : **0.05**

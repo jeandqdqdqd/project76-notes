@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + trouver + allié + attaque + lieu + distance + minimum"
+role: "Combat des PNJ, recherche, alliés, attaque : distance minimum du lieu"
 valeur: "256"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8008220"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + trouver + allié + attaque + lieu + distance + minimum
+Combat des PNJ, recherche, alliés, attaque : distance minimum du lieu
 
 - Nom complet : `fCombatFindAllyAttackLocationDistanceMin`
 - Valeur dans le jeu : **256**

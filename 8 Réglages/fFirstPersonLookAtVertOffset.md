@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "première personne + regard + à + « vert » + décalage"
+role: "À la première personne : décalage de regard sur à la verticale"
 valeur: "0"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+805E2C8"
@@ -11,7 +11,7 @@ categorie: "Autres"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Autres]]
 
-première personne + regard + à + « vert » + décalage
+À la première personne : décalage de regard sur à la verticale
 
 - Nom complet : `fFirstPersonLookAtVertOffset`
 - Valeur dans le jeu : **0**

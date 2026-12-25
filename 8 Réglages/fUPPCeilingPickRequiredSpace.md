@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "« upp » + « ceiling » + choix + requis + espace"
+role: "Constructions prêtes à poser, bâtiment : espace nécessaire de choix"
 valeur: "128"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FD9EE8"
@@ -11,7 +11,7 @@ categorie: "Autres"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Autres]]
 
-« upp » + « ceiling » + choix + requis + espace
+Constructions prêtes à poser, bâtiment : espace nécessaire de choix
 
 - Nom complet : `fUPPCeilingPickRequiredSpace`
 - Valeur dans le jeu : **128**

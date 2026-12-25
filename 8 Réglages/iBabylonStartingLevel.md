@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Babylon (mode de jeu) + départ + niveau"
+role: "Nuclear Winter : niveau de début"
 valeur: "50"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+80286C0"
@@ -11,7 +11,7 @@ categorie: "Modes de jeu"
 
 Système : [[Événements et modes de jeu]] · Catégorie : [[Réglages - Modes de jeu]]
 
-Babylon (mode de jeu) + départ + niveau
+Nuclear Winter : niveau de début
 
 - Nom complet : `iBabylonStartingLevel`
 - Valeur dans le jeu : **50**

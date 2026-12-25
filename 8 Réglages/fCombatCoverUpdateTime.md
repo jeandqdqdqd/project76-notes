@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + couverture + mise à jour + temps"
+role: "Combat des PNJ, à couvert : durée de mise à jour"
 valeur: "0.5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80066E0"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + couverture + mise à jour + temps
+Combat des PNJ, à couvert : durée de mise à jour
 
 - Nom complet : `fCombatCoverUpdateTime`
 - Valeur dans le jeu : **0.5**

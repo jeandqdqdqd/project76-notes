@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + contournement + distraire + mise à jour + temps + maximum"
+role: "Combat des PNJ, contournement, distraction : durée maximum de mise à jour"
 valeur: "5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80041A0"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + contournement + distraire + mise à jour + temps + maximum
+Combat des PNJ, contournement, distraction : durée maximum de mise à jour
 
 - Nom complet : `fCombatFlankingDistractUpdateTimeMax`
 - Valeur dans le jeu : **5**

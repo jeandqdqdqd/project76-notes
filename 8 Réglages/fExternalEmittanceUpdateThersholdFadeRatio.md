@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Éclairage : externe + « emittance » + mise à jour + « thershold » + fondu + rapport"
+role: "Éclairage, lueur externe, mise à jour, seuil : coefficient d'atténuation"
 valeur: "0.1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+816E4F8"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Éclairage : externe + « emittance » + mise à jour + « thershold » + fondu + rapport
+Éclairage, lueur externe, mise à jour, seuil : coefficient d'atténuation
 
 - Nom complet : `fExternalEmittanceUpdateThersholdFadeRatio:Enlighten`
 - Valeur dans le jeu : **0.1**

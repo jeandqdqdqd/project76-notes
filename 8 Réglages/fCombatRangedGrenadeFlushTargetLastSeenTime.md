@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + à distance + grenade + « flush » + cible + dernier + vu + temps"
+role: "Combat des PNJ, à distance, grenades, vidage : durée la dernière fois déjà vue de la cible"
 valeur: "5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8002700"
@@ -11,7 +11,7 @@ categorie: "Armes"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armes]]
 
-combat + à distance + grenade + « flush » + cible + dernier + vu + temps
+Combat des PNJ, à distance, grenades, vidage : durée la dernière fois déjà vue de la cible
 
 - Nom complet : `fCombatRangedGrenadeFlushTargetLastSeenTime`
 - Valeur dans le jeu : **5**

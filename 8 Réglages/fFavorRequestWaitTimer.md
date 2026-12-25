@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "faveur + demande + attente + minuteur"
+role: "Faveurs, demande : minuteur d'attente"
 valeur: "40"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFC048"
@@ -11,7 +11,7 @@ categorie: "Dialogues et quêtes"
 
 Système : [[Quêtes et dialogues]] · Catégorie : [[Réglages - Dialogues et quêtes]]
 
-faveur + demande + attente + minuteur
+Faveurs, demande : minuteur d'attente
 
 - Nom complet : `fFavorRequestWaitTimer`
 - Valeur dans le jeu : **40**

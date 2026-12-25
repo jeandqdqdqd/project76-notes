@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Affichage : affichage + correspondance + « tv » + maximum + « nits »"
+role: "Affichage, correspondance, « TV » : les fortes lumières (HDR) maximum"
 valeur: "600"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8173AF8"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Affichage : affichage + correspondance + « tv » + maximum + « nits »
+Affichage, correspondance, « TV » : les fortes lumières (HDR) maximum
 
 - Nom complet : `fDisplayMappingTVMaxNits:Display`
 - Valeur dans le jeu : **600**

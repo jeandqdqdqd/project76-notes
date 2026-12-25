@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Affichage : « visualize » + mémoire tampon + « backbuffer » + largeur"
+role: "Affichage, visibilité : largeur de réserve"
 valeur: "1920"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+8174EC8"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Affichage : « visualize » + mémoire tampon + « backbuffer » + largeur
+Affichage, visibilité : largeur de réserve
 
 - Nom complet : `iVisualizeBufferBackbufferWidth:Display`
 - Valeur dans le jeu : **1920**

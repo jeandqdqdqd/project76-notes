@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Chemins des PNJ : vol + atterrissage + recherche + maximum + « attempts »"
+role: "Chemins des PNJ, vol, atterrissage, recherche : essais maximum"
 valeur: "5"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+805D2E0"
@@ -11,7 +11,7 @@ categorie: "Déplacement des PNJ"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - Déplacement des PNJ]]
 
-Chemins des PNJ : vol + atterrissage + recherche + maximum + « attempts »
+Chemins des PNJ, vol, atterrissage, recherche : essais maximum
 
 - Nom complet : `iFlightLandingSearchMaxAttempts:Pathfinding`
 - Valeur dans le jeu : **5**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + contournement + « stalk » + temps + maximum"
+role: "Combat des PNJ, contournement : durée maximum de poursuite"
 valeur: "10"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80040A0"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + contournement + « stalk » + temps + maximum
+Combat des PNJ, contournement : durée maximum de poursuite
 
 - Nom complet : `fCombatFlankingStalkTimeMax`
 - Valeur dans le jeu : **10**

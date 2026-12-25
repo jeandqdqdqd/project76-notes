@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "A + « italktosame » + « np » + « ctimer »"
+role: "« Italktosame » : minuteur de « NP »"
 valeur: "120"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFCFE8"
@@ -11,7 +11,7 @@ categorie: "Autres"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Autres]]
 
-A + « italktosame » + « np » + « ctimer »
+« Italktosame » : minuteur de « NP »
 
 - Nom complet : `fAItalktosameNPCtimer`
 - Valeur dans le jeu : **120**

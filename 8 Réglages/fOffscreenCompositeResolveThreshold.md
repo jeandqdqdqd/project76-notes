@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Affichage : hors écran + « composite » + « resolve » + seuil"
+role: "Affichage, hors de l'écran, assemblage : seuil de mise à jour"
 valeur: "0.025"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8174F20"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Affichage : hors écran + « composite » + « resolve » + seuil
+Affichage, hors de l'écran, assemblage : seuil de mise à jour
 
 - Nom complet : `fOffscreenCompositeResolveThreshold:Display`
 - Valeur dans le jeu : **0.025**

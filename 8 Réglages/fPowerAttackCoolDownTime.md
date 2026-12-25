@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "puissance + attaque + « cool » + bas + temps"
+role: "Attaque puissante : durée de temps de repos"
 valeur: "0"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8010090"
@@ -11,7 +11,7 @@ categorie: "Armure et dégâts"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armure et dégâts]]
 
-puissance + attaque + « cool » + bas + temps
+Attaque puissante : durée de temps de repos
 
 - Nom complet : `fPowerAttackCoolDownTime`
 - Valeur dans le jeu : **0**

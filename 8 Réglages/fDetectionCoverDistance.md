@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "détection + couverture + distance"
+role: "Détection : distance à couvert"
 valeur: "192"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFB768"
@@ -11,7 +11,7 @@ categorie: "Discrétion et détection"
 
 Système : [[Discrétion]] · Catégorie : [[Réglages - Discrétion et détection]]
 
-détection + couverture + distance
+Détection : distance à couvert
 
 - Nom complet : `fDetectionCoverDistance`
 - Valeur dans le jeu : **192**

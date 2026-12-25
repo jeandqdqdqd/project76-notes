@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Chemins des PNJ : « tweener » + animation + durée + décalage"
+role: "Chemins des PNJ, transition douce, animations : décalage de durée"
 valeur: "0.1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+816AEC8"
@@ -11,7 +11,7 @@ categorie: "Déplacement des PNJ"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - Déplacement des PNJ]]
 
-Chemins des PNJ : « tweener » + animation + durée + décalage
+Chemins des PNJ, transition douce, animations : décalage de durée
 
 - Nom complet : `fTweenerAnimDurationOffset:Pathfinding`
 - Valeur dans le jeu : **0.1**

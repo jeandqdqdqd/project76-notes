@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Éclairage : externe + « emittance » + mise à jour + seuil + « vector » + « dot » + « product »"
+role: "Éclairage, lueur externe, vecteur, « Dot », production : seuil de mise à jour"
 valeur: "0.1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+816E518"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Éclairage : externe + « emittance » + mise à jour + seuil + « vector » + « dot » + « product »
+Éclairage, lueur externe, vecteur, « Dot », production : seuil de mise à jour
 
 - Nom complet : `fExternalEmittanceUpdateThresholdVectorDotProduct:Enlighten`
 - Valeur dans le jeu : **0.1**

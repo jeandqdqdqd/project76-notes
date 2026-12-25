@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "BackgroundLoad : après + traitement + « milliseconds »"
+role: "BackgroundLoad : après les tâches de fond, en millisecondes"
 valeur: "2"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+812BEA0"
@@ -11,7 +11,7 @@ categorie: "Technique et tests"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Technique et tests]]
 
-BackgroundLoad : après + traitement + « milliseconds »
+BackgroundLoad : après les tâches de fond, en millisecondes
 
 - Nom complet : `iPostProcessMilliseconds:BackgroundLoad`
 - Valeur dans le jeu : **2**

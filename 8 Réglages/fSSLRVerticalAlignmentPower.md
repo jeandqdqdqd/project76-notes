@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "SSLR : « sslr » + vertical + « alignment » + puissance"
+role: "SSLR, reflets, à la verticale, alignement : énergie"
 valeur: "2"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+81717F0"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-SSLR : « sslr » + vertical + « alignment » + puissance
+SSLR, reflets, à la verticale, alignement : énergie
 
 - Nom complet : `fSSLRVerticalAlignmentPower:SSLR`
 - Valeur dans le jeu : **2**

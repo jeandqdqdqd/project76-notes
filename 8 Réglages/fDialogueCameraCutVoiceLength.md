@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Dialogue : dialogue + caméra + « cut » + voix + longueur"
+role: "Dialogues, caméra, coupure : longueur de la voix"
 valeur: "1.2"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8035688"
@@ -11,7 +11,7 @@ categorie: "Dialogues et quêtes"
 
 Système : [[Quêtes et dialogues]] · Catégorie : [[Réglages - Dialogues et quêtes]]
 
-Dialogue : dialogue + caméra + « cut » + voix + longueur
+Dialogues, caméra, coupure : longueur de la voix
 
 - Nom complet : `fDialogueCameraCutVoiceLength:Dialogue`
 - Valeur dans le jeu : **1.2**

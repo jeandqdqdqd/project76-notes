@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + coup reçu/donné + dispersion/cône + angle"
+role: "Combat des PNJ, impact : angle de cône"
 valeur: "35"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8010CD0"
@@ -11,7 +11,7 @@ categorie: "Armes"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armes]]
 
-combat + coup reçu/donné + dispersion/cône + angle
+Combat des PNJ, impact : angle de cône
 
 - Nom complet : `fCombatHitConeAngle`
 - Valeur dans le jeu : **35**

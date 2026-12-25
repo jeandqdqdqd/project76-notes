@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "atelier + construction + hauteur"
+role: "Atelier : hauteur de construction"
 valeur: "1152"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FDE820"
@@ -11,7 +11,7 @@ categorie: "Atelier et CAMP"
 
 Système : [[CAMP et atelier]] · Catégorie : [[Réglages - Atelier et CAMP]]
 
-atelier + construction + hauteur
+Atelier : hauteur de construction
 
 - Nom complet : `fWorkshopBuildHeight`
 - Valeur dans le jeu : **1152**

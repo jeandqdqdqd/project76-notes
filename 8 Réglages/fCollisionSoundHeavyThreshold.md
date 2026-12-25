@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Son : collision + son + lourd + seuil"
+role: "Son, collisions : seuil lourd des sons"
 valeur: "200"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8059260"
@@ -11,7 +11,7 @@ categorie: "Son et voix"
 
 Système : [[Son et voix]] · Catégorie : [[Réglages - Son et voix]]
 
-Son : collision + son + lourd + seuil
+Son, collisions : seuil lourd des sons
 
 - Nom complet : `fCollisionSoundHeavyThreshold:Audio`
 - Valeur dans le jeu : **200**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Affichage : affichage + correspondance + scène + maximum + « nits »"
+role: "Affichage, correspondance, scènes : les fortes lumières (HDR) maximum"
 valeur: "600"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8173B18"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Affichage : affichage + correspondance + scène + maximum + « nits »
+Affichage, correspondance, scènes : les fortes lumières (HDR) maximum
 
 - Nom complet : `fDisplayMappingSceneMaxNits:Display`
 - Valeur dans le jeu : **600**

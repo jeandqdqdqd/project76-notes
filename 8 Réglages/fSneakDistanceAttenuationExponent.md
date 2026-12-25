@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "discrétion + distance + « attenuation » + exposant"
+role: "Discrétion, distance : coefficient d'atténuation"
 valeur: "2"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFB0E8"
@@ -11,7 +11,7 @@ categorie: "Discrétion et détection"
 
 Système : [[Discrétion]] · Catégorie : [[Réglages - Discrétion et détection]]
 
-discrétion + distance + « attenuation » + exposant
+Discrétion, distance : coefficient d'atténuation
 
 - Nom complet : `fSneakDistanceAttenuationExponent`
 - Valeur dans le jeu : **2**

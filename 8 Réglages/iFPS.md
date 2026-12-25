@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Caméra : images par seconde"
+role: "Caméra : les images par seconde"
 valeur: "30"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+804E2A8"
@@ -11,7 +11,7 @@ categorie: "Caméra"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Caméra]]
 
-Caméra : images par seconde
+Caméra : les images par seconde
 
 - Nom complet : `iFPS:CameraPath`
 - Valeur dans le jeu : **30**

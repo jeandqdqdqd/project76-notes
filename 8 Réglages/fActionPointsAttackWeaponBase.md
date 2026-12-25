@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "points d'action + attaque + arme + base"
+role: "Points d'action (PA), attaque : les armes de base"
 valeur: "7"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8014D50"
@@ -11,7 +11,7 @@ categorie: "Armes"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armes]]
 
-points d'action + attaque + arme + base
+Points d'action (PA), attaque : les armes de base
 
 - Nom complet : `fActionPointsAttackWeaponBase`
 - Valeur dans le jeu : **7**

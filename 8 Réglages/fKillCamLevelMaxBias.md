@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "élimination + caméra + niveau + maximum + biais"
+role: "Caméra de mort : petit décalage maximum de niveau"
 valeur: "0.1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8014DF0"
@@ -11,7 +11,7 @@ categorie: "Caméra"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Caméra]]
 
-élimination + caméra + niveau + maximum + biais
+Caméra de mort : petit décalage maximum de niveau
 
 - Nom complet : `fKillCamLevelMaxBias`
 - Valeur dans le jeu : **0.1**

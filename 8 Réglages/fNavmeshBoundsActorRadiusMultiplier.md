@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Chemins des PNJ : zone de marche + limites + personnage + rayon + multiplicateur"
+role: "Chemins des PNJ, surfaces de déplacement, limite, personnages : multiplicateur de rayon"
 valeur: "1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+816C1F8"
@@ -11,7 +11,7 @@ categorie: "Déplacement des PNJ"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - Déplacement des PNJ]]
 
-Chemins des PNJ : zone de marche + limites + personnage + rayon + multiplicateur
+Chemins des PNJ, surfaces de déplacement, limite, personnages : multiplicateur de rayon
 
 - Nom complet : `fNavmeshBoundsActorRadiusMultiplier:Pathfinding`
 - Valeur dans le jeu : **1**

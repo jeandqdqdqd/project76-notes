@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + discrétion + point + « detected » + événement + maximum + valeur"
+role: "Combat des PNJ, discrétion, points, détection : valeur maximum des événements"
 valeur: "80"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8009420"
@@ -11,7 +11,7 @@ categorie: "Combat"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Combat]]
 
-combat + discrétion + point + « detected » + événement + maximum + valeur
+Combat des PNJ, discrétion, points, détection : valeur maximum des événements
 
 - Nom complet : `fCombatStealthPointDetectedEventMaxValue`
 - Valeur dans le jeu : **80**

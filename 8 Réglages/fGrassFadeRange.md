@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Herbe : herbe + fondu + portée"
+role: "Herbe, végétation : portée d'atténuation"
 valeur: "1000"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FD71E8"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Herbe : herbe + fondu + portée
+Herbe, végétation : portée d'atténuation
 
 - Nom complet : `fGrassFadeRange:Grass`
 - Valeur dans le jeu : **1000**

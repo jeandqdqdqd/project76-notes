@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Météo : vent + « highest » + fréquence"
+role: "Météo, vent : rythme maximum"
 valeur: "4"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFA370"
@@ -11,7 +11,7 @@ categorie: "Monde et météo"
 
 Système : [[Monde et lieux]] · Catégorie : [[Réglages - Monde et météo]]
 
-Météo : vent + « highest » + fréquence
+Météo, vent : rythme maximum
 
 - Nom complet : `fWindHighestFrequency:Weather`
 - Valeur dans le jeu : **4**

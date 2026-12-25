@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Affichage : « visualize » + mémoire tampon + « backbuffer » + hauteur"
+role: "Affichage, visibilité : hauteur de réserve"
 valeur: "1080"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+8174EE8"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Affichage : « visualize » + mémoire tampon + « backbuffer » + hauteur
+Affichage, visibilité : hauteur de réserve
 
 - Nom complet : `iVisualizeBufferBackbufferHeight:Display`
 - Valeur dans le jeu : **1080**

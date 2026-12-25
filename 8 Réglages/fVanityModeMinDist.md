@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Caméra : caméra libre + mode + minimum + distance"
+role: "Caméra sans activité : distance minimum"
 valeur: "0"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8066588"
@@ -11,7 +11,7 @@ categorie: "Caméra"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Caméra]]
 
-Caméra : caméra libre + mode + minimum + distance
+Caméra sans activité : distance minimum
 
 - Nom complet : `fVanityModeMinDist:Camera`
 - Valeur dans le jeu : **0**

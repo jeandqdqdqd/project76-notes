@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Mouvement en réseau : mort + validation + vitesse"
+role: "Mouvement en réseau, mort : vitesse de vérification"
 valeur: "100"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8037A38"
@@ -11,7 +11,7 @@ categorie: "Réseau et serveur"
 
 Système : [[Réseau et serveur]] · Catégorie : [[Réglages - Réseau et serveur]]
 
-Mouvement en réseau : mort + validation + vitesse
+Mouvement en réseau, mort : vitesse de vérification
 
 - Nom complet : `fDeadValidationSpeed:NetworkMotion`
 - Valeur dans le jeu : **100**

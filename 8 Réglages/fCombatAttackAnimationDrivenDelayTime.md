@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + attaque + animation + « driven » + délai + temps"
+role: "Combat des PNJ, attaque, animations, « Driven » : durée de délai"
 valeur: "1.5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8001040"
@@ -11,7 +11,7 @@ categorie: "Combat"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Combat]]
 
-combat + attaque + animation + « driven » + délai + temps
+Combat des PNJ, attaque, animations, « Driven » : durée de délai
 
 - Nom complet : `fCombatAttackAnimationDrivenDelayTime`
 - Valeur dans le jeu : **1.5**

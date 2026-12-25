@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "suivre + espace + entre + compagnon"
+role: "Espace de suivi entre suivi"
 valeur: "192"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFE748"
@@ -11,7 +11,7 @@ categorie: "Autres"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Autres]]
 
-suivre + espace + entre + compagnon
+Espace de suivi entre suivi
 
 - Nom complet : `fFollowSpaceBetweenFollowers`
 - Valeur dans le jeu : **192**

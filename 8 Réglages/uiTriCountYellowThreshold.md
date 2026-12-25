@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "CollisionMesh : I + triangle + nombre + « yellow » + seuil"
+role: "CollisionMesh, modèles 3D, nombre : seuil de jaune"
 valeur: "150000"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+803D1B8"
@@ -11,7 +11,7 @@ categorie: "Animation et physique"
 
 Système : [[Animation et physique]] · Catégorie : [[Réglages - Animation et physique]]
 
-CollisionMesh : I + triangle + nombre + « yellow » + seuil
+CollisionMesh, modèles 3D, nombre : seuil de jaune
 
 - Nom complet : `uiTriCountYellowThreshold:CollisionMesh`
 - Valeur dans le jeu : **150000**

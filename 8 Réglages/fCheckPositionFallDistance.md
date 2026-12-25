@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "vérification + position + chute + distance"
+role: "Vérification, position : distance de chute"
 valeur: "72"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8011CF0"
@@ -11,7 +11,7 @@ categorie: "Joueur"
 
 Système : [[Joueur]] · Catégorie : [[Réglages - Joueur]]
 
-vérification + position + chute + distance
+Vérification, position : distance de chute
 
 - Nom complet : `fCheckPositionFallDistance`
 - Valeur dans le jeu : **72**

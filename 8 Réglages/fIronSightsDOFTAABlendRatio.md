@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "visée au viseur + « doftaa » + mélange + rapport"
+role: "Visée dans le viseur, « DOFTAA » : coefficient de transition"
 valeur: "0.6"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80102B0"
@@ -11,7 +11,7 @@ categorie: "Armes"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armes]]
 
-visée au viseur + « doftaa » + mélange + rapport
+Visée dans le viseur, « DOFTAA » : coefficient de transition
 
 - Nom complet : `fIronSightsDOFTAABlendRatio`
 - Valeur dans le jeu : **0.6**

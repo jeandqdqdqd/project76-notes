@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Atelier : atelier + « shelter » + vérification + hauteur"
+role: "Atelier, abris : hauteur de vérification"
 valeur: "500"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FDEB28"
@@ -11,7 +11,7 @@ categorie: "Atelier et CAMP"
 
 Système : [[CAMP et atelier]] · Catégorie : [[Réglages - Atelier et CAMP]]
 
-Atelier : atelier + « shelter » + vérification + hauteur
+Atelier, abris : hauteur de vérification
 
 - Nom complet : `fWorkshopShelterCheckHeight:Workshop`
 - Valeur dans le jeu : **500**

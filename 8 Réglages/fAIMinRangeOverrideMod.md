@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "IA + minimum + portée + remplacer + modification"
+role: "PNJ, portée : correction minimum de remplacement"
 valeur: "0.5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFCA48"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-IA + minimum + portée + remplacer + modification
+PNJ, portée : correction minimum de remplacement
 
 - Nom complet : `fAIMinRangeOverrideMod`
 - Valeur dans le jeu : **0.5**

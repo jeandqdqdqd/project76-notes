@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "saut + réduction + pile + diminution + temps"
+role: "Saut, baisse, cumul : durée d'atténuation"
 valeur: "0.25"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80291E0"
@@ -11,7 +11,7 @@ categorie: "Joueur"
 
 Système : [[Joueur]] · Catégorie : [[Réglages - Joueur]]
 
-saut + réduction + pile + diminution + temps
+Saut, baisse, cumul : durée d'atténuation
 
 - Nom complet : `fJumpReductionStackDecayTime`
 - Valeur dans le jeu : **0.25**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "atelier + budget + affichage + type + arme"
+role: "Atelier, budget, armes : type d'affichage"
 valeur: "2"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FDE520"
@@ -11,7 +11,7 @@ categorie: "Atelier et CAMP"
 
 Système : [[CAMP et atelier]] · Catégorie : [[Réglages - Atelier et CAMP]]
 
-atelier + budget + affichage + type + arme
+Atelier, budget, armes : type d'affichage
 
 - Nom complet : `fWorkshopBudgetDisplayTypeWeapon`
 - Valeur dans le jeu : **2**

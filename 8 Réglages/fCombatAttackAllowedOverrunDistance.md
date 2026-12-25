@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + attaque + autorisé + « overrun » + distance"
+role: "Combat des PNJ, attaque : distance de « Overrun » permis"
 valeur: "128"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8000E40"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + attaque + autorisé + « overrun » + distance
+Combat des PNJ, attaque : distance de « Overrun » permis
 
 - Nom complet : `fCombatAttackAllowedOverrunDistance`
 - Valeur dans le jeu : **128**

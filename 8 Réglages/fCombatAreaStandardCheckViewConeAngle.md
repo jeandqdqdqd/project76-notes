@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + zone + standard + vérification + vue + dispersion/cône + angle"
+role: "Combat des PNJ, zone, vérification normal, regard : angle de cône"
 valeur: "10"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+800B3C0"
@@ -11,7 +11,7 @@ categorie: "Armes"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armes]]
 
-combat + zone + standard + vérification + vue + dispersion/cône + angle
+Combat des PNJ, zone, vérification normal, regard : angle de cône
 
 - Nom complet : `fCombatAreaStandardCheckViewConeAngle`
 - Valeur dans le jeu : **10**

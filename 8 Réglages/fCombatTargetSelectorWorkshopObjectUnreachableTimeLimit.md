@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + cible + choix + atelier + objet + inaccessible + temps + limite"
+role: "Combat des PNJ, choix de la cible, atelier, objets, hors d'atteinte : limite de durée"
 valeur: "30"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+800BF40"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + cible + choix + atelier + objet + inaccessible + temps + limite
+Combat des PNJ, choix de la cible, atelier, objets, hors d'atteinte : limite de durée
 
 - Nom complet : `fCombatTargetSelectorWorkshopObjectUnreachableTimeLimit`
 - Valeur dans le jeu : **30**

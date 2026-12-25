@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "détection + nuit + œil + bonus"
+role: "Détection, nuit : bonus des yeux"
 valeur: "3"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8018550"
@@ -11,7 +11,7 @@ categorie: "Discrétion et détection"
 
 Système : [[Discrétion]] · Catégorie : [[Réglages - Discrétion et détection]]
 
-détection + nuit + œil + bonus
+Détection, nuit : bonus des yeux
 
 - Nom complet : `fDetectionNightEyeBonus`
 - Valeur dans le jeu : **3**

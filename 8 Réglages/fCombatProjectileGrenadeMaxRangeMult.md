@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + projectile + grenade + maximum + portée + multiplicateur"
+role: "Combat des PNJ, projectiles, grenades : multiplicateur de portée maximum"
 valeur: "1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8000660"
@@ -11,7 +11,7 @@ categorie: "Armes"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armes]]
 
-combat + projectile + grenade + maximum + portée + multiplicateur
+Combat des PNJ, projectiles, grenades : multiplicateur de portée maximum
 
 - Nom complet : `fCombatProjectileGrenadeMaxRangeMult`
 - Valeur dans le jeu : **1**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "LightingShader : « dry » + vitesse"
+role: "LightingShader : vitesse sèche"
 valeur: "0.02"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FF9DB8"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-LightingShader : « dry » + vitesse
+LightingShader : vitesse sèche
 
 - Nom complet : `fDrySpeed:LightingShader`
 - Valeur dans le jeu : **0.02**

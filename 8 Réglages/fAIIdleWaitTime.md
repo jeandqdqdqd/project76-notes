@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "IA + inactivité + attente + temps"
+role: "PNJ, animations d'attente : durée d'attente"
 valeur: "0.1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFCB48"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-IA + inactivité + attente + temps
+PNJ, animations d'attente : durée d'attente
 
 - Nom complet : `fAIIdleWaitTime`
 - Valeur dans le jeu : **0.1**

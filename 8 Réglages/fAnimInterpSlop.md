@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Animation : animation + interpolation + « slop »"
+role: "Animation, animations : marge d'erreur de transition douce"
 valeur: "0.25"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80F4A88"
@@ -11,7 +11,7 @@ categorie: "Animation et physique"
 
 Système : [[Animation et physique]] · Catégorie : [[Réglages - Animation et physique]]
 
-Animation : animation + interpolation + « slop »
+Animation, animations : marge d'erreur de transition douce
 
 - Nom complet : `fAnimInterpSlop:Animation`
 - Valeur dans le jeu : **0.25**

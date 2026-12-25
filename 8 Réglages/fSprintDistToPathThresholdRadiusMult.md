@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Chemins des PNJ : sprint + distance + vers + chemin + seuil + rayon + multiplicateur"
+role: "Chemins des PNJ, sprint, distance, seuil : multiplicateur de rayon vers les chemins"
 valeur: "0.5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+805F940"
@@ -11,7 +11,7 @@ categorie: "Déplacement des PNJ"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - Déplacement des PNJ]]
 
-Chemins des PNJ : sprint + distance + vers + chemin + seuil + rayon + multiplicateur
+Chemins des PNJ, sprint, distance, seuil : multiplicateur de rayon vers les chemins
 
 - Nom complet : `fSprintDistToPathThresholdRadiusMult:Pathfinding`
 - Valeur dans le jeu : **0.5**

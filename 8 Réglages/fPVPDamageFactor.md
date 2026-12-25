@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "joueur contre joueur + dégâts + facteur"
+role: "Combat entre joueurs : coefficient de dégâts"
 valeur: "1.5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8013A90"
@@ -11,7 +11,7 @@ categorie: "Modes de jeu"
 
 Système : [[Événements et modes de jeu]] · Catégorie : [[Réglages - Modes de jeu]]
 
-joueur contre joueur + dégâts + facteur
+Combat entre joueurs : coefficient de dégâts
 
 - Nom complet : `fPVPDamageFactor`
 - Valeur dans le jeu : **1.5**

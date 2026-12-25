@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Général : préchargement + taille + limite + par défaut"
+role: "Général : taille limite par défaut de chargement"
 valeur: "26214400"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+8169498"
@@ -11,7 +11,7 @@ categorie: "Technique et tests"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Technique et tests]]
 
-Général : préchargement + taille + limite + par défaut
+Général : taille limite par défaut de chargement
 
 - Nom complet : `iPreloadSizeLimitDefault:General`
 - Valeur dans le jeu : **26214400**

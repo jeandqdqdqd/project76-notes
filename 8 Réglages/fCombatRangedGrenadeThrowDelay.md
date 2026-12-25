@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + à distance + grenade + lancer + délai"
+role: "Combat des PNJ, à distance, grenades : délai de lancer"
 valeur: "7.5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8002760"
@@ -11,7 +11,7 @@ categorie: "Armes"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armes]]
 
-combat + à distance + grenade + lancer + délai
+Combat des PNJ, à distance, grenades : délai de lancer
 
 - Nom complet : `fCombatRangedGrenadeThrowDelay`
 - Valeur dans le jeu : **7.5**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Chemins des PNJ : par défaut + « tangent » + lissage + facteur"
+role: "Chemins des PNJ, relief : coefficient d'adoucissement par défaut"
 valeur: "1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+816CE80"
@@ -11,7 +11,7 @@ categorie: "Déplacement des PNJ"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - Déplacement des PNJ]]
 
-Chemins des PNJ : par défaut + « tangent » + lissage + facteur
+Chemins des PNJ, relief : coefficient d'adoucissement par défaut
 
 - Nom complet : `fDefaultTangentSmoothingFactor:Pathfinding`
 - Valeur dans le jeu : **1**

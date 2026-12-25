@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Interface : inspecter + mode + « thumbstick » + vers + « pan » + vitesse"
+role: "Interface, inspection d'objet, mode : vitesse de la manette avant glissement"
 valeur: "0.5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8046318"
@@ -11,7 +11,7 @@ categorie: "Interface et Pip-Boy"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Réglages - Interface et Pip-Boy]]
 
-Interface : inspecter + mode + « thumbstick » + vers + « pan » + vitesse
+Interface, inspection d'objet, mode : vitesse de la manette avant glissement
 
 - Nom complet : `fInspectModeThumbstickToPanSpeed:Interface`
 - Valeur dans le jeu : **0.5**

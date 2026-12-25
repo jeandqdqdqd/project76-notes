@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "météo + nuage + vitesse + maximum"
+role: "Météo : vitesse maximum des nuages"
 valeur: "0.1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FF9D30"
@@ -11,7 +11,7 @@ categorie: "Joueur"
 
 Système : [[Joueur]] · Catégorie : [[Réglages - Joueur]]
 
-météo + nuage + vitesse + maximum
+Météo : vitesse maximum des nuages
 
 - Nom complet : `fWeatherCloudSpeedMax`
 - Valeur dans le jeu : **0.1**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "dispersion/cône + projectile + force + multiplicateur + linéaire"
+role: "Cône, projectiles : multiplicateur linéaire de force"
 valeur: "1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80193B0"
@@ -11,7 +11,7 @@ categorie: "Armes"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armes]]
 
-dispersion/cône + projectile + force + multiplicateur + linéaire
+Cône, projectiles : multiplicateur linéaire de force
 
 - Nom complet : `fConeProjectileForceMultLinear`
 - Valeur dans le jeu : **1**

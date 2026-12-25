@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "discrétion + maximum + distance"
+role: "Discrétion : distance maximum"
 valeur: "4096"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFACE8"
@@ -11,7 +11,7 @@ categorie: "Discrétion et détection"
 
 Système : [[Discrétion]] · Catégorie : [[Réglages - Discrétion et détection]]
 
-discrétion + maximum + distance
+Discrétion : distance maximum
 
 - Nom complet : `fSneakMaxDistance`
 - Valeur dans le jeu : **4096**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Commandes : entrée + atelier + délai"
+role: "Commandes, entrée : délai de l'atelier"
 valeur: "0.5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80600A0"
@@ -11,7 +11,7 @@ categorie: "Commandes"
 
 Système : [[Joueur]] · Catégorie : [[Réglages - Commandes]]
 
-Commandes : entrée + atelier + délai
+Commandes, entrée : délai de l'atelier
 
 - Nom complet : `fEnterWorkshopDelay:Controls`
 - Valeur dans le jeu : **0.5**

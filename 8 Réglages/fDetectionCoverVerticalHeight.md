@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "détection + couverture + vertical + hauteur"
+role: "Détection, à couvert : hauteur à la verticale"
 valeur: "256"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFB788"
@@ -11,7 +11,7 @@ categorie: "Discrétion et détection"
 
 Système : [[Discrétion]] · Catégorie : [[Réglages - Discrétion et détection]]
 
-détection + couverture + vertical + hauteur
+Détection, à couvert : hauteur à la verticale
 
 - Nom complet : `fDetectionCoverVerticalHeight`
 - Valeur dans le jeu : **256**

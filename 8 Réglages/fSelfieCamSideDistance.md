@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Général : selfie + caméra + côté + distance"
+role: "Général, mode photo, caméra : distance sur le côté"
 valeur: "1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8066388"
@@ -11,7 +11,7 @@ categorie: "Caméra"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Caméra]]
 
-Général : selfie + caméra + côté + distance
+Général, mode photo, caméra : distance sur le côté
 
 - Nom complet : `fSelfieCamSideDistance:General`
 - Valeur dans le jeu : **1**

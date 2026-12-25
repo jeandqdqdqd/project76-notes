@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Affichage : groupe + opérations + « freeze » + suppression du non-visible"
+role: "Affichage, groupe, opérations, blocages du jeu : masquage"
 valeur: "0"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+8173D80"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Affichage : groupe + opérations + « freeze » + suppression du non-visible
+Affichage, groupe, opérations, blocages du jeu : masquage
 
 - Nom complet : `iClusterOperationsFreezeCulling:Display`
 - Valeur dans le jeu : **0**

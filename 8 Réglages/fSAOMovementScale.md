@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Affichage : « sao » + mouvement + échelle"
+role: "Affichage, ombre douce : échelle de déplacement"
 valeur: "10"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+81711B0"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Affichage : « sao » + mouvement + échelle
+Affichage, ombre douce : échelle de déplacement
 
 - Nom complet : `fSAOMovementScale:Display`
 - Valeur dans le jeu : **10**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + cible + choix + détection + temps + limite"
+role: "Combat des PNJ, choix de la cible, détection : limite de durée"
 valeur: "2"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+800B720"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + cible + choix + détection + temps + limite
+Combat des PNJ, choix de la cible, détection : limite de durée
 
 - Nom complet : `fCombatTargetSelectorDetectionTimeLimit`
 - Valeur dans le jeu : **2**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "IA + portée + début + « idling » + temps de recharge"
+role: "PNJ, portée, début : temps de repos de « Idling »"
 valeur: "15"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFEC88"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-IA + portée + début + « idling » + temps de recharge
+PNJ, portée, début : temps de repos de « Idling »
 
 - Nom complet : `fAIRangeStartIdlingCooldown`
 - Valeur dans le jeu : **15**

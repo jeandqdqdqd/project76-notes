@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "IA + déplacer + distance + vers + « recalc » + suivre + chemin"
+role: "PNJ, mise à jour, suivi, chemins : distance de déplacement"
 valeur: "300"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFCF28"
@@ -11,7 +11,7 @@ categorie: "Déplacement des PNJ"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - Déplacement des PNJ]]
 
-IA + déplacer + distance + vers + « recalc » + suivre + chemin
+PNJ, mise à jour, suivi, chemins : distance de déplacement
 
 - Nom complet : `fAIMoveDistanceToRecalcFollowPath`
 - Valeur dans le jeu : **300**

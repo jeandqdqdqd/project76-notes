@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Chemins des PNJ : évitement + distance + rayon + multiplicateur"
+role: "Chemins des PNJ, esquive, distance : multiplicateur de rayon"
 valeur: "1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+816B610"
@@ -11,7 +11,7 @@ categorie: "Déplacement des PNJ"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - Déplacement des PNJ]]
 
-Chemins des PNJ : évitement + distance + rayon + multiplicateur
+Chemins des PNJ, esquive, distance : multiplicateur de rayon
 
 - Nom complet : `fAvoidanceDistanceRadiusMult:Pathfinding`
 - Valeur dans le jeu : **1**

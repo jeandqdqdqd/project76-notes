@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "IA + activer + allonge"
+role: "PNJ, activation : portée du bras"
 valeur: "300"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFC7A8"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-IA + activer + allonge
+PNJ, activation : portée du bras
 
 - Nom complet : `fAIActivateReach`
 - Valeur dans le jeu : **300**

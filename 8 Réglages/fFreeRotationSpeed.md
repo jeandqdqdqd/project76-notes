@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Caméra : libre + rotation + vitesse"
+role: "Caméra, libre : vitesse de rotation"
 valeur: "3"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8066628"
@@ -11,7 +11,7 @@ categorie: "Caméra"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Caméra]]
 
-Caméra : libre + rotation + vitesse
+Caméra, libre : vitesse de rotation
 
 - Nom complet : `fFreeRotationSpeed:Camera`
 - Valeur dans le jeu : **3**

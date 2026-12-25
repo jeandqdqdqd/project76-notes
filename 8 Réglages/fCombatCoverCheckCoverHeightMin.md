@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + couverture + vérification + hauteur + minimum"
+role: "Combat des PNJ, à couvert, vérification : hauteur minimum à couvert"
 valeur: "64"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8004E40"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + couverture + vérification + hauteur + minimum
+Combat des PNJ, à couvert, vérification : hauteur minimum à couvert
 
 - Nom complet : `fCombatCoverCheckCoverHeightMin`
 - Valeur dans le jeu : **64**

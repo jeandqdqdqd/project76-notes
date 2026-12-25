@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Commandes : manette + cap + sensibilité + Y + par défaut"
+role: "Commandes, manette : sensibilité par défaut de direction, axe Y"
 valeur: "0.600048"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+805FDE0"
@@ -11,7 +11,7 @@ categorie: "Commandes"
 
 Système : [[Joueur]] · Catégorie : [[Réglages - Commandes]]
 
-Commandes : manette + cap + sensibilité + Y + par défaut
+Commandes, manette : sensibilité par défaut de direction, axe Y
 
 - Nom complet : `fGamepadHeadingSensitivityYDefault:Controls`
 - Valeur dans le jeu : **0.600048**

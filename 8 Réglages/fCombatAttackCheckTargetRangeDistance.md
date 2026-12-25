@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + attaque + vérification + cible + portée + distance"
+role: "Combat des PNJ, attaque, vérification, cible : distance de portée"
 valeur: "512"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8000E60"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + attaque + vérification + cible + portée + distance
+Combat des PNJ, attaque, vérification, cible : distance de portée
 
 - Nom complet : `fCombatAttackCheckTargetRangeDistance`
 - Valeur dans le jeu : **512**

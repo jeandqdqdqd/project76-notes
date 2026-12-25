@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Chemins des PNJ : « tweening » + maximum + pourcentage + vitesse + écart"
+role: "Chemins des PNJ, transition douce : écart de vitesse maximum, en pourcentage"
 valeur: "0.2"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+816CAB8"
@@ -11,7 +11,7 @@ categorie: "Déplacement des PNJ"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - Déplacement des PNJ]]
 
-Chemins des PNJ : « tweening » + maximum + pourcentage + vitesse + écart
+Chemins des PNJ, transition douce : écart de vitesse maximum, en pourcentage
 
 - Nom complet : `fTweeningMaxPercentSpeedDelta:Pathfinding`
 - Valeur dans le jeu : **0.2**

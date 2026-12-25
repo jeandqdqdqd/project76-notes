@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + pas de côté + chance + cible + visée + bonus"
+role: "Combat des PNJ, déplacement de côté, chance, cible : bonus de visée"
 valeur: "0.25"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80030E0"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + pas de côté + chance + cible + visée + bonus
+Combat des PNJ, déplacement de côté, chance, cible : bonus de visée
 
 - Nom complet : `fCombatStrafeChanceTargetAimBonus`
 - Valeur dans le jeu : **0.25**

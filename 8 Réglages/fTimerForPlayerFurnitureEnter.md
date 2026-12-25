@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "minuteur + pour + joueur + meuble + entrée"
+role: "Meubles, entrée : minuteur pour le joueur"
 valeur: "3"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8019C70"
@@ -11,7 +11,7 @@ categorie: "Joueur"
 
 Système : [[Joueur]] · Catégorie : [[Réglages - Joueur]]
 
-minuteur + pour + joueur + meuble + entrée
+Meubles, entrée : minuteur pour le joueur
 
 - Nom complet : `fTimerForPlayerFurnitureEnter`
 - Valeur dans le jeu : **3**

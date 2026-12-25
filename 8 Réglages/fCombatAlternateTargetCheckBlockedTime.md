@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + autre + cible + vérification + bloqué + temps"
+role: "Combat des PNJ, cible à part, vérification : durée de parade"
 valeur: "0.5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+800C280"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + autre + cible + vérification + bloqué + temps
+Combat des PNJ, cible à part, vérification : durée de parade
 
 - Nom complet : `fCombatAlternateTargetCheckBlockedTime`
 - Valeur dans le jeu : **0.5**

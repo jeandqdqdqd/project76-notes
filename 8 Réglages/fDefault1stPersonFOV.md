@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Affichage : par défaut + 1 + « st » + personne + champ de vision"
+role: "Affichage, statistiques : champ de vision par défaut des personnages (n° 1)"
 valeur: "80"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+812C618"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Affichage : par défaut + 1 + « st » + personne + champ de vision
+Affichage, statistiques : champ de vision par défaut des personnages (n° 1)
 
 - Nom complet : `fDefault1stPersonFOV:Display`
 - Valeur dans le jeu : **80**

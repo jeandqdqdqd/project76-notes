@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "vérification + mort + corps + minuteur"
+role: "Vérification : minuteur des corps"
 valeur: "20"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFDB48"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-vérification + mort + corps + minuteur
+Vérification : minuteur des corps
 
 - Nom complet : `fCheckDeadBodyTimer`
 - Valeur dans le jeu : **20**

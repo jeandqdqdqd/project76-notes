@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "IA + meuble + destination + rayon"
+role: "PNJ, meubles : rayon de la destination"
 valeur: "150"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFC848"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-IA + meuble + destination + rayon
+PNJ, meubles : rayon de la destination
 
 - Nom complet : `fAIFurnitureDestinationRadius`
 - Valeur dans le jeu : **150**

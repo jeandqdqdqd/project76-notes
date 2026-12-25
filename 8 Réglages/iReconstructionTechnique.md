@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Affichage : « reconstruction » + « technique »"
+role: "Affichage, reconstruction de l'image : « Technique »"
 valeur: "2"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+8174CC0"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Affichage : « reconstruction » + « technique »
+Affichage, reconstruction de l'image : « Technique »
 
 - Nom complet : `iReconstructionTechnique:Display`
 - Valeur dans le jeu : **2**

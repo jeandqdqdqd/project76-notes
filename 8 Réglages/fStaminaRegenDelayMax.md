@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "« stamina » + régénération + délai + maximum"
+role: "Endurance : délai maximum de récupération"
 valeur: "5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFF0F8"
@@ -11,7 +11,7 @@ categorie: "Joueur"
 
 Système : [[Joueur]] · Catégorie : [[Réglages - Joueur]]
 
-« stamina » + régénération + délai + maximum
+Endurance : délai maximum de récupération
 
 - Nom complet : `fStaminaRegenDelayMax`
 - Valeur dans le jeu : **5**

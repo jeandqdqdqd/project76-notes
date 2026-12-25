@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Chemins des PNJ : attente + vers + pause + tâche + délai dépassé"
+role: "Chemins des PNJ, attente : délai avant abandon des tâches de fond avant pause"
 valeur: "5000"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+8169B80"
@@ -11,7 +11,7 @@ categorie: "Déplacement des PNJ"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - Déplacement des PNJ]]
 
-Chemins des PNJ : attente + vers + pause + tâche + délai dépassé
+Chemins des PNJ, attente : délai avant abandon des tâches de fond avant pause
 
 - Nom complet : `uWaitingToPauseTaskTimeout:Pathfinding`
 - Valeur dans le jeu : **5000**

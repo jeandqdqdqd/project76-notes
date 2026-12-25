@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "magie/effets + « units » + par + pied"
+role: "Effets magiques : par les pas, en unités du jeu"
 valeur: "22"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+801D078"
@@ -11,7 +11,7 @@ categorie: "Magie, chimie et effets"
 
 Système : [[Perks, magie et effets]] · Catégorie : [[Réglages - Magie, chimie et effets]]
 
-magie/effets + « units » + par + pied
+Effets magiques : par les pas, en unités du jeu
 
 - Nom complet : `fMagicUnitsPerFoot`
 - Valeur dans le jeu : **22**

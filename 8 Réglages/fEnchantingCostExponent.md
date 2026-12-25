@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "enchantement + coût + exposant"
+role: "Enchantement : coefficient de prix"
 valeur: "1.1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+801BBB8"
@@ -11,7 +11,7 @@ categorie: "Fabrication et objets"
 
 Système : [[Inventaire et objets]] · Catégorie : [[Réglages - Fabrication et objets]]
 
-enchantement + coût + exposant
+Enchantement : coefficient de prix
 
 - Nom complet : `fEnchantingCostExponent`
 - Valeur dans le jeu : **1.1**

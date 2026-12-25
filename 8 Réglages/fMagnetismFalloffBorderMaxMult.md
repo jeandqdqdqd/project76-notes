@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Combat : aide à la visée + atténuation + bordure + maximum + multiplicateur"
+role: "Combat, aide à la visée, atténuation : multiplicateur maximum du bord"
 valeur: "15"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+805EA88"
@@ -11,7 +11,7 @@ categorie: "Combat"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Combat]]
 
-Combat : aide à la visée + atténuation + bordure + maximum + multiplicateur
+Combat, aide à la visée, atténuation : multiplicateur maximum du bord
 
 - Nom complet : `fMagnetismFalloffBorderMaxMult:Combat`
 - Valeur dans le jeu : **15**

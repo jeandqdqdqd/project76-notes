@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Scripts : minimum + mémoire + page + taille"
+role: "Scripts, mémoire : taille minimum des pages"
 valeur: "128"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+806AAD8"
@@ -11,7 +11,7 @@ categorie: "Technique et tests"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Technique et tests]]
 
-Scripts : minimum + mémoire + page + taille
+Scripts, mémoire : taille minimum des pages
 
 - Nom complet : `iMinMemoryPageSize:Papyrus`
 - Valeur dans le jeu : **128**

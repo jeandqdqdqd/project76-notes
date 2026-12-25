@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Commandes : répétition + jusqu'à + court"
+role: "Commandes : répétition court"
 valeur: "1"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+80FE840"
@@ -11,7 +11,7 @@ categorie: "Commandes"
 
 Système : [[Joueur]] · Catégorie : [[Réglages - Commandes]]
 
-Commandes : répétition + jusqu'à + court
+Commandes : répétition court
 
 - Nom complet : `uRepeatsUntilShort:Controls`
 - Valeur dans le jeu : **1**

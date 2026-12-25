@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Affichage : « taa » + « sharpen »"
+role: "Affichage, lissage des bords : netteté"
 valeur: "1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8171A90"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Affichage : « taa » + « sharpen »
+Affichage, lissage des bords : netteté
 
 - Nom complet : `fTAASharpen:Display`
 - Valeur dans le jeu : **1**

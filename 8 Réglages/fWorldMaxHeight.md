@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Caméra : monde + maximum + hauteur"
+role: "Caméra : hauteur maximum du monde"
 valeur: "80000"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8035F78"
@@ -11,7 +11,7 @@ categorie: "Caméra"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Caméra]]
 
-Caméra : monde + maximum + hauteur
+Caméra : hauteur maximum du monde
 
 - Nom complet : `fWorldMaxHeight:Camera`
 - Valeur dans le jeu : **80000**

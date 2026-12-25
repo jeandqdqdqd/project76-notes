@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + cible + choix + score + derrière"
+role: "Combat des PNJ, choix de la cible, vers l'arrière : note"
 valeur: "100"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+800B9E0"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + cible + choix + score + derrière
+Combat des PNJ, choix de la cible, vers l'arrière : note
 
 - Nom complet : `fCombatTargetSelectorScoreTargetBehind`
 - Valeur dans le jeu : **100**

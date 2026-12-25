@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Menu : console + superposition + police + taille"
+role: "Menu, console, affichage en jeu : taille de la police d'écriture"
 valeur: "12"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+8066F38"
@@ -11,7 +11,7 @@ categorie: "Interface et Pip-Boy"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Réglages - Interface et Pip-Boy]]
 
-Menu : console + superposition + police + taille
+Menu, console, affichage en jeu : taille de la police d'écriture
 
 - Nom complet : `iConsoleOverlayFontSize:Menu`
 - Valeur dans le jeu : **12**

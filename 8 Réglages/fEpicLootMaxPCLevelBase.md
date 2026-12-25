@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "épique + butin + maximum + joueur + niveau + base"
+role: "Rare, butin : niveau maximum de base du PC"
 valeur: "0"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FD68B0"
@@ -11,7 +11,7 @@ categorie: "Fabrication et objets"
 
 Système : [[Inventaire et objets]] · Catégorie : [[Réglages - Fabrication et objets]]
 
-épique + butin + maximum + joueur + niveau + base
+Rare, butin : niveau maximum de base du PC
 
 - Nom complet : `fEpicLootMaxPCLevelBase`
 - Valeur dans le jeu : **0**

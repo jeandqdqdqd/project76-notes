@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "secondes + entre + « revival » + aide + demandes"
+role: "Conseils : demande entre réanimation, en secondes"
 valeur: "6"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+801ABD0"
@@ -11,7 +11,7 @@ categorie: "Autres"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Autres]]
 
-secondes + entre + « revival » + aide + demandes
+Conseils : demande entre réanimation, en secondes
 
 - Nom complet : `fSecondsBetweenRevivalHelpRequests`
 - Valeur dans le jeu : **6**

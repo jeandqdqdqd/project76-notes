@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Chemins des PNJ : « minimal » + utilisation + déplacement + coût"
+role: "Chemins des PNJ, utilisation réduite : prix des chemins"
 valeur: "409600"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+816B1B8"
@@ -11,7 +11,7 @@ categorie: "Déplacement des PNJ"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - Déplacement des PNJ]]
 
-Chemins des PNJ : « minimal » + utilisation + déplacement + coût
+Chemins des PNJ, utilisation réduite : prix des chemins
 
 - Nom complet : `fMinimalUsePathingCost:Pathfinding`
 - Valeur dans le jeu : **409600**

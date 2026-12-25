@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Caméra : « advanced » + libre + caméra + terrain + mode + hauteur + changement + vitesse"
+role: "Caméra, libre avancé, terrain, mode, hauteur : vitesse d'écart"
 valeur: "1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8065C10"
@@ -11,7 +11,7 @@ categorie: "Caméra"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Caméra]]
 
-Caméra : « advanced » + libre + caméra + terrain + mode + hauteur + changement + vitesse
+Caméra, libre avancé, terrain, mode, hauteur : vitesse d'écart
 
 - Nom complet : `fAdvancedFreeCameraTerrainModeHeightChangeSpeed:Camera`
 - Valeur dans le jeu : **1**

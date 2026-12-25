@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Affichage : image + contraste + maximum + « sdr »"
+role: "Affichage, fortes lumières (HDR) : contraste maximum de l'image"
 valeur: "1.5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80FEE08"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Affichage : image + contraste + maximum + « sdr »
+Affichage, fortes lumières (HDR) : contraste maximum de l'image
 
 - Nom complet : `fImageContrastMaxSDR:Display`
 - Valeur dans le jeu : **1.5**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Caméra : automatique + caméra libre + « increment »"
+role: "Caméra : hausse de l'inactivité du joueur automatique"
 valeur: "0.3"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80656F0"
@@ -11,7 +11,7 @@ categorie: "Caméra"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Caméra]]
 
-Caméra : automatique + caméra libre + « increment »
+Caméra : hausse de l'inactivité du joueur automatique
 
 - Nom complet : `fAutoVanityIncrement:Camera`
 - Valeur dans le jeu : **0.3**

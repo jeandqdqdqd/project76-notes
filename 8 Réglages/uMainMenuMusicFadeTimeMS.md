@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Général : principal + menu + musique + fondu + temps + millisecondes"
+role: "Général, menu principal, musique : durée d'atténuation, en millisecondes"
 valeur: "1500"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+80682F0"
@@ -11,7 +11,7 @@ categorie: "Interface et Pip-Boy"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Réglages - Interface et Pip-Boy]]
 
-Général : principal + menu + musique + fondu + temps + millisecondes
+Général, menu principal, musique : durée d'atténuation, en millisecondes
 
 - Nom complet : `uMainMenuMusicFadeTimeMS:General`
 - Valeur dans le jeu : **1500**

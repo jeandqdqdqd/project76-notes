@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Commandes : regard + courbe + sensibilité + seuil"
+role: "Commandes, regard, courbe : seuil de sensibilité"
 valeur: "0.1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80602A0"
@@ -11,7 +11,7 @@ categorie: "Commandes"
 
 Système : [[Joueur]] · Catégorie : [[Réglages - Commandes]]
 
-Commandes : regard + courbe + sensibilité + seuil
+Commandes, regard, courbe : seuil de sensibilité
 
 - Nom complet : `fLookCurveSensitivityThreshold:Controls`
 - Valeur dans le jeu : **0.1**

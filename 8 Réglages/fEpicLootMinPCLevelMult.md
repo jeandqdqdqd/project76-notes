@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "épique + butin + minimum + joueur + niveau + multiplicateur"
+role: "Rare, butin, PC : multiplicateur de niveau minimum"
 valeur: "0.5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FD6850"
@@ -11,7 +11,7 @@ categorie: "Fabrication et objets"
 
 Système : [[Inventaire et objets]] · Catégorie : [[Réglages - Fabrication et objets]]
 
-épique + butin + minimum + joueur + niveau + multiplicateur
+Rare, butin, PC : multiplicateur de niveau minimum
 
 - Nom complet : `fEpicLootMinPCLevelMult`
 - Valeur dans le jeu : **0.5**

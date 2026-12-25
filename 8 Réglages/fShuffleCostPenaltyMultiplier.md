@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "mélange + coût + pénalité + multiplicateur"
+role: "Mélange, prix : multiplicateur de pénalité"
 valeur: "2"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8019C10"
@@ -11,7 +11,7 @@ categorie: "Autres"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Autres]]
 
-mélange + coût + pénalité + multiplicateur
+Mélange, prix : multiplicateur de pénalité
 
 - Nom complet : `fShuffleCostPenaltyMultiplier`
 - Valeur dans le jeu : **2**

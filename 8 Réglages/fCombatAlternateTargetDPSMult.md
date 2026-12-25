@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + autre + cible + dégâts par seconde + multiplicateur"
+role: "Combat des PNJ, cible à part : multiplicateur des dégâts par seconde"
 valeur: "1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+800C2E0"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + autre + cible + dégâts par seconde + multiplicateur
+Combat des PNJ, cible à part : multiplicateur des dégâts par seconde
 
 - Nom complet : `fCombatAlternateTargetDPSMult`
 - Valeur dans le jeu : **1**

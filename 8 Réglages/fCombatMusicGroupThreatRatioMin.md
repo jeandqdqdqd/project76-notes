@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + musique + groupe + menace + rapport + minimum"
+role: "Musique de combat, groupe : coefficient minimum de la menace"
 valeur: "0.5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+800FE30"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + musique + groupe + menace + rapport + minimum
+Musique de combat, groupe : coefficient minimum de la menace
 
 - Nom complet : `fCombatMusicGroupThreatRatioMin`
 - Valeur dans le jeu : **0.5**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Chemins des PNJ : maximum + vitesse + pourcentage + différence + vers + « attempt » + pied + synchronisation"
+role: "Chemins des PNJ, pas, synchronisation : écart de vitesse maximum avant essais, en pourcentage"
 valeur: "0.05"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+805C100"
@@ -11,7 +11,7 @@ categorie: "Déplacement des PNJ"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - Déplacement des PNJ]]
 
-Chemins des PNJ : maximum + vitesse + pourcentage + différence + vers + « attempt » + pied + synchronisation
+Chemins des PNJ, pas, synchronisation : écart de vitesse maximum avant essais, en pourcentage
 
 - Nom complet : `fMaxSpeedPercentageDifferenceToAttemptFootSync:Pathfinding`
 - Valeur dans le jeu : **0.05**

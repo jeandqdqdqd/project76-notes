@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + déplacement + initial + cap + vitesse + seuil"
+role: "Combat des PNJ, chemin, direction : seuil de vitesse au départ"
 valeur: "96"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+800A460"
@@ -11,7 +11,7 @@ categorie: "Combat"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Combat]]
 
-combat + déplacement + initial + cap + vitesse + seuil
+Combat des PNJ, chemin, direction : seuil de vitesse au départ
 
 - Nom complet : `fCombatPathingInitialHeadingSpeedThreshold`
 - Valeur dans le jeu : **96**

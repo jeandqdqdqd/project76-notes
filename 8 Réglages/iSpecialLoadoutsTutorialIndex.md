@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "spécial + « loadouts » + tutoriel + indice"
+role: "« Loadouts » spécial : numéro des conseils"
 valeur: "146"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+8029320"
@@ -11,7 +11,7 @@ categorie: "Autres"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Autres]]
 
-spécial + « loadouts » + tutoriel + indice
+« Loadouts » spécial : numéro des conseils
 
 - Nom complet : `iSpecialLoadoutsTutorialIndex`
 - Valeur dans le jeu : **146**

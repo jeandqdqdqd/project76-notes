@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Affichage : « ib » + objectif + reflets + « anablurradius » + X"
+role: "Affichage, « IB », éblouissement : « Anablurradius », axe X"
 valeur: "7"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+8174358"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Affichage : « ib » + objectif + reflets + « anablurradius » + X
+Affichage, « IB », éblouissement : « Anablurradius », axe X
 
 - Nom complet : `uIBLensFlaresAnablurradiusX:Display`
 - Valeur dans le jeu : **7**

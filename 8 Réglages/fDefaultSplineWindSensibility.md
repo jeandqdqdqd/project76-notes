@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Général : par défaut + courbe + vent + « sensibility »"
+role: "Général, courbe du chemin : sensibilité par défaut du vent"
 valeur: "0"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FE2128"
@@ -11,7 +11,7 @@ categorie: "Monde et météo"
 
 Système : [[Monde et lieux]] · Catégorie : [[Réglages - Monde et météo]]
 
-Général : par défaut + courbe + vent + « sensibility »
+Général, courbe du chemin : sensibilité par défaut du vent
 
 - Nom complet : `fDefaultSplineWindSensibility:General`
 - Valeur dans le jeu : **0**

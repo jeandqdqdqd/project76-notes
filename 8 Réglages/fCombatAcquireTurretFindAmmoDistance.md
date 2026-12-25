@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + acquisition + tourelle + trouver + munitions + distance"
+role: "Combat des PNJ, acquisition, tourelles, recherche : distance des munitions"
 valeur: "384"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+800B1C0"
@@ -11,7 +11,7 @@ categorie: "Armes"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armes]]
 
-combat + acquisition + tourelle + trouver + munitions + distance
+Combat des PNJ, acquisition, tourelles, recherche : distance des munitions
 
 - Nom complet : `fCombatAcquireTurretFindAmmoDistance`
 - Valeur dans le jeu : **384**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Mouvement en réseau : coup reçu/donné + avancer + temps"
+role: "Mouvement en réseau, impact : durée d'approche"
 valeur: "0.166"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8036B78"
@@ -11,7 +11,7 @@ categorie: "Réseau et serveur"
 
 Système : [[Réseau et serveur]] · Catégorie : [[Réglages - Réseau et serveur]]
 
-Mouvement en réseau : coup reçu/donné + avancer + temps
+Mouvement en réseau, impact : durée d'approche
 
 - Nom complet : `fHitAdvanceTime:NetworkMotion`
 - Valeur dans le jeu : **0.166**

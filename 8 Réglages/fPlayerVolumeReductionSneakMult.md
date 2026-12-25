@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "joueur + volume + réduction + discrétion + multiplicateur"
+role: "Joueur, volume, baisse : multiplicateur de discrétion"
 valeur: "0.1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFF018"
@@ -11,7 +11,7 @@ categorie: "Discrétion et détection"
 
 Système : [[Discrétion]] · Catégorie : [[Réglages - Discrétion et détection]]
 
-joueur + volume + réduction + discrétion + multiplicateur
+Joueur, volume, baisse : multiplicateur de discrétion
 
 - Nom complet : `fPlayerVolumeReductionSneakMult`
 - Valeur dans le jeu : **0.1**

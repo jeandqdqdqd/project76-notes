@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Scripts : maximum + « allocated » + mémoire + « bytes »"
+role: "Scripts, « Allocated », mémoire : octets maximum"
 valeur: "153600"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+806AB18"
@@ -11,7 +11,7 @@ categorie: "Technique et tests"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Technique et tests]]
 
-Scripts : maximum + « allocated » + mémoire + « bytes »
+Scripts, « Allocated », mémoire : octets maximum
 
 - Nom complet : `iMaxAllocatedMemoryBytes:Papyrus`
 - Valeur dans le jeu : **153600**

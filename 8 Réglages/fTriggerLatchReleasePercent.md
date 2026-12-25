@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "déclencheur/gâchette + « latch » + relâcher + pourcentage"
+role: "Déclenchement, « Latch » : relâchement, en pourcentage"
 valeur: "0.15"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80601E0"
@@ -11,7 +11,7 @@ categorie: "Autres"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Autres]]
 
-déclencheur/gâchette + « latch » + relâcher + pourcentage
+Déclenchement, « Latch » : relâchement, en pourcentage
 
 - Nom complet : `fTriggerLatchReleasePercent`
 - Valeur dans le jeu : **0.15**

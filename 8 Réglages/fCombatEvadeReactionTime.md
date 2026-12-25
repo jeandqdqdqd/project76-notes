@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + esquive + réaction + temps"
+role: "Combat des PNJ, esquive : durée de réaction"
 valeur: "0.25"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8008E20"
@@ -11,7 +11,7 @@ categorie: "Combat"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Combat]]
 
-combat + esquive + réaction + temps
+Combat des PNJ, esquive : durée de réaction
 
 - Nom complet : `fCombatEvadeReactionTime`
 - Valeur dans le jeu : **0.25**

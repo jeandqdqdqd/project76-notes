@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Caméra : monde + maximum + « pan » + vitesse"
+role: "Caméra, monde : vitesse maximum de glissement"
 valeur: "75000"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8035F18"
@@ -11,7 +11,7 @@ categorie: "Caméra"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Caméra]]
 
-Caméra : monde + maximum + « pan » + vitesse
+Caméra, monde : vitesse maximum de glissement
 
 - Nom complet : `fWorldMaxPanSpeed:Camera`
 - Valeur dans le jeu : **75000**

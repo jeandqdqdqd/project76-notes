@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + menace + explosion + expiration + temps"
+role: "Combat des PNJ, danger, explosions : durée de délai avant abandon"
 valeur: "1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8009220"
@@ -11,7 +11,7 @@ categorie: "Armes"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armes]]
 
-combat + menace + explosion + expiration + temps
+Combat des PNJ, danger, explosions : durée de délai avant abandon
 
 - Nom complet : `fCombatThreatExplosionExpireTime`
 - Valeur dans le jeu : **1**

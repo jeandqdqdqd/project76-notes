@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Affichage : « taa » + après + « sharpen »"
+role: "Affichage : le lissage des bords après netteté"
 valeur: "0.21"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8171AF0"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Affichage : « taa » + après + « sharpen »
+Affichage : le lissage des bords après netteté
 
 - Nom complet : `fTAAPostSharpen:Display`
 - Valeur dans le jeu : **0.21**

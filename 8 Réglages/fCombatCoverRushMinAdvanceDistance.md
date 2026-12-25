@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + couverture + ruée + minimum + avancer + distance"
+role: "Combat des PNJ, à couvert, charge : distance minimum d'approche"
 valeur: "256"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8006140"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + couverture + ruée + minimum + avancer + distance
+Combat des PNJ, à couvert, charge : distance minimum d'approche
 
 - Nom complet : `fCombatCoverRushMinAdvanceDistance`
 - Valeur dans le jeu : **256**

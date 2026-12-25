@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "vie + régénération + délai + maximum"
+role: "Vie : délai maximum de récupération"
 valeur: "5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFF0B8"
@@ -11,7 +11,7 @@ categorie: "Armure et dégâts"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armure et dégâts]]
 
-vie + régénération + délai + maximum
+Vie : délai maximum de récupération
 
 - Nom complet : `fHealthRegenDelayMax`
 - Valeur dans le jeu : **5**

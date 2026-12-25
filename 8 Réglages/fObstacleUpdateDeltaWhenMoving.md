@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Chemins des PNJ : obstacle + mise à jour + écart + quand + en mouvement"
+role: "Chemins des PNJ, obstacles : écart de mise à jour pendant déplacement"
 valeur: "1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8030CF0"
@@ -11,7 +11,7 @@ categorie: "Déplacement des PNJ"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - Déplacement des PNJ]]
 
-Chemins des PNJ : obstacle + mise à jour + écart + quand + en mouvement
+Chemins des PNJ, obstacles : écart de mise à jour pendant déplacement
 
 - Nom complet : `fObstacleUpdateDeltaWhenMoving:Pathfinding`
 - Valeur dans le jeu : **1**

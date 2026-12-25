@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "endommagé + vie + régénération + délai"
+role: "Dégâts, vie : délai de récupération"
 valeur: "0.5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80189D0"
@@ -11,7 +11,7 @@ categorie: "Armure et dégâts"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armure et dégâts]]
 
-endommagé + vie + régénération + délai
+Dégâts, vie : délai de récupération
 
 - Nom complet : `fDamagedHealthRegenDelay`
 - Valeur dans le jeu : **0.5**

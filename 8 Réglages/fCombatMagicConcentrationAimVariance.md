@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + magie/effets + concentration + visée + variation"
+role: "Combat des PNJ, effets magiques, effet continu : écart de visée"
 valeur: "0"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80073A0"
@@ -11,7 +11,7 @@ categorie: "Combat"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Combat]]
 
-combat + magie/effets + concentration + visée + variation
+Combat des PNJ, effets magiques, effet continu : écart de visée
 
 - Nom complet : `fCombatMagicConcentrationAimVariance`
 - Valeur dans le jeu : **0**

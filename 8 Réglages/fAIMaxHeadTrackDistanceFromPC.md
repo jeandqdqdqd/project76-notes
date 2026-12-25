@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "IA + maximum + tête + suivi + distance + depuis + joueur"
+role: "PNJ, PC : distance maximum du regard qui suit une cible"
 valeur: "2000"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFD008"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-IA + maximum + tête + suivi + distance + depuis + joueur
+PNJ, PC : distance maximum du regard qui suit une cible
 
 - Nom complet : `fAIMaxHeadTrackDistanceFromPC`
 - Valeur dans le jeu : **2000**

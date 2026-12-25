@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Cheveux : cheveux + « prim » + « spec » + décalage"
+role: "Cheveux, « Prim » : décalage des reflets brillants"
 valeur: "0.36"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8171CD0"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Cheveux : cheveux + « prim » + « spec » + décalage
+Cheveux, « Prim » : décalage des reflets brillants
 
 - Nom complet : `fHairPrimSpecShift:HairLighting`
 - Valeur dans le jeu : **0.36**

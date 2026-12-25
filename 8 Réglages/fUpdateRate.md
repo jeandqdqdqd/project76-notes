@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Personnages : mise à jour + taux/rythme"
+role: "Personnages : rythme de mise à jour"
 valeur: "0.5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+803CF20"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-Personnages : mise à jour + taux/rythme
+Personnages : rythme de mise à jour
 
 - Nom complet : `fUpdateRate:Actors`
 - Valeur dans le jeu : **0.5**

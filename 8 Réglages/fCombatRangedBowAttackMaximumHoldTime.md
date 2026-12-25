@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + à distance + arc + attaque + maximum + maintenir + temps"
+role: "Combat des PNJ, à distance, flèches, attaque : durée maximum de maintien"
 valeur: "10"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8002380"
@@ -11,7 +11,7 @@ categorie: "Armes"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armes]]
 
-combat + à distance + arc + attaque + maximum + maintenir + temps
+Combat des PNJ, à distance, flèches, attaque : durée maximum de maintien
 
 - Nom complet : `fCombatRangedBowAttackMaximumHoldTime`
 - Valeur dans le jeu : **10**

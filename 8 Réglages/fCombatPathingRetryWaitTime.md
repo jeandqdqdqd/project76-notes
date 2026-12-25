@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + déplacement + réessayer + attente + temps"
+role: "Combat des PNJ, chemin, essais : durée d'attente"
 valeur: "0.25"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+800A420"
@@ -11,7 +11,7 @@ categorie: "Combat"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Combat]]
 
-combat + déplacement + réessayer + attente + temps
+Combat des PNJ, chemin, essais : durée d'attente
 
 - Nom complet : `fCombatPathingRetryWaitTime`
 - Valeur dans le jeu : **0.25**

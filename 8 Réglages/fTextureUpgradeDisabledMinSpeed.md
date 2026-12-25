@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Général : texture + « upgrade » + désactivé + minimum + vitesse"
+role: "Général, textures, amélioration : vitesse minimum de désactivation"
 valeur: "600"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+805BCA8"
@@ -11,7 +11,7 @@ categorie: "Joueur"
 
 Système : [[Joueur]] · Catégorie : [[Réglages - Joueur]]
 
-Général : texture + « upgrade » + désactivé + minimum + vitesse
+Général, textures, amélioration : vitesse minimum de désactivation
 
 - Nom complet : `fTextureUpgradeDisabledMinSpeed:General`
 - Valeur dans le jeu : **600**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + « relative » + dégâts + modification"
+role: "Combat des PNJ : correction de dégâts relative"
 valeur: "100"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8012EB0"
@@ -11,7 +11,7 @@ categorie: "Combat"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Combat]]
 
-combat + « relative » + dégâts + modification
+Combat des PNJ : correction de dégâts relative
 
 - Nom complet : `fCombatRelativeDamageMod`
 - Valeur dans le jeu : **100**

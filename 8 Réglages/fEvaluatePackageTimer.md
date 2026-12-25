@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "« evaluate » + « package » + minuteur"
+role: "Vérification : minuteur des lots"
 valeur: "15"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFE968"
@@ -11,7 +11,7 @@ categorie: "Autres"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Autres]]
 
-« evaluate » + « package » + minuteur
+Vérification : minuteur des lots
 
 - Nom complet : `fEvaluatePackageTimer`
 - Valeur dans le jeu : **15**

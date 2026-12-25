@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "discrétion + compétence + mouvement + multiplicateur"
+role: "Discrétion, compétences : multiplicateur de déplacement"
 valeur: "0.25"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFAB28"
@@ -11,7 +11,7 @@ categorie: "Discrétion et détection"
 
 Système : [[Discrétion]] · Catégorie : [[Réglages - Discrétion et détection]]
 
-discrétion + compétence + mouvement + multiplicateur
+Discrétion, compétences : multiplicateur de déplacement
 
 - Nom complet : `fSneakSkillMovementMult`
 - Valeur dans le jeu : **0.25**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Caméra : personnage + fondu + sortie + « bound » + maximum"
+role: "Caméra, personnages : limite maximum de disparition progressive"
 valeur: "100"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80332B0"
@@ -11,7 +11,7 @@ categorie: "Caméra"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Caméra]]
 
-Caméra : personnage + fondu + sortie + « bound » + maximum
+Caméra, personnages : limite maximum de disparition progressive
 
 - Nom complet : `fActorFadeOutBoundMax:Camera`
 - Valeur dans le jeu : **100**

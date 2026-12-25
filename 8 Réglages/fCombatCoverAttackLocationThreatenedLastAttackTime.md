@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + couverture + attaque + lieu + menacé + dernier + temps"
+role: "Combat des PNJ, à couvert, attaque, lieu, menace : durée d'attaque la dernière fois"
 valeur: "5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8006580"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + couverture + attaque + lieu + menacé + dernier + temps
+Combat des PNJ, à couvert, attaque, lieu, menace : durée d'attaque la dernière fois
 
 - Nom complet : `fCombatCoverAttackLocationThreatenedLastAttackTime`
 - Valeur dans le jeu : **5**

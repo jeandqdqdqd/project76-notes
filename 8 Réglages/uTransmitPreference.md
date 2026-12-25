@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Voix : « transmit » + « preference »"
+role: "Voix, envoi : la préférence"
 valeur: "0"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+8031EB0"
@@ -11,7 +11,7 @@ categorie: "Son et voix"
 
 Système : [[Son et voix]] · Catégorie : [[Réglages - Son et voix]]
 
-Voix : « transmit » + « preference »
+Voix, envoi : la préférence
 
 - Nom complet : `uTransmitPreference:Voice`
 - Valeur dans le jeu : **0**

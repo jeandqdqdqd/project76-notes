@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + à distance + lancer + chance + multiplicateur + « limited »"
+role: "Combat des PNJ, à distance, lancer, chance, multiplicateur : limite"
 valeur: "0.5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8002500"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + à distance + lancer + chance + multiplicateur + « limited »
+Combat des PNJ, à distance, lancer, chance, multiplicateur : limite
 
 - Nom complet : `fCombatRangedThrowChanceMultLimited`
 - Valeur dans le jeu : **0.5**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "recherche de distance + « retain » + actuel + « waypoint » + délai dépassé + « sc »"
+role: "Portée, « Retain », « SC » : délai avant abandon en cours des repères"
 valeur: "1.5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FCDC08"
@@ -11,7 +11,7 @@ categorie: "Autres"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Autres]]
 
-recherche de distance + « retain » + actuel + « waypoint » + délai dépassé + « sc »
+Portée, « Retain », « SC » : délai avant abandon en cours des repères
 
 - Nom complet : `fRangingRetainCurrentWaypointTimeoutSC`
 - Valeur dans le jeu : **1.5**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "bouclier + base + facteur"
+role: "Coefficient de base de la protection"
 valeur: "0.45"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8014A50"
@@ -11,7 +11,7 @@ categorie: "Autres"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Autres]]
 
-bouclier + base + facteur
+Coefficient de base de la protection
 
 - Nom complet : `fShieldBaseFactor`
 - Valeur dans le jeu : **0.45**

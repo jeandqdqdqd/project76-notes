@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + suivre + cible + vérification + proche + chemin + distance + seuil"
+role: "Combat des PNJ, suivre la cible, vérification, de près, chemins : seuil de distance"
 valeur: "64"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+800AB20"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + suivre + cible + vérification + proche + chemin + distance + seuil
+Combat des PNJ, suivre la cible, vérification, de près, chemins : seuil de distance
 
 - Nom complet : `fCombatFollowTargetCheckNearPathDistanceThreshold`
 - Valeur dans le jeu : **64**

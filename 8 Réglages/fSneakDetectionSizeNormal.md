@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "discrétion + détection + taille + normal"
+role: "Discrétion : taille normale de détection"
 valeur: "1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFB1C8"
@@ -11,7 +11,7 @@ categorie: "Discrétion et détection"
 
 Système : [[Discrétion]] · Catégorie : [[Réglages - Discrétion et détection]]
 
-discrétion + détection + taille + normal
+Discrétion : taille normale de détection
 
 - Nom complet : `fSneakDetectionSizeNormal`
 - Valeur dans le jeu : **1**

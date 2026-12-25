@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Animation : chargement + indice + pour + « adaptive » + détail à distance"
+role: "Animation : numéro de chargement pour détail au loin dynamique"
 valeur: "15"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+80F4EF8"
@@ -11,7 +11,7 @@ categorie: "Animation et physique"
 
 Système : [[Animation et physique]] · Catégorie : [[Réglages - Animation et physique]]
 
-Animation : chargement + indice + pour + « adaptive » + détail à distance
+Animation : numéro de chargement pour détail au loin dynamique
 
 - Nom complet : `iLoadIndexForAdaptiveLOD:Animation`
 - Valeur dans le jeu : **15**

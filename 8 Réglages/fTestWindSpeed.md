@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Météo : test + vent + vitesse"
+role: "Météo, tests : vitesse du vent"
 valeur: "0.5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFA450"
@@ -11,7 +11,7 @@ categorie: "Monde et météo"
 
 Système : [[Monde et lieux]] · Catégorie : [[Réglages - Monde et météo]]
 
-Météo : test + vent + vitesse
+Météo, tests : vitesse du vent
 
 - Nom complet : `fTestWindSpeed:Weather`
 - Valeur dans le jeu : **0.5**

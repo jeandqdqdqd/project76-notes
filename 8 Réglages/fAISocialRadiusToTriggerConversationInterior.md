@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "IA + social + rayon + vers + déclencheur/gâchette + conversation + intérieur"
+role: "PNJ, dialogues, en intérieur : rayon du menu social avant déclenchement"
 valeur: "1500"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFA948"
@@ -11,7 +11,7 @@ categorie: "Dialogues et quêtes"
 
 Système : [[Quêtes et dialogues]] · Catégorie : [[Réglages - Dialogues et quêtes]]
 
-IA + social + rayon + vers + déclencheur/gâchette + conversation + intérieur
+PNJ, dialogues, en intérieur : rayon du menu social avant déclenchement
 
 - Nom complet : `fAISocialRadiusToTriggerConversationInterior`
 - Valeur dans le jeu : **1500**

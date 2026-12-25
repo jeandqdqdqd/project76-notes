@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + tir de couverture + tir/feu + score + angle"
+role: "Combat des PNJ, tir de couverture : angle de note"
 valeur: "30"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+800C0C0"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + tir de couverture + tir/feu + score + angle
+Combat des PNJ, tir de couverture : angle de note
 
 - Nom complet : `fCombatSuppressiveFireScoreAngle`
 - Valeur dans le jeu : **30**

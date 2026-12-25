@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + repli + distance + maximum"
+role: "Combat des PNJ, recul : distance maximum"
 valeur: "256"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8002A20"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + repli + distance + maximum
+Combat des PNJ, recul : distance maximum
 
 - Nom complet : `fCombatFallbackDistanceMax`
 - Valeur dans le jeu : **256**

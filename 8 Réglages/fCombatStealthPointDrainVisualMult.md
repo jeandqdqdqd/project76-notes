@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + discrétion + point + perte + visuel + multiplicateur"
+role: "Combat des PNJ, discrétion, points, perte : multiplicateur de visibilité"
 valeur: "3"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80094E0"
@@ -11,7 +11,7 @@ categorie: "Combat"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Combat]]
 
-combat + discrétion + point + perte + visuel + multiplicateur
+Combat des PNJ, discrétion, points, perte : multiplicateur de visibilité
 
 - Nom complet : `fCombatStealthPointDrainVisualMult`
 - Valeur dans le jeu : **3**

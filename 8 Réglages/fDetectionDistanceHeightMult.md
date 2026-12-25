@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "détection + distance + hauteur + multiplicateur"
+role: "Détection, distance : multiplicateur de hauteur"
 valeur: "0.25"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFB808"
@@ -11,7 +11,7 @@ categorie: "Discrétion et détection"
 
 Système : [[Discrétion]] · Catégorie : [[Réglages - Discrétion et détection]]
 
-détection + distance + hauteur + multiplicateur
+Détection, distance : multiplicateur de hauteur
 
 - Nom complet : `fDetectionDistanceHeightMult`
 - Valeur dans le jeu : **0.25**

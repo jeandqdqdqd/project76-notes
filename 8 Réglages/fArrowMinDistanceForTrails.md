@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "flèche + minimum + distance + pour + « trails »"
+role: "Arc et flèches, traînée : distance minimum"
 valeur: "300"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8012C30"
@@ -11,7 +11,7 @@ categorie: "Armes"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armes]]
 
-flèche + minimum + distance + pour + « trails »
+Arc et flèches, traînée : distance minimum
 
 - Nom complet : `fArrowMinDistanceForTrails`
 - Valeur dans le jeu : **300**

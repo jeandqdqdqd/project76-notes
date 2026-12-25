@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "jeu + impulsion + minimum + masse"
+role: "Jeu : masse minimum de poussée"
 valeur: "5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8019510"
@@ -11,7 +11,7 @@ categorie: "Animation et physique"
 
 Système : [[Animation et physique]] · Catégorie : [[Réglages - Animation et physique]]
 
-jeu + impulsion + minimum + masse
+Jeu : masse minimum de poussée
 
 - Nom complet : `fGameplayImpulseMinMass`
 - Valeur dans le jeu : **5**

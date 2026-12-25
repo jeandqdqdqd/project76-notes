@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + vérification + à distance + cible + dernier + vu + temps"
+role: "Combat des PNJ, vérification, à distance : durée la dernière fois déjà vue de la cible"
 valeur: "3"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8003360"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + vérification + à distance + cible + dernier + vu + temps
+Combat des PNJ, vérification, à distance : durée la dernière fois déjà vue de la cible
 
 - Nom complet : `fCombatCheckRangedTargetLastSeenTime`
 - Valeur dans le jeu : **3**

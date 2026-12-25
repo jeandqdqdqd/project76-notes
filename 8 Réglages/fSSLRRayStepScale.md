@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "SSLR : « sslr » + rayon + pas/étape + échelle"
+role: "SSLR, reflets, tests de ligne droite : échelle d'étape"
 valeur: "5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8171830"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-SSLR : « sslr » + rayon + pas/étape + échelle
+SSLR, reflets, tests de ligne droite : échelle d'étape
 
 - Nom complet : `fSSLRRayStepScale:SSLR`
 - Valeur dans le jeu : **5**

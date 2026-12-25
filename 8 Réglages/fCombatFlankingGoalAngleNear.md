@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + contournement + but + angle + proche"
+role: "Combat des PNJ, contournement, de près : angle de la destination"
 valeur: "180"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8003E40"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + contournement + but + angle + proche
+Combat des PNJ, contournement, de près : angle de la destination
 
 - Nom complet : `fCombatFlankingGoalAngleNear`
 - Valeur dans le jeu : **180**

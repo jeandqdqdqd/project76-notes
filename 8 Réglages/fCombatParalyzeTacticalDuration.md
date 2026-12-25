@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + « paralyze » + « tactical » + durée"
+role: "Combat des PNJ : durée tactique de la paralysie"
 valeur: "10"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80079E0"
@@ -11,7 +11,7 @@ categorie: "Combat"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Combat]]
 
-combat + « paralyze » + « tactical » + durée
+Combat des PNJ : durée tactique de la paralysie
 
 - Nom complet : `fCombatParalyzeTacticalDuration`
 - Valeur dans le jeu : **10**

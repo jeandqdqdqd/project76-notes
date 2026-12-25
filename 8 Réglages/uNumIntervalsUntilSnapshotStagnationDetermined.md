@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Réseau : nombre + intervalle + jusqu'à + état envoyé au réseau + « stagnation » + « determined »"
+role: "Réseau, « Stagnation », « Determined » : rythme de nombre avant les états envoyés par le réseau"
 valeur: "20"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+803E380"
@@ -11,7 +11,7 @@ categorie: "Réseau et serveur"
 
 Système : [[Réseau et serveur]] · Catégorie : [[Réglages - Réseau et serveur]]
 
-Réseau : nombre + intervalle + jusqu'à + état envoyé au réseau + « stagnation » + « determined »
+Réseau, « Stagnation », « Determined » : rythme de nombre avant les états envoyés par le réseau
 
 - Nom complet : `uNumIntervalsUntilSnapshotStagnationDetermined:Network`
 - Valeur dans le jeu : **20**

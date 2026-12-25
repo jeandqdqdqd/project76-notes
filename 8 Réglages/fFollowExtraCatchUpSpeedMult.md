@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "suivre + supplémentaire + « catch » + haut + vitesse + multiplicateur"
+role: "Suivi, capture, vers le haut : multiplicateur de vitesse en plus"
 valeur: "0.2"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFE728"
@@ -11,7 +11,7 @@ categorie: "Joueur"
 
 Système : [[Joueur]] · Catégorie : [[Réglages - Joueur]]
 
-suivre + supplémentaire + « catch » + haut + vitesse + multiplicateur
+Suivi, capture, vers le haut : multiplicateur de vitesse en plus
 
 - Nom complet : `fFollowExtraCatchUpSpeedMult`
 - Valeur dans le jeu : **0.2**

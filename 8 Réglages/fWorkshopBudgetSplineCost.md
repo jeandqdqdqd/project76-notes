@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "atelier + budget + courbe + coût"
+role: "Atelier, budget : prix de la courbe du chemin"
 valeur: "0.25"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FDEFE8"
@@ -11,7 +11,7 @@ categorie: "Atelier et CAMP"
 
 Système : [[CAMP et atelier]] · Catégorie : [[Réglages - Atelier et CAMP]]
 
-atelier + budget + courbe + coût
+Atelier, budget : prix de la courbe du chemin
 
 - Nom complet : `fWorkshopBudgetSplineCost`
 - Valeur dans le jeu : **0.25**

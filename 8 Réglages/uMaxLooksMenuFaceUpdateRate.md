@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Interface : maximum + apparence + menu + visage + mise à jour + taux/rythme"
+role: "Interface, regard, menus, visage : rythme maximum de mise à jour"
 valeur: "100"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+8046D60"
@@ -11,7 +11,7 @@ categorie: "Interface et Pip-Boy"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Réglages - Interface et Pip-Boy]]
 
-Interface : maximum + apparence + menu + visage + mise à jour + taux/rythme
+Interface, regard, menus, visage : rythme maximum de mise à jour
 
 - Nom complet : `uMaxLooksMenuFaceUpdateRate:Interface`
 - Valeur dans le jeu : **100**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Général : « cube » + carte + volume + par défaut + chevauchement"
+role: "Général, images de reflet, volume : chevauchement par défaut"
 valeur: "16"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FD30B8"
@@ -11,7 +11,7 @@ categorie: "Interface et Pip-Boy"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Réglages - Interface et Pip-Boy]]
 
-Général : « cube » + carte + volume + par défaut + chevauchement
+Général, images de reflet, volume : chevauchement par défaut
 
 - Nom complet : `fCubeMapVolumeDefaultOverlap:General`
 - Valeur dans le jeu : **16**

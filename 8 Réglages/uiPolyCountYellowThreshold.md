@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "POLYGONS : I + « poly » + nombre + « yellow » + seuil"
+role: "POLYGONS, modèles 3D, nombre : seuil de jaune"
 valeur: "800000"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+803DAF0"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-POLYGONS : I + « poly » + nombre + « yellow » + seuil
+POLYGONS, modèles 3D, nombre : seuil de jaune
 
 - Nom complet : `uiPolyCountYellowThreshold:POLYGONS`
 - Valeur dans le jeu : **800000**

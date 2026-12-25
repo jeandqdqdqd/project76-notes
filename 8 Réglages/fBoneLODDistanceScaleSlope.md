@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Animation : os + détail à distance + distance + échelle + « slope »"
+role: "Animation, os, détail au loin, distance : pente d'échelle"
 valeur: "0.01"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80F4F58"
@@ -11,7 +11,7 @@ categorie: "Animation et physique"
 
 Système : [[Animation et physique]] · Catégorie : [[Réglages - Animation et physique]]
 
-Animation : os + détail à distance + distance + échelle + « slope »
+Animation, os, détail au loin, distance : pente d'échelle
 
 - Nom complet : `fBoneLODDistanceScaleSlope:Animation`
 - Valeur dans le jeu : **0.01**

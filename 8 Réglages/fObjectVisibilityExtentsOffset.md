@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "objet + visibilité + étendue + décalage"
+role: "Objets, visibilité : décalage d'étendue"
 valeur: "16"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFB8A8"
@@ -11,7 +11,7 @@ categorie: "Autres"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Autres]]
 
-objet + visibilité + étendue + décalage
+Objets, visibilité : décalage d'étendue
 
 - Nom complet : `fObjectVisibilityExtentsOffset`
 - Valeur dans le jeu : **16**

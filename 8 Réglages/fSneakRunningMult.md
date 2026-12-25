@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "discrétion + course + multiplicateur"
+role: "Discrétion : multiplicateur de course"
 valeur: "2"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFADA8"
@@ -11,7 +11,7 @@ categorie: "Discrétion et détection"
 
 Système : [[Discrétion]] · Catégorie : [[Réglages - Discrétion et détection]]
 
-discrétion + course + multiplicateur
+Discrétion : multiplicateur de course
 
 - Nom complet : `fSneakRunningMult`
 - Valeur dans le jeu : **2**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + déplacement + « incomplete » + chemin + minimum + distance"
+role: "Combat des PNJ, chemin : distance minimum des chemins partiels"
 valeur: "64"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+800A320"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + déplacement + « incomplete » + chemin + minimum + distance
+Combat des PNJ, chemin : distance minimum des chemins partiels
 
 - Nom complet : `fCombatPathingIncompletePathMinDistance`
 - Valeur dans le jeu : **64**

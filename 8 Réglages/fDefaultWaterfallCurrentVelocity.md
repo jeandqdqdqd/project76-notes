@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Physique : par défaut + « waterfall » + actuel + vitesse"
+role: "Physique : vitesse par défaut en cours de la cascade"
 valeur: "6"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FE8CB0"
@@ -11,7 +11,7 @@ categorie: "Animation et physique"
 
 Système : [[Animation et physique]] · Catégorie : [[Réglages - Animation et physique]]
 
-Physique : par défaut + « waterfall » + actuel + vitesse
+Physique : vitesse par défaut en cours de la cascade
 
 - Nom complet : `fDefaultWaterfallCurrentVelocity:HAVOK`
 - Valeur dans le jeu : **6**

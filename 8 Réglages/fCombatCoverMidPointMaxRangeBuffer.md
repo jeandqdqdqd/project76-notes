@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + couverture + moyen + point + maximum + portée + mémoire tampon"
+role: "Combat des PNJ, à couvert, points moyens : réserve maximum de portée"
 valeur: "256"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8004F00"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + couverture + moyen + point + maximum + portée + mémoire tampon
+Combat des PNJ, à couvert, points moyens : réserve maximum de portée
 
 - Nom complet : `fCombatCoverMidPointMaxRangeBuffer`
 - Valeur dans le jeu : **256**

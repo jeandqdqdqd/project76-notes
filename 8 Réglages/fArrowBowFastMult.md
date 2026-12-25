@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "flèche + arc + rapide + multiplicateur"
+role: "Arc et flèches : multiplicateur rapide des flèches"
 valeur: "1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8012B30"
@@ -11,7 +11,7 @@ categorie: "Armes"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armes]]
 
-flèche + arc + rapide + multiplicateur
+Arc et flèches : multiplicateur rapide des flèches
 
 - Nom complet : `fArrowBowFastMult`
 - Valeur dans le jeu : **1**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: ":Workshop : atelier + budget + « report » + délai dépassé + « milis »"
+role: ":Workshop, atelier, budget : délai avant abandon des rapports, en millisecondes"
 valeur: "420000"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+7FDF028"
@@ -11,7 +11,7 @@ categorie: "Atelier et CAMP"
 
 Système : [[CAMP et atelier]] · Catégorie : [[Réglages - Atelier et CAMP]]
 
-:Workshop : atelier + budget + « report » + délai dépassé + « milis »
+:Workshop, atelier, budget : délai avant abandon des rapports, en millisecondes
 
 - Nom complet : `uWorkshopBudgetReportTimeoutMilis::Workshop`
 - Valeur dans le jeu : **420000**

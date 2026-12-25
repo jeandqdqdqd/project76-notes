@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "FOWorlds : « fow » + partagé + actualiser + millisecondes"
+role: "FOWorlds, mondes personnalisés, partage : mise à jour, en millisecondes"
 valeur: "10000"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+8040CD8"
@@ -11,7 +11,7 @@ categorie: "Monde et météo"
 
 Système : [[Monde et lieux]] · Catégorie : [[Réglages - Monde et météo]]
 
-FOWorlds : « fow » + partagé + actualiser + millisecondes
+FOWorlds, mondes personnalisés, partage : mise à jour, en millisecondes
 
 - Nom complet : `uFOWSharedRefreshMS:FOWorlds`
 - Valeur dans le jeu : **10000**

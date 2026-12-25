@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Affichage : image + contraste + minimum + « sdr »"
+role: "Affichage, fortes lumières (HDR) : contraste minimum de l'image"
 valeur: "0.5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80FEDE8"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Affichage : image + contraste + minimum + « sdr »
+Affichage, fortes lumières (HDR) : contraste minimum de l'image
 
 - Nom complet : `fImageContrastMinSDR:Display`
 - Valeur dans le jeu : **0.5**

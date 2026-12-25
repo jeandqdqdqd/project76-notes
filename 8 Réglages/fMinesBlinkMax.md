@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "mine + clignement + maximum"
+role: "Mines et pièges : clignotement maximum"
 valeur: "2"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8011670"
@@ -11,7 +11,7 @@ categorie: "Autres"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Autres]]
 
-mine + clignement + maximum
+Mines et pièges : clignotement maximum
 
 - Nom complet : `fMinesBlinkMax`
 - Valeur dans le jeu : **2**

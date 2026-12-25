@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Chemins des PNJ : téléportation + nœud + angle + tolérance"
+role: "Chemins des PNJ, voyage rapide, points : marge d'erreur d'angle"
 valeur: "5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+816B5D0"
@@ -11,7 +11,7 @@ categorie: "Déplacement des PNJ"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - Déplacement des PNJ]]
 
-Chemins des PNJ : téléportation + nœud + angle + tolérance
+Chemins des PNJ, voyage rapide, points : marge d'erreur d'angle
 
 - Nom complet : `fTeleportNodeAngleTolerance:Pathfinding`
 - Valeur dans le jeu : **5**

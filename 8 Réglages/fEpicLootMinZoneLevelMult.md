@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "épique + butin + minimum + zone + niveau + multiplicateur"
+role: "Rare, butin, zone : multiplicateur de niveau minimum"
 valeur: "0.5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FD6890"
@@ -11,7 +11,7 @@ categorie: "Fabrication et objets"
 
 Système : [[Inventaire et objets]] · Catégorie : [[Réglages - Fabrication et objets]]
 
-épique + butin + minimum + zone + niveau + multiplicateur
+Rare, butin, zone : multiplicateur de niveau minimum
 
 - Nom complet : `fEpicLootMinZoneLevelMult`
 - Valeur dans le jeu : **0.5**

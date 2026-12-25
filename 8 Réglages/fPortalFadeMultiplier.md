@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Détail à distance : « portal » + fondu + multiplicateur"
+role: "Détail à distance, passages : multiplicateur d'atténuation"
 valeur: "1000"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+812C488"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Détail à distance : « portal » + fondu + multiplicateur
+Détail à distance, passages : multiplicateur d'atténuation
 
 - Nom complet : `fPortalFadeMultiplier:LOD`
 - Valeur dans le jeu : **1000**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "joueur + tir/feu + arme + événement"
+role: "Joueur, tir, armes : les événements"
 valeur: "10"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8017510"
@@ -11,7 +11,7 @@ categorie: "Armes"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armes]]
 
-joueur + tir/feu + arme + événement
+Joueur, tir, armes : les événements
 
 - Nom complet : `fPlayerFireWeaponEvent`
 - Valeur dans le jeu : **10**

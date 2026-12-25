@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Combat : aide à la visée + atténuation + exposant"
+role: "Combat, aide à la visée : coefficient d'atténuation"
 valeur: "0.7"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+805EAA8"
@@ -11,7 +11,7 @@ categorie: "Combat"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Combat]]
 
-Combat : aide à la visée + atténuation + exposant
+Combat, aide à la visée : coefficient d'atténuation
 
 - Nom complet : `fMagnetismFalloffExponent:Combat`
 - Valeur dans le jeu : **0.7**

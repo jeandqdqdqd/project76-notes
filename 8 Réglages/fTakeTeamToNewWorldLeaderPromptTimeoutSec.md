@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Général : prendre + équipe + vers + nouveau + monde + « leader » + invite + délai dépassé + secondes"
+role: "Général, ramassage, équipe vers le monde nouveau, chef ou propriétaire : délai avant abandon des messages à l'écran, en secondes"
 valeur: "60"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+804CFD0"
@@ -11,7 +11,7 @@ categorie: "Interface et Pip-Boy"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Réglages - Interface et Pip-Boy]]
 
-Général : prendre + équipe + vers + nouveau + monde + « leader » + invite + délai dépassé + secondes
+Général, ramassage, équipe vers le monde nouveau, chef ou propriétaire : délai avant abandon des messages à l'écran, en secondes
 
 - Nom complet : `fTakeTeamToNewWorldLeaderPromptTimeoutSec:General`
 - Valeur dans le jeu : **60**

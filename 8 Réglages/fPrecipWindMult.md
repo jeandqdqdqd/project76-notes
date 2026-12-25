@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "« precip » + vent + multiplicateur"
+role: "Pluie : multiplicateur du vent"
 valeur: "500"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FF9DD8"
@@ -11,7 +11,7 @@ categorie: "Monde et météo"
 
 Système : [[Monde et lieux]] · Catégorie : [[Réglages - Monde et météo]]
 
-« precip » + vent + multiplicateur
+Pluie : multiplicateur du vent
 
 - Nom complet : `fPrecipWindMult`
 - Valeur dans le jeu : **500**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "flèche + minimum + puissance"
+role: "Arc et flèches : énergie minimum"
 valeur: "0.35"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8012B90"
@@ -11,7 +11,7 @@ categorie: "Armes"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armes]]
 
-flèche + minimum + puissance
+Arc et flèches : énergie minimum
 
 - Nom complet : `fArrowMinPower`
 - Valeur dans le jeu : **0.35**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "assis + maximum + « looking » + bas"
+role: "Assis, vers le bas : regard maximum"
 valeur: "40"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFD988"
@@ -11,7 +11,7 @@ categorie: "Autres"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Autres]]
 
-assis + maximum + « looking » + bas
+Assis, vers le bas : regard maximum
 
 - Nom complet : `fSittingMaxLookingDown`
 - Valeur dans le jeu : **40**

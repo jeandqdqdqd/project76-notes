@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "secondes + entre + fenêtre + mise à jour"
+role: "Mise à jour entre la fenêtre, en secondes"
 valeur: "10"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFA150"
@@ -11,7 +11,7 @@ categorie: "Autres"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Autres]]
 
-secondes + entre + fenêtre + mise à jour
+Mise à jour entre la fenêtre, en secondes
 
 - Nom complet : `fSecondsBetweenWindowUpdate`
 - Valeur dans le jeu : **10**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Affichage : hors écran + « composite » + seuil"
+role: "Affichage, hors de l'écran : seuil de l'assemblage"
 valeur: "0.1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8174F40"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Affichage : hors écran + « composite » + seuil
+Affichage, hors de l'écran : seuil de l'assemblage
 
 - Nom complet : `fOffscreenCompositeCompositeThreshold:Display`
 - Valeur dans le jeu : **0.1**

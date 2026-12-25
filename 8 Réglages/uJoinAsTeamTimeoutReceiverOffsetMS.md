@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "rejoindre + comme + équipe + délai dépassé + « receiver » + décalage + millisecondes"
+role: "Entrée, en tant que, équipe, délai avant abandon : décalage de « Receiver », en millisecondes"
 valeur: "15000"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+8028660"
@@ -11,7 +11,7 @@ categorie: "Réseau et serveur"
 
 Système : [[Réseau et serveur]] · Catégorie : [[Réglages - Réseau et serveur]]
 
-rejoindre + comme + équipe + délai dépassé + « receiver » + décalage + millisecondes
+Entrée, en tant que, équipe, délai avant abandon : décalage de « Receiver », en millisecondes
 
 - Nom complet : `uJoinAsTeamTimeoutReceiverOffsetMS`
 - Valeur dans le jeu : **15000**

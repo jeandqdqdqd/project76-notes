@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Affichage : « leaf » + animation + amortir + distance + début"
+role: "Affichage, végétation, animations, début : distance d'adoucissement"
 valeur: "3600"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+81712F0"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Affichage : « leaf » + animation + amortir + distance + début
+Affichage, végétation, animations, début : distance d'adoucissement
 
 - Nom complet : `fLeafAnimDampenDistStart:Display`
 - Valeur dans le jeu : **3600**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + cible + choix + score + inaccessible"
+role: "Combat des PNJ, choix de la cible, hors d'atteinte : note"
 valeur: "-20000"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+800BCA0"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + cible + choix + score + inaccessible
+Combat des PNJ, choix de la cible, hors d'atteinte : note
 
 - Nom complet : `fCombatTargetSelectorScoreTargetUnreachable`
 - Valeur dans le jeu : **-20000**

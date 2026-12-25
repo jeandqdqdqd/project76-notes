@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "IA + maximum + grand + créature + tête + suivi + distance"
+role: "PNJ, créatures grands : distance maximum du regard qui suit une cible"
 valeur: "12000"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFD088"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-IA + maximum + grand + créature + tête + suivi + distance
+PNJ, créatures grands : distance maximum du regard qui suit une cible
 
 - Nom complet : `fAIMaxLargeCreatureHeadTrackDistance`
 - Valeur dans le jeu : **12000**

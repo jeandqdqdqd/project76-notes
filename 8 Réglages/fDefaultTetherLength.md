@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Caméra : par défaut + « tether » + longueur"
+role: "Caméra : longueur par défaut de distance d'attache"
 valeur: "100"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8065C90"
@@ -11,7 +11,7 @@ categorie: "Caméra"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Caméra]]
 
-Caméra : par défaut + « tether » + longueur
+Caméra : longueur par défaut de distance d'attache
 
 - Nom complet : `fDefaultTetherLength:Camera`
 - Valeur dans le jeu : **100**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Interface : affichage tête haute + 3 + D + modèle + écran + position + X"
+role: "Interface, affichage en jeu, modèles 3D : position de l'écran, axe X (n° 3) (D)"
 valeur: "0.5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8067488"
@@ -11,7 +11,7 @@ categorie: "Interface et Pip-Boy"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Réglages - Interface et Pip-Boy]]
 
-Interface : affichage tête haute + 3 + D + modèle + écran + position + X
+Interface, affichage en jeu, modèles 3D : position de l'écran, axe X (n° 3) (D)
 
 - Nom complet : `fHUD3DModelScreenPosX:Interface`
 - Valeur dans le jeu : **0.5**

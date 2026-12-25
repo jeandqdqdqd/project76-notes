@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + zone + maintenir + position + « disgengage » + temps"
+role: "Combat des PNJ, zone, maintien, position : durée de repli"
 valeur: "15"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+800B600"
@@ -11,7 +11,7 @@ categorie: "Combat"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Combat]]
 
-combat + zone + maintenir + position + « disgengage » + temps
+Combat des PNJ, zone, maintien, position : durée de repli
 
 - Nom complet : `fCombatAreaHoldPositionDisgengageTime`
 - Valeur dans le jeu : **15**

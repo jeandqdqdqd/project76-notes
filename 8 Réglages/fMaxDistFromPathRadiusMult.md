@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Chemins des PNJ : maximum + distance + depuis + chemin + rayon + multiplicateur"
+role: "Chemins des PNJ, distance : multiplicateur de rayon maximum depuis les chemins"
 valeur: "2"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+816B5B0"
@@ -11,7 +11,7 @@ categorie: "Déplacement des PNJ"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - Déplacement des PNJ]]
 
-Chemins des PNJ : maximum + distance + depuis + chemin + rayon + multiplicateur
+Chemins des PNJ, distance : multiplicateur de rayon maximum depuis les chemins
 
 - Nom complet : `fMaxDistFromPathRadiusMult:Pathfinding`
 - Valeur dans le jeu : **2**

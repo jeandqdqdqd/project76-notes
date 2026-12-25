@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Affichage : mélange + division + direction + ombre"
+role: "Affichage, transition, ombres : direction de la séparation"
 valeur: "0"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8171C70"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Affichage : mélange + division + direction + ombre
+Affichage, transition, ombres : direction de la séparation
 
 - Nom complet : `fBlendSplitDirShadow:Display`
 - Valeur dans le jeu : **0**

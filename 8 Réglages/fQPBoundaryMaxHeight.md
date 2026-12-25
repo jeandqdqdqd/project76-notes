@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "« qp » + limite + maximum + hauteur"
+role: "Jeu rapide : hauteur maximum de la limite de la zone"
 valeur: "1000"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+801AB90"
@@ -11,7 +11,7 @@ categorie: "Autres"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Autres]]
 
-« qp » + limite + maximum + hauteur
+Jeu rapide : hauteur maximum de la limite de la zone
 
 - Nom complet : `fQPBoundaryMaxHeight`
 - Valeur dans le jeu : **1000**

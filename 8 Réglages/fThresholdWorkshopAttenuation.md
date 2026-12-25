@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Éclairage : seuil + atelier + « attenuation »"
+role: "Éclairage, seuil : atténuation de l'atelier"
 valeur: "0.1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+816DFB8"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Éclairage : seuil + atelier + « attenuation »
+Éclairage, seuil : atténuation de l'atelier
 
 - Nom complet : `fThresholdWorkshopAttenuation:Enlighten`
 - Valeur dans le jeu : **0.1**

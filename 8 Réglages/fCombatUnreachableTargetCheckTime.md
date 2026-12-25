@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + inaccessible + cible + vérification + temps"
+role: "Combat des PNJ, hors d'atteinte, cible : durée de vérification"
 valeur: "1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+800B640"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + inaccessible + cible + vérification + temps
+Combat des PNJ, hors d'atteinte, cible : durée de vérification
 
 - Nom complet : `fCombatUnreachableTargetCheckTime`
 - Valeur dans le jeu : **1**

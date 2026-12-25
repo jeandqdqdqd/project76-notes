@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "IA + « escort » + voyage rapide + maximum + distance + depuis + chemin"
+role: "PNJ, escorte : distance maximum de voyage depuis les chemins"
 valeur: "5000"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFCFC8"
@@ -11,7 +11,7 @@ categorie: "Déplacement des PNJ"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - Déplacement des PNJ]]
 
-IA + « escort » + voyage rapide + maximum + distance + depuis + chemin
+PNJ, escorte : distance maximum de voyage depuis les chemins
 
 - Nom complet : `fAIEscortFastTravelMaxDistFromPath`
 - Valeur dans le jeu : **5000**

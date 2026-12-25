@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "magie/effets + explosion + agilité + multiplicateur"
+role: "Effets magiques, explosions : multiplicateur de l'agilité"
 valeur: "0"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+801D398"
@@ -11,7 +11,7 @@ categorie: "Armes"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armes]]
 
-magie/effets + explosion + agilité + multiplicateur
+Effets magiques, explosions : multiplicateur de l'agilité
 
 - Nom complet : `fMagicExplosionAgilityMult`
 - Valeur dans le jeu : **0**

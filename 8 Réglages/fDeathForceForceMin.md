@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "mort + force + minimum"
+role: "Mort : force minimum"
 valeur: "4"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8012C90"
@@ -11,7 +11,7 @@ categorie: "Joueur"
 
 Système : [[Joueur]] · Catégorie : [[Réglages - Joueur]]
 
-mort + force + minimum
+Mort : force minimum
 
 - Nom complet : `fDeathForceForceMin`
 - Valeur dans le jeu : **4**

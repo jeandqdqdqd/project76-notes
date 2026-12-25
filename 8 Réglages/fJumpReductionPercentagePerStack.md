@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "saut + réduction + pourcentage + par + pile"
+role: "Saut : baisse par le cumul, en pourcentage"
 valeur: "0.2"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8029200"
@@ -11,7 +11,7 @@ categorie: "Joueur"
 
 Système : [[Joueur]] · Catégorie : [[Réglages - Joueur]]
 
-saut + réduction + pourcentage + par + pile
+Saut : baisse par le cumul, en pourcentage
 
 - Nom complet : `fJumpReductionPercentagePerStack`
 - Valeur dans le jeu : **0.2**

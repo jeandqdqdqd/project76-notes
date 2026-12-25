@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Babylon (mode de jeu) + tempête + mur + shader graphique + maximum + « constriction » + vitesse"
+role: "Nuclear Winter, tempête, shaders : vitesse maximum des liaisons"
 valeur: "0.5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80287A0"
@@ -11,7 +11,7 @@ categorie: "Modes de jeu"
 
 Système : [[Événements et modes de jeu]] · Catégorie : [[Réglages - Modes de jeu]]
 
-Babylon (mode de jeu) + tempête + mur + shader graphique + maximum + « constriction » + vitesse
+Nuclear Winter, tempête, shaders : vitesse maximum des liaisons
 
 - Nom complet : `fBabylonStormWallShaderMaxConstrictionVelocity`
 - Valeur dans le jeu : **0.5**

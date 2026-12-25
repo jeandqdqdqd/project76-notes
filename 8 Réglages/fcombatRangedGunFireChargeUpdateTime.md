@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + à distance + arme à feu + tir/feu + charge + mise à jour + temps"
+role: "En combat, à distance, armes à feu, tir, charge : durée de mise à jour"
 valeur: "0.1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8001E80"
@@ -11,7 +11,7 @@ categorie: "Armes"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armes]]
 
-combat + à distance + arme à feu + tir/feu + charge + mise à jour + temps
+En combat, à distance, armes à feu, tir, charge : durée de mise à jour
 
 - Nom complet : `fcombatRangedGunFireChargeUpdateTime`
 - Valeur dans le jeu : **0.1**

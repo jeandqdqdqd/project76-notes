@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + visée + projectile + « adjacent » + lieu + distance"
+role: "Combat des PNJ, visée, projectiles : distance du lieu voisine"
 valeur: "384"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8007D00"
@@ -11,7 +11,7 @@ categorie: "Armes"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armes]]
 
-combat + visée + projectile + « adjacent » + lieu + distance
+Combat des PNJ, visée, projectiles : distance du lieu voisine
 
 - Nom complet : `fCombatAimProjectileAdjacentLocationDistance`
 - Valeur dans le jeu : **384**

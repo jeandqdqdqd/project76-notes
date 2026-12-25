@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Caméra : menu rapide + caméra + rotation + « closing » + vitesse"
+role: "Caméra, transition douce, rotation : vitesse de fermeture"
 valeur: "10"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8066A30"
@@ -11,7 +11,7 @@ categorie: "Caméra"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Caméra]]
 
-Caméra : menu rapide + caméra + rotation + « closing » + vitesse
+Caméra, transition douce, rotation : vitesse de fermeture
 
 - Nom complet : `fTweenCamRotClosingSpeed:Camera`
 - Valeur dans le jeu : **10**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "minimum + points d'action + « recover » + vers + activer + surchargé + course"
+role: "Charge portée, course : récupération minimum des points d'action (PA) avant activation"
 valeur: "40"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8017BB0"
@@ -11,7 +11,7 @@ categorie: "Autres"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Autres]]
 
-minimum + points d'action + « recover » + vers + activer + surchargé + course
+Charge portée, course : récupération minimum des points d'action (PA) avant activation
 
 - Nom complet : `fMinAPRecoverToEnableEncumberedRunning`
 - Valeur dans le jeu : **40**

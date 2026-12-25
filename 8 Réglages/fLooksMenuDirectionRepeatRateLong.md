@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Interface : apparence + menu + direction + répétition + taux/rythme + long"
+role: "Interface, éditeur de visage, direction : rythme long de répétition"
 valeur: "0.2"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8046BA0"
@@ -11,7 +11,7 @@ categorie: "Interface et Pip-Boy"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Réglages - Interface et Pip-Boy]]
 
-Interface : apparence + menu + direction + répétition + taux/rythme + long
+Interface, éditeur de visage, direction : rythme long de répétition
 
 - Nom complet : `fLooksMenuDirectionRepeatRateLong:Interface`
 - Valeur dans le jeu : **0.2**

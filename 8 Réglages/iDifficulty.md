@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Jeu : difficulté"
+role: "Jeu : la difficulté"
 valeur: "2"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+805DBE8"
@@ -11,7 +11,7 @@ categorie: "Autres"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Autres]]
 
-Jeu : difficulté
+Jeu : la difficulté
 
 - Nom complet : `iDifficulty:GamePlay`
 - Valeur dans le jeu : **2**

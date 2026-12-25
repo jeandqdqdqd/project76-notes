@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "magie/effets + concentration + pas + lanceur + « maintained » + minuteur"
+role: "Effets magiques, effet continu sans lancement : minuteur de maintien"
 valeur: "1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+801E0B8"
@@ -11,7 +11,7 @@ categorie: "Magie, chimie et effets"
 
 Système : [[Perks, magie et effets]] · Catégorie : [[Réglages - Magie, chimie et effets]]
 
-magie/effets + concentration + pas + lanceur + « maintained » + minuteur
+Effets magiques, effet continu sans lancement : minuteur de maintien
 
 - Nom complet : `fMagicConcentrationNotCasterMaintainedTimer`
 - Valeur dans le jeu : **1**

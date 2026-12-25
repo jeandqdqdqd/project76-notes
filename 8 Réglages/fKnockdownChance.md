@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "mise à terre + chance"
+role: "Chance de déséquilibre"
 valeur: "0.25"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8012930"
@@ -11,7 +11,7 @@ categorie: "Animation et physique"
 
 Système : [[Animation et physique]] · Catégorie : [[Réglages - Animation et physique]]
 
-mise à terre + chance
+Chance de déséquilibre
 
 - Nom complet : `fKnockdownChance`
 - Valeur dans le jeu : **0.25**

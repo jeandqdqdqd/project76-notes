@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + cible + choix + score + partagé + pénalité"
+role: "Combat des PNJ, choix de la cible, note : pénalité de partage"
 valeur: "-100"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+800B9A0"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + cible + choix + score + partagé + pénalité
+Combat des PNJ, choix de la cible, note : pénalité de partage
 
 - Nom complet : `fCombatTargetSelectorScoreTargetSharedPenalty`
 - Valeur dans le jeu : **-100**

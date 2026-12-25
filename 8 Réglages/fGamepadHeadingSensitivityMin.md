@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Commandes : manette + cap + sensibilité + minimum"
+role: "Commandes, manette : sensibilité minimum de direction"
 valeur: "0.4445"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8042A10"
@@ -11,7 +11,7 @@ categorie: "Commandes"
 
 Système : [[Joueur]] · Catégorie : [[Réglages - Commandes]]
 
-Commandes : manette + cap + sensibilité + minimum
+Commandes, manette : sensibilité minimum de direction
 
 - Nom complet : `fGamepadHeadingSensitivityMin:Controls`
 - Valeur dans le jeu : **0.4445**

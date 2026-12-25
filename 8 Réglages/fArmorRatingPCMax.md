@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "armure + note + joueur + maximum"
+role: "Armure, PC : niveau de qualité maximum"
 valeur: "1.4"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80149B0"
@@ -11,7 +11,7 @@ categorie: "Armure et dégâts"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armure et dégâts]]
 
-armure + note + joueur + maximum
+Armure, PC : niveau de qualité maximum
 
 - Nom complet : `fArmorRatingPCMax`
 - Valeur dans le jeu : **1.4**

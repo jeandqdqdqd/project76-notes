@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "IA + intrusion + avertissement + minuteur"
+role: "PNJ, intrusion : minuteur d'alerte"
 valeur: "5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFD5C8"
@@ -11,7 +11,7 @@ categorie: "Crimes et relations"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - Crimes et relations]]
 
-IA + intrusion + avertissement + minuteur
+PNJ, intrusion : minuteur d'alerte
 
 - Nom complet : `fAITrespassWarningTimer`
 - Valeur dans le jeu : **5**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + à couvert + chemin + tir de couverture + tir/feu + menace + distance"
+role: "Combat des PNJ, à couvert, tir de couverture : distance de la menace"
 valeur: "1024"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8006A40"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + à couvert + chemin + tir de couverture + tir/feu + menace + distance
+Combat des PNJ, à couvert, tir de couverture : distance de la menace
 
 - Nom complet : `fCombatCoveredPathSuppressiveFireThreatDistance`
 - Valeur dans le jeu : **1024**

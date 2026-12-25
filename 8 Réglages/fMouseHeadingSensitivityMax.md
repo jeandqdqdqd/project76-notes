@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Commandes : souris + cap + sensibilité + maximum"
+role: "Commandes, souris : sensibilité maximum de direction"
 valeur: "0.06"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80429F0"
@@ -11,7 +11,7 @@ categorie: "Commandes"
 
 Système : [[Joueur]] · Catégorie : [[Réglages - Commandes]]
 
-Commandes : souris + cap + sensibilité + maximum
+Commandes, souris : sensibilité maximum de direction
 
 - Nom complet : `fMouseHeadingSensitivityMax:Controls`
 - Valeur dans le jeu : **0.06**

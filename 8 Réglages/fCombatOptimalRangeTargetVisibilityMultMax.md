@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + idéal + portée + cible + visibilité + multiplicateur + maximum"
+role: "Combat des PNJ, portée idéale, cible : multiplicateur maximum de visibilité"
 valeur: "1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80005E0"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + idéal + portée + cible + visibilité + multiplicateur + maximum
+Combat des PNJ, portée idéale, cible : multiplicateur maximum de visibilité
 
 - Nom complet : `fCombatOptimalRangeTargetVisibilityMultMax`
 - Valeur dans le jeu : **1**

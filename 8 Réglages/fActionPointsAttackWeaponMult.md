@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "points d'action + attaque + arme + multiplicateur"
+role: "Points d'action (PA), attaque : multiplicateur des armes"
 valeur: "0.1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8014D70"
@@ -11,7 +11,7 @@ categorie: "Armes"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armes]]
 
-points d'action + attaque + arme + multiplicateur
+Points d'action (PA), attaque : multiplicateur des armes
 
 - Nom complet : `fActionPointsAttackWeaponMult`
 - Valeur dans le jeu : **0.1**

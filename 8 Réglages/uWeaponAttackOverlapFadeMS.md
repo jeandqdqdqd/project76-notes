@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Son : arme + attaque + chevauchement + fondu + millisecondes"
+role: "Son, armes, attaque : atténuation de chevauchement, en millisecondes"
 valeur: "2000"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+8036DE8"
@@ -11,7 +11,7 @@ categorie: "Son et voix"
 
 Système : [[Son et voix]] · Catégorie : [[Réglages - Son et voix]]
 
-Son : arme + attaque + chevauchement + fondu + millisecondes
+Son, armes, attaque : atténuation de chevauchement, en millisecondes
 
 - Nom complet : `uWeaponAttackOverlapFadeMS:Audio`
 - Valeur dans le jeu : **2000**

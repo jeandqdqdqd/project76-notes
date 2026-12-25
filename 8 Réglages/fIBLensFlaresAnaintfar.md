@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Affichage : « ib » + objectif + reflets + « anaintfar »"
+role: "Affichage, « IB », éblouissement : les animations"
 valeur: "1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8174338"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Affichage : « ib » + objectif + reflets + « anaintfar »
+Affichage, « IB », éblouissement : les animations
 
 - Nom complet : `fIBLensFlaresAnaintfar:Display`
 - Valeur dans le jeu : **1**

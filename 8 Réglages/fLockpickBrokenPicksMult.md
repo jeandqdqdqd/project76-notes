@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "crochetage + cassé + choix + multiplicateur"
+role: "Crochetage, usure et réparation : multiplicateur de choix"
 valeur: "0"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+801B838"
@@ -11,7 +11,7 @@ categorie: "Joueur"
 
 Système : [[Joueur]] · Catégorie : [[Réglages - Joueur]]
 
-crochetage + cassé + choix + multiplicateur
+Crochetage, usure et réparation : multiplicateur de choix
 
 - Nom complet : `fLockpickBrokenPicksMult`
 - Valeur dans le jeu : **0**

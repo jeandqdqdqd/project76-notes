@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "recherche de distance + « sticky » + H + échelle + « sc »"
+role: "« SC » : échelle instable de portée (H)"
 valeur: "2"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FCDAA8"
@@ -11,7 +11,7 @@ categorie: "Autres"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Autres]]
 
-recherche de distance + « sticky » + H + échelle + « sc »
+« SC » : échelle instable de portée (H)
 
 - Nom complet : `fRangingStickyHScaleSC`
 - Valeur dans le jeu : **2**

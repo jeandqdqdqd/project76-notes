@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Chemins des PNJ (test) : chemin + géométrie + échelle"
+role: "Chemins des PNJ : échelle des modèles 3D"
 valeur: "1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+816A060"
@@ -11,7 +11,7 @@ categorie: "Déplacement des PNJ"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - Déplacement des PNJ]]
 
-Chemins des PNJ (test) : chemin + géométrie + échelle
+Chemins des PNJ : échelle des modèles 3D
 
 - Nom complet : `fPathGeometryScale:PathingDebug`
 - Valeur dans le jeu : **1**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Physique : déclencheur/gâchette + événement + délai + millisecondes"
+role: "Physique, déclenchement : délai des événements, en millisecondes"
 valeur: "500"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FF9C90"
@@ -11,7 +11,7 @@ categorie: "Animation et physique"
 
 Système : [[Animation et physique]] · Catégorie : [[Réglages - Animation et physique]]
 
-Physique : déclencheur/gâchette + événement + délai + millisecondes
+Physique, déclenchement : délai des événements, en millisecondes
 
 - Nom complet : `fTriggerEventDelayMS:Havok`
 - Valeur dans le jeu : **500**

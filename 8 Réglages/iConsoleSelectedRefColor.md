@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Menu : console + sélectionné + objet placé + couleur"
+role: "Menu, console, choix : couleur des objets placés"
 valeur: "0"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+8066E68"
@@ -11,7 +11,7 @@ categorie: "Interface et Pip-Boy"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Réglages - Interface et Pip-Boy]]
 
-Menu : console + sélectionné + objet placé + couleur
+Menu, console, choix : couleur des objets placés
 
 - Nom complet : `iConsoleSelectedRefColor:Menu`
 - Valeur dans le jeu : **0**

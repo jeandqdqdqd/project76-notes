@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "par défaut + angle + tolérance"
+role: "Marge d'erreur par défaut d'angle"
 valeur: "5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFE8E8"
@@ -11,7 +11,7 @@ categorie: "Autres"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Autres]]
 
-par défaut + angle + tolérance
+Marge d'erreur par défaut d'angle
 
 - Nom complet : `fDefaultAngleTolerance`
 - Valeur dans le jeu : **5**

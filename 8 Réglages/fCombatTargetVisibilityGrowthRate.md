@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + cible + visibilité + « growth » + taux/rythme"
+role: "Combat des PNJ, cible, visibilité : rythme de hausse"
 valeur: "0.15"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8000780"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + cible + visibilité + « growth » + taux/rythme
+Combat des PNJ, cible, visibilité : rythme de hausse
 
 - Nom complet : `fCombatTargetVisibilityGrowthRate`
 - Valeur dans le jeu : **0.15**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "agonie + par défaut"
+role: "À terre : valeur par défaut"
 valeur: "0.15"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFF238"
@@ -11,7 +11,7 @@ categorie: "Autres"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Autres]]
 
-agonie + par défaut
+À terre : valeur par défaut
 
 - Nom complet : `fBleedoutDefault`
 - Valeur dans le jeu : **0.15**

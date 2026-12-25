@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + ajustement + portée + accroupi + distance + maximum"
+role: "Combat des PNJ, correction, portée : distance maximum accroupi"
 valeur: "192"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80039A0"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + ajustement + portée + accroupi + distance + maximum
+Combat des PNJ, correction, portée : distance maximum accroupi
 
 - Nom complet : `fCombatAdjustRangeCrouchDistanceMax`
 - Valeur dans le jeu : **192**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "danger + lâcher + maximum + distance"
+role: "Zones dangereuses : distance maximum d'objets lâchés"
 valeur: "1024"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8019450"
@@ -11,7 +11,7 @@ categorie: "Autres"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Autres]]
 
-danger + lâcher + maximum + distance
+Zones dangereuses : distance maximum d'objets lâchés
 
 - Nom complet : `fHazardDropMaxDistance`
 - Valeur dans le jeu : **1024**

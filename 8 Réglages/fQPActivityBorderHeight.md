@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Partie rapide : « qp » + « activity » + bordure + hauteur"
+role: "Partie rapide, jeu rapide, activité : hauteur du bord"
 valeur: "2000"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+803EEA8"
@@ -11,7 +11,7 @@ categorie: "Réseau et serveur"
 
 Système : [[Réseau et serveur]] · Catégorie : [[Réglages - Réseau et serveur]]
 
-Partie rapide : « qp » + « activity » + bordure + hauteur
+Partie rapide, jeu rapide, activité : hauteur du bord
 
 - Nom complet : `fQPActivityBorderHeight:QuickPlay`
 - Valeur dans le jeu : **2000**

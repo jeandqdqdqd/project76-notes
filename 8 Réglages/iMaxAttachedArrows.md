@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "maximum + « attached » + flèche"
+role: "Liaison : les flèches maximum"
 valeur: "3"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+7FD2C78"
@@ -11,7 +11,7 @@ categorie: "Autres"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Autres]]
 
-maximum + « attached » + flèche
+Liaison : les flèches maximum
 
 - Nom complet : `iMaxAttachedArrows`
 - Valeur dans le jeu : **3**

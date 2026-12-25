@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Général : distant + joueur + cache + délai dépassé"
+role: "Général, de loin, joueur : délai avant abandon des données gardées"
 valeur: "60"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8037778"
@@ -11,7 +11,7 @@ categorie: "Joueur"
 
 Système : [[Joueur]] · Catégorie : [[Réglages - Joueur]]
 
-Général : distant + joueur + cache + délai dépassé
+Général, de loin, joueur : délai avant abandon des données gardées
 
 - Nom complet : `fRemotePlayerCacheTimeout:General`
 - Valeur dans le jeu : **60**

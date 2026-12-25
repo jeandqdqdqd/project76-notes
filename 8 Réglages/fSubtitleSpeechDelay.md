@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "sous-titre + éloquence + délai"
+role: "Sous-titres : délai de persuasion"
 valeur: "8"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8020720"
@@ -11,7 +11,7 @@ categorie: "Dialogues et quêtes"
 
 Système : [[Quêtes et dialogues]] · Catégorie : [[Réglages - Dialogues et quêtes]]
 
-sous-titre + éloquence + délai
+Sous-titres : délai de persuasion
 
 - Nom complet : `fSubtitleSpeechDelay`
 - Valeur dans le jeu : **8**

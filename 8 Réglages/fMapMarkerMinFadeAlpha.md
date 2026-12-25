@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "carte + marqueur + minimum + fondu + transparence"
+role: "Carte, repères : opacité minimum d'atténuation"
 valeur: "40"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80212A0"
@@ -11,7 +11,7 @@ categorie: "Interface et Pip-Boy"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Réglages - Interface et Pip-Boy]]
 
-carte + marqueur + minimum + fondu + transparence
+Carte, repères : opacité minimum d'atténuation
 
 - Nom complet : `fMapMarkerMinFadeAlpha`
 - Valeur dans le jeu : **40**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "dialogue + intérieur + lumière/léger + intensité + multiplicateur"
+role: "Dialogues, en intérieur, lumière : multiplicateur d'intensité"
 valeur: "0.3"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8035598"
@@ -11,7 +11,7 @@ categorie: "Dialogues et quêtes"
 
 Système : [[Quêtes et dialogues]] · Catégorie : [[Réglages - Dialogues et quêtes]]
 
-dialogue + intérieur + lumière/léger + intensité + multiplicateur
+Dialogues, en intérieur, lumière : multiplicateur d'intensité
 
 - Nom complet : `fDialogueInteriorLightIntensityMult`
 - Valeur dans le jeu : **0.3**

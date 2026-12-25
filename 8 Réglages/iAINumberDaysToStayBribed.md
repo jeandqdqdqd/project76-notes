@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "IA + nombre + jours + vers + rester + « bribed »"
+role: "PNJ, pot-de-vin : nombre avant maintien, en jours"
 valeur: "1"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+7FFEB28"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-IA + nombre + jours + vers + rester + « bribed »
+PNJ, pot-de-vin : nombre avant maintien, en jours
 
 - Nom complet : `iAINumberDaysToStayBribed`
 - Valeur dans le jeu : **1**

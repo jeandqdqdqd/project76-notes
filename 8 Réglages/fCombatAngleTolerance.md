@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + angle + tolérance"
+role: "Combat des PNJ : marge d'erreur d'angle"
 valeur: "1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFE8C8"
@@ -11,7 +11,7 @@ categorie: "Combat"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Combat]]
 
-combat + angle + tolérance
+Combat des PNJ : marge d'erreur d'angle
 
 - Nom complet : `fCombatAngleTolerance`
 - Valeur dans le jeu : **1**

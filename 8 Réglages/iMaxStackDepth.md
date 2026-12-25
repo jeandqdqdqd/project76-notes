@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Scripts : maximum + pile + profondeur"
+role: "Scripts : profondeur maximum du cumul"
 valeur: "100"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+806AB38"
@@ -11,7 +11,7 @@ categorie: "Technique et tests"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Technique et tests]]
 
-Scripts : maximum + pile + profondeur
+Scripts : profondeur maximum du cumul
 
 - Nom complet : `iMaxStackDepth:Papyrus`
 - Valeur dans le jeu : **100**

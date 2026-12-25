@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "œil + maximum + temps + actif/sur + mouvement des yeux + avant + transition"
+role: "Yeux : durée maximum sur petits mouvements des yeux avant transition"
 valeur: "0.9"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+802B8F0"
@@ -11,7 +11,7 @@ categorie: "Autres"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Autres]]
 
-œil + maximum + temps + actif/sur + mouvement des yeux + avant + transition
+Yeux : durée maximum sur petits mouvements des yeux avant transition
 
 - Nom complet : `fEyeMaxTimeOnSaccadeBeforeTransition`
 - Valeur dans le jeu : **0.9**

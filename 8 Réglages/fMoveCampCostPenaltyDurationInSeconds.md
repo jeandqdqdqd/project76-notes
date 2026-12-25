@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "déplacer + C.A.M.P. + coût + pénalité + durée + dans + secondes"
+role: "Déplacement, C.A.M.P., prix : durée de pénalité, en secondes"
 valeur: "600"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8019BD0"
@@ -11,7 +11,7 @@ categorie: "Atelier et CAMP"
 
 Système : [[CAMP et atelier]] · Catégorie : [[Réglages - Atelier et CAMP]]
 
-déplacer + C.A.M.P. + coût + pénalité + durée + dans + secondes
+Déplacement, C.A.M.P., prix : durée de pénalité, en secondes
 
 - Nom complet : `fMoveCampCostPenaltyDurationInSeconds`
 - Valeur dans le jeu : **600**

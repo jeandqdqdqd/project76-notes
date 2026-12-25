@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Pip-Boy : Pip-Boy + effet + couleur + « saturation » + actif/sur + lumière/léger"
+role: "Pip-Boy, effets : saturation de couleur sur la lumière"
 valeur: "0.39"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8035198"
@@ -11,7 +11,7 @@ categorie: "Interface et Pip-Boy"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Réglages - Interface et Pip-Boy]]
 
-Pip-Boy : Pip-Boy + effet + couleur + « saturation » + actif/sur + lumière/léger
+Pip-Boy, effets : saturation de couleur sur la lumière
 
 - Nom complet : `fPipboyEffectColorSaturationOnLight:Pipboy`
 - Valeur dans le jeu : **0.39**

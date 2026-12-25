@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + cible + lieu + éviter + nœud + rayon + décalage"
+role: "Combat des PNJ, cible, lieu, esquive, points : décalage de rayon"
 valeur: "-16"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8004C60"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + cible + lieu + éviter + nœud + rayon + décalage
+Combat des PNJ, cible, lieu, esquive, points : décalage de rayon
 
 - Nom complet : `fCombatTargetLocationAvoidNodeRadiusOffset`
 - Valeur dans le jeu : **-16**

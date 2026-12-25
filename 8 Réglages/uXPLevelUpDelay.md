@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Interface : expérience + montée de niveau + délai"
+role: "Interface, expérience, niveau : délai vers le haut"
 valeur: "5250"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+8044C20"
@@ -11,7 +11,7 @@ categorie: "Interface et Pip-Boy"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Réglages - Interface et Pip-Boy]]
 
-Interface : expérience + montée de niveau + délai
+Interface, expérience, niveau : délai vers le haut
 
 - Nom complet : `uXPLevelUpDelay:Interface`
 - Valeur dans le jeu : **5250**

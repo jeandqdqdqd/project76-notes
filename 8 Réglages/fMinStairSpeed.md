@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Chemins des PNJ : minimum + « stair » + vitesse"
+role: "Chemins des PNJ : vitesse minimum des escaliers"
 valeur: "80"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+805F9D0"
@@ -11,7 +11,7 @@ categorie: "Déplacement des PNJ"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - Déplacement des PNJ]]
 
-Chemins des PNJ : minimum + « stair » + vitesse
+Chemins des PNJ : vitesse minimum des escaliers
 
 - Nom complet : `fMinStairSpeed:Pathfinding`
 - Valeur dans le jeu : **80**

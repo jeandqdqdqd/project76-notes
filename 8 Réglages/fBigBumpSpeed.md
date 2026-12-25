@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "grand + « bump » + vitesse"
+role: "Vitesse de la réaction quand on bouscule grande"
 valeur: "300"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFB328"
@@ -11,7 +11,7 @@ categorie: "Joueur"
 
 Système : [[Joueur]] · Catégorie : [[Réglages - Joueur]]
 
-grand + « bump » + vitesse
+Vitesse de la réaction quand on bouscule grande
 
 - Nom complet : `fBigBumpSpeed`
 - Valeur dans le jeu : **300**

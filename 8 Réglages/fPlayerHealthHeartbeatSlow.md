@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "joueur + vie + « heartbeat » + lent"
+role: "Joueur : rythme lent de la vie"
 valeur: "0.2"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80170F0"
@@ -11,7 +11,7 @@ categorie: "Armure et dégâts"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armure et dégâts]]
 
-joueur + vie + « heartbeat » + lent
+Joueur : rythme lent de la vie
 
 - Nom complet : `fPlayerHealthHeartbeatSlow`
 - Valeur dans le jeu : **0.2**

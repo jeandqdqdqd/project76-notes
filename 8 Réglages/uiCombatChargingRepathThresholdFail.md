@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "I + combat + charge/ruée + recalcul du chemin + seuil + échec"
+role: "Combat des PNJ, charge, échec : seuil des chemins"
 valeur: "6"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+80045A0"
@@ -11,7 +11,7 @@ categorie: "Combat"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Combat]]
 
-I + combat + charge/ruée + recalcul du chemin + seuil + échec
+Combat des PNJ, charge, échec : seuil des chemins
 
 - Nom complet : `uiCombatChargingRepathThresholdFail`
 - Valeur dans le jeu : **6**

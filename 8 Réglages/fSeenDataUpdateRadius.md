@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "vu + données + mise à jour + rayon"
+role: "Données déjà vue : rayon de mise à jour"
 valeur: "1024"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FE81F8"
@@ -11,7 +11,7 @@ categorie: "Autres"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Autres]]
 
-vu + données + mise à jour + rayon
+Données déjà vue : rayon de mise à jour
 
 - Nom complet : `fSeenDataUpdateRadius`
 - Valeur dans le jeu : **1024**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "FOWorlds : « fow » + social + force + actualiser + millisecondes"
+role: "FOWorlds, mondes personnalisés, mise à jour : force du menu social, en millisecondes"
 valeur: "10000"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+8040CB8"
@@ -11,7 +11,7 @@ categorie: "Monde et météo"
 
 Système : [[Monde et lieux]] · Catégorie : [[Réglages - Monde et météo]]
 
-FOWorlds : « fow » + social + force + actualiser + millisecondes
+FOWorlds, mondes personnalisés, mise à jour : force du menu social, en millisecondes
 
 - Nom complet : `uFOWSocialForceRefreshMS:FOWorlds`
 - Valeur dans le jeu : **10000**

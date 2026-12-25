@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "surchargé + course + points d'action + poids + base"
+role: "Charge portée, course : poids de base des points d'action (PA)"
 valeur: "1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+801BD38"
@@ -11,7 +11,7 @@ categorie: "Joueur"
 
 Système : [[Joueur]] · Catégorie : [[Réglages - Joueur]]
 
-surchargé + course + points d'action + poids + base
+Charge portée, course : poids de base des points d'action (PA)
 
 - Nom complet : `fEncumberedRunningActionPointsWeightBase`
 - Valeur dans le jeu : **1**

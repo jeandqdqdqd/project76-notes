@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + déplacement + préféré + zone + sortie + coût"
+role: "Combat des PNJ, chemin, zone voulue : prix de sortie"
 valeur: "256"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+800A600"
@@ -11,7 +11,7 @@ categorie: "Combat"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Combat]]
 
-combat + déplacement + préféré + zone + sortie + coût
+Combat des PNJ, chemin, zone voulue : prix de sortie
 
 - Nom complet : `fCombatPathingPreferredAreaExitCost`
 - Valeur dans le jeu : **256**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Menu : console + superposition + couleur"
+role: "Menu, console : couleur de l'affichage en jeu"
 valeur: "16777215"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+8066F58"
@@ -11,7 +11,7 @@ categorie: "Interface et Pip-Boy"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Réglages - Interface et Pip-Boy]]
 
-Menu : console + superposition + couleur
+Menu, console : couleur de l'affichage en jeu
 
 - Nom complet : `iConsoleOverlayColor:Menu`
 - Valeur dans le jeu : **16777215**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + musique + arrêt + temps"
+role: "Musique de combat : durée de fin"
 valeur: "5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+800FD90"
@@ -11,7 +11,7 @@ categorie: "Combat"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Combat]]
 
-combat + musique + arrêt + temps
+Musique de combat : durée de fin
 
 - Nom complet : `fCombatMusicStopTime`
 - Valeur dans le jeu : **5**

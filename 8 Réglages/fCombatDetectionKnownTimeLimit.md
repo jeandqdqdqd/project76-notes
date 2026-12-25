@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + détection + connu + temps + limite"
+role: "Combat des PNJ, détection : limite de durée déjà vue"
 valeur: "10"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80095E0"
@@ -11,7 +11,7 @@ categorie: "Combat"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Combat]]
 
-combat + détection + connu + temps + limite
+Combat des PNJ, détection : limite de durée déjà vue
 
 - Nom complet : `fCombatDetectionKnownTimeLimit`
 - Valeur dans le jeu : **10**

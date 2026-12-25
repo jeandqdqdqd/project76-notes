@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "discrétion + compétence + multiplicateur"
+role: "Discrétion : multiplicateur des compétences"
 valeur: "0.5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFAD68"
@@ -11,7 +11,7 @@ categorie: "Discrétion et détection"
 
 Système : [[Discrétion]] · Catégorie : [[Réglages - Discrétion et détection]]
 
-discrétion + compétence + multiplicateur
+Discrétion : multiplicateur des compétences
 
 - Nom complet : `fSneakSkillMult`
 - Valeur dans le jeu : **0.5**

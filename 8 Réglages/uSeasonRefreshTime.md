@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "saison + actualiser + temps"
+role: "Saison : durée de mise à jour"
 valeur: "300"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+8027F40"
@@ -11,7 +11,7 @@ categorie: "Autres"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Autres]]
 
-saison + actualiser + temps
+Saison : durée de mise à jour
 
 - Nom complet : `uSeasonRefreshTime`
 - Valeur dans le jeu : **300**

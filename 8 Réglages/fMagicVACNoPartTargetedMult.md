@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "magie/effets + « vac » + sans + partie + « targeted » + multiplicateur"
+role: "Effets magiques, « VAC » sans les parties : multiplicateur de la cible"
 valeur: "1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+801DDB8"
@@ -11,7 +11,7 @@ categorie: "Magie, chimie et effets"
 
 Système : [[Perks, magie et effets]] · Catégorie : [[Réglages - Magie, chimie et effets]]
 
-magie/effets + « vac » + sans + partie + « targeted » + multiplicateur
+Effets magiques, « VAC » sans les parties : multiplicateur de la cible
 
 - Nom complet : `fMagicVACNoPartTargetedMult`
 - Valeur dans le jeu : **1**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "duel + dégâts + maximum + dégâts par seconde"
+role: "Combat entre joueurs : les dégâts par seconde maximum de dégâts"
 valeur: "5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+801A710"
@@ -11,7 +11,7 @@ categorie: "Modes de jeu"
 
 Système : [[Événements et modes de jeu]] · Catégorie : [[Réglages - Modes de jeu]]
 
-duel + dégâts + maximum + dégâts par seconde
+Combat entre joueurs : les dégâts par seconde maximum de dégâts
 
 - Nom complet : `fDuelDamageMaxDPS`
 - Valeur dans le jeu : **5**

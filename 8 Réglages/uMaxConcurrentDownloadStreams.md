@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "DownloadManager : maximum + « concurrent » + téléchargement + flux"
+role: "DownloadManager, « Concurrent », téléchargement : chargement progressif maximum"
 valeur: "10"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+8056A20"
@@ -11,7 +11,7 @@ categorie: "Réseau et serveur"
 
 Système : [[Réseau et serveur]] · Catégorie : [[Réglages - Réseau et serveur]]
 
-DownloadManager : maximum + « concurrent » + téléchargement + flux
+DownloadManager, « Concurrent », téléchargement : chargement progressif maximum
 
 - Nom complet : `uMaxConcurrentDownloadStreams:DownloadManager`
 - Valeur dans le jeu : **10**

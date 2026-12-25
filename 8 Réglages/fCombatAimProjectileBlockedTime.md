@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + visée + projectile + bloqué + temps"
+role: "Combat des PNJ, visée, projectiles : durée de parade"
 valeur: "1.5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8007C20"
@@ -11,7 +11,7 @@ categorie: "Armes"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armes]]
 
-combat + visée + projectile + bloqué + temps
+Combat des PNJ, visée, projectiles : durée de parade
 
 - Nom complet : `fCombatAimProjectileBlockedTime`
 - Valeur dans le jeu : **1.5**

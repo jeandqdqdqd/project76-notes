@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + charge/ruée + retourner + lancer + « recheck » + chemin + temps"
+role: "Combat des PNJ, charge, changement, lancer, vérification : durée des chemins"
 valeur: "1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80049E0"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + charge/ruée + retourner + lancer + « recheck » + chemin + temps
+Combat des PNJ, charge, changement, lancer, vérification : durée des chemins
 
 - Nom complet : `fCombatChargingFlipThrowRecheckPathTime`
 - Valeur dans le jeu : **1**

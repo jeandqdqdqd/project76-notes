@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Eau : maximum + extérieur + eau + reflets"
+role: "Eau, en extérieur : les reflets maximum"
 valeur: "2"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+8032868"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Eau : maximum + extérieur + eau + reflets
+Eau, en extérieur : les reflets maximum
 
 - Nom complet : `uMaxExteriorWaterReflections:Water`
 - Valeur dans le jeu : **2**

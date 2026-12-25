@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + trouver + attaque + lieu + but + estimation + dehors + portée + multiplicateur"
+role: "Combat des PNJ, d'où attaquer, destination, estimation, en extérieur : multiplicateur de portée"
 valeur: "2"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80080C0"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + trouver + attaque + lieu + but + estimation + dehors + portée + multiplicateur
+Combat des PNJ, d'où attaquer, destination, estimation, en extérieur : multiplicateur de portée
 
 - Nom complet : `fCombatFindAttackLocationGoalHeuristicOutsideRangeMult`
 - Valeur dans le jeu : **2**

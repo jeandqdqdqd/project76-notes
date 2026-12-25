@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Chemins des PNJ : obstacle + gestionnaire + minimum + hauteur"
+role: "Chemins des PNJ, obstacles : hauteur minimum de la gestion"
 valeur: "48"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8030D50"
@@ -11,7 +11,7 @@ categorie: "Déplacement des PNJ"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - Déplacement des PNJ]]
 
-Chemins des PNJ : obstacle + gestionnaire + minimum + hauteur
+Chemins des PNJ, obstacles : hauteur minimum de la gestion
 
 - Nom complet : `fObstacleManagerMinHeight:Pathfinding`
 - Valeur dans le jeu : **48**

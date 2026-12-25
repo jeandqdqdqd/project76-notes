@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "effet + shader graphique + « fill » + bord + minimum + fondu + taux/rythme"
+role: "Effets, shaders, remplissage, bord : rythme minimum d'atténuation"
 valeur: "0.05"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FE3500"
@@ -11,7 +11,7 @@ categorie: "Magie, chimie et effets"
 
 Système : [[Perks, magie et effets]] · Catégorie : [[Réglages - Magie, chimie et effets]]
 
-effet + shader graphique + « fill » + bord + minimum + fondu + taux/rythme
+Effets, shaders, remplissage, bord : rythme minimum d'atténuation
 
 - Nom complet : `fEffectShaderFillEdgeMinFadeRate`
 - Valeur dans le jeu : **0.05**

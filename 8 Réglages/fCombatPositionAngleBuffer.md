@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + position + angle + mémoire tampon"
+role: "Combat des PNJ, position : réserve d'angle"
 valeur: "0.25"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8004CC0"
@@ -11,7 +11,7 @@ categorie: "Combat"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Combat]]
 
-combat + position + angle + mémoire tampon
+Combat des PNJ, position : réserve d'angle
 
 - Nom complet : `fCombatPositionAngleBuffer`
 - Valeur dans le jeu : **0.25**

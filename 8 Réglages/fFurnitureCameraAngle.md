@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Caméra : meuble + caméra + angle"
+role: "Caméra, meubles : angle de la caméra"
 valeur: "0.392699"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8065DA8"
@@ -11,7 +11,7 @@ categorie: "Caméra"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Caméra]]
 
-Caméra : meuble + caméra + angle
+Caméra, meubles : angle de la caméra
 
 - Nom complet : `fFurnitureCameraAngle:Camera`
 - Valeur dans le jeu : **0.392699**

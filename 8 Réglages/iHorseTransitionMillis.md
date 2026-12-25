@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Caméra : cheval + transition + « millis »"
+role: "Caméra, monture (reste de Skyrim) : transition, en millisecondes"
 valeur: "500"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+8066248"
@@ -11,7 +11,7 @@ categorie: "Caméra"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Caméra]]
 
-Caméra : cheval + transition + « millis »
+Caméra, monture (reste de Skyrim) : transition, en millisecondes
 
 - Nom complet : `iHorseTransitionMillis:Camera`
 - Valeur dans le jeu : **500**

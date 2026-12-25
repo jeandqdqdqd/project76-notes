@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "détection + état + expiration + temps"
+role: "Détection, état : durée de délai avant abandon"
 valeur: "30"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFB548"
@@ -11,7 +11,7 @@ categorie: "Discrétion et détection"
 
 Système : [[Discrétion]] · Catégorie : [[Réglages - Discrétion et détection]]
 
-détection + état + expiration + temps
+Détection, état : durée de délai avant abandon
 
 - Nom complet : `fDetectionStateExpireTime`
 - Valeur dans le jeu : **30**

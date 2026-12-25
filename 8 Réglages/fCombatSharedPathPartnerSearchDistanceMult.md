@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + partagé + chemin + partenaire + recherche + distance + multiplicateur"
+role: "Combat des PNJ, partage, chemins, à deux, recherche : multiplicateur de distance"
 valeur: "1.5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8006C20"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + partagé + chemin + partenaire + recherche + distance + multiplicateur
+Combat des PNJ, partage, chemins, à deux, recherche : multiplicateur de distance
 
 - Nom complet : `fCombatSharedPathPartnerSearchDistanceMult`
 - Valeur dans le jeu : **1.5**

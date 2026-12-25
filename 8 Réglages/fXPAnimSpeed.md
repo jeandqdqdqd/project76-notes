@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Interface : expérience + animation + vitesse"
+role: "Interface, expérience : vitesse des animations"
 valeur: "0.01"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8044BE0"
@@ -11,7 +11,7 @@ categorie: "Interface et Pip-Boy"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Réglages - Interface et Pip-Boy]]
 
-Interface : expérience + animation + vitesse
+Interface, expérience : vitesse des animations
 
 - Nom complet : `fXPAnimSpeed:Interface`
 - Valeur dans le jeu : **0.01**

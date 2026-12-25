@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "crochetage + compétence + « sweet » + repérage + multiplicateur"
+role: "Crochetage, compétences : multiplicateur de la zone idéale"
 valeur: "0.006"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+801B878"
@@ -11,7 +11,7 @@ categorie: "Joueur"
 
 Système : [[Joueur]] · Catégorie : [[Réglages - Joueur]]
 
-crochetage + compétence + « sweet » + repérage + multiplicateur
+Crochetage, compétences : multiplicateur de la zone idéale
 
 - Nom complet : `fLockpickSkillSweetSpotMult`
 - Valeur dans le jeu : **0.006**

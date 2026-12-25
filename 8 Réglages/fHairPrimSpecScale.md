@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Cheveux : cheveux + « prim » + « spec » + échelle"
+role: "Cheveux, « Prim » : échelle des reflets brillants"
 valeur: "0.5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8171C90"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Cheveux : cheveux + « prim » + « spec » + échelle
+Cheveux, « Prim » : échelle des reflets brillants
 
 - Nom complet : `fHairPrimSpecScale:HairLighting`
 - Valeur dans le jeu : **0.5**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "IA + verrouillage/serrure + porte + vu + « recently » + secondes"
+role: "PNJ, verrouillage : les portes déjà vue la dernière fois, en secondes"
 valeur: "5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFD5A8"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-IA + verrouillage/serrure + porte + vu + « recently » + secondes
+PNJ, verrouillage : les portes déjà vue la dernière fois, en secondes
 
 - Nom complet : `fAILockDoorsSeenRecentlySeconds`
 - Valeur dans le jeu : **5**

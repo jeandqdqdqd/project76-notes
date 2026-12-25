@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + trouver + attaque + lieu + échoué + délai + temps"
+role: "Combat des PNJ, d'où attaquer, échec : durée de délai"
 valeur: "5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8008040"
@@ -11,7 +11,7 @@ categorie: "Combat"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Combat]]
 
-combat + trouver + attaque + lieu + échoué + délai + temps
+Combat des PNJ, d'où attaquer, échec : durée de délai
 
 - Nom complet : `fCombatFindAttackLocationFailedDelayTime`
 - Valeur dans le jeu : **5**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "carte + quête + marqueur + maximum + pourcentage + taille"
+role: "Carte : taille maximum des repères de quête, en pourcentage"
 valeur: "100"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8021300"
@@ -11,7 +11,7 @@ categorie: "Dialogues et quêtes"
 
 Système : [[Quêtes et dialogues]] · Catégorie : [[Réglages - Dialogues et quêtes]]
 
-carte + quête + marqueur + maximum + pourcentage + taille
+Carte : taille maximum des repères de quête, en pourcentage
 
 - Nom complet : `fMapQuestMarkerMaxPercentSize`
 - Valeur dans le jeu : **100**

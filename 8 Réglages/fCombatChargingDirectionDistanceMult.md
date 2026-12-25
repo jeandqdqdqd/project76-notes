@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + charge/ruée + direction + distance + multiplicateur"
+role: "Combat des PNJ, charge, direction : multiplicateur de distance"
 valeur: "0.2"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80042A0"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + charge/ruée + direction + distance + multiplicateur
+Combat des PNJ, charge, direction : multiplicateur de distance
 
 - Nom complet : `fCombatChargingDirectionDistanceMult`
 - Valeur dans le jeu : **0.2**

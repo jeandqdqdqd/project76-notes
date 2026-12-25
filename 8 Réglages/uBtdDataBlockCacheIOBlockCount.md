@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Détail à distance : « btd » + données + blocage + cache + « io » + nombre"
+role: "Détail à distance, « Btd », données, parade, données gardées : nombre des fichiers"
 valeur: "32"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+7FE0A70"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Détail à distance : « btd » + données + blocage + cache + « io » + nombre
+Détail à distance, « Btd », données, parade, données gardées : nombre des fichiers
 
 - Nom complet : `uBtdDataBlockCacheIOBlockCount:LODTerrain`
 - Valeur dans le jeu : **32**

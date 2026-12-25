@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "détection + événement + maximum + distance + multiplicateur"
+role: "Détection, événements : multiplicateur de distance maximum"
 valeur: "2"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFB3C8"
@@ -11,7 +11,7 @@ categorie: "Discrétion et détection"
 
 Système : [[Discrétion]] · Catégorie : [[Réglages - Discrétion et détection]]
 
-détection + événement + maximum + distance + multiplicateur
+Détection, événements : multiplicateur de distance maximum
 
 - Nom complet : `fDetectEventMaxDistanceMult`
 - Valeur dans le jeu : **2**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "crochetage + casser + compétence + multiplicateur"
+role: "Crochetage, usure et réparation : multiplicateur des compétences"
 valeur: "0.005"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+801B9F8"
@@ -11,7 +11,7 @@ categorie: "Joueur"
 
 Système : [[Joueur]] · Catégorie : [[Réglages - Joueur]]
 
-crochetage + casser + compétence + multiplicateur
+Crochetage, usure et réparation : multiplicateur des compétences
 
 - Nom complet : `fLockpickBreakSkillMult`
 - Valeur dans le jeu : **0.005**

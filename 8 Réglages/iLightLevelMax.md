@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "lumière/léger + niveau + maximum"
+role: "Lumière : niveau maximum"
 valeur: "150"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+7FFAEA8"
@@ -11,7 +11,7 @@ categorie: "Joueur"
 
 Système : [[Joueur]] · Catégorie : [[Réglages - Joueur]]
 
-lumière/léger + niveau + maximum
+Lumière : niveau maximum
 
 - Nom complet : `iLightLevelMax`
 - Valeur dans le jeu : **150**

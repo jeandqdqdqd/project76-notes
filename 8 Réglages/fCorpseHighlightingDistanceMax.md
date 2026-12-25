@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "cadavre + « highlighting » + distance + maximum"
+role: "Corps : distance maximum de surbrillance"
 valeur: "2100"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+800C400"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-cadavre + « highlighting » + distance + maximum
+Corps : distance maximum de surbrillance
 
 - Nom complet : `fCorpseHighlightingDistanceMax`
 - Valeur dans le jeu : **2100**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + maintenir + idéal + portée + minimum + avant + distance"
+role: "Combat des PNJ, garder la bonne distance : distance minimum vers l'avant"
 valeur: "512"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80033E0"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + maintenir + idéal + portée + minimum + avant + distance
+Combat des PNJ, garder la bonne distance : distance minimum vers l'avant
 
 - Nom complet : `fCombatMaintainOptimalRangeMinForwardDistance`
 - Valeur dans le jeu : **512**

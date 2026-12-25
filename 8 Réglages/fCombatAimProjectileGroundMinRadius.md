@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + visée + projectile + sol + minimum + rayon"
+role: "Combat des PNJ, visée, projectiles : rayon minimum du sol"
 valeur: "128"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8007C60"
@@ -11,7 +11,7 @@ categorie: "Armes"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armes]]
 
-combat + visée + projectile + sol + minimum + rayon
+Combat des PNJ, visée, projectiles : rayon minimum du sol
 
 - Nom complet : `fCombatAimProjectileGroundMinRadius`
 - Valeur dans le jeu : **128**

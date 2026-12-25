@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "déplacer + poids + minimum"
+role: "Poids minimum de déplacement"
 valeur: "0"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+801AC70"
@@ -11,7 +11,7 @@ categorie: "Autres"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Autres]]
 
-déplacer + poids + minimum
+Poids minimum de déplacement
 
 - Nom complet : `fMoveWeightMin`
 - Valeur dans le jeu : **0**

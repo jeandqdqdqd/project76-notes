@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Mouvement en réseau : « dt » + ajustement + durée + millisecondes"
+role: "Mouvement en réseau, « Dt » : durée de correction, en millisecondes"
 valeur: "800"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+816A198"
@@ -11,7 +11,7 @@ categorie: "Réseau et serveur"
 
 Système : [[Réseau et serveur]] · Catégorie : [[Réglages - Réseau et serveur]]
 
-Mouvement en réseau : « dt » + ajustement + durée + millisecondes
+Mouvement en réseau, « Dt » : durée de correction, en millisecondes
 
 - Nom complet : `uDtAdjustDurationMs:NetworkMotion`
 - Valeur dans le jeu : **800**

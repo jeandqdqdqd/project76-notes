@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "FaceGen : I + nombre + personnages + autorisé + vers + déformation"
+role: "FaceGen, personnages vers la forme du visage permise : nombre"
 valeur: "10"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+802C030"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-FaceGen : I + nombre + personnages + autorisé + vers + déformation
+FaceGen, personnages vers la forme du visage permise : nombre
 
 - Nom complet : `uiNumActorsAllowedToMorph:FaceGen`
 - Valeur dans le jeu : **10**

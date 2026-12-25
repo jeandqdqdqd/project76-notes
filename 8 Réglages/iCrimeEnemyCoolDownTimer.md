@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "crime + ennemi + « cool » + bas + minuteur"
+role: "Crimes, ennemis : minuteur de temps de repos"
 valeur: "24"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+7FFDEE8"
@@ -11,7 +11,7 @@ categorie: "Crimes et relations"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - Crimes et relations]]
 
-crime + ennemi + « cool » + bas + minuteur
+Crimes, ennemis : minuteur de temps de repos
 
 - Nom complet : `iCrimeEnemyCoolDownTimer`
 - Valeur dans le jeu : **24**

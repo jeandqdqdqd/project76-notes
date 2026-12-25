@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Combat : projectile + proche + raté + distance"
+role: "Combat, projectiles : distance manquante de près"
 valeur: "400"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8061530"
@@ -11,7 +11,7 @@ categorie: "Combat"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Combat]]
 
-Combat : projectile + proche + raté + distance
+Combat, projectiles : distance manquante de près
 
 - Nom complet : `fProjectileNearMissDist:Combat`
 - Valeur dans le jeu : **400**

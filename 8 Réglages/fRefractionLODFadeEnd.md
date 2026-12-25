@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "LightingShader : « refraction » + détail à distance + fondu + fin"
+role: "LightingShader, reflets, fin : atténuation de détail au loin"
 valeur: "0.03"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+81719F0"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-LightingShader : « refraction » + détail à distance + fondu + fin
+LightingShader, reflets, fin : atténuation de détail au loin
 
 - Nom complet : `fRefractionLODFadeEnd:LightingShader`
 - Valeur dans le jeu : **0.03**

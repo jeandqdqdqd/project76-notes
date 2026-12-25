@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Affichage : sans + détail à distance + loin + distance + pourcentage"
+role: "Affichage : distance de loin sans détail au loin, en pourcentage"
 valeur: "1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+812C598"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Affichage : sans + détail à distance + loin + distance + pourcentage
+Affichage : distance de loin sans détail au loin, en pourcentage
 
 - Nom complet : `fNoLODFarDistancePct:Display`
 - Valeur dans le jeu : **1**

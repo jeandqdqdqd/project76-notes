@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "recherche de distance + « comfort » + zone + proche + H + échelle + « sc »"
+role: "Portée, calme, zone, « SC » : échelle de près (H)"
 valeur: "5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FCDAC8"
@@ -11,7 +11,7 @@ categorie: "Autres"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Autres]]
 
-recherche de distance + « comfort » + zone + proche + H + échelle + « sc »
+Portée, calme, zone, « SC » : échelle de près (H)
 
 - Nom complet : `fRangingComfortZoneNearHScaleSC`
 - Valeur dans le jeu : **5**

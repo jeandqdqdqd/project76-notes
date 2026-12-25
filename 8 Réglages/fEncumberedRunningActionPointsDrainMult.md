@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "surchargé + course + points d'action + perte + multiplicateur"
+role: "Charge portée, course, points d'action (PA) : multiplicateur de perte"
 valeur: "3"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8017B90"
@@ -11,7 +11,7 @@ categorie: "Joueur"
 
 Système : [[Joueur]] · Catégorie : [[Réglages - Joueur]]
 
-surchargé + course + points d'action + perte + multiplicateur
+Charge portée, course, points d'action (PA) : multiplicateur de perte
 
 - Nom complet : `fEncumberedRunningActionPointsDrainMult`
 - Valeur dans le jeu : **3**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "élimination + caméra + base + « odds »"
+role: "Chance de base de la caméra de mort"
 valeur: "1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8014DB0"
@@ -11,7 +11,7 @@ categorie: "Caméra"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Caméra]]
 
-élimination + caméra + base + « odds »
+Chance de base de la caméra de mort
 
 - Nom complet : `fKillCamBaseOdds`
 - Valeur dans le jeu : **1**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "armure + note + base"
+role: "Armure : niveau de qualité de base"
 valeur: "1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8014990"
@@ -11,7 +11,7 @@ categorie: "Armure et dégâts"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armure et dégâts]]
 
-armure + note + base
+Armure : niveau de qualité de base
 
 - Nom complet : `fArmorRatingBase`
 - Valeur dans le jeu : **1**

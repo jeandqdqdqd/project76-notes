@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + charge/ruée + direction + décalage + coût + multiplicateur"
+role: "Combat des PNJ, charge, direction, décalage : multiplicateur de prix"
 valeur: "5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8004240"
@@ -11,7 +11,7 @@ categorie: "Combat"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Combat]]
 
-combat + charge/ruée + direction + décalage + coût + multiplicateur
+Combat des PNJ, charge, direction, décalage : multiplicateur de prix
 
 - Nom complet : `fCombatChargingDirectionOffsetCostMult`
 - Valeur dans le jeu : **5**

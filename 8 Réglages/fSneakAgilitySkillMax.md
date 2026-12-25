@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "discrétion + agilité + compétence + maximum"
+role: "Discrétion, agilité : les compétences maximum"
 valeur: "50"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFAC68"
@@ -11,7 +11,7 @@ categorie: "Discrétion et détection"
 
 Système : [[Discrétion]] · Catégorie : [[Réglages - Discrétion et détection]]
 
-discrétion + agilité + compétence + maximum
+Discrétion, agilité : les compétences maximum
 
 - Nom complet : `fSneakAgilitySkillMax`
 - Valeur dans le jeu : **50**

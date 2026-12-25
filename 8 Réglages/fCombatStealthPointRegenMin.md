@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + discrétion + point + régénération + minimum"
+role: "Combat des PNJ, discrétion : récupération minimum de points"
 valeur: "2"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8009580"
@@ -11,7 +11,7 @@ categorie: "Combat"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Combat]]
 
-combat + discrétion + point + régénération + minimum
+Combat des PNJ, discrétion : récupération minimum de points
 
 - Nom complet : `fCombatStealthPointRegenMin`
 - Valeur dans le jeu : **2**

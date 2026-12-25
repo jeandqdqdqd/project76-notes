@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Général : joueur + vol + monture + minimum + vitesse"
+role: "Général, joueur, vol : vitesse minimum de la monture"
 valeur: "0.4"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+805DA48"
@@ -11,7 +11,7 @@ categorie: "Joueur"
 
 Système : [[Joueur]] · Catégorie : [[Réglages - Joueur]]
 
-Général : joueur + vol + monture + minimum + vitesse
+Général, joueur, vol : vitesse minimum de la monture
 
 - Nom complet : `fPlayerFlyMountMinSpeed:General`
 - Valeur dans le jeu : **0.4**

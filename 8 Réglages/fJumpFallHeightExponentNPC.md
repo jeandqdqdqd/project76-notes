@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "saut + chute + hauteur + exposant + PNJ"
+role: "Saut, chute, PNJ : coefficient de hauteur"
 valeur: "1.65"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8017770"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-saut + chute + hauteur + exposant + PNJ
+Saut, chute, PNJ : coefficient de hauteur
 
 - Nom complet : `fJumpFallHeightExponentNPC`
 - Valeur dans le jeu : **1.65**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Atelier : atelier + « supported » + objet + rayon + lancer + longueur"
+role: "Atelier, prise en charge, objets : longueur des tests de ligne droite"
 valeur: "48"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FE02F8"
@@ -11,7 +11,7 @@ categorie: "Atelier et CAMP"
 
 Système : [[CAMP et atelier]] · Catégorie : [[Réglages - Atelier et CAMP]]
 
-Atelier : atelier + « supported » + objet + rayon + lancer + longueur
+Atelier, prise en charge, objets : longueur des tests de ligne droite
 
 - Nom complet : `fWorkshopSupportedItemRayCastLength:Workshop`
 - Valeur dans le jeu : **48**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Éclairage : atelier + objet caché + « filtering » + échelle"
+role: "Éclairage, atelier, masquage : échelle de tri"
 valeur: "0.001"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8172228"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Éclairage : atelier + objet caché + « filtering » + échelle
+Éclairage, atelier, masquage : échelle de tri
 
 - Nom complet : `fWorkshopOcclusionFilteringScale:Enlighten`
 - Valeur dans le jeu : **0.001**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "accepter + rejoindre + comme + équipe + délai dépassé + millisecondes"
+role: "Acceptation, entrée, en tant que : délai avant abandon de l'équipe, en millisecondes"
 valeur: "45000"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+8028640"
@@ -11,7 +11,7 @@ categorie: "Réseau et serveur"
 
 Système : [[Réseau et serveur]] · Catégorie : [[Réglages - Réseau et serveur]]
 
-accepter + rejoindre + comme + équipe + délai dépassé + millisecondes
+Acceptation, entrée, en tant que : délai avant abandon de l'équipe, en millisecondes
 
 - Nom complet : `uAcceptJoinAsTeamTimeoutMS`
 - Valeur dans le jeu : **45000**

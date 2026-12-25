@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Affichage : « taa » + haut + « freq »"
+role: "Affichage : rythme haut du lissage des bords"
 valeur: "0.8"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8171AD0"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Affichage : « taa » + haut + « freq »
+Affichage : rythme haut du lissage des bords
 
 - Nom complet : `fTAAHighFreq:Display`
 - Valeur dans le jeu : **0.8**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + déplacement + tunnel + physique (Havok) + recherche + distance"
+role: "Combat des PNJ, chemin, passages étroits, physique : distance de recherche"
 valeur: "2048"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+800AD40"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + déplacement + tunnel + physique (Havok) + recherche + distance
+Combat des PNJ, chemin, passages étroits, physique : distance de recherche
 
 - Nom complet : `fCombatPathingTunnelHavokSearchDistance`
 - Valeur dans le jeu : **2048**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "sang + éclaboussure + nombre + dégâts + multiplicateur"
+role: "Sang sur l'écran, nombre : multiplicateur de dégâts"
 valeur: "0.1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80121B0"
@@ -11,7 +11,7 @@ categorie: "Armure et dégâts"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armure et dégâts]]
 
-sang + éclaboussure + nombre + dégâts + multiplicateur
+Sang sur l'écran, nombre : multiplicateur de dégâts
 
 - Nom complet : `fBloodSplatterCountDamageMult`
 - Valeur dans le jeu : **0.1**

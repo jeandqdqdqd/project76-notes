@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + cible + choix + score + menace + pourcentage + 4"
+role: "Combat des PNJ, choix de la cible, menace : note (n° 4), en pourcentage"
 valeur: "150"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+800BBE0"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + cible + choix + score + menace + pourcentage + 4
+Combat des PNJ, choix de la cible, menace : note (n° 4), en pourcentage
 
 - Nom complet : `fCombatTargetSelectorScoreThreatPercent4`
 - Valeur dans le jeu : **150**

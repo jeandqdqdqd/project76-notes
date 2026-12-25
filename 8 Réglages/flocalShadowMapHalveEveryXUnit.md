@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Affichage : local + ombre + carte + « halve » + « every » + X + « unit »"
+role: "Affichage, « flocal », ombres, dans tous les cas à moitié : la carte, axe X, en unités du jeu"
 valeur: "750"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8171410"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Affichage : local + ombre + carte + « halve » + « every » + X + « unit »
+Affichage, « flocal », ombres, dans tous les cas à moitié : la carte, axe X, en unités du jeu
 
 - Nom complet : `flocalShadowMapHalveEveryXUnit:Display`
 - Valeur dans le jeu : **750**

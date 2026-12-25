@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + cible + choix + « recent » + ligne de vue + temps + limite"
+role: "Combat des PNJ, choix de la cible, ligne de vue la dernière fois : limite de durée"
 valeur: "2"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+800B740"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + cible + choix + « recent » + ligne de vue + temps + limite
+Combat des PNJ, choix de la cible, ligne de vue la dernière fois : limite de durée
 
 - Nom complet : `fCombatTargetSelectorRecentLOSTimeLimit`
 - Valeur dans le jeu : **2**

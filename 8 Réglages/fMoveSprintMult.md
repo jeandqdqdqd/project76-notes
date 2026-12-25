@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "déplacer + sprint + multiplicateur"
+role: "Déplacement : multiplicateur de sprint"
 valeur: "1.3"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+801ADB0"
@@ -11,7 +11,7 @@ categorie: "Joueur"
 
 Système : [[Joueur]] · Catégorie : [[Réglages - Joueur]]
 
-déplacer + sprint + multiplicateur
+Déplacement : multiplicateur de sprint
 
 - Nom complet : `fMoveSprintMult`
 - Valeur dans le jeu : **1.3**

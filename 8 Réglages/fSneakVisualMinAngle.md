@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "discrétion + visuel + minimum + angle"
+role: "Discrétion : angle minimum de visibilité"
 valeur: "45"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFABA8"
@@ -11,7 +11,7 @@ categorie: "Discrétion et détection"
 
 Système : [[Discrétion]] · Catégorie : [[Réglages - Discrétion et détection]]
 
-discrétion + visuel + minimum + angle
+Discrétion : angle minimum de visibilité
 
 - Nom complet : `fSneakVisualMinAngle`
 - Valeur dans le jeu : **45**

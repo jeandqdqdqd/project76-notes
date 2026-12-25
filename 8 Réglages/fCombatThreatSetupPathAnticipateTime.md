@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + menace + « setup » + chemin + anticiper + temps"
+role: "Combat des PNJ, danger, préparation, chemins : durée d'anticipation"
 valeur: "0.5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8009120"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + menace + « setup » + chemin + anticiper + temps
+Combat des PNJ, danger, préparation, chemins : durée d'anticipation
 
 - Nom complet : `fCombatThreatSetupPathAnticipateTime`
 - Valeur dans le jeu : **0.5**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Chemins des PNJ : poids + de + « orientation » + pourcentage + vers + « ties »"
+role: "Chemins des PNJ : direction de poids avant « Ties », en pourcentage"
 valeur: "0.5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+816AC70"
@@ -11,7 +11,7 @@ categorie: "Déplacement des PNJ"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - Déplacement des PNJ]]
 
-Chemins des PNJ : poids + de + « orientation » + pourcentage + vers + « ties »
+Chemins des PNJ : direction de poids avant « Ties », en pourcentage
 
 - Nom complet : `fWeightOfOrientationPercentageToTies:Pathfinding`
 - Valeur dans le jeu : **0.5**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + visée + dernier + connu + lieu + temps + limite"
+role: "Combat des PNJ, visée, lieu la dernière fois déjà vue : limite de durée"
 valeur: "10"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8007B60"
@@ -11,7 +11,7 @@ categorie: "Combat"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Combat]]
 
-combat + visée + dernier + connu + lieu + temps + limite
+Combat des PNJ, visée, lieu la dernière fois déjà vue : limite de durée
 
 - Nom complet : `fCombatAimLastKnownLocationTimeLimit`
 - Valeur dans le jeu : **10**

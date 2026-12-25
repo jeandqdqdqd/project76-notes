@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "épique + butin + maximum + joueur + niveau + multiplicateur"
+role: "Rare, butin, PC : multiplicateur de niveau maximum"
 valeur: "1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FD68D0"
@@ -11,7 +11,7 @@ categorie: "Fabrication et objets"
 
 Système : [[Inventaire et objets]] · Catégorie : [[Réglages - Fabrication et objets]]
 
-épique + butin + maximum + joueur + niveau + multiplicateur
+Rare, butin, PC : multiplicateur de niveau maximum
 
 - Nom complet : `fEpicLootMaxPCLevelMult`
 - Valeur dans le jeu : **1**

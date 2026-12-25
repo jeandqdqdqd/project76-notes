@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + couverture + attaque + lieu + non valable + angle + décalage"
+role: "Combat des PNJ, à couvert, attaque, lieu, refus : décalage d'angle"
 valeur: "10"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8006560"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + couverture + attaque + lieu + non valable + angle + décalage
+Combat des PNJ, à couvert, attaque, lieu, refus : décalage d'angle
 
 - Nom complet : `fCombatCoverAttackLocationInvalidAngleOffset`
 - Valeur dans le jeu : **10**

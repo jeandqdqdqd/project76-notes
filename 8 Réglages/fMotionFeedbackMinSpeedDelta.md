@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Animation : mouvement + retour + minimum + vitesse + écart"
+role: "Animation, déplacement, retour : écart de vitesse minimum"
 valeur: "25"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+805D1C0"
@@ -11,7 +11,7 @@ categorie: "Animation et physique"
 
 Système : [[Animation et physique]] · Catégorie : [[Réglages - Animation et physique]]
 
-Animation : mouvement + retour + minimum + vitesse + écart
+Animation, déplacement, retour : écart de vitesse minimum
 
 - Nom complet : `fMotionFeedbackMinSpeedDelta:Animation`
 - Valeur dans le jeu : **25**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "valeur du personnage + charisme + base + moyen"
+role: "Statistiques calculées : le charisme de base moyen"
 valeur: "-50"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFC2C8"
@@ -11,7 +11,7 @@ categorie: "Joueur"
 
 Système : [[Joueur]] · Catégorie : [[Réglages - Joueur]]
 
-valeur du personnage + charisme + base + moyen
+Statistiques calculées : le charisme de base moyen
 
 - Nom complet : `fAVDCharismaBaseMedium`
 - Valeur dans le jeu : **-50**

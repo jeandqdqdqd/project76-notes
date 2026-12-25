@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Commandes : L + « thumb » + zone morte + maximum"
+role: "Commandes : zone morte maximum des vignettes (L)"
 valeur: "0.94"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80FE7A0"
@@ -11,7 +11,7 @@ categorie: "Commandes"
 
 Système : [[Joueur]] · Catégorie : [[Réglages - Commandes]]
 
-Commandes : L + « thumb » + zone morte + maximum
+Commandes : zone morte maximum des vignettes (L)
 
 - Nom complet : `fLThumbDeadzoneMax:Controls`
 - Valeur dans le jeu : **0.94**

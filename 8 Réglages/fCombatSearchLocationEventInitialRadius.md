@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + recherche + lieu + événement + initial + rayon"
+role: "Combat des PNJ, recherche de la cible, lieu : rayon au départ des événements"
 valeur: "256"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8009EA0"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + recherche + lieu + événement + initial + rayon
+Combat des PNJ, recherche de la cible, lieu : rayon au départ des événements
 
 - Nom complet : `fCombatSearchLocationEventInitialRadius`
 - Valeur dans le jeu : **256**

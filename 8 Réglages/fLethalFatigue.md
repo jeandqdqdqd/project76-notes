@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "« lethal » + « fatigue »"
+role: "La fatigue mortelle"
 valeur: "100"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8019CB0"
@@ -11,7 +11,7 @@ categorie: "Autres"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Autres]]
 
-« lethal » + « fatigue »
+La fatigue mortelle
 
 - Nom complet : `fLethalFatigue`
 - Valeur dans le jeu : **100**

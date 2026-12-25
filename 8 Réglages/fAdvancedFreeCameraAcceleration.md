@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Caméra : « advanced » + libre + caméra + accélération"
+role: "Caméra, libre avancé : accélération de la caméra"
 valeur: "0.1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8065C50"
@@ -11,7 +11,7 @@ categorie: "Caméra"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Caméra]]
 
-Caméra : « advanced » + libre + caméra + accélération
+Caméra, libre avancé : accélération de la caméra
 
 - Nom complet : `fAdvancedFreeCameraAcceleration:Camera`
 - Valeur dans le jeu : **0.1**

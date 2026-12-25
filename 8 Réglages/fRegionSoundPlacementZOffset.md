@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Son : région + son + placement + Z + décalage"
+role: "Son, zone, sons : décalage de construction, axe Z"
 valeur: "256"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+804BC30"
@@ -11,7 +11,7 @@ categorie: "Son et voix"
 
 Système : [[Son et voix]] · Catégorie : [[Réglages - Son et voix]]
 
-Son : région + son + placement + Z + décalage
+Son, zone, sons : décalage de construction, axe Z
 
 - Nom complet : `fRegionSoundPlacementZOffset:Audio`
 - Valeur dans le jeu : **256**

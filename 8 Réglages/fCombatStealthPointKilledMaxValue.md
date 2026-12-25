@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + discrétion + point + tué + maximum + valeur"
+role: "Combat des PNJ, discrétion, points : valeur maximum de mise à mort"
 valeur: "50"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8009400"
@@ -11,7 +11,7 @@ categorie: "Combat"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Combat]]
 
-combat + discrétion + point + tué + maximum + valeur
+Combat des PNJ, discrétion, points : valeur maximum de mise à mort
 
 - Nom complet : `fCombatStealthPointKilledMaxValue`
 - Valeur dans le jeu : **50**

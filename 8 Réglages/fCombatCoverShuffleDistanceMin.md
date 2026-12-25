@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + couverture + mélange + distance + minimum"
+role: "Combat des PNJ, à couvert : distance minimum de mélange"
 valeur: "2"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80066A0"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + couverture + mélange + distance + minimum
+Combat des PNJ, à couvert : distance minimum de mélange
 
 - Nom complet : `fCombatCoverShuffleDistanceMin`
 - Valeur dans le jeu : **2**

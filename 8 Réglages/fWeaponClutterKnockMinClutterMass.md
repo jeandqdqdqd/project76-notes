@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "arme + petits objets + projection + minimum + masse"
+role: "Armes, objets destructibles : masse minimum de déséquilibre"
 valeur: "15"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8011750"
@@ -11,7 +11,7 @@ categorie: "Armes"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armes]]
 
-arme + petits objets + projection + minimum + masse
+Armes, objets destructibles : masse minimum de déséquilibre
 
 - Nom complet : `fWeaponClutterKnockMinClutterMass`
 - Valeur dans le jeu : **15**

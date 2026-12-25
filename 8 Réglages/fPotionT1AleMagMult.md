@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "potion + T + 1 + « ale » + chargeur + multiplicateur"
+role: "Chems, « Ale » : multiplicateur d'intensité (n° 1) (T)"
 valeur: "-0.01"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8018430"
@@ -11,7 +11,7 @@ categorie: "Magie, chimie et effets"
 
 Système : [[Perks, magie et effets]] · Catégorie : [[Réglages - Magie, chimie et effets]]
 
-potion + T + 1 + « ale » + chargeur + multiplicateur
+Chems, « Ale » : multiplicateur d'intensité (n° 1) (T)
 
 - Nom complet : `fPotionT1AleMagMult`
 - Valeur dans le jeu : **-0.01**

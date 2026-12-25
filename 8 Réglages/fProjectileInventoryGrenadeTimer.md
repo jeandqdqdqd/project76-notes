@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "projectile + inventaire + grenade + minuteur"
+role: "Projectiles, inventaire : minuteur des grenades"
 valeur: "2"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80115B0"
@@ -11,7 +11,7 @@ categorie: "Armes"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armes]]
 
-projectile + inventaire + grenade + minuteur
+Projectiles, inventaire : minuteur des grenades
 
 - Nom complet : `fProjectileInventoryGrenadeTimer`
 - Valeur dans le jeu : **2**

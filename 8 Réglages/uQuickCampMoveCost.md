@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "rapide + C.A.M.P. + déplacer + coût"
+role: "C.A.M.P. rapide : prix de déplacement"
 valeur: "0"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+8027760"
@@ -11,7 +11,7 @@ categorie: "Atelier et CAMP"
 
 Système : [[CAMP et atelier]] · Catégorie : [[Réglages - Atelier et CAMP]]
 
-rapide + C.A.M.P. + déplacer + coût
+C.A.M.P. rapide : prix de déplacement
 
 - Nom complet : `uQuickCampMoveCost`
 - Valeur dans le jeu : **0**

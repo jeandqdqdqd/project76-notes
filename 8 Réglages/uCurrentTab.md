@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Personnages : actuel + onglet"
+role: "Personnages : les pages en cours"
 valeur: "0"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+803CF40"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-Personnages : actuel + onglet
+Personnages : les pages en cours
 
 - Nom complet : `uCurrentTab:Actors`
 - Valeur dans le jeu : **0**

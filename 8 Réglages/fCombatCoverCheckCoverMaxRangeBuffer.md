@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + couverture + vérification + maximum + portée + mémoire tampon"
+role: "Combat des PNJ, à couvert, vérification : réserve maximum de portée"
 valeur: "384"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8004EE0"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + couverture + vérification + maximum + portée + mémoire tampon
+Combat des PNJ, à couvert, vérification : réserve maximum de portée
 
 - Nom complet : `fCombatCoverCheckCoverMaxRangeBuffer`
 - Valeur dans le jeu : **384**

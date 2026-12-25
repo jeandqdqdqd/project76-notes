@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + musique + joueur + « targeted » + menace + rapport"
+role: "Musique de combat, joueur, cible : coefficient de la menace"
 valeur: "15"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+800FDF0"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + musique + joueur + « targeted » + menace + rapport
+Musique de combat, joueur, cible : coefficient de la menace
 
 - Nom complet : `fCombatMusicPlayerTargetedThreatRatio`
 - Valeur dans le jeu : **15**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Atelier : atelier + « logic » + « gate » + « loop » + « failsafe »"
+role: "Atelier, logique, porte, répétition : échec"
 valeur: "100"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+7FDAC60"
@@ -11,7 +11,7 @@ categorie: "Atelier et CAMP"
 
 Système : [[CAMP et atelier]] · Catégorie : [[Réglages - Atelier et CAMP]]
 
-Atelier : atelier + « logic » + « gate » + « loop » + « failsafe »
+Atelier, logique, porte, répétition : échec
 
 - Nom complet : `uWorkshopLogicGateLoopFailsafe:Workshop`
 - Valeur dans le jeu : **100**

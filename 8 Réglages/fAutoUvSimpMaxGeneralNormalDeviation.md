@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "EnlightenExport : automatique + « uv » + « simp » + maximum + « general » + normal + « deviation »"
+role: "EnlightenExport : écart simplifiée normal maximum en général de l'image collée sur le modèle automatique"
 valeur: "78"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8170D60"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-EnlightenExport : automatique + « uv » + « simp » + maximum + « general » + normal + « deviation »
+EnlightenExport : écart simplifiée normal maximum en général de l'image collée sur le modèle automatique
 
 - Nom complet : `fAutoUvSimpMaxGeneralNormalDeviation:EnlightenExport`
 - Valeur dans le jeu : **78**

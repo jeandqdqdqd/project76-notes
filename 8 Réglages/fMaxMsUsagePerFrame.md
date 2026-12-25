@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Budget de construction : maximum + millisecondes + usage + par + image"
+role: "Budget de construction, par image : utilisation maximum, en millisecondes"
 valeur: "28"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FD9738"
@@ -11,7 +11,7 @@ categorie: "Atelier et CAMP"
 
 Système : [[CAMP et atelier]] · Catégorie : [[Réglages - Atelier et CAMP]]
 
-Budget de construction : maximum + millisecondes + usage + par + image
+Budget de construction, par image : utilisation maximum, en millisecondes
 
 - Nom complet : `fMaxMsUsagePerFrame:BudgetCaps`
 - Valeur dans le jeu : **28**

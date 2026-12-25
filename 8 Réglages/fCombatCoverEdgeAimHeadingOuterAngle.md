@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + couverture + bord + visée + cap + extérieur + angle"
+role: "Combat des PNJ, à couvert, bord, visée, direction : angle côté extérieur"
 valeur: "60"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80050C0"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + couverture + bord + visée + cap + extérieur + angle
+Combat des PNJ, à couvert, bord, visée, direction : angle côté extérieur
 
 - Nom complet : `fCombatCoverEdgeAimHeadingOuterAngle`
 - Valeur dans le jeu : **60**

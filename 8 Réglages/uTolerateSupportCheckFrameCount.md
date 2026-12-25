@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Mouvement en réseau : « tolerate » + « support » + vérification + image + nombre"
+role: "Mouvement en réseau, « Tolerate », prise en charge, vérification : nombre des images"
 valeur: "20"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+8037958"
@@ -12,7 +12,7 @@ serveur: "Oui"
 
 Système : [[Réseau et serveur]] · Catégorie : [[Réglages - Réseau et serveur]]
 
-Mouvement en réseau : « tolerate » + « support » + vérification + image + nombre
+Mouvement en réseau, « Tolerate », prise en charge, vérification : nombre des images
 
 - Nom complet : `uTolerateSupportCheckFrameCount:NetworkMotion`
 - Valeur dans le jeu : **20**

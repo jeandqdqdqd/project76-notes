@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + cible + choix + idéal + portée + décalage"
+role: "Combat des PNJ, choix de la cible : décalage de portée idéale"
 valeur: "384"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+800B700"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + cible + choix + idéal + portée + décalage
+Combat des PNJ, choix de la cible : décalage de portée idéale
 
 - Nom complet : `fCombatTargetSelectorOptimalRangeOffset`
 - Valeur dans le jeu : **384**

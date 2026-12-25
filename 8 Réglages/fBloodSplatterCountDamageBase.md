@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "sang + éclaboussure + nombre + dégâts + base"
+role: "Sang sur l'écran : dégâts de base de nombre"
 valeur: "0"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8012190"
@@ -11,7 +11,7 @@ categorie: "Armure et dégâts"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armure et dégâts]]
 
-sang + éclaboussure + nombre + dégâts + base
+Sang sur l'écran : dégâts de base de nombre
 
 - Nom complet : `fBloodSplatterCountDamageBase`
 - Valeur dans le jeu : **0**

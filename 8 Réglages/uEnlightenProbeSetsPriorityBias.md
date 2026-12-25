@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Éclairage : éclairage (Enlighten) + sonde + définir + priorité + biais"
+role: "Éclairage, lumière indirecte, points de lumière, groupe : petit décalage de priorité"
 valeur: "1"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+816E358"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Éclairage : éclairage (Enlighten) + sonde + définir + priorité + biais
+Éclairage, lumière indirecte, points de lumière, groupe : petit décalage de priorité
 
 - Nom complet : `uEnlightenProbeSetsPriorityBias:Enlighten`
 - Valeur dans le jeu : **1**

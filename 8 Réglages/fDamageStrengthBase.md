@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "dégâts + force + base"
+role: "Force de base de dégâts"
 valeur: "1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8012650"
@@ -11,7 +11,7 @@ categorie: "Armure et dégâts"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armure et dégâts]]
 
-dégâts + force + base
+Force de base de dégâts
 
 - Nom complet : `fDamageStrengthBase`
 - Valeur dans le jeu : **1**

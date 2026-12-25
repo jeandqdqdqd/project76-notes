@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "discrétion + visuel + couverture + modification"
+role: "Discrétion, visibilité : correction à couvert"
 valeur: "0.5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFB128"
@@ -11,7 +11,7 @@ categorie: "Discrétion et détection"
 
 Système : [[Discrétion]] · Catégorie : [[Réglages - Discrétion et détection]]
 
-discrétion + visuel + couverture + modification
+Discrétion, visibilité : correction à couvert
 
 - Nom complet : `fSneakVisualCoverMod`
 - Valeur dans le jeu : **0.5**

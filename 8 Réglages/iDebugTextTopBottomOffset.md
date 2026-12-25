@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Affichage : test/débogage + texte + haut + « bottom » + décalage"
+role: "Affichage, tests, texte, du haut : décalage du bas"
 valeur: "20"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+8039B00"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Affichage : test/débogage + texte + haut + « bottom » + décalage
+Affichage, tests, texte, du haut : décalage du bas
 
 - Nom complet : `iDebugTextTopBottomOffset:Display`
 - Valeur dans le jeu : **20**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + inventaire + « equipment » + minimum + score + multiplicateur"
+role: "Combat des PNJ, choix de l'équipement : multiplicateur de note minimum"
 valeur: "0.1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80085C0"
@@ -11,7 +11,7 @@ categorie: "Combat"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Combat]]
 
-combat + inventaire + « equipment » + minimum + score + multiplicateur
+Combat des PNJ, choix de l'équipement : multiplicateur de note minimum
 
 - Nom complet : `fCombatInventoryEquipmentMinScoreMult`
 - Valeur dans le jeu : **0.1**

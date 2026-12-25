@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Chemins des PNJ : maximum + proche/fermer + point + distance + recherche + coût + échelle"
+role: "Chemins des PNJ, de près, points, distance, recherche : échelle maximum de prix"
 valeur: "4"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8031390"
@@ -11,7 +11,7 @@ categorie: "Déplacement des PNJ"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - Déplacement des PNJ]]
 
-Chemins des PNJ : maximum + proche/fermer + point + distance + recherche + coût + échelle
+Chemins des PNJ, de près, points, distance, recherche : échelle maximum de prix
 
 - Nom complet : `fMaxClosePointDistanceSearchCostScale:Pathing`
 - Valeur dans le jeu : **4**

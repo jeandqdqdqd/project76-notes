@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "IA + spectateur + menace + distance + explosion"
+role: "PNJ, mode spectateur, explosions : distance de la menace"
 valeur: "512"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFD508"
@@ -11,7 +11,7 @@ categorie: "Modes de jeu"
 
 Système : [[Événements et modes de jeu]] · Catégorie : [[Réglages - Modes de jeu]]
 
-IA + spectateur + menace + distance + explosion
+PNJ, mode spectateur, explosions : distance de la menace
 
 - Nom complet : `fAISpectatorThreatDistExplosion`
 - Valeur dans le jeu : **512**

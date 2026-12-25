@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + idéal + actif + portée + personnage + décalage"
+role: "Combat des PNJ, activation idéale, portée : décalage des personnages"
 valeur: "128"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8002F40"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + idéal + actif + portée + personnage + décalage
+Combat des PNJ, activation idéale, portée : décalage des personnages
 
 - Nom complet : `fCombatOptimalActiveRangeActorOffset`
 - Valeur dans le jeu : **128**

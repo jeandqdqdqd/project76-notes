@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Animation : visage + animation + « cutoff » + distance + « floor »"
+role: "Animation, visage, animations, sol : distance de coupure"
 valeur: "250"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80F4EB8"
@@ -11,7 +11,7 @@ categorie: "Animation et physique"
 
 Système : [[Animation et physique]] · Catégorie : [[Réglages - Animation et physique]]
 
-Animation : visage + animation + « cutoff » + distance + « floor »
+Animation, visage, animations, sol : distance de coupure
 
 - Nom complet : `fFaceAnimCutoffDistFloor:Animation`
 - Valeur dans le jeu : **250**

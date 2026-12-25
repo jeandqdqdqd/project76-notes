@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Affichage : « sao » + « temporal » + échelle"
+role: "Affichage : échelle temporaire de l'ombre douce"
 valeur: "50"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8171190"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Affichage : « sao » + « temporal » + échelle
+Affichage : échelle temporaire de l'ombre douce
 
 - Nom complet : `fSAOTemporalScale:Display`
 - Valeur dans le jeu : **50**

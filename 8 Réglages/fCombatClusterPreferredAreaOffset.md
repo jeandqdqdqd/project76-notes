@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + groupe + préféré + zone + décalage"
+role: "Combat des PNJ, groupe : décalage de la zone voulue"
 valeur: "64"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8000CE0"
@@ -11,7 +11,7 @@ categorie: "Combat"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Combat]]
 
-combat + groupe + préféré + zone + décalage
+Combat des PNJ, groupe : décalage de la zone voulue
 
 - Nom complet : `fCombatClusterPreferredAreaOffset`
 - Valeur dans le jeu : **64**

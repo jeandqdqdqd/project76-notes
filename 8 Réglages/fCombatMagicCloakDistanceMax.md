@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + magie/effets + « cloak » + distance + maximum"
+role: "Combat des PNJ, effets magiques : distance maximum de l'invisibilité"
 valeur: "384"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80077E0"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + magie/effets + « cloak » + distance + maximum
+Combat des PNJ, effets magiques : distance maximum de l'invisibilité
 
 - Nom complet : `fCombatMagicCloakDistanceMax`
 - Valeur dans le jeu : **384**

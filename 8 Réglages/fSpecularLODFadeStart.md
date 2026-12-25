@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "LightingShader : « specular » + détail à distance + fondu + début"
+role: "LightingShader, reflets brillants, début : atténuation de détail au loin"
 valeur: "0.09"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8171950"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-LightingShader : « specular » + détail à distance + fondu + début
+LightingShader, reflets brillants, début : atténuation de détail au loin
 
 - Nom complet : `fSpecularLODFadeStart:LightingShader`
 - Valeur dans le jeu : **0.09**

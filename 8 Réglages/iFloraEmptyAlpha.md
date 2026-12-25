@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "« flora » + « empty » + transparence"
+role: "Opacité vide de la végétation"
 valeur: "160"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+7FD6A40"
@@ -11,7 +11,7 @@ categorie: "Autres"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Autres]]
 
-« flora » + « empty » + transparence
+Opacité vide de la végétation
 
 - Nom complet : `iFloraEmptyAlpha`
 - Valeur dans le jeu : **160**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Caméra : « thumbstick » + zoom + vitesse"
+role: "Caméra, manette : vitesse du zoom"
 valeur: "0.05"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8066668"
@@ -11,7 +11,7 @@ categorie: "Caméra"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Caméra]]
 
-Caméra : « thumbstick » + zoom + vitesse
+Caméra, manette : vitesse du zoom
 
 - Nom complet : `fThumbstickZoomSpeed:Camera`
 - Valeur dans le jeu : **0.05**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Caméra : par défaut + « tether » + « origin » + décalage"
+role: "Caméra, distance d'attache : décalage par défaut de l'origine"
 valeur: "0"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8065CB0"
@@ -11,7 +11,7 @@ categorie: "Caméra"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Caméra]]
 
-Caméra : par défaut + « tether » + « origin » + décalage
+Caméra, distance d'attache : décalage par défaut de l'origine
 
 - Nom complet : `fDefaultTetherOriginOffset:Camera`
 - Valeur dans le jeu : **0**

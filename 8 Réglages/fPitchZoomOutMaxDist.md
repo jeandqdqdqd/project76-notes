@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Caméra : inclinaison/hauteur du son + zoom + sortie + maximum + distance"
+role: "Caméra, inclinaison, zoom : distance maximum en sortie"
 valeur: "100"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8066828"
@@ -11,7 +11,7 @@ categorie: "Caméra"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Caméra]]
 
-Caméra : inclinaison/hauteur du son + zoom + sortie + maximum + distance
+Caméra, inclinaison, zoom : distance maximum en sortie
 
 - Nom complet : `fPitchZoomOutMaxDist:Camera`
 - Valeur dans le jeu : **100**

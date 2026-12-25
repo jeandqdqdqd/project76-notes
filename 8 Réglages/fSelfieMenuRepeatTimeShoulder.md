@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Interface : selfie + menu + répétition + temps + épaule"
+role: "Interface, mode photo, menus, épaule : durée de répétition"
 valeur: "0.5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80489B8"
@@ -11,7 +11,7 @@ categorie: "Interface et Pip-Boy"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Réglages - Interface et Pip-Boy]]
 
-Interface : selfie + menu + répétition + temps + épaule
+Interface, mode photo, menus, épaule : durée de répétition
 
 - Nom complet : `fSelfieMenuRepeatTimeShoulder:Interface`
 - Valeur dans le jeu : **0.5**

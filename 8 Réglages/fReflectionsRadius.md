@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Affichage : reflets + rayon"
+role: "Affichage : rayon des reflets"
 valeur: "0.95"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8174D40"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Affichage : reflets + rayon
+Affichage : rayon des reflets
 
 - Nom complet : `fReflectionsRadius:Display`
 - Valeur dans le jeu : **0.95**

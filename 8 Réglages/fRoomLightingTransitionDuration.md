@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "« room » + éclairage + transition + durée"
+role: "Pièce, lumière : durée de transition"
 valeur: "3"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFA170"
@@ -11,7 +11,7 @@ categorie: "Autres"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Autres]]
 
-« room » + éclairage + transition + durée
+Pièce, lumière : durée de transition
 
 - Nom complet : `fRoomLightingTransitionDuration`
 - Valeur dans le jeu : **3**

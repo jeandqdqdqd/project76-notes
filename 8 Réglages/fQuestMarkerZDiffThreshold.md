@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "quête + marqueur + Z + différence + seuil"
+role: "Quêtes, repères : seuil d'écart, axe Z"
 valeur: "240"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80213A0"
@@ -11,7 +11,7 @@ categorie: "Dialogues et quêtes"
 
 Système : [[Quêtes et dialogues]] · Catégorie : [[Réglages - Dialogues et quêtes]]
 
-quête + marqueur + Z + différence + seuil
+Quêtes, repères : seuil d'écart, axe Z
 
 - Nom complet : `fQuestMarkerZDiffThreshold`
 - Valeur dans le jeu : **240**

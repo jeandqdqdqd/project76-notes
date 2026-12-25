@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "« daytime » + couleur + « extension »"
+role: "Extension : couleur de la journée"
 valeur: "2"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FF9E80"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-« daytime » + couleur + « extension »
+Extension : couleur de la journée
 
 - Nom complet : `fDaytimeColorExtension`
 - Valeur dans le jeu : **2**

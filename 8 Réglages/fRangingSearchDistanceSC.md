@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "recherche de distance + recherche + distance + « sc »"
+role: "Portée, « SC » : distance de recherche"
 valeur: "760"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FCDA48"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-recherche de distance + recherche + distance + « sc »
+Portée, « SC » : distance de recherche
 
 - Nom complet : `fRangingSearchDistanceSC`
 - Valeur dans le jeu : **760**

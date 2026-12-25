@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Affichage : Pip-Boy + écran + « refraction » + force"
+role: "Affichage, Pip-Boy, écran : force des reflets"
 valeur: "0.07"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8171670"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Affichage : Pip-Boy + écran + « refraction » + force
+Affichage, Pip-Boy, écran : force des reflets
 
 - Nom complet : `fPipboyScreenRefractionStrength:Display`
 - Valeur dans le jeu : **0.07**

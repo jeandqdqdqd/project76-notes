@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "téléportation + porte + activer + joueur + « busy » + minuteur"
+role: "Voyage rapide, portes, activation : minuteur occupée du joueur"
 valeur: "7"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFD908"
@@ -11,7 +11,7 @@ categorie: "Joueur"
 
 Système : [[Joueur]] · Catégorie : [[Réglages - Joueur]]
 
-téléportation + porte + activer + joueur + « busy » + minuteur
+Voyage rapide, portes, activation : minuteur occupée du joueur
 
 - Nom complet : `fTeleportDoorActivatePlayerBusyTimer`
 - Valeur dans le jeu : **7**

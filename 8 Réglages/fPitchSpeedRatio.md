@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Commandes : inclinaison/hauteur du son + vitesse + rapport"
+role: "Commandes, inclinaison : coefficient de vitesse"
 valeur: "0.5625"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+805E1E8"
@@ -11,7 +11,7 @@ categorie: "Commandes"
 
 Système : [[Joueur]] · Catégorie : [[Réglages - Commandes]]
 
-Commandes : inclinaison/hauteur du son + vitesse + rapport
+Commandes, inclinaison : coefficient de vitesse
 
 - Nom complet : `fPitchSpeedRatio:Controls`
 - Valeur dans le jeu : **0.5625**

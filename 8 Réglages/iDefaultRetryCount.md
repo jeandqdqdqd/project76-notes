@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Chemins des PNJ : par défaut + réessayer + nombre"
+role: "Chemins des PNJ : nombre par défaut d'essais"
 valeur: "3"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+816CE40"
@@ -11,7 +11,7 @@ categorie: "Déplacement des PNJ"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - Déplacement des PNJ]]
 
-Chemins des PNJ : par défaut + réessayer + nombre
+Chemins des PNJ : nombre par défaut d'essais
 
 - Nom complet : `iDefaultRetryCount:Pathfinding`
 - Valeur dans le jeu : **3**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Plateforme : ami + gestionnaire + nombre + « retries »"
+role: "Plateforme, alliés, essais : nombre de la gestion"
 valeur: "5"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+806BC10"
@@ -11,7 +11,7 @@ categorie: "Réseau et serveur"
 
 Système : [[Réseau et serveur]] · Catégorie : [[Réglages - Réseau et serveur]]
 
-Plateforme : ami + gestionnaire + nombre + « retries »
+Plateforme, alliés, essais : nombre de la gestion
 
 - Nom complet : `uFriendManagerNumRetries:Platform`
 - Valeur dans le jeu : **5**

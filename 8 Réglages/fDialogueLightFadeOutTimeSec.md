@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "dialogue + lumière/léger + fondu + sortie + temps + secondes"
+role: "Dialogues, lumière : durée de disparition progressive, en secondes"
 valeur: "1.5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8035558"
@@ -11,7 +11,7 @@ categorie: "Dialogues et quêtes"
 
 Système : [[Quêtes et dialogues]] · Catégorie : [[Réglages - Dialogues et quêtes]]
 
-dialogue + lumière/léger + fondu + sortie + temps + secondes
+Dialogues, lumière : durée de disparition progressive, en secondes
 
 - Nom complet : `fDialogueLightFadeOutTimeSec`
 - Valeur dans le jeu : **1.5**

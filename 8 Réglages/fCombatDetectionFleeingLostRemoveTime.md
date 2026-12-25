@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + détection + « fleeing » + perdu + retirer + temps"
+role: "Combat des PNJ, détection, fuite, perte : durée de suppression"
 valeur: "30"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8009660"
@@ -11,7 +11,7 @@ categorie: "Combat"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Combat]]
 
-combat + détection + « fleeing » + perdu + retirer + temps
+Combat des PNJ, détection, fuite, perte : durée de suppression
 
 - Nom complet : `fCombatDetectionFleeingLostRemoveTime`
 - Valeur dans le jeu : **30**

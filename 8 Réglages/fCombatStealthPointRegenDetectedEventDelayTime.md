@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + discrétion + point + régénération + « detected » + événement + délai + temps"
+role: "Combat des PNJ, discrétion, points, récupération, détection, événements : durée de délai"
 valeur: "12.5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8009460"
@@ -11,7 +11,7 @@ categorie: "Combat"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Combat]]
 
-combat + discrétion + point + régénération + « detected » + événement + délai + temps
+Combat des PNJ, discrétion, points, récupération, détection, événements : durée de délai
 
 - Nom complet : `fCombatStealthPointRegenDetectedEventDelayTime`
 - Valeur dans le jeu : **12.5**

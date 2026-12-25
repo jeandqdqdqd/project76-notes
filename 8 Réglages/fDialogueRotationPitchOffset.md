@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Dialogue : dialogue + rotation + inclinaison/hauteur du son + décalage"
+role: "Dialogues, rotation : décalage d'inclinaison"
 valeur: "0.2"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+805DD68"
@@ -11,7 +11,7 @@ categorie: "Dialogues et quêtes"
 
 Système : [[Quêtes et dialogues]] · Catégorie : [[Réglages - Dialogues et quêtes]]
 
-Dialogue : dialogue + rotation + inclinaison/hauteur du son + décalage
+Dialogues, rotation : décalage d'inclinaison
 
 - Nom complet : `fDialogueRotationPitchOffset:Dialogue`
 - Valeur dans le jeu : **0.2**

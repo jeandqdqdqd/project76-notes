@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + acquisition + armure + trouver + batterie + distance"
+role: "Combat des PNJ, acquisition, armure, recherche : distance de la batterie"
 valeur: "384"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+800B1E0"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + acquisition + armure + trouver + batterie + distance
+Combat des PNJ, acquisition, armure, recherche : distance de la batterie
 
 - Nom complet : `fCombatAcquireArmorFindBatteryDistance`
 - Valeur dans le jeu : **384**

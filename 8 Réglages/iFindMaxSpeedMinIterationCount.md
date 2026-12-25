@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Chemins des PNJ : trouver + maximum + vitesse + minimum + « iteration » + nombre"
+role: "Chemins des PNJ, recherche, vitesse : nombre maximum minimum d'étape"
 valeur: "10"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+8169E88"
@@ -11,7 +11,7 @@ categorie: "Déplacement des PNJ"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - Déplacement des PNJ]]
 
-Chemins des PNJ : trouver + maximum + vitesse + minimum + « iteration » + nombre
+Chemins des PNJ, recherche, vitesse : nombre maximum minimum d'étape
 
 - Nom complet : `iFindMaxSpeedMinIterationCount:Pathfinding`
 - Valeur dans le jeu : **10**

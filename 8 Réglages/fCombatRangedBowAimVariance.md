@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + à distance + arc + visée + variation"
+role: "Combat des PNJ, à distance, flèches : écart de visée"
 valeur: "0.9"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80023C0"
@@ -11,7 +11,7 @@ categorie: "Armes"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armes]]
 
-combat + à distance + arc + visée + variation
+Combat des PNJ, à distance, flèches : écart de visée
 
 - Nom complet : `fCombatRangedBowAimVariance`
 - Valeur dans le jeu : **0.9**

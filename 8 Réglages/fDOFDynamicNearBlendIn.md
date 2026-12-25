@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Affichage : flou d'arrière-plan + dynamique + proche + mélange + dans"
+role: "Affichage, flou de profondeur, de près dynamique : transition"
 valeur: "0.8"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8172F00"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Affichage : flou d'arrière-plan + dynamique + proche + mélange + dans
+Affichage, flou de profondeur, de près dynamique : transition
 
 - Nom complet : `fDOFDynamicNearBlendIn:Display`
 - Valeur dans le jeu : **0.8**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + couverture + attaque + arrêt + attente + temps + pourcentage"
+role: "Combat des PNJ, à couvert, attaque, fin : durée d'attente, en pourcentage"
 valeur: "0.5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80058E0"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + couverture + attaque + arrêt + attente + temps + pourcentage
+Combat des PNJ, à couvert, attaque, fin : durée d'attente, en pourcentage
 
 - Nom complet : `fCombatCoverAttackStopWaitTimePercent`
 - Valeur dans le jeu : **0.5**

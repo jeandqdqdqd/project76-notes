@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "meuble + marqueur + angle + tolérance"
+role: "Meubles, repères : marge d'erreur d'angle"
 valeur: "10"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFE868"
@@ -11,7 +11,7 @@ categorie: "Interface et Pip-Boy"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Réglages - Interface et Pip-Boy]]
 
-meuble + marqueur + angle + tolérance
+Meubles, repères : marge d'erreur d'angle
 
 - Nom complet : `fFurnitureMarkerAngleTolerance`
 - Valeur dans le jeu : **10**

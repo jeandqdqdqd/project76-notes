@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Affichage : Pip-Boy + écran + verre + profondeur + armure assistée"
+role: "Affichage, Pip-Boy, écran, armure assistée : profondeur du verre"
 valeur: "0"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8171610"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Affichage : Pip-Boy + écran + verre + profondeur + armure assistée
+Affichage, Pip-Boy, écran, armure assistée : profondeur du verre
 
 - Nom complet : `fPipboyScreenGlassDepth_PowerArmor:Display`
 - Valeur dans le jeu : **0**

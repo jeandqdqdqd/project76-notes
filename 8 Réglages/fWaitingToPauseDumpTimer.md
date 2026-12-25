@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Chemins des PNJ : attente + vers + pause + « dump » + minuteur"
+role: "Chemins des PNJ, attente : minuteur du journal technique avant pause"
 valeur: "300"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8169B00"
@@ -11,7 +11,7 @@ categorie: "Déplacement des PNJ"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - Déplacement des PNJ]]
 
-Chemins des PNJ : attente + vers + pause + « dump » + minuteur
+Chemins des PNJ, attente : minuteur du journal technique avant pause
 
 - Nom complet : `fWaitingToPauseDumpTimer:Pathfinding`
 - Valeur dans le jeu : **300**

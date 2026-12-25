@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Son : collision + son + temps + écart"
+role: "Son, collisions, sons : écart de durée"
 valeur: "100"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+8059240"
@@ -11,7 +11,7 @@ categorie: "Son et voix"
 
 Système : [[Son et voix]] · Catégorie : [[Réglages - Son et voix]]
 
-Son : collision + son + temps + écart
+Son, collisions, sons : écart de durée
 
 - Nom complet : `iCollisionSoundTimeDelta:Audio`
 - Valeur dans le jeu : **100**

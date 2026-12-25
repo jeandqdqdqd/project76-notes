@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + charge + attaque + initial + mise à jour + temps"
+role: "Combat des PNJ, charge, attaque : durée au départ de mise à jour"
 valeur: "0.5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8001080"
@@ -11,7 +11,7 @@ categorie: "Combat"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Combat]]
 
-combat + charge + attaque + initial + mise à jour + temps
+Combat des PNJ, charge, attaque : durée au départ de mise à jour
 
 - Nom complet : `fCombatChargeAttackInitialUpdateTime`
 - Valeur dans le jeu : **0.5**

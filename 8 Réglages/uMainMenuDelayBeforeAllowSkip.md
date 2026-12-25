@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Général : principal + menu + délai + avant + autoriser + passer"
+role: "Général, sans tenir compte : délai du menu principal avant autorisation"
 valeur: "5000"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+8068350"
@@ -11,7 +11,7 @@ categorie: "Interface et Pip-Boy"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Réglages - Interface et Pip-Boy]]
 
-Général : principal + menu + délai + avant + autoriser + passer
+Général, sans tenir compte : délai du menu principal avant autorisation
 
 - Nom complet : `uMainMenuDelayBeforeAllowSkip:General`
 - Valeur dans le jeu : **5000**

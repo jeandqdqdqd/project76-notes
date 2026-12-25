@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + à distance + grenade + « flush » + cible + délai"
+role: "Combat des PNJ, à distance, grenades, vidage : délai de la cible"
 valeur: "15"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8002720"
@@ -11,7 +11,7 @@ categorie: "Armes"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armes]]
 
-combat + à distance + grenade + « flush » + cible + délai
+Combat des PNJ, à distance, grenades, vidage : délai de la cible
 
 - Nom complet : `fCombatRangedGrenadeFlushTargetDelay`
 - Valeur dans le jeu : **15**

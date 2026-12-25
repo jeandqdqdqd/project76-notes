@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Général : images par seconde + limite"
+role: "Général : limite des images par seconde"
 valeur: "0"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+805A540"
@@ -11,7 +11,7 @@ categorie: "Technique et tests"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Technique et tests]]
 
-Général : images par seconde + limite
+Général : limite des images par seconde
 
 - Nom complet : `iFPSClamp:General`
 - Valeur dans le jeu : **0**

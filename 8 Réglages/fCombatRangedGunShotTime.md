@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + à distance + arme à feu + tir + temps"
+role: "Combat des PNJ, arme à feu : durée de tir"
 valeur: "0.1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8001580"
@@ -11,7 +11,7 @@ categorie: "Armes"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armes]]
 
-combat + à distance + arme à feu + tir + temps
+Combat des PNJ, arme à feu : durée de tir
 
 - Nom complet : `fCombatRangedGunShotTime`
 - Valeur dans le jeu : **0.1**

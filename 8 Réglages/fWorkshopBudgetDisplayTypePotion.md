@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "atelier + budget + affichage + type + potion"
+role: "Atelier, budget, chems : type d'affichage"
 valeur: "0"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FDE500"
@@ -11,7 +11,7 @@ categorie: "Atelier et CAMP"
 
 Système : [[CAMP et atelier]] · Catégorie : [[Réglages - Atelier et CAMP]]
 
-atelier + budget + affichage + type + potion
+Atelier, budget, chems : type d'affichage
 
 - Nom complet : `fWorkshopBudgetDisplayTypePotion`
 - Valeur dans le jeu : **0**

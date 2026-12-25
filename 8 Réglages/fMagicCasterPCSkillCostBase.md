@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "magie/effets + lanceur + joueur + compétence + coût + base"
+role: "Effets magiques, lancement, PC : prix de base des compétences"
 valeur: "0.0025"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+801D138"
@@ -11,7 +11,7 @@ categorie: "Magie, chimie et effets"
 
 Système : [[Perks, magie et effets]] · Catégorie : [[Réglages - Magie, chimie et effets]]
 
-magie/effets + lanceur + joueur + compétence + coût + base
+Effets magiques, lancement, PC : prix de base des compétences
 
 - Nom complet : `fMagicCasterPCSkillCostBase`
 - Valeur dans le jeu : **0.0025**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "joueur + dialogue + arme à feu + bas + distance"
+role: "Joueur, dialogues, armes à feu : distance vers le bas"
 valeur: "192"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8013790"
@@ -11,7 +11,7 @@ categorie: "Dialogues et quêtes"
 
 Système : [[Quêtes et dialogues]] · Catégorie : [[Réglages - Dialogues et quêtes]]
 
-joueur + dialogue + arme à feu + bas + distance
+Joueur, dialogues, armes à feu : distance vers le bas
 
 - Nom complet : `fPlayerDialogueGunDownDistance`
 - Valeur dans le jeu : **192**

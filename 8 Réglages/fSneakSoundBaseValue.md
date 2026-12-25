@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "discrétion + son + base + valeur"
+role: "Discrétion : valeur de base des sons"
 valeur: "-20"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFACC8"
@@ -11,7 +11,7 @@ categorie: "Discrétion et détection"
 
 Système : [[Discrétion]] · Catégorie : [[Réglages - Discrétion et détection]]
 
-discrétion + son + base + valeur
+Discrétion : valeur de base des sons
 
 - Nom complet : `fSneakSoundBaseValue`
 - Valeur dans le jeu : **-20**

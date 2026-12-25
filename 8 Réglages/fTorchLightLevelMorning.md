@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "torche + lumière/léger + niveau + « morning »"
+role: "Lampe, journée : niveau de la lumière"
 valeur: "0.6"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8017F30"
@@ -11,7 +11,7 @@ categorie: "Joueur"
 
 Système : [[Joueur]] · Catégorie : [[Réglages - Joueur]]
 
-torche + lumière/léger + niveau + « morning »
+Lampe, journée : niveau de la lumière
 
 - Nom complet : `fTorchLightLevelMorning`
 - Valeur dans le jeu : **0.6**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Affichage : effet + minimum + transparence + test + objet placé"
+role: "Affichage, vérification, objets placés : opacité minimum des effets"
 valeur: "0.0001"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+81730C0"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Affichage : effet + minimum + transparence + test + objet placé
+Affichage, vérification, objets placés : opacité minimum des effets
 
 - Nom complet : `fEffectMinAlphaTestRef:Display`
 - Valeur dans le jeu : **0.0001**

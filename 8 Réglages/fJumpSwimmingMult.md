@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "saut + nage + multiplicateur"
+role: "Saut : multiplicateur de nage"
 valeur: "2"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8017850"
@@ -11,7 +11,7 @@ categorie: "Joueur"
 
 Système : [[Joueur]] · Catégorie : [[Réglages - Joueur]]
 
-saut + nage + multiplicateur
+Saut : multiplicateur de nage
 
 - Nom complet : `fJumpSwimmingMult`
 - Valeur dans le jeu : **2**

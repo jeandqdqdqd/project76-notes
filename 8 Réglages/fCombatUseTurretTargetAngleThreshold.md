@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + utilisation + tourelle + cible + angle + seuil"
+role: "Combat des PNJ, utilisation, tourelles, cible : seuil d'angle"
 valeur: "50"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+800B260"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + utilisation + tourelle + cible + angle + seuil
+Combat des PNJ, utilisation, tourelles, cible : seuil d'angle
 
 - Nom complet : `fCombatUseTurretTargetAngleThreshold`
 - Valeur dans le jeu : **50**

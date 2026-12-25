@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Atelier : atelier + « production » + intervalle + remplacer"
+role: "Atelier, remplacement : rythme de la production"
 valeur: "0"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FDE8C0"
@@ -11,7 +11,7 @@ categorie: "Atelier et CAMP"
 
 Système : [[CAMP et atelier]] · Catégorie : [[Réglages - Atelier et CAMP]]
 
-Atelier : atelier + « production » + intervalle + remplacer
+Atelier, remplacement : rythme de la production
 
 - Nom complet : `fWorkshopProductionIntervalOverride:Workshop`
 - Valeur dans le jeu : **0**

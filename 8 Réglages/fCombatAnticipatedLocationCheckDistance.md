@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + « anticipated » + lieu + vérification + distance"
+role: "Combat des PNJ, anticipation, lieu : distance de vérification"
 valeur: "32"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8000800"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + « anticipated » + lieu + vérification + distance
+Combat des PNJ, anticipation, lieu : distance de vérification
 
 - Nom complet : `fCombatAnticipatedLocationCheckDistance`
 - Valeur dans le jeu : **32**

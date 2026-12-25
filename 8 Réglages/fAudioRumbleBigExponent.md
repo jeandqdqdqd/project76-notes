@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Son : son + vibration + grand + exposant"
+role: "Son : coefficient grand de vibration de manette"
 valeur: "0.5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8033638"
@@ -11,7 +11,7 @@ categorie: "Son et voix"
 
 Système : [[Son et voix]] · Catégorie : [[Réglages - Son et voix]]
 
-Son : son + vibration + grand + exposant
+Son : coefficient grand de vibration de manette
 
 - Nom complet : `fAudioRumbleBigExponent:Audio`
 - Valeur dans le jeu : **0.5**

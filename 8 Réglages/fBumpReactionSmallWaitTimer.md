@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "« bump » + réaction + petit + attente + minuteur"
+role: "Réaction quand on bouscule : minuteur d'attente faible"
 valeur: "1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFEA48"
@@ -11,7 +11,7 @@ categorie: "Autres"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Autres]]
 
-« bump » + réaction + petit + attente + minuteur
+Réaction quand on bouscule : minuteur d'attente faible
 
 - Nom complet : `fBumpReactionSmallWaitTimer`
 - Valeur dans le jeu : **1**

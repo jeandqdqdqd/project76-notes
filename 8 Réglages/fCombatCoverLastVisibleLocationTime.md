@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + couverture + dernier + visible + lieu + temps"
+role: "Combat des PNJ, à couvert, visibilité la dernière fois : durée du lieu"
 valeur: "7.5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8004FC0"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + couverture + dernier + visible + lieu + temps
+Combat des PNJ, à couvert, visibilité la dernière fois : durée du lieu
 
 - Nom complet : `fCombatCoverLastVisibleLocationTime`
 - Valeur dans le jeu : **7.5**

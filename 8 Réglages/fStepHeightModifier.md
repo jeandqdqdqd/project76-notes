@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Physique : pas/étape + hauteur + modificateur"
+role: "Physique, étape : correction de hauteur"
 valeur: "0.5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+81011E0"
@@ -11,7 +11,7 @@ categorie: "Animation et physique"
 
 Système : [[Animation et physique]] · Catégorie : [[Réglages - Animation et physique]]
 
-Physique : pas/étape + hauteur + modificateur
+Physique, étape : correction de hauteur
 
 - Nom complet : `fStepHeightModifier:HAVOK`
 - Valeur dans le jeu : **0.5**

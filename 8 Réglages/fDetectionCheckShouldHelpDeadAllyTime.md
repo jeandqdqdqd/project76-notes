@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "détection + vérification + doit + aide + mort + allié + temps"
+role: "Détection, vérification, conseils demandés, mort : durée des alliés"
 valeur: "5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFB588"
@@ -11,7 +11,7 @@ categorie: "Discrétion et détection"
 
 Système : [[Discrétion]] · Catégorie : [[Réglages - Discrétion et détection]]
 
-détection + vérification + doit + aide + mort + allié + temps
+Détection, vérification, conseils demandés, mort : durée des alliés
 
 - Nom complet : `fDetectionCheckShouldHelpDeadAllyTime`
 - Valeur dans le jeu : **5**

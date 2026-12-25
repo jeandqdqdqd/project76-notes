@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "« autora » + fondu + dans"
+role: "Apparition progressive de « Autora »"
 valeur: "20"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFA1F0"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-« autora » + fondu + dans
+Apparition progressive de « Autora »
 
 - Nom complet : `fAutoraFadeIn`
 - Valeur dans le jeu : **20**

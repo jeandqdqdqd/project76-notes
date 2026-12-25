@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Interface : dégâts + nombre + mise à jour + distance + seuil"
+role: "Interface, dégâts, nombre, mise à jour : seuil de distance"
 valeur: "5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8044AA0"
@@ -11,7 +11,7 @@ categorie: "Interface et Pip-Boy"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Réglages - Interface et Pip-Boy]]
 
-Interface : dégâts + nombre + mise à jour + distance + seuil
+Interface, dégâts, nombre, mise à jour : seuil de distance
 
 - Nom complet : `fDamageNumberUpdateDistanceThreshold:Interface`
 - Valeur dans le jeu : **5**

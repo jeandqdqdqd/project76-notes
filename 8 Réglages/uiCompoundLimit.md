@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Son : I + « compound » + limite"
+role: "Son : limite de l'assemblage"
 valeur: "8"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+80FE200"
@@ -11,7 +11,7 @@ categorie: "Son et voix"
 
 Système : [[Son et voix]] · Catégorie : [[Réglages - Son et voix]]
 
-Son : I + « compound » + limite
+Son : limite de l'assemblage
 
 - Nom complet : `uiCompoundLimit:Audio`
 - Valeur dans le jeu : **8**

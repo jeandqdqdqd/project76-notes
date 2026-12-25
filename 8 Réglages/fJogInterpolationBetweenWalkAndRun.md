@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "« jog » + interpolation + entre + marche + et + course"
+role: "Petite course : transition douce entre marche et course"
 valeur: "0.65"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFD8C8"
@@ -11,7 +11,7 @@ categorie: "Joueur"
 
 Système : [[Joueur]] · Catégorie : [[Réglages - Joueur]]
 
-« jog » + interpolation + entre + marche + et + course
+Petite course : transition douce entre marche et course
 
 - Nom complet : `fJogInterpolationBetweenWalkAndRun`
 - Valeur dans le jeu : **0.65**

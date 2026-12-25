@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + menace + explosion + détection + distance"
+role: "Combat des PNJ, danger, explosions : distance de détection"
 valeur: "384"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8009280"
@@ -11,7 +11,7 @@ categorie: "Discrétion et détection"
 
 Système : [[Discrétion]] · Catégorie : [[Réglages - Discrétion et détection]]
 
-combat + menace + explosion + détection + distance
+Combat des PNJ, danger, explosions : distance de détection
 
 - Nom complet : `fCombatThreatExplosionDetectionDistance`
 - Valeur dans le jeu : **384**

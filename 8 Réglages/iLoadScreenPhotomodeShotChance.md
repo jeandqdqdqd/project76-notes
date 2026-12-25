@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "chargement + écran + mode photo + tir + chance"
+role: "Écran de chargement, mode photo : chance de tir"
 valeur: "2"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+8024EA0"
@@ -11,7 +11,7 @@ categorie: "Caméra"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Caméra]]
 
-chargement + écran + mode photo + tir + chance
+Écran de chargement, mode photo : chance de tir
 
 - Nom complet : `iLoadScreenPhotomodeShotChance`
 - Valeur dans le jeu : **2**

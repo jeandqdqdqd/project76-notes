@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "météo + flash + durée"
+role: "Météo : durée de clignotement"
 valeur: "0.25"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFA0B0"
@@ -11,7 +11,7 @@ categorie: "Monde et météo"
 
 Système : [[Monde et lieux]] · Catégorie : [[Réglages - Monde et météo]]
 
-météo + flash + durée
+Météo : durée de clignotement
 
 - Nom complet : `fWeatherFlashDuration`
 - Valeur dans le jeu : **0.25**

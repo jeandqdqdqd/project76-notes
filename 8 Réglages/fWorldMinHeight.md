@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Caméra : monde + minimum + hauteur"
+role: "Caméra : hauteur minimum du monde"
 valeur: "50000"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8035F58"
@@ -11,7 +11,7 @@ categorie: "Caméra"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Caméra]]
 
-Caméra : monde + minimum + hauteur
+Caméra : hauteur minimum du monde
 
 - Nom complet : `fWorldMinHeight:Camera`
 - Valeur dans le jeu : **50000**

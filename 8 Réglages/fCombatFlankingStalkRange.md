@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + contournement + « stalk » + portée"
+role: "Combat des PNJ, contournement : portée de poursuite"
 valeur: "256"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8004060"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + contournement + « stalk » + portée
+Combat des PNJ, contournement : portée de poursuite
 
 - Nom complet : `fCombatFlankingStalkRange`
 - Valeur dans le jeu : **256**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Chemins des PNJ : acceptable + erreur + rapport"
+role: "Chemins des PNJ : coefficient des erreurs permis"
 valeur: "0.9"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+816BAD8"
@@ -11,7 +11,7 @@ categorie: "Déplacement des PNJ"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - Déplacement des PNJ]]
 
-Chemins des PNJ : acceptable + erreur + rapport
+Chemins des PNJ : coefficient des erreurs permis
 
 - Nom complet : `fAcceptableErrorRatio:Pathfinding`
 - Valeur dans le jeu : **0.9**

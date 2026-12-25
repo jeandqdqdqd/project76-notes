@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "déplacer + C.A.M.P. + coût"
+role: "Déplacement : prix du C.A.M.P."
 valeur: "10"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8019B90"
@@ -11,7 +11,7 @@ categorie: "Atelier et CAMP"
 
 Système : [[CAMP et atelier]] · Catégorie : [[Réglages - Atelier et CAMP]]
 
-déplacer + C.A.M.P. + coût
+Déplacement : prix du C.A.M.P.
 
 - Nom complet : `fMoveCampCost`
 - Valeur dans le jeu : **10**

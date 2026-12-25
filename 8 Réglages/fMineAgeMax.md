@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "mine + « age » + maximum"
+role: "Mines et pièges : l'âge maximum"
 valeur: "0"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80112F0"
@@ -11,7 +11,7 @@ categorie: "Armes"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armes]]
 
-mine + « age » + maximum
+Mines et pièges : l'âge maximum
 
 - Nom complet : `fMineAgeMax`
 - Valeur dans le jeu : **0**

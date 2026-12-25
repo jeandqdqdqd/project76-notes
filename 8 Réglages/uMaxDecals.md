@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Traces au mur/sol : maximum + traces au mur/sol"
+role: "Traces au mur/sol : les traces (sang, impacts) maximum"
 valeur: "0"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+7FD6DE8"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Traces au mur/sol : maximum + traces au mur/sol
+Traces au mur/sol : les traces (sang, impacts) maximum
 
 - Nom complet : `uMaxDecals:Decals`
 - Valeur dans le jeu : **0**

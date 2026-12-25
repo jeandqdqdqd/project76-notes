@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "IA + minimum + lieu + hauteur"
+role: "PNJ : hauteur minimum du lieu"
 valeur: "100"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFD588"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-IA + minimum + lieu + hauteur
+PNJ : hauteur minimum du lieu
 
 - Nom complet : `fAIMinLocationHeight`
 - Valeur dans le jeu : **100**

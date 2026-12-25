@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Général : selfie + caméra + haut + distance"
+role: "Général, mode photo, caméra : distance vers le haut"
 valeur: "128"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80663A8"
@@ -11,7 +11,7 @@ categorie: "Caméra"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Caméra]]
 
-Général : selfie + caméra + haut + distance
+Général, mode photo, caméra : distance vers le haut
 
 - Nom complet : `fSelfieCamUpDistance:General`
 - Valeur dans le jeu : **128**

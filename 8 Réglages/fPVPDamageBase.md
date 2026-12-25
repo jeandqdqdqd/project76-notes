@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "joueur contre joueur + dégâts + base"
+role: "Dégâts de base du combat entre joueurs"
 valeur: "0"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8013A70"
@@ -11,7 +11,7 @@ categorie: "Modes de jeu"
 
 Système : [[Événements et modes de jeu]] · Catégorie : [[Réglages - Modes de jeu]]
 
-joueur contre joueur + dégâts + base
+Dégâts de base du combat entre joueurs
 
 - Nom complet : `fPVPDamageBase`
 - Valeur dans le jeu : **0**

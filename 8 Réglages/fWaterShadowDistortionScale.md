@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Affichage : eau + ombre + « distortion » + échelle"
+role: "Affichage, eau, ombres : échelle de la déformation"
 valeur: "10"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8172C00"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Affichage : eau + ombre + « distortion » + échelle
+Affichage, eau, ombres : échelle de la déformation
 
 - Nom complet : `fWaterShadowDistortionScale:Display`
 - Valeur dans le jeu : **10**

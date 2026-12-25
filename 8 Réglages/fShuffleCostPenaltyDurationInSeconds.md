@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "mélange + coût + pénalité + durée + dans + secondes"
+role: "Mélange, prix : durée de pénalité, en secondes"
 valeur: "300"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8019C30"
@@ -11,7 +11,7 @@ categorie: "Autres"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Autres]]
 
-mélange + coût + pénalité + durée + dans + secondes
+Mélange, prix : durée de pénalité, en secondes
 
 - Nom complet : `fShuffleCostPenaltyDurationInSeconds`
 - Valeur dans le jeu : **300**

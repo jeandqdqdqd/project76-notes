@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + couverture + portée + cible + distance + minimum"
+role: "Combat des PNJ, à couvert, portée : distance minimum de la cible"
 valeur: "1024"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8005D00"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + couverture + portée + cible + distance + minimum
+Combat des PNJ, à couvert, portée : distance minimum de la cible
 
 - Nom complet : `fCombatCoverRangeTargetDistanceMin`
 - Valeur dans le jeu : **1024**

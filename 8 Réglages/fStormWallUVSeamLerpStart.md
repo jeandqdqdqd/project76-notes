@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Mode Babylon : tempête + mur + « uv » + « seam » + « lerp » + début"
+role: "Mode Babylon, tempête, murs, image collée sur le modèle, « Seam », transition douce : début"
 valeur: "0.07"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+81722D0"
@@ -11,7 +11,7 @@ categorie: "Modes de jeu"
 
 Système : [[Événements et modes de jeu]] · Catégorie : [[Réglages - Modes de jeu]]
 
-Mode Babylon : tempête + mur + « uv » + « seam » + « lerp » + début
+Mode Babylon, tempête, murs, image collée sur le modèle, « Seam », transition douce : début
 
 - Nom complet : `fStormWallUVSeamLerpStart:Babylon`
 - Valeur dans le jeu : **0.07**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + suivre + cible + visée + dispersion/cône + angle"
+role: "Combat des PNJ, suivre la cible, visée : angle de cône"
 valeur: "120"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+800A940"
@@ -11,7 +11,7 @@ categorie: "Armes"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armes]]
 
-combat + suivre + cible + visée + dispersion/cône + angle
+Combat des PNJ, suivre la cible, visée : angle de cône
 
 - Nom complet : `fCombatFollowTargetAimConeAngle`
 - Valeur dans le jeu : **120**

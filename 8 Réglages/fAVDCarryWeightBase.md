@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "valeur du personnage + poids transportable + base"
+role: "Statistiques calculées : la charge portée de base"
 valeur: "150"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFF318"
@@ -11,7 +11,7 @@ categorie: "Joueur"
 
 Système : [[Joueur]] · Catégorie : [[Réglages - Joueur]]
 
-valeur du personnage + poids transportable + base
+Statistiques calculées : la charge portée de base
 
 - Nom complet : `fAVDCarryWeightBase`
 - Valeur dans le jeu : **150**

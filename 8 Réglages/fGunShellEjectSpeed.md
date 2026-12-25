@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "arme à feu + « shell » + « eject » + vitesse"
+role: "Armes à feu, douilles : vitesse d'éjection"
 valeur: "160"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8011070"
@@ -11,7 +11,7 @@ categorie: "Armes"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armes]]
 
-arme à feu + « shell » + « eject » + vitesse
+Armes à feu, douilles : vitesse d'éjection
 
 - Nom complet : `fGunShellEjectSpeed`
 - Valeur dans le jeu : **160**

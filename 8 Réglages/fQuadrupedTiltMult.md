@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Physique : « quadruped » + « tilt » + multiplicateur"
+role: "Physique, « Quadruped » : multiplicateur de pente"
 valeur: "5.7"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8101120"
@@ -11,7 +11,7 @@ categorie: "Animation et physique"
 
 Système : [[Animation et physique]] · Catégorie : [[Réglages - Animation et physique]]
 
-Physique : « quadruped » + « tilt » + multiplicateur
+Physique, « Quadruped » : multiplicateur de pente
 
 - Nom complet : `fQuadrupedTiltMult:HAVOK`
 - Valeur dans le jeu : **5.7**

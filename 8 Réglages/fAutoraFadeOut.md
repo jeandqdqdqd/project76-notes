@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "« autora » + fondu + sortie"
+role: "Disparition progressive de « Autora »"
 valeur: "6"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFA230"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-« autora » + fondu + sortie
+Disparition progressive de « Autora »
 
 - Nom complet : `fAutoraFadeOut`
 - Valeur dans le jeu : **6**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Affichage : profondeur + de + « field » + « wst »"
+role: "Affichage, flou de profondeur : « WST »"
 valeur: "0"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8172FE0"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Affichage : profondeur + de + « field » + « wst »
+Affichage, flou de profondeur : « WST »
 
 - Nom complet : `fDepthOfFieldWST:Display`
 - Valeur dans le jeu : **0**

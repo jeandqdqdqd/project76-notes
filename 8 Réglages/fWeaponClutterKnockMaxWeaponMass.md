@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "arme + petits objets + projection + maximum + masse"
+role: "Armes, objets destructibles, déséquilibre : masse maximum des armes"
 valeur: "5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8011730"
@@ -11,7 +11,7 @@ categorie: "Armes"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armes]]
 
-arme + petits objets + projection + maximum + masse
+Armes, objets destructibles, déséquilibre : masse maximum des armes
 
 - Nom complet : `fWeaponClutterKnockMaxWeaponMass`
 - Valeur dans le jeu : **5**

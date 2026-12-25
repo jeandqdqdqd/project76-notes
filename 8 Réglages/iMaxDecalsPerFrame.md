@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Affichage : maximum + traces au mur/sol + par + image"
+role: "Affichage, par image : les traces (sang, impacts) maximum"
 valeur: "0"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+7FD6DA8"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Affichage : maximum + traces au mur/sol + par + image
+Affichage, par image : les traces (sang, impacts) maximum
 
 - Nom complet : `iMaxDecalsPerFrame:Display`
 - Valeur dans le jeu : **0**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + discrétion + point + perte + son + multiplicateur"
+role: "Combat des PNJ, discrétion, points, perte : multiplicateur des sons"
 valeur: "1.5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8009500"
@@ -11,7 +11,7 @@ categorie: "Combat"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Combat]]
 
-combat + discrétion + point + perte + son + multiplicateur
+Combat des PNJ, discrétion, points, perte : multiplicateur des sons
 
 - Nom complet : `fCombatStealthPointDrainSoundMult`
 - Valeur dans le jeu : **1.5**

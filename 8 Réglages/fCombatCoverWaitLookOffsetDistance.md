@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + couverture + attente + regard + décalage + distance"
+role: "Combat des PNJ, à couvert, attente, regard : distance de décalage"
 valeur: "32"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8005780"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + couverture + attente + regard + décalage + distance
+Combat des PNJ, à couvert, attente, regard : distance de décalage
 
 - Nom complet : `fCombatCoverWaitLookOffsetDistance`
 - Valeur dans le jeu : **32**

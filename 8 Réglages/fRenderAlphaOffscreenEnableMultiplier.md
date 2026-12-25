@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Affichage : rendu graphique + transparence + hors écran + activer + multiplicateur"
+role: "Affichage, rendu, opacité, hors de l'écran : multiplicateur d'activation"
 valeur: "0.65"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80FF0A8"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Affichage : rendu graphique + transparence + hors écran + activer + multiplicateur
+Affichage, rendu, opacité, hors de l'écran : multiplicateur d'activation
 
 - Nom complet : `fRenderAlphaOffscreenEnableMultiplier:Display`
 - Valeur dans le jeu : **0.65**

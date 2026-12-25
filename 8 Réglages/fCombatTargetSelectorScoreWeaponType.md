@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + cible + choix + score + arme + type"
+role: "Combat des PNJ, choix de la cible, note : type des armes"
 valeur: "100"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+800B820"
@@ -11,7 +11,7 @@ categorie: "Armes"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armes]]
 
-combat + cible + choix + score + arme + type
+Combat des PNJ, choix de la cible, note : type des armes
 
 - Nom complet : `fCombatTargetSelectorScoreWeaponType`
 - Valeur dans le jeu : **100**

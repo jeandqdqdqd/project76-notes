@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Général : selfie + caméra + avant + distance"
+role: "Général, mode photo, caméra : distance vers l'avant"
 valeur: "75"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8066348"
@@ -11,7 +11,7 @@ categorie: "Caméra"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Caméra]]
 
-Général : selfie + caméra + avant + distance
+Général, mode photo, caméra : distance vers l'avant
 
 - Nom complet : `fSelfieCamForwardDistance:General`
 - Valeur dans le jeu : **75**

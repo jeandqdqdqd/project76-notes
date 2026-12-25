@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Interface : jouer + « bink » + menu + passer + fenêtre"
+role: "Interface, lecture, vidéos, menus, sans tenir compte : la fenêtre"
 valeur: "3500"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+80485C0"
@@ -11,7 +11,7 @@ categorie: "Interface et Pip-Boy"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Réglages - Interface et Pip-Boy]]
 
-Interface : jouer + « bink » + menu + passer + fenêtre
+Interface, lecture, vidéos, menus, sans tenir compte : la fenêtre
 
 - Nom complet : `uPlayBinkMenuSkipWindow:Interface`
 - Valeur dans le jeu : **3500**

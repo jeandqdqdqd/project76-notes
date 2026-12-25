@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + « retarget » + attaque + minimum + cible + nombre"
+role: "Combat des PNJ, changement de cible, attaque : nombre minimum de la cible"
 valeur: "2"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+8001160"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + « retarget » + attaque + minimum + cible + nombre
+Combat des PNJ, changement de cible, attaque : nombre minimum de la cible
 
 - Nom complet : `iCombatRetargetAttackMinimumTargetCount`
 - Valeur dans le jeu : **2**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Éclairage : « enl » + « fixed » + point + maximum"
+role: "Éclairage, « Enl » : points fixe maximum"
 valeur: "50000"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+816DD98"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Éclairage : « enl » + « fixed » + point + maximum
+Éclairage, « Enl » : points fixe maximum
 
 - Nom complet : `fEnlFixedPointMaximum:Enlighten`
 - Valeur dans le jeu : **50000**

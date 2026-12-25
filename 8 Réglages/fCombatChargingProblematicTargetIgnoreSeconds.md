@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + charge/ruée + « problematic » + cible + ignorer + secondes"
+role: "Combat des PNJ, charge, « Problematic », sans tenir compte : la cible, en secondes"
 valeur: "5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8004A80"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + charge/ruée + « problematic » + cible + ignorer + secondes
+Combat des PNJ, charge, « Problematic », sans tenir compte : la cible, en secondes
 
 - Nom complet : `fCombatChargingProblematicTargetIgnoreSeconds`
 - Valeur dans le jeu : **5**

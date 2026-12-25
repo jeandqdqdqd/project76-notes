@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "« received » + équipe + invitation + expiration + délai + secondes"
+role: "Réception, équipe, invitations : délai de délai avant abandon, en secondes"
 valeur: "60"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8027800"
@@ -11,7 +11,7 @@ categorie: "Autres"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Autres]]
 
-« received » + équipe + invitation + expiration + délai + secondes
+Réception, équipe, invitations : délai de délai avant abandon, en secondes
 
 - Nom complet : `fReceivedTeamInviteExpirationDelaySeconds`
 - Valeur dans le jeu : **60**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Interface : radiations + « counter » + fondu + dans + durée + millisecondes"
+role: "Interface, rayon, compteur : durée d'apparition progressive, en millisecondes"
 valeur: "100"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+8044FC8"
@@ -11,7 +11,7 @@ categorie: "Interface et Pip-Boy"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Réglages - Interface et Pip-Boy]]
 
-Interface : radiations + « counter » + fondu + dans + durée + millisecondes
+Interface, rayon, compteur : durée d'apparition progressive, en millisecondes
 
 - Nom complet : `uRadCounterFadeInDurationMS:Interface`
 - Valeur dans le jeu : **100**

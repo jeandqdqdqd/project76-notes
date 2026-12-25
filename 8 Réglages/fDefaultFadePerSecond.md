@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Interface : par défaut + fondu + par + second"
+role: "Interface, par seconde : atténuation par défaut"
 valeur: "1000"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8043F68"
@@ -11,7 +11,7 @@ categorie: "Interface et Pip-Boy"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Réglages - Interface et Pip-Boy]]
 
-Interface : par défaut + fondu + par + second
+Interface, par seconde : atténuation par défaut
 
 - Nom complet : `fDefaultFadePerSecond:Interface`
 - Valeur dans le jeu : **1000**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + déplacement + par défaut + cible + hauteur"
+role: "Combat des PNJ, chemin : hauteur par défaut de la cible"
 valeur: "32"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+800A260"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + déplacement + par défaut + cible + hauteur
+Combat des PNJ, chemin : hauteur par défaut de la cible
 
 - Nom complet : `fCombatPathingDefaultTargetHeight`
 - Valeur dans le jeu : **32**

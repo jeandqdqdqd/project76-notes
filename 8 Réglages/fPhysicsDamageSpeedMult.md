@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "physique + dégâts + vitesse + multiplicateur"
+role: "Physique, dégâts : multiplicateur de vitesse"
 valeur: "0.0001"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8011E10"
@@ -11,7 +11,7 @@ categorie: "Armure et dégâts"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armure et dégâts]]
 
-physique + dégâts + vitesse + multiplicateur
+Physique, dégâts : multiplicateur de vitesse
 
 - Nom complet : `fPhysicsDamageSpeedMult`
 - Valeur dans le jeu : **0.0001**

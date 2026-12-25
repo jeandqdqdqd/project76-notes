@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Animation : par défaut + vitesse + écart + lissé + maximum + « sc »"
+role: "Animation, vitesse, « SC » : adoucissement par défaut maximum d'écart"
 valeur: "150"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8060AF8"
@@ -11,7 +11,7 @@ categorie: "Animation et physique"
 
 Système : [[Animation et physique]] · Catégorie : [[Réglages - Animation et physique]]
 
-Animation : par défaut + vitesse + écart + lissé + maximum + « sc »
+Animation, vitesse, « SC » : adoucissement par défaut maximum d'écart
 
 - Nom complet : `fDefaultSpeedDeltaSmoothedMaxSpeedSC:Animation`
 - Valeur dans le jeu : **150**

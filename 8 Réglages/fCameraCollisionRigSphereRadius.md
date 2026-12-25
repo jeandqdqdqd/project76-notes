@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Caméra : caméra + collision + « rig » + sphère + rayon"
+role: "Caméra, collisions, « Rig » : rayon de la sphère"
 valeur: "12"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80332F0"
@@ -11,7 +11,7 @@ categorie: "Caméra"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Caméra]]
 
-Caméra : caméra + collision + « rig » + sphère + rayon
+Caméra, collisions, « Rig » : rayon de la sphère
 
 - Nom complet : `fCameraCollisionRigSphereRadius:Camera`
 - Valeur dans le jeu : **12**

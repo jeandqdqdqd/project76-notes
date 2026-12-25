@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Son : musique + meuble + « lead » + chargeur/coupe + maximum"
+role: "Son, musique, meubles, avance du tir : les munitions maximum"
 valeur: "4"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+804C748"
@@ -11,7 +11,7 @@ categorie: "Son et voix"
 
 Système : [[Son et voix]] · Catégorie : [[Réglages - Son et voix]]
 
-Son : musique + meuble + « lead » + chargeur/coupe + maximum
+Son, musique, meubles, avance du tir : les munitions maximum
 
 - Nom complet : `uMusicFurnitureLeadClipsMax:Audio`
 - Valeur dans le jeu : **4**

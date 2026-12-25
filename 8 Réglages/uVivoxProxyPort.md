@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Voix : chat vocal (Vivox) + remplaçant + « port »"
+role: "Voix, remplaçant : l'adresse réseau"
 valeur: "0"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+8031E30"
@@ -11,7 +11,7 @@ categorie: "Son et voix"
 
 Système : [[Son et voix]] · Catégorie : [[Réglages - Son et voix]]
 
-Voix : chat vocal (Vivox) + remplaçant + « port »
+Voix, remplaçant : l'adresse réseau
 
 - Nom complet : `uVivoxProxyPort:Voice`
 - Valeur dans le jeu : **0**

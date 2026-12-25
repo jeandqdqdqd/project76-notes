@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "atout + carte (atout) + recyclage/ferraille + « foil » + valeur + multiplicateur"
+role: "Atouts, cartes d'atout, recyclage, cartes brillantes : multiplicateur de valeur"
 valeur: "1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FE11D0"
@@ -11,7 +11,7 @@ categorie: "Fabrication et objets"
 
 Système : [[Inventaire et objets]] · Catégorie : [[Réglages - Fabrication et objets]]
 
-atout + carte (atout) + recyclage/ferraille + « foil » + valeur + multiplicateur
+Atouts, cartes d'atout, recyclage, cartes brillantes : multiplicateur de valeur
 
 - Nom complet : `fPerkCardScrapFoilValueMult`
 - Valeur dans le jeu : **1**

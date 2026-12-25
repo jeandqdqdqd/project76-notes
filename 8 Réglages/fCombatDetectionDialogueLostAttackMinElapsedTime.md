@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + détection + dialogue + perdu + attaque + minimum + écoulé + temps"
+role: "Combat des PNJ, détection, dialogues, perte : durée minimum d'attaque"
 valeur: "5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+800FBD0"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + détection + dialogue + perdu + attaque + minimum + écoulé + temps
+Combat des PNJ, détection, dialogues, perte : durée minimum d'attaque
 
 - Nom complet : `fCombatDetectionDialogueLostAttackMinElapsedTime`
 - Valeur dans le jeu : **5**

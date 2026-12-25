@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "discrétion + sommeil + modification"
+role: "Discrétion : correction de sommeil"
 valeur: "0"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFB048"
@@ -11,7 +11,7 @@ categorie: "Discrétion et détection"
 
 Système : [[Discrétion]] · Catégorie : [[Réglages - Discrétion et détection]]
 
-discrétion + sommeil + modification
+Discrétion : correction de sommeil
 
 - Nom complet : `fSneakSleepMod`
 - Valeur dans le jeu : **0**

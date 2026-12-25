@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "IA + « escort » + par défaut + attente + distance"
+role: "PNJ, escorte : distance par défaut d'attente"
 valeur: "256"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFCF68"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-IA + « escort » + par défaut + attente + distance
+PNJ, escorte : distance par défaut d'attente
 
 - Nom complet : `fAIEscortDefaultWaitDistance`
 - Valeur dans le jeu : **256**

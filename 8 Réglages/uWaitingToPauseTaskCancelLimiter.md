@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Chemins des PNJ : attente + vers + pause + tâche + annuler + limiteur"
+role: "Chemins des PNJ, attente, tâches de fond : limite d'interruption avant pause"
 valeur: "100"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+8169BA0"
@@ -11,7 +11,7 @@ categorie: "Déplacement des PNJ"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - Déplacement des PNJ]]
 
-Chemins des PNJ : attente + vers + pause + tâche + annuler + limiteur
+Chemins des PNJ, attente, tâches de fond : limite d'interruption avant pause
 
 - Nom complet : `uWaitingToPauseTaskCancelLimiter:Pathfinding`
 - Valeur dans le jeu : **100**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Éclairage : éclairage (Enlighten) + limiteur + temps + millisecondes"
+role: "Éclairage, lumière indirecte : durée de limite, en millisecondes"
 valeur: "3"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+816E278"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Éclairage : éclairage (Enlighten) + limiteur + temps + millisecondes
+Éclairage, lumière indirecte : durée de limite, en millisecondes
 
 - Nom complet : `fEnlightenLimiterTimeMs:Enlighten`
 - Valeur dans le jeu : **3**

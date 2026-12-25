@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "visée + modèle + tir/feu + dispersion/cône + angle + limite + maximum"
+role: "Visée de l'arme, tir, cône : limite maximum d'angle"
 valeur: "30"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8036460"
@@ -11,7 +11,7 @@ categorie: "Armes"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armes]]
 
-visée + modèle + tir/feu + dispersion/cône + angle + limite + maximum
+Visée de l'arme, tir, cône : limite maximum d'angle
 
 - Nom complet : `fAimModelFireConeAngleLimitMax`
 - Valeur dans le jeu : **30**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Combat : aide à la visée + pas de côté + minimum + distance"
+role: "Combat, aide à la visée : distance minimum de déplacement de côté"
 valeur: "200"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+805EC48"
@@ -11,7 +11,7 @@ categorie: "Combat"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Combat]]
 
-Combat : aide à la visée + pas de côté + minimum + distance
+Combat, aide à la visée : distance minimum de déplacement de côté
 
 - Nom complet : `fMagnetismStrafeMinDistance:Combat`
 - Valeur dans le jeu : **200**

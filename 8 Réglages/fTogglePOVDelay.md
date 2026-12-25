@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Commandes : « toggle » + « pov » + délai"
+role: "Commandes, changement : délai du changement de vue"
 valeur: "0"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8060080"
@@ -11,7 +11,7 @@ categorie: "Commandes"
 
 Système : [[Joueur]] · Catégorie : [[Réglages - Commandes]]
 
-Commandes : « toggle » + « pov » + délai
+Commandes, changement : délai du changement de vue
 
 - Nom complet : `fTogglePOVDelay:Controls`
 - Valeur dans le jeu : **0**

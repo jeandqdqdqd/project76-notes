@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "atelier + « wire » + maximum + longueur"
+role: "Atelier : longueur maximum des câbles"
 valeur: "1100"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FDABE0"
@@ -11,7 +11,7 @@ categorie: "Atelier et CAMP"
 
 Système : [[CAMP et atelier]] · Catégorie : [[Réglages - Atelier et CAMP]]
 
-atelier + « wire » + maximum + longueur
+Atelier : longueur maximum des câbles
 
 - Nom complet : `fWorkshopWireMaxLength`
 - Valeur dans le jeu : **1100**

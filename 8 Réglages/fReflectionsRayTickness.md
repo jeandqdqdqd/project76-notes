@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Affichage : reflets + rayon + « tickness »"
+role: "Affichage, reflets : largeur des tests de ligne droite"
 valeur: "0.001"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8174D60"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Affichage : reflets + rayon + « tickness »
+Affichage, reflets : largeur des tests de ligne droite
 
 - Nom complet : `fReflectionsRayTickness:Display`
 - Valeur dans le jeu : **0.001**

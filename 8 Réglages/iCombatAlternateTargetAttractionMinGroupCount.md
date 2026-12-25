@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + autre + cible + « attraction » + minimum + groupe + nombre"
+role: "Combat des PNJ, cible à part, ce qui attire les PNJ : nombre minimum du groupe"
 valeur: "4"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+800C340"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + autre + cible + « attraction » + minimum + groupe + nombre
+Combat des PNJ, cible à part, ce qui attire les PNJ : nombre minimum du groupe
 
 - Nom complet : `iCombatAlternateTargetAttractionMinGroupCount`
 - Valeur dans le jeu : **4**

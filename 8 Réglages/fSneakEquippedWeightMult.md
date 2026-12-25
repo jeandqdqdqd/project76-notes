@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "discrétion + équipé + poids + multiplicateur"
+role: "Discrétion, équipement : multiplicateur de poids"
 valeur: "0.5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFAD48"
@@ -11,7 +11,7 @@ categorie: "Discrétion et détection"
 
 Système : [[Discrétion]] · Catégorie : [[Réglages - Discrétion et détection]]
 
-discrétion + équipé + poids + multiplicateur
+Discrétion, équipement : multiplicateur de poids
 
 - Nom complet : `fSneakEquippedWeightMult`
 - Valeur dans le jeu : **0.5**

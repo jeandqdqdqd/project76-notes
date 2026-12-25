@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Affichage : flou d'arrière-plan + centre + poids + « int »"
+role: "Affichage, flou de profondeur, « Int » : poids du centre"
 valeur: "38"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8172F40"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Affichage : flou d'arrière-plan + centre + poids + « int »
+Affichage, flou de profondeur, « Int » : poids du centre
 
 - Nom complet : `fDOFCenterWeightInt:Display`
 - Valeur dans le jeu : **38**

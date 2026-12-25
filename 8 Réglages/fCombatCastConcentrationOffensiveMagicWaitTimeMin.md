@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + lancer + concentration + offensif + magie/effets + attente + temps + minimum"
+role: "Combat des PNJ, effets magiques, effet continu, attaque, magie : durée minimum d'attente"
 valeur: "0.5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8007520"
@@ -11,7 +11,7 @@ categorie: "Combat"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Combat]]
 
-combat + lancer + concentration + offensif + magie/effets + attente + temps + minimum
+Combat des PNJ, effets magiques, effet continu, attaque, magie : durée minimum d'attente
 
 - Nom complet : `fCombatCastConcentrationOffensiveMagicWaitTimeMin`
 - Valeur dans le jeu : **0.5**

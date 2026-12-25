@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + à distance + arme à feu + cible + visible + attaque + seuil"
+role: "Combat des PNJ, arme à feu, cible, visibilité : seuil d'attaque"
 valeur: "0.5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80016C0"
@@ -11,7 +11,7 @@ categorie: "Armes"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armes]]
 
-combat + à distance + arme à feu + cible + visible + attaque + seuil
+Combat des PNJ, arme à feu, cible, visibilité : seuil d'attaque
 
 - Nom complet : `fCombatRangedGunTargetVisibleAttackThreshold`
 - Valeur dans le jeu : **0.5**

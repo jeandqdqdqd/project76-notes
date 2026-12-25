@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "déplacer + vol + marche + multiplicateur"
+role: "Déplacement, vol : multiplicateur de marche"
 valeur: "20"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+801AD50"
@@ -11,7 +11,7 @@ categorie: "Joueur"
 
 Système : [[Joueur]] · Catégorie : [[Réglages - Joueur]]
 
-déplacer + vol + marche + multiplicateur
+Déplacement, vol : multiplicateur de marche
 
 - Nom complet : `fMoveFlyWalkMult`
 - Valeur dans le jeu : **20**

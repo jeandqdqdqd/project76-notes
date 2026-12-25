@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "visée au viseur + flou d'arrière-plan + distance + décalage"
+role: "Visée dans le viseur, flou de profondeur : décalage de distance"
 valeur: "100"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8010290"
@@ -11,7 +11,7 @@ categorie: "Caméra"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Caméra]]
 
-visée au viseur + flou d'arrière-plan + distance + décalage
+Visée dans le viseur, flou de profondeur : décalage de distance
 
 - Nom complet : `fIronSightsDOFDistOffset`
 - Valeur dans le jeu : **100**

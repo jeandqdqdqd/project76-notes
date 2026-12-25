@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Affichage : fixe + ombre + mise à jour + par + image"
+role: "Affichage, ombres immobile, par image : mise à jour"
 valeur: "2"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+816F238"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Affichage : fixe + ombre + mise à jour + par + image
+Affichage, ombres immobile, par image : mise à jour
 
 - Nom complet : `iStaticShadowUpdatesPerFrame:Display`
 - Valeur dans le jeu : **2**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "personnage + quitter + eau + souffle + minuteur"
+role: "Personnages, sortie, eau : minuteur de la respiration"
 valeur: "4"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8017C50"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-personnage + quitter + eau + souffle + minuteur
+Personnages, sortie, eau : minuteur de la respiration
 
 - Nom complet : `fActorLeaveWaterBreathTimer`
 - Valeur dans le jeu : **4**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + inventaire + idéal + portée + multiplicateur + minimum"
+role: "Combat des PNJ, choix de l'équipement : multiplicateur de portée idéale minimum"
 valeur: "128"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8008520"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + inventaire + idéal + portée + multiplicateur + minimum
+Combat des PNJ, choix de l'équipement : multiplicateur de portée idéale minimum
 
 - Nom complet : `fCombatInventoryOptimalRangeMultMin`
 - Valeur dans le jeu : **128**

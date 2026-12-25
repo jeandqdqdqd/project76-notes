@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Combat : cible + « finder » + atténuation + bordure + maximum + multiplicateur"
+role: "Combat, cible, recherche, atténuation : multiplicateur maximum du bord"
 valeur: "15"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80361C8"
@@ -11,7 +11,7 @@ categorie: "Combat"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Combat]]
 
-Combat : cible + « finder » + atténuation + bordure + maximum + multiplicateur
+Combat, cible, recherche, atténuation : multiplicateur maximum du bord
 
 - Nom complet : `fTargetFinderFalloffBorderMaxMult:Combat`
 - Valeur dans le jeu : **15**

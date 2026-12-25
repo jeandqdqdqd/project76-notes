@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "points d'action + puissance + coup de crosse + base"
+role: "Points d'action (PA), énergie : coup de crosse de base"
 valeur: "10"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8013250"
@@ -11,7 +11,7 @@ categorie: "Armure et dégâts"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armure et dégâts]]
 
-points d'action + puissance + coup de crosse + base
+Points d'action (PA), énergie : coup de crosse de base
 
 - Nom complet : `fActionPointsPowerBashBase`
 - Valeur dans le jeu : **10**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Atelier : atelier + « supported » + objet + limites + multiplicateur"
+role: "Atelier, prise en charge, objets : multiplicateur de limite"
 valeur: "0.85"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FE0318"
@@ -11,7 +11,7 @@ categorie: "Atelier et CAMP"
 
 Système : [[CAMP et atelier]] · Catégorie : [[Réglages - Atelier et CAMP]]
 
-Atelier : atelier + « supported » + objet + limites + multiplicateur
+Atelier, prise en charge, objets : multiplicateur de limite
 
 - Nom complet : `fWorkshopSupportedItemBoundsMult:Workshop`
 - Valeur dans le jeu : **0.85**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Chemins des PNJ : attacher + échec + force + seuil"
+role: "Chemins des PNJ, liaison, échec : seuil de force"
 valeur: "500"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+8169AE0"
@@ -11,7 +11,7 @@ categorie: "Déplacement des PNJ"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - Déplacement des PNJ]]
 
-Chemins des PNJ : attacher + échec + force + seuil
+Chemins des PNJ, liaison, échec : seuil de force
 
 - Nom complet : `uAttachFailureForceAttachThreshold:Pathfinding`
 - Valeur dans le jeu : **500**

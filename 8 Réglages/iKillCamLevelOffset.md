@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "élimination + caméra + niveau + décalage"
+role: "Caméra de mort : décalage de niveau"
 valeur: "4"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+8014E10"
@@ -11,7 +11,7 @@ categorie: "Caméra"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Caméra]]
 
-élimination + caméra + niveau + décalage
+Caméra de mort : décalage de niveau
 
 - Nom complet : `iKillCamLevelOffset`
 - Valeur dans le jeu : **4**

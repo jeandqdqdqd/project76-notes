@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Atelier : atelier + « shape » + lancer + minimum + normal"
+role: "Atelier, forme : lancement minimum normal"
 valeur: "0.7"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FDFF08"
@@ -11,7 +11,7 @@ categorie: "Atelier et CAMP"
 
 Système : [[CAMP et atelier]] · Catégorie : [[Réglages - Atelier et CAMP]]
 
-Atelier : atelier + « shape » + lancer + minimum + normal
+Atelier, forme : lancement minimum normal
 
 - Nom complet : `fWorkshopShapeCastMinNormal:Workshop`
 - Valeur dans le jeu : **0.7**

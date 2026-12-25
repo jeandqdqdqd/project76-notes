@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + inventaire + équipé + score + bonus"
+role: "Combat des PNJ, choix de l'équipement : bonus de note"
 valeur: "0.1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8008680"
@@ -11,7 +11,7 @@ categorie: "Combat"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Combat]]
 
-combat + inventaire + équipé + score + bonus
+Combat des PNJ, choix de l'équipement : bonus de note
 
 - Nom complet : `fCombatInventoryEquippedScoreBonus`
 - Valeur dans le jeu : **0.1**

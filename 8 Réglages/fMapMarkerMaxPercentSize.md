@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "carte + marqueur + maximum + pourcentage + taille"
+role: "Carte : taille maximum des repères, en pourcentage"
 valeur: "140"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8021380"
@@ -11,7 +11,7 @@ categorie: "Interface et Pip-Boy"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Réglages - Interface et Pip-Boy]]
 
-carte + marqueur + maximum + pourcentage + taille
+Carte : taille maximum des repères, en pourcentage
 
 - Nom complet : `fMapMarkerMaxPercentSize`
 - Valeur dans le jeu : **140**

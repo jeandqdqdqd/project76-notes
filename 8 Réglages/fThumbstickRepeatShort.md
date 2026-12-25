@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Commandes : « thumbstick » + répétition + court"
+role: "Commandes, manette : répétition court"
 valeur: "0.1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80FE800"
@@ -11,7 +11,7 @@ categorie: "Commandes"
 
 Système : [[Joueur]] · Catégorie : [[Réglages - Commandes]]
 
-Commandes : « thumbstick » + répétition + court
+Commandes, manette : répétition court
 
 - Nom complet : `fThumbstickRepeatShort:Controls`
 - Valeur dans le jeu : **0.1**

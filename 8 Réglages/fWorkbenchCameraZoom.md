@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Caméra : établi + caméra + zoom"
+role: "Caméra, atelier : le zoom"
 valeur: "100"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8065E08"
@@ -11,7 +11,7 @@ categorie: "Caméra"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Caméra]]
 
-Caméra : établi + caméra + zoom
+Caméra, atelier : le zoom
 
 - Nom complet : `fWorkbenchCameraZoom:Camera`
 - Valeur dans le jeu : **100**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Combat : aide à la visée + maximum + personnage + distance"
+role: "Combat, aide à la visée : distance maximum des personnages"
 valeur: "6000"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+805E9A8"
@@ -11,7 +11,7 @@ categorie: "Combat"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Combat]]
 
-Combat : aide à la visée + maximum + personnage + distance
+Combat, aide à la visée : distance maximum des personnages
 
 - Nom complet : `fMagnetismMaxActorDistance:Combat`
 - Valeur dans le jeu : **6000**

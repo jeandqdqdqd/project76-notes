@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "objet placé + « translation » + « almost » + « done » + pourcentage"
+role: "Objets placés, déplacement, « Almost » : fin, en pourcentage"
 valeur: "0.9"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FD3058"
@@ -11,7 +11,7 @@ categorie: "Autres"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Autres]]
 
-objet placé + « translation » + « almost » + « done » + pourcentage
+Objets placés, déplacement, « Almost » : fin, en pourcentage
 
 - Nom complet : `fRefTranslationAlmostDonePercent`
 - Valeur dans le jeu : **0.9**

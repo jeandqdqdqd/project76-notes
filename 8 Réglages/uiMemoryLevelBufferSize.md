@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Général : I + mémoire + niveau + mémoire tampon + taille"
+role: "Général, mémoire, niveau : taille de réserve"
 valeur: "10485760"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+805AF90"
@@ -11,7 +11,7 @@ categorie: "Joueur"
 
 Système : [[Joueur]] · Catégorie : [[Réglages - Joueur]]
 
-Général : I + mémoire + niveau + mémoire tampon + taille
+Général, mémoire, niveau : taille de réserve
 
 - Nom complet : `uiMemoryLevelBufferSize:General`
 - Valeur dans le jeu : **10485760**

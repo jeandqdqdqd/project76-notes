@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Atelier : atelier + « supported » + objet + rayon + lancer + début"
+role: "Atelier, prise en charge, objets, tests de ligne droite : début"
 valeur: "16"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FE02D8"
@@ -11,7 +11,7 @@ categorie: "Atelier et CAMP"
 
 Système : [[CAMP et atelier]] · Catégorie : [[Réglages - Atelier et CAMP]]
 
-Atelier : atelier + « supported » + objet + rayon + lancer + début
+Atelier, prise en charge, objets, tests de ligne droite : début
 
 - Nom complet : `fWorkshopSupportedItemRayCastStart:Workshop`
 - Valeur dans le jeu : **16**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "crime + faveur + base + valeur"
+role: "Crimes : valeur de base de faveur"
 valeur: "0"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+7FFBDE8"
@@ -11,7 +11,7 @@ categorie: "Dialogues et quêtes"
 
 Système : [[Quêtes et dialogues]] · Catégorie : [[Réglages - Dialogues et quêtes]]
 
-crime + faveur + base + valeur
+Crimes : valeur de base de faveur
 
 - Nom complet : `iCrimeFavorBaseValue`
 - Valeur dans le jeu : **0**

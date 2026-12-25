@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + contournement + direction + but + angle + décalage"
+role: "Combat des PNJ, contournement, direction, destination : décalage d'angle"
 valeur: "15"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8003CC0"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + contournement + direction + but + angle + décalage
+Combat des PNJ, contournement, direction, destination : décalage d'angle
 
 - Nom complet : `fCombatFlankingDirectionGoalAngleOffset`
 - Valeur dans le jeu : **15**

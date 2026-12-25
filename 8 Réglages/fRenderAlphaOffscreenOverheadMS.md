@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Affichage : rendu graphique + transparence + hors écran + « overhead » + millisecondes"
+role: "Affichage, hors de l'écran, « Overhead » : opacité du rendu, en millisecondes"
 valeur: "0.75"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80FF088"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Affichage : rendu graphique + transparence + hors écran + « overhead » + millisecondes
+Affichage, hors de l'écran, « Overhead » : opacité du rendu, en millisecondes
 
 - Nom complet : `fRenderAlphaOffscreenOverheadMS:Display`
 - Valeur dans le jeu : **0.75**

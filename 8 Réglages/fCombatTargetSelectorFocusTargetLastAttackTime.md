@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + cible + choix + mise au point + dernier + attaque + temps"
+role: "Combat des PNJ, choix de la cible, mise au point : durée d'attaque la dernière fois"
 valeur: "5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+800BC40"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + cible + choix + mise au point + dernier + attaque + temps
+Combat des PNJ, choix de la cible, mise au point : durée d'attaque la dernière fois
 
 - Nom complet : `fCombatTargetSelectorFocusTargetLastAttackTime`
 - Valeur dans le jeu : **5**

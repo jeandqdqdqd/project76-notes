@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Test : « stall » + détection + délai dépassé + secondes"
+role: "Tests, blocages du jeu : délai avant abandon de détection, en secondes"
 valeur: "60"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8100B88"
@@ -11,7 +11,7 @@ categorie: "Technique et tests"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Technique et tests]]
 
-Test : « stall » + détection + délai dépassé + secondes
+Tests, blocages du jeu : délai avant abandon de détection, en secondes
 
 - Nom complet : `fStallDetectionTimeoutSec:Debug`
 - Valeur dans le jeu : **60**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Affichage : groupe + détail à distance + division"
+role: "Affichage, groupe, détail au loin : la séparation"
 valeur: "0.25"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+816EC28"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Affichage : groupe + détail à distance + division
+Affichage, groupe, détail au loin : la séparation
 
 - Nom complet : `fClusterLodSplit:Display`
 - Valeur dans le jeu : **0.25**

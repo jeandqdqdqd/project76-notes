@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + éviter + menace + coup d'œil + temps"
+role: "Combat des PNJ, esquive : durée de regard"
 valeur: "0.5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8008BE0"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + éviter + menace + coup d'œil + temps
+Combat des PNJ, esquive : durée de regard
 
 - Nom complet : `fCombatAvoidThreatGlanceTime`
 - Valeur dans le jeu : **0.5**

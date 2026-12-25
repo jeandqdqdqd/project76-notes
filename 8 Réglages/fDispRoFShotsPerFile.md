@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "affichage + « ro » + F + tir + par + fichier"
+role: "Lecture seule, tir par les fichiers : décalage (F)"
 valeur: "20"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80139F0"
@@ -11,7 +11,7 @@ categorie: "Autres"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Autres]]
 
-affichage + « ro » + F + tir + par + fichier
+Lecture seule, tir par les fichiers : décalage (F)
 
 - Nom complet : `fDispRoFShotsPerFile`
 - Valeur dans le jeu : **20**

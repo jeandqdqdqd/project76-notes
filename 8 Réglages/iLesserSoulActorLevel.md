@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "« lesser » + âme (Skyrim) + personnage + niveau"
+role: "Âmes (reste de Skyrim) faibles : niveau des personnages"
 valeur: "4"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+801DF58"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-« lesser » + âme (Skyrim) + personnage + niveau
+Âmes (reste de Skyrim) faibles : niveau des personnages
 
 - Nom complet : `iLesserSoulActorLevel`
 - Valeur dans le jeu : **4**

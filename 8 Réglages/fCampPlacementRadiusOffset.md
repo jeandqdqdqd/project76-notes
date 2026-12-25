@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "C.A.M.P. + placement + rayon + décalage"
+role: "C.A.M.P., construction : décalage de rayon"
 valeur: "32"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FD9DC8"
@@ -11,7 +11,7 @@ categorie: "Atelier et CAMP"
 
 Système : [[CAMP et atelier]] · Catégorie : [[Réglages - Atelier et CAMP]]
 
-C.A.M.P. + placement + rayon + décalage
+C.A.M.P., construction : décalage de rayon
 
 - Nom complet : `fCampPlacementRadiusOffset`
 - Valeur dans le jeu : **32**

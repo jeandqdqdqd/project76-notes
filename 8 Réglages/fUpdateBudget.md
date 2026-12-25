@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Arbres : mise à jour + budget"
+role: "Arbres : budget de mise à jour"
 valeur: "1.5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+802C2D0"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Arbres : mise à jour + budget
+Arbres : budget de mise à jour
 
 - Nom complet : `fUpdateBudget:Trees`
 - Valeur dans le jeu : **1.5**

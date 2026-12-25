@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "IA + pourcentage + P + plafond + « spoken » + course + fin + « result »"
+role: "PNJ, parole, course, fin, résultat : limite (P), en pourcentage"
 valeur: "0.75"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFCA08"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-IA + pourcentage + P + plafond + « spoken » + course + fin + « result »
+PNJ, parole, course, fin, résultat : limite (P), en pourcentage
 
 - Nom complet : `fAIPercentPCapSpokenRunEndResult`
 - Valeur dans le jeu : **0.75**

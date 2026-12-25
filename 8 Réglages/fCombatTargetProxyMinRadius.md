@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + cible + remplaçant + minimum + rayon"
+role: "Combat des PNJ, cible : rayon minimum de remplaçant"
 valeur: "16"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+800C020"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + cible + remplaçant + minimum + rayon
+Combat des PNJ, cible : rayon minimum de remplaçant
 
 - Nom complet : `fCombatTargetProxyMinRadius`
 - Valeur dans le jeu : **16**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "flèche + rebond + linéaire + vitesse"
+role: "Arc et flèches : vitesse linéaire de rebond"
 valeur: "0.1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8012A70"
@@ -11,7 +11,7 @@ categorie: "Armes"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armes]]
 
-flèche + rebond + linéaire + vitesse
+Arc et flèches : vitesse linéaire de rebond
 
 - Nom complet : `fArrowBounceLinearSpeed`
 - Valeur dans le jeu : **0.1**

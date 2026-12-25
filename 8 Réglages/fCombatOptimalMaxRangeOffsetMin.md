@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + idéal + maximum + portée + décalage + minimum"
+role: "Combat des PNJ : décalage maximum minimum de portée idéale"
 valeur: "128"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8002EC0"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + idéal + maximum + portée + décalage + minimum
+Combat des PNJ : décalage maximum minimum de portée idéale
 
 - Nom complet : `fCombatOptimalMaxRangeOffsetMin`
 - Valeur dans le jeu : **128**

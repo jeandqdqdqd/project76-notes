@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + couverture + portée + cible + distance + maximum"
+role: "Combat des PNJ, à couvert, portée : distance maximum de la cible"
 valeur: "2048"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8005D20"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + couverture + portée + cible + distance + maximum
+Combat des PNJ, à couvert, portée : distance maximum de la cible
 
 - Nom complet : `fCombatCoverRangeTargetDistanceMax`
 - Valeur dans le jeu : **2048**

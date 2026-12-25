@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Affichage : « visualize » + mémoire tampon + type"
+role: "Affichage, visibilité : type de réserve"
 valeur: "-1"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+8174EA8"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Affichage : « visualize » + mémoire tampon + type
+Affichage, visibilité : type de réserve
 
 - Nom complet : `iVisualizeBufferBufferType:Display`
 - Valeur dans le jeu : **-1**

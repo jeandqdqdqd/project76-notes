@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "recherche de distance + « comfort » + zone + atténuation + distance + « sc »"
+role: "Portée, calme, zone, « SC » : distance d'atténuation"
 valeur: "64"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FCDBA8"
@@ -11,7 +11,7 @@ categorie: "Autres"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Autres]]
 
-recherche de distance + « comfort » + zone + atténuation + distance + « sc »
+Portée, calme, zone, « SC » : distance d'atténuation
 
 - Nom complet : `fRangingComfortZoneFalloffDistanceSC`
 - Valeur dans le jeu : **64**

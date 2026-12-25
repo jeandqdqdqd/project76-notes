@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "atelier + budget + catégorie + zone de marche"
+role: "Atelier, surfaces de déplacement : type de budget"
 valeur: "2"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FDEF88"
@@ -11,7 +11,7 @@ categorie: "Atelier et CAMP"
 
 Système : [[CAMP et atelier]] · Catégorie : [[Réglages - Atelier et CAMP]]
 
-atelier + budget + catégorie + zone de marche
+Atelier, surfaces de déplacement : type de budget
 
 - Nom complet : `fWorkshopBudgetCategoryNavmesh`
 - Valeur dans le jeu : **2**

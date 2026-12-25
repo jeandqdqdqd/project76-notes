@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Chemins des PNJ : maximum + distance + depuis + zone de marche + multiplicateur"
+role: "Chemins des PNJ, distance : multiplicateur maximum des surfaces de déplacement"
 valeur: "0.25"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+816CDE8"
@@ -11,7 +11,7 @@ categorie: "Déplacement des PNJ"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - Déplacement des PNJ]]
 
-Chemins des PNJ : maximum + distance + depuis + zone de marche + multiplicateur
+Chemins des PNJ, distance : multiplicateur maximum des surfaces de déplacement
 
 - Nom complet : `fMaxDistanceFromNavmeshMult:Pathfinding`
 - Valeur dans le jeu : **0.25**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Affichage : soleil + ombre + « constant » + mise à jour + temps"
+role: "Affichage, soleil, ombres : durée de mise à jour fixe"
 valeur: "0.1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8171B70"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Affichage : soleil + ombre + « constant » + mise à jour + temps
+Affichage, soleil, ombres : durée de mise à jour fixe
 
 - Nom complet : `fSunShadowConstantUpdateTime:Display`
 - Valeur dans le jeu : **0.1**

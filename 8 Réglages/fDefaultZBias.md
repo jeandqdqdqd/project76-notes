@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Chemins des PNJ (test) : par défaut + Z + biais"
+role: "Chemins des PNJ (test) : petit décalage par défaut, axe Z"
 valeur: "50"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+816B220"
@@ -11,7 +11,7 @@ categorie: "Déplacement des PNJ"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - Déplacement des PNJ]]
 
-Chemins des PNJ (test) : par défaut + Z + biais
+Chemins des PNJ (test) : petit décalage par défaut, axe Z
 
 - Nom complet : `fDefaultZBias:PathingDebug`
 - Valeur dans le jeu : **50**

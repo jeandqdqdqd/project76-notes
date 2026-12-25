@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "œil + haut + maximum + mouvement des yeux + coordonnée + décalage"
+role: "Yeux, vers le haut, petits mouvements des yeux : décalage maximum de position"
 valeur: "-0.05"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+802B910"
@@ -11,7 +11,7 @@ categorie: "Autres"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Autres]]
 
-œil + haut + maximum + mouvement des yeux + coordonnée + décalage
+Yeux, vers le haut, petits mouvements des yeux : décalage maximum de position
 
 - Nom complet : `fEyeUpMaximumSaccadeCoordOffset`
 - Valeur dans le jeu : **-0.05**

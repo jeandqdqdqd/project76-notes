@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "EnlightenExport : automatique + « uv » + « simp » + maximum + distance"
+role: "EnlightenExport : distance simplifiée maximum de l'image collée sur le modèle automatique"
 valeur: "50"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8170D20"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-EnlightenExport : automatique + « uv » + « simp » + maximum + distance
+EnlightenExport : distance simplifiée maximum de l'image collée sur le modèle automatique
 
 - Nom complet : `fAutoUvSimpMaxDistance:EnlightenExport`
 - Valeur dans le jeu : **50**

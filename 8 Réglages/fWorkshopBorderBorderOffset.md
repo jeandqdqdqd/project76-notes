@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Atelier : atelier + bordure + décalage"
+role: "Atelier : décalage du bord"
 valeur: "-30"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FDF958"
@@ -11,7 +11,7 @@ categorie: "Atelier et CAMP"
 
 Système : [[CAMP et atelier]] · Catégorie : [[Réglages - Atelier et CAMP]]
 
-Atelier : atelier + bordure + décalage
+Atelier : décalage du bord
 
 - Nom complet : `fWorkshopBorderBorderOffset:Workshop`
 - Valeur dans le jeu : **-30**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + à couvert + chemin + mise à jour + début + distance + seuil"
+role: "Combat des PNJ, à couvert, mise à jour, début : seuil de distance"
 valeur: "32"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8006A20"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + à couvert + chemin + mise à jour + début + distance + seuil
+Combat des PNJ, à couvert, mise à jour, début : seuil de distance
 
 - Nom complet : `fCombatCoveredPathUpdateStartDistanceThreshold`
 - Valeur dans le jeu : **32**

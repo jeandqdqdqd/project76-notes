@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + charge/ruée + « go » + proche/fermer + si + pas + « hitting » + temps"
+role: "Combat des PNJ, charge, départ : durée de près sans impact"
 valeur: "6"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80047E0"
@@ -11,7 +11,7 @@ categorie: "Combat"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Combat]]
 
-combat + charge/ruée + « go » + proche/fermer + si + pas + « hitting » + temps
+Combat des PNJ, charge, départ : durée de près sans impact
 
 - Nom complet : `fCombatChargingGoCloseIfNotHittingTime`
 - Valeur dans le jeu : **6**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Affichage : reflets + bord + téléportation + début"
+role: "Affichage, reflets, bord, voyage : début"
 valeur: "0.05"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8174DA0"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Affichage : reflets + bord + téléportation + début
+Affichage, reflets, bord, voyage : début
 
 - Nom complet : `fReflectionsEdgeWarpStart:Display`
 - Valeur dans le jeu : **0.05**

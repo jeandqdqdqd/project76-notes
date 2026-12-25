@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + recherche + lieu + attaque + coup reçu/donné + rayon"
+role: "Combat des PNJ, recherche de la cible, lieu, attaque : rayon d'impact"
 valeur: "128"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8009DC0"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + recherche + lieu + attaque + coup reçu/donné + rayon
+Combat des PNJ, recherche de la cible, lieu, attaque : rayon d'impact
 
 - Nom complet : `fCombatSearchLocationAttackHitRadius`
 - Valeur dans le jeu : **128**

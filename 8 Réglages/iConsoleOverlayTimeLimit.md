@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Menu : console + superposition + temps + limite"
+role: "Menu, console, affichage en jeu : limite de durée"
 valeur: "5"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+8066F18"
@@ -11,7 +11,7 @@ categorie: "Interface et Pip-Boy"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Réglages - Interface et Pip-Boy]]
 
-Menu : console + superposition + temps + limite
+Menu, console, affichage en jeu : limite de durée
 
 - Nom complet : `iConsoleOverlayTimeLimit:Menu`
 - Valeur dans le jeu : **5**

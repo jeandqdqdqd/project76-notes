@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "verrouillage/serrure + niveau + maximum + terminal"
+role: "Terminaux : niveau maximum de verrouillage"
 valeur: "253"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+7FD3338"
@@ -11,7 +11,7 @@ categorie: "Joueur"
 
 Système : [[Joueur]] · Catégorie : [[Réglages - Joueur]]
 
-verrouillage/serrure + niveau + maximum + terminal
+Terminaux : niveau maximum de verrouillage
 
 - Nom complet : `iLockLevelMaxTerminal`
 - Valeur dans le jeu : **253**

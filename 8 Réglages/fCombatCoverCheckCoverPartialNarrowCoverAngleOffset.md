@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + couverture + vérification + partiel + « narrow » + angle + décalage"
+role: "Combat des PNJ, à couvert, vérification, à couvert partiel étroit : décalage d'angle"
 valeur: "-5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8004E80"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + couverture + vérification + partiel + « narrow » + angle + décalage
+Combat des PNJ, à couvert, vérification, à couvert partiel étroit : décalage d'angle
 
 - Nom complet : `fCombatCoverCheckCoverPartialNarrowCoverAngleOffset`
 - Valeur dans le jeu : **-5**

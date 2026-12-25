@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "« bloody » + « mess » + exploser + chance"
+role: "Sang, désordre : chance des explosions"
 valeur: "15"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+8012FD0"
@@ -11,7 +11,7 @@ categorie: "Autres"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Autres]]
 
-« bloody » + « mess » + exploser + chance
+Sang, désordre : chance des explosions
 
 - Nom complet : `iBloodyMessExplodeChance`
 - Valeur dans le jeu : **15**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "crochetage + casser + compétence + base"
+role: "Crochetage, usure et réparation : les compétences de base"
 valeur: "1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+801B9D8"
@@ -11,7 +11,7 @@ categorie: "Joueur"
 
 Système : [[Joueur]] · Catégorie : [[Réglages - Joueur]]
 
-crochetage + casser + compétence + base
+Crochetage, usure et réparation : les compétences de base
 
 - Nom complet : `fLockpickBreakSkillBase`
 - Valeur dans le jeu : **1**

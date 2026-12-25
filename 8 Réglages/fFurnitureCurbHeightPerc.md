@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "meuble + « curb » + hauteur + pourcentage"
+role: "Meubles : hauteur de « Curb », en pourcentage"
 valeur: "0.1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FD74E0"
@@ -11,7 +11,7 @@ categorie: "Autres"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Autres]]
 
-meuble + « curb » + hauteur + pourcentage
+Meubles : hauteur de « Curb », en pourcentage
 
 - Nom complet : `fFurnitureCurbHeightPerc`
 - Valeur dans le jeu : **0.1**

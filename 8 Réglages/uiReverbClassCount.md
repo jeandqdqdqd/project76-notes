@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "I + « reverb » + classe + nombre"
+role: "Écho : nombre de type"
 valeur: "6"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+7FED798"
@@ -11,7 +11,7 @@ categorie: "Autres"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Autres]]
 
-I + « reverb » + classe + nombre
+Écho : nombre de type
 
 - Nom complet : `uiReverbClassCount`
 - Valeur dans le jeu : **6**

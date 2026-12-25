@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "œil + maximum + temps + actif/sur + cible + avant + mouvement des yeux"
+role: "Yeux : durée maximum sur la cible avant petits mouvements des yeux"
 valeur: "2"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+802B8B0"
@@ -11,7 +11,7 @@ categorie: "Autres"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Autres]]
 
-œil + maximum + temps + actif/sur + cible + avant + mouvement des yeux
+Yeux : durée maximum sur la cible avant petits mouvements des yeux
 
 - Nom complet : `fEyeMaxTimeOnTargetBeforeSaccade`
 - Valeur dans le jeu : **2**

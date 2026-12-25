@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + recherche + prendre + couverture + réaction + temps"
+role: "Combat des PNJ, mise à couvert : durée de réaction"
 valeur: "2.5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+800A040"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + recherche + prendre + couverture + réaction + temps
+Combat des PNJ, mise à couvert : durée de réaction
 
 - Nom complet : `fCombatSearchTakeCoverReactionTime`
 - Valeur dans le jeu : **2.5**

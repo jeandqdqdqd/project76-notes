@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "discrétion + sommeil + bonus"
+role: "Discrétion : bonus de sommeil"
 valeur: "0"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFB148"
@@ -11,7 +11,7 @@ categorie: "Discrétion et détection"
 
 Système : [[Discrétion]] · Catégorie : [[Réglages - Discrétion et détection]]
 
-discrétion + sommeil + bonus
+Discrétion : bonus de sommeil
 
 - Nom complet : `fSneakSleepBonus`
 - Valeur dans le jeu : **0**

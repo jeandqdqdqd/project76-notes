@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Dialogue : dialogue + caméra + joueur + commandes + délai"
+role: "Dialogues, caméra, joueur : délai des commandes"
 valeur: "0.133333"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8035788"
@@ -11,7 +11,7 @@ categorie: "Dialogues et quêtes"
 
 Système : [[Quêtes et dialogues]] · Catégorie : [[Réglages - Dialogues et quêtes]]
 
-Dialogue : dialogue + caméra + joueur + commandes + délai
+Dialogues, caméra, joueur : délai des commandes
 
 - Nom complet : `fDialogueCameraPlayerControlsDelay:Dialogue`
 - Valeur dans le jeu : **0.133333**

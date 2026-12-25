@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "IA + « escort » + début + arrêt + délai + temps"
+role: "PNJ, escorte, début, fin : durée de délai"
 valeur: "1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFCFA8"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-IA + « escort » + début + arrêt + délai + temps
+PNJ, escorte, début, fin : durée de délai
 
 - Nom complet : `fAIEscortStartStopDelayTime`
 - Valeur dans le jeu : **1**

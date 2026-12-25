@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "bouclier + « scaling » + facteur"
+role: "Protection : coefficient d'échelle"
 valeur: "0.2"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8014A30"
@@ -11,7 +11,7 @@ categorie: "Autres"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Autres]]
 
-bouclier + « scaling » + facteur
+Protection : coefficient d'échelle
 
 - Nom complet : `fShieldScalingFactor`
 - Valeur dans le jeu : **0.2**

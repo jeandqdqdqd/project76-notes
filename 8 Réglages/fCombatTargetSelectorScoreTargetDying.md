@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + cible + choix + score + « dying »"
+role: "Combat des PNJ, choix de la cible, mort : note"
 valeur: "-500"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+800BD00"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + cible + choix + score + « dying »
+Combat des PNJ, choix de la cible, mort : note
 
 - Nom complet : `fCombatTargetSelectorScoreTargetDying`
 - Valeur dans le jeu : **-500**

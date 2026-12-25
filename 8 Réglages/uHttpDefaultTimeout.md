@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Plateforme : « http » + par défaut + délai dépassé"
+role: "Plateforme : délai avant abandon par défaut de l'adresse réseau"
 valeur: "30000"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+80F42C0"
@@ -11,7 +11,7 @@ categorie: "Réseau et serveur"
 
 Système : [[Réseau et serveur]] · Catégorie : [[Réglages - Réseau et serveur]]
 
-Plateforme : « http » + par défaut + délai dépassé
+Plateforme : délai avant abandon par défaut de l'adresse réseau
 
 - Nom complet : `uHttpDefaultTimeout:Platform`
 - Valeur dans le jeu : **30000**

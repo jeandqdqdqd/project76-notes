@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Commandes : premier + vers + troisième personne + angulaire + « scalar »"
+role: "Commandes, premier avant à la troisième personne : échelle d'angle"
 valeur: "4"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8060120"
@@ -11,7 +11,7 @@ categorie: "Commandes"
 
 Système : [[Joueur]] · Catégorie : [[Réglages - Commandes]]
 
-Commandes : premier + vers + troisième personne + angulaire + « scalar »
+Commandes, premier avant à la troisième personne : échelle d'angle
 
 - Nom complet : `fFirstToThirdPersonAngularScalar:Controls`
 - Valeur dans le jeu : **4**

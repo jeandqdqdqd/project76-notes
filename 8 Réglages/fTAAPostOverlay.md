@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Affichage : « taa » + après + superposition"
+role: "Affichage : le lissage des bords après l'affichage en jeu"
 valeur: "0.21"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8171B10"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Affichage : « taa » + après + superposition
+Affichage : le lissage des bords après l'affichage en jeu
 
 - Nom complet : `fTAAPostOverlay:Display`
 - Valeur dans le jeu : **0.21**

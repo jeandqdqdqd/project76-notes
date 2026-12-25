@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "magie/effets + « accumulating » + modificateur + effet + maintenir + durée"
+role: "Effets magiques, accumulation, correction : durée de maintien"
 valeur: "0.5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+801E0D8"
@@ -11,7 +11,7 @@ categorie: "Magie, chimie et effets"
 
 Système : [[Perks, magie et effets]] · Catégorie : [[Réglages - Magie, chimie et effets]]
 
-magie/effets + « accumulating » + modificateur + effet + maintenir + durée
+Effets magiques, accumulation, correction : durée de maintien
 
 - Nom complet : `fMagicAccumulatingModifierEffectHoldDuration`
 - Valeur dans le jeu : **0.5**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "I + maximum + coup reçu/donné + nombre + par + événement + message"
+role: "Événements, texte : nombre maximum d'impact par impact"
 valeur: "32"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+8057BE0"
@@ -11,7 +11,7 @@ categorie: "Autres"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Autres]]
 
-I + maximum + coup reçu/donné + nombre + par + événement + message
+Événements, texte : nombre maximum d'impact par impact
 
 - Nom complet : `uiMaxHitCountPerHitEventMsg`
 - Valeur dans le jeu : **32**

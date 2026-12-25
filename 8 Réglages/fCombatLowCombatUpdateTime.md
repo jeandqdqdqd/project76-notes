@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + bas + mise à jour + temps"
+role: "Combat des PNJ, en combat bas : durée de mise à jour"
 valeur: "1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8000A60"
@@ -11,7 +11,7 @@ categorie: "Combat"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Combat]]
 
-combat + bas + mise à jour + temps
+Combat des PNJ, en combat bas : durée de mise à jour
 
 - Nom complet : `fCombatLowCombatUpdateTime`
 - Valeur dans le jeu : **1**

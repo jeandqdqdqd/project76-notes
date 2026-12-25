@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + zone + standard + vérification + vue + dispersion/cône + distance + minimum"
+role: "Combat des PNJ, zone, vérification normal, regard : distance minimum de cône"
 valeur: "1024"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+800B3E0"
@@ -11,7 +11,7 @@ categorie: "Armes"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armes]]
 
-combat + zone + standard + vérification + vue + dispersion/cône + distance + minimum
+Combat des PNJ, zone, vérification normal, regard : distance minimum de cône
 
 - Nom complet : `fCombatAreaStandardCheckViewConeDistanceMin`
 - Valeur dans le jeu : **1024**

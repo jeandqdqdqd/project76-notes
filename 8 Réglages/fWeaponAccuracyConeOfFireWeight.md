@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "arme + précision + dispersion/cône + de + tir/feu + poids"
+role: "Armes, précision, cône : poids de tir"
 valeur: "0.6"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8013DD0"
@@ -11,7 +11,7 @@ categorie: "Armes"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armes]]
 
-arme + précision + dispersion/cône + de + tir/feu + poids
+Armes, précision, cône : poids de tir
 
 - Nom complet : `fWeaponAccuracyConeOfFireWeight`
 - Valeur dans le jeu : **0.6**

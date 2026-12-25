@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Physique : flottant + objet + limite + décalage + force + distance + depuis + centre"
+role: "Physique, flottement, objets, limite, décalage, du centre : distance de force"
 valeur: "0.1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8032308"
@@ -11,7 +11,7 @@ categorie: "Animation et physique"
 
 Système : [[Animation et physique]] · Catégorie : [[Réglages - Animation et physique]]
 
-Physique : flottant + objet + limite + décalage + force + distance + depuis + centre
+Physique, flottement, objets, limite, décalage, du centre : distance de force
 
 - Nom complet : `fFloatingObjectClampOffsetForceDistanceFromCenter:Havok`
 - Valeur dans le jeu : **0.1**

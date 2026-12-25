@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "flèche + tremblement + « period »"
+role: "Arc et flèches : rythme de balancement"
 valeur: "0.05"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FE2B68"
@@ -11,7 +11,7 @@ categorie: "Armes"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armes]]
 
-flèche + tremblement + « period »
+Arc et flèches : rythme de balancement
 
 - Nom complet : `fArrowWobblePeriod`
 - Valeur dans le jeu : **0.05**

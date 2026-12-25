@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + recherche + « wander » + distance"
+role: "Combat des PNJ, recherche de la cible : distance de promenade"
 valeur: "512"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8009C20"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + recherche + « wander » + distance
+Combat des PNJ, recherche de la cible : distance de promenade
 
 - Nom complet : `fCombatSearchWanderDistance`
 - Valeur dans le jeu : **512**

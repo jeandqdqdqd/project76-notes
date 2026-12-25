@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "suivre + arrêt + zone + minimum + multiplicateur"
+role: "Suivi, fin : multiplicateur minimum de la zone"
 valeur: "0.5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFE6C8"
@@ -11,7 +11,7 @@ categorie: "Autres"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Autres]]
 
-suivre + arrêt + zone + minimum + multiplicateur
+Suivi, fin : multiplicateur minimum de la zone
 
 - Nom complet : `fFollowStopZoneMinMult`
 - Valeur dans le jeu : **0.5**

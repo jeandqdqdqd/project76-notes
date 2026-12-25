@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Paysage : atterrissage/terrain + bordure + 2 + B"
+role: "Paysage, atterrissage : le bord, part de bleu (n° 2)"
 valeur: "0"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+7FE0C88"
@@ -11,7 +11,7 @@ categorie: "Monde et météo"
 
 Système : [[Monde et lieux]] · Catégorie : [[Réglages - Monde et météo]]
 
-Paysage : atterrissage/terrain + bordure + 2 + B
+Paysage, atterrissage : le bord, part de bleu (n° 2)
 
 - Nom complet : `iLandBorder2B:Landscape`
 - Valeur dans le jeu : **0**

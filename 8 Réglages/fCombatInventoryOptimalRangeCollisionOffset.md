@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + inventaire + idéal + portée + collision + décalage"
+role: "Combat des PNJ, choix de l'équipement, portée idéale : décalage des collisions"
 valeur: "1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8008540"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + inventaire + idéal + portée + collision + décalage
+Combat des PNJ, choix de l'équipement, portée idéale : décalage des collisions
 
 - Nom complet : `fCombatInventoryOptimalRangeCollisionOffset`
 - Valeur dans le jeu : **1**

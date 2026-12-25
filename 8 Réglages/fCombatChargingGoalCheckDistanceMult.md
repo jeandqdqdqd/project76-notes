@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + charge/ruée + but + vérification + distance + multiplicateur"
+role: "Combat des PNJ, charge, destination, vérification : multiplicateur de distance"
 valeur: "0.75"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80044C0"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + charge/ruée + but + vérification + distance + multiplicateur
+Combat des PNJ, charge, destination, vérification : multiplicateur de distance
 
 - Nom complet : `fCombatChargingGoalCheckDistanceMult`
 - Valeur dans le jeu : **0.75**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "météo + « trans » + minimum"
+role: "Météo : « Trans » minimum"
 valeur: "0.01"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFA070"
@@ -11,7 +11,7 @@ categorie: "Monde et météo"
 
 Système : [[Monde et lieux]] · Catégorie : [[Réglages - Monde et météo]]
 
-météo + « trans » + minimum
+Météo : « Trans » minimum
 
 - Nom complet : `fWeatherTransMin`
 - Valeur dans le jeu : **0.01**

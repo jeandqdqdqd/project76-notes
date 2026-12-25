@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Interface : joueur + joueur inactif + « extend » + pourcentage"
+role: "Interface, joueur, inactivité du joueur : extension, en pourcentage"
 valeur: "0.25"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80226A0"
@@ -11,7 +11,7 @@ categorie: "Interface et Pip-Boy"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Réglages - Interface et Pip-Boy]]
 
-Interface : joueur + joueur inactif + « extend » + pourcentage
+Interface, joueur, inactivité du joueur : extension, en pourcentage
 
 - Nom complet : `fPlayerAfkExtendPercent:Interface`
 - Valeur dans le jeu : **0.25**

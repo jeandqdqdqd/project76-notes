@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "« summoned » + créature + recherche + rayon"
+role: "Invocation : rayon de recherche des créatures"
 valeur: "512"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+801DD18"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-« summoned » + créature + recherche + rayon
+Invocation : rayon de recherche des créatures
 
 - Nom complet : `fSummonedCreatureSearchRadius`
 - Valeur dans le jeu : **512**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + acquisition + objet + idéal + portée + décalage"
+role: "Combat des PNJ, ramassage d'un objet : décalage de portée idéale"
 valeur: "384"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+800AF60"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + acquisition + objet + idéal + portée + décalage
+Combat des PNJ, ramassage d'un objet : décalage de portée idéale
 
 - Nom complet : `fCombatAcquireObjectOptimalRangeOffset`
 - Valeur dans le jeu : **384**

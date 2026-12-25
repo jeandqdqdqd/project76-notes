@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "fuite + distance + intérieur"
+role: "En intérieur : distance de fuite"
 valeur: "3000"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8010EB0"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-fuite + distance + intérieur
+En intérieur : distance de fuite
 
 - Nom complet : `fFleeDistanceInterior`
 - Valeur dans le jeu : **3000**

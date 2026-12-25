@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Caméra : monde + orientation + portée"
+role: "Caméra, monde : portée de rotation gauche-droite"
 valeur: "80"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8035FF8"
@@ -11,7 +11,7 @@ categorie: "Caméra"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Caméra]]
 
-Caméra : monde + orientation + portée
+Caméra, monde : portée de rotation gauche-droite
 
 - Nom complet : `fWorldYawRange:Camera`
 - Valeur dans le jeu : **80**

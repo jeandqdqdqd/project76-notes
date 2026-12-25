@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Babylon (mode de jeu) + joueur + vie + décalage"
+role: "Nuclear Winter, joueur : décalage de la vie"
 valeur: "0"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8028720"
@@ -11,7 +11,7 @@ categorie: "Modes de jeu"
 
 Système : [[Événements et modes de jeu]] · Catégorie : [[Réglages - Modes de jeu]]
 
-Babylon (mode de jeu) + joueur + vie + décalage
+Nuclear Winter, joueur : décalage de la vie
 
 - Nom complet : `fBabylonPlayerHealthOffset`
 - Valeur dans le jeu : **0**

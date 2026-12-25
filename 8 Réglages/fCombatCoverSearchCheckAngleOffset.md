@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + couverture + recherche + vérification + angle + décalage"
+role: "Combat des PNJ, à couvert, recherche, vérification : décalage d'angle"
 valeur: "5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8004FA0"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + couverture + recherche + vérification + angle + décalage
+Combat des PNJ, à couvert, recherche, vérification : décalage d'angle
 
 - Nom complet : `fCombatCoverSearchCheckAngleOffset`
 - Valeur dans le jeu : **5**

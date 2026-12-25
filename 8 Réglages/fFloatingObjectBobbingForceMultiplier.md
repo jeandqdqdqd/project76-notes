@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Physique : flottant + objet + « bobbing » + force + multiplicateur"
+role: "Physique, flottement, objets, balancement : multiplicateur de force"
 valeur: "0.1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8032348"
@@ -11,7 +11,7 @@ categorie: "Animation et physique"
 
 Système : [[Animation et physique]] · Catégorie : [[Réglages - Animation et physique]]
 
-Physique : flottant + objet + « bobbing » + force + multiplicateur
+Physique, flottement, objets, balancement : multiplicateur de force
 
 - Nom complet : `fFloatingObjectBobbingForceMultiplier:Havok`
 - Valeur dans le jeu : **0.1**

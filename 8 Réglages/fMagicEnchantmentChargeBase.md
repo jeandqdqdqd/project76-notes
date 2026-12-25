@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "magie/effets + enchantement + charge + base"
+role: "Effets magiques, enchantement : charge de base"
 valeur: "0"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+801D178"
@@ -11,7 +11,7 @@ categorie: "Fabrication et objets"
 
 Système : [[Inventaire et objets]] · Catégorie : [[Réglages - Fabrication et objets]]
 
-magie/effets + enchantement + charge + base
+Effets magiques, enchantement : charge de base
 
 - Nom complet : `fMagicEnchantmentChargeBase`
 - Valeur dans le jeu : **0**

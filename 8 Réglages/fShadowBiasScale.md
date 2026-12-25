@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Affichage : ombre + biais + échelle"
+role: "Affichage, ombres : échelle de petit décalage"
 valeur: "1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8173BF0"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Affichage : ombre + biais + échelle
+Affichage, ombres : échelle de petit décalage
 
 - Nom complet : `fShadowBiasScale:Display`
 - Valeur dans le jeu : **1**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Caméra : 3 + « rd » + personne + visée + distance"
+role: "Caméra, « rd », personnages : distance de visée (n° 3)"
 valeur: "30"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80668E8"
@@ -11,7 +11,7 @@ categorie: "Caméra"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Caméra]]
 
-Caméra : 3 + « rd » + personne + visée + distance
+Caméra, « rd », personnages : distance de visée (n° 3)
 
 - Nom complet : `f3rdPersonAimDist:Camera`
 - Valeur dans le jeu : **30**

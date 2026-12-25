@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Interface : manette + curseur + zone morte"
+role: "Interface, manette : zone morte du curseur"
 valeur: "0.07"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+81327F0"
@@ -11,7 +11,7 @@ categorie: "Interface et Pip-Boy"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Réglages - Interface et Pip-Boy]]
 
-Interface : manette + curseur + zone morte
+Interface, manette : zone morte du curseur
 
 - Nom complet : `fGamepadCursorDeadzone:Interface`
 - Valeur dans le jeu : **0.07**

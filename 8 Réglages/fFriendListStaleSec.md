@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Plateforme : ami + liste + « stale » + secondes"
+role: "Plateforme, alliés : la liste ancienne, en secondes"
 valeur: "300"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+806BC50"
@@ -11,7 +11,7 @@ categorie: "Réseau et serveur"
 
 Système : [[Réseau et serveur]] · Catégorie : [[Réglages - Réseau et serveur]]
 
-Plateforme : ami + liste + « stale » + secondes
+Plateforme, alliés : la liste ancienne, en secondes
 
 - Nom complet : `fFriendListStaleSec:Platform`
 - Valeur dans le jeu : **300**

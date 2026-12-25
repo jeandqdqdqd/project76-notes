@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "sang + éclaboussure + fondu + début"
+role: "Sang sur l'écran, début : atténuation"
 valeur: "0.4"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8011F90"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-sang + éclaboussure + fondu + début
+Sang sur l'écran, début : atténuation
 
 - Nom complet : `fBloodSplatterFadeStart`
 - Valeur dans le jeu : **0.4**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Météo : vent + intérieur + cellule du monde + « turbulence »"
+role: "Météo, vent, en intérieur, cellules (zones du monde) : les remous"
 valeur: "0.1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFA3F0"
@@ -11,7 +11,7 @@ categorie: "Monde et météo"
 
 Système : [[Monde et lieux]] · Catégorie : [[Réglages - Monde et météo]]
 
-Météo : vent + intérieur + cellule du monde + « turbulence »
+Météo, vent, en intérieur, cellules (zones du monde) : les remous
 
 - Nom complet : `fWindInteriorCellTurbulence:Weather`
 - Valeur dans le jeu : **0.1**

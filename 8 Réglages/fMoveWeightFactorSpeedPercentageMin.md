@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "déplacer + poids + facteur + vitesse + pourcentage + minimum"
+role: "Déplacement, poids : vitesse minimum de coefficient, en pourcentage"
 valeur: "0.6"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+801ACF0"
@@ -11,7 +11,7 @@ categorie: "Joueur"
 
 Système : [[Joueur]] · Catégorie : [[Réglages - Joueur]]
 
-déplacer + poids + facteur + vitesse + pourcentage + minimum
+Déplacement, poids : vitesse minimum de coefficient, en pourcentage
 
 - Nom complet : `fMoveWeightFactorSpeedPercentageMin`
 - Valeur dans le jeu : **0.6**

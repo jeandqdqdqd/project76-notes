@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "MEMBUDGETS : texture + « red » + zone"
+role: "MEMBUDGETS, textures : la zone, part de rouge"
 valeur: "512"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+803E158"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-MEMBUDGETS : texture + « red » + zone
+MEMBUDGETS, textures : la zone, part de rouge
 
 - Nom complet : `iTextureRedZone:MEMBUDGETS`
 - Valeur dans le jeu : **512**

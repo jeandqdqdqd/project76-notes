@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "sprint + points d'action + perte + multiplicateur"
+role: "Sprint, points d'action (PA) : multiplicateur de perte"
 valeur: "11"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8017B10"
@@ -11,7 +11,7 @@ categorie: "Joueur"
 
 Système : [[Joueur]] · Catégorie : [[Réglages - Joueur]]
 
-sprint + points d'action + perte + multiplicateur
+Sprint, points d'action (PA) : multiplicateur de perte
 
 - Nom complet : `fSprintActionPointsDrainMult`
 - Valeur dans le jeu : **11**

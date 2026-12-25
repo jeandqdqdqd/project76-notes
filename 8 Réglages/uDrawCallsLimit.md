@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Perfs : affichage/dégainer + « calls » + limite"
+role: "Perfs, rendu : limite des appels"
 valeur: "2500"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+8038B18"
@@ -11,7 +11,7 @@ categorie: "Technique et tests"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Technique et tests]]
 
-Perfs : affichage/dégainer + « calls » + limite
+Perfs, rendu : limite des appels
 
 - Nom complet : `uDrawCallsLimit:Perfs`
 - Valeur dans le jeu : **2500**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + contournement + direction + décalage + coût + multiplicateur"
+role: "Combat des PNJ, contournement, direction, décalage : multiplicateur de prix"
 valeur: "5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8003BA0"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + contournement + direction + décalage + coût + multiplicateur
+Combat des PNJ, contournement, direction, décalage : multiplicateur de prix
 
 - Nom complet : `fCombatFlankingDirectionOffsetCostMult`
 - Valeur dans le jeu : **5**

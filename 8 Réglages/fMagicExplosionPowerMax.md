@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "magie/effets + explosion + puissance + maximum"
+role: "Effets magiques, explosions : énergie maximum"
 valeur: "100"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+801D338"
@@ -11,7 +11,7 @@ categorie: "Armes"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armes]]
 
-magie/effets + explosion + puissance + maximum
+Effets magiques, explosions : énergie maximum
 
 - Nom complet : `fMagicExplosionPowerMax`
 - Valeur dans le jeu : **100**

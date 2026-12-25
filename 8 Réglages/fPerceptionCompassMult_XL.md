@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "perception + boussole + multiplicateur + « xl »"
+role: "Perception, « XL » : multiplicateur de l'affichage en jeu"
 valeur: "2"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80238A0"
@@ -11,7 +11,7 @@ categorie: "Joueur"
 
 Système : [[Joueur]] · Catégorie : [[Réglages - Joueur]]
 
-perception + boussole + multiplicateur + « xl »
+Perception, « XL » : multiplicateur de l'affichage en jeu
 
 - Nom complet : `fPerceptionCompassMult_XL`
 - Valeur dans le jeu : **2**

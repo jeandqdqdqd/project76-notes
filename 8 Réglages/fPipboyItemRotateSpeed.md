@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Pip-Boy + objet + rotation + vitesse"
+role: "Pip-Boy, objets : vitesse de rotation"
 valeur: "0.5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80482A0"
@@ -11,7 +11,7 @@ categorie: "Fabrication et objets"
 
 Système : [[Inventaire et objets]] · Catégorie : [[Réglages - Fabrication et objets]]
 
-Pip-Boy + objet + rotation + vitesse
+Pip-Boy, objets : vitesse de rotation
 
 - Nom complet : `fPipboyItemRotateSpeed`
 - Valeur dans le jeu : **0.5**

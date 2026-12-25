@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Affichage : par défaut + « leaf » + fréquence"
+role: "Affichage : rythme par défaut de la végétation"
 valeur: "4"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8171170"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Affichage : par défaut + « leaf » + fréquence
+Affichage : rythme par défaut de la végétation
 
 - Nom complet : `fDefaultLeafFrequency:Display`
 - Valeur dans le jeu : **4**

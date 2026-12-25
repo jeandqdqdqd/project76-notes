@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Combat : aide à la visée + « zero » + entrée + atténuation + secondes"
+role: "Combat, aide à la visée, zéro : atténuation des touches, en secondes"
 valeur: "0.33"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+805E968"
@@ -11,7 +11,7 @@ categorie: "Combat"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Combat]]
 
-Combat : aide à la visée + « zero » + entrée + atténuation + secondes
+Combat, aide à la visée, zéro : atténuation des touches, en secondes
 
 - Nom complet : `fMagnetismZeroInputFalloffSec:Combat`
 - Valeur dans le jeu : **0.33**

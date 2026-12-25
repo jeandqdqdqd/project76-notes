@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Commandes : sprint + arrêt + vitesse + pourcentage + seuil"
+role: "Commandes, sprint, fin : seuil de vitesse, en pourcentage"
 valeur: "0.5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+805E148"
@@ -11,7 +11,7 @@ categorie: "Commandes"
 
 Système : [[Joueur]] · Catégorie : [[Réglages - Commandes]]
 
-Commandes : sprint + arrêt + vitesse + pourcentage + seuil
+Commandes, sprint, fin : seuil de vitesse, en pourcentage
 
 - Nom complet : `fSprintStopSpeedPercentageThreshold:Controls`
 - Valeur dans le jeu : **0.5**

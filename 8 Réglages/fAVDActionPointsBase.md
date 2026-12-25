@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "valeur du personnage + points d'action + base"
+role: "Statistiques calculées : les points d'action (PA) de base"
 valeur: "60"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFF2D8"
@@ -11,7 +11,7 @@ categorie: "Joueur"
 
 Système : [[Joueur]] · Catégorie : [[Réglages - Joueur]]
 
-valeur du personnage + points d'action + base
+Statistiques calculées : les points d'action (PA) de base
 
 - Nom complet : `fAVDActionPointsBase`
 - Valeur dans le jeu : **60**

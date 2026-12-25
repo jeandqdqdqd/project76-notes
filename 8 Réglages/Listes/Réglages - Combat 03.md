@@ -7,203 +7,203 @@ Retour : [[Réglages - Combat]]
 
 | Nom | À quoi ça sert | Valeur | Adresse Cheat Engine | Serveur ? |
 |---|---|---|---|---|
-| `fCombatMagicSummonRestrictTime` | combat + magie/effets + « summon » + restreindre + temps | 30 | `Project76Profile.exe+8007660` |  |
-| [[fCombatMagicTacticalDuration]] | combat + magie/effets + « tactical » + durée | 30 | `Project76Profile.exe+80072E0` |  |
-| `fCombatMagicUsePotionWaitTime` | combat + magie/effets + utilisation + potion + attente + temps | 3 | `Project76Profile.exe+8007A00` |  |
-| `fCombatMagicWardAttackReachMult` | combat + magie/effets + protection magique + attaque + allonge + multiplicateur | 1.5 | `Project76Profile.exe+8007620` | Peut-être |
-| `fCombatMagicWardCooldownTime` | combat + magie/effets + protection magique + temps de recharge + temps | 1 | `Project76Profile.exe+80075A0` |  |
-| `fCombatMagicWardMagickaCastLimit` | combat + magie/effets + protection magique + magie (Skyrim) + lancer + limite | 0.25 | `Project76Profile.exe+80075E0` |  |
-| `fCombatMagicWardMagickaEquipLimit` | combat + magie/effets + protection magique + magie (Skyrim) + équiper + limite | 0.5 | `Project76Profile.exe+80075C0` |  |
-| `fCombatMagicWardMinCastTime` | combat + magie/effets + protection magique + minimum + lancer + temps | 1.5 | `Project76Profile.exe+8007580` | Peut-être |
-| `fCombatMantleCollisionQueryForwardOffsetCrouch` | combat + escalade + collision + requête + avant + décalage + accroupi | 53 | `Project76Profile.exe+8005220` |  |
-| [[fCombatMantleCollisionQueryHeight]] | combat + escalade + collision + requête + hauteur | 96 | `Project76Profile.exe+8005280` |  |
-| [[fCombatMantleCollisionQueryHeightThreshold]] | combat + escalade + collision + requête + hauteur + seuil | 2 | `Project76Profile.exe+8005300` |  |
-| `fCombatMantleCollisionQueryHorizontalOffsetCrouch` | combat + escalade + collision + requête + horizontal + décalage + accroupi | -6 | `Project76Profile.exe+8005260` |  |
-| `fCombatMantleCollisionQueryResultOffset` | combat + escalade + collision + requête + « result » + décalage | 5 | `Project76Profile.exe+80052E0` |  |
-| `fCombatMantleCollisionQueryTestOffset` | combat + escalade + collision + requête + test + décalage | 4 | `Project76Profile.exe+80052C0` |  |
-| `fCombatMaxHoldScore` | combat + maximum + maintenir + score | 30 | `Project76Profile.exe+80116F0` | Peut-être |
-| `fCombatMeleeIdleQuickTime` | combat + corps à corps + inactivité + rapide + temps | 0.05 | `Project76Profile.exe+8001240` |  |
-| `fCombatMeleeIdleTime` | combat + corps à corps + inactivité + temps | 0.25 | `Project76Profile.exe+8001220` |  |
-| `fCombatMeleeStrikeAngleDeadPenalty` | combat + corps à corps + frappe + angle + mort + pénalité | 30 | `Project76Profile.exe+8010D10` |  |
-| `fCombatMeleeStrikeAngleNonHostilePenalty` | combat + corps à corps + frappe + angle + non + hostile + pénalité | 15 | `Project76Profile.exe+8010D30` |  |
-| `fCombatMissileImpaleDepth` | combat + « missile » + « impale » + profondeur | -4 | `Project76Profile.exe+800F670` |  |
-| [[fCombatMissileLimbOffset]] | combat + « missile » + membre + décalage | 4 | `Project76Profile.exe+800F690` |  |
-| [[fCombatMissileStickDepth]] | combat + « missile » + « stick » + profondeur | 0 | `Project76Profile.exe+800F650` |  |
-| `fCombatMonitorBuffsTimer` | combat + « monitor » + « buffs » + minuteur | 3 | `Project76Profile.exe+8011AF0` | Peut-être |
-| `fCombatMusicNearCombatInnerRadius` | combat + musique + proche + intérieur + rayon | 2500 | `Project76Profile.exe+800FDB0` |  |
-| `fCombatMusicNearCombatOuterRadius` | combat + musique + proche + extérieur + rayon | 3500 | `Project76Profile.exe+800FDD0` |  |
-| `fCombatMusicPlayerCombatStrengthCap` | combat + musique + joueur + force + plafond | 35000 | `Project76Profile.exe+800FE90` | Peut-être |
-| [[fCombatMusicPlayerNearStrengthMult]] | combat + musique + joueur + proche + force + multiplicateur | 1 | `Project76Profile.exe+800FE70` |  |
-| [[fCombatMusicStopTime]] | combat + musique + arrêt + temps | 5 | `Project76Profile.exe+800FD90` |  |
-| [[fCombatMusicUpdateTime]] | combat + musique + mise à jour + temps | 1 | `Project76Profile.exe+800FD70` |  |
-| `fCombatOffensiveBashChanceMax` | combat + offensif + coup de crosse + chance + maximum | 0.05 | `Project76Profile.exe+8000DC0` |  |
-| `fCombatOffensiveBashChanceMin` | combat + offensif + coup de crosse + chance + minimum | 0 | `Project76Profile.exe+8000DA0` |  |
-| `fCombatOrbitTimeMax` | combat + « orbit » + temps + maximum | 6 | `Project76Profile.exe+8006D60` |  |
-| `fCombatOrbitTimeMin` | combat + « orbit » + temps + minimum | 3 | `Project76Profile.exe+8006D40` |  |
-| [[fCombatParalyzeTacticalDuration]] | combat + « paralyze » + « tactical » + durée | 10 | `Project76Profile.exe+80079E0` |  |
-| `fCombatParryChanceMax` | combat + « parry » + chance + maximum | 1 | `Project76Profile.exe+8001500` |  |
-| `fCombatParryChanceMin` | combat + « parry » + chance + minimum | 0 | `Project76Profile.exe+80014E0` |  |
-| `fCombatPathingAccelerationMult` | combat + déplacement + accélération + multiplicateur | 2 | `Project76Profile.exe+800A380` |  |
-| `fCombatPathingAddNodeMaxCost` | combat + déplacement + ajouter + nœud + maximum + coût | 1073740000.0 | `Project76Profile.exe+800A2C0` |  |
-| `fCombatPathingDecelerationMult` | combat + déplacement + décélération + multiplicateur | 2 | `Project76Profile.exe+800A3A0` |  |
-| [[fCombatPathingFindValidNavmeshLocationBuffer]] | combat + déplacement + trouver + valable + zone de marche + lieu + mémoire tampon | 16 | `Project76Profile.exe+800A5E0` |  |
-| [[fCombatPathingFindValidNavmeshLocationOffset]] | combat + déplacement + trouver + valable + zone de marche + lieu + décalage | 0.01 | `Project76Profile.exe+800A5C0` |  |
-| `fCombatPathingFloatHeightOffset` | combat + déplacement + « float » + hauteur + décalage | 64 | `Project76Profile.exe+800A580` |  |
-| [[fCombatPathingHeightOffsetMult]] | combat + déplacement + hauteur + décalage + multiplicateur | 3 | `Project76Profile.exe+800A560` |  |
-| [[fCombatPathingInitialHeadingSpeedThreshold]] | combat + déplacement + initial + cap + vitesse + seuil | 96 | `Project76Profile.exe+800A460` |  |
-| [[fCombatPathingLocationCenterOffsetMult]] | combat + déplacement + lieu + centre + décalage + multiplicateur | 0.02 | `Project76Profile.exe+800A2A0` |  |
-| `fCombatPathingLookAheadDelta` | combat + déplacement + regard + « ahead » + écart | 0.5 | `Project76Profile.exe+800F6B0` | Peut-être |
-| `fCombatPathingNormalizedRotationSpeed` | combat + déplacement + « normalized » + rotation + vitesse | 2.25 | `Project76Profile.exe+800A360` |  |
-| `fCombatPathingObstacleAvoidNodeCost` | combat + déplacement + obstacle + éviter + nœud + coût | 1 | `Project76Profile.exe+800A640` |  |
-| [[fCombatPathingPreferredAreaCostMult]] | combat + déplacement + préféré + zone + coût + multiplicateur | 0.5 | `Project76Profile.exe+800A620` |  |
-| [[fCombatPathingPreferredAreaExitCost]] | combat + déplacement + préféré + zone + sortie + coût | 256 | `Project76Profile.exe+800A600` |  |
-| `fCombatPathingRefLocationUpdateTimeMax` | combat + déplacement + objet placé + lieu + mise à jour + temps + maximum | 2.5 | `Project76Profile.exe+800A4A0` |  |
-| `fCombatPathingRefLocationUpdateTimeMin` | combat + déplacement + objet placé + lieu + mise à jour + temps + minimum | 0.25 | `Project76Profile.exe+800A480` |  |
-| [[fCombatPathingRetryWaitTime]] | combat + déplacement + réessayer + attente + temps | 0.25 | `Project76Profile.exe+800A420` |  |
-| `fCombatPathingRotationAccelerationMult` | combat + déplacement + rotation + accélération + multiplicateur | 2 | `Project76Profile.exe+800A3C0` |  |
-| `fCombatPathingSpeedValueFastRun` | combat + déplacement + vitesse + valeur + rapide + course | 2.25 | `Project76Profile.exe+800A7E0` |  |
-| `fCombatPathingSpeedValueFastWalk` | combat + déplacement + vitesse + valeur + rapide + marche | 1.167 | `Project76Profile.exe+800A760` | Peut-être |
-| `fCombatPathingSpeedValueJog` | combat + déplacement + vitesse + valeur + « jog » | 1.33 | `Project76Profile.exe+800A780` | Peut-être |
-| `fCombatPathingSpeedValueNone` | combat + déplacement + vitesse + valeur + aucun | 0 | `Project76Profile.exe+800A720` | Peut-être |
-| `fCombatPathingSpeedValueRun` | combat + déplacement + vitesse + valeur + course | 2 | `Project76Profile.exe+800A7C0` | Peut-être |
-| `fCombatPathingSpeedValueSlowRun` | combat + déplacement + vitesse + valeur + lent + course | 1.66 | `Project76Profile.exe+800A7A0` | Peut-être |
-| `fCombatPathingSpeedValueWalk` | combat + déplacement + vitesse + valeur + marche | 1 | `Project76Profile.exe+800A740` | Peut-être |
-| `fCombatPathingStopDecelerationMult` | combat + déplacement + arrêt + décélération + multiplicateur | 4 | `Project76Profile.exe+800A3E0` |  |
-| `fCombatPathingStopImmediateDecelerationMult` | combat + déplacement + arrêt + immédiat + décélération + multiplicateur | 100000 | `Project76Profile.exe+800A400` |  |
-| [[fCombatPathingTeleportCost]] | combat + déplacement + téléportation + coût | 384 | `Project76Profile.exe+800AD80` |  |
-| [[fCombatPathingTeleportNodeHeightOffset]] | combat + déplacement + téléportation + nœud + hauteur + décalage | -1024 | `Project76Profile.exe+800A340` |  |
-| `fCombatPathingTeleportTimeMax` | combat + déplacement + téléportation + temps + maximum | 4.5 | `Project76Profile.exe+800ADC0` |  |
-| `fCombatPathingTeleportTimeMin` | combat + déplacement + téléportation + temps + minimum | 1.5 | `Project76Profile.exe+800ADA0` |  |
-| `fCombatPathingTunnelControllerUpdateTime` | combat + déplacement + tunnel + manette + mise à jour + temps | 0.1 | `Project76Profile.exe+800AC80` |  |
-| `fCombatPathingTunnelMaximumTime` | combat + déplacement + tunnel + maximum + temps | 7.5 | `Project76Profile.exe+800AD00` |  |
-| `fCombatPathingTunnelRestrictTime` | combat + déplacement + tunnel + restreindre + temps | 5 | `Project76Profile.exe+800AD20` |  |
-| `fCombatPathingTunnelSpeed` | combat + déplacement + tunnel + vitesse | 256 | `Project76Profile.exe+800ACA0` |  |
-| `fCombatPathingTunnelTimeMax` | combat + déplacement + tunnel + temps + maximum | 8 | `Project76Profile.exe+800ACE0` |  |
-| `fCombatPathingTunnelTimeMin` | combat + déplacement + tunnel + temps + minimum | 2 | `Project76Profile.exe+800ACC0` |  |
-| `fCombatPerchAttackChanceMax` | combat + « perch » + attaque + chance + maximum | 1 | `Project76Profile.exe+8007000` |  |
-| `fCombatPerchAttackChanceMin` | combat + « perch » + attaque + chance + minimum | 0 | `Project76Profile.exe+8006FE0` |  |
-| `fCombatPerchAttackTimeMax` | combat + « perch » + attaque + temps + maximum | 15 | `Project76Profile.exe+8007040` |  |
-| `fCombatPerchAttackTimeMin` | combat + « perch » + attaque + temps + minimum | 4 | `Project76Profile.exe+8007020` |  |
-| [[fCombatPlayerBleedoutHealthDamageMult]] | combat + joueur + agonie + vie + dégâts + multiplicateur | 1 | `Project76Profile.exe+80132D0` |  |
-| `fCombatPlayerBodyPartDamageMult` | combat + joueur + partie du corps + dégâts + multiplicateur | 1 | `Project76Profile.exe+8012350` |  |
-| [[fCombatPlayerDamagePlayerMult]] | combat + joueur + dégâts + multiplicateur | 1 | `Project76Profile.exe+8012470` |  |
-| [[fCombatPlayerLimbDamageMult]] | combat + joueur + membre + dégâts + multiplicateur | 1 | `Project76Profile.exe+8012330` |  |
-| [[fCombatPositionAngleBuffer]] | combat + position + angle + mémoire tampon | 0.25 | `Project76Profile.exe+8004CC0` |  |
-| [[fCombatPositionRadiusBuffer]] | combat + position + rayon + mémoire tampon | 8 | `Project76Profile.exe+8004CA0` |  |
-| [[fCombatQuestActorOffNavmeshTimeThreshold]] | combat + quête + personnage + arrêt + zone de marche + temps + seuil | 10 | `Project76Profile.exe+8000A80` |  |
-| `fCombatRadiusMinMult` | combat + rayon + minimum + multiplicateur | 0.9 | `Project76Profile.exe+800F8F0` | Peut-être |
-| [[fCombatRelativeDamageMod]] | combat + « relative » + dégâts + modification | 100 | `Project76Profile.exe+8012EB0` |  |
-| `fCombatRestoreHealthPercentMax` | combat + restaurer + vie + pourcentage + maximum | 1 | `Project76Profile.exe+80076C0` |  |
-| `fCombatRestoreHealthPercentMin` | combat + restaurer + vie + pourcentage + minimum | 0 | `Project76Profile.exe+80076A0` |  |
-| `fCombatRestoreHealthRestrictTime` | combat + restaurer + vie + restreindre + temps | 15 | `Project76Profile.exe+80076E0` |  |
-| [[fCombatRestoreStopCastThreshold]] | combat + restaurer + arrêt + lancer + seuil | 0.25 | `Project76Profile.exe+8007680` |  |
-| `fCombatRetargetAttackChanceMax` | combat + « retarget » + attaque + chance + maximum | 1 | `Project76Profile.exe+8001140` |  |
-| `fCombatRetargetAttackChanceMin` | combat + « retarget » + attaque + chance + minimum | 0.025 | `Project76Profile.exe+8001120` |  |
-| `fCombatReturnToCombatAreaRetryTime` | combat + retour + vers + zone + réessayer + temps | 1 | `Project76Profile.exe+8000960` |  |
-| `fCombatRoundAmount` | combat + « round » + quantité | 3 | `Project76Profile.exe+7FFA9E8` | Peut-être |
-| `fCombatShoutHeadTrackingAngleMovingMult` | combat + cri + tête + suivi + angle + en mouvement + multiplicateur | 0.5 | `Project76Profile.exe+8007A40` | Peut-être |
-| `fCombatShoutHeadTrackingAngleMult` | combat + cri + tête + suivi + angle + multiplicateur | 0.9 | `Project76Profile.exe+8007A20` | Peut-être |
-| `fCombatShoutLongRecoveryTime` | combat + cri + long + « recovery » + temps | 60 | `Project76Profile.exe+8007AC0` | Peut-être |
-| `fCombatShoutMaxHeadTrackingAngle` | combat + cri + maximum + tête + suivi + angle | 180 | `Project76Profile.exe+8007A60` | Peut-être |
-| `fCombatShoutReleaseTime` | combat + cri + relâcher + temps | 0.5 | `Project76Profile.exe+8007A80` | Peut-être |
-| `fCombatShoutShortRecoveryTime` | combat + cri + court + « recovery » + temps | 10 | `Project76Profile.exe+8007AA0` | Peut-être |
-| `fCombatSneak1HAxeMult` | combat + discrétion + 1 + H + « axe » + multiplicateur | 2 | `Project76Profile.exe+7FE5C88` | Peut-être |
-| `fCombatSneak1HDaggerMult` | combat + discrétion + 1 + H + « dagger » + multiplicateur | 2 | `Project76Profile.exe+7FE5C68` | Peut-être |
-| `fCombatSneak1HMaceMult` | combat + discrétion + 1 + H + « mace » + multiplicateur | 2 | `Project76Profile.exe+7FE5CA8` | Peut-être |
-| `fCombatSneak1HSwordMult` | combat + discrétion + 1 + H + « sword » + multiplicateur | 2 | `Project76Profile.exe+7FE5C48` | Peut-être |
-| `fCombatSneak2HAxeMult` | combat + discrétion + 2 + H + « axe » + multiplicateur | 2 | `Project76Profile.exe+7FE5CE8` | Peut-être |
-| `fCombatSneak2HSwordMult` | combat + discrétion + 2 + H + « sword » + multiplicateur | 2 | `Project76Profile.exe+7FE5CC8` | Peut-être |
-| `fCombatSneakAttackBonusMult` | combat + discrétion + attaque + bonus + multiplicateur | 100 | `Project76Profile.exe+8012210` | Peut-être |
-| [[fCombatSneakAttackCombatTimeThreshold]] | combat + discrétion + attaque + temps + seuil | 0.25 | `Project76Profile.exe+8012230` |  |
-| `fCombatSneakHandMult` | combat + discrétion + main + multiplicateur | 2 | `Project76Profile.exe+7FE5C28` | Peut-être |
-| `fCombatSneakStaffMult` | combat + discrétion + « staff » + multiplicateur | 1 | `Project76Profile.exe+7FE5D28` | Peut-être |
-| `fCombatSpeakAttackChance` | combat + « speak » + attaque + chance | 0.3 | `Project76Profile.exe+8010D70` | Peut-être |
-| `fCombatSpeakHitChance` | combat + « speak » + coup reçu/donné + chance | 0.3 | `Project76Profile.exe+8010DD0` |  |
-| `fCombatSpeakHitThreshold` | combat + « speak » + coup reçu/donné + seuil | 0.25 | `Project76Profile.exe+8010DF0` |  |
-| `fCombatSpeakPowerAttackChance` | combat + « speak » + puissance + attaque + chance | 0.5 | `Project76Profile.exe+8010D90` | Peut-être |
-| `fCombatSpeakTauntChance` | combat + « speak » + provocation + chance | 0.5 | `Project76Profile.exe+8010DB0` | Peut-être |
-| `fCombatSpecialAttackChanceMax` | combat + spécial + attaque + chance + maximum | 1 | `Project76Profile.exe+80011A0` |  |
-| `fCombatSpecialAttackChanceMin` | combat + spécial + attaque + chance + minimum | 0 | `Project76Profile.exe+8001180` |  |
-| `fCombatSpecialAttackDelayTime` | combat + spécial + attaque + délai + temps | 5 | `Project76Profile.exe+80011C0` |  |
-| `fCombatSplashDamageMaxSpeed` | combat + éclaboussure + dégâts + maximum + vitesse | 3000 | `Project76Profile.exe+800EF50` | Peut-être |
-| `fCombatSplashDamageMinDamage` | combat + éclaboussure + dégâts + minimum | 20 | `Project76Profile.exe+800EF30` | Peut-être |
-| `fCombatSplashDamageMinRadius` | combat + éclaboussure + dégâts + minimum + rayon | 128 | `Project76Profile.exe+800EF10` | Peut-être |
-| `fCombatStaffTimer` | combat + « staff » + minuteur | 2 | `Project76Profile.exe+8010E70` | Peut-être |
-| [[fCombatStealthPointAttackedMaxValue]] | combat + discrétion + point + attaqué + maximum + valeur | 65 | `Project76Profile.exe+80093E0` |  |
-| [[fCombatStealthPointDetectedEventMaxValue]] | combat + discrétion + point + « detected » + événement + maximum + valeur | 80 | `Project76Profile.exe+8009420` |  |
-| `fCombatStealthPointDetectionSoundThresholdRadius` | combat + discrétion + point + détection + son + seuil + rayon | 512 | `Project76Profile.exe+80093C0` |  |
-| [[fCombatStealthPointDrainSoundMult]] | combat + discrétion + point + perte + son + multiplicateur | 1.5 | `Project76Profile.exe+8009500` |  |
-| [[fCombatStealthPointDrainVisualMult]] | combat + discrétion + point + perte + visuel + multiplicateur | 3 | `Project76Profile.exe+80094E0` |  |
-| [[fCombatStealthPointKilledMaxValue]] | combat + discrétion + point + tué + maximum + valeur | 50 | `Project76Profile.exe+8009400` |  |
-| [[fCombatStealthPointLOSSoundValueThreshold]] | combat + discrétion + point + ligne de vue + son + valeur + seuil | 50 | `Project76Profile.exe+80095C0` |  |
-| [[fCombatStealthPointMax]] | combat + discrétion + point + maximum | 100 | `Project76Profile.exe+8009320` |  |
-| `fCombatStealthPointRegenAlertDelayTime` | combat + discrétion + point + régénération + alerte + délai + temps | 10 | `Project76Profile.exe+8009480` |  |
-| [[fCombatStealthPointRegenAlertMult]] | combat + discrétion + point + régénération + alerte + multiplicateur | 50 | `Project76Profile.exe+8009520` |  |
-| [[fCombatStealthPointRegenAttackedDelayTime]] | combat + discrétion + point + régénération + attaqué + délai + temps | 20 | `Project76Profile.exe+8009440` |  |
-| [[fCombatStealthPointRegenDetectedEventDelayTime]] | combat + discrétion + point + régénération + « detected » + événement + délai + temps | 12.5 | `Project76Profile.exe+8009460` |  |
-| `fCombatStealthPointRegenHostileMult` | combat + discrétion + point + régénération + hostile + multiplicateur | 15 | `Project76Profile.exe+8009540` |  |
-| `fCombatStealthPointRegenLostDelayTime` | combat + discrétion + point + régénération + perdu + délai + temps | 1 | `Project76Profile.exe+80094A0` |  |
-| `fCombatStealthPointRegenLostMult` | combat + discrétion + point + régénération + perdu + multiplicateur | 20 | `Project76Profile.exe+8009560` |  |
-| [[fCombatStealthPointRegenMin]] | combat + discrétion + point + régénération + minimum | 2 | `Project76Profile.exe+8009580` |  |
-| [[fCombatStealthPointSoundThreshold]] | combat + discrétion + point + son + seuil | 25 | `Project76Profile.exe+80095A0` |  |
-| `fCombatStrafeChanceMax` | combat + pas de côté + chance + maximum | 1 | `Project76Profile.exe+80030C0` |  |
-| `fCombatStrafeChanceMin` | combat + pas de côté + chance + minimum | 0 | `Project76Profile.exe+80030A0` |  |
-| `fCombatStrafeCrouchChance` | combat + pas de côté + accroupi + chance | 0.75 | `Project76Profile.exe+8003140` |  |
-| `fCombatStrafeDelayTimeMax` | combat + pas de côté + délai + temps + maximum | 5 | `Project76Profile.exe+80031C0` |  |
-| `fCombatStrafeDelayTimeMin` | combat + pas de côté + délai + temps + minimum | 0.5 | `Project76Profile.exe+80031A0` |  |
-| `fCombatStrafeMaxAngle` | combat + pas de côté + maximum + angle | 45 | `Project76Profile.exe+8003060` |  |
-| `fCombatStrafeOffsetMult` | combat + pas de côté + décalage + multiplicateur | 0.25 | `Project76Profile.exe+8003080` |  |
-| `fCombatStrafeShuffleChance` | combat + pas de côté + mélange + chance | 1 | `Project76Profile.exe+80031E0` |  |
-| `fCombatTargetSelectorPreferredUpdateIntervol:Combat` | Combat : combat + cible + choix + préféré + mise à jour + « intervol » | 5 | `Project76Profile.exe+8064770` |  |
-| `fCombatTeammateFollowRadiusBase` | combat + coéquipier + suivre + rayon + base | 512 | `Project76Profile.exe+800F7D0` | Peut-être |
-| `fCombatTeammateFollowRadiusMin` | combat + coéquipier + suivre + rayon + minimum | 512 | `Project76Profile.exe+800F7B0` | Peut-être |
-| `fCombatTeammateFollowRadiusMult` | combat + coéquipier + suivre + rayon + multiplicateur | 3 | `Project76Profile.exe+800F790` | Peut-être |
-| `fCombatUseTurretInitialUpdateTime` | combat + utilisation + tourelle + initial + mise à jour + temps | 2 | `Project76Profile.exe+800B280` |  |
-| `fCombatUseTurretUpdateTime` | combat + utilisation + tourelle + mise à jour + temps | 0.5 | `Project76Profile.exe+800B2A0` |  |
-| `fCombatViewAngleThresholdMax` | combat + vue + angle + seuil + maximum | 180 | `Project76Profile.exe+8007F00` |  |
-| `fCombatViewAngleThresholdMin` | combat + vue + angle + seuil + minimum | 90 | `Project76Profile.exe+8007EE0` |  |
-| `fCombatViewGlanceTimeMax` | combat + vue + coup d'œil + temps + maximum | 0.4 | `Project76Profile.exe+8007F60` |  |
-| `fCombatViewGlanceTimeMin` | combat + vue + coup d'œil + temps + minimum | 0.25 | `Project76Profile.exe+8007F40` |  |
-| [[fCombatVulnerabilityMod]] | combat + « vulnerability » + modification | 0.1 | `Project76Profile.exe+8012E90` |  |
-| [[fCombatYieldRetryTime]] | combat + « yield » + réessayer + temps | 600 | `Project76Profile.exe+800FEF0` |  |
-| `fCombatYieldTime` | combat + « yield » + temps | 10 | `Project76Profile.exe+800FED0` |  |
-| [[fCreatureOutOfCombatHealthRegenDelay]] | créature + sortie + de + combat + vie + régénération + délai | 15 | `Project76Profile.exe+8018F90` |  |
-| `fCreatureOutOfCombatHealthRegenPlayerMinDist` | créature + sortie + de + combat + vie + régénération + joueur + minimum + distance | 5000 | `Project76Profile.exe+8018FD0` |  |
-| `fCreatureOutOfCombatHealthRegenRate` | créature + sortie + de + combat + vie + régénération + taux/rythme | 0.05 | `Project76Profile.exe+8018FB0` |  |
-| [[fDeathForceCleared\|fDeathForceCleared:Combat]] | Combat : mort + force + « cleared » | 1 | `Project76Profile.exe+805D280` |  |
-| `fDebugCombatAcquireSearchExpireTime:Combat` | Combat : test/débogage + combat + acquisition + recherche + expiration + temps | 30 | `Project76Profile.exe+80624A8` |  |
-| `fDebugCombatCoveredPathExpireTime:Combat` | Combat : test/débogage + combat + à couvert + chemin + expiration + temps | 30 | `Project76Profile.exe+8062328` |  |
-| `fDebugCombatCoverSearchExpireTime:Combat` | Combat : test/débogage + combat + couverture + recherche + expiration + temps | 30 | `Project76Profile.exe+80622C8` |  |
-| `fDebugCombatMeleeExpireTime:Combat` | Combat : test/débogage + combat + corps à corps + expiration + temps | 30 | `Project76Profile.exe+80623A8` |  |
-| `fDebugCombatPathingExpireTime:Combat` | Combat : test/débogage + combat + déplacement + expiration + temps | 30 | `Project76Profile.exe+8062248` |  |
-| `fDebugCombatProjectileExpireTime:Combat` | Combat : test/débogage + combat + projectile + expiration + temps | 30 | `Project76Profile.exe+8062428` |  |
-| `fDebugCombatProjectileLOSTime:Combat` | Combat : test/débogage + combat + projectile + ligne de vue + temps | 5 | `Project76Profile.exe+80648A8` |  |
-| `fDebugCombatServerRenderTime:Combat` | Combat : test/débogage + combat + serveur + rendu graphique + temps | 0.1 | `Project76Profile.exe+80624E8` |  |
-| `fEssentialDownCombatHealthRegenMult` | essentiel + bas + combat + vie + régénération + multiplicateur | 0.75 | `Project76Profile.exe+7FFF1F8` |  |
-| `fEssentialNonCombatFatigueRate` | essentiel + non + combat + « fatigue » + taux/rythme | 10 | `Project76Profile.exe+7FFF1D8` |  |
-| `fEssentialNonCombatHealRateBonus` | essentiel + non + combat + « heal » + taux/rythme + bonus | 5 | `Project76Profile.exe+7FFEB88` |  |
-| `fEssentialNonCombatRadsRate` | essentiel + non + combat + radiations + taux/rythme | 10 | `Project76Profile.exe+7FFF1B8` |  |
-| [[fHitEffectThresholdMod\|fHitEffectThresholdMod:Combat]] | Combat : coup reçu/donné + effet + seuil + modification | 0.04 | `Project76Profile.exe+805C460` |  |
-| `fHitEffectThresholdSevere:Combat` | Combat : coup reçu/donné + effet + seuil + « severe » | 0.043 | `Project76Profile.exe+805C440` |  |
-| `fHitVectorDelay:Combat` | Combat : coup reçu/donné + « vector » + délai | 0.4 | `Project76Profile.exe+805C3C0` |  |
-| `fMagnetismFalloffBorderHeight:Combat` | Combat : aide à la visée + atténuation + bordure + hauteur | 50 | `Project76Profile.exe+805EA08` |  |
-| [[fMagnetismFalloffBorderMaxMult\|fMagnetismFalloffBorderMaxMult:Combat]] | Combat : aide à la visée + atténuation + bordure + maximum + multiplicateur | 15 | `Project76Profile.exe+805EA88` |  |
-| [[fMagnetismFalloffBorderMaxRange\|fMagnetismFalloffBorderMaxRange:Combat]] | Combat : aide à la visée + atténuation + bordure + maximum + portée | 6000 | `Project76Profile.exe+805EA68` |  |
-| [[fMagnetismFalloffBorderMinMult\|fMagnetismFalloffBorderMinMult:Combat]] | Combat : aide à la visée + atténuation + bordure + minimum + multiplicateur | 0.05 | `Project76Profile.exe+805EA48` |  |
-| [[fMagnetismFalloffBorderMinRange\|fMagnetismFalloffBorderMinRange:Combat]] | Combat : aide à la visée + atténuation + bordure + minimum + portée | 0.01 | `Project76Profile.exe+805EA28` |  |
-| [[fMagnetismFalloffBorderWidth\|fMagnetismFalloffBorderWidth:Combat]] | Combat : aide à la visée + atténuation + bordure + largeur | 100 | `Project76Profile.exe+805E9C8` |  |
-| [[fMagnetismFalloffExponent\|fMagnetismFalloffExponent:Combat]] | Combat : aide à la visée + atténuation + exposant | 0.7 | `Project76Profile.exe+805EAA8` |  |
-| `fMagnetismInputMovementLimit:Combat` | Combat : aide à la visée + entrée + mouvement + limite | 0.6 | `Project76Profile.exe+805EB08` |  |
-| `fMagnetismInputRotationPitchLimit:Combat` | Combat : aide à la visée + entrée + rotation + inclinaison/hauteur du son + limite | 0.35 | `Project76Profile.exe+805EAC8` |  |
-| `fMagnetismInputRotationTargetMoveYaw:Combat` | Combat : aide à la visée + entrée + rotation + cible + déplacer + orientation | 0.6 | `Project76Profile.exe+805EBE8` |  |
-| `fMagnetismInputRotationTargetMoveYawLimit:Combat` | Combat : aide à la visée + entrée + rotation + cible + déplacer + orientation + limite | 0.1 | `Project76Profile.exe+805EC28` |  |
-| `fMagnetismInputRotationYawLimit:Combat` | Combat : aide à la visée + entrée + rotation + orientation + limite | 0.5 | `Project76Profile.exe+805EAE8` |  |
-| [[fMagnetismMaxActorDistance\|fMagnetismMaxActorDistance:Combat]] | Combat : aide à la visée + maximum + personnage + distance | 6000 | `Project76Profile.exe+805E9A8` |  |
-| `fMagnetismMeleeMovementLimit:Combat` | Combat : aide à la visée + corps à corps + mouvement + limite | 0.45 | `Project76Profile.exe+805EBC8` |  |
-| `fMagnetismMeleeRotationPitchLimit:Combat` | Combat : aide à la visée + corps à corps + rotation + inclinaison/hauteur du son + limite | 0.3 | `Project76Profile.exe+805EB88` |  |
-| `fMagnetismMeleeRotationYawLimit:Combat` | Combat : aide à la visée + corps à corps + rotation + orientation + limite | 0.6 | `Project76Profile.exe+805EBA8` |  |
-| [[fMagnetismMinActorWidth\|fMagnetismMinActorWidth:Combat]] | Combat : aide à la visée + minimum + personnage + largeur | 60 | `Project76Profile.exe+805E988` |  |
-| [[fMagnetismObjHeadingMult\|fMagnetismObjHeadingMult:Combat]] | Combat : aide à la visée + objet + cap + multiplicateur | 0.3 | `Project76Profile.exe+805EC88` |  |
-| `fMagnetismObjLookingMult:Combat` | Combat : aide à la visée + objet + « looking » + multiplicateur | 0 | `Project76Profile.exe+805EC68` |  |
-| `fMagnetismSightsFalloffBorderWidth:Combat` | Combat : aide à la visée + viseur + atténuation + bordure + largeur | 100 | `Project76Profile.exe+805E9E8` |  |
-| `fMagnetismSightsInputRotationTargetMoveYaw:Combat` | Combat : aide à la visée + viseur + entrée + rotation + cible + déplacer + orientation | 0.6 | `Project76Profile.exe+805EC08` |  |
+| `fCombatMagicSummonRestrictTime` | Combat des PNJ, effets magiques, invocation : durée de limite | 30 | `Project76Profile.exe+8007660` |  |
+| [[fCombatMagicTacticalDuration]] | Combat des PNJ, effets magiques : durée tactique | 30 | `Project76Profile.exe+80072E0` |  |
+| `fCombatMagicUsePotionWaitTime` | Combat des PNJ, effets magiques, utilisation, chems : durée d'attente | 3 | `Project76Profile.exe+8007A00` |  |
+| `fCombatMagicWardAttackReachMult` | Combat des PNJ, effets magiques, protection, attaque : multiplicateur de portée du bras | 1.5 | `Project76Profile.exe+8007620` | Peut-être |
+| `fCombatMagicWardCooldownTime` | Combat des PNJ, effets magiques, protection : durée de temps de repos | 1 | `Project76Profile.exe+80075A0` |  |
+| `fCombatMagicWardMagickaCastLimit` | Combat des PNJ, effets magiques, protection, magie : limite de lancement | 0.25 | `Project76Profile.exe+80075E0` |  |
+| `fCombatMagicWardMagickaEquipLimit` | Combat des PNJ, effets magiques, protection, magie : limite d'équipement | 0.5 | `Project76Profile.exe+80075C0` |  |
+| `fCombatMagicWardMinCastTime` | Combat des PNJ, effets magiques, protection : durée minimum de lancement | 1.5 | `Project76Profile.exe+8007580` | Peut-être |
+| `fCombatMantleCollisionQueryForwardOffsetCrouch` | Combat des PNJ, escalade, collisions, vérification, accroupi : décalage vers l'avant | 53 | `Project76Profile.exe+8005220` |  |
+| [[fCombatMantleCollisionQueryHeight]] | Combat des PNJ, escalade, collisions : hauteur de vérification | 96 | `Project76Profile.exe+8005280` |  |
+| [[fCombatMantleCollisionQueryHeightThreshold]] | Combat des PNJ, escalade, collisions, vérification : seuil de hauteur | 2 | `Project76Profile.exe+8005300` |  |
+| `fCombatMantleCollisionQueryHorizontalOffsetCrouch` | Combat des PNJ, escalade, collisions, vérification, accroupi : décalage à l'horizontale | -6 | `Project76Profile.exe+8005260` |  |
+| `fCombatMantleCollisionQueryResultOffset` | Combat des PNJ, escalade, collisions, vérification : décalage du résultat | 5 | `Project76Profile.exe+80052E0` |  |
+| `fCombatMantleCollisionQueryTestOffset` | Combat des PNJ, escalade, collisions : décalage de vérification | 4 | `Project76Profile.exe+80052C0` |  |
+| `fCombatMaxHoldScore` | Combat des PNJ : note maximum de maintien | 30 | `Project76Profile.exe+80116F0` | Peut-être |
+| `fCombatMeleeIdleQuickTime` | Combat des PNJ, attaque : durée rapide des animations d'attente | 0.05 | `Project76Profile.exe+8001240` |  |
+| `fCombatMeleeIdleTime` | Combat des PNJ, attaque : temps sans rien faire | 0.25 | `Project76Profile.exe+8001220` |  |
+| `fCombatMeleeStrikeAngleDeadPenalty` | Combat des PNJ, attaque, coup, angle : pénalité de la mort | 30 | `Project76Profile.exe+8010D10` |  |
+| `fCombatMeleeStrikeAngleNonHostilePenalty` | Combat des PNJ, attaque, coup, angle : pénalité des personnages non hostiles | 15 | `Project76Profile.exe+8010D30` |  |
+| `fCombatMissileImpaleDepth` | Combat des PNJ, projectiles : profondeur de « Impale » | -4 | `Project76Profile.exe+800F670` |  |
+| [[fCombatMissileLimbOffset]] | Combat des PNJ, projectiles : décalage des membres | 4 | `Project76Profile.exe+800F690` |  |
+| [[fCombatMissileStickDepth]] | Combat des PNJ, projectiles : profondeur de la manette | 0 | `Project76Profile.exe+800F650` |  |
+| `fCombatMonitorBuffsTimer` | Combat des PNJ, mesures techniques : minuteur d'effet sur le personnage | 3 | `Project76Profile.exe+8011AF0` | Peut-être |
+| `fCombatMusicNearCombatInnerRadius` | Musique de combat, de près, en combat : rayon côté intérieur | 2500 | `Project76Profile.exe+800FDB0` |  |
+| `fCombatMusicNearCombatOuterRadius` | Musique de combat, de près, en combat : rayon côté extérieur | 3500 | `Project76Profile.exe+800FDD0` |  |
+| `fCombatMusicPlayerCombatStrengthCap` | Musique de combat, joueur, en combat : limite de force | 35000 | `Project76Profile.exe+800FE90` | Peut-être |
+| [[fCombatMusicPlayerNearStrengthMult]] | Musique de combat, joueur, de près : multiplicateur de force | 1 | `Project76Profile.exe+800FE70` |  |
+| [[fCombatMusicStopTime]] | Musique de combat : durée de fin | 5 | `Project76Profile.exe+800FD90` |  |
+| [[fCombatMusicUpdateTime]] | Musique de combat : durée de mise à jour | 1 | `Project76Profile.exe+800FD70` |  |
+| `fCombatOffensiveBashChanceMax` | Combat des PNJ, attaque : chance maximum de coup de crosse | 0.05 | `Project76Profile.exe+8000DC0` |  |
+| `fCombatOffensiveBashChanceMin` | Combat des PNJ, attaque : chance minimum de coup de crosse | 0 | `Project76Profile.exe+8000DA0` |  |
+| `fCombatOrbitTimeMax` | Combat des PNJ, en vol : durée maximum | 6 | `Project76Profile.exe+8006D60` |  |
+| `fCombatOrbitTimeMin` | Combat des PNJ, en vol : durée minimum | 3 | `Project76Profile.exe+8006D40` |  |
+| [[fCombatParalyzeTacticalDuration]] | Combat des PNJ : durée tactique de la paralysie | 10 | `Project76Profile.exe+80079E0` |  |
+| `fCombatParryChanceMax` | Combat des PNJ : chance maximum de parade | 1 | `Project76Profile.exe+8001500` |  |
+| `fCombatParryChanceMin` | Combat des PNJ : chance minimum de parade | 0 | `Project76Profile.exe+80014E0` |  |
+| `fCombatPathingAccelerationMult` | Combat des PNJ, chemin : multiplicateur d'accélération | 2 | `Project76Profile.exe+800A380` |  |
+| `fCombatPathingAddNodeMaxCost` | Combat des PNJ, chemin, ajout : prix maximum des points | 1073740000.0 | `Project76Profile.exe+800A2C0` |  |
+| `fCombatPathingDecelerationMult` | Combat des PNJ, chemin : multiplicateur de ralentissement | 2 | `Project76Profile.exe+800A3A0` |  |
+| [[fCombatPathingFindValidNavmeshLocationBuffer]] | Combat des PNJ, chemin, recherche, surfaces de déplacement permis : réserve du lieu | 16 | `Project76Profile.exe+800A5E0` |  |
+| [[fCombatPathingFindValidNavmeshLocationOffset]] | Combat des PNJ, chemin, recherche, surfaces de déplacement permis : décalage du lieu | 0.01 | `Project76Profile.exe+800A5C0` |  |
+| `fCombatPathingFloatHeightOffset` | Combat des PNJ, chemin, flottement : décalage de hauteur | 64 | `Project76Profile.exe+800A580` |  |
+| [[fCombatPathingHeightOffsetMult]] | Combat des PNJ, chemin, hauteur : multiplicateur de décalage | 3 | `Project76Profile.exe+800A560` |  |
+| [[fCombatPathingInitialHeadingSpeedThreshold]] | Combat des PNJ, chemin, direction : seuil de vitesse au départ | 96 | `Project76Profile.exe+800A460` |  |
+| [[fCombatPathingLocationCenterOffsetMult]] | Combat des PNJ, chemin, lieu, du centre : multiplicateur de décalage | 0.02 | `Project76Profile.exe+800A2A0` |  |
+| `fCombatPathingLookAheadDelta` | Combat des PNJ, chemin, regard : écart vers l'avant | 0.5 | `Project76Profile.exe+800F6B0` | Peut-être |
+| `fCombatPathingNormalizedRotationSpeed` | Combat des PNJ, chemin, mise à l'échelle : vitesse de rotation | 2.25 | `Project76Profile.exe+800A360` |  |
+| `fCombatPathingObstacleAvoidNodeCost` | Combat des PNJ, chemin, obstacles, esquive : prix des points | 1 | `Project76Profile.exe+800A640` |  |
+| [[fCombatPathingPreferredAreaCostMult]] | Combat des PNJ, chemin, zone voulue : multiplicateur de prix | 0.5 | `Project76Profile.exe+800A620` |  |
+| [[fCombatPathingPreferredAreaExitCost]] | Combat des PNJ, chemin, zone voulue : prix de sortie | 256 | `Project76Profile.exe+800A600` |  |
+| `fCombatPathingRefLocationUpdateTimeMax` | Combat des PNJ, chemin, objets placés, lieu : durée maximum de mise à jour | 2.5 | `Project76Profile.exe+800A4A0` |  |
+| `fCombatPathingRefLocationUpdateTimeMin` | Combat des PNJ, chemin, objets placés, lieu : durée minimum de mise à jour | 0.25 | `Project76Profile.exe+800A480` |  |
+| [[fCombatPathingRetryWaitTime]] | Combat des PNJ, chemin, essais : durée d'attente | 0.25 | `Project76Profile.exe+800A420` |  |
+| `fCombatPathingRotationAccelerationMult` | Combat des PNJ, chemin, rotation : multiplicateur d'accélération | 2 | `Project76Profile.exe+800A3C0` |  |
+| `fCombatPathingSpeedValueFastRun` | Combat des PNJ, chemin, course rapide : valeur de vitesse | 2.25 | `Project76Profile.exe+800A7E0` |  |
+| `fCombatPathingSpeedValueFastWalk` | Combat des PNJ, chemin, marche rapide : valeur de vitesse | 1.167 | `Project76Profile.exe+800A760` | Peut-être |
+| `fCombatPathingSpeedValueJog` | Combat des PNJ, chemin, petite course : valeur de vitesse | 1.33 | `Project76Profile.exe+800A780` | Peut-être |
+| `fCombatPathingSpeedValueNone` | Combat des PNJ, chemin : valeur de vitesse | 0 | `Project76Profile.exe+800A720` | Peut-être |
+| `fCombatPathingSpeedValueRun` | Combat des PNJ, chemin, course : valeur de vitesse | 2 | `Project76Profile.exe+800A7C0` | Peut-être |
+| `fCombatPathingSpeedValueSlowRun` | Combat des PNJ, chemin, course lent : valeur de vitesse | 1.66 | `Project76Profile.exe+800A7A0` | Peut-être |
+| `fCombatPathingSpeedValueWalk` | Combat des PNJ, chemin, marche : valeur de vitesse | 1 | `Project76Profile.exe+800A740` | Peut-être |
+| `fCombatPathingStopDecelerationMult` | Combat des PNJ, chemin, fin : multiplicateur de ralentissement | 4 | `Project76Profile.exe+800A3E0` |  |
+| `fCombatPathingStopImmediateDecelerationMult` | Combat des PNJ, chemin, fin : multiplicateur de ralentissement immédiate | 100000 | `Project76Profile.exe+800A400` |  |
+| [[fCombatPathingTeleportCost]] | Combat des PNJ, chemin : prix de voyage | 384 | `Project76Profile.exe+800AD80` |  |
+| [[fCombatPathingTeleportNodeHeightOffset]] | Combat des PNJ, chemin, voyage, points : décalage de hauteur | -1024 | `Project76Profile.exe+800A340` |  |
+| `fCombatPathingTeleportTimeMax` | Combat des PNJ, chemin : durée maximum de voyage | 4.5 | `Project76Profile.exe+800ADC0` |  |
+| `fCombatPathingTeleportTimeMin` | Combat des PNJ, chemin : durée minimum de voyage | 1.5 | `Project76Profile.exe+800ADA0` |  |
+| `fCombatPathingTunnelControllerUpdateTime` | Combat des PNJ, chemin, passages étroits, manette : durée de mise à jour | 0.1 | `Project76Profile.exe+800AC80` |  |
+| `fCombatPathingTunnelMaximumTime` | Combat des PNJ, chemin : durée maximum des passages étroits | 7.5 | `Project76Profile.exe+800AD00` |  |
+| `fCombatPathingTunnelRestrictTime` | Combat des PNJ, chemin, passages étroits : durée de limite | 5 | `Project76Profile.exe+800AD20` |  |
+| `fCombatPathingTunnelSpeed` | Combat des PNJ, chemin : vitesse des passages étroits | 256 | `Project76Profile.exe+800ACA0` |  |
+| `fCombatPathingTunnelTimeMax` | Combat des PNJ, chemin : durée maximum des passages étroits | 8 | `Project76Profile.exe+800ACE0` |  |
+| `fCombatPathingTunnelTimeMin` | Combat des PNJ, chemin : durée minimum des passages étroits | 2 | `Project76Profile.exe+800ACC0` |  |
+| `fCombatPerchAttackChanceMax` | Combat des PNJ, en vol : chance maximum d'attaque | 1 | `Project76Profile.exe+8007000` |  |
+| `fCombatPerchAttackChanceMin` | Combat des PNJ, en vol : chance minimum d'attaque | 0 | `Project76Profile.exe+8006FE0` |  |
+| `fCombatPerchAttackTimeMax` | Combat des PNJ, en vol : durée maximum d'attaque | 15 | `Project76Profile.exe+8007040` |  |
+| `fCombatPerchAttackTimeMin` | Combat des PNJ, en vol : durée minimum d'attaque | 4 | `Project76Profile.exe+8007020` |  |
+| [[fCombatPlayerBleedoutHealthDamageMult]] | Combat des PNJ, joueur, état à terre, vie : multiplicateur de dégâts | 1 | `Project76Profile.exe+80132D0` |  |
+| `fCombatPlayerBodyPartDamageMult` | Combat des PNJ, joueur, parties du corps : multiplicateur de dégâts | 1 | `Project76Profile.exe+8012350` |  |
+| [[fCombatPlayerDamagePlayerMult]] | Combat des PNJ, joueur : multiplicateur de dégâts | 1 | `Project76Profile.exe+8012470` |  |
+| [[fCombatPlayerLimbDamageMult]] | Combat des PNJ, joueur : multiplicateur des membres blessés | 1 | `Project76Profile.exe+8012330` |  |
+| [[fCombatPositionAngleBuffer]] | Combat des PNJ, position : réserve d'angle | 0.25 | `Project76Profile.exe+8004CC0` |  |
+| [[fCombatPositionRadiusBuffer]] | Combat des PNJ, position : réserve de rayon | 8 | `Project76Profile.exe+8004CA0` |  |
+| [[fCombatQuestActorOffNavmeshTimeThreshold]] | Combat des PNJ, quêtes, personnages, désactivation, surfaces de déplacement : seuil de durée | 10 | `Project76Profile.exe+8000A80` |  |
+| `fCombatRadiusMinMult` | Combat des PNJ : multiplicateur de rayon minimum | 0.9 | `Project76Profile.exe+800F8F0` | Peut-être |
+| [[fCombatRelativeDamageMod]] | Combat des PNJ : correction de dégâts relative | 100 | `Project76Profile.exe+8012EB0` |  |
+| `fCombatRestoreHealthPercentMax` | Combat des PNJ, vie : récupération maximum, en pourcentage | 1 | `Project76Profile.exe+80076C0` |  |
+| `fCombatRestoreHealthPercentMin` | Combat des PNJ, vie : récupération minimum, en pourcentage | 0 | `Project76Profile.exe+80076A0` |  |
+| `fCombatRestoreHealthRestrictTime` | Combat des PNJ, récupération, vie : durée de limite | 15 | `Project76Profile.exe+80076E0` |  |
+| [[fCombatRestoreStopCastThreshold]] | Combat des PNJ, récupération, fin : seuil de lancement | 0.25 | `Project76Profile.exe+8007680` |  |
+| `fCombatRetargetAttackChanceMax` | Combat des PNJ, changement de cible : chance maximum d'attaque | 1 | `Project76Profile.exe+8001140` |  |
+| `fCombatRetargetAttackChanceMin` | Combat des PNJ, changement de cible : chance minimum d'attaque | 0.025 | `Project76Profile.exe+8001120` |  |
+| `fCombatReturnToCombatAreaRetryTime` | Combat des PNJ, retour avant en combat, zone : durée d'essais | 1 | `Project76Profile.exe+8000960` |  |
+| `fCombatRoundAmount` | Combat des PNJ : nombre de la manche | 3 | `Project76Profile.exe+7FFA9E8` | Peut-être |
+| `fCombatShoutHeadTrackingAngleMovingMult` | Combat des PNJ, cris, tête, suivi, angle : multiplicateur de déplacement | 0.5 | `Project76Profile.exe+8007A40` | Peut-être |
+| `fCombatShoutHeadTrackingAngleMult` | Combat des PNJ, cris, tête, suivi : multiplicateur d'angle | 0.9 | `Project76Profile.exe+8007A20` | Peut-être |
+| `fCombatShoutLongRecoveryTime` | Combat des PNJ, cris : durée de récupération longue | 60 | `Project76Profile.exe+8007AC0` | Peut-être |
+| `fCombatShoutMaxHeadTrackingAngle` | Combat des PNJ, cris, tête : angle maximum de suivi | 180 | `Project76Profile.exe+8007A60` | Peut-être |
+| `fCombatShoutReleaseTime` | Combat des PNJ, cris : durée de relâchement | 0.5 | `Project76Profile.exe+8007A80` | Peut-être |
+| `fCombatShoutShortRecoveryTime` | Combat des PNJ, cris : durée de récupération courte | 10 | `Project76Profile.exe+8007AA0` | Peut-être |
+| `fCombatSneak1HAxeMult` | Combat des PNJ, discrétion : multiplicateur des armes blanches (n° 1) (H) | 2 | `Project76Profile.exe+7FE5C88` | Peut-être |
+| `fCombatSneak1HDaggerMult` | Combat des PNJ, discrétion : multiplicateur des armes blanches (n° 1) (H) | 2 | `Project76Profile.exe+7FE5C68` | Peut-être |
+| `fCombatSneak1HMaceMult` | Combat des PNJ, discrétion : multiplicateur des armes blanches (n° 1) (H) | 2 | `Project76Profile.exe+7FE5CA8` | Peut-être |
+| `fCombatSneak1HSwordMult` | Combat des PNJ, discrétion : multiplicateur des armes blanches (n° 1) (H) | 2 | `Project76Profile.exe+7FE5C48` | Peut-être |
+| `fCombatSneak2HAxeMult` | Combat des PNJ, discrétion : multiplicateur des armes blanches (n° 2) (H) | 2 | `Project76Profile.exe+7FE5CE8` | Peut-être |
+| `fCombatSneak2HSwordMult` | Combat des PNJ, discrétion : multiplicateur des armes blanches (n° 2) (H) | 2 | `Project76Profile.exe+7FE5CC8` | Peut-être |
+| `fCombatSneakAttackBonusMult` | Combat des PNJ, attaque furtive : multiplicateur de bonus | 100 | `Project76Profile.exe+8012210` | Peut-être |
+| [[fCombatSneakAttackCombatTimeThreshold]] | Combat des PNJ, attaque furtive, en combat : seuil de durée | 0.25 | `Project76Profile.exe+8012230` |  |
+| `fCombatSneakHandMult` | Combat des PNJ, discrétion : multiplicateur des mains | 2 | `Project76Profile.exe+7FE5C28` | Peut-être |
+| `fCombatSneakStaffMult` | Combat des PNJ, discrétion : multiplicateur du bâton (reste de Skyrim) | 1 | `Project76Profile.exe+7FE5D28` | Peut-être |
+| `fCombatSpeakAttackChance` | Combat des PNJ, parole : chance d'attaque | 0.3 | `Project76Profile.exe+8010D70` | Peut-être |
+| `fCombatSpeakHitChance` | Combat des PNJ, parole : chance d'impact | 0.3 | `Project76Profile.exe+8010DD0` |  |
+| `fCombatSpeakHitThreshold` | Combat des PNJ, parole : seuil d'impact | 0.25 | `Project76Profile.exe+8010DF0` |  |
+| `fCombatSpeakPowerAttackChance` | Combat des PNJ, parole : chance d'attaque puissante | 0.5 | `Project76Profile.exe+8010D90` | Peut-être |
+| `fCombatSpeakTauntChance` | Combat des PNJ, parole : chance d'intimidation | 0.5 | `Project76Profile.exe+8010DB0` | Peut-être |
+| `fCombatSpecialAttackChanceMax` | Combat des PNJ : chance maximum d'attaque spécial | 1 | `Project76Profile.exe+80011A0` |  |
+| `fCombatSpecialAttackChanceMin` | Combat des PNJ : chance minimum d'attaque spécial | 0 | `Project76Profile.exe+8001180` |  |
+| `fCombatSpecialAttackDelayTime` | Combat des PNJ, attaque spécial : durée de délai | 5 | `Project76Profile.exe+80011C0` |  |
+| `fCombatSplashDamageMaxSpeed` | Combat des PNJ, écran d'annonce : vitesse maximum de dégâts | 3000 | `Project76Profile.exe+800EF50` | Peut-être |
+| `fCombatSplashDamageMinDamage` | Combat des PNJ : dégâts minimum de l'écran d'annonce | 20 | `Project76Profile.exe+800EF30` | Peut-être |
+| `fCombatSplashDamageMinRadius` | Combat des PNJ, écran d'annonce : rayon minimum de dégâts | 128 | `Project76Profile.exe+800EF10` | Peut-être |
+| `fCombatStaffTimer` | Combat des PNJ : minuteur du bâton (reste de Skyrim) | 2 | `Project76Profile.exe+8010E70` | Peut-être |
+| [[fCombatStealthPointAttackedMaxValue]] | Combat des PNJ, discrétion, points : valeur maximum d'attaque | 65 | `Project76Profile.exe+80093E0` |  |
+| [[fCombatStealthPointDetectedEventMaxValue]] | Combat des PNJ, discrétion, points, détection : valeur maximum des événements | 80 | `Project76Profile.exe+8009420` |  |
+| `fCombatStealthPointDetectionSoundThresholdRadius` | Combat des PNJ, discrétion, points, détection, sons : rayon de seuil | 512 | `Project76Profile.exe+80093C0` |  |
+| [[fCombatStealthPointDrainSoundMult]] | Combat des PNJ, discrétion, points, perte : multiplicateur des sons | 1.5 | `Project76Profile.exe+8009500` |  |
+| [[fCombatStealthPointDrainVisualMult]] | Combat des PNJ, discrétion, points, perte : multiplicateur de visibilité | 3 | `Project76Profile.exe+80094E0` |  |
+| [[fCombatStealthPointKilledMaxValue]] | Combat des PNJ, discrétion, points : valeur maximum de mise à mort | 50 | `Project76Profile.exe+8009400` |  |
+| [[fCombatStealthPointLOSSoundValueThreshold]] | Combat des PNJ, discrétion, points, ligne de vue, sons : seuil de valeur | 50 | `Project76Profile.exe+80095C0` |  |
+| [[fCombatStealthPointMax]] | Combat des PNJ, discrétion : points maximum | 100 | `Project76Profile.exe+8009320` |  |
+| `fCombatStealthPointRegenAlertDelayTime` | Combat des PNJ, discrétion, points, récupération, alerte : durée de délai | 10 | `Project76Profile.exe+8009480` |  |
+| [[fCombatStealthPointRegenAlertMult]] | Combat des PNJ, discrétion, points, récupération : multiplicateur d'alerte | 50 | `Project76Profile.exe+8009520` |  |
+| [[fCombatStealthPointRegenAttackedDelayTime]] | Combat des PNJ, discrétion, points, récupération, attaque : durée de délai | 20 | `Project76Profile.exe+8009440` |  |
+| [[fCombatStealthPointRegenDetectedEventDelayTime]] | Combat des PNJ, discrétion, points, récupération, détection, événements : durée de délai | 12.5 | `Project76Profile.exe+8009460` |  |
+| `fCombatStealthPointRegenHostileMult` | Combat des PNJ, discrétion, points, récupération : multiplicateur des ennemis | 15 | `Project76Profile.exe+8009540` |  |
+| `fCombatStealthPointRegenLostDelayTime` | Combat des PNJ, discrétion, points, récupération, perte : durée de délai | 1 | `Project76Profile.exe+80094A0` |  |
+| `fCombatStealthPointRegenLostMult` | Combat des PNJ, discrétion, points, récupération : multiplicateur de perte | 20 | `Project76Profile.exe+8009560` |  |
+| [[fCombatStealthPointRegenMin]] | Combat des PNJ, discrétion : récupération minimum de points | 2 | `Project76Profile.exe+8009580` |  |
+| [[fCombatStealthPointSoundThreshold]] | Combat des PNJ, discrétion, points : seuil des sons | 25 | `Project76Profile.exe+80095A0` |  |
+| `fCombatStrafeChanceMax` | Combat des PNJ, déplacement de côté : chance maximum | 1 | `Project76Profile.exe+80030C0` |  |
+| `fCombatStrafeChanceMin` | Combat des PNJ, déplacement de côté : chance minimum | 0 | `Project76Profile.exe+80030A0` |  |
+| `fCombatStrafeCrouchChance` | Combat des PNJ, déplacement de côté : chance accroupi | 0.75 | `Project76Profile.exe+8003140` |  |
+| `fCombatStrafeDelayTimeMax` | Combat des PNJ, déplacement de côté : durée maximum de délai | 5 | `Project76Profile.exe+80031C0` |  |
+| `fCombatStrafeDelayTimeMin` | Combat des PNJ, déplacement de côté : durée minimum de délai | 0.5 | `Project76Profile.exe+80031A0` |  |
+| `fCombatStrafeMaxAngle` | Combat des PNJ, déplacement de côté : angle maximum | 45 | `Project76Profile.exe+8003060` |  |
+| `fCombatStrafeOffsetMult` | Combat des PNJ, déplacement de côté : multiplicateur de décalage | 0.25 | `Project76Profile.exe+8003080` |  |
+| `fCombatStrafeShuffleChance` | Combat des PNJ, déplacement de côté : chance de mélange | 1 | `Project76Profile.exe+80031E0` |  |
+| `fCombatTargetSelectorPreferredUpdateIntervol:Combat` | Combat des PNJ, choix de la cible : rythme de mise à jour voulu | 5 | `Project76Profile.exe+8064770` |  |
+| `fCombatTeammateFollowRadiusBase` | Combat des PNJ, équipe : rayon de base de suivi | 512 | `Project76Profile.exe+800F7D0` | Peut-être |
+| `fCombatTeammateFollowRadiusMin` | Combat des PNJ, équipe : rayon minimum de suivi | 512 | `Project76Profile.exe+800F7B0` | Peut-être |
+| `fCombatTeammateFollowRadiusMult` | Combat des PNJ, équipe, suivi : multiplicateur de rayon | 3 | `Project76Profile.exe+800F790` | Peut-être |
+| `fCombatUseTurretInitialUpdateTime` | Combat des PNJ, utilisation, tourelles : durée au départ de mise à jour | 2 | `Project76Profile.exe+800B280` |  |
+| `fCombatUseTurretUpdateTime` | Combat des PNJ, utilisation, tourelles : durée de mise à jour | 0.5 | `Project76Profile.exe+800B2A0` |  |
+| `fCombatViewAngleThresholdMax` | Combat des PNJ, regard : seuil d'angle maximum | 180 | `Project76Profile.exe+8007F00` |  |
+| `fCombatViewAngleThresholdMin` | Combat des PNJ, regard : seuil d'angle minimum | 90 | `Project76Profile.exe+8007EE0` |  |
+| `fCombatViewGlanceTimeMax` | Combat des PNJ : durée maximum de regard | 0.4 | `Project76Profile.exe+8007F60` |  |
+| `fCombatViewGlanceTimeMin` | Combat des PNJ : durée minimum de regard | 0.25 | `Project76Profile.exe+8007F40` |  |
+| [[fCombatVulnerabilityMod]] | Combat des PNJ : correction de la vulnérabilité | 0.1 | `Project76Profile.exe+8012E90` |  |
+| [[fCombatYieldRetryTime]] | Combat des PNJ, don : durée d'essais | 600 | `Project76Profile.exe+800FEF0` |  |
+| `fCombatYieldTime` | Combat des PNJ : durée de don | 10 | `Project76Profile.exe+800FED0` |  |
+| [[fCreatureOutOfCombatHealthRegenDelay]] | Créatures, hors combat, vie : délai de récupération | 15 | `Project76Profile.exe+8018F90` |  |
+| `fCreatureOutOfCombatHealthRegenPlayerMinDist` | Créatures, hors combat, vie, récupération : distance minimum du joueur | 5000 | `Project76Profile.exe+8018FD0` |  |
+| `fCreatureOutOfCombatHealthRegenRate` | Créatures, hors combat, vie : rythme de récupération | 0.05 | `Project76Profile.exe+8018FB0` |  |
+| [[fDeathForceCleared\|fDeathForceCleared:Combat]] | Combat, mort, suppression : force | 1 | `Project76Profile.exe+805D280` |  |
+| `fDebugCombatAcquireSearchExpireTime:Combat` | Combat, tests, en combat, acquisition, recherche : durée de délai avant abandon | 30 | `Project76Profile.exe+80624A8` |  |
+| `fDebugCombatCoveredPathExpireTime:Combat` | Combat, tests, en combat, à couvert, chemins : durée de délai avant abandon | 30 | `Project76Profile.exe+8062328` |  |
+| `fDebugCombatCoverSearchExpireTime:Combat` | Combat, tests, en combat, à couvert, recherche : durée de délai avant abandon | 30 | `Project76Profile.exe+80622C8` |  |
+| `fDebugCombatMeleeExpireTime:Combat` | Combat, tests, en combat, au corps à corps : durée de délai avant abandon | 30 | `Project76Profile.exe+80623A8` |  |
+| `fDebugCombatPathingExpireTime:Combat` | Combat, tests, en combat, chemins : durée de délai avant abandon | 30 | `Project76Profile.exe+8062248` |  |
+| `fDebugCombatProjectileExpireTime:Combat` | Combat, tests, en combat, projectiles : durée de délai avant abandon | 30 | `Project76Profile.exe+8062428` |  |
+| `fDebugCombatProjectileLOSTime:Combat` | Combat, tests, en combat, projectiles : durée de ligne de vue | 5 | `Project76Profile.exe+80648A8` |  |
+| `fDebugCombatServerRenderTime:Combat` | Combat, tests, en combat, serveur : durée du rendu | 0.1 | `Project76Profile.exe+80624E8` |  |
+| `fEssentialDownCombatHealthRegenMult` | Vers le bas indispensable, en combat, vie : multiplicateur de récupération | 0.75 | `Project76Profile.exe+7FFF1F8` |  |
+| `fEssentialNonCombatFatigueRate` | Hors combat indispensable : rythme de la fatigue | 10 | `Project76Profile.exe+7FFF1D8` |  |
+| `fEssentialNonCombatHealRateBonus` | Hors combat indispensable, vie : bonus de rythme | 5 | `Project76Profile.exe+7FFEB88` |  |
+| `fEssentialNonCombatRadsRate` | Hors combat indispensable : rythme des radiations | 10 | `Project76Profile.exe+7FFF1B8` |  |
+| [[fHitEffectThresholdMod\|fHitEffectThresholdMod:Combat]] | Combat, impact, effets : correction de seuil | 0.04 | `Project76Profile.exe+805C460` |  |
+| `fHitEffectThresholdSevere:Combat` | Combat, impact, membre arraché : seuil des effets | 0.043 | `Project76Profile.exe+805C440` |  |
+| `fHitVectorDelay:Combat` | Combat, impact : délai de vecteur | 0.4 | `Project76Profile.exe+805C3C0` |  |
+| `fMagnetismFalloffBorderHeight:Combat` | Combat, aide à la visée, atténuation : hauteur du bord | 50 | `Project76Profile.exe+805EA08` |  |
+| [[fMagnetismFalloffBorderMaxMult\|fMagnetismFalloffBorderMaxMult:Combat]] | Combat, aide à la visée, atténuation : multiplicateur maximum du bord | 15 | `Project76Profile.exe+805EA88` |  |
+| [[fMagnetismFalloffBorderMaxRange\|fMagnetismFalloffBorderMaxRange:Combat]] | Combat, aide à la visée, atténuation : portée maximum du bord | 6000 | `Project76Profile.exe+805EA68` |  |
+| [[fMagnetismFalloffBorderMinMult\|fMagnetismFalloffBorderMinMult:Combat]] | Combat, aide à la visée, atténuation : multiplicateur minimum du bord | 0.05 | `Project76Profile.exe+805EA48` |  |
+| [[fMagnetismFalloffBorderMinRange\|fMagnetismFalloffBorderMinRange:Combat]] | Combat, aide à la visée, atténuation : portée minimum du bord | 0.01 | `Project76Profile.exe+805EA28` |  |
+| [[fMagnetismFalloffBorderWidth\|fMagnetismFalloffBorderWidth:Combat]] | Combat, aide à la visée, atténuation : largeur du bord | 100 | `Project76Profile.exe+805E9C8` |  |
+| [[fMagnetismFalloffExponent\|fMagnetismFalloffExponent:Combat]] | Combat, aide à la visée : coefficient d'atténuation | 0.7 | `Project76Profile.exe+805EAA8` |  |
+| `fMagnetismInputMovementLimit:Combat` | Combat, aide à la visée, touches : limite de déplacement | 0.6 | `Project76Profile.exe+805EB08` |  |
+| `fMagnetismInputRotationPitchLimit:Combat` | Combat, aide à la visée, touches, rotation : limite d'inclinaison | 0.35 | `Project76Profile.exe+805EAC8` |  |
+| `fMagnetismInputRotationTargetMoveYaw:Combat` | Combat, aide à la visée, touches, rotation, cible : rotation gauche-droite de déplacement | 0.6 | `Project76Profile.exe+805EBE8` |  |
+| `fMagnetismInputRotationTargetMoveYawLimit:Combat` | Combat, aide à la visée, touches, rotation, cible, déplacement : limite de rotation gauche-droite | 0.1 | `Project76Profile.exe+805EC28` |  |
+| `fMagnetismInputRotationYawLimit:Combat` | Combat, aide à la visée, touches, rotation : limite de rotation gauche-droite | 0.5 | `Project76Profile.exe+805EAE8` |  |
+| [[fMagnetismMaxActorDistance\|fMagnetismMaxActorDistance:Combat]] | Combat, aide à la visée : distance maximum des personnages | 6000 | `Project76Profile.exe+805E9A8` |  |
+| `fMagnetismMeleeMovementLimit:Combat` | Combat, aide à la visée, au corps à corps : limite de déplacement | 0.45 | `Project76Profile.exe+805EBC8` |  |
+| `fMagnetismMeleeRotationPitchLimit:Combat` | Combat, aide à la visée, au corps à corps, rotation : limite d'inclinaison | 0.3 | `Project76Profile.exe+805EB88` |  |
+| `fMagnetismMeleeRotationYawLimit:Combat` | Combat, aide à la visée, au corps à corps, rotation : limite de rotation gauche-droite | 0.6 | `Project76Profile.exe+805EBA8` |  |
+| [[fMagnetismMinActorWidth\|fMagnetismMinActorWidth:Combat]] | Combat, aide à la visée : largeur minimum des personnages | 60 | `Project76Profile.exe+805E988` |  |
+| [[fMagnetismObjHeadingMult\|fMagnetismObjHeadingMult:Combat]] | Combat, aide à la visée, objets : multiplicateur de direction | 0.3 | `Project76Profile.exe+805EC88` |  |
+| `fMagnetismObjLookingMult:Combat` | Combat, aide à la visée, objets : multiplicateur de regard | 0 | `Project76Profile.exe+805EC68` |  |
+| `fMagnetismSightsFalloffBorderWidth:Combat` | Combat, aide à la visée, atténuation : largeur du bord | 100 | `Project76Profile.exe+805E9E8` |  |
+| `fMagnetismSightsInputRotationTargetMoveYaw:Combat` | Combat, aide à la visée, touches, rotation, cible : rotation gauche-droite de déplacement | 0.6 | `Project76Profile.exe+805EC08` |  |

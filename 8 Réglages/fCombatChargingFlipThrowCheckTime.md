@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + charge/ruée + retourner + lancer + vérification + temps"
+role: "Combat des PNJ, charge, changement, lancer : durée de vérification"
 valeur: "0.5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8004900"
@@ -11,7 +11,7 @@ categorie: "Combat"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Combat]]
 
-combat + charge/ruée + retourner + lancer + vérification + temps
+Combat des PNJ, charge, changement, lancer : durée de vérification
 
 - Nom complet : `fCombatChargingFlipThrowCheckTime`
 - Valeur dans le jeu : **0.5**

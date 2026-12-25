@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "terminal + holobande + « unloaded » + message + durée"
+role: "Terminaux, holobandes, suppression : durée du texte"
 valeur: "10000"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+8024D60"
@@ -11,7 +11,7 @@ categorie: "Interface et Pip-Boy"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Réglages - Interface et Pip-Boy]]
 
-terminal + holobande + « unloaded » + message + durée
+Terminaux, holobandes, suppression : durée du texte
 
 - Nom complet : `iTerminalHolotapeUnloadedMessageDuration`
 - Valeur dans le jeu : **10000**

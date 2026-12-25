@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + couverture + attaque + vérification + temps"
+role: "Combat des PNJ, à couvert, attaque : durée de vérification"
 valeur: "0.25"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8005880"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + couverture + attaque + vérification + temps
+Combat des PNJ, à couvert, attaque : durée de vérification
 
 - Nom complet : `fCombatCoverAttackCheckAttackTime`
 - Valeur dans le jeu : **0.25**

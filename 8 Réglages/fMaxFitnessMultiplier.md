@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Chemins des PNJ : maximum + « fitness » + multiplicateur"
+role: "Chemins des PNJ : multiplicateur maximum du niveau"
 valeur: "2"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+816B880"
@@ -11,7 +11,7 @@ categorie: "Déplacement des PNJ"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - Déplacement des PNJ]]
 
-Chemins des PNJ : maximum + « fitness » + multiplicateur
+Chemins des PNJ : multiplicateur maximum du niveau
 
 - Nom complet : `fMaxFitnessMultiplier:Pathfinding`
 - Valeur dans le jeu : **2**

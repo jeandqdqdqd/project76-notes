@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Commandes : « thumbstick » + répétition + long"
+role: "Commandes, manette : répétition long"
 valeur: "0.5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80FE820"
@@ -11,7 +11,7 @@ categorie: "Commandes"
 
 Système : [[Joueur]] · Catégorie : [[Réglages - Commandes]]
 
-Commandes : « thumbstick » + répétition + long
+Commandes, manette : répétition long
 
 - Nom complet : `fThumbstickRepeatLong:Controls`
 - Valeur dans le jeu : **0.5**

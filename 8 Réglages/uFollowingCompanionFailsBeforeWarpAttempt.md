@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "« following » + compagnon + échec + avant + téléportation + « attempt »"
+role: "Suivi, compagnons, échec avant voyage : essais"
 valeur: "20"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+802DD28"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-« following » + compagnon + échec + avant + téléportation + « attempt »
+Suivi, compagnons, échec avant voyage : essais
 
 - Nom complet : `uFollowingCompanionFailsBeforeWarpAttempt`
 - Valeur dans le jeu : **20**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + esquive + coup d'œil + temps"
+role: "Combat des PNJ, esquive : durée de regard"
 valeur: "0.5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8008DC0"
@@ -11,7 +11,7 @@ categorie: "Combat"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Combat]]
 
-combat + esquive + coup d'œil + temps
+Combat des PNJ, esquive : durée de regard
 
 - Nom complet : `fCombatDodgeGlanceTime`
 - Valeur dans le jeu : **0.5**

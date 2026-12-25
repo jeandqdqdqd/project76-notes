@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "dégâts + joueur + compétence + maximum"
+role: "PC, compétences : dégâts maximum"
 valeur: "1.5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80125B0"
@@ -11,7 +11,7 @@ categorie: "Armure et dégâts"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armure et dégâts]]
 
-dégâts + joueur + compétence + maximum
+PC, compétences : dégâts maximum
 
 - Nom complet : `fDamagePCSkillMax`
 - Valeur dans le jeu : **1.5**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + cible + choix + dernier + connu + temps + maximum"
+role: "Combat des PNJ, choix de la cible : durée la dernière fois déjà vue maximum"
 valeur: "120"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+800B7C0"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + cible + choix + dernier + connu + temps + maximum
+Combat des PNJ, choix de la cible : durée la dernière fois déjà vue maximum
 
 - Nom complet : `fCombatTargetSelectorLastKnownTimeMax`
 - Valeur dans le jeu : **120**

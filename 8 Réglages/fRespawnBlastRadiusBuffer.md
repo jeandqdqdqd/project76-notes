@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Interface : réapparition + « blast » + rayon + mémoire tampon"
+role: "Interface, réapparition, explosions : réserve de rayon"
 valeur: "2500"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8042250"
@@ -11,7 +11,7 @@ categorie: "Interface et Pip-Boy"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Réglages - Interface et Pip-Boy]]
 
-Interface : réapparition + « blast » + rayon + mémoire tampon
+Interface, réapparition, explosions : réserve de rayon
 
 - Nom complet : `fRespawnBlastRadiusBuffer:Interface`
 - Valeur dans le jeu : **2500**

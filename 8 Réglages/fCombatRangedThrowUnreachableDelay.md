@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + à distance + lancer + inaccessible + délai"
+role: "Combat des PNJ, à distance, lancer : délai hors d'atteinte"
 valeur: "2.5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8002540"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + à distance + lancer + inaccessible + délai
+Combat des PNJ, à distance, lancer : délai hors d'atteinte
 
 - Nom complet : `fCombatRangedThrowUnreachableDelay`
 - Valeur dans le jeu : **2.5**

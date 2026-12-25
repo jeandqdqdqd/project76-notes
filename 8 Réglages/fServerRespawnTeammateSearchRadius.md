@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "serveur + réapparition + coéquipier + recherche + rayon"
+role: "Serveur, réapparition : rayon de recherche de l'équipe"
 valeur: "500"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+801A0F0"
@@ -12,7 +12,7 @@ serveur: "Oui"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-serveur + réapparition + coéquipier + recherche + rayon
+Serveur, réapparition : rayon de recherche de l'équipe
 
 - Nom complet : `fServerRespawnTeammateSearchRadius`
 - Valeur dans le jeu : **500**

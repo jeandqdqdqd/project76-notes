@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Mode Babylon : tempête + mur + shader graphique + test/débogage + mise à jour + temps"
+role: "Mode Babylon, tempête, murs, shaders, tests : durée de mise à jour"
 valeur: "1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+803FBE8"
@@ -11,7 +11,7 @@ categorie: "Modes de jeu"
 
 Système : [[Événements et modes de jeu]] · Catégorie : [[Réglages - Modes de jeu]]
 
-Mode Babylon : tempête + mur + shader graphique + test/débogage + mise à jour + temps
+Mode Babylon, tempête, murs, shaders, tests : durée de mise à jour
 
 - Nom complet : `fStormWallShaderDebugUpdateTime:Babylon`
 - Valeur dans le jeu : **1**

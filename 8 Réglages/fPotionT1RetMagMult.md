@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "potion + T + 1 + « ret » + chargeur + multiplicateur"
+role: "Chems, « Ret » : multiplicateur d'intensité (n° 1) (T)"
 valeur: "0.005"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80183B0"
@@ -11,7 +11,7 @@ categorie: "Magie, chimie et effets"
 
 Système : [[Perks, magie et effets]] · Catégorie : [[Réglages - Magie, chimie et effets]]
 
-potion + T + 1 + « ret » + chargeur + multiplicateur
+Chems, « Ret » : multiplicateur d'intensité (n° 1) (T)
 
 - Nom complet : `fPotionT1RetMagMult`
 - Valeur dans le jeu : **0.005**

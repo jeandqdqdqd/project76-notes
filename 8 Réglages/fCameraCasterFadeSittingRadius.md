@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Physique : caméra + lanceur + fondu + assis + rayon"
+role: "Physique, caméra, lancement, atténuation : rayon assis"
 valeur: "45"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8033270"
@@ -11,7 +11,7 @@ categorie: "Animation et physique"
 
 Système : [[Animation et physique]] · Catégorie : [[Réglages - Animation et physique]]
 
-Physique : caméra + lanceur + fondu + assis + rayon
+Physique, caméra, lancement, atténuation : rayon assis
 
 - Nom complet : `fCameraCasterFadeSittingRadius:HAVOK`
 - Valeur dans le jeu : **45**

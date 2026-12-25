@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Éclairage : éclairage (Enlighten) + « cube » + carte + priorité + biais"
+role: "Éclairage, lumière indirecte, images de reflet : petit décalage de priorité"
 valeur: "2"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+816E378"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Éclairage : éclairage (Enlighten) + « cube » + carte + priorité + biais
+Éclairage, lumière indirecte, images de reflet : petit décalage de priorité
 
 - Nom complet : `uEnlightenCubeMapsPriorityBias:Enlighten`
 - Valeur dans le jeu : **2**

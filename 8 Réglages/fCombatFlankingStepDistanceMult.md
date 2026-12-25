@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + contournement + pas/étape + distance + multiplicateur"
+role: "Combat des PNJ, contournement, étape : multiplicateur de distance"
 valeur: "0.33"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8003E80"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + contournement + pas/étape + distance + multiplicateur
+Combat des PNJ, contournement, étape : multiplicateur de distance
 
 - Nom complet : `fCombatFlankingStepDistanceMult`
 - Valeur dans le jeu : **0.33**

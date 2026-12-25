@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Commandes : double + lancer + « chord » + temps"
+role: "Commandes, lancement double : durée de « Chord »"
 valeur: "0.05"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80601A0"
@@ -11,7 +11,7 @@ categorie: "Commandes"
 
 Système : [[Joueur]] · Catégorie : [[Réglages - Commandes]]
 
-Commandes : double + lancer + « chord » + temps
+Commandes, lancement double : durée de « Chord »
 
 - Nom complet : `fDualCastChordTime:Controls`
 - Valeur dans le jeu : **0.05**

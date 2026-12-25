@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "« nearby » + cadavre + vérification + temps de recharge + temps + secondes"
+role: "De près, corps, vérification : durée de temps de repos, en secondes"
 valeur: "0.5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+800C420"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-« nearby » + cadavre + vérification + temps de recharge + temps + secondes
+De près, corps, vérification : durée de temps de repos, en secondes
 
 - Nom complet : `fNearbyCorpseCheckCooldownTimeSeconds`
 - Valeur dans le jeu : **0.5**

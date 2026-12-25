@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Météo : vent + « lowest » + fréquence"
+role: "Météo, vent : rythme minimum"
 valeur: "0.5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFA350"
@@ -11,7 +11,7 @@ categorie: "Monde et météo"
 
 Système : [[Monde et lieux]] · Catégorie : [[Réglages - Monde et météo]]
 
-Météo : vent + « lowest » + fréquence
+Météo, vent : rythme minimum
 
 - Nom complet : `fWindLowestFrequency:Weather`
 - Valeur dans le jeu : **0.5**

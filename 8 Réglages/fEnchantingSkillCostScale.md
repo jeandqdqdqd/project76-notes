@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "enchantement + compétence + coût + échelle"
+role: "Enchantement, compétences : échelle de prix"
 valeur: "0.5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+801BB98"
@@ -11,7 +11,7 @@ categorie: "Fabrication et objets"
 
 Système : [[Inventaire et objets]] · Catégorie : [[Réglages - Fabrication et objets]]
 
-enchantement + compétence + coût + échelle
+Enchantement, compétences : échelle de prix
 
 - Nom complet : `fEnchantingSkillCostScale`
 - Valeur dans le jeu : **0.5**

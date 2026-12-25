@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "activer + choix + longueur + G"
+role: "Activation : longueur de choix, part de vert"
 valeur: "180"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8037C70"
@@ -11,7 +11,7 @@ categorie: "Autres"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Autres]]
 
-activer + choix + longueur + G
+Activation : longueur de choix, part de vert
 
 - Nom complet : `fActivatePickLength_G`
 - Valeur dans le jeu : **180**

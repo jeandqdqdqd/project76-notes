@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Général : « cloak » + effet + mise à jour + intervalle"
+role: "Général, invisibilité, effets : rythme de mise à jour"
 valeur: "0.5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+804B088"
@@ -11,7 +11,7 @@ categorie: "Magie, chimie et effets"
 
 Système : [[Perks, magie et effets]] · Catégorie : [[Réglages - Magie, chimie et effets]]
 
-Général : « cloak » + effet + mise à jour + intervalle
+Général, invisibilité, effets : rythme de mise à jour
 
 - Nom complet : `fCloakEffectUpdateInterval:General`
 - Valeur dans le jeu : **0.5**

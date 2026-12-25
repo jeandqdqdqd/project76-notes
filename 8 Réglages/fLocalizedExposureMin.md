@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Affichage : « localized » + exposition + minimum"
+role: "Affichage : les fortes lumières (HDR) locals minimum"
 valeur: "-2"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+81726E8"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Affichage : « localized » + exposition + minimum
+Affichage : les fortes lumières (HDR) locals minimum
 
 - Nom complet : `fLocalizedExposureMin:Display`
 - Valeur dans le jeu : **-2**

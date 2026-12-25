@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Affichage : « adaptative » + lumière/léger + « ev » + minimum"
+role: "Affichage, lumière dynamique : « Ev » minimum"
 valeur: "2"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8172668"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Affichage : « adaptative » + lumière/léger + « ev » + minimum
+Affichage, lumière dynamique : « Ev » minimum
 
 - Nom complet : `fAdaptativeLightEvMin:Display`
 - Valeur dans le jeu : **2**

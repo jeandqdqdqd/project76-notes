@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "joueur + maximum + regard + haut"
+role: "Joueur, vers le haut : regard maximum"
 valeur: "80"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+805C6A0"
@@ -11,7 +11,7 @@ categorie: "Joueur"
 
 Système : [[Joueur]] · Catégorie : [[Réglages - Joueur]]
 
-joueur + maximum + regard + haut
+Joueur, vers le haut : regard maximum
 
 - Nom complet : `fPlayerMaxLookUp`
 - Valeur dans le jeu : **80**

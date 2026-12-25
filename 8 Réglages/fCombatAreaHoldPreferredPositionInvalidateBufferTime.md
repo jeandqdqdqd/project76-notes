@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + zone + maintenir + préféré + position + invalider + mémoire tampon + temps"
+role: "Combat des PNJ, zone, maintien, position voulue, refus : durée de réserve"
 valeur: "3"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+800B5E0"
@@ -11,7 +11,7 @@ categorie: "Combat"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Combat]]
 
-combat + zone + maintenir + préféré + position + invalider + mémoire tampon + temps
+Combat des PNJ, zone, maintien, position voulue, refus : durée de réserve
 
 - Nom complet : `fCombatAreaHoldPreferredPositionInvalidateBufferTime`
 - Valeur dans le jeu : **3**

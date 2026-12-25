@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Compte Bethesda.net : activer + événement + journal"
+role: "Compte Bethesda.net, activation, événements : le journal technique"
 valeur: "-1"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+80F3E18"
@@ -11,7 +11,7 @@ categorie: "Réseau et serveur"
 
 Système : [[Réseau et serveur]] · Catégorie : [[Réglages - Réseau et serveur]]
 
-Compte Bethesda.net : activer + événement + journal
+Compte Bethesda.net, activation, événements : le journal technique
 
 - Nom complet : `iEnableEventLogging:Bethesda.net`
 - Valeur dans le jeu : **-1**

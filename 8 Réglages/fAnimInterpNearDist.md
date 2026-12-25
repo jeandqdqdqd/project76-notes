@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Animation : animation + interpolation + proche + distance"
+role: "Animation, animations, transition douce : distance de près"
 valeur: "1200"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80F4E58"
@@ -11,7 +11,7 @@ categorie: "Animation et physique"
 
 Système : [[Animation et physique]] · Catégorie : [[Réglages - Animation et physique]]
 
-Animation : animation + interpolation + proche + distance
+Animation, animations, transition douce : distance de près
 
 - Nom complet : `fAnimInterpNearDist:Animation`
 - Valeur dans le jeu : **1200**

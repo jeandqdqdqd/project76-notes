@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "points d'action + blocage + base"
+role: "Points d'action (PA) : parade de base"
 valeur: "0"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8013210"
@@ -11,7 +11,7 @@ categorie: "Joueur"
 
 Système : [[Joueur]] · Catégorie : [[Réglages - Joueur]]
 
-points d'action + blocage + base
+Points d'action (PA) : parade de base
 
 - Nom complet : `fActionPointsBlockBase`
 - Valeur dans le jeu : **0**

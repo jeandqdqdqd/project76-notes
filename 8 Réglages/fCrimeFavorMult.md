@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "crime + faveur + multiplicateur"
+role: "Crimes : multiplicateur de faveur"
 valeur: "1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFBE08"
@@ -11,7 +11,7 @@ categorie: "Dialogues et quêtes"
 
 Système : [[Quêtes et dialogues]] · Catégorie : [[Réglages - Dialogues et quêtes]]
 
-crime + faveur + multiplicateur
+Crimes : multiplicateur de faveur
 
 - Nom complet : `fCrimeFavorMult`
 - Valeur dans le jeu : **1**

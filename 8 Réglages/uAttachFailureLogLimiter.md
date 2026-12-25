@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Chemins des PNJ : attacher + échec + journal + limiteur"
+role: "Chemins des PNJ, liaison, échec : limite du journal technique"
 valeur: "100"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+8169AC0"
@@ -11,7 +11,7 @@ categorie: "Déplacement des PNJ"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - Déplacement des PNJ]]
 
-Chemins des PNJ : attacher + échec + journal + limiteur
+Chemins des PNJ, liaison, échec : limite du journal technique
 
 - Nom complet : `uAttachFailureLogLimiter:Pathfinding`
 - Valeur dans le jeu : **100**

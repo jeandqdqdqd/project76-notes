@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "résistance + arrestation + minuteur"
+role: "Résistance : minuteur de l'arrestation"
 valeur: "300"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFDEC8"
@@ -11,7 +11,7 @@ categorie: "Crimes et relations"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - Crimes et relations]]
 
-résistance + arrestation + minuteur
+Résistance : minuteur de l'arrestation
 
 - Nom complet : `fResistArrestTimer`
 - Valeur dans le jeu : **300**

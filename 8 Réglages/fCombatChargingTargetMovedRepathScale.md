@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + charge/ruée + cible + « moved » + recalcul du chemin + échelle"
+role: "Combat des PNJ, charge, cible, déplacement : échelle des chemins"
 valeur: "1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8004AC0"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + charge/ruée + cible + « moved » + recalcul du chemin + échelle
+Combat des PNJ, charge, cible, déplacement : échelle des chemins
 
 - Nom complet : `fCombatChargingTargetMovedRepathScale`
 - Valeur dans le jeu : **1**

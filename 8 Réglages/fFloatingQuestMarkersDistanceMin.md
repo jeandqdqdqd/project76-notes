@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Affichage : flottant + quête + marqueurs + distance + minimum"
+role: "Affichage : distance minimum des repères de quête"
 valeur: "20"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8042DB0"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Affichage : flottant + quête + marqueurs + distance + minimum
+Affichage : distance minimum des repères de quête
 
 - Nom complet : `fFloatingQuestMarkersDistanceMin:Display`
 - Valeur dans le jeu : **20**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Détail à distance : « bgc » + données + blocage + cache + « io » + nombre"
+role: "Détail à distance, « Bgc », données, parade, données gardées : nombre des fichiers"
 valeur: "16"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+7FE0AF0"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Détail à distance : « bgc » + données + blocage + cache + « io » + nombre
+Détail à distance, « Bgc », données, parade, données gardées : nombre des fichiers
 
 - Nom complet : `uBgcDataBlockCacheIOBlockCount:LODTerrain`
 - Valeur dans le jeu : **16**

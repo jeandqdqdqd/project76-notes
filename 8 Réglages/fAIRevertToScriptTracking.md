@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "IA + « revert » + vers + script + suivi"
+role: "PNJ, « Revert » vers les scripts : suivi"
 valeur: "-3"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFEBA8"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-IA + « revert » + vers + script + suivi
+PNJ, « Revert » vers les scripts : suivi
 
 - Nom complet : `fAIRevertToScriptTracking`
 - Valeur dans le jeu : **-3**

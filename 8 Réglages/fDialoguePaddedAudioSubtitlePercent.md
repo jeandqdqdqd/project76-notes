@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "dialogue + « padded » + son + sous-titre + pourcentage"
+role: "Dialogues, son, sous-titres : marge, en pourcentage"
 valeur: "0.3"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8019D50"
@@ -11,7 +11,7 @@ categorie: "Dialogues et quêtes"
 
 Système : [[Quêtes et dialogues]] · Catégorie : [[Réglages - Dialogues et quêtes]]
 
-dialogue + « padded » + son + sous-titre + pourcentage
+Dialogues, son, sous-titres : marge, en pourcentage
 
 - Nom complet : `fDialoguePaddedAudioSubtitlePercent`
 - Valeur dans le jeu : **0.3**

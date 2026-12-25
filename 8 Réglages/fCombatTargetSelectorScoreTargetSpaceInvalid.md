@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + cible + choix + score + espace + non valable"
+role: "Combat des PNJ, choix de la cible, note, refus : espace de la cible"
 valeur: "-30000"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+800BCE0"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + cible + choix + score + espace + non valable
+Combat des PNJ, choix de la cible, note, refus : espace de la cible
 
 - Nom complet : `fCombatTargetSelectorScoreTargetSpaceInvalid`
 - Valeur dans le jeu : **-30000**

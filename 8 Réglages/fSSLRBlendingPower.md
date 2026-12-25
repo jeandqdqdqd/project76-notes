@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "SSLR : « sslr » + « blending » + puissance"
+role: "SSLR, reflets, transition : énergie"
 valeur: "1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8171770"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-SSLR : « sslr » + « blending » + puissance
+SSLR, reflets, transition : énergie
 
 - Nom complet : `fSSLRBlendingPower:SSLR`
 - Valeur dans le jeu : **1**

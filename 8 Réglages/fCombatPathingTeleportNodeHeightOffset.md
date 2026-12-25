@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + déplacement + téléportation + nœud + hauteur + décalage"
+role: "Combat des PNJ, chemin, voyage, points : décalage de hauteur"
 valeur: "-1024"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+800A340"
@@ -11,7 +11,7 @@ categorie: "Combat"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Combat]]
 
-combat + déplacement + téléportation + nœud + hauteur + décalage
+Combat des PNJ, chemin, voyage, points : décalage de hauteur
 
 - Nom complet : `fCombatPathingTeleportNodeHeightOffset`
 - Valeur dans le jeu : **-1024**

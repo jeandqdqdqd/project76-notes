@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Éclairage : éclairage (Enlighten) + « cubemaps » + distance"
+role: "Éclairage, lumière indirecte : distance des images de reflet"
 valeur: "3000"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+816EDF8"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Éclairage : éclairage (Enlighten) + « cubemaps » + distance
+Éclairage, lumière indirecte : distance des images de reflet
 
 - Nom complet : `fEnlightenCubemapsDist:Enlighten`
 - Valeur dans le jeu : **3000**

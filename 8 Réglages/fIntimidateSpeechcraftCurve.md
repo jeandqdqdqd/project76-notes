@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "« intimidate » + « speechcraft » + courbe"
+role: "Intimidation : courbe de persuasion"
 valeur: "1.5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFC1E8"
@@ -11,7 +11,7 @@ categorie: "Autres"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Autres]]
 
-« intimidate » + « speechcraft » + courbe
+Intimidation : courbe de persuasion
 
 - Nom complet : `fIntimidateSpeechcraftCurve`
 - Valeur dans le jeu : **1.5**

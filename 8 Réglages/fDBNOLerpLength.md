@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Caméra : « dbno » + « lerp » + longueur"
+role: "Caméra, état à terre : longueur de transition douce"
 valeur: "4"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80657C8"
@@ -11,7 +11,7 @@ categorie: "Caméra"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Caméra]]
 
-Caméra : « dbno » + « lerp » + longueur
+Caméra, état à terre : longueur de transition douce
 
 - Nom complet : `fDBNOLerpLength:Camera`
 - Valeur dans le jeu : **4**

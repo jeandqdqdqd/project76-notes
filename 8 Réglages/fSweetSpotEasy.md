@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "« sweet » + repérage + facile"
+role: "Zone idéale : valeur facile"
 valeur: "80"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+801B898"
@@ -11,7 +11,7 @@ categorie: "Autres"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Autres]]
 
-« sweet » + repérage + facile
+Zone idéale : valeur facile
 
 - Nom complet : `fSweetSpotEasy`
 - Valeur dans le jeu : **80**

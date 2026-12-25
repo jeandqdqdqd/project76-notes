@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + charge/ruée + « aoe » + attaque + recharge + temps"
+role: "Combat des PNJ, charge, effet de zone, attaque : durée de recharge"
 valeur: "20"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8004640"
@@ -11,7 +11,7 @@ categorie: "Combat"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Combat]]
 
-combat + charge/ruée + « aoe » + attaque + recharge + temps
+Combat des PNJ, charge, effet de zone, attaque : durée de recharge
 
 - Nom complet : `fCombatChargingAOEAttackRechargeTime`
 - Valeur dans le jeu : **20**

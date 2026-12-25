@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "caméra + tir + inclinaison/hauteur du son + ajustement + distance"
+role: "Caméra, tir, inclinaison : distance de correction"
 valeur: "400"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FE9850"
@@ -11,7 +11,7 @@ categorie: "Caméra"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Caméra]]
 
-caméra + tir + inclinaison/hauteur du son + ajustement + distance
+Caméra, tir, inclinaison : distance de correction
 
 - Nom complet : `fCameraShotPitchAdjustDist`
 - Valeur dans le jeu : **400**

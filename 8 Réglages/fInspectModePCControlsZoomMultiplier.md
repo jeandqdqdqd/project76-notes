@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Interface : inspecter + mode + joueur + commandes + zoom + multiplicateur"
+role: "Interface, inspection d'objet, mode, PC, commandes : multiplicateur du zoom"
 valeur: "3"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8046338"
@@ -11,7 +11,7 @@ categorie: "Interface et Pip-Boy"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Réglages - Interface et Pip-Boy]]
 
-Interface : inspecter + mode + joueur + commandes + zoom + multiplicateur
+Interface, inspection d'objet, mode, PC, commandes : multiplicateur du zoom
 
 - Nom complet : `fInspectModePCControlsZoomMultiplier:Interface`
 - Valeur dans le jeu : **3**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + déplacement + courbe + « sub » + segment + nombre"
+role: "Combat des PNJ, chemin, courbe du chemin : nombre des parties secondaire"
 valeur: "10"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+800A5A0"
@@ -11,7 +11,7 @@ categorie: "Combat"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Combat]]
 
-combat + déplacement + courbe + « sub » + segment + nombre
+Combat des PNJ, chemin, courbe du chemin : nombre des parties secondaire
 
 - Nom complet : `iCombatPathingSplineSubSegmentCount`
 - Valeur dans le jeu : **10**

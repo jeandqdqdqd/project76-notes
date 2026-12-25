@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + actif + « combatant » + dernier + vu + temps"
+role: "Combat des PNJ, activation : durée la dernière fois déjà vue des ennemis"
 valeur: "5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+800EE90"
@@ -11,7 +11,7 @@ categorie: "Combat"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Combat]]
 
-combat + actif + « combatant » + dernier + vu + temps
+Combat des PNJ, activation : durée la dernière fois déjà vue des ennemis
 
 - Nom complet : `fCombatActiveCombatantLastSeenTime`
 - Valeur dans le jeu : **5**

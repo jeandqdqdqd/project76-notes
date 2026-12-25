@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Caméra : minimum + actuel + zoom"
+role: "Caméra : le zoom minimum en cours"
 valeur: "0"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80665C8"
@@ -11,7 +11,7 @@ categorie: "Caméra"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Caméra]]
 
-Caméra : minimum + actuel + zoom
+Caméra : le zoom minimum en cours
 
 - Nom complet : `fMinCurrentZoom:Camera`
 - Valeur dans le jeu : **0**

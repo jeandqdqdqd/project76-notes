@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Regard des personnages : minimum + chemin + regard + à + point + distance"
+role: "Regard des personnages, chemins : distance minimum de regard sur points"
 valeur: "128"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+805C580"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-Regard des personnages : minimum + chemin + regard + à + point + distance
+Regard des personnages, chemins : distance minimum de regard sur points
 
 - Nom complet : `fMinPathLookAtPointDist:HeadTracking`
 - Valeur dans le jeu : **128**

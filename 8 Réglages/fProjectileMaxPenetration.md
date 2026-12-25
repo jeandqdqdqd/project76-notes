@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Combat : projectile + maximum + pénétration"
+role: "Combat, projectiles : chevauchement maximum"
 valeur: "120"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8061570"
@@ -11,7 +11,7 @@ categorie: "Combat"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Combat]]
 
-Combat : projectile + maximum + pénétration
+Combat, projectiles : chevauchement maximum
 
 - Nom complet : `fProjectileMaxPenetration:Combat`
 - Valeur dans le jeu : **120**

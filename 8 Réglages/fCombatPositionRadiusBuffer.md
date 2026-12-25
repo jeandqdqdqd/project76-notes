@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + position + rayon + mémoire tampon"
+role: "Combat des PNJ, position : réserve de rayon"
 valeur: "8"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8004CA0"
@@ -11,7 +11,7 @@ categorie: "Combat"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Combat]]
 
-combat + position + rayon + mémoire tampon
+Combat des PNJ, position : réserve de rayon
 
 - Nom complet : `fCombatPositionRadiusBuffer`
 - Valeur dans le jeu : **8**

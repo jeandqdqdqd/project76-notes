@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "détection + objet + visibilité + multiplicateur"
+role: "Détection, objets : multiplicateur de visibilité"
 valeur: "0.4"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFB828"
@@ -11,7 +11,7 @@ categorie: "Discrétion et détection"
 
 Système : [[Discrétion]] · Catégorie : [[Réglages - Discrétion et détection]]
 
-détection + objet + visibilité + multiplicateur
+Détection, objets : multiplicateur de visibilité
 
 - Nom complet : `fDetectionObjectVisibilityMult`
 - Valeur dans le jeu : **0.4**

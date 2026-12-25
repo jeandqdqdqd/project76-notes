@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + couverture + tir de couverture + tir/feu + silencieux + attente + temps + minimum"
+role: "Combat des PNJ, à couvert, tir de couverture, silencieux : durée minimum d'attente"
 valeur: "0.5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8006660"
@@ -11,7 +11,7 @@ categorie: "Armes"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armes]]
 
-combat + couverture + tir de couverture + tir/feu + silencieux + attente + temps + minimum
+Combat des PNJ, à couvert, tir de couverture, silencieux : durée minimum d'attente
 
 - Nom complet : `fCombatCoverSuppressiveFireSuppressorWaitTimeMin`
 - Valeur dans le jeu : **0.5**

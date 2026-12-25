@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Animation : danger + lumière/léger + « fadeout » + vitesse"
+role: "Animation, zones dangereuses, lumière : vitesse d'atténuation"
 valeur: "40"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8061280"
@@ -11,7 +11,7 @@ categorie: "Animation et physique"
 
 Système : [[Animation et physique]] · Catégorie : [[Réglages - Animation et physique]]
 
-Animation : danger + lumière/léger + « fadeout » + vitesse
+Animation, zones dangereuses, lumière : vitesse d'atténuation
 
 - Nom complet : `fHazardLightFadeoutSpeed:Animation`
 - Valeur dans le jeu : **40**

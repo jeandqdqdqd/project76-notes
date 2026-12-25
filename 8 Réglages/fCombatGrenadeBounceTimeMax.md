@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + grenade + rebond + temps + maximum"
+role: "Combat des PNJ, grenade : durée maximum de rebond"
 valeur: "5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8013CF0"
@@ -11,7 +11,7 @@ categorie: "Armes"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armes]]
 
-combat + grenade + rebond + temps + maximum
+Combat des PNJ, grenade : durée maximum de rebond
 
 - Nom complet : `fCombatGrenadeBounceTimeMax`
 - Valeur dans le jeu : **5**

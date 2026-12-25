@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + couverture + ruée + idéal + portée + multiplicateur"
+role: "Combat des PNJ, à couvert, charge : multiplicateur de portée idéale"
 valeur: "1.25"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8006120"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + couverture + ruée + idéal + portée + multiplicateur
+Combat des PNJ, à couvert, charge : multiplicateur de portée idéale
 
 - Nom complet : `fCombatCoverRushOptimalRangeMult`
 - Valeur dans le jeu : **1.25**

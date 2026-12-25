@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "arme + précision + recul + « normalization » + maximum"
+role: "Armes, recul, mise à l'échelle : précision maximum"
 valeur: "30"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8013D70"
@@ -11,7 +11,7 @@ categorie: "Armes"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armes]]
 
-arme + précision + recul + « normalization » + maximum
+Armes, recul, mise à l'échelle : précision maximum
 
 - Nom complet : `fWeaponAccuracyRecoilNormalizationMax`
 - Valeur dans le jeu : **30**

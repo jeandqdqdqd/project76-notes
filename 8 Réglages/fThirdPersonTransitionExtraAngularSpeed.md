@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "troisième personne + transition + supplémentaire + angulaire + vitesse"
+role: "À la troisième personne, transition : vitesse en plus d'angle"
 valeur: "90"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FE0648"
@@ -11,7 +11,7 @@ categorie: "Joueur"
 
 Système : [[Joueur]] · Catégorie : [[Réglages - Joueur]]
 
-troisième personne + transition + supplémentaire + angulaire + vitesse
+À la troisième personne, transition : vitesse en plus d'angle
 
 - Nom complet : `fThirdPersonTransitionExtraAngularSpeed`
 - Valeur dans le jeu : **90**

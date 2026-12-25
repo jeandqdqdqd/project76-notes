@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Commandes : regard + accrochage + vers + « axis » + force"
+role: "Commandes, regard : force d'alignement vers l'axe"
 valeur: "0.15"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80602C0"
@@ -11,7 +11,7 @@ categorie: "Commandes"
 
 Système : [[Joueur]] · Catégorie : [[Réglages - Commandes]]
 
-Commandes : regard + accrochage + vers + « axis » + force
+Commandes, regard : force d'alignement vers l'axe
 
 - Nom complet : `fLookSnapToAxisStrength:Controls`
 - Valeur dans le jeu : **0.15**

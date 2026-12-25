@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Caméra : meuble + caméra + zoom"
+role: "Caméra, meubles : le zoom"
 valeur: "250"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8065D88"
@@ -11,7 +11,7 @@ categorie: "Caméra"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Caméra]]
 
-Caméra : meuble + caméra + zoom
+Caméra, meubles : le zoom
 
 - Nom complet : `fFurnitureCameraZoom:Camera`
 - Valeur dans le jeu : **250**

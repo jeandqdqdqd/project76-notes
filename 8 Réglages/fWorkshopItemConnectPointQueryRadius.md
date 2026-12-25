@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Atelier : atelier + objet + connexion + point + requête + rayon"
+role: "Atelier, objets, liaison, points : rayon de vérification"
 valeur: "48"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FDE908"
@@ -11,7 +11,7 @@ categorie: "Atelier et CAMP"
 
 Système : [[CAMP et atelier]] · Catégorie : [[Réglages - Atelier et CAMP]]
 
-Atelier : atelier + objet + connexion + point + requête + rayon
+Atelier, objets, liaison, points : rayon de vérification
 
 - Nom complet : `fWorkshopItemConnectPointQueryRadius:Workshop`
 - Valeur dans le jeu : **48**

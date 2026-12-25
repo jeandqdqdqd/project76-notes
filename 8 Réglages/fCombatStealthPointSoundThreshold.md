@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + discrétion + point + son + seuil"
+role: "Combat des PNJ, discrétion, points : seuil des sons"
 valeur: "25"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80095A0"
@@ -11,7 +11,7 @@ categorie: "Combat"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Combat]]
 
-combat + discrétion + point + son + seuil
+Combat des PNJ, discrétion, points : seuil des sons
 
 - Nom complet : `fCombatStealthPointSoundThreshold`
 - Valeur dans le jeu : **25**

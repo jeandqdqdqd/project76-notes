@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "caméra + tir + base + personnage + rayon + souplesse"
+role: "Caméra, tir, personnages : effet ressort de base de rayon"
 valeur: "2"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FE9810"
@@ -11,7 +11,7 @@ categorie: "Caméra"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Caméra]]
 
-caméra + tir + base + personnage + rayon + souplesse
+Caméra, tir, personnages : effet ressort de base de rayon
 
 - Nom complet : `fCameraShotBaseActorRadiusSpring`
 - Valeur dans le jeu : **2**

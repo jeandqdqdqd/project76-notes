@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + contournement + proche + distance"
+role: "Combat des PNJ, contournement : distance de près"
 valeur: "384"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8003E60"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + contournement + proche + distance
+Combat des PNJ, contournement : distance de près
 
 - Nom complet : `fCombatFlankingNearDistance`
 - Valeur dans le jeu : **384**

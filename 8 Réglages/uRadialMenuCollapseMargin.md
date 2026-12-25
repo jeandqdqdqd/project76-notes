@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "« radial » + menu + « collapse » + « margin »"
+role: "Menus en cercle : marge de « Collapse »"
 valeur: "1"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+8044F90"
@@ -11,7 +11,7 @@ categorie: "Interface et Pip-Boy"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Réglages - Interface et Pip-Boy]]
 
-« radial » + menu + « collapse » + « margin »
+Menus en cercle : marge de « Collapse »
 
 - Nom complet : `uRadialMenuCollapseMargin`
 - Valeur dans le jeu : **1**

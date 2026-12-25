@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Affichage : maximum + mise au point + ombre"
+role: "Affichage, mise au point : les ombres maximum"
 valeur: "0"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+816F1F8"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Affichage : maximum + mise au point + ombre
+Affichage, mise au point : les ombres maximum
 
 - Nom complet : `iMaxFocusShadows:Display`
 - Valeur dans le jeu : **0**

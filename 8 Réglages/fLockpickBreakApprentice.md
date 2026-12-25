@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "crochetage + casser + « apprentice »"
+role: "Crochetage, usure et réparation : la difficulté"
 valeur: "2"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+801BA18"
@@ -11,7 +11,7 @@ categorie: "Joueur"
 
 Système : [[Joueur]] · Catégorie : [[Réglages - Joueur]]
 
-crochetage + casser + « apprentice »
+Crochetage, usure et réparation : la difficulté
 
 - Nom complet : `fLockpickBreakApprentice`
 - Valeur dans le jeu : **2**

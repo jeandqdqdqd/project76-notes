@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + discrétion + point + maximum"
+role: "Combat des PNJ, discrétion : points maximum"
 valeur: "100"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8009320"
@@ -11,7 +11,7 @@ categorie: "Combat"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Combat]]
 
-combat + discrétion + point + maximum
+Combat des PNJ, discrétion : points maximum
 
 - Nom complet : `fCombatStealthPointMax`
 - Valeur dans le jeu : **100**

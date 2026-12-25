@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + ajustement + portée + angle + chance + maximum"
+role: "Combat des PNJ, correction, portée : chance maximum d'angle"
 valeur: "0.75"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8003940"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + ajustement + portée + angle + chance + maximum
+Combat des PNJ, correction, portée : chance maximum d'angle
 
 - Nom complet : `fCombatAdjustRangeAngleChanceMax`
 - Valeur dans le jeu : **0.75**

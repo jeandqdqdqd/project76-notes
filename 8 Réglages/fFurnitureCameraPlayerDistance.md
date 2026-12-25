@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Caméra : meuble + caméra + joueur + distance"
+role: "Caméra, meubles : distance du joueur"
 valeur: "10000"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8065DC8"
@@ -11,7 +11,7 @@ categorie: "Caméra"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Caméra]]
 
-Caméra : meuble + caméra + joueur + distance
+Caméra, meubles : distance du joueur
 
 - Nom complet : `fFurnitureCameraPlayerDistance:Camera`
 - Valeur dans le jeu : **10000**

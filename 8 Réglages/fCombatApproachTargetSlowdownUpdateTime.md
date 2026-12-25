@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + approche + cible + ralentissement + mise à jour + temps"
+role: "Combat des PNJ, approche, cible, ralentissement : durée de mise à jour"
 valeur: "0.05"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+800A8A0"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + approche + cible + ralentissement + mise à jour + temps
+Combat des PNJ, approche, cible, ralentissement : durée de mise à jour
 
 - Nom complet : `fCombatApproachTargetSlowdownUpdateTime`
 - Valeur dans le jeu : **0.05**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "DownloadManager : portée + obtenir + « chunk » + taille + dans + « bytes »"
+role: "DownloadManager, portée, obtention : taille des branches dans octets"
 valeur: "5242880"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+8056A40"
@@ -11,7 +11,7 @@ categorie: "Réseau et serveur"
 
 Système : [[Réseau et serveur]] · Catégorie : [[Réglages - Réseau et serveur]]
 
-DownloadManager : portée + obtenir + « chunk » + taille + dans + « bytes »
+DownloadManager, portée, obtention : taille des branches dans octets
 
 - Nom complet : `uRangeGetChunkSizeInBytes:DownloadManager`
 - Valeur dans le jeu : **5242880**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Personnages : test/débogage + texte + maximum + affichage/dégainer + distance"
+role: "Personnages, tests, texte : distance d'affichage maximum"
 valeur: "1500"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8039B80"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-Personnages : test/débogage + texte + maximum + affichage/dégainer + distance
+Personnages, tests, texte : distance d'affichage maximum
 
 - Nom complet : `fDebugTextMaxDrawDistance:Actor`
 - Valeur dans le jeu : **1500**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "nouveau + batterie + capacité"
+role: "Limite de la batterie nouvelle"
 valeur: "100"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80174B0"
@@ -11,7 +11,7 @@ categorie: "Autres"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Autres]]
 
-nouveau + batterie + capacité
+Limite de la batterie nouvelle
 
 - Nom complet : `fNewBatteryCapacity`
 - Valeur dans le jeu : **100**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + magie/effets + « cloak » + distance + minimum"
+role: "Combat des PNJ, effets magiques : distance minimum de l'invisibilité"
 valeur: "128"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80077C0"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + magie/effets + « cloak » + distance + minimum
+Combat des PNJ, effets magiques : distance minimum de l'invisibilité
 
 - Nom complet : `fCombatMagicCloakDistanceMin`
 - Valeur dans le jeu : **128**

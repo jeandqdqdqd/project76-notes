@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Affichage : « ib » + objectif + reflets + latéral + répétition"
+role: "Affichage, « IB », éblouissement, sur le côté : répétition"
 valeur: "0"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+81742B8"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Affichage : « ib » + objectif + reflets + latéral + répétition
+Affichage, « IB », éblouissement, sur le côté : répétition
 
 - Nom complet : `uIBLensFlaresLateralRepeat:Display`
 - Valeur dans le jeu : **0**

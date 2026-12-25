@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "MEMBUDGETS : texture"
+role: "MEMBUDGETS : les textures"
 valeur: "1536"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+803E138"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-MEMBUDGETS : texture
+MEMBUDGETS : les textures
 
 - Nom complet : `iTexture:MEMBUDGETS`
 - Valeur dans le jeu : **1536**

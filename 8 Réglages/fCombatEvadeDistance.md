@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + esquive + distance"
+role: "Combat des PNJ, esquive : distance"
 valeur: "256"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8008EA0"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + esquive + distance
+Combat des PNJ, esquive : distance
 
 - Nom complet : `fCombatEvadeDistance`
 - Valeur dans le jeu : **256**

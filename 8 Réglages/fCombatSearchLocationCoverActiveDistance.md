@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + recherche + lieu + couverture + actif + distance"
+role: "Combat des PNJ, recherche de la cible, lieu, à couvert : distance d'activation"
 valeur: "1280"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8009CA0"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + recherche + lieu + couverture + actif + distance
+Combat des PNJ, recherche de la cible, lieu, à couvert : distance d'activation
 
 - Nom complet : `fCombatSearchLocationCoverActiveDistance`
 - Valeur dans le jeu : **1280**

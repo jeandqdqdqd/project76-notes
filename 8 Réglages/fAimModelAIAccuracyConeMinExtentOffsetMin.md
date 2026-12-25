@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "visée + modèle + IA + précision + dispersion/cône + minimum + étendue + décalage"
+role: "Visée de l'arme, PNJ, précision, cône : décalage minimum d'étendue"
 valeur: "5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80363A0"
@@ -11,7 +11,7 @@ categorie: "Armes"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armes]]
 
-visée + modèle + IA + précision + dispersion/cône + minimum + étendue + décalage
+Visée de l'arme, PNJ, précision, cône : décalage minimum d'étendue
 
 - Nom complet : `fAimModelAIAccuracyConeMinExtentOffsetMin`
 - Valeur dans le jeu : **5**

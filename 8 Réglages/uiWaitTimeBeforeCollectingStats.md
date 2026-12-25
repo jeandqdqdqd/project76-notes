@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "TAC : I + attente + temps + avant + « collecting » + statistiques"
+role: "Test de toutes les zones, statistiques : durée d'attente avant ramassage"
 valeur: "0"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+7FCFFF0"
@@ -11,7 +11,7 @@ categorie: "Modes de jeu"
 
 Système : [[Événements et modes de jeu]] · Catégorie : [[Réglages - Modes de jeu]]
 
-TAC : I + attente + temps + avant + « collecting » + statistiques
+Test de toutes les zones, statistiques : durée d'attente avant ramassage
 
 - Nom complet : `uiWaitTimeBeforeCollectingStats:TAC`
 - Valeur dans le jeu : **0**

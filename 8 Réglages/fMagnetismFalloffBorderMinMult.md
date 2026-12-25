@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Combat : aide à la visée + atténuation + bordure + minimum + multiplicateur"
+role: "Combat, aide à la visée, atténuation : multiplicateur minimum du bord"
 valeur: "0.05"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+805EA48"
@@ -11,7 +11,7 @@ categorie: "Combat"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Combat]]
 
-Combat : aide à la visée + atténuation + bordure + minimum + multiplicateur
+Combat, aide à la visée, atténuation : multiplicateur minimum du bord
 
 - Nom complet : `fMagnetismFalloffBorderMinMult:Combat`
 - Valeur dans le jeu : **0.05**

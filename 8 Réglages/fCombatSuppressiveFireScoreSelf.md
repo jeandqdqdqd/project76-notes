@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + tir de couverture + tir/feu + score + « self »"
+role: "Combat des PNJ, tir de couverture, soi-même : note"
 valeur: "0.05"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+800C180"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + tir de couverture + tir/feu + score + « self »
+Combat des PNJ, tir de couverture, soi-même : note
 
 - Nom complet : `fCombatSuppressiveFireScoreSelf`
 - Valeur dans le jeu : **0.05**

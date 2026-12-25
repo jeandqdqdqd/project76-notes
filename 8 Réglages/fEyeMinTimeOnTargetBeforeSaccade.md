@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "œil + minimum + temps + actif/sur + cible + avant + mouvement des yeux"
+role: "Yeux : durée minimum sur la cible avant petits mouvements des yeux"
 valeur: "1.2"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+802B890"
@@ -11,7 +11,7 @@ categorie: "Autres"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Autres]]
 
-œil + minimum + temps + actif/sur + cible + avant + mouvement des yeux
+Yeux : durée minimum sur la cible avant petits mouvements des yeux
 
 - Nom complet : `fEyeMinTimeOnTargetBeforeSaccade`
 - Valeur dans le jeu : **1.2**

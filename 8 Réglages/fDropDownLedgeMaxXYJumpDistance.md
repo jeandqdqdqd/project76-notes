@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Chemins des PNJ : lâcher + bas + rebord + maximum + « xy » + saut + distance"
+role: "Chemins des PNJ, objets lâchés, vers le bas, escalade : distance maximum de saut, axes X et Y"
 valeur: "150"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+816CB18"
@@ -11,7 +11,7 @@ categorie: "Déplacement des PNJ"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - Déplacement des PNJ]]
 
-Chemins des PNJ : lâcher + bas + rebord + maximum + « xy » + saut + distance
+Chemins des PNJ, objets lâchés, vers le bas, escalade : distance maximum de saut, axes X et Y
 
 - Nom complet : `fDropDownLedgeMaxXYJumpDistance:Pathfinding`
 - Valeur dans le jeu : **150**

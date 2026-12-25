@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "ami + minimum + dernier + coup reçu/donné + temps"
+role: "Alliés : durée minimum d'impact la dernière fois"
 valeur: "0.5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFC568"
@@ -11,7 +11,7 @@ categorie: "Autres"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Autres]]
 
-ami + minimum + dernier + coup reçu/donné + temps
+Alliés : durée minimum d'impact la dernière fois
 
 - Nom complet : `fFriendMinimumLastHitTime`
 - Valeur dans le jeu : **0.5**

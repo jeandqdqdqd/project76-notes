@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Éclairage : sonde + « atlasses » + « explorer » + volume + taille"
+role: "Éclairage, points de lumière, textures regroupées, « Explorer » : taille du volume"
 valeur: "5"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+8173CE0"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Éclairage : sonde + « atlasses » + « explorer » + volume + taille
+Éclairage, points de lumière, textures regroupées, « Explorer » : taille du volume
 
 - Nom complet : `uProbesAtlassesExplorerVolumeSize:Enlighten`
 - Valeur dans le jeu : **5**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "« fg » + clignement + « closed » + valeur"
+role: "« FG », clignotement : valeur de fermeture"
 valeur: "1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+802BC10"
@@ -11,7 +11,7 @@ categorie: "Autres"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Autres]]
 
-« fg » + clignement + « closed » + valeur
+« FG », clignotement : valeur de fermeture
 
 - Nom complet : `fFGBlinkClosedValue`
 - Valeur dans le jeu : **1**

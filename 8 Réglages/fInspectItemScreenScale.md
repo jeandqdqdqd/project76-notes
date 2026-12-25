@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Interface : inspecter + objet + écran + échelle"
+role: "Interface, inspection d'objet, objets : échelle de l'écran"
 valeur: "1.25"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80464A8"
@@ -11,7 +11,7 @@ categorie: "Interface et Pip-Boy"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Réglages - Interface et Pip-Boy]]
 
-Interface : inspecter + objet + écran + échelle
+Interface, inspection d'objet, objets : échelle de l'écran
 
 - Nom complet : `fInspectItemScreenScale:Interface`
 - Valeur dans le jeu : **1.25**

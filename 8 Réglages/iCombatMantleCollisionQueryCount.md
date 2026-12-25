@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + escalade + collision + requête + nombre"
+role: "Combat des PNJ, escalade, collisions : nombre de vérification"
 valeur: "6"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+80051E0"
@@ -11,7 +11,7 @@ categorie: "Combat"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Combat]]
 
-combat + escalade + collision + requête + nombre
+Combat des PNJ, escalade, collisions : nombre de vérification
 
 - Nom complet : `iCombatMantleCollisionQueryCount`
 - Valeur dans le jeu : **6**

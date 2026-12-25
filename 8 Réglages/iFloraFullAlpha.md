@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "« flora » + plein + transparence"
+role: "Opacité au total de la végétation"
 valeur: "128"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+7FD6A60"
@@ -11,7 +11,7 @@ categorie: "Autres"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Autres]]
 
-« flora » + plein + transparence
+Opacité au total de la végétation
 
 - Nom complet : `iFloraFullAlpha`
 - Valeur dans le jeu : **128**

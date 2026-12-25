@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Herbe : minimum + herbe + distance"
+role: "Herbe : distance minimum de la végétation"
 valeur: "25"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FD72A8"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Herbe : minimum + herbe + distance
+Herbe : distance minimum de la végétation
 
 - Nom complet : `fMinGrassDistance:Grass`
 - Valeur dans le jeu : **25**

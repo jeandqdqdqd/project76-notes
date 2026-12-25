@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "atelier + budget + affichage + type + armure"
+role: "Atelier, budget, armure : type d'affichage"
 valeur: "1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FDE4C0"
@@ -11,7 +11,7 @@ categorie: "Atelier et CAMP"
 
 Système : [[CAMP et atelier]] · Catégorie : [[Réglages - Atelier et CAMP]]
 
-atelier + budget + affichage + type + armure
+Atelier, budget, armure : type d'affichage
 
 - Nom complet : `fWorkshopBudgetDisplayTypeArmor`
 - Valeur dans le jeu : **1**

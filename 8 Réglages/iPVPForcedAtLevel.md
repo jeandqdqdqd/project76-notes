@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "joueur contre joueur + « forced » + à + niveau"
+role: "Sur niveau : force du combat entre joueurs"
 valeur: "5"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+8013BB0"
@@ -11,7 +11,7 @@ categorie: "Modes de jeu"
 
 Système : [[Événements et modes de jeu]] · Catégorie : [[Réglages - Modes de jeu]]
 
-joueur contre joueur + « forced » + à + niveau
+Sur niveau : force du combat entre joueurs
 
 - Nom complet : `iPVPForcedAtLevel`
 - Valeur dans le jeu : **5**

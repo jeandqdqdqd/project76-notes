@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "nombre + personnages + dans + combat + joueur"
+role: "Personnages, en combat, joueur : nombre"
 valeur: "20"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+7FFCE48"
@@ -11,7 +11,7 @@ categorie: "Combat"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Combat]]
 
-nombre + personnages + dans + combat + joueur
+Personnages, en combat, joueur : nombre
 
 - Nom complet : `iNumberActorsInCombatPlayer`
 - Valeur dans le jeu : **20**

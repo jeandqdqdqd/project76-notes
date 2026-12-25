@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "danger + espacement + multiplicateur"
+role: "Zones dangereuses : multiplicateur d'espace"
 valeur: "0.8"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+801DF18"
@@ -11,7 +11,7 @@ categorie: "Autres"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Autres]]
 
-danger + espacement + multiplicateur
+Zones dangereuses : multiplicateur d'espace
 
 - Nom complet : `fHazardSpacingMult`
 - Valeur dans le jeu : **0.8**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Affichage : groupe + moyen + densité"
+role: "Affichage : densité moyenne du groupe"
 valeur: "1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+816EC68"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Affichage : groupe + moyen + densité
+Affichage : densité moyenne du groupe
 
 - Nom complet : `fClusterMidDensity:Display`
 - Valeur dans le jeu : **1**

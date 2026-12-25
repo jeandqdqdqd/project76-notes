@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "« pa » + « emergency » + L + « ight » + clignement + minuteur"
+role: "Armure assistée, « Ight » d'urgence : minuteur de clignotement (L)"
 valeur: "1000"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+80673E8"
@@ -11,7 +11,7 @@ categorie: "Autres"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Autres]]
 
-« pa » + « emergency » + L + « ight » + clignement + minuteur
+Armure assistée, « Ight » d'urgence : minuteur de clignotement (L)
 
 - Nom complet : `uPAEmergencyLIghtBlinkTimer`
 - Valeur dans le jeu : **1000**

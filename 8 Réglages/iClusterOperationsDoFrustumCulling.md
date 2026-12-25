@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Affichage : groupe + opérations + « do » + « frustum » + suppression du non-visible"
+role: "Affichage, groupe, opérations, réalisation, zone vue par la caméra : masquage"
 valeur: "1"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+8173DC0"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Affichage : groupe + opérations + « do » + « frustum » + suppression du non-visible
+Affichage, groupe, opérations, réalisation, zone vue par la caméra : masquage
 
 - Nom complet : `iClusterOperationsDoFrustumCulling:Display`
 - Valeur dans le jeu : **1**

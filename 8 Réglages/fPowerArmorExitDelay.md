@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Commandes : armure assistée + sortie + délai"
+role: "Commandes, armure assistée : délai de sortie"
 valeur: "0.4"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8060140"
@@ -11,7 +11,7 @@ categorie: "Commandes"
 
 Système : [[Joueur]] · Catégorie : [[Réglages - Commandes]]
 
-Commandes : armure assistée + sortie + délai
+Commandes, armure assistée : délai de sortie
 
 - Nom complet : `fPowerArmorExitDelay:Controls`
 - Valeur dans le jeu : **0.4**

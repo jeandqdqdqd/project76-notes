@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + cacher + attaqué + temps + seuil"
+role: "Combat des PNJ, se cacher, attaque : seuil de durée"
 valeur: "1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8000820"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + cacher + attaqué + temps + seuil
+Combat des PNJ, se cacher, attaque : seuil de durée
 
 - Nom complet : `fCombatHideAttackedTimeThreshold`
 - Valeur dans le jeu : **1**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "surchargé + course + points d'action + fin + multiplicateur"
+role: "Charge portée, course, points d'action (PA) : multiplicateur de fin"
 valeur: "0"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+801BD98"
@@ -11,7 +11,7 @@ categorie: "Joueur"
 
 Système : [[Joueur]] · Catégorie : [[Réglages - Joueur]]
 
-surchargé + course + points d'action + fin + multiplicateur
+Charge portée, course, points d'action (PA) : multiplicateur de fin
 
 - Nom complet : `fEncumberedRunningActionPointsEndMult`
 - Valeur dans le jeu : **0**

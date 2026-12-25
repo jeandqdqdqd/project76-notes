@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "dispersion/cône + projectile + force + multiplicateur + angulaire"
+role: "Cône, projectiles, force, multiplicateur : angle"
 valeur: "0.5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80193D0"
@@ -11,7 +11,7 @@ categorie: "Armes"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armes]]
 
-dispersion/cône + projectile + force + multiplicateur + angulaire
+Cône, projectiles, force, multiplicateur : angle
 
 - Nom complet : `fConeProjectileForceMultAngular`
 - Valeur dans le jeu : **0.5**

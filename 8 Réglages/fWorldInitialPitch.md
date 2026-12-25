@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Caméra : monde + initial + inclinaison/hauteur du son"
+role: "Caméra : inclinaison au départ du monde"
 valeur: "50"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8035F98"
@@ -11,7 +11,7 @@ categorie: "Caméra"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Caméra]]
 
-Caméra : monde + initial + inclinaison/hauteur du son
+Caméra : inclinaison au départ du monde
 
 - Nom complet : `fWorldInitialPitch:Camera`
 - Valeur dans le jeu : **50**

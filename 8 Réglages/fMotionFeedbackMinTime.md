@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Animation : mouvement + retour + minimum + temps"
+role: "Animation, déplacement : durée minimum de retour"
 valeur: "0.5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+805D220"
@@ -11,7 +11,7 @@ categorie: "Animation et physique"
 
 Système : [[Animation et physique]] · Catégorie : [[Réglages - Animation et physique]]
 
-Animation : mouvement + retour + minimum + temps
+Animation, déplacement : durée minimum de retour
 
 - Nom complet : `fMotionFeedbackMinTime:Animation`
 - Valeur dans le jeu : **0.5**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "IA + inactivité + animation + distance"
+role: "PNJ, animations d'attente : distance des animations"
 valeur: "2000"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFDB88"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-IA + inactivité + animation + distance
+PNJ, animations d'attente : distance des animations
 
 - Nom complet : `fAIIdleAnimationDistance`
 - Valeur dans le jeu : **2000**

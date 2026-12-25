@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Éclairage : externe + « emittance » + mise à jour + « threshhold » + « rgb » + « sql » + « len »"
+role: "Éclairage, lueur externe, mise à jour, seuil, « RGB » : longueur de « Sql »"
 valeur: "0.0025"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+816E4D8"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Éclairage : externe + « emittance » + mise à jour + « threshhold » + « rgb » + « sql » + « len »
+Éclairage, lueur externe, mise à jour, seuil, « RGB » : longueur de « Sql »
 
 - Nom complet : `fExternalEmittanceUpdateThreshholdRGBSqlLen:Enlighten`
 - Valeur dans le jeu : **0.0025**

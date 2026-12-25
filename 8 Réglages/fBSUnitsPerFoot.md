@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "« bs » + « units » + par + pied"
+role: "« BS » par les pas, en unités du jeu"
 valeur: "22"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8017550"
@@ -11,7 +11,7 @@ categorie: "Autres"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Autres]]
 
-« bs » + « units » + par + pied
+« BS » par les pas, en unités du jeu
 
 - Nom complet : `fBSUnitsPerFoot`
 - Valeur dans le jeu : **22**

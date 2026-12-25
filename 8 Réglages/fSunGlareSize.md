@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Météo : soleil + « glare » + taille"
+role: "Météo, soleil : taille de l'éblouissement"
 valeur: "600"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFA750"
@@ -11,7 +11,7 @@ categorie: "Monde et météo"
 
 Système : [[Monde et lieux]] · Catégorie : [[Réglages - Monde et météo]]
 
-Météo : soleil + « glare » + taille
+Météo, soleil : taille de l'éblouissement
 
 - Nom complet : `fSunGlareSize:Weather`
 - Valeur dans le jeu : **600**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + cacher + joueur + coéquipier + distance + moyen"
+role: "Combat des PNJ, se cacher, joueur : distance moyenne de l'équipe"
 valeur: "256"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8008960"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + cacher + joueur + coéquipier + distance + moyen
+Combat des PNJ, se cacher, joueur : distance moyenne de l'équipe
 
 - Nom complet : `fCombatHidePlayerTeammateDistanceMid`
 - Valeur dans le jeu : **256**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + recherche + lieu + score + rayon"
+role: "Combat des PNJ, recherche de la cible, lieu : rayon de note"
 valeur: "600"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+800A000"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + recherche + lieu + score + rayon
+Combat des PNJ, recherche de la cible, lieu : rayon de note
 
 - Nom complet : `fCombatSearchLocationScoreRadius`
 - Valeur dans le jeu : **600**

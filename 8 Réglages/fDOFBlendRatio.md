@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Affichage : flou d'arrière-plan + mélange + rapport"
+role: "Affichage, flou de profondeur : coefficient de transition"
 valeur: "10"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8172E00"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Affichage : flou d'arrière-plan + mélange + rapport
+Affichage, flou de profondeur : coefficient de transition
 
 - Nom complet : `fDOFBlendRatio:Display`
 - Valeur dans le jeu : **10**

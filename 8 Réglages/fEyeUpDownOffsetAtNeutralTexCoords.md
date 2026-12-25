@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "œil + haut + bas + décalage + à + « neutral » + texture + coordonnée"
+role: "Yeux, vers le haut, vers le bas, décalage : position sur les textures neutre"
 valeur: "-0.01"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+802B7D0"
@@ -11,7 +11,7 @@ categorie: "Autres"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Autres]]
 
-œil + haut + bas + décalage + à + « neutral » + texture + coordonnée
+Yeux, vers le haut, vers le bas, décalage : position sur les textures neutre
 
 - Nom complet : `fEyeUpDownOffsetAtNeutralTexCoords`
 - Valeur dans le jeu : **-0.01**

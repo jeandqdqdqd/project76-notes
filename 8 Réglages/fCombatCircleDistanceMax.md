@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + cercle + distance + maximum"
+role: "Combat des PNJ, tourner autour de la cible : distance maximum"
 valeur: "1024"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8002B60"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + cercle + distance + maximum
+Combat des PNJ, tourner autour de la cible : distance maximum
 
 - Nom complet : `fCombatCircleDistanceMax`
 - Valeur dans le jeu : **1024**

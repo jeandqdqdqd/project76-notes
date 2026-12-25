@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Commandes : manette + regard + accélération + orientation + multiplicateur"
+role: "Commandes, manette, regard, accélération : multiplicateur de rotation gauche-droite"
 valeur: "3"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+805FFA0"
@@ -11,7 +11,7 @@ categorie: "Commandes"
 
 Système : [[Joueur]] · Catégorie : [[Réglages - Commandes]]
 
-Commandes : manette + regard + accélération + orientation + multiplicateur
+Commandes, manette, regard, accélération : multiplicateur de rotation gauche-droite
 
 - Nom complet : `fGamepadLookAccelYawMult:Controls`
 - Valeur dans le jeu : **3**

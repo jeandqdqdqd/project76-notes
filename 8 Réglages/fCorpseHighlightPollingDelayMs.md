@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "cadavre + surbrillance + « polling » + délai + millisecondes"
+role: "Corps, surbrillance : délai de « Polling », en millisecondes"
 valeur: "0.5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8033AE0"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-cadavre + surbrillance + « polling » + délai + millisecondes
+Corps, surbrillance : délai de « Polling », en millisecondes
 
 - Nom complet : `fCorpseHighlightPollingDelayMs`
 - Valeur dans le jeu : **0.5**

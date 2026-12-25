@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + élimination + déplacer + dégâts + multiplicateur"
+role: "Combat des PNJ, mise à mort, déplacement : multiplicateur de dégâts"
 valeur: "10"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80123D0"
@@ -11,7 +11,7 @@ categorie: "Combat"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Combat]]
 
-combat + élimination + déplacer + dégâts + multiplicateur
+Combat des PNJ, mise à mort, déplacement : multiplicateur de dégâts
 
 - Nom complet : `fCombatKillMoveDamageMult`
 - Valeur dans le jeu : **10**

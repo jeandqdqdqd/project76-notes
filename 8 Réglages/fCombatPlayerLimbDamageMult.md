@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + joueur + membre + dégâts + multiplicateur"
+role: "Combat des PNJ, joueur : multiplicateur des membres blessés"
 valeur: "1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8012330"
@@ -11,7 +11,7 @@ categorie: "Combat"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Combat]]
 
-combat + joueur + membre + dégâts + multiplicateur
+Combat des PNJ, joueur : multiplicateur des membres blessés
 
 - Nom complet : `fCombatPlayerLimbDamageMult`
 - Valeur dans le jeu : **1**

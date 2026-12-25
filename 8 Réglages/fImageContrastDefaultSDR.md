@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Affichage : image + contraste + par défaut + « sdr »"
+role: "Affichage, fortes lumières (HDR) : contraste par défaut de l'image"
 valeur: "1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80FEE68"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Affichage : image + contraste + par défaut + « sdr »
+Affichage, fortes lumières (HDR) : contraste par défaut de l'image
 
 - Nom complet : `fImageContrastDefaultSDR:Display`
 - Valeur dans le jeu : **1**

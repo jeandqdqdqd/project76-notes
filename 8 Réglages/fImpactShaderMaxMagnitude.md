@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "impact + shader graphique + maximum + force"
+role: "Impact : intensité maximum des shaders"
 valeur: "5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+801AE30"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-impact + shader graphique + maximum + force
+Impact : intensité maximum des shaders
 
 - Nom complet : `fImpactShaderMaxMagnitude`
 - Valeur dans le jeu : **5**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Général : préchargement + joueur + vol + monture + chemin + cellules du monde + maximum"
+role: "Général, chargement, joueur, vol, monture, chemins : les cellules (zones du monde) maximum"
 valeur: "6"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+805D9E8"
@@ -11,7 +11,7 @@ categorie: "Déplacement des PNJ"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - Déplacement des PNJ]]
 
-Général : préchargement + joueur + vol + monture + chemin + cellules du monde + maximum
+Général, chargement, joueur, vol, monture, chemins : les cellules (zones du monde) maximum
 
 - Nom complet : `iPreloadPlayerFlyMountPathCellsMax:General`
 - Valeur dans le jeu : **6**

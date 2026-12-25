@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Commandes : « keyboard » + répétition + délai"
+role: "Commandes, clavier : délai de répétition"
 valeur: "0.3"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80684C8"
@@ -11,7 +11,7 @@ categorie: "Commandes"
 
 Système : [[Joueur]] · Catégorie : [[Réglages - Commandes]]
 
-Commandes : « keyboard » + répétition + délai
+Commandes, clavier : délai de répétition
 
 - Nom complet : `fKeyboardRepeatDelay:Controls`
 - Valeur dans le jeu : **0.3**

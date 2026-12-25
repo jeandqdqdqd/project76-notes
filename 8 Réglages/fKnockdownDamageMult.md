@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "mise à terre + dégâts + multiplicateur"
+role: "Déséquilibre : multiplicateur de dégâts"
 valeur: "0.3"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8012910"
@@ -11,7 +11,7 @@ categorie: "Armure et dégâts"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armure et dégâts]]
 
-mise à terre + dégâts + multiplicateur
+Déséquilibre : multiplicateur de dégâts
 
 - Nom complet : `fKnockdownDamageMult`
 - Valeur dans le jeu : **0.3**

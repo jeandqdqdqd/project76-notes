@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + zone + standard + minimum + rayon"
+role: "Combat des PNJ : rayon normal minimum de la zone"
 valeur: "4096"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+800B2E0"
@@ -11,7 +11,7 @@ categorie: "Combat"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Combat]]
 
-combat + zone + standard + minimum + rayon
+Combat des PNJ : rayon normal minimum de la zone
 
 - Nom complet : `fCombatAreaStandardMinimumRadius`
 - Valeur dans le jeu : **4096**

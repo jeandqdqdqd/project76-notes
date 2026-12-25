@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "magie/effets + durée + chargeur + base + coût + multiplicateur"
+role: "Effets magiques, durée, intensité : multiplicateur de prix de base"
 valeur: "0.1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+801D0B8"
@@ -11,7 +11,7 @@ categorie: "Magie, chimie et effets"
 
 Système : [[Perks, magie et effets]] · Catégorie : [[Réglages - Magie, chimie et effets]]
 
-magie/effets + durée + chargeur + base + coût + multiplicateur
+Effets magiques, durée, intensité : multiplicateur de prix de base
 
 - Nom complet : `fMagicDurMagBaseCostMult`
 - Valeur dans le jeu : **0.1**

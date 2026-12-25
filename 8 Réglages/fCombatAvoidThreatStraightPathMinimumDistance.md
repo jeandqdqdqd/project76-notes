@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + éviter + menace + droit + chemin + minimum + distance"
+role: "Combat des PNJ, esquive, en ligne droite : distance minimum des chemins"
 valeur: "32"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8008A80"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + éviter + menace + droit + chemin + minimum + distance
+Combat des PNJ, esquive, en ligne droite : distance minimum des chemins
 
 - Nom complet : `fCombatAvoidThreatStraightPathMinimumDistance`
 - Valeur dans le jeu : **32**

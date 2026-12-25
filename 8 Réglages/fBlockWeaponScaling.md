@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "blocage + arme + « scaling »"
+role: "Parade : échelle des armes"
 valeur: "0.2"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8014A90"
@@ -11,7 +11,7 @@ categorie: "Armes"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armes]]
 
-blocage + arme + « scaling »
+Parade : échelle des armes
 
 - Nom complet : `fBlockWeaponScaling`
 - Valeur dans le jeu : **0.2**

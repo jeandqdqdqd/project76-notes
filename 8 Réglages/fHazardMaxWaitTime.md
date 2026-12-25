@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "danger + maximum + attente + temps"
+role: "Zones dangereuses : durée maximum d'attente"
 valeur: "3"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+801DEF8"
@@ -11,7 +11,7 @@ categorie: "Autres"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Autres]]
 
-danger + maximum + attente + temps
+Zones dangereuses : durée maximum d'attente
 
 - Nom complet : `fHazardMaxWaitTime`
 - Valeur dans le jeu : **3**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Herbe : herbe + maximum + début + fondu + distance"
+role: "Herbe, végétation, début : distance maximum d'atténuation"
 valeur: "7000"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FD71A8"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Herbe : herbe + maximum + début + fondu + distance
+Herbe, végétation, début : distance maximum d'atténuation
 
 - Nom complet : `fGrassMaxStartFadeDistance:Grass`
 - Valeur dans le jeu : **7000**

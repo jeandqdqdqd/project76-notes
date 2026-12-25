@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Affichage : proche + distance"
+role: "Affichage : distance de près"
 valeur: "10"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+812C5B8"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Affichage : proche + distance
+Affichage : distance de près
 
 - Nom complet : `fNearDistance:Display`
 - Valeur dans le jeu : **10**

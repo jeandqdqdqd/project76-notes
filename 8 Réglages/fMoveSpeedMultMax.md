@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "déplacer + vitesse + multiplicateur + maximum"
+role: "Déplacement : multiplicateur de vitesse maximum"
 valeur: "120"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+801AD10"
@@ -11,7 +11,7 @@ categorie: "Joueur"
 
 Système : [[Joueur]] · Catégorie : [[Réglages - Joueur]]
 
-déplacer + vitesse + multiplicateur + maximum
+Déplacement : multiplicateur de vitesse maximum
 
 - Nom complet : `fMoveSpeedMultMax`
 - Valeur dans le jeu : **120**

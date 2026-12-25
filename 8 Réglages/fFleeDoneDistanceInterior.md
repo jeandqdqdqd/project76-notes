@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "fuite + « done » + distance + intérieur"
+role: "Fuite, en intérieur : distance de fin"
 valeur: "600"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8010EF0"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-fuite + « done » + distance + intérieur
+Fuite, en intérieur : distance de fin
 
 - Nom complet : `fFleeDoneDistanceInterior`
 - Valeur dans le jeu : **600**

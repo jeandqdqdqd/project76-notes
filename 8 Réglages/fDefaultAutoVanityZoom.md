@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Caméra : par défaut + automatique + caméra libre + zoom"
+role: "Caméra, inactivité du joueur automatique : le zoom par défaut"
 valeur: "300"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80656B0"
@@ -11,7 +11,7 @@ categorie: "Caméra"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Caméra]]
 
-Caméra : par défaut + automatique + caméra libre + zoom
+Caméra, inactivité du joueur automatique : le zoom par défaut
 
 - Nom complet : `fDefaultAutoVanityZoom:Camera`
 - Valeur dans le jeu : **300**

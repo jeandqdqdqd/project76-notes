@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "saut + chute + hauteur + multiplicateur"
+role: "Saut, chute : multiplicateur de hauteur"
 valeur: "0.1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8017730"
@@ -11,7 +11,7 @@ categorie: "Joueur"
 
 Système : [[Joueur]] · Catégorie : [[Réglages - Joueur]]
 
-saut + chute + hauteur + multiplicateur
+Saut, chute : multiplicateur de hauteur
 
 - Nom complet : `fJumpFallHeightMult`
 - Valeur dans le jeu : **0.1**

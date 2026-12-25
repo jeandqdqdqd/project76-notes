@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Mouvement en réseau : récompense + ajustement + « ration »"
+role: "Mouvement en réseau, rations : correction des récompenses"
 valeur: "0.2"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+816A158"
@@ -11,7 +11,7 @@ categorie: "Réseau et serveur"
 
 Système : [[Réseau et serveur]] · Catégorie : [[Réglages - Réseau et serveur]]
 
-Mouvement en réseau : récompense + ajustement + « ration »
+Mouvement en réseau, rations : correction des récompenses
 
 - Nom complet : `fRewardAdjustmentRation:NetworkMotion`
 - Valeur dans le jeu : **0.2**

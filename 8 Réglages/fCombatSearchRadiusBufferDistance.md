@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + recherche + rayon + mémoire tampon + distance"
+role: "Combat des PNJ, recherche de la cible, rayon : distance de réserve"
 valeur: "256"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8009A20"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + recherche + rayon + mémoire tampon + distance
+Combat des PNJ, recherche de la cible, rayon : distance de réserve
 
 - Nom complet : `fCombatSearchRadiusBufferDistance`
 - Valeur dans le jeu : **256**

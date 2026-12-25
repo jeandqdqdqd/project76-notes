@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + acquisition + objet + score + rapport + maximum"
+role: "Combat des PNJ, ramassage d'un objet : coefficient de note maximum"
 valeur: "5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+800B080"
@@ -11,7 +11,7 @@ categorie: "Combat"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Combat]]
 
-combat + acquisition + objet + score + rapport + maximum
+Combat des PNJ, ramassage d'un objet : coefficient de note maximum
 
 - Nom complet : `fCombatAcquireObjectScoreRatioMax`
 - Valeur dans le jeu : **5**

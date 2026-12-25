@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "TIMING : « rwd » + images par seconde"
+role: "TIMING, « Rwd » : les images par seconde"
 valeur: "30"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+803E3C0"
@@ -11,7 +11,7 @@ categorie: "Technique et tests"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Technique et tests]]
 
-TIMING : « rwd » + images par seconde
+TIMING, « Rwd » : les images par seconde
 
 - Nom complet : `fRwdFPS:TIMING`
 - Valeur dans le jeu : **30**

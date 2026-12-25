@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "radiations + régénération + délai + maximum"
+role: "Radiations : délai maximum de récupération"
 valeur: "5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFF138"
@@ -11,7 +11,7 @@ categorie: "Magie, chimie et effets"
 
 Système : [[Perks, magie et effets]] · Catégorie : [[Réglages - Magie, chimie et effets]]
 
-radiations + régénération + délai + maximum
+Radiations : délai maximum de récupération
 
 - Nom complet : `fRadsRegenDelayMax`
 - Valeur dans le jeu : **5**

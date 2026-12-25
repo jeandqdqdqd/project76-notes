@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "automatique + porte + activer + distance"
+role: "Portes automatique : distance d'activation"
 valeur: "350"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FE4350"
@@ -11,7 +11,7 @@ categorie: "Monde et météo"
 
 Système : [[Monde et lieux]] · Catégorie : [[Réglages - Monde et météo]]
 
-automatique + porte + activer + distance
+Portes automatique : distance d'activation
 
 - Nom complet : `fAutoDoorActivateDistance`
 - Valeur dans le jeu : **350**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "points d'action + blocage + dégâts + multiplicateur"
+role: "Points d'action (PA), parade : multiplicateur de dégâts"
 valeur: "0"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80131D0"
@@ -11,7 +11,7 @@ categorie: "Armure et dégâts"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armure et dégâts]]
 
-points d'action + blocage + dégâts + multiplicateur
+Points d'action (PA), parade : multiplicateur de dégâts
 
 - Nom complet : `fActionPointsBlockDmgMult`
 - Valeur dans le jeu : **0**

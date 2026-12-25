@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + détection + attaque + copie + temps + seuil"
+role: "Combat des PNJ, détection, attaque, doubles : seuil de durée"
 valeur: "1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80097C0"
@@ -11,7 +11,7 @@ categorie: "Combat"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Combat]]
 
-combat + détection + attaque + copie + temps + seuil
+Combat des PNJ, détection, attaque, doubles : seuil de durée
 
 - Nom complet : `fCombatDetectionAttackDuplicateTimeThreshold`
 - Valeur dans le jeu : **1**

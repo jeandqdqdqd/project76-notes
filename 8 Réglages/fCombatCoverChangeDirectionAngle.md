@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + couverture + changement + direction + angle"
+role: "Combat des PNJ, à couvert, écart : angle de direction"
 valeur: "10"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8005D60"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + couverture + changement + direction + angle
+Combat des PNJ, à couvert, écart : angle de direction
 
 - Nom complet : `fCombatCoverChangeDirectionAngle`
 - Valeur dans le jeu : **10**

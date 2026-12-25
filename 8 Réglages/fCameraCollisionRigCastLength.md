@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Caméra : caméra + collision + « rig » + lancer + longueur"
+role: "Caméra, collisions, « Rig » : longueur de lancement"
 valeur: "150"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8033310"
@@ -11,7 +11,7 @@ categorie: "Caméra"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Caméra]]
 
-Caméra : caméra + collision + « rig » + lancer + longueur
+Caméra, collisions, « Rig » : longueur de lancement
 
 - Nom complet : `fCameraCollisionRigCastLength:Camera`
 - Valeur dans le jeu : **150**

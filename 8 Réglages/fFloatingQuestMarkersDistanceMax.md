@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Affichage : flottant + quête + marqueurs + distance + maximum"
+role: "Affichage : distance maximum des repères de quête"
 valeur: "100"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8042DD0"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Affichage : flottant + quête + marqueurs + distance + maximum
+Affichage : distance maximum des repères de quête
 
 - Nom complet : `fFloatingQuestMarkersDistanceMax:Display`
 - Valeur dans le jeu : **100**

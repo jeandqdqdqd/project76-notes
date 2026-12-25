@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + acquisition + idéal + portée + éviter + cible + décalage"
+role: "Combat des PNJ, acquisition, portée idéale, esquive : décalage de la cible"
 valeur: "32"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8003760"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + acquisition + idéal + portée + éviter + cible + décalage
+Combat des PNJ, acquisition, portée idéale, esquive : décalage de la cible
 
 - Nom complet : `fCombatAcquireOptimalRangeAvoidTargetOffset`
 - Valeur dans le jeu : **32**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + cible + choix + score + mise au point"
+role: "Combat des PNJ, choix de la cible, mise au point : note"
 valeur: "-500"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+800BC80"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + cible + choix + score + mise au point
+Combat des PNJ, choix de la cible, mise au point : note
 
 - Nom complet : `fCombatTargetSelectorScoreFocusTarget`
 - Valeur dans le jeu : **-500**

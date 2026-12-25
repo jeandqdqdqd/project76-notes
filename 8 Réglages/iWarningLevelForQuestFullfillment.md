@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Général : avertissement + niveau + pour + quête + « fullfillment »"
+role: "Général, « Fullfillment » : niveau d'alerte pour les quêtes"
 valeur: "0"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+7FE1998"
@@ -11,7 +11,7 @@ categorie: "Dialogues et quêtes"
 
 Système : [[Quêtes et dialogues]] · Catégorie : [[Réglages - Dialogues et quêtes]]
 
-Général : avertissement + niveau + pour + quête + « fullfillment »
+Général, « Fullfillment » : niveau d'alerte pour les quêtes
 
 - Nom complet : `iWarningLevelForQuestFullfillment:General`
 - Valeur dans le jeu : **0**

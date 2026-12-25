@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Chemins des PNJ : « wrong » + « rotational » + direction + « additive » + vers + « ties »"
+role: "Chemins des PNJ : direction en plus de rotation fausse avant « Ties »"
 valeur: "0.2"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+816ACD0"
@@ -11,7 +11,7 @@ categorie: "Déplacement des PNJ"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - Déplacement des PNJ]]
 
-Chemins des PNJ : « wrong » + « rotational » + direction + « additive » + vers + « ties »
+Chemins des PNJ : direction en plus de rotation fausse avant « Ties »
 
 - Nom complet : `fWrongRotationalDirectionAdditiveToTies:Pathfinding`
 - Valeur dans le jeu : **0.2**

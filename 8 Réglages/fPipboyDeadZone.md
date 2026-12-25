@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Interface : Pip-Boy + mort + zone"
+role: "Interface, Pip-Boy : zone morte"
 valeur: "0.85"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80482E0"
@@ -11,7 +11,7 @@ categorie: "Interface et Pip-Boy"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Réglages - Interface et Pip-Boy]]
 
-Interface : Pip-Boy + mort + zone
+Interface, Pip-Boy : zone morte
 
 - Nom complet : `fPipboyDeadZone:Interface`
 - Valeur dans le jeu : **0.85**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + animation + direction + menu rapide + vitesse"
+role: "Combat des PNJ, animations, direction : vitesse de transition douce"
 valeur: "180"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+800AB80"
@@ -11,7 +11,7 @@ categorie: "Combat"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Combat]]
 
-combat + animation + direction + menu rapide + vitesse
+Combat des PNJ, animations, direction : vitesse de transition douce
 
 - Nom complet : `fCombatAnimationDirectionTweenSpeed`
 - Valeur dans le jeu : **180**

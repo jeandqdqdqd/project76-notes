@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "« bump » + réaction + petit + délai + temps"
+role: "Réaction quand on bouscule : durée de délai faible"
 valeur: "0"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFEA28"
@@ -11,7 +11,7 @@ categorie: "Autres"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Autres]]
 
-« bump » + réaction + petit + délai + temps
+Réaction quand on bouscule : durée de délai faible
 
 - Nom complet : `fBumpReactionSmallDelayTime`
 - Valeur dans le jeu : **0**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Détail à distance : détail à distance + fondu + sortie + multiplicateur + objets"
+role: "Détail au loin, objets : multiplicateur de disparition progressive"
 valeur: "1.5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FD4198"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Détail à distance : détail à distance + fondu + sortie + multiplicateur + objets
+Détail au loin, objets : multiplicateur de disparition progressive
 
 - Nom complet : `fLODFadeOutMultItems:LOD`
 - Valeur dans le jeu : **1.5**

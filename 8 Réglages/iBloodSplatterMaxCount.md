@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "sang + éclaboussure + maximum + nombre"
+role: "Sang sur l'écran : nombre maximum"
 valeur: "25"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+80120F0"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-sang + éclaboussure + maximum + nombre
+Sang sur l'écran : nombre maximum
 
 - Nom complet : `iBloodSplatterMaxCount`
 - Valeur dans le jeu : **25**

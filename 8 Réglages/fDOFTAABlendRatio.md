@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Affichage : « doftaa » + mélange + rapport"
+role: "Affichage, « DOFTAA » : coefficient de transition"
 valeur: "0.1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8172E20"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Affichage : « doftaa » + mélange + rapport
+Affichage, « DOFTAA » : coefficient de transition
 
 - Nom complet : `fDOFTAABlendRatio:Display`
 - Valeur dans le jeu : **0.1**

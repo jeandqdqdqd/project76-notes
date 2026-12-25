@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Mouvement en réseau : « higher » + « bound » + interpolation + délai"
+role: "Mouvement en réseau, limite haute : délai de transition douce"
 valeur: "400"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+816A138"
@@ -11,7 +11,7 @@ categorie: "Réseau et serveur"
 
 Système : [[Réseau et serveur]] · Catégorie : [[Réglages - Réseau et serveur]]
 
-Mouvement en réseau : « higher » + « bound » + interpolation + délai
+Mouvement en réseau, limite haute : délai de transition douce
 
 - Nom complet : `uHigherBoundInterpolationDelay:NetworkMotion`
 - Valeur dans le jeu : **400**

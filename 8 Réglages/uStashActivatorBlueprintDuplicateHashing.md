@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Serveur : réserve + « activator » + plan + copie + « hashing »"
+role: "Serveur, contenants, interaction, plans, doubles : « Hashing »"
 valeur: "1"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+7FD3038"
@@ -12,7 +12,7 @@ serveur: "Oui"
 
 Système : [[Réseau et serveur]] · Catégorie : [[Réglages - Réseau et serveur]]
 
-Serveur : réserve + « activator » + plan + copie + « hashing »
+Serveur, contenants, interaction, plans, doubles : « Hashing »
 
 - Nom complet : `uStashActivatorBlueprintDuplicateHashing:Server`
 - Valeur dans le jeu : **1**

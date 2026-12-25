@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "« fatigue » + points d'action + courbe"
+role: "Fatigue : courbe des points d'action (PA)"
 valeur: "1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFF358"
@@ -11,7 +11,7 @@ categorie: "Autres"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Autres]]
 
-« fatigue » + points d'action + courbe
+Fatigue : courbe des points d'action (PA)
 
 - Nom complet : `fFatigueAPCurve`
 - Valeur dans le jeu : **1**

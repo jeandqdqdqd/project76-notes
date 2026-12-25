@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + coup de crosse + allonge"
+role: "Combat des PNJ, coup de crosse : portée du bras"
 valeur: "141"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8010530"
@@ -11,7 +11,7 @@ categorie: "Combat"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Combat]]
 
-combat + coup de crosse + allonge
+Combat des PNJ, coup de crosse : portée du bras
 
 - Nom complet : `fCombatBashReach`
 - Valeur dans le jeu : **141**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "météo + « trans » + maximum"
+role: "Météo : « Trans » maximum"
 valeur: "3"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFA050"
@@ -11,7 +11,7 @@ categorie: "Monde et météo"
 
 Système : [[Monde et lieux]] · Catégorie : [[Réglages - Monde et météo]]
 
-météo + « trans » + maximum
+Météo : « Trans » maximum
 
 - Nom complet : `fWeatherTransMax`
 - Valeur dans le jeu : **3**

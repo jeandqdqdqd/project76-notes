@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "détection + discrétion + lumière/léger + modification"
+role: "Détection, discrétion : correction de la lumière"
 valeur: "15"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFAFA8"
@@ -11,7 +11,7 @@ categorie: "Discrétion et détection"
 
 Système : [[Discrétion]] · Catégorie : [[Réglages - Discrétion et détection]]
 
-détection + discrétion + lumière/léger + modification
+Détection, discrétion : correction de la lumière
 
 - Nom complet : `fDetectionSneakLightMod`
 - Valeur dans le jeu : **15**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + charge/ruée + maximum + tourner + angle"
+role: "Combat des PNJ, charge : angle maximum de virage"
 valeur: "45"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8004540"
@@ -11,7 +11,7 @@ categorie: "Combat"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Combat]]
 
-combat + charge/ruée + maximum + tourner + angle
+Combat des PNJ, charge : angle maximum de virage
 
 - Nom complet : `fCombatChargingMaxTurnAngle`
 - Valeur dans le jeu : **45**

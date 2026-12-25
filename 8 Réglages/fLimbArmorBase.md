@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "membre + armure + base"
+role: "Membres : armure de base"
 valeur: "0"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8014FB0"
@@ -11,7 +11,7 @@ categorie: "Armure et dégâts"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armure et dégâts]]
 
-membre + armure + base
+Membres : armure de base
 
 - Nom complet : `fLimbArmorBase`
 - Valeur dans le jeu : **0**

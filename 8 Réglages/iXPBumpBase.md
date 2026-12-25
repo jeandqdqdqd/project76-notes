@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "expérience + « bump » + base"
+role: "Expérience : la réaction quand on bouscule de base"
 valeur: "75"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+801AE70"
@@ -11,7 +11,7 @@ categorie: "Joueur"
 
 Système : [[Joueur]] · Catégorie : [[Réglages - Joueur]]
 
-expérience + « bump » + base
+Expérience : la réaction quand on bouscule de base
 
 - Nom complet : `iXPBumpBase`
 - Valeur dans le jeu : **75**

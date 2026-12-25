@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + acquisition + idéal + portée + éviter + cible + distance"
+role: "Combat des PNJ, acquisition, portée idéale, esquive : distance de la cible"
 valeur: "192"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8003740"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + acquisition + idéal + portée + éviter + cible + distance
+Combat des PNJ, acquisition, portée idéale, esquive : distance de la cible
 
 - Nom complet : `fCombatAcquireOptimalRangeAvoidTargetDistance`
 - Valeur dans le jeu : **192**

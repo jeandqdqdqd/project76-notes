@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + menace + collision + maximum + déplacer + temps"
+role: "Combat des PNJ, danger, collisions : durée maximum de déplacement"
 valeur: "0.5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80090A0"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + menace + collision + maximum + déplacer + temps
+Combat des PNJ, danger, collisions : durée maximum de déplacement
 
 - Nom complet : `fCombatThreatCollisionMaximumMoveTime`
 - Valeur dans le jeu : **0.5**

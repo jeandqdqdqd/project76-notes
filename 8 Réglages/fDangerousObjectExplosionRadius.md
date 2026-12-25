@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "« dangerous » + objet + explosion + rayon"
+role: "Menace, objets : rayon des explosions"
 valeur: "100"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+800EFF0"
@@ -11,7 +11,7 @@ categorie: "Armes"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armes]]
 
-« dangerous » + objet + explosion + rayon
+Menace, objets : rayon des explosions
 
 - Nom complet : `fDangerousObjectExplosionRadius`
 - Valeur dans le jeu : **100**

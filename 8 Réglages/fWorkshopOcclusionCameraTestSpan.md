@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Éclairage : atelier + objet caché + caméra + test + « span »"
+role: "Éclairage, atelier, masquage, caméra : étendue de vérification"
 valeur: "128"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+816DFD8"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Éclairage : atelier + objet caché + caméra + test + « span »
+Éclairage, atelier, masquage, caméra : étendue de vérification
 
 - Nom complet : `fWorkshopOcclusionCameraTestSpan:Enlighten`
 - Valeur dans le jeu : **128**

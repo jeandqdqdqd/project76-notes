@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Commandes : manette + regard + multiplicateur + exposant"
+role: "Commandes, manette, regard, multiplicateur : coefficient"
 valeur: "0"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+805FFE0"
@@ -11,7 +11,7 @@ categorie: "Commandes"
 
 Système : [[Joueur]] · Catégorie : [[Réglages - Commandes]]
 
-Commandes : manette + regard + multiplicateur + exposant
+Commandes, manette, regard, multiplicateur : coefficient
 
 - Nom complet : `fGamepadLookMultExponent:Controls`
 - Valeur dans le jeu : **0**

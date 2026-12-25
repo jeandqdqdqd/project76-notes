@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "BSPathing : « pseudo » + « swept » + segment + minimum + obstacle + largeur"
+role: "BSPathing, « Pseudo », « Swept », parties : largeur minimum des obstacles"
 valeur: "30"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8169618"
@@ -11,7 +11,7 @@ categorie: "Autres"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Autres]]
 
-BSPathing : « pseudo » + « swept » + segment + minimum + obstacle + largeur
+BSPathing, « Pseudo », « Swept », parties : largeur minimum des obstacles
 
 - Nom complet : `fPseudoSweptSegmentMinObstacleWidth:BSPathing`
 - Valeur dans le jeu : **30**

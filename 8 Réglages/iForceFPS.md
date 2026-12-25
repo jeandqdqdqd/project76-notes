@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Caméra : force + images par seconde"
+role: "Caméra, images par seconde : force"
 valeur: "0"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+804E2C8"
@@ -11,7 +11,7 @@ categorie: "Caméra"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Caméra]]
 
-Caméra : force + images par seconde
+Caméra, images par seconde : force
 
 - Nom complet : `iForceFPS:CameraPath`
 - Valeur dans le jeu : **0**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "élimination + caméra + niveau + facteur"
+role: "Caméra de mort : coefficient de niveau"
 valeur: "0.5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8014E30"
@@ -11,7 +11,7 @@ categorie: "Caméra"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Caméra]]
 
-élimination + caméra + niveau + facteur
+Caméra de mort : coefficient de niveau
 
 - Nom complet : `fKillCamLevelFactor`
 - Valeur dans le jeu : **0.5**

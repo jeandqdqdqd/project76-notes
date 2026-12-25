@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "mise à terre + « agil » + multiplicateur"
+role: "Déséquilibre : multiplicateur de l'agilité"
 valeur: "1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80128D0"
@@ -11,7 +11,7 @@ categorie: "Animation et physique"
 
 Système : [[Animation et physique]] · Catégorie : [[Réglages - Animation et physique]]
 
-mise à terre + « agil » + multiplicateur
+Déséquilibre : multiplicateur de l'agilité
 
 - Nom complet : `fKnockdownAgilMult`
 - Valeur dans le jeu : **1**

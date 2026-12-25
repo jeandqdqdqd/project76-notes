@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + partagé + chemin + « meet » + partenaire + suivre + minimum + longueur"
+role: "Combat des PNJ, partage, chemins, rencontre, à deux : longueur minimum de suivi"
 valeur: "256"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8006CA0"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + partagé + chemin + « meet » + partenaire + suivre + minimum + longueur
+Combat des PNJ, partage, chemins, rencontre, à deux : longueur minimum de suivi
 
 - Nom complet : `fCombatSharedPathMeetPartnerFollowPathMinimumLength`
 - Valeur dans le jeu : **256**

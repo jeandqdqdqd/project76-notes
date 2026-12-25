@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "magie/effets + explosion + puissance + multiplicateur"
+role: "Effets magiques, explosions : multiplicateur d'énergie"
 valeur: "0.4"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+801D378"
@@ -11,7 +11,7 @@ categorie: "Armes"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armes]]
 
-magie/effets + explosion + puissance + multiplicateur
+Effets magiques, explosions : multiplicateur d'énergie
 
 - Nom complet : `fMagicExplosionPowerMult`
 - Valeur dans le jeu : **0.4**

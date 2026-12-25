@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Affichage : flou d'arrière-plan + mélange + dans"
+role: "Affichage, flou de profondeur : transition"
 valeur: "1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8172DE0"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Affichage : flou d'arrière-plan + mélange + dans
+Affichage, flou de profondeur : transition
 
 - Nom complet : `fDOFBlendIn:Display`
 - Valeur dans le jeu : **1**

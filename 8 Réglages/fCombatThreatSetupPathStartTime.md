@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + menace + « setup » + chemin + début + temps"
+role: "Combat des PNJ, danger, préparation, chemins : l'heure de début"
 valeur: "0.25"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80090E0"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + menace + « setup » + chemin + début + temps
+Combat des PNJ, danger, préparation, chemins : l'heure de début
 
 - Nom complet : `fCombatThreatSetupPathStartTime`
 - Valeur dans le jeu : **0.25**

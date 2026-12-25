@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + menace + « lof » + maximum + longueur"
+role: "Combat des PNJ, danger : longueur maximum de ligne de vue"
 valeur: "4096"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80092C0"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + menace + « lof » + maximum + longueur
+Combat des PNJ, danger : longueur maximum de ligne de vue
 
 - Nom complet : `fCombatThreatLOFMaxLength`
 - Valeur dans le jeu : **4096**

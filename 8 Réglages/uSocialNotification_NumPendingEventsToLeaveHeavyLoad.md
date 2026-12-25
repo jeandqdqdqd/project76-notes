@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Interface : social + notification + nombre + en attente + événement + vers + quitter + lourd + chargement"
+role: "Interface, menu social, événements en attente avant sortie, chargement lourd : nombre des notifications"
 valeur: "0"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+8043338"
@@ -11,7 +11,7 @@ categorie: "Interface et Pip-Boy"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Réglages - Interface et Pip-Boy]]
 
-Interface : social + notification + nombre + en attente + événement + vers + quitter + lourd + chargement
+Interface, menu social, événements en attente avant sortie, chargement lourd : nombre des notifications
 
 - Nom complet : `uSocialNotification_NumPendingEventsToLeaveHeavyLoad:Interface`
 - Valeur dans le jeu : **0**

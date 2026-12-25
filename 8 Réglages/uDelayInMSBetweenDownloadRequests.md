@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "DownloadManager : délai + dans + millisecondes + entre + téléchargement + demandes"
+role: "DownloadManager, demande : délai entre le téléchargement, en millisecondes"
 valeur: "100"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+8056A00"
@@ -11,7 +11,7 @@ categorie: "Réseau et serveur"
 
 Système : [[Réseau et serveur]] · Catégorie : [[Réglages - Réseau et serveur]]
 
-DownloadManager : délai + dans + millisecondes + entre + téléchargement + demandes
+DownloadManager, demande : délai entre le téléchargement, en millisecondes
 
 - Nom complet : `uDelayInMSBetweenDownloadRequests:DownloadManager`
 - Valeur dans le jeu : **100**

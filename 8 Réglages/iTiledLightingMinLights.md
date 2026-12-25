@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Affichage : « tiled » + éclairage + minimum + lumière/léger"
+role: "Affichage, grille : la lumière minimum"
 valeur: "10"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+816ED30"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Affichage : « tiled » + éclairage + minimum + lumière/léger
+Affichage, grille : la lumière minimum
 
 - Nom complet : `iTiledLightingMinLights:Display`
 - Valeur dans le jeu : **10**

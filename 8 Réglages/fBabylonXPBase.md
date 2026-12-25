@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Babylon (mode de jeu) + expérience + base"
+role: "Nuclear Winter : expérience de base"
 valeur: "1000"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+801AE90"
@@ -11,7 +11,7 @@ categorie: "Modes de jeu"
 
 Système : [[Événements et modes de jeu]] · Catégorie : [[Réglages - Modes de jeu]]
 
-Babylon (mode de jeu) + expérience + base
+Nuclear Winter : expérience de base
 
 - Nom complet : `fBabylonXPBase`
 - Valeur dans le jeu : **1000**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Interface : nombre + de + « atomic » + « shop » + musique + suivi"
+role: "Interface, commerce, musique, suivi : nombre"
 valeur: "3"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+8033580"
@@ -11,7 +11,7 @@ categorie: "Interface et Pip-Boy"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Réglages - Interface et Pip-Boy]]
 
-Interface : nombre + de + « atomic » + « shop » + musique + suivi
+Interface, commerce, musique, suivi : nombre
 
 - Nom complet : `uNumberOfAtomicShopMusicTracks:Interface`
 - Valeur dans le jeu : **3**

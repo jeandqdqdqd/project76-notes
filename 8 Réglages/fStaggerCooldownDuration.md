@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "déséquilibre + temps de recharge + durée"
+role: "Déséquilibre : durée de temps de repos"
 valeur: "4"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8012430"
@@ -11,7 +11,7 @@ categorie: "Animation et physique"
 
 Système : [[Animation et physique]] · Catégorie : [[Réglages - Animation et physique]]
 
-déséquilibre + temps de recharge + durée
+Déséquilibre : durée de temps de repos
 
 - Nom complet : `fStaggerCooldownDuration`
 - Valeur dans le jeu : **4**

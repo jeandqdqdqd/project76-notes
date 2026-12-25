@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Affichage : groupe + opérations + « do » + herbe + suppression du non-visible"
+role: "Affichage, groupe, opérations, réalisation, végétation : masquage"
 valeur: "1"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+8173E00"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Affichage : groupe + opérations + « do » + herbe + suppression du non-visible
+Affichage, groupe, opérations, réalisation, végétation : masquage
 
 - Nom complet : `iClusterOperationsDoGrassCulling:Display`
 - Valeur dans le jeu : **1**

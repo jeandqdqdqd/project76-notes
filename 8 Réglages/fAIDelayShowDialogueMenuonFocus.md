@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "IA + délai + afficher + dialogue + « menuon » + mise au point"
+role: "PNJ, affichage, dialogues, menus, mise au point : délai"
 valeur: "1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFD828"
@@ -11,7 +11,7 @@ categorie: "Dialogues et quêtes"
 
 Système : [[Quêtes et dialogues]] · Catégorie : [[Réglages - Dialogues et quêtes]]
 
-IA + délai + afficher + dialogue + « menuon » + mise au point
+PNJ, affichage, dialogues, menus, mise au point : délai
 
 - Nom complet : `fAIDelayShowDialogueMenuonFocus`
 - Valeur dans le jeu : **1**

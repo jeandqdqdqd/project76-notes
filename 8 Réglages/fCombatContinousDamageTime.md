@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + « continous » + dégâts + temps"
+role: "Combat des PNJ : durée de dégâts continus"
 valeur: "1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8000940"
@@ -11,7 +11,7 @@ categorie: "Combat"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Combat]]
 
-combat + « continous » + dégâts + temps
+Combat des PNJ : durée de dégâts continus
 
 - Nom complet : `fCombatContinousDamageTime`
 - Valeur dans le jeu : **1**

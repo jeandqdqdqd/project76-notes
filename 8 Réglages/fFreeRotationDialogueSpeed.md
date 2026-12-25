@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Caméra : libre + rotation + dialogue + vitesse"
+role: "Caméra, libre, rotation : vitesse des dialogues"
 valeur: "1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8066648"
@@ -11,7 +11,7 @@ categorie: "Caméra"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Caméra]]
 
-Caméra : libre + rotation + dialogue + vitesse
+Caméra, libre, rotation : vitesse des dialogues
 
 - Nom complet : `fFreeRotationDialogueSpeed:Camera`
 - Valeur dans le jeu : **1**

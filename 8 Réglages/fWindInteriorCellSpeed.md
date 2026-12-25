@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Météo : vent + intérieur + cellule du monde + vitesse"
+role: "Météo, vent, en intérieur : vitesse des cellules (zones du monde)"
 valeur: "0.1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFA3D0"
@@ -11,7 +11,7 @@ categorie: "Monde et météo"
 
 Système : [[Monde et lieux]] · Catégorie : [[Réglages - Monde et météo]]
 
-Météo : vent + intérieur + cellule du monde + vitesse
+Météo, vent, en intérieur : vitesse des cellules (zones du monde)
 
 - Nom complet : `fWindInteriorCellSpeed:Weather`
 - Valeur dans le jeu : **0.1**

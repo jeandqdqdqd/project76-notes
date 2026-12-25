@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + à distance + arme à feu + précision + minimum"
+role: "Combat des PNJ, arme à feu : précision minimum"
 valeur: "0.4"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8002160"
@@ -11,7 +11,7 @@ categorie: "Armes"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armes]]
 
-combat + à distance + arme à feu + précision + minimum
+Combat des PNJ, arme à feu : précision minimum
 
 - Nom complet : `fCombatRangedGunAccuracyMinAccuracy`
 - Valeur dans le jeu : **0.4**

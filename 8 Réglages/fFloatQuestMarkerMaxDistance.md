@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "« float » + quête + marqueur + maximum + distance"
+role: "Flottement : distance maximum des repères de quête"
 valeur: "2000"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8044460"
@@ -11,7 +11,7 @@ categorie: "Dialogues et quêtes"
 
 Système : [[Quêtes et dialogues]] · Catégorie : [[Réglages - Dialogues et quêtes]]
 
-« float » + quête + marqueur + maximum + distance
+Flottement : distance maximum des repères de quête
 
 - Nom complet : `fFloatQuestMarkerMaxDistance`
 - Valeur dans le jeu : **2000**

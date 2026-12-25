@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Pip-Boy : radio + « station » + « chase » + vitesse"
+role: "Pip-Boy, radio : vitesse de poursuite"
 valeur: "1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+804AB50"
@@ -11,7 +11,7 @@ categorie: "Interface et Pip-Boy"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Réglages - Interface et Pip-Boy]]
 
-Pip-Boy : radio + « station » + « chase » + vitesse
+Pip-Boy, radio : vitesse de poursuite
 
 - Nom complet : `fRadioStationChaseSpeed:Pipboy`
 - Valeur dans le jeu : **1**

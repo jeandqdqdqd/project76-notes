@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Détail à distance : personnage + détail à distance + minimum"
+role: "Détail à distance, personnages : détail au loin minimum"
 valeur: "4.5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8042C90"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Détail à distance : personnage + détail à distance + minimum
+Détail à distance, personnages : détail au loin minimum
 
 - Nom complet : `fActorLODMin:LOD`
 - Valeur dans le jeu : **4.5**

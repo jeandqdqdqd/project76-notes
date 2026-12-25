@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "essentiel + PNJ + minimum + vie"
+role: "PNJ indispensable : la vie minimum"
 valeur: "-30"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFEB68"
@@ -11,7 +11,7 @@ categorie: "Armure et dégâts"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armure et dégâts]]
 
-essentiel + PNJ + minimum + vie
+PNJ indispensable : la vie minimum
 
 - Nom complet : `fEssentialNPCMinimumHealth`
 - Valeur dans le jeu : **-30**

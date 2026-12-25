@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "IA + social + minuteur + vers + attente + pour + événement"
+role: "PNJ, avant attente, événements : minuteur du menu social"
 valeur: "20"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFC708"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-IA + social + minuteur + vers + attente + pour + événement
+PNJ, avant attente, événements : minuteur du menu social
 
 - Nom complet : `fAISocialTimerToWaitForEvent`
 - Valeur dans le jeu : **20**

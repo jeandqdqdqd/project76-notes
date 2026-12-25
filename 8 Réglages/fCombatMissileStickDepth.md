@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + « missile » + « stick » + profondeur"
+role: "Combat des PNJ, projectiles : profondeur de la manette"
 valeur: "0"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+800F650"
@@ -11,7 +11,7 @@ categorie: "Combat"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Combat]]
 
-combat + « missile » + « stick » + profondeur
+Combat des PNJ, projectiles : profondeur de la manette
 
 - Nom complet : `fCombatMissileStickDepth`
 - Valeur dans le jeu : **0**

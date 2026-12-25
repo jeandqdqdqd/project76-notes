@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "pot-de-vin + échelle"
+role: "Pot-de-vin : échelle"
 valeur: "0.5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFC168"
@@ -11,7 +11,7 @@ categorie: "Dialogues et quêtes"
 
 Système : [[Quêtes et dialogues]] · Catégorie : [[Réglages - Dialogues et quêtes]]
 
-pot-de-vin + échelle
+Pot-de-vin : échelle
 
 - Nom complet : `fBribeScale`
 - Valeur dans le jeu : **0.5**

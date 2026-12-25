@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + acquisition + objet + allonge + multiplicateur"
+role: "Combat des PNJ, acquisition, objets : multiplicateur de portée du bras"
 valeur: "2"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+800B200"
@@ -11,7 +11,7 @@ categorie: "Combat"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Combat]]
 
-combat + acquisition + objet + allonge + multiplicateur
+Combat des PNJ, acquisition, objets : multiplicateur de portée du bras
 
 - Nom complet : `fCombatAcquireItemReachMult`
 - Valeur dans le jeu : **2**

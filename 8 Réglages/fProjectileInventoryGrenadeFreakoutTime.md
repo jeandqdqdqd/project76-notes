@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "projectile + inventaire + grenade + « freakout » + temps"
+role: "Projectiles, inventaire, grenades : durée de « Freakout »"
 valeur: "0.1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80115D0"
@@ -11,7 +11,7 @@ categorie: "Armes"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armes]]
 
-projectile + inventaire + grenade + « freakout » + temps
+Projectiles, inventaire, grenades : durée de « Freakout »
 
 - Nom complet : `fProjectileInventoryGrenadeFreakoutTime`
 - Valeur dans le jeu : **0.1**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + tir de couverture + tir/feu + score + distance + maximum"
+role: "Combat des PNJ, tir de couverture : distance maximum de note"
 valeur: "16"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+800C0A0"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + tir de couverture + tir/feu + score + distance + maximum
+Combat des PNJ, tir de couverture : distance maximum de note
 
 - Nom complet : `fCombatSuppressiveFireScoreDistanceMax`
 - Valeur dans le jeu : **16**

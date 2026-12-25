@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "choix + maximum + angle"
+role: "Angle maximum de choix"
 valeur: "90"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8067EA0"
@@ -11,7 +11,7 @@ categorie: "Autres"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Autres]]
 
-choix + maximum + angle
+Angle maximum de choix
 
 - Nom complet : `fPickMaxAngle`
 - Valeur dans le jeu : **90**

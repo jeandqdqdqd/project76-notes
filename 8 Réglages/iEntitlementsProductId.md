@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Compte Bethesda.net : « entitlements » + « product » + « id »"
+role: "Compte Bethesda.net, contenus débloqués : identifiant de la production"
 valeur: "0"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+80F3DB8"
@@ -11,7 +11,7 @@ categorie: "Réseau et serveur"
 
 Système : [[Réseau et serveur]] · Catégorie : [[Réglages - Réseau et serveur]]
 
-Compte Bethesda.net : « entitlements » + « product » + « id »
+Compte Bethesda.net, contenus débloqués : identifiant de la production
 
 - Nom complet : `iEntitlementsProductId:Bethesda.net`
 - Valeur dans le jeu : **0**

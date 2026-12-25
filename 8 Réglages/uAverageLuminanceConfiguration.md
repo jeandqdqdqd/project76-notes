@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Affichage : moyenne + luminosité + « configuration »"
+role: "Affichage, réglages : luminosité en moyenne"
 valeur: "1"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+81726A8"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Affichage : moyenne + luminosité + « configuration »
+Affichage, réglages : luminosité en moyenne
 
 - Nom complet : `uAverageLuminanceConfiguration:Display`
 - Valeur dans le jeu : **1**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + à distance + lancer + minimum + portée"
+role: "Combat des PNJ, à distance : portée minimum de lancer"
 valeur: "384"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8002400"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + à distance + lancer + minimum + portée
+Combat des PNJ, à distance : portée minimum de lancer
 
 - Nom complet : `fCombatRangedThrowMinimumRange`
 - Valeur dans le jeu : **384**

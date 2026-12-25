@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "physique + dégâts + 2"
+role: "Physique : dégâts (n° 2)"
 valeur: "5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8011DB0"
@@ -11,7 +11,7 @@ categorie: "Armure et dégâts"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armure et dégâts]]
 
-physique + dégâts + 2
+Physique : dégâts (n° 2)
 
 - Nom complet : `fPhysicsDamage2Damage`
 - Valeur dans le jeu : **5**

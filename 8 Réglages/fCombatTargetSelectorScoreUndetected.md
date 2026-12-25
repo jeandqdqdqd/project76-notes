@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + cible + choix + score + « undetected »"
+role: "Combat des PNJ, choix de la cible, sans être vu : note"
 valeur: "-100000"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+800BD60"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + cible + choix + score + « undetected »
+Combat des PNJ, choix de la cible, sans être vu : note
 
 - Nom complet : `fCombatTargetSelectorScoreUndetected`
 - Valeur dans le jeu : **-100000**

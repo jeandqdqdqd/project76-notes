@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + à distance + arme à feu + rechargement + derrière + couverture + largeur + multiplicateur + maximum"
+role: "Combat des PNJ, arme à feu, rechargement, vers l'arrière, à couvert : multiplicateur de largeur maximum"
 valeur: "3"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8002100"
@@ -11,7 +11,7 @@ categorie: "Armes"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armes]]
 
-combat + à distance + arme à feu + rechargement + derrière + couverture + largeur + multiplicateur + maximum
+Combat des PNJ, arme à feu, rechargement, vers l'arrière, à couvert : multiplicateur de largeur maximum
 
 - Nom complet : `fCombatRangedGunReloadBehindCoverWidthMultMax`
 - Valeur dans le jeu : **3**

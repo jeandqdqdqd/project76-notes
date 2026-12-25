@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "mise à terre + « agil » + base"
+role: "Déséquilibre : l'agilité de base"
 valeur: "0"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80128B0"
@@ -11,7 +11,7 @@ categorie: "Animation et physique"
 
 Système : [[Animation et physique]] · Catégorie : [[Réglages - Animation et physique]]
 
-mise à terre + « agil » + base
+Déséquilibre : l'agilité de base
 
 - Nom complet : `fKnockdownAgilBase`
 - Valeur dans le jeu : **0**

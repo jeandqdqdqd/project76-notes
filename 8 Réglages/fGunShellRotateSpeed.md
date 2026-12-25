@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "arme à feu + « shell » + rotation + vitesse"
+role: "Armes à feu, douilles : vitesse de rotation"
 valeur: "300"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8011050"
@@ -11,7 +11,7 @@ categorie: "Armes"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armes]]
 
-arme à feu + « shell » + rotation + vitesse
+Armes à feu, douilles : vitesse de rotation
 
 - Nom complet : `fGunShellRotateSpeed`
 - Valeur dans le jeu : **300**

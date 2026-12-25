@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "« radiation » + vie + minimum"
+role: "Radiations : la vie minimum"
 valeur: "0"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFF378"
@@ -11,7 +11,7 @@ categorie: "Armure et dégâts"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armure et dégâts]]
 
-« radiation » + vie + minimum
+Radiations : la vie minimum
 
 - Nom complet : `fRadiationHealthMin`
 - Valeur dans le jeu : **0**

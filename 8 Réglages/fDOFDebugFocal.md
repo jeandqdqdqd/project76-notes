@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Affichage : flou d'arrière-plan + test/débogage + « focal »"
+role: "Affichage, flou de profondeur, tests : la mise au point"
 valeur: "0"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8172E60"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Affichage : flou d'arrière-plan + test/débogage + « focal »
+Affichage, flou de profondeur, tests : la mise au point
 
 - Nom complet : `fDOFDebugFocal:Display`
 - Valeur dans le jeu : **0**

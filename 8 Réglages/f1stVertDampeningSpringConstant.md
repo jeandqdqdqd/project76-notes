@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Caméra : 1 + « st » + « vert » + amortissement + souplesse + « constant »"
+role: "Caméra, statistiques, à la verticale : effet ressort fixe d'adoucissement (n° 1)"
 valeur: "0.001"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80658F0"
@@ -11,7 +11,7 @@ categorie: "Caméra"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Caméra]]
 
-Caméra : 1 + « st » + « vert » + amortissement + souplesse + « constant »
+Caméra, statistiques, à la verticale : effet ressort fixe d'adoucissement (n° 1)
 
 - Nom complet : `f1stVertDampeningSpringConstant:Camera`
 - Valeur dans le jeu : **0.001**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + maintenir + idéal + portée + changer + direction + angle"
+role: "Combat des PNJ, garder la bonne distance, changement : angle de direction"
 valeur: "2"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80035C0"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + maintenir + idéal + portée + changer + direction + angle
+Combat des PNJ, garder la bonne distance, changement : angle de direction
 
 - Nom complet : `fCombatMaintainOptimalRangeSwitchDirectionAngle`
 - Valeur dans le jeu : **2**

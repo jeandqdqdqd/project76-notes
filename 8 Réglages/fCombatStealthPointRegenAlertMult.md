@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + discrétion + point + régénération + alerte + multiplicateur"
+role: "Combat des PNJ, discrétion, points, récupération : multiplicateur d'alerte"
 valeur: "50"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8009520"
@@ -11,7 +11,7 @@ categorie: "Combat"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Combat]]
 
-combat + discrétion + point + régénération + alerte + multiplicateur
+Combat des PNJ, discrétion, points, récupération : multiplicateur d'alerte
 
 - Nom complet : `fCombatStealthPointRegenAlertMult`
 - Valeur dans le jeu : **50**

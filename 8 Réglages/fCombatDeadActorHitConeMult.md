@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + mort + personnage + coup reçu/donné + dispersion/cône + multiplicateur"
+role: "Combat des PNJ, mort, personnages, impact : multiplicateur de cône"
 valeur: "2"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8010CF0"
@@ -11,7 +11,7 @@ categorie: "Armes"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armes]]
 
-combat + mort + personnage + coup reçu/donné + dispersion/cône + multiplicateur
+Combat des PNJ, mort, personnages, impact : multiplicateur de cône
 
 - Nom complet : `fCombatDeadActorHitConeMult`
 - Valeur dans le jeu : **2**

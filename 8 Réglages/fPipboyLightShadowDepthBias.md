@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Pip-Boy + lumière/léger + ombre + profondeur + biais"
+role: "Pip-Boy, lumière, ombres : petit décalage de profondeur"
 valeur: "8"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8035278"
@@ -11,7 +11,7 @@ categorie: "Interface et Pip-Boy"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Réglages - Interface et Pip-Boy]]
 
-Pip-Boy + lumière/léger + ombre + profondeur + biais
+Pip-Boy, lumière, ombres : petit décalage de profondeur
 
 - Nom complet : `fPipboyLightShadowDepthBias`
 - Valeur dans le jeu : **8**

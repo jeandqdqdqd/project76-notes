@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Pip-Boy : rapide + « boy » + effet + couleur + R"
+role: "Pip-Boy, petit Pip-Boy : couleur des effets, part de rouge"
 valeur: "0.97"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+81710F0"
@@ -11,7 +11,7 @@ categorie: "Interface et Pip-Boy"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Réglages - Interface et Pip-Boy]]
 
-Pip-Boy : rapide + « boy » + effet + couleur + R
+Pip-Boy, petit Pip-Boy : couleur des effets, part de rouge
 
 - Nom complet : `fQuickBoyEffectColorR:Pipboy`
 - Valeur dans le jeu : **0.97**

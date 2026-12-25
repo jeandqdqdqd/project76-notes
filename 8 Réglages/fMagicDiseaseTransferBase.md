@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "magie/effets + maladie + « transfer » + base"
+role: "Effets magiques, poison : transfert de base"
 valeur: "0"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+801D7F8"
@@ -11,7 +11,7 @@ categorie: "Magie, chimie et effets"
 
 Système : [[Perks, magie et effets]] · Catégorie : [[Réglages - Magie, chimie et effets]]
 
-magie/effets + maladie + « transfer » + base
+Effets magiques, poison : transfert de base
 
 - Nom complet : `fMagicDiseaseTransferBase`
 - Valeur dans le jeu : **0**

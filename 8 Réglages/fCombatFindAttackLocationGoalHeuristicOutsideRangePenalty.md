@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + trouver + attaque + lieu + but + estimation + dehors + portée + pénalité"
+role: "Combat des PNJ, d'où attaquer, destination, estimation, en extérieur : pénalité de portée"
 valeur: "1024"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80080E0"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + trouver + attaque + lieu + but + estimation + dehors + portée + pénalité
+Combat des PNJ, d'où attaquer, destination, estimation, en extérieur : pénalité de portée
 
 - Nom complet : `fCombatFindAttackLocationGoalHeuristicOutsideRangePenalty`
 - Valeur dans le jeu : **1024**

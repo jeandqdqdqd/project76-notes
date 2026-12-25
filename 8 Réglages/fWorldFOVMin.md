@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Affichage : monde + champ de vision + minimum"
+role: "Affichage : champ de vision minimum du monde"
 valeur: "70"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8042CD0"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Affichage : monde + champ de vision + minimum
+Affichage : champ de vision minimum du monde
 
 - Nom complet : `fWorldFOVMin:Display`
 - Valeur dans le jeu : **70**

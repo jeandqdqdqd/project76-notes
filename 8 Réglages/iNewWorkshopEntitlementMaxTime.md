@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "nouveau + atelier + « entitlement » + maximum + temps"
+role: "Atelier nouveau : durée maximum des contenus débloqués"
 valeur: "168"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+7FDE5A0"
@@ -11,7 +11,7 @@ categorie: "Atelier et CAMP"
 
 Système : [[CAMP et atelier]] · Catégorie : [[Réglages - Atelier et CAMP]]
 
-nouveau + atelier + « entitlement » + maximum + temps
+Atelier nouveau : durée maximum des contenus débloqués
 
 - Nom complet : `iNewWorkshopEntitlementMaxTime`
 - Valeur dans le jeu : **168**

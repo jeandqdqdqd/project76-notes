@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + contournement + but + vérification + distance + multiplicateur"
+role: "Combat des PNJ, contournement, destination, vérification : multiplicateur de distance"
 valeur: "0.75"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8003F20"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + contournement + but + vérification + distance + multiplicateur
+Combat des PNJ, contournement, destination, vérification : multiplicateur de distance
 
 - Nom complet : `fCombatFlankingGoalCheckDistanceMult`
 - Valeur dans le jeu : **0.75**

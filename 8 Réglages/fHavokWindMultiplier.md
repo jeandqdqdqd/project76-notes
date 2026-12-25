@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Physique : physique (Havok) + vent + multiplicateur"
+role: "Physique : multiplicateur du vent"
 valeur: "1500"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8100DF0"
@@ -11,7 +11,7 @@ categorie: "Animation et physique"
 
 Système : [[Animation et physique]] · Catégorie : [[Réglages - Animation et physique]]
 
-Physique : physique (Havok) + vent + multiplicateur
+Physique : multiplicateur du vent
 
 - Nom complet : `fHavokWindMultiplier:HAVOK`
 - Valeur dans le jeu : **1500**

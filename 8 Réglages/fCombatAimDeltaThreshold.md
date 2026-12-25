@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + visée + écart + seuil"
+role: "Combat des PNJ, visée : seuil d'écart"
 valeur: "0.033"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8007B00"
@@ -11,7 +11,7 @@ categorie: "Combat"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Combat]]
 
-combat + visée + écart + seuil
+Combat des PNJ, visée : seuil d'écart
 
 - Nom complet : `fCombatAimDeltaThreshold`
 - Valeur dans le jeu : **0.033**

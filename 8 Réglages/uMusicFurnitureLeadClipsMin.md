@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Son : musique + meuble + « lead » + chargeur/coupe + minimum"
+role: "Son, musique, meubles, avance du tir : les munitions minimum"
 valeur: "2"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+804C728"
@@ -11,7 +11,7 @@ categorie: "Son et voix"
 
 Système : [[Son et voix]] · Catégorie : [[Réglages - Son et voix]]
 
-Son : musique + meuble + « lead » + chargeur/coupe + minimum
+Son, musique, meubles, avance du tir : les munitions minimum
 
 - Nom complet : `uMusicFurnitureLeadClipsMin:Audio`
 - Valeur dans le jeu : **2**

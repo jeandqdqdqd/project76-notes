@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + visée + maximum + « iterations »"
+role: "Combat des PNJ, visée : étape maximum"
 valeur: "10"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+8007AE0"
@@ -11,7 +11,7 @@ categorie: "Combat"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Combat]]
 
-combat + visée + maximum + « iterations »
+Combat des PNJ, visée : étape maximum
 
 - Nom complet : `iCombatAimMaxIterations`
 - Valeur dans le jeu : **10**

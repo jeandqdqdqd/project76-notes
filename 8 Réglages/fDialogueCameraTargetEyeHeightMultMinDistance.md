@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Dialogue : dialogue + caméra + cible + œil + hauteur + multiplicateur + minimum + distance"
+role: "Dialogues, caméra, cible, yeux, hauteur, multiplicateur : distance minimum"
 valeur: "140"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80358E8"
@@ -11,7 +11,7 @@ categorie: "Dialogues et quêtes"
 
 Système : [[Quêtes et dialogues]] · Catégorie : [[Réglages - Dialogues et quêtes]]
 
-Dialogue : dialogue + caméra + cible + œil + hauteur + multiplicateur + minimum + distance
+Dialogues, caméra, cible, yeux, hauteur, multiplicateur : distance minimum
 
 - Nom complet : `fDialogueCameraTargetEyeHeightMultMinDistance:Dialogue`
 - Valeur dans le jeu : **140**

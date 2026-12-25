@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "« float » + quête + marqueur + minimum + distance"
+role: "Flottement : distance minimum des repères de quête"
 valeur: "1000"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8044440"
@@ -11,7 +11,7 @@ categorie: "Dialogues et quêtes"
 
 Système : [[Quêtes et dialogues]] · Catégorie : [[Réglages - Dialogues et quêtes]]
 
-« float » + quête + marqueur + minimum + distance
+Flottement : distance minimum des repères de quête
 
 - Nom complet : `fFloatQuestMarkerMinDistance`
 - Valeur dans le jeu : **1000**

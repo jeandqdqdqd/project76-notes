@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + à distance + grenade + lancer + à + groupe + minimum + explosion + rayon"
+role: "Combat des PNJ, à distance, grenades, lancer sur le groupe : rayon minimum des explosions"
 valeur: "192"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8002820"
@@ -11,7 +11,7 @@ categorie: "Armes"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armes]]
 
-combat + à distance + grenade + lancer + à + groupe + minimum + explosion + rayon
+Combat des PNJ, à distance, grenades, lancer sur le groupe : rayon minimum des explosions
 
 - Nom complet : `fCombatRangedGrenadeThrowAtGroupMinExplosionRadius`
 - Valeur dans le jeu : **192**

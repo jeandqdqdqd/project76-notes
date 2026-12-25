@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "impact + shader graphique + minimum + force"
+role: "Impact : intensité minimum des shaders"
 valeur: "0.1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+801AE10"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-impact + shader graphique + minimum + force
+Impact : intensité minimum des shaders
 
 - Nom complet : `fImpactShaderMinMagnitude`
 - Valeur dans le jeu : **0.1**

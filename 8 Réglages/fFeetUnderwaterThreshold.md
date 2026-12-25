@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "« feet » + « underwater » + seuil"
+role: "Pas : seuil de l'eau"
 valeur: "0.4"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8017670"
@@ -11,7 +11,7 @@ categorie: "Autres"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Autres]]
 
-« feet » + « underwater » + seuil
+Pas : seuil de l'eau
 
 - Nom complet : `fFeetUnderwaterThreshold`
 - Valeur dans le jeu : **0.4**

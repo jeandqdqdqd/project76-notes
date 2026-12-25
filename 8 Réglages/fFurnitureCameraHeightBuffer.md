@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Caméra : meuble + caméra + hauteur + mémoire tampon"
+role: "Caméra, meubles : réserve de hauteur"
 valeur: "25"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8065DE8"
@@ -11,7 +11,7 @@ categorie: "Caméra"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Caméra]]
 
-Caméra : meuble + caméra + hauteur + mémoire tampon
+Caméra, meubles : réserve de hauteur
 
 - Nom complet : `fFurnitureCameraHeightBuffer:Camera`
 - Valeur dans le jeu : **25**

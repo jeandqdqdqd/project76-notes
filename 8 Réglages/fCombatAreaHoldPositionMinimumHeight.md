@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + zone + maintenir + position + minimum + hauteur"
+role: "Combat des PNJ, zone, maintien : hauteur minimum de position"
 valeur: "128"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+800B4A0"
@@ -11,7 +11,7 @@ categorie: "Combat"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Combat]]
 
-combat + zone + maintenir + position + minimum + hauteur
+Combat des PNJ, zone, maintien : hauteur minimum de position
 
 - Nom complet : `fCombatAreaHoldPositionMinimumHeight`
 - Valeur dans le jeu : **128**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "piratage + niveau + multiplicateur"
+role: "Terminaux : multiplicateur de niveau"
 valeur: "0.25"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FE2EC8"
@@ -11,7 +11,7 @@ categorie: "Joueur"
 
 Système : [[Joueur]] · Catégorie : [[Réglages - Joueur]]
 
-piratage + niveau + multiplicateur
+Terminaux : multiplicateur de niveau
 
 - Nom complet : `fHackLevelMult`
 - Valeur dans le jeu : **0.25**

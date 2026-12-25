@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Caméra : établi + caméra + orientation"
+role: "Caméra, atelier : rotation gauche-droite de la caméra"
 valeur: "-1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8065E48"
@@ -11,7 +11,7 @@ categorie: "Caméra"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Caméra]]
 
-Caméra : établi + caméra + orientation
+Caméra, atelier : rotation gauche-droite de la caméra
 
 - Nom complet : `fWorkbenchCameraYaw:Camera`
 - Valeur dans le jeu : **-1**

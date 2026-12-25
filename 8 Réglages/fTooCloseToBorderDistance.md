@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Général : trop + proche/fermer + vers + bordure + distance"
+role: "Général : distance de trop près vers le bord"
 valeur: "1024"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+805DDA8"
@@ -11,7 +11,7 @@ categorie: "Technique et tests"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Technique et tests]]
 
-Général : trop + proche/fermer + vers + bordure + distance
+Général : distance de trop près vers le bord
 
 - Nom complet : `fTooCloseToBorderDistance:General`
 - Valeur dans le jeu : **1024**

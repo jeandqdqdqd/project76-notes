@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + déplacement + droit + rayon + lancer + chemin + distance"
+role: "Combat des PNJ, chemin, en ligne droite, tests de ligne droite : distance des chemins"
 valeur: "1024"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+800A280"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + déplacement + droit + rayon + lancer + chemin + distance
+Combat des PNJ, chemin, en ligne droite, tests de ligne droite : distance des chemins
 
 - Nom complet : `fCombatPathingStraightRayCastPathDistance`
 - Valeur dans le jeu : **1024**

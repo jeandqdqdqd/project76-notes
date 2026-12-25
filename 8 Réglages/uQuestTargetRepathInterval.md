@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "quête + cible + recalcul du chemin + intervalle"
+role: "Quêtes, cible : rythme des chemins"
 valeur: "5"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+7FF6DF0"
@@ -11,7 +11,7 @@ categorie: "Dialogues et quêtes"
 
 Système : [[Quêtes et dialogues]] · Catégorie : [[Réglages - Dialogues et quêtes]]
 
-quête + cible + recalcul du chemin + intervalle
+Quêtes, cible : rythme des chemins
 
 - Nom complet : `uQuestTargetRepathInterval`
 - Valeur dans le jeu : **5**

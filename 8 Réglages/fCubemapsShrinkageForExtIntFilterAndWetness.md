@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Éclairage : « cubemaps » + « shrinkage » + pour + « ext » + « int » + filtre + et + « wetness »"
+role: "Éclairage, images de reflet, rétrécissement pour « Int » externe : tri et l'humidité"
 valeur: "20"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+816EE38"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Éclairage : « cubemaps » + « shrinkage » + pour + « ext » + « int » + filtre + et + « wetness »
+Éclairage, images de reflet, rétrécissement pour « Int » externe : tri et l'humidité
 
 - Nom complet : `fCubemapsShrinkageForExtIntFilterAndWetness:Enlighten`
 - Valeur dans le jeu : **20**

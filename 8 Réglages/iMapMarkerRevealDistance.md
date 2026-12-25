@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "carte + marqueur + « reveal » + distance"
+role: "Carte, repères : distance d'affichage"
 valeur: "1000"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+8021200"
@@ -11,7 +11,7 @@ categorie: "Interface et Pip-Boy"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Réglages - Interface et Pip-Boy]]
 
-carte + marqueur + « reveal » + distance
+Carte, repères : distance d'affichage
 
 - Nom complet : `iMapMarkerRevealDistance`
 - Valeur dans le jeu : **1000**

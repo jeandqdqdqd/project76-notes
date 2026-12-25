@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + inventaire + maximum + portée + score + multiplicateur"
+role: "Combat des PNJ, choix de l'équipement, portée : multiplicateur de note maximum"
 valeur: "0.1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8008460"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + inventaire + maximum + portée + score + multiplicateur
+Combat des PNJ, choix de l'équipement, portée : multiplicateur de note maximum
 
 - Nom complet : `fCombatInventoryMaxRangeScoreMult`
 - Valeur dans le jeu : **0.1**

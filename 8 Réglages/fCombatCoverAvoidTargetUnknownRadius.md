@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + couverture + éviter + cible + inconnu + rayon"
+role: "Combat des PNJ, à couvert, esquive : rayon inconnu de la cible"
 valeur: "128"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8005C60"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + couverture + éviter + cible + inconnu + rayon
+Combat des PNJ, à couvert, esquive : rayon inconnu de la cible
 
 - Nom complet : `fCombatCoverAvoidTargetUnknownRadius`
 - Valeur dans le jeu : **128**

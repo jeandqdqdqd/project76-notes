@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "caméra + secousse + fondu + temps"
+role: "Caméra, tremblement : durée d'atténuation"
 valeur: "0.25"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80197D0"
@@ -11,7 +11,7 @@ categorie: "Caméra"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Caméra]]
 
-caméra + secousse + fondu + temps
+Caméra, tremblement : durée d'atténuation
 
 - Nom complet : `fCameraShakeFadeTime`
 - Valeur dans le jeu : **0.25**

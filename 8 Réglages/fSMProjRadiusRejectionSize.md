@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Affichage : « sm » + « proj » + rayon + « rejection » + taille"
+role: "Affichage, ombres, projectiles, rayon : taille de refus"
 valeur: "0.02"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+816FCD8"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Affichage : « sm » + « proj » + rayon + « rejection » + taille
+Affichage, ombres, projectiles, rayon : taille de refus
 
 - Nom complet : `fSMProjRadiusRejectionSize:Display`
 - Valeur dans le jeu : **0.02**

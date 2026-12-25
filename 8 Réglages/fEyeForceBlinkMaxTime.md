@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "œil + force + clignement + maximum + temps"
+role: "Yeux, force : durée maximum de clignotement"
 valeur: "6"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+802BAB0"
@@ -11,7 +11,7 @@ categorie: "Autres"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Autres]]
 
-œil + force + clignement + maximum + temps
+Yeux, force : durée maximum de clignotement
 
 - Nom complet : `fEyeForceBlinkMaxTime`
 - Valeur dans le jeu : **6**

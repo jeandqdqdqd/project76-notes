@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Commandes : accélération + amortissement + multiplicateur"
+role: "Commandes, accélération : multiplicateur d'adoucissement"
 valeur: "1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FE0608"
@@ -11,7 +11,7 @@ categorie: "Commandes"
 
 Système : [[Joueur]] · Catégorie : [[Réglages - Commandes]]
 
-Commandes : accélération + amortissement + multiplicateur
+Commandes, accélération : multiplicateur d'adoucissement
 
 - Nom complet : `fAccelerationDampeningMult:Controls`
 - Valeur dans le jeu : **1**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Affichage : « tess » + facteur + maximum + distance + échelle"
+role: "Affichage, découpage fin des modèles, coefficient : échelle maximum de distance"
 valeur: "500"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8171BF0"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Affichage : « tess » + facteur + maximum + distance + échelle
+Affichage, découpage fin des modèles, coefficient : échelle maximum de distance
 
 - Nom complet : `fTessFactorMaxDistanceScale:Display`
 - Valeur dans le jeu : **500**

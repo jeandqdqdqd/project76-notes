@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Interface : principal + menu + saison + état"
+role: "Interface, menu principal, saison : état des menus"
 valeur: "1"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+80221A0"
@@ -11,7 +11,7 @@ categorie: "Interface et Pip-Boy"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Réglages - Interface et Pip-Boy]]
 
-Interface : principal + menu + saison + état
+Interface, menu principal, saison : état des menus
 
 - Nom complet : `iMainMenuSeasonMenuState:Interface`
 - Valeur dans le jeu : **1**

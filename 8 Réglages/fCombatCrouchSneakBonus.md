@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + accroupi + discrétion + bonus"
+role: "Combat des PNJ, accroupi : bonus de discrétion"
 valeur: "2"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8003280"
@@ -11,7 +11,7 @@ categorie: "Combat"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Combat]]
 
-combat + accroupi + discrétion + bonus
+Combat des PNJ, accroupi : bonus de discrétion
 
 - Nom complet : `fCombatCrouchSneakBonus`
 - Valeur dans le jeu : **2**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "œil + force + clignement + minimum + texture + coordonnée + décalage"
+role: "Yeux, force, clignotement, textures : décalage minimum de position"
 valeur: "0.04"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+802BAD0"
@@ -11,7 +11,7 @@ categorie: "Autres"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Autres]]
 
-œil + force + clignement + minimum + texture + coordonnée + décalage
+Yeux, force, clignotement, textures : décalage minimum de position
 
 - Nom complet : `fEyeForceBlinkMinTexCoordOffset`
 - Valeur dans le jeu : **0.04**

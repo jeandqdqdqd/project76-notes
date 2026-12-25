@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "points d'action + régénération + délai + maximum"
+role: "Points d'action (PA) : délai maximum de récupération"
 valeur: "5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFF118"
@@ -11,7 +11,7 @@ categorie: "Joueur"
 
 Système : [[Joueur]] · Catégorie : [[Réglages - Joueur]]
 
-points d'action + régénération + délai + maximum
+Points d'action (PA) : délai maximum de récupération
 
 - Nom complet : `fActionPointsRegenDelayMax`
 - Valeur dans le jeu : **5**

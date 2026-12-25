@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + suivre + cible + but + lieu + nombre"
+role: "Combat des PNJ, suivre la cible, destination : nombre du lieu"
 valeur: "24"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+800A900"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + suivre + cible + but + lieu + nombre
+Combat des PNJ, suivre la cible, destination : nombre du lieu
 
 - Nom complet : `iCombatFollowTargetGoalLocationCount`
 - Valeur dans le jeu : **24**

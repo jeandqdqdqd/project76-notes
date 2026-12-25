@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Éclairage : atelier + objet caché + normal + décalage + échelle"
+role: "Éclairage, atelier, masquage : échelle de décalage normal"
 valeur: "20"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8172248"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Éclairage : atelier + objet caché + normal + décalage + échelle
+Éclairage, atelier, masquage : échelle de décalage normal
 
 - Nom complet : `fWorkshopOcclusionNormalShiftScale:Enlighten`
 - Valeur dans le jeu : **20**

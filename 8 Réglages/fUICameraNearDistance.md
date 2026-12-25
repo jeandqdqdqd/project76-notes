@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Interface : interface + caméra + proche + distance"
+role: "Interface, caméra : distance de près"
 valeur: "15"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8045868"
@@ -11,7 +11,7 @@ categorie: "Interface et Pip-Boy"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Réglages - Interface et Pip-Boy]]
 
-Interface : interface + caméra + proche + distance
+Interface, caméra : distance de près
 
 - Nom complet : `fUICameraNearDistance:Interface`
 - Valeur dans le jeu : **15**

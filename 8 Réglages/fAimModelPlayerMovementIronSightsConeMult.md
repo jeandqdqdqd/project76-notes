@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "visée + modèle + joueur + mouvement + visée au viseur + dispersion/cône + multiplicateur"
+role: "Visée de l'arme, joueur, déplacement, visée dans le viseur : multiplicateur de cône"
 valeur: "0"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80132F0"
@@ -11,7 +11,7 @@ categorie: "Armes"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armes]]
 
-visée + modèle + joueur + mouvement + visée au viseur + dispersion/cône + multiplicateur
+Visée de l'arme, joueur, déplacement, visée dans le viseur : multiplicateur de cône
 
 - Nom complet : `fAimModelPlayerMovementIronSightsConeMult`
 - Valeur dans le jeu : **0**

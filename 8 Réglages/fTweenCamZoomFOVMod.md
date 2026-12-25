@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Caméra : menu rapide + caméra + zoom + champ de vision + modification"
+role: "Caméra, transition douce, zoom : correction de champ de vision"
 valeur: "10"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8066A50"
@@ -11,7 +11,7 @@ categorie: "Caméra"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Caméra]]
 
-Caméra : menu rapide + caméra + zoom + champ de vision + modification
+Caméra, transition douce, zoom : correction de champ de vision
 
 - Nom complet : `fTweenCamZoomFOVMod:Camera`
 - Valeur dans le jeu : **10**

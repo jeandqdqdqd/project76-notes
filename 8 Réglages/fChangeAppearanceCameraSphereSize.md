@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Caméra : changement + apparence + caméra + sphère + taille"
+role: "Caméra, écart, apparence : taille de la sphère"
 valeur: "50"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80663E8"
@@ -11,7 +11,7 @@ categorie: "Caméra"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Caméra]]
 
-Caméra : changement + apparence + caméra + sphère + taille
+Caméra, écart, apparence : taille de la sphère
 
 - Nom complet : `fChangeAppearanceCameraSphereSize:Camera`
 - Valeur dans le jeu : **50**

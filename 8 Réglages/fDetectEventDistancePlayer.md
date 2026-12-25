@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "détection + événement + distance + joueur"
+role: "Détection, joueur : distance des événements"
 valeur: "2048"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFB368"
@@ -11,7 +11,7 @@ categorie: "Discrétion et détection"
 
 Système : [[Discrétion]] · Catégorie : [[Réglages - Discrétion et détection]]
 
-détection + événement + distance + joueur
+Détection, joueur : distance des événements
 
 - Nom complet : `fDetectEventDistancePlayer`
 - Valeur dans le jeu : **2048**

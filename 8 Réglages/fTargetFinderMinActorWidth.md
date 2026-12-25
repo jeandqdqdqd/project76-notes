@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Combat : cible + « finder » + minimum + personnage + largeur"
+role: "Combat, cible, recherche : largeur minimum des personnages"
 valeur: "60"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8036148"
@@ -11,7 +11,7 @@ categorie: "Combat"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Combat]]
 
-Combat : cible + « finder » + minimum + personnage + largeur
+Combat, cible, recherche : largeur minimum des personnages
 
 - Nom complet : `fTargetFinderMinActorWidth:Combat`
 - Valeur dans le jeu : **60**

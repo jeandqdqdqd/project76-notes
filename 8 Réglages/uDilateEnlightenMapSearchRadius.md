@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Affichage : « dilate » + éclairage (Enlighten) + carte + recherche + rayon"
+role: "Affichage, « Dilate », lumière indirecte : rayon de recherche de la carte"
 valeur: "1"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+8173C38"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Affichage : « dilate » + éclairage (Enlighten) + carte + recherche + rayon
+Affichage, « Dilate », lumière indirecte : rayon de recherche de la carte
 
 - Nom complet : `uDilateEnlightenMapSearchRadius:Display`
 - Valeur dans le jeu : **1**

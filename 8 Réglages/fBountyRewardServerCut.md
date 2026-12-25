@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "prime + récompense + serveur + « cut »"
+role: "Prime, récompenses, serveur : coupure"
 valeur: "0.5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+801A570"
@@ -12,7 +12,7 @@ serveur: "Oui"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - Crimes et relations]]
 
-prime + récompense + serveur + « cut »
+Prime, récompenses, serveur : coupure
 
 - Nom complet : `fBountyRewardServerCut`
 - Valeur dans le jeu : **0.5**

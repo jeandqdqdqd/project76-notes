@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Interface : atelier + répétition + temps + épaule"
+role: "Interface, atelier, épaule : durée de répétition"
 valeur: "0.25"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8049E60"
@@ -11,7 +11,7 @@ categorie: "Interface et Pip-Boy"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Réglages - Interface et Pip-Boy]]
 
-Interface : atelier + répétition + temps + épaule
+Interface, atelier, épaule : durée de répétition
 
 - Nom complet : `fWorkshopRepeatTimeShoulder:Interface`
 - Valeur dans le jeu : **0.25**

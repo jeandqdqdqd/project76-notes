@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + couverture + dernier + visible + lieu + distance"
+role: "Combat des PNJ, à couvert, visibilité la dernière fois : distance du lieu"
 valeur: "128"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8004FE0"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + couverture + dernier + visible + lieu + distance
+Combat des PNJ, à couvert, visibilité la dernière fois : distance du lieu
 
 - Nom complet : `fCombatCoverLastVisibleLocationDistance`
 - Valeur dans le jeu : **128**

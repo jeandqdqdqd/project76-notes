@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "atelier + nombre + plan"
+role: "Atelier, plans : nombre"
 valeur: "50"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+7FDE600"
@@ -11,7 +11,7 @@ categorie: "Atelier et CAMP"
 
 Système : [[CAMP et atelier]] · Catégorie : [[Réglages - Atelier et CAMP]]
 
-atelier + nombre + plan
+Atelier, plans : nombre
 
 - Nom complet : `uWorkshopNumBlueprints`
 - Valeur dans le jeu : **50**

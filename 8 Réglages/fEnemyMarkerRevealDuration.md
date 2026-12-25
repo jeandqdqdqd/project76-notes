@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "ennemi + marqueur + « reveal » + durée"
+role: "Ennemis, repères : durée d'affichage"
 valeur: "5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8023980"
@@ -11,7 +11,7 @@ categorie: "Interface et Pip-Boy"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Réglages - Interface et Pip-Boy]]
 
-ennemi + marqueur + « reveal » + durée
+Ennemis, repères : durée d'affichage
 
 - Nom complet : `fEnemyMarkerRevealDuration`
 - Valeur dans le jeu : **5**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "joueur + début + sort/effet + compétence + niveau"
+role: "PC, début, magie : niveau des compétences"
 valeur: "30"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+8016F70"
@@ -11,7 +11,7 @@ categorie: "Magie, chimie et effets"
 
 Système : [[Perks, magie et effets]] · Catégorie : [[Réglages - Magie, chimie et effets]]
 
-joueur + début + sort/effet + compétence + niveau
+PC, début, magie : niveau des compétences
 
 - Nom complet : `iPCStartSpellSkillLevel`
 - Valeur dans le jeu : **30**

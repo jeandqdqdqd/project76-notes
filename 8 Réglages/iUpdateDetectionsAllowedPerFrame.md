@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Général : mise à jour + détection + autorisé + par + image"
+role: "Général, mise à jour, par image permis : détection"
 valeur: "10000"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+802CBC8"
@@ -11,7 +11,7 @@ categorie: "Technique et tests"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Technique et tests]]
 
-Général : mise à jour + détection + autorisé + par + image
+Général, mise à jour, par image permis : détection
 
 - Nom complet : `iUpdateDetectionsAllowedPerFrame:General`
 - Valeur dans le jeu : **10000**

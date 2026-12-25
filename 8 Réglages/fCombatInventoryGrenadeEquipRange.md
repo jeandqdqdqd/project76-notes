@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + inventaire + grenade + équiper + portée"
+role: "Combat des PNJ, choix de l'équipement, grenades : portée d'équipement"
 valeur: "512"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80083A0"
@@ -11,7 +11,7 @@ categorie: "Armes"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armes]]
 
-combat + inventaire + grenade + équiper + portée
+Combat des PNJ, choix de l'équipement, grenades : portée d'équipement
 
 - Nom complet : `fCombatInventoryGrenadeEquipRange`
 - Valeur dans le jeu : **512**

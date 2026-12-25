@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "déplacer + C.A.M.P. + coût + pénalité + multiplicateur"
+role: "Déplacement, C.A.M.P., prix : multiplicateur de pénalité"
 valeur: "1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8019BB0"
@@ -11,7 +11,7 @@ categorie: "Atelier et CAMP"
 
 Système : [[CAMP et atelier]] · Catégorie : [[Réglages - Atelier et CAMP]]
 
-déplacer + C.A.M.P. + coût + pénalité + multiplicateur
+Déplacement, C.A.M.P., prix : multiplicateur de pénalité
 
 - Nom complet : `fMoveCampCostPenaltyMultiplier`
 - Valeur dans le jeu : **1**

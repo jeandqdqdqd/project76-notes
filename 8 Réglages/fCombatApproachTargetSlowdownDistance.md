@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + approche + cible + ralentissement + distance"
+role: "Combat des PNJ, approche, cible : distance de ralentissement"
 valeur: "96"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+800A860"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + approche + cible + ralentissement + distance
+Combat des PNJ, approche, cible : distance de ralentissement
 
 - Nom complet : `fCombatApproachTargetSlowdownDistance`
 - Valeur dans le jeu : **96**

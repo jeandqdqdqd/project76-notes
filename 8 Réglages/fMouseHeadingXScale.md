@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Commandes : souris + cap + X + échelle"
+role: "Commandes, souris : échelle de direction, axe X"
 valeur: "0.021"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+805FEC0"
@@ -11,7 +11,7 @@ categorie: "Commandes"
 
 Système : [[Joueur]] · Catégorie : [[Réglages - Commandes]]
 
-Commandes : souris + cap + X + échelle
+Commandes, souris : échelle de direction, axe X
 
 - Nom complet : `fMouseHeadingXScale:Controls`
 - Valeur dans le jeu : **0.021**

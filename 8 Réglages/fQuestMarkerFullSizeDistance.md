@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "quête + marqueur + plein + taille + distance"
+role: "Quêtes, repères : distance au total de taille"
 valeur: "100"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8021320"
@@ -11,7 +11,7 @@ categorie: "Dialogues et quêtes"
 
 Système : [[Quêtes et dialogues]] · Catégorie : [[Réglages - Dialogues et quêtes]]
 
-quête + marqueur + plein + taille + distance
+Quêtes, repères : distance au total de taille
 
 - Nom complet : `fQuestMarkerFullSizeDistance`
 - Valeur dans le jeu : **100**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "explosion + ligne de vue + mémoire tampon"
+role: "Explosions : réserve de ligne de vue"
 valeur: "3"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8019230"
@@ -11,7 +11,7 @@ categorie: "Armes"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armes]]
 
-explosion + ligne de vue + mémoire tampon
+Explosions : réserve de ligne de vue
 
 - Nom complet : `fExplosionLOSBuffer`
 - Valeur dans le jeu : **3**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "caméra + tir + cible + référence + position + souplesse"
+role: "Caméra, tir, cible, objets placés : effet ressort de position"
 valeur: "10"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FE9870"
@@ -11,7 +11,7 @@ categorie: "Caméra"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Caméra]]
 
-caméra + tir + cible + référence + position + souplesse
+Caméra, tir, cible, objets placés : effet ressort de position
 
 - Nom complet : `fCameraShotTargetReferencePosSpring`
 - Valeur dans le jeu : **10**

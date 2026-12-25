@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Chemins des PNJ : maximum + temps + taille + éviter + nœud"
+role: "Chemins des PNJ, esquive, points : taille maximum de durée"
 valeur: "1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+816BEE8"
@@ -11,7 +11,7 @@ categorie: "Déplacement des PNJ"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - Déplacement des PNJ]]
 
-Chemins des PNJ : maximum + temps + taille + éviter + nœud
+Chemins des PNJ, esquive, points : taille maximum de durée
 
 - Nom complet : `fMaxTimeSizeAvoidNode:Pathfinding`
 - Valeur dans le jeu : **1**

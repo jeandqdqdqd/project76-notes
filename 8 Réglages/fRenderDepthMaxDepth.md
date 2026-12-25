@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Imagespace : rendu graphique + profondeur + maximum"
+role: "Imagespace : profondeur maximum du rendu"
 valeur: "10000"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8171390"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Imagespace : rendu graphique + profondeur + maximum
+Imagespace : profondeur maximum du rendu
 
 - Nom complet : `fRenderDepthMaxDepth:Imagespace`
 - Valeur dans le jeu : **10000**

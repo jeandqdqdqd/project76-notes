@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Affichage : affichage + correspondance + épaule + « nits »"
+role: "Affichage, correspondance, épaule : les fortes lumières (HDR)"
 valeur: "500"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8173B38"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Affichage : affichage + correspondance + épaule + « nits »
+Affichage, correspondance, épaule : les fortes lumières (HDR)
 
 - Nom complet : `fDisplayMappingShoulderNits:Display`
 - Valeur dans le jeu : **500**

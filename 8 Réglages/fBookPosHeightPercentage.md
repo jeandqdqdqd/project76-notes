@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Interface : livre + position + hauteur + pourcentage"
+role: "Interface, livres et notes : hauteur de position, en pourcentage"
 valeur: "0.5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8066B28"
@@ -11,7 +11,7 @@ categorie: "Interface et Pip-Boy"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Réglages - Interface et Pip-Boy]]
 
-Interface : livre + position + hauteur + pourcentage
+Interface, livres et notes : hauteur de position, en pourcentage
 
 - Nom complet : `fBookPosHeightPercentage:Interface`
 - Valeur dans le jeu : **0.5**

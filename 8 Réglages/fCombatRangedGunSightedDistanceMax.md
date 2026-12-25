@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + à distance + arme à feu + au viseur + distance + maximum"
+role: "Combat des PNJ, arme à feu : distance maximum de visée"
 valeur: "768"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8001FC0"
@@ -11,7 +11,7 @@ categorie: "Armes"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armes]]
 
-combat + à distance + arme à feu + au viseur + distance + maximum
+Combat des PNJ, arme à feu : distance maximum de visée
 
 - Nom complet : `fCombatRangedGunSightedDistanceMax`
 - Valeur dans le jeu : **768**

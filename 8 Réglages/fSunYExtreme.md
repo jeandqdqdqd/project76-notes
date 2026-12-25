@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "soleil + Y + « extreme »"
+role: "Soleil : valeur extrême, axe Y"
 valeur: "-325"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFA7F0"
@@ -11,7 +11,7 @@ categorie: "Monde et météo"
 
 Système : [[Monde et lieux]] · Catégorie : [[Réglages - Monde et météo]]
 
-soleil + Y + « extreme »
+Soleil : valeur extrême, axe Y
 
 - Nom complet : `fSunYExtreme`
 - Valeur dans le jeu : **-325**

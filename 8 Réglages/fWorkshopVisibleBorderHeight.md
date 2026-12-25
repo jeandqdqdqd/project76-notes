@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "atelier + visible + bordure + hauteur"
+role: "Atelier, visibilité : hauteur du bord"
 valeur: "128"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FDE860"
@@ -11,7 +11,7 @@ categorie: "Atelier et CAMP"
 
 Système : [[CAMP et atelier]] · Catégorie : [[Réglages - Atelier et CAMP]]
 
-atelier + visible + bordure + hauteur
+Atelier, visibilité : hauteur du bord
 
 - Nom complet : `fWorkshopVisibleBorderHeight`
 - Valeur dans le jeu : **128**

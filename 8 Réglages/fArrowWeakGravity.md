@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "flèche + « weak » + gravité"
+role: "Arc et flèches : la trajectoire moins bonne"
 valeur: "1.75"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8012BF0"
@@ -11,7 +11,7 @@ categorie: "Armes"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armes]]
 
-flèche + « weak » + gravité
+Arc et flèches : la trajectoire moins bonne
 
 - Nom complet : `fArrowWeakGravity`
 - Valeur dans le jeu : **1.75**

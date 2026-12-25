@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Animation : animation + événement + fondu + temps"
+role: "Animation, « fanim », événements : durée d'atténuation"
 valeur: "1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+803A658"
@@ -11,7 +11,7 @@ categorie: "Animation et physique"
 
 Système : [[Animation et physique]] · Catégorie : [[Réglages - Animation et physique]]
 
-Animation : animation + événement + fondu + temps
+Animation, « fanim », événements : durée d'atténuation
 
 - Nom complet : `fanimEventFadeTime:Animation`
 - Valeur dans le jeu : **1**

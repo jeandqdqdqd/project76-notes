@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Affichage : « sm » + objet + « rejection » + taille"
+role: "Affichage, ombres, objets : taille de refus"
 valeur: "250"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+816FCB8"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Affichage : « sm » + objet + « rejection » + taille
+Affichage, ombres, objets : taille de refus
 
 - Nom complet : `fSMObjRejectionSize:Display`
 - Valeur dans le jeu : **250**

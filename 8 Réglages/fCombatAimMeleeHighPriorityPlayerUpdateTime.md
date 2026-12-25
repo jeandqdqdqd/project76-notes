@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + visée + corps à corps + haut + priorité + joueur + mise à jour + temps"
+role: "Combat des PNJ, visée, au corps à corps, priorité haute, joueur : durée de mise à jour"
 valeur: "0"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8007C00"
@@ -11,7 +11,7 @@ categorie: "Combat"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Combat]]
 
-combat + visée + corps à corps + haut + priorité + joueur + mise à jour + temps
+Combat des PNJ, visée, au corps à corps, priorité haute, joueur : durée de mise à jour
 
 - Nom complet : `fCombatAimMeleeHighPriorityPlayerUpdateTime`
 - Valeur dans le jeu : **0**

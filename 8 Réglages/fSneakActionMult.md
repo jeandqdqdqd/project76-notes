@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "discrétion + action + multiplicateur"
+role: "Discrétion : multiplicateur d'action"
 valeur: "1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFAF88"
@@ -11,7 +11,7 @@ categorie: "Discrétion et détection"
 
 Système : [[Discrétion]] · Catégorie : [[Réglages - Discrétion et détection]]
 
-discrétion + action + multiplicateur
+Discrétion : multiplicateur d'action
 
 - Nom complet : `fSneakActionMult`
 - Valeur dans le jeu : **1**

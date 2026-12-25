@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "CollisionMesh : I + triangle + nombre + « red » + seuil"
+role: "CollisionMesh, modèles 3D : seuil de nombre, part de rouge"
 valeur: "250000"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+803D1D8"
@@ -11,7 +11,7 @@ categorie: "Animation et physique"
 
 Système : [[Animation et physique]] · Catégorie : [[Réglages - Animation et physique]]
 
-CollisionMesh : I + triangle + nombre + « red » + seuil
+CollisionMesh, modèles 3D : seuil de nombre, part de rouge
 
 - Nom complet : `uiTriCountRedThreshold:CollisionMesh`
 - Valeur dans le jeu : **250000**

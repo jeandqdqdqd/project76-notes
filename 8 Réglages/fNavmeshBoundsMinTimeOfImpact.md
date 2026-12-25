@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Chemins des PNJ : zone de marche + limites + minimum + temps + de + impact"
+role: "Chemins des PNJ, surfaces de déplacement, impact : durée minimum de limite"
 valeur: "0.0333"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+816C1D8"
@@ -11,7 +11,7 @@ categorie: "Déplacement des PNJ"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - Déplacement des PNJ]]
 
-Chemins des PNJ : zone de marche + limites + minimum + temps + de + impact
+Chemins des PNJ, surfaces de déplacement, impact : durée minimum de limite
 
 - Nom complet : `fNavmeshBoundsMinTimeOfImpact:Pathfinding`
 - Valeur dans le jeu : **0.0333**

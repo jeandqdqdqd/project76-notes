@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Eau : « wading » + eau + « quad » + taille"
+role: "Eau, marche dans l'eau : taille de carré"
 valeur: "2048"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8032808"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Eau : « wading » + eau + « quad » + taille
+Eau, marche dans l'eau : taille de carré
 
 - Nom complet : `fWadingWaterQuadSize:Water`
 - Valeur dans le jeu : **2048**

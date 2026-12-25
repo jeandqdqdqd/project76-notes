@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Animation : animation + interpolation + loin + distance"
+role: "Animation, animations, transition douce : distance de loin"
 valeur: "1800"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80F4E78"
@@ -11,7 +11,7 @@ categorie: "Animation et physique"
 
 Système : [[Animation et physique]] · Catégorie : [[Réglages - Animation et physique]]
 
-Animation : animation + interpolation + loin + distance
+Animation, animations, transition douce : distance de loin
 
 - Nom complet : `fAnimInterpFarDist:Animation`
 - Valeur dans le jeu : **1800**

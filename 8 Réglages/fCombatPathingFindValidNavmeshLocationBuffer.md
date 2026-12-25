@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + déplacement + trouver + valable + zone de marche + lieu + mémoire tampon"
+role: "Combat des PNJ, chemin, recherche, surfaces de déplacement permis : réserve du lieu"
 valeur: "16"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+800A5E0"
@@ -11,7 +11,7 @@ categorie: "Combat"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Combat]]
 
-combat + déplacement + trouver + valable + zone de marche + lieu + mémoire tampon
+Combat des PNJ, chemin, recherche, surfaces de déplacement permis : réserve du lieu
 
 - Nom complet : `fCombatPathingFindValidNavmeshLocationBuffer`
 - Valeur dans le jeu : **16**

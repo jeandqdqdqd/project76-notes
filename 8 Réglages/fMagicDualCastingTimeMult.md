@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "magie/effets + double + lancer + temps + multiplicateur"
+role: "Effets magiques, lancement double : multiplicateur de durée"
 valeur: "1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+801E178"
@@ -11,7 +11,7 @@ categorie: "Magie, chimie et effets"
 
 Système : [[Perks, magie et effets]] · Catégorie : [[Réglages - Magie, chimie et effets]]
 
-magie/effets + double + lancer + temps + multiplicateur
+Effets magiques, lancement double : multiplicateur de durée
 
 - Nom complet : `fMagicDualCastingTimeMult`
 - Valeur dans le jeu : **1**

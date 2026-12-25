@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "mine + clignement + lent"
+role: "Mines et pièges : clignotement lent"
 valeur: "0.25"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8011690"
@@ -11,7 +11,7 @@ categorie: "Autres"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Autres]]
 
-mine + clignement + lent
+Mines et pièges : clignotement lent
 
 - Nom complet : `fMinesBlinkSlow`
 - Valeur dans le jeu : **0.25**

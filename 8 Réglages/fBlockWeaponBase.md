@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "blocage + arme + base"
+role: "Parade : les armes de base"
 valeur: "1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8014A70"
@@ -11,7 +11,7 @@ categorie: "Armes"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armes]]
 
-blocage + arme + base
+Parade : les armes de base
 
 - Nom complet : `fBlockWeaponBase`
 - Valeur dans le jeu : **1**

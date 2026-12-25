@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Jeu : monde + accès + type"
+role: "Jeu, monde : type d'accès"
 valeur: "1"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+8057540"
@@ -11,7 +11,7 @@ categorie: "Monde et météo"
 
 Système : [[Monde et lieux]] · Catégorie : [[Réglages - Monde et météo]]
 
-Jeu : monde + accès + type
+Jeu, monde : type d'accès
 
 - Nom complet : `uWorldAccessType:Gameplay`
 - Valeur dans le jeu : **1**

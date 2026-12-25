@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Général : « enum » + objet placé + autorisé + par + image"
+role: "Général, « Enum », par image permis : les objets placés"
 valeur: "1"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+802CBA8"
@@ -11,7 +11,7 @@ categorie: "Technique et tests"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Technique et tests]]
 
-Général : « enum » + objet placé + autorisé + par + image
+Général, « Enum », par image permis : les objets placés
 
 - Nom complet : `iEnumRefsAllowedPerFrame:General`
 - Valeur dans le jeu : **1**

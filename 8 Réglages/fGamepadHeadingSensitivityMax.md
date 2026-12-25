@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Commandes : manette + cap + sensibilité + maximum"
+role: "Commandes, manette : sensibilité maximum de direction"
 valeur: "1.5556"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8042A30"
@@ -11,7 +11,7 @@ categorie: "Commandes"
 
 Système : [[Joueur]] · Catégorie : [[Réglages - Commandes]]
 
-Commandes : manette + cap + sensibilité + maximum
+Commandes, manette : sensibilité maximum de direction
 
 - Nom complet : `fGamepadHeadingSensitivityMax:Controls`
 - Valeur dans le jeu : **1.5556**

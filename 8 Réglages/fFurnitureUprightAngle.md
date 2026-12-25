@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "meuble + « upright » + angle"
+role: "Meubles : angle vers le haut"
 valeur: "10"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FD74C0"
@@ -11,7 +11,7 @@ categorie: "Autres"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Autres]]
 
-meuble + « upright » + angle
+Meubles : angle vers le haut
 
 - Nom complet : `fFurnitureUprightAngle`
 - Valeur dans le jeu : **10**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + suivre + cible + éviter + visée + dispersion/cône + angle"
+role: "Combat des PNJ, suivre la cible, esquive, visée : angle de cône"
 valeur: "90"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+800A960"
@@ -11,7 +11,7 @@ categorie: "Déplacement des PNJ"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - Déplacement des PNJ]]
 
-combat + suivre + cible + éviter + visée + dispersion/cône + angle
+Combat des PNJ, suivre la cible, esquive, visée : angle de cône
 
 - Nom complet : `fCombatFollowTargetAvoidAimConeAngle`
 - Valeur dans le jeu : **90**

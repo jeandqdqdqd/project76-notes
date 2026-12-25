@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "soleil + minimum + « glare » + échelle"
+role: "Soleil : échelle minimum de l'éblouissement"
 valeur: "0.25"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFA770"
@@ -11,7 +11,7 @@ categorie: "Monde et météo"
 
 Système : [[Monde et lieux]] · Catégorie : [[Réglages - Monde et météo]]
 
-soleil + minimum + « glare » + échelle
+Soleil : échelle minimum de l'éblouissement
 
 - Nom complet : `fSunMinimumGlareScale`
 - Valeur dans le jeu : **0.25**

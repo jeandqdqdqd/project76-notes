@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "membre + maximum + dégâts + réduction"
+role: "Membres : baisse maximum de dégâts"
 valeur: "0.99"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8015010"
@@ -11,7 +11,7 @@ categorie: "Armure et dégâts"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armure et dégâts]]
 
-membre + maximum + dégâts + réduction
+Membres : baisse maximum de dégâts
 
 - Nom complet : `fLimbMaxDamageReduction`
 - Valeur dans le jeu : **0.99**

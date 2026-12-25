@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "carte + marqueur + minimum + pourcentage + taille"
+role: "Carte : taille minimum des repères, en pourcentage"
 valeur: "80"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8021360"
@@ -11,7 +11,7 @@ categorie: "Interface et Pip-Boy"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Réglages - Interface et Pip-Boy]]
 
-carte + marqueur + minimum + pourcentage + taille
+Carte : taille minimum des repères, en pourcentage
 
 - Nom complet : `fMapMarkerMinPercentSize`
 - Valeur dans le jeu : **80**

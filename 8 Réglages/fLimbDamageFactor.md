@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "membre + dégâts + facteur"
+role: "Coefficient des membres blessés"
 valeur: "0.15"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8014F50"
@@ -11,7 +11,7 @@ categorie: "Armure et dégâts"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armure et dégâts]]
 
-membre + dégâts + facteur
+Coefficient des membres blessés
 
 - Nom complet : `fLimbDamageFactor`
 - Valeur dans le jeu : **0.15**

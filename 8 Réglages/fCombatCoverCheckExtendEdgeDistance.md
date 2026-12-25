@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + couverture + vérification + « extend » + bord + distance"
+role: "Combat des PNJ, à couvert, vérification, extension : distance du bord"
 valeur: "64"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8004EA0"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + couverture + vérification + « extend » + bord + distance
+Combat des PNJ, à couvert, vérification, extension : distance du bord
 
 - Nom complet : `fCombatCoverCheckExtendEdgeDistance`
 - Valeur dans le jeu : **64**

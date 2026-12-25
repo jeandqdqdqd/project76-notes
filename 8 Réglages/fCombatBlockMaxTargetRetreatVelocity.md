@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + blocage + maximum + cible + « retreat » + vitesse"
+role: "Combat des PNJ, parade, cible : vitesse maximum de fuite"
 valeur: "128"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80013A0"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + blocage + maximum + cible + « retreat » + vitesse
+Combat des PNJ, parade, cible : vitesse maximum de fuite
 
 - Nom complet : `fCombatBlockMaxTargetRetreatVelocity`
 - Valeur dans le jeu : **128**

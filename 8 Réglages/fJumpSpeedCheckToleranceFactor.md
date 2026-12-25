@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Mouvement en réseau : saut + vitesse + vérification + tolérance + facteur"
+role: "Mouvement en réseau, saut, vitesse, vérification : coefficient de marge d'erreur"
 valeur: "1.5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8037A18"
@@ -11,7 +11,7 @@ categorie: "Réseau et serveur"
 
 Système : [[Réseau et serveur]] · Catégorie : [[Réglages - Réseau et serveur]]
 
-Mouvement en réseau : saut + vitesse + vérification + tolérance + facteur
+Mouvement en réseau, saut, vitesse, vérification : coefficient de marge d'erreur
 
 - Nom complet : `fJumpSpeedCheckToleranceFactor:NetworkMotion`
 - Valeur dans le jeu : **1.5**

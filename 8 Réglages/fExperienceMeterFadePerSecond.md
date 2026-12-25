@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "expérience + « meter » + fondu + par + second"
+role: "Expérience, par seconde : atténuation de la jauge"
 valeur: "200"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8044268"
@@ -11,7 +11,7 @@ categorie: "Joueur"
 
 Système : [[Joueur]] · Catégorie : [[Réglages - Joueur]]
 
-expérience + « meter » + fondu + par + second
+Expérience, par seconde : atténuation de la jauge
 
 - Nom complet : `fExperienceMeterFadePerSecond`
 - Valeur dans le jeu : **200**

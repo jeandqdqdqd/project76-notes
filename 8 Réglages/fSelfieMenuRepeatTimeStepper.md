@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Interface : selfie + menu + répétition + temps + « stepper »"
+role: "Interface, mode photo, menus, répétition : étape de durée"
 valeur: "0.25"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80489D8"
@@ -11,7 +11,7 @@ categorie: "Interface et Pip-Boy"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Réglages - Interface et Pip-Boy]]
 
-Interface : selfie + menu + répétition + temps + « stepper »
+Interface, mode photo, menus, répétition : étape de durée
 
 - Nom complet : `fSelfieMenuRepeatTimeStepper:Interface`
 - Valeur dans le jeu : **0.25**

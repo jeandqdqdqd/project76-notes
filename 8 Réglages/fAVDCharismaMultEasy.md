@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "valeur du personnage + charisme + multiplicateur + facile"
+role: "Statistiques calculées : multiplicateur facile du charisme"
 valeur: "15"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFC308"
@@ -11,7 +11,7 @@ categorie: "Joueur"
 
 Système : [[Joueur]] · Catégorie : [[Réglages - Joueur]]
 
-valeur du personnage + charisme + multiplicateur + facile
+Statistiques calculées : multiplicateur facile du charisme
 
 - Nom complet : `fAVDCharismaMultEasy`
 - Valeur dans le jeu : **15**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Affichage : « ao » + rayon"
+role: "Affichage : rayon de l'ombre douce"
 valeur: "20"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8171070"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Affichage : « ao » + rayon
+Affichage : rayon de l'ombre douce
 
 - Nom complet : `fAORadius:Display`
 - Valeur dans le jeu : **20**

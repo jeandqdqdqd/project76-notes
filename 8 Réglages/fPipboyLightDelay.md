@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Commandes : Pip-Boy + lumière/léger + délai"
+role: "Commandes, Pip-Boy : délai de la lumière"
 valeur: "0.3"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8068618"
@@ -11,7 +11,7 @@ categorie: "Commandes"
 
 Système : [[Joueur]] · Catégorie : [[Réglages - Commandes]]
 
-Commandes : Pip-Boy + lumière/léger + délai
+Commandes, Pip-Boy : délai de la lumière
 
 - Nom complet : `fPipboyLightDelay:Controls`
 - Valeur dans le jeu : **0.3**

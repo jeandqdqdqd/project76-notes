@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Voix : chat vocal (Vivox) + « token » + expiration"
+role: "Voix : délai avant abandon du jeton"
 valeur: "300"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+8031BF0"
@@ -11,7 +11,7 @@ categorie: "Son et voix"
 
 Système : [[Son et voix]] · Catégorie : [[Réglages - Son et voix]]
 
-Voix : chat vocal (Vivox) + « token » + expiration
+Voix : délai avant abandon du jeton
 
 - Nom complet : `uVivoxTokenExpiration:Voice`
 - Valeur dans le jeu : **300**

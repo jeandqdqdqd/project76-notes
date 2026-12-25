@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Mode Babylon : tempête + mur + transparence + « cut » + arrêt"
+role: "Mode Babylon, tempête, coupure : opacité des murs"
 valeur: "0.95"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+81722F0"
@@ -11,7 +11,7 @@ categorie: "Modes de jeu"
 
 Système : [[Événements et modes de jeu]] · Catégorie : [[Réglages - Modes de jeu]]
 
-Mode Babylon : tempête + mur + transparence + « cut » + arrêt
+Mode Babylon, tempête, coupure : opacité des murs
 
 - Nom complet : `fStormWallAlphaCutOff:Babylon`
 - Valeur dans le jeu : **0.95**

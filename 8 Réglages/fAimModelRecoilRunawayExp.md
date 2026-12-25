@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "visée + modèle + recul + « runaway » + expérience"
+role: "Visée de l'arme, recul : expérience de fuite"
 valeur: "3"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80362C0"
@@ -11,7 +11,7 @@ categorie: "Armes"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armes]]
 
-visée + modèle + recul + « runaway » + expérience
+Visée de l'arme, recul : expérience de fuite
 
 - Nom complet : `fAimModelRecoilRunawayExp`
 - Valeur dans le jeu : **3**

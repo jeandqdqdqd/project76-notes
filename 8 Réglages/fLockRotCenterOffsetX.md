@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Interface : verrouillage/serrure + rotation + centre + décalage + X"
+role: "Interface, verrouillage, rotation : décalage du centre, axe X"
 valeur: "-0.2"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8067FA0"
@@ -11,7 +11,7 @@ categorie: "Interface et Pip-Boy"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Réglages - Interface et Pip-Boy]]
 
-Interface : verrouillage/serrure + rotation + centre + décalage + X
+Interface, verrouillage, rotation : décalage du centre, axe X
 
 - Nom complet : `fLockRotCenterOffsetX:Interface`
 - Valeur dans le jeu : **-0.2**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Commandes : maximum + angle + vers + « consider » + plein + entrée"
+role: "Commandes, prise en compte, touches : angle maximum au total"
 valeur: "60"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8060100"
@@ -11,7 +11,7 @@ categorie: "Commandes"
 
 Système : [[Joueur]] · Catégorie : [[Réglages - Commandes]]
 
-Commandes : maximum + angle + vers + « consider » + plein + entrée
+Commandes, prise en compte, touches : angle maximum au total
 
 - Nom complet : `fMaxAngleToConsiderFullInput:Controls`
 - Valeur dans le jeu : **60**

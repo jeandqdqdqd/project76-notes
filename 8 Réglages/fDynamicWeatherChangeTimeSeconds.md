@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "dynamique + météo + changement + temps + secondes"
+role: "Météo dynamique : durée d'écart, en secondes"
 valeur: "5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFA1B0"
@@ -11,7 +11,7 @@ categorie: "Monde et météo"
 
 Système : [[Monde et lieux]] · Catégorie : [[Réglages - Monde et météo]]
 
-dynamique + météo + changement + temps + secondes
+Météo dynamique : durée d'écart, en secondes
 
 - Nom complet : `fDynamicWeatherChangeTimeSeconds`
 - Valeur dans le jeu : **5**

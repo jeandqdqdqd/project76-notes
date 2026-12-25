@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "actif + effet + état + mise à jour + intervalle"
+role: "Activation, effets, état : rythme de mise à jour"
 valeur: "1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+801DD58"
@@ -11,7 +11,7 @@ categorie: "Magie, chimie et effets"
 
 Système : [[Perks, magie et effets]] · Catégorie : [[Réglages - Magie, chimie et effets]]
 
-actif + effet + état + mise à jour + intervalle
+Activation, effets, état : rythme de mise à jour
 
 - Nom complet : `fActiveEffectConditionUpdateInterval`
 - Valeur dans le jeu : **1**

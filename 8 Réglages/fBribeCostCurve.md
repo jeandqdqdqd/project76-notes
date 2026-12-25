@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "pot-de-vin + coût + courbe"
+role: "Pot-de-vin : courbe de prix"
 valeur: "1.4"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFC188"
@@ -11,7 +11,7 @@ categorie: "Dialogues et quêtes"
 
 Système : [[Quêtes et dialogues]] · Catégorie : [[Réglages - Dialogues et quêtes]]
 
-pot-de-vin + coût + courbe
+Pot-de-vin : courbe de prix
 
 - Nom complet : `fBribeCostCurve`
 - Valeur dans le jeu : **1.4**

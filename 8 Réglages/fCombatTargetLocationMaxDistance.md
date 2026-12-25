@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + cible + lieu + maximum + distance"
+role: "Combat des PNJ, cible : distance maximum du lieu"
 valeur: "2048"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8004C20"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + cible + lieu + maximum + distance
+Combat des PNJ, cible : distance maximum du lieu
 
 - Nom complet : `fCombatTargetLocationMaxDistance`
 - Valeur dans le jeu : **2048**

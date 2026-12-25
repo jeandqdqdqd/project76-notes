@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "IA + spectateur + commentaire + minuteur"
+role: "PNJ, mode spectateur : minuteur des commentaires"
 valeur: "20"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFC888"
@@ -11,7 +11,7 @@ categorie: "Modes de jeu"
 
 Système : [[Événements et modes de jeu]] · Catégorie : [[Réglages - Modes de jeu]]
 
-IA + spectateur + commentaire + minuteur
+PNJ, mode spectateur : minuteur des commentaires
 
 - Nom complet : `fAISpectatorCommentTimer`
 - Valeur dans le jeu : **20**

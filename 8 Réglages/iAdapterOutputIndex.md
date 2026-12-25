@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Affichage : « adapter » + sortie + indice"
+role: "Affichage, adaptation : numéro du résultat"
 valeur: "0"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+80FEDC8"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Affichage : « adapter » + sortie + indice
+Affichage, adaptation : numéro du résultat
 
 - Nom complet : `iAdapterOutputIndex:Display`
 - Valeur dans le jeu : **0**

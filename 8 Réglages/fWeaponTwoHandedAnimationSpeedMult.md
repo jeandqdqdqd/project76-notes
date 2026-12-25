@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "arme + « two » + « handed » + animation + vitesse + multiplicateur"
+role: "Armes, mains double, animations : multiplicateur de vitesse"
 valeur: "1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80132B0"
@@ -11,7 +11,7 @@ categorie: "Armes"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armes]]
 
-arme + « two » + « handed » + animation + vitesse + multiplicateur
+Armes, mains double, animations : multiplicateur de vitesse
 
 - Nom complet : `fWeaponTwoHandedAnimationSpeedMult`
 - Valeur dans le jeu : **1**

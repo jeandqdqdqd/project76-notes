@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + visée + projectile + tir de couverture + tir/feu + coup reçu/donné + « fraction »"
+role: "Combat des PNJ, visée, projectiles, tir de couverture : coefficient d'impact"
 valeur: "0.5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8007D20"
@@ -11,7 +11,7 @@ categorie: "Armes"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armes]]
 
-combat + visée + projectile + tir de couverture + tir/feu + coup reçu/donné + « fraction »
+Combat des PNJ, visée, projectiles, tir de couverture : coefficient d'impact
 
 - Nom complet : `fCombatAimProjectileSuppressiveFireHitFraction`
 - Valeur dans le jeu : **0.5**

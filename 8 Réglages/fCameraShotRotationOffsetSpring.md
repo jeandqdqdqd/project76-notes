@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "caméra + tir + rotation + décalage + souplesse"
+role: "Caméra, tir, rotation : effet ressort de décalage"
 valeur: "10"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FE9890"
@@ -11,7 +11,7 @@ categorie: "Caméra"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Caméra]]
 
-caméra + tir + rotation + décalage + souplesse
+Caméra, tir, rotation : effet ressort de décalage
 
 - Nom complet : `fCameraShotRotationOffsetSpring`
 - Valeur dans le jeu : **10**

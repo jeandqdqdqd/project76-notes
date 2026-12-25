@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Affichage : luminosité + « histogram » + « ignored » + clair + « percentile »"
+role: "Affichage, mesure de luminosité, sans tenir compte : luminosité, en pourcentage"
 valeur: "20"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8172808"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Affichage : luminosité + « histogram » + « ignored » + clair + « percentile »
+Affichage, mesure de luminosité, sans tenir compte : luminosité, en pourcentage
 
 - Nom complet : `fLuminanceHistogramIgnoredBrightsPercentile:Display`
 - Valeur dans le jeu : **20**

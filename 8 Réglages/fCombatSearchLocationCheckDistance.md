@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + recherche + lieu + vérification + distance"
+role: "Combat des PNJ, recherche de la cible, lieu : distance de vérification"
 valeur: "512"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8009D20"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + recherche + lieu + vérification + distance
+Combat des PNJ, recherche de la cible, lieu : distance de vérification
 
 - Nom complet : `fCombatSearchLocationCheckDistance`
 - Valeur dans le jeu : **512**

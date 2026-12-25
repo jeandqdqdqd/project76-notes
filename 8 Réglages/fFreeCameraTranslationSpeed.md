@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Caméra : libre + caméra + « translation » + vitesse"
+role: "Caméra, libre : vitesse du déplacement"
 valeur: "5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8065B70"
@@ -11,7 +11,7 @@ categorie: "Caméra"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Caméra]]
 
-Caméra : libre + caméra + « translation » + vitesse
+Caméra, libre : vitesse du déplacement
 
 - Nom complet : `fFreeCameraTranslationSpeed:Camera`
 - Valeur dans le jeu : **5**

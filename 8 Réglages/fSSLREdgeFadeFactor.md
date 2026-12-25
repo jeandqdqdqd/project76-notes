@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "SSLR : « sslr » + bord + fondu + facteur"
+role: "SSLR, reflets, bord : coefficient d'atténuation"
 valeur: "0.2"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+81717B0"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-SSLR : « sslr » + bord + fondu + facteur
+SSLR, reflets, bord : coefficient d'atténuation
 
 - Nom complet : `fSSLREdgeFadeFactor:SSLR`
 - Valeur dans le jeu : **0.2**

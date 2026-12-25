@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "PSysLOD : fin + détail à distance + distance + maximum"
+role: "PSysLOD, fin : distance maximum de détail au loin"
 valeur: "0.259"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8174198"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-PSysLOD : fin + détail à distance + distance + maximum
+PSysLOD, fin : distance maximum de détail au loin
 
 - Nom complet : `fEndLODDistMax:PSysLOD`
 - Valeur dans le jeu : **0.259**

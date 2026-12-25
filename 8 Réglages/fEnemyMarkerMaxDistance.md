@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "ennemi + marqueur + maximum + distance"
+role: "Ennemis : distance maximum des repères"
 valeur: "8000"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80239A0"
@@ -11,7 +11,7 @@ categorie: "Interface et Pip-Boy"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Réglages - Interface et Pip-Boy]]
 
-ennemi + marqueur + maximum + distance
+Ennemis : distance maximum des repères
 
 - Nom complet : `fEnemyMarkerMaxDistance`
 - Valeur dans le jeu : **8000**

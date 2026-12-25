@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Général : par défaut + courbe + « flexibility »"
+role: "Général, courbe du chemin : « Flexibility » par défaut"
 valeur: "0"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FE2148"
@@ -11,7 +11,7 @@ categorie: "Technique et tests"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Technique et tests]]
 
-Général : par défaut + courbe + « flexibility »
+Général, courbe du chemin : « Flexibility » par défaut
 
 - Nom complet : `fDefaultSplineFlexibility:General`
 - Valeur dans le jeu : **0**

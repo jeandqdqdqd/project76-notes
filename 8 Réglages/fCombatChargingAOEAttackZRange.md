@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + charge/ruée + « aoe » + attaque + Z + portée"
+role: "Combat des PNJ, charge, effet de zone : portée d'attaque, axe Z"
 valeur: "100"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8004600"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + charge/ruée + « aoe » + attaque + Z + portée
+Combat des PNJ, charge, effet de zone : portée d'attaque, axe Z
 
 - Nom complet : `fCombatChargingAOEAttackZRange`
 - Valeur dans le jeu : **100**

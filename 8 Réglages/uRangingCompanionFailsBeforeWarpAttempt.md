@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "recherche de distance + compagnon + échec + avant + téléportation + « attempt »"
+role: "Compagnons, échec avant voyage, essais : portée"
 valeur: "10"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+7FCDBC8"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-recherche de distance + compagnon + échec + avant + téléportation + « attempt »
+Compagnons, échec avant voyage, essais : portée
 
 - Nom complet : `uRangingCompanionFailsBeforeWarpAttempt`
 - Valeur dans le jeu : **10**

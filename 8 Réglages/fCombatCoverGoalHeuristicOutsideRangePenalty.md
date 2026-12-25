@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + couverture + but + estimation + dehors + portée + pénalité"
+role: "Combat des PNJ, à couvert, destination, estimation, en extérieur : pénalité de portée"
 valeur: "1024"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8005120"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + couverture + but + estimation + dehors + portée + pénalité
+Combat des PNJ, à couvert, destination, estimation, en extérieur : pénalité de portée
 
 - Nom complet : `fCombatCoverGoalHeuristicOutsideRangePenalty`
 - Valeur dans le jeu : **1024**

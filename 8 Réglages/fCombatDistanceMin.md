@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + distance + minimum"
+role: "Combat des PNJ : distance minimum"
 valeur: "400"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8012ED0"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + distance + minimum
+Combat des PNJ : distance minimum
 
 - Nom complet : `fCombatDistanceMin`
 - Valeur dans le jeu : **400**

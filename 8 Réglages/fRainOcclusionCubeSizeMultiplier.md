@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Affichage : pluie + objet caché + « cube » + taille + multiplicateur"
+role: "Affichage, pluie, masquage, images de reflet : multiplicateur de taille"
 valeur: "1.25"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+816F318"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Affichage : pluie + objet caché + « cube » + taille + multiplicateur
+Affichage, pluie, masquage, images de reflet : multiplicateur de taille
 
 - Nom complet : `fRainOcclusionCubeSizeMultiplier:Display`
 - Valeur dans le jeu : **1.25**

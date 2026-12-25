@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Météo : ciel + fixe + fondu + début"
+role: "Météo, début : atténuation immobile du ciel"
 valeur: "20000"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFA2B0"
@@ -11,7 +11,7 @@ categorie: "Monde et météo"
 
 Système : [[Monde et lieux]] · Catégorie : [[Réglages - Monde et météo]]
 
-Météo : ciel + fixe + fondu + début
+Météo, début : atténuation immobile du ciel
 
 - Nom complet : `fSkyStaticFadeStart:Weather`
 - Valeur dans le jeu : **20000**

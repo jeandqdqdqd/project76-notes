@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Caméra : selfie + mode + portée"
+role: "Caméra, mode photo : portée de mode"
 valeur: "500"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8035CD0"
@@ -11,7 +11,7 @@ categorie: "Caméra"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Caméra]]
 
-Caméra : selfie + mode + portée
+Caméra, mode photo : portée de mode
 
 - Nom complet : `fSelfieModeRange:Camera`
 - Valeur dans le jeu : **500**

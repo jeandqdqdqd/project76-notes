@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + couverture + but + estimation + dehors + portée + multiplicateur"
+role: "Combat des PNJ, à couvert, destination, estimation, en extérieur : multiplicateur de portée"
 valeur: "2"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8005100"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + couverture + but + estimation + dehors + portée + multiplicateur
+Combat des PNJ, à couvert, destination, estimation, en extérieur : multiplicateur de portée
 
 - Nom complet : `fCombatCoverGoalHeuristicOutsideRangeMult`
 - Valeur dans le jeu : **2**

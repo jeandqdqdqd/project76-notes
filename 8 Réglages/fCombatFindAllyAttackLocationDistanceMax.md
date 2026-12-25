@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + trouver + allié + attaque + lieu + distance + maximum"
+role: "Combat des PNJ, recherche, alliés, attaque : distance maximum du lieu"
 valeur: "4096"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8008240"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + trouver + allié + attaque + lieu + distance + maximum
+Combat des PNJ, recherche, alliés, attaque : distance maximum du lieu
 
 - Nom complet : `fCombatFindAllyAttackLocationDistanceMax`
 - Valeur dans le jeu : **4096**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Commandes : manette + regard + maximum + rotation + souplesse"
+role: "Commandes, manette, regard : effet ressort maximum de rotation"
 valeur: "20"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8060000"
@@ -11,7 +11,7 @@ categorie: "Commandes"
 
 Système : [[Joueur]] · Catégorie : [[Réglages - Commandes]]
 
-Commandes : manette + regard + maximum + rotation + souplesse
+Commandes, manette, regard : effet ressort maximum de rotation
 
 - Nom complet : `fGamepadLookMaxRotationSpring:Controls`
 - Valeur dans le jeu : **20**

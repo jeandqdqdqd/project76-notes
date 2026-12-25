@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "joueur + proche + mort + état envoyé au réseau + fondu + sortie + temps"
+role: "Joueur, de près, mort, états envoyés par le réseau : durée de disparition progressive"
 valeur: "8"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8018970"
@@ -11,7 +11,7 @@ categorie: "Joueur"
 
 Système : [[Joueur]] · Catégorie : [[Réglages - Joueur]]
 
-joueur + proche + mort + état envoyé au réseau + fondu + sortie + temps
+Joueur, de près, mort, états envoyés par le réseau : durée de disparition progressive
 
 - Nom complet : `fPlayerNearDeathSnapshotFadeOutTime`
 - Valeur dans le jeu : **8**

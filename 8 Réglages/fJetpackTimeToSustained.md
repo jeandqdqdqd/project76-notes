@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "jetpack + temps + vers + « sustained »"
+role: "Durée continue du jetpack"
 valeur: "0.15"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FDA1C8"
@@ -11,7 +11,7 @@ categorie: "Autres"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Autres]]
 
-jetpack + temps + vers + « sustained »
+Durée continue du jetpack
 
 - Nom complet : `fJetpackTimeToSustained`
 - Valeur dans le jeu : **0.15**

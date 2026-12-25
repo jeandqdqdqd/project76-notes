@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Caméra : caméra + collision + « rig » + souplesse"
+role: "Caméra, collisions : effet ressort de « Rig »"
 valeur: "30"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80332D0"
@@ -11,7 +11,7 @@ categorie: "Caméra"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Caméra]]
 
-Caméra : caméra + collision + « rig » + souplesse
+Caméra, collisions : effet ressort de « Rig »
 
 - Nom complet : `fCameraCollisionRigSpring:Camera`
 - Valeur dans le jeu : **30**

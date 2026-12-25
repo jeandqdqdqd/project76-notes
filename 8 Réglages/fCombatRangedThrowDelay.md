@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + à distance + lancer + délai"
+role: "Combat des PNJ, à distance : délai de lancer"
 valeur: "5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8002520"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + à distance + lancer + délai
+Combat des PNJ, à distance : délai de lancer
 
 - Nom complet : `fCombatRangedThrowDelay`
 - Valeur dans le jeu : **5**

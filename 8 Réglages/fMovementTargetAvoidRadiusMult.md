@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "mouvement + cible + éviter + rayon + multiplicateur"
+role: "Déplacement, cible, esquive : multiplicateur de rayon"
 valeur: "1.25"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+800F350"
@@ -11,7 +11,7 @@ categorie: "Déplacement des PNJ"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - Déplacement des PNJ]]
 
-mouvement + cible + éviter + rayon + multiplicateur
+Déplacement, cible, esquive : multiplicateur de rayon
 
 - Nom complet : `fMovementTargetAvoidRadiusMult`
 - Valeur dans le jeu : **1.25**

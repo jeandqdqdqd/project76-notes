@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "physique + dégâts + vitesse + base"
+role: "Physique : vitesse de base de dégâts"
 valeur: "1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8011DF0"
@@ -11,7 +11,7 @@ categorie: "Armure et dégâts"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armure et dégâts]]
 
-physique + dégâts + vitesse + base
+Physique : vitesse de base de dégâts
 
 - Nom complet : `fPhysicsDamageSpeedBase`
 - Valeur dans le jeu : **1**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + charge/ruée + « resolve » + « contact » + minimum + « sample » + temps"
+role: "Combat des PNJ, charge, mise à jour, contact : durée minimum d'échantillons"
 valeur: "0.25"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8004880"
@@ -11,7 +11,7 @@ categorie: "Combat"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Combat]]
 
-combat + charge/ruée + « resolve » + « contact » + minimum + « sample » + temps
+Combat des PNJ, charge, mise à jour, contact : durée minimum d'échantillons
 
 - Nom complet : `fCombatChargingResolveContactMinSampleTime`
 - Valeur dans le jeu : **0.25**

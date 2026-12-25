@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "crime + vol + « dont » + « care » + valeur"
+role: "Crimes : valeur du vol sans « Care »"
 valeur: "0"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+7FFBA68"
@@ -11,7 +11,7 @@ categorie: "Crimes et relations"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - Crimes et relations]]
 
-crime + vol + « dont » + « care » + valeur
+Crimes : valeur du vol sans « Care »
 
 - Nom complet : `iCrimeStealDontCareValue`
 - Valeur dans le jeu : **0**

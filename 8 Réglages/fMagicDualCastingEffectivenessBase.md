@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "magie/effets + double + lancer + « effectiveness » + base"
+role: "Effets magiques, lancement double : efficacité de base"
 valeur: "2.2"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+801E198"
@@ -11,7 +11,7 @@ categorie: "Magie, chimie et effets"
 
 Système : [[Perks, magie et effets]] · Catégorie : [[Réglages - Magie, chimie et effets]]
 
-magie/effets + double + lancer + « effectiveness » + base
+Effets magiques, lancement double : efficacité de base
 
 - Nom complet : `fMagicDualCastingEffectivenessBase`
 - Valeur dans le jeu : **2.2**

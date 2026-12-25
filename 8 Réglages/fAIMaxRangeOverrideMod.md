@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "IA + maximum + portée + remplacer + modification"
+role: "PNJ, portée : correction maximum de remplacement"
 valeur: "2"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFCA68"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-IA + maximum + portée + remplacer + modification
+PNJ, portée : correction maximum de remplacement
 
 - Nom complet : `fAIMaxRangeOverrideMod`
 - Valeur dans le jeu : **2**

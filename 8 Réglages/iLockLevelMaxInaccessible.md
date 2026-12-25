@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "verrouillage/serrure + niveau + maximum + « inaccessible »"
+role: "Hors d'atteinte : niveau maximum de verrouillage"
 valeur: "254"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+7FD3358"
@@ -11,7 +11,7 @@ categorie: "Joueur"
 
 Système : [[Joueur]] · Catégorie : [[Réglages - Joueur]]
 
-verrouillage/serrure + niveau + maximum + « inaccessible »
+Hors d'atteinte : niveau maximum de verrouillage
 
 - Nom complet : `iLockLevelMaxInaccessible`
 - Valeur dans le jeu : **254**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + cible + choix + score + dernier + connu + temps"
+role: "Combat des PNJ, choix de la cible : durée la dernière fois déjà vue de note"
 valeur: "-1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+800BD80"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + cible + choix + score + dernier + connu + temps
+Combat des PNJ, choix de la cible : durée la dernière fois déjà vue de note
 
 - Nom complet : `fCombatTargetSelectorScoreLastKnownTime`
 - Valeur dans le jeu : **-1**

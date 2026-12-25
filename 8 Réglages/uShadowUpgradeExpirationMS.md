@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Affichage : ombre + « upgrade » + expiration + millisecondes"
+role: "Affichage, ombres : délai avant abandon d'amélioration, en millisecondes"
 valeur: "5000"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+8172CF0"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Affichage : ombre + « upgrade » + expiration + millisecondes
+Affichage, ombres : délai avant abandon d'amélioration, en millisecondes
 
 - Nom complet : `uShadowUpgradeExpirationMS:Display`
 - Valeur dans le jeu : **5000**

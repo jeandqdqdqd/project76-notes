@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + déplacement + préféré + zone + coût + multiplicateur"
+role: "Combat des PNJ, chemin, zone voulue : multiplicateur de prix"
 valeur: "0.5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+800A620"
@@ -11,7 +11,7 @@ categorie: "Combat"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Combat]]
 
-combat + déplacement + préféré + zone + coût + multiplicateur
+Combat des PNJ, chemin, zone voulue : multiplicateur de prix
 
 - Nom complet : `fCombatPathingPreferredAreaCostMult`
 - Valeur dans le jeu : **0.5**

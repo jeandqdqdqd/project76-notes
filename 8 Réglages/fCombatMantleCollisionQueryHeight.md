@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + escalade + collision + requête + hauteur"
+role: "Combat des PNJ, escalade, collisions : hauteur de vérification"
 valeur: "96"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8005280"
@@ -11,7 +11,7 @@ categorie: "Combat"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Combat]]
 
-combat + escalade + collision + requête + hauteur
+Combat des PNJ, escalade, collisions : hauteur de vérification
 
 - Nom complet : `fCombatMantleCollisionQueryHeight`
 - Valeur dans le jeu : **96**

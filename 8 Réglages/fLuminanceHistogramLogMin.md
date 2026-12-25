@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Affichage : luminosité + « histogram » + journal + minimum"
+role: "Affichage, mesure de luminosité, journal technique : luminosité minimum"
 valeur: "-16"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+81727A8"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Affichage : luminosité + « histogram » + journal + minimum
+Affichage, mesure de luminosité, journal technique : luminosité minimum
 
 - Nom complet : `fLuminanceHistogramLogMin:Display`
 - Valeur dans le jeu : **-16**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "maximum + annonce à l'écran + « dependancy » + délai + temps + millisecondes"
+role: "Grandes annonces, « Dependancy » : durée maximum de délai, en millisecondes"
 valeur: "6000"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+8044CE0"
@@ -11,7 +11,7 @@ categorie: "Autres"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Autres]]
 
-maximum + annonce à l'écran + « dependancy » + délai + temps + millisecondes
+Grandes annonces, « Dependancy » : durée maximum de délai, en millisecondes
 
 - Nom complet : `uMaxFanfareDependancyDelayTimeMS`
 - Valeur dans le jeu : **6000**

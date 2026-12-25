@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Commandes : requis + manette + « id »"
+role: "Commandes : identifiant de la manette nécessaire"
 valeur: "-1"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+80FE8F8"
@@ -11,7 +11,7 @@ categorie: "Commandes"
 
 Système : [[Joueur]] · Catégorie : [[Réglages - Commandes]]
 
-Commandes : requis + manette + « id »
+Commandes : identifiant de la manette nécessaire
 
 - Nom complet : `iRequiredControllerID:Controls`
 - Valeur dans le jeu : **-1**

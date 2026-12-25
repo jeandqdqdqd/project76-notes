@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Général : grille + vers + chargement"
+role: "Général : la grille avant chargement"
 valeur: "5"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+7FDAA90"
@@ -11,7 +11,7 @@ categorie: "Technique et tests"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Technique et tests]]
 
-Général : grille + vers + chargement
+Général : la grille avant chargement
 
 - Nom complet : `uGridsToLoad:General`
 - Valeur dans le jeu : **5**

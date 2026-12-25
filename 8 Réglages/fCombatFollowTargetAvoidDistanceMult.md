@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + suivre + cible + éviter + distance + multiplicateur"
+role: "Combat des PNJ, suivre la cible, esquive : multiplicateur de distance"
 valeur: "1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+800A980"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + suivre + cible + éviter + distance + multiplicateur
+Combat des PNJ, suivre la cible, esquive : multiplicateur de distance
 
 - Nom complet : `fCombatFollowTargetAvoidDistanceMult`
 - Valeur dans le jeu : **1**

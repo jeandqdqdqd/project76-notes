@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Babylon (mode de jeu) + tempête + mur + shader graphique + vitesse"
+role: "Nuclear Winter, tempête : vitesse des shaders"
 valeur: "0.1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80287C0"
@@ -11,7 +11,7 @@ categorie: "Modes de jeu"
 
 Système : [[Événements et modes de jeu]] · Catégorie : [[Réglages - Modes de jeu]]
 
-Babylon (mode de jeu) + tempête + mur + shader graphique + vitesse
+Nuclear Winter, tempête : vitesse des shaders
 
 - Nom complet : `fBabylonStormWallShaderSpeed`
 - Valeur dans le jeu : **0.1**

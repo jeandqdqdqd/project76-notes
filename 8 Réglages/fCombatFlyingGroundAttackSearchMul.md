@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + en vol + sol + attaque + recherche + « mul »"
+role: "Combat des PNJ, en vol, sol, attaque : multiplicateur de recherche"
 valeur: "3"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8007120"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + en vol + sol + attaque + recherche + « mul »
+Combat des PNJ, en vol, sol, attaque : multiplicateur de recherche
 
 - Nom complet : `fCombatFlyingGroundAttackSearchMul`
 - Valeur dans le jeu : **3**

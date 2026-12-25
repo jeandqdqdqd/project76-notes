@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Général : « story » + gestionnaire + journal + événement"
+role: "Général, histoire, gestion, journal technique : les événements"
 valeur: "-1"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+8032BB0"
@@ -11,7 +11,7 @@ categorie: "Technique et tests"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Technique et tests]]
 
-Général : « story » + gestionnaire + journal + événement
+Général, histoire, gestion, journal technique : les événements
 
 - Nom complet : `iStoryManagerLoggingEvent:General`
 - Valeur dans le jeu : **-1**

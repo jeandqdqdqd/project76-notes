@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Dialogue : dialogue + caméra + « sway » + « scalar » + X"
+role: "Dialogues, caméra : échelle de balancement, axe X"
 valeur: "0"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8035AA8"
@@ -11,7 +11,7 @@ categorie: "Dialogues et quêtes"
 
 Système : [[Quêtes et dialogues]] · Catégorie : [[Réglages - Dialogues et quêtes]]
 
-Dialogue : dialogue + caméra + « sway » + « scalar » + X
+Dialogues, caméra : échelle de balancement, axe X
 
 - Nom complet : `fDialogueCameraSwayScalarX:Dialogue`
 - Valeur dans le jeu : **0**

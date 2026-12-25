@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + charge/ruée + pas/étape + distance + multiplicateur"
+role: "Combat des PNJ, charge, étape : multiplicateur de distance"
 valeur: "0.66"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8004460"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + charge/ruée + pas/étape + distance + multiplicateur
+Combat des PNJ, charge, étape : multiplicateur de distance
 
 - Nom complet : `fCombatChargingStepDistanceMult`
 - Valeur dans le jeu : **0.66**

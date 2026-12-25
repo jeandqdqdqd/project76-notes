@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "recherche de distance + cible + dans + caméra + « frustum » + H + échelle + « sc »"
+role: "Portée, cible dans la caméra, « SC » : échelle de la zone vue par la caméra (H)"
 valeur: "2.5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FCDB28"
@@ -11,7 +11,7 @@ categorie: "Caméra"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Caméra]]
 
-recherche de distance + cible + dans + caméra + « frustum » + H + échelle + « sc »
+Portée, cible dans la caméra, « SC » : échelle de la zone vue par la caméra (H)
 
 - Nom complet : `fRangingTargetInCameraFrustumHScaleSC`
 - Valeur dans le jeu : **2.5**

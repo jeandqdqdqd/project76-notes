@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Général : joueur + vol + monture + cellule du monde + mise à jour + personnalisé + grille + centre + vitesse"
+role: "Général, joueur, vol, monture, cellules (zones du monde), mise à jour, grille personnalisée : vitesse du centre"
 valeur: "600"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+805D988"
@@ -11,7 +11,7 @@ categorie: "Joueur"
 
 Système : [[Joueur]] · Catégorie : [[Réglages - Joueur]]
 
-Général : joueur + vol + monture + cellule du monde + mise à jour + personnalisé + grille + centre + vitesse
+Général, joueur, vol, monture, cellules (zones du monde), mise à jour, grille personnalisée : vitesse du centre
 
 - Nom complet : `fPlayerFlyMountCellUpdateCustomGridCenterSpeed:General`
 - Valeur dans le jeu : **600**

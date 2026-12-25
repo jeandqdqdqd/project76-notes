@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Interface : inventaire + 3 + D + objet + écran + position + X"
+role: "Interface, inventaire, objets : position de l'écran, axe X (n° 3) (D)"
 valeur: "0.5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8067778"
@@ -11,7 +11,7 @@ categorie: "Interface et Pip-Boy"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Réglages - Interface et Pip-Boy]]
 
-Interface : inventaire + 3 + D + objet + écran + position + X
+Interface, inventaire, objets : position de l'écran, axe X (n° 3) (D)
 
 - Nom complet : `fInventory3DItemScreenPosX:Interface`
 - Valeur dans le jeu : **0.5**

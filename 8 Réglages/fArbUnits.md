@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "« arb » + « units »"
+role: "« Arb », en unités du jeu"
 valeur: "100"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80213C0"
@@ -11,7 +11,7 @@ categorie: "Autres"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Autres]]
 
-« arb » + « units »
+« Arb », en unités du jeu
 
 - Nom complet : `fArbUnits`
 - Valeur dans le jeu : **100**

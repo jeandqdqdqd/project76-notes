@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Éclairage (test) : ciel + « cubemap » + maximum + visibilité"
+role: "Éclairage (test), ciel, images de reflet : visibilité maximum"
 valeur: "1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+816E638"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Éclairage (test) : ciel + « cubemap » + maximum + visibilité
+Éclairage (test), ciel, images de reflet : visibilité maximum
 
 - Nom complet : `fSkyCubemapMaxVisibility:EnlightenDebug`
 - Valeur dans le jeu : **1**

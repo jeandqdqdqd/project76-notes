@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "discrétion + grand + personnage + distance + multiplicateur"
+role: "Discrétion, personnages grands : multiplicateur de distance"
 valeur: "1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFB168"
@@ -11,7 +11,7 @@ categorie: "Discrétion et détection"
 
 Système : [[Discrétion]] · Catégorie : [[Réglages - Discrétion et détection]]
 
-discrétion + grand + personnage + distance + multiplicateur
+Discrétion, personnages grands : multiplicateur de distance
 
 - Nom complet : `fSneakLargeActorDistanceMult`
 - Valeur dans le jeu : **1**

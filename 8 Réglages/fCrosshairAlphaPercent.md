@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Interface : « crosshair » + transparence + pourcentage"
+role: "Interface : opacité de l'affichage en jeu, en pourcentage"
 valeur: "100"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8044018"
@@ -11,7 +11,7 @@ categorie: "Interface et Pip-Boy"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Réglages - Interface et Pip-Boy]]
 
-Interface : « crosshair » + transparence + pourcentage
+Interface : opacité de l'affichage en jeu, en pourcentage
 
 - Nom complet : `fCrosshairAlphaPercent:Interface`
 - Valeur dans le jeu : **100**

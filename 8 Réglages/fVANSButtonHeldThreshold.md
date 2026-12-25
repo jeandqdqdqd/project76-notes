@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "« vans » + bouton + « held » + seuil"
+role: "« VANS », touches : seuil de maintien"
 valeur: "0.85"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+801E058"
@@ -11,7 +11,7 @@ categorie: "Autres"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Autres]]
 
-« vans » + bouton + « held » + seuil
+« VANS », touches : seuil de maintien
 
 - Nom complet : `fVANSButtonHeldThreshold`
 - Valeur dans le jeu : **0.85**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + couverture + actif + portée + décalage + maximum"
+role: "Combat des PNJ, à couvert, activation : décalage maximum de portée"
 valeur: "2048"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8005400"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + couverture + actif + portée + décalage + maximum
+Combat des PNJ, à couvert, activation : décalage maximum de portée
 
 - Nom complet : `fCombatCoverActiveRangeOffsetMax`
 - Valeur dans le jeu : **2048**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Combat : coup reçu/donné + effet + seuil + modification"
+role: "Combat, impact, effets : correction de seuil"
 valeur: "0.04"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+805C460"
@@ -11,7 +11,7 @@ categorie: "Combat"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Combat]]
 
-Combat : coup reçu/donné + effet + seuil + modification
+Combat, impact, effets : correction de seuil
 
 - Nom complet : `fHitEffectThresholdMod:Combat`
 - Valeur dans le jeu : **0.04**

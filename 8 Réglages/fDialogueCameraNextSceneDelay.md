@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Dialogue : dialogue + caméra + « next » + scène + délai"
+role: "Dialogues, caméra : délai des scènes suivants"
 valeur: "0.75"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8035668"
@@ -11,7 +11,7 @@ categorie: "Dialogues et quêtes"
 
 Système : [[Quêtes et dialogues]] · Catégorie : [[Réglages - Dialogues et quêtes]]
 
-Dialogue : dialogue + caméra + « next » + scène + délai
+Dialogues, caméra : délai des scènes suivants
 
 - Nom complet : `fDialogueCameraNextSceneDelay:Dialogue`
 - Valeur dans le jeu : **0.75**

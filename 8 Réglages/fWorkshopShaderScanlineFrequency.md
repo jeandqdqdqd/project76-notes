@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Atelier : atelier + shader graphique + « scanline » + fréquence"
+role: "Atelier, shaders : rythme de balayage"
 valeur: "180"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FDF3F8"
@@ -11,7 +11,7 @@ categorie: "Atelier et CAMP"
 
 Système : [[CAMP et atelier]] · Catégorie : [[Réglages - Atelier et CAMP]]
 
-Atelier : atelier + shader graphique + « scanline » + fréquence
+Atelier, shaders : rythme de balayage
 
 - Nom complet : `fWorkshopShaderScanlineFrequency:Workshop`
 - Valeur dans le jeu : **180**

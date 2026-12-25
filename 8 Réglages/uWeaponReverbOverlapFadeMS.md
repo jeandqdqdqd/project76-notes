@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Son : arme + « reverb » + chevauchement + fondu + millisecondes"
+role: "Son, armes, écho : atténuation de chevauchement, en millisecondes"
 valeur: "500"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+8036E08"
@@ -11,7 +11,7 @@ categorie: "Son et voix"
 
 Système : [[Son et voix]] · Catégorie : [[Réglages - Son et voix]]
 
-Son : arme + « reverb » + chevauchement + fondu + millisecondes
+Son, armes, écho : atténuation de chevauchement, en millisecondes
 
 - Nom complet : `uWeaponReverbOverlapFadeMS:Audio`
 - Valeur dans le jeu : **500**

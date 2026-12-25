@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "IA + « stayon » + script + « headtrack »"
+role: "PNJ, « Stayon », scripts : le regard qui suit une cible"
 valeur: "20"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFEBC8"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-IA + « stayon » + script + « headtrack »
+PNJ, « Stayon », scripts : le regard qui suit une cible
 
 - Nom complet : `fAIStayonScriptHeadtrack`
 - Valeur dans le jeu : **20**

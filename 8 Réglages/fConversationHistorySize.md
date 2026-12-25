@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Affichage : conversation + historique + taille"
+role: "Affichage, dialogues : taille de l'historique"
 valeur: "4"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80407F8"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Affichage : conversation + historique + taille
+Affichage, dialogues : taille de l'historique
 
 - Nom complet : `fConversationHistorySize:Display`
 - Valeur dans le jeu : **4**

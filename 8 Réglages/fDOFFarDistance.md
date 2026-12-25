@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Affichage : flou d'arrière-plan + loin + distance"
+role: "Affichage, flou de profondeur : distance de loin"
 valeur: "15000"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8172DC0"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Affichage : flou d'arrière-plan + loin + distance
+Affichage, flou de profondeur : distance de loin
 
 - Nom complet : `fDOFFarDistance:Display`
 - Valeur dans le jeu : **15000**

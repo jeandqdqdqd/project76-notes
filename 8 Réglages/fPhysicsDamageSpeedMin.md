@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "physique + dégâts + vitesse + minimum"
+role: "Physique : vitesse minimum de dégâts"
 valeur: "500"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8011E30"
@@ -11,7 +11,7 @@ categorie: "Armure et dégâts"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armure et dégâts]]
 
-physique + dégâts + vitesse + minimum
+Physique : vitesse minimum de dégâts
 
 - Nom complet : `fPhysicsDamageSpeedMin`
 - Valeur dans le jeu : **500**

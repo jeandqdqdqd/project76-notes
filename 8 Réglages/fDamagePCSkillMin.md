@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "dégâts + joueur + compétence + minimum"
+role: "PC, compétences : dégâts minimum"
 valeur: "1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8012590"
@@ -11,7 +11,7 @@ categorie: "Armure et dégâts"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armure et dégâts]]
 
-dégâts + joueur + compétence + minimum
+PC, compétences : dégâts minimum
 
 - Nom complet : `fDamagePCSkillMin`
 - Valeur dans le jeu : **1**

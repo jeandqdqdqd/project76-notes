@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Interface : manette + curseur + souris + remplacer"
+role: "Interface, manette, curseur, souris : remplacement"
 valeur: "1"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+81327D0"
@@ -11,7 +11,7 @@ categorie: "Interface et Pip-Boy"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Réglages - Interface et Pip-Boy]]
 
-Interface : manette + curseur + souris + remplacer
+Interface, manette, curseur, souris : remplacement
 
 - Nom complet : `iGamepadCursorMouseOverride:Interface`
 - Valeur dans le jeu : **1**

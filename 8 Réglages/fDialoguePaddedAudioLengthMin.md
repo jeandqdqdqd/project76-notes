@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "dialogue + « padded » + son + longueur + minimum"
+role: "Dialogues, marge : longueur minimum du son"
 valeur: "2.5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8019D70"
@@ -11,7 +11,7 @@ categorie: "Dialogues et quêtes"
 
 Système : [[Quêtes et dialogues]] · Catégorie : [[Réglages - Dialogues et quêtes]]
 
-dialogue + « padded » + son + longueur + minimum
+Dialogues, marge : longueur minimum du son
 
 - Nom complet : `fDialoguePaddedAudioLengthMin`
 - Valeur dans le jeu : **2.5**

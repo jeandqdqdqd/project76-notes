@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + menace + projectile + maximum + distance"
+role: "Combat des PNJ, danger : distance maximum des projectiles"
 valeur: "8192"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80091C0"
@@ -11,7 +11,7 @@ categorie: "Armes"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armes]]
 
-combat + menace + projectile + maximum + distance
+Combat des PNJ, danger : distance maximum des projectiles
 
 - Nom complet : `fCombatThreatProjectileMaxDistance`
 - Valeur dans le jeu : **8192**

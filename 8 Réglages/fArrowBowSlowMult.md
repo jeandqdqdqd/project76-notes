@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "flèche + arc + lent + multiplicateur"
+role: "Arc et flèches : multiplicateur lent des flèches"
 valeur: "0.5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8012B50"
@@ -11,7 +11,7 @@ categorie: "Armes"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armes]]
 
-flèche + arc + lent + multiplicateur
+Arc et flèches : multiplicateur lent des flèches
 
 - Nom complet : `fArrowBowSlowMult`
 - Valeur dans le jeu : **0.5**

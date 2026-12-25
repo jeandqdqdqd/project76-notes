@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Affichage : Pip-Boy + cible + largeur"
+role: "Affichage, Pip-Boy : largeur de la cible"
 valeur: "876"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+8170460"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Affichage : Pip-Boy + cible + largeur
+Affichage, Pip-Boy : largeur de la cible
 
 - Nom complet : `uPipboyTargetWidth:Display`
 - Valeur dans le jeu : **876**

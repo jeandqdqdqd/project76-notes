@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Pip-Boy : « pa » + effet + couleur + B"
+role: "Pip-Boy, armure assistée : couleur des effets, part de bleu"
 valeur: "0.41"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+81716D0"
@@ -11,7 +11,7 @@ categorie: "Interface et Pip-Boy"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Réglages - Interface et Pip-Boy]]
 
-Pip-Boy : « pa » + effet + couleur + B
+Pip-Boy, armure assistée : couleur des effets, part de bleu
 
 - Nom complet : `fPAEffectColorB:Pipboy`
 - Valeur dans le jeu : **0.41**

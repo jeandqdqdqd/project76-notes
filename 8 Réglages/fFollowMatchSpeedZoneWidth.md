@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "suivre + partie + vitesse + zone + largeur"
+role: "Suivi, partie, vitesse : largeur de la zone"
 valeur: "128"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFE708"
@@ -11,7 +11,7 @@ categorie: "Joueur"
 
 Système : [[Joueur]] · Catégorie : [[Réglages - Joueur]]
 
-suivre + partie + vitesse + zone + largeur
+Suivi, partie, vitesse : largeur de la zone
 
 - Nom complet : `fFollowMatchSpeedZoneWidth`
 - Valeur dans le jeu : **128**

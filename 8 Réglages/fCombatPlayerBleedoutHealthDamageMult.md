@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + joueur + agonie + vie + dégâts + multiplicateur"
+role: "Combat des PNJ, joueur, état à terre, vie : multiplicateur de dégâts"
 valeur: "1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80132D0"
@@ -11,7 +11,7 @@ categorie: "Combat"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Combat]]
 
-combat + joueur + agonie + vie + dégâts + multiplicateur
+Combat des PNJ, joueur, état à terre, vie : multiplicateur de dégâts
 
 - Nom complet : `fCombatPlayerBleedoutHealthDamageMult`
 - Valeur dans le jeu : **1**

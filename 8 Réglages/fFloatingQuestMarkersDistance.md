@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Jeu : flottant + quête + marqueurs + distance"
+role: "Jeu : distance des repères de quête"
 valeur: "100"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8042D90"
@@ -11,7 +11,7 @@ categorie: "Dialogues et quêtes"
 
 Système : [[Quêtes et dialogues]] · Catégorie : [[Réglages - Dialogues et quêtes]]
 
-Jeu : flottant + quête + marqueurs + distance
+Jeu : distance des repères de quête
 
 - Nom complet : `fFloatingQuestMarkersDistance:GamePlay`
 - Valeur dans le jeu : **100**

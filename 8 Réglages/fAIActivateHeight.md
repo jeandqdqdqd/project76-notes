@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "IA + activer + hauteur"
+role: "PNJ : hauteur d'activation"
 valeur: "200"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFC7C8"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-IA + activer + hauteur
+PNJ : hauteur d'activation
 
 - Nom complet : `fAIActivateHeight`
 - Valeur dans le jeu : **200**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Caméra : « advanced » + libre + caméra + sphère + taille"
+role: "Caméra, libre avancé : taille de la sphère"
 valeur: "50"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8065C70"
@@ -11,7 +11,7 @@ categorie: "Caméra"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Caméra]]
 
-Caméra : « advanced » + libre + caméra + sphère + taille
+Caméra, libre avancé : taille de la sphère
 
 - Nom complet : `fAdvancedFreeCameraSphereSize:Camera`
 - Valeur dans le jeu : **50**

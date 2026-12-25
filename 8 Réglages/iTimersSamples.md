@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Scripts : minuteur + échantillons"
+role: "Scripts, échantillons : minuteur"
 valeur: "100"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+803D440"
@@ -11,7 +11,7 @@ categorie: "Technique et tests"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Technique et tests]]
 
-Scripts : minuteur + échantillons
+Scripts, échantillons : minuteur
 
 - Nom complet : `iTimersSamples:PAPYRUS`
 - Valeur dans le jeu : **100**

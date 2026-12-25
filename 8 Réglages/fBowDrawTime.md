@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "arc + affichage/dégainer + temps"
+role: "Arc et flèches : arme sortie"
 valeur: "1.6667"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8012B70"
@@ -11,7 +11,7 @@ categorie: "Armes"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armes]]
 
-arc + affichage/dégainer + temps
+Arc et flèches : arme sortie
 
 - Nom complet : `fBowDrawTime`
 - Valeur dans le jeu : **1.6667**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "œil + minimum + temps + actif/sur + mouvement des yeux + avant + transition"
+role: "Yeux : durée minimum sur petits mouvements des yeux avant transition"
 valeur: "0.6"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+802B8D0"
@@ -11,7 +11,7 @@ categorie: "Autres"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Autres]]
 
-œil + minimum + temps + actif/sur + mouvement des yeux + avant + transition
+Yeux : durée minimum sur petits mouvements des yeux avant transition
 
 - Nom complet : `fEyeMinTimeOnSaccadeBeforeTransition`
 - Valeur dans le jeu : **0.6**

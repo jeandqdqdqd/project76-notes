@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Général : « preattached » + détacher + « countdown »"
+role: "Général, « Preattached » : minuteur de séparation"
 valeur: "1800"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+7FDA8A8"
@@ -11,7 +11,7 @@ categorie: "Technique et tests"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Technique et tests]]
 
-Général : « preattached » + détacher + « countdown »
+Général, « Preattached » : minuteur de séparation
 
 - Nom complet : `uPreattachedDetachCountdown:General`
 - Valeur dans le jeu : **1800**

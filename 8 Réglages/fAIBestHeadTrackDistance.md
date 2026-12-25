@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "IA + « best » + tête + suivi + distance"
+role: "PNJ, regard qui suit une cible meilleur : distance"
 valeur: "500"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFD068"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-IA + « best » + tête + suivi + distance
+PNJ, regard qui suit une cible meilleur : distance
 
 - Nom complet : `fAIBestHeadTrackDistance`
 - Valeur dans le jeu : **500**

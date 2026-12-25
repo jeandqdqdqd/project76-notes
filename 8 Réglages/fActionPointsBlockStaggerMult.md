@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "points d'action + blocage + déséquilibre + multiplicateur"
+role: "Points d'action (PA), parade : multiplicateur de déséquilibre"
 valeur: "0"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80131F0"
@@ -11,7 +11,7 @@ categorie: "Joueur"
 
 Système : [[Joueur]] · Catégorie : [[Réglages - Joueur]]
 
-points d'action + blocage + déséquilibre + multiplicateur
+Points d'action (PA), parade : multiplicateur de déséquilibre
 
 - Nom complet : `fActionPointsBlockStaggerMult`
 - Valeur dans le jeu : **0**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + musique + mise à jour + temps"
+role: "Musique de combat : durée de mise à jour"
 valeur: "1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+800FD70"
@@ -11,7 +11,7 @@ categorie: "Combat"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Combat]]
 
-combat + musique + mise à jour + temps
+Musique de combat : durée de mise à jour
 
 - Nom complet : `fCombatMusicUpdateTime`
 - Valeur dans le jeu : **1**

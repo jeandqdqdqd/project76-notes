@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Éclairage : externe + « emittance » + mise à jour + seuil + jeu + temps"
+role: "Éclairage, lueur externe, heure du jeu : seuil de mise à jour"
 valeur: "180"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+816E538"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Éclairage : externe + « emittance » + mise à jour + seuil + jeu + temps
+Éclairage, lueur externe, heure du jeu : seuil de mise à jour
 
 - Nom complet : `uExternalEmittanceUpdateThresholdGameTime:Enlighten`
 - Valeur dans le jeu : **180**

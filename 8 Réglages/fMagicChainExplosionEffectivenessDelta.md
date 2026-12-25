@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "magie/effets + « chain » + explosion + « effectiveness » + écart"
+role: "Effets magiques, série, explosions : écart d'efficacité"
 valeur: "0.35"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+801D3F8"
@@ -11,7 +11,7 @@ categorie: "Armes"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armes]]
 
-magie/effets + « chain » + explosion + « effectiveness » + écart
+Effets magiques, série, explosions : écart d'efficacité
 
 - Nom complet : `fMagicChainExplosionEffectivenessDelta`
 - Valeur dans le jeu : **0.35**

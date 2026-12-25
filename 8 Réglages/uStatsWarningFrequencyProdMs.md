@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Scripts : statistiques + avertissement + fréquence + « prod » + millisecondes"
+role: "Scripts, statistiques, « Prod » : rythme d'alerte, en millisecondes"
 valeur: "60000"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+806AC38"
@@ -11,7 +11,7 @@ categorie: "Technique et tests"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Technique et tests]]
 
-Scripts : statistiques + avertissement + fréquence + « prod » + millisecondes
+Scripts, statistiques, « Prod » : rythme d'alerte, en millisecondes
 
 - Nom complet : `uStatsWarningFrequencyProdMs:Papyrus`
 - Valeur dans le jeu : **60000**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "discrétion + équipé + poids + base"
+role: "Discrétion : poids de base d'équipement"
 valeur: "12"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFAD28"
@@ -11,7 +11,7 @@ categorie: "Discrétion et détection"
 
 Système : [[Discrétion]] · Catégorie : [[Réglages - Discrétion et détection]]
 
-discrétion + équipé + poids + base
+Discrétion : poids de base d'équipement
 
 - Nom complet : `fSneakEquippedWeightBase`
 - Valeur dans le jeu : **12**

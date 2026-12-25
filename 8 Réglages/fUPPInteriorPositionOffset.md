@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "UserPlacedPackin : « upp » + intérieur + position + décalage"
+role: "Constructions prêtes à poser, en intérieur : décalage de position"
 valeur: "4"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FD9EA8"
@@ -11,7 +11,7 @@ categorie: "Atelier et CAMP"
 
 Système : [[CAMP et atelier]] · Catégorie : [[Réglages - Atelier et CAMP]]
 
-UserPlacedPackin : « upp » + intérieur + position + décalage
+Constructions prêtes à poser, en intérieur : décalage de position
 
 - Nom complet : `fUPPInteriorPositionOffset:UserPlacedPackin`
 - Valeur dans le jeu : **4**

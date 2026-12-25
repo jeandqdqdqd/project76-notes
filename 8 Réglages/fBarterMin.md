@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "« barter » + minimum"
+role: "Le commerce minimum"
 valeur: "2"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFC428"
@@ -11,7 +11,7 @@ categorie: "Fabrication et objets"
 
 Système : [[Inventaire et objets]] · Catégorie : [[Réglages - Fabrication et objets]]
 
-« barter » + minimum
+Le commerce minimum
 
 - Nom complet : `fBarterMin`
 - Valeur dans le jeu : **2**

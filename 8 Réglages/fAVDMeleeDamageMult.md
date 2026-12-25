@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "valeur du personnage + corps à corps + dégâts + multiplicateur"
+role: "Statistiques calculées, au corps à corps : multiplicateur de dégâts"
 valeur: "0.05"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFF058"
@@ -11,7 +11,7 @@ categorie: "Armure et dégâts"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armure et dégâts]]
 
-valeur du personnage + corps à corps + dégâts + multiplicateur
+Statistiques calculées, au corps à corps : multiplicateur de dégâts
 
 - Nom complet : `fAVDMeleeDamageMult`
 - Valeur dans le jeu : **0.05**

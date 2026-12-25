@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Affichage : écran + tir + indice"
+role: "Affichage : numéro des captures d'écran"
 valeur: "0"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+805B298"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Affichage : écran + tir + indice
+Affichage : numéro des captures d'écran
 
 - Nom complet : `iScreenShotIndex:Display`
 - Valeur dans le jeu : **0**

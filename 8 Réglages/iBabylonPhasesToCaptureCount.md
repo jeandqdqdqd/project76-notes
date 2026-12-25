@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "TAC : Babylon (mode de jeu) + « phases » + vers + « capture » + nombre"
+role: "Test de toutes les zones, Nuclear Winter, étape : nombre vers la capture"
 valeur: "5"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+7FD0050"
@@ -11,7 +11,7 @@ categorie: "Modes de jeu"
 
 Système : [[Événements et modes de jeu]] · Catégorie : [[Réglages - Modes de jeu]]
 
-TAC : Babylon (mode de jeu) + « phases » + vers + « capture » + nombre
+Test de toutes les zones, Nuclear Winter, étape : nombre vers la capture
 
 - Nom complet : `iBabylonPhasesToCaptureCount:TAC`
 - Valeur dans le jeu : **5**

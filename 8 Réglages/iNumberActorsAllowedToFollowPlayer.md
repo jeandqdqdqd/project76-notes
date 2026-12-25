@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "nombre + personnages + autorisé + vers + suivre + joueur"
+role: "Personnages avant suivi permis, joueur : nombre"
 valeur: "6"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+7FFCE68"
@@ -11,7 +11,7 @@ categorie: "Joueur"
 
 Système : [[Joueur]] · Catégorie : [[Réglages - Joueur]]
 
-nombre + personnages + autorisé + vers + suivre + joueur
+Personnages avant suivi permis, joueur : nombre
 
 - Nom complet : `iNumberActorsAllowedToFollowPlayer`
 - Valeur dans le jeu : **6**

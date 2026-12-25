@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "dégâts + compétence + maximum"
+role: "Compétences : dégâts maximum"
 valeur: "3"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8012570"
@@ -11,7 +11,7 @@ categorie: "Armure et dégâts"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armure et dégâts]]
 
-dégâts + compétence + maximum
+Compétences : dégâts maximum
 
 - Nom complet : `fDamageSkillMax`
 - Valeur dans le jeu : **3**

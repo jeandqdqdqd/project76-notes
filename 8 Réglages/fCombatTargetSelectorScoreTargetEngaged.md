@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + cible + choix + score + « engaged »"
+role: "Combat des PNJ, choix de la cible, engagement : note"
 valeur: "100"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+800B900"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + cible + choix + score + « engaged »
+Combat des PNJ, choix de la cible, engagement : note
 
 - Nom complet : `fCombatTargetSelectorScoreTargetEngaged`
 - Valeur dans le jeu : **100**

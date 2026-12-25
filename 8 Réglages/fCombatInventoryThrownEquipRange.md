@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + inventaire + « thrown » + équiper + portée"
+role: "Combat des PNJ, choix de l'équipement, lancer : portée d'équipement"
 valeur: "512"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80083C0"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + inventaire + « thrown » + équiper + portée
+Combat des PNJ, choix de l'équipement, lancer : portée d'équipement
 
 - Nom complet : `fCombatInventoryThrownEquipRange`
 - Valeur dans le jeu : **512**

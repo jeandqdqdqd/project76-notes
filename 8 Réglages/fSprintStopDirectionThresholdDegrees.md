@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Commandes : sprint + arrêt + direction + seuil + degrés"
+role: "Commandes, sprint, fin : seuil de direction, en degrés"
 valeur: "33"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+805E128"
@@ -11,7 +11,7 @@ categorie: "Commandes"
 
 Système : [[Joueur]] · Catégorie : [[Réglages - Commandes]]
 
-Commandes : sprint + arrêt + direction + seuil + degrés
+Commandes, sprint, fin : seuil de direction, en degrés
 
 - Nom complet : `fSprintStopDirectionThresholdDegrees:Controls`
 - Valeur dans le jeu : **33**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Général : petit + objet + taille"
+role: "Général : taille des objets faibles"
 valeur: "0"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FE84E0"
@@ -11,7 +11,7 @@ categorie: "Technique et tests"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Technique et tests]]
 
-Général : petit + objet + taille
+Général : taille des objets faibles
 
 - Nom complet : `fSmallObjectSize:General`
 - Valeur dans le jeu : **0**

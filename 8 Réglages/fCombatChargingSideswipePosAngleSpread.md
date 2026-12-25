@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + charge/ruée + « sideswipe » + position + angle + dispersion"
+role: "Combat des PNJ, charge, sur le côté, position : précision d'angle"
 valeur: "15"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80046A0"
@@ -11,7 +11,7 @@ categorie: "Armes"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armes]]
 
-combat + charge/ruée + « sideswipe » + position + angle + dispersion
+Combat des PNJ, charge, sur le côté, position : précision d'angle
 
 - Nom complet : `fCombatChargingSideswipePosAngleSpread`
 - Valeur dans le jeu : **15**

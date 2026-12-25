@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + charge/ruée + « sideswipe » + recharge + temps"
+role: "Combat des PNJ, charge, sur le côté : durée de recharge"
 valeur: "1.5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80046C0"
@@ -11,7 +11,7 @@ categorie: "Combat"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Combat]]
 
-combat + charge/ruée + « sideswipe » + recharge + temps
+Combat des PNJ, charge, sur le côté : durée de recharge
 
 - Nom complet : `fCombatChargingSideswipeRechargeTime`
 - Valeur dans le jeu : **1.5**

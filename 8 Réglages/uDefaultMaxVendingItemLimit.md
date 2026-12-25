@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "par défaut + maximum + distributeur + objet + limite"
+role: "Commerce : limite par défaut maximum des objets"
 valeur: "30"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+801AC50"
@@ -11,7 +11,7 @@ categorie: "Fabrication et objets"
 
 Système : [[Inventaire et objets]] · Catégorie : [[Réglages - Fabrication et objets]]
 
-par défaut + maximum + distributeur + objet + limite
+Commerce : limite par défaut maximum des objets
 
 - Nom complet : `uDefaultMaxVendingItemLimit`
 - Valeur dans le jeu : **30**

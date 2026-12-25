@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "discrétion + perception + compétence + maximum"
+role: "Discrétion, perception : les compétences maximum"
 valeur: "90"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFB0A8"
@@ -11,7 +11,7 @@ categorie: "Discrétion et détection"
 
 Système : [[Discrétion]] · Catégorie : [[Réglages - Discrétion et détection]]
 
-discrétion + perception + compétence + maximum
+Discrétion, perception : les compétences maximum
 
 - Nom complet : `fSneakPerceptionSkillMax`
 - Valeur dans le jeu : **90**

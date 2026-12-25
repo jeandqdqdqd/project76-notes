@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "crochetage + compétence + partiel + choix + base"
+role: "Crochetage, compétences : choix partiel de base"
 valeur: "1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+801B918"
@@ -11,7 +11,7 @@ categorie: "Joueur"
 
 Système : [[Joueur]] · Catégorie : [[Réglages - Joueur]]
 
-crochetage + compétence + partiel + choix + base
+Crochetage, compétences : choix partiel de base
 
 - Nom complet : `fLockpickSkillPartialPickBase`
 - Valeur dans le jeu : **1**

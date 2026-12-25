@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Animation : mouvement + retour + minimum + angle + écart"
+role: "Animation, déplacement, retour : écart d'angle minimum"
 valeur: "20"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+805D1E0"
@@ -11,7 +11,7 @@ categorie: "Animation et physique"
 
 Système : [[Animation et physique]] · Catégorie : [[Réglages - Animation et physique]]
 
-Animation : mouvement + retour + minimum + angle + écart
+Animation, déplacement, retour : écart d'angle minimum
 
 - Nom complet : `fMotionFeedbackMinAngleDelta:Animation`
 - Valeur dans le jeu : **20**

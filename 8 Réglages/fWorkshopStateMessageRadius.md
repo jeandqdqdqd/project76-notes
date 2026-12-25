@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "atelier + état + message + rayon"
+role: "Atelier, état : rayon du texte"
 valeur: "5000"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FDF878"
@@ -11,7 +11,7 @@ categorie: "Atelier et CAMP"
 
 Système : [[CAMP et atelier]] · Catégorie : [[Réglages - Atelier et CAMP]]
 
-atelier + état + message + rayon
+Atelier, état : rayon du texte
 
 - Nom complet : `fWorkshopStateMessageRadius`
 - Valeur dans le jeu : **5000**

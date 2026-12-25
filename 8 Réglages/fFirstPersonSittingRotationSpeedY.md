@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Caméra : première personne + assis + rotation + vitesse + Y"
+role: "Caméra, à la première personne, assis : vitesse de rotation, axe Y"
 valeur: "0.05"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80658B0"
@@ -11,7 +11,7 @@ categorie: "Caméra"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Caméra]]
 
-Caméra : première personne + assis + rotation + vitesse + Y
+Caméra, à la première personne, assis : vitesse de rotation, axe Y
 
 - Nom complet : `fFirstPersonSittingRotationSpeedY:Camera`
 - Valeur dans le jeu : **0.05**

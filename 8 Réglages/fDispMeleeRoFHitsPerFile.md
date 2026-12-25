@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "affichage + corps à corps + « ro » + F + coup reçu/donné + par + fichier"
+role: "Au corps à corps, lecture seule, impact par les fichiers : décalage (F)"
 valeur: "5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80139D0"
@@ -11,7 +11,7 @@ categorie: "Autres"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Autres]]
 
-affichage + corps à corps + « ro » + F + coup reçu/donné + par + fichier
+Au corps à corps, lecture seule, impact par les fichiers : décalage (F)
 
 - Nom complet : `fDispMeleeRoFHitsPerFile`
 - Valeur dans le jeu : **5**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Interface : manette + curseur + vitesse + apparence + menu + G"
+role: "Interface, manette, regard, menus : vitesse du curseur, part de vert"
 valeur: "650"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8046DC0"
@@ -11,7 +11,7 @@ categorie: "Interface et Pip-Boy"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Réglages - Interface et Pip-Boy]]
 
-Interface : manette + curseur + vitesse + apparence + menu + G
+Interface, manette, regard, menus : vitesse du curseur, part de vert
 
 - Nom complet : `fGamepadCursorSpeedLooksMenu_G:Interface`
 - Valeur dans le jeu : **650**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "POLYGONS : I + « poly » + nombre + « red » + seuil"
+role: "POLYGONS, modèles 3D : seuil de nombre, part de rouge"
 valeur: "1000000"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+803DB10"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-POLYGONS : I + « poly » + nombre + « red » + seuil
+POLYGONS, modèles 3D : seuil de nombre, part de rouge
 
 - Nom complet : `uiPolyCountRedThreshold:POLYGONS`
 - Valeur dans le jeu : **1000000**

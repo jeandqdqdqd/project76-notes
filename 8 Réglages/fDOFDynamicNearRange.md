@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Affichage : flou d'arrière-plan + dynamique + proche + portée"
+role: "Affichage, flou de profondeur : portée de près dynamique"
 valeur: "20000"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8172EC0"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Affichage : flou d'arrière-plan + dynamique + proche + portée
+Affichage, flou de profondeur : portée de près dynamique
 
 - Nom complet : `fDOFDynamicNearRange:Display`
 - Valeur dans le jeu : **20000**

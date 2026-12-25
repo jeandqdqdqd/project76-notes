@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Combat : cible + « finder » + atténuation + bordure + maximum + portée"
+role: "Combat, cible, recherche, atténuation : portée maximum du bord"
 valeur: "6000"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80361A8"
@@ -11,7 +11,7 @@ categorie: "Combat"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Combat]]
 
-Combat : cible + « finder » + atténuation + bordure + maximum + portée
+Combat, cible, recherche, atténuation : portée maximum du bord
 
 - Nom complet : `fTargetFinderFalloffBorderMaxRange:Combat`
 - Valeur dans le jeu : **6000**

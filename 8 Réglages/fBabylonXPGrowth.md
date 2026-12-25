@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Babylon (mode de jeu) + expérience + « growth »"
+role: "Nuclear Winter : hausse d'expérience"
 valeur: "0.04"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+801AEB0"
@@ -11,7 +11,7 @@ categorie: "Modes de jeu"
 
 Système : [[Événements et modes de jeu]] · Catégorie : [[Réglages - Modes de jeu]]
 
-Babylon (mode de jeu) + expérience + « growth »
+Nuclear Winter : hausse d'expérience
 
 - Nom complet : `fBabylonXPGrowth`
 - Valeur dans le jeu : **0.04**

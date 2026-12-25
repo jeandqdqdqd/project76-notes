@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + couverture + vérification + hauteur + décalage"
+role: "Combat des PNJ, à couvert, vérification : décalage de hauteur"
 valeur: "32"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8004E20"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + couverture + vérification + hauteur + décalage
+Combat des PNJ, à couvert, vérification : décalage de hauteur
 
 - Nom complet : `fCombatCoverCheckCoverHeightOffset`
 - Valeur dans le jeu : **32**

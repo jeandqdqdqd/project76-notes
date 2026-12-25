@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Affichage : monde + champ de vision + maximum"
+role: "Affichage : champ de vision maximum du monde"
 valeur: "120"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8042CF0"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Affichage : monde + champ de vision + maximum
+Affichage : champ de vision maximum du monde
 
 - Nom complet : `fWorldFOVMax:Display`
 - Valeur dans le jeu : **120**

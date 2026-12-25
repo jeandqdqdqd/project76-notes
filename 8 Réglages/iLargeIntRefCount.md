@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Général : grand + « int » + objet placé + nombre"
+role: "Général, « Int » grand : nombre des objets placés"
 valeur: "1000"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+7FD42B8"
@@ -11,7 +11,7 @@ categorie: "Technique et tests"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Technique et tests]]
 
-Général : grand + « int » + objet placé + nombre
+Général, « Int » grand : nombre des objets placés
 
 - Nom complet : `iLargeIntRefCount:General`
 - Valeur dans le jeu : **1000**

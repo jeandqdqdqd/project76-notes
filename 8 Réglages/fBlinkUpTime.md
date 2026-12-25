@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "clignement + haut + temps"
+role: "Clignotement : durée vers le haut"
 valeur: "0.14"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+802BB90"
@@ -11,7 +11,7 @@ categorie: "Autres"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Autres]]
 
-clignement + haut + temps
+Clignotement : durée vers le haut
 
 - Nom complet : `fBlinkUpTime`
 - Valeur dans le jeu : **0.14**

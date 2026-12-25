@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "visée + modèle + continu + tir + casser + millisecondes"
+role: "Visée de l'arme, tir continu : usure et réparation, en millisecondes"
 valeur: "200"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+8036340"
@@ -11,7 +11,7 @@ categorie: "Autres"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Autres]]
 
-visée + modèle + continu + tir + casser + millisecondes
+Visée de l'arme, tir continu : usure et réparation, en millisecondes
 
 - Nom complet : `uAimModelContinuousShotBreakMs`
 - Valeur dans le jeu : **200**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Commandes : manette + regard + accélération + secondes"
+role: "Commandes, manette : accélération de regard, en secondes"
 valeur: "1.4"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+805FF80"
@@ -11,7 +11,7 @@ categorie: "Commandes"
 
 Système : [[Joueur]] · Catégorie : [[Réglages - Commandes]]
 
-Commandes : manette + regard + accélération + secondes
+Commandes, manette : accélération de regard, en secondes
 
 - Nom complet : `fGamepadLookAccelSec:Controls`
 - Valeur dans le jeu : **1.4**

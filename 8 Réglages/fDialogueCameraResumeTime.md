@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Dialogue : dialogue + caméra + « resume » + temps"
+role: "Dialogues, caméra : durée de reprise"
 valeur: "1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+805E168"
@@ -11,7 +11,7 @@ categorie: "Dialogues et quêtes"
 
 Système : [[Quêtes et dialogues]] · Catégorie : [[Réglages - Dialogues et quêtes]]
 
-Dialogue : dialogue + caméra + « resume » + temps
+Dialogues, caméra : durée de reprise
 
 - Nom complet : `fDialogueCameraResumeTime:Dialogue`
 - Valeur dans le jeu : **1**

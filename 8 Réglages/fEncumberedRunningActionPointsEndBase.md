@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "surchargé + course + points d'action + fin + base"
+role: "Charge portée, course, points d'action (PA) : fin de base"
 valeur: "1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+801BD78"
@@ -11,7 +11,7 @@ categorie: "Joueur"
 
 Système : [[Joueur]] · Catégorie : [[Réglages - Joueur]]
 
-surchargé + course + points d'action + fin + base
+Charge portée, course, points d'action (PA) : fin de base
 
 - Nom complet : `fEncumberedRunningActionPointsEndBase`
 - Valeur dans le jeu : **1**

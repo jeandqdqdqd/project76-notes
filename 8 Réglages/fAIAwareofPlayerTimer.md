@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "IA + « awareof » + joueur + minuteur"
+role: "PNJ, « Awareof » : minuteur du joueur"
 valeur: "5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFD608"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-IA + « awareof » + joueur + minuteur
+PNJ, « Awareof » : minuteur du joueur
 
 - Nom complet : `fAIAwareofPlayerTimer`
 - Valeur dans le jeu : **5**

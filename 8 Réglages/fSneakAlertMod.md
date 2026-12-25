@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "discrétion + alerte + modification"
+role: "Discrétion : correction d'alerte"
 valeur: "0"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFB068"
@@ -11,7 +11,7 @@ categorie: "Discrétion et détection"
 
 Système : [[Discrétion]] · Catégorie : [[Réglages - Discrétion et détection]]
 
-discrétion + alerte + modification
+Discrétion : correction d'alerte
 
 - Nom complet : `fSneakAlertMod`
 - Valeur dans le jeu : **0**

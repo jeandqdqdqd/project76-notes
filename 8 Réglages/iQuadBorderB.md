@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Paysage : « quad » + bordure + B"
+role: "Paysage, carré : le bord, part de bleu"
 valeur: "255"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+7FE0CE8"
@@ -11,7 +11,7 @@ categorie: "Monde et météo"
 
 Système : [[Monde et lieux]] · Catégorie : [[Réglages - Monde et météo]]
 
-Paysage : « quad » + bordure + B
+Paysage, carré : le bord, part de bleu
 
 - Nom complet : `iQuadBorderB:Landscape`
 - Valeur dans le jeu : **255**

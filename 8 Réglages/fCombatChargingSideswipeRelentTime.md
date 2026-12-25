@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + charge/ruée + « sideswipe » + « relent » + temps"
+role: "Combat des PNJ, charge, sur le côté : durée de repli"
 valeur: "2"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80047C0"
@@ -11,7 +11,7 @@ categorie: "Combat"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Combat]]
 
-combat + charge/ruée + « sideswipe » + « relent » + temps
+Combat des PNJ, charge, sur le côté : durée de repli
 
 - Nom complet : `fCombatChargingSideswipeRelentTime`
 - Valeur dans le jeu : **2**

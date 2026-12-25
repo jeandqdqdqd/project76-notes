@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Interface : interface + caméra + loin + distance"
+role: "Interface, caméra : distance de loin"
 valeur: "15000"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8045888"
@@ -11,7 +11,7 @@ categorie: "Interface et Pip-Boy"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Réglages - Interface et Pip-Boy]]
 
-Interface : interface + caméra + loin + distance
+Interface, caméra : distance de loin
 
 - Nom complet : `fUICameraFarDistance:Interface`
 - Valeur dans le jeu : **15000**

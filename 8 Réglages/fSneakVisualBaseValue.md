@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "discrétion + visuel + base + valeur"
+role: "Discrétion : valeur de base de visibilité"
 valeur: "-20"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFACA8"
@@ -11,7 +11,7 @@ categorie: "Discrétion et détection"
 
 Système : [[Discrétion]] · Catégorie : [[Réglages - Discrétion et détection]]
 
-discrétion + visuel + base + valeur
+Discrétion : valeur de base de visibilité
 
 - Nom complet : `fSneakVisualBaseValue`
 - Valeur dans le jeu : **-20**

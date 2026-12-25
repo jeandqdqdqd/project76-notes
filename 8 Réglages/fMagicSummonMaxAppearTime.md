@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "magie/effets + « summon » + maximum + « appear » + temps"
+role: "Effets magiques, invocation : durée maximum d'apparition"
 valeur: "4"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+801DCF8"
@@ -11,7 +11,7 @@ categorie: "Magie, chimie et effets"
 
 Système : [[Perks, magie et effets]] · Catégorie : [[Réglages - Magie, chimie et effets]]
 
-magie/effets + « summon » + maximum + « appear » + temps
+Effets magiques, invocation : durée maximum d'apparition
 
 - Nom complet : `fMagicSummonMaxAppearTime`
 - Valeur dans le jeu : **4**

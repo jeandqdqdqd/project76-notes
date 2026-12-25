@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + couverture + aveugle + tir/feu + chance + bonus + dernier + attaqué + temps"
+role: "Combat des PNJ, à couvert, aveuglement, tir, chance, bonus : durée d'attaque la dernière fois"
 valeur: "5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8005A80"
@@ -11,7 +11,7 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-combat + couverture + aveugle + tir/feu + chance + bonus + dernier + attaqué + temps
+Combat des PNJ, à couvert, aveuglement, tir, chance, bonus : durée d'attaque la dernière fois
 
 - Nom complet : `fCombatCoverBlindFireChanceBonusLastAttackedTime`
 - Valeur dans le jeu : **5**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "affichage tête haute + « element » + affichage + temps + court"
+role: "Affichage en jeu, éléments : durée courte d'affichage"
 valeur: "2500"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+8067448"
@@ -11,7 +11,7 @@ categorie: "Interface et Pip-Boy"
 
 Système : [[Interface et Pip-Boy]] · Catégorie : [[Réglages - Interface et Pip-Boy]]
 
-affichage tête haute + « element » + affichage + temps + court
+Affichage en jeu, éléments : durée courte d'affichage
 
 - Nom complet : `iHUDElementDisplayTimeShort`
 - Valeur dans le jeu : **2500**

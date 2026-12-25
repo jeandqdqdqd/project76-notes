@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "déplacer + vol + course + multiplicateur"
+role: "Déplacement, vol : multiplicateur de course"
 valeur: "35"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+801AD70"
@@ -11,7 +11,7 @@ categorie: "Joueur"
 
 Système : [[Joueur]] · Catégorie : [[Réglages - Joueur]]
 
-déplacer + vol + course + multiplicateur
+Déplacement, vol : multiplicateur de course
 
 - Nom complet : `fMoveFlyRunMult`
 - Valeur dans le jeu : **35**

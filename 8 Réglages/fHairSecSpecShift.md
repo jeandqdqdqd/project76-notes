@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Cheveux : cheveux + secondes + « spec » + décalage"
+role: "Cheveux : décalage des reflets brillants, en secondes"
 valeur: "-0.4"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8171D30"
@@ -11,7 +11,7 @@ categorie: "Graphismes"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Graphismes]]
 
-Cheveux : cheveux + secondes + « spec » + décalage
+Cheveux : décalage des reflets brillants, en secondes
 
 - Nom complet : `fHairSecSpecShift:HairLighting`
 - Valeur dans le jeu : **-0.4**

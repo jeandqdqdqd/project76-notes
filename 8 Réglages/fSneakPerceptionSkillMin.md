@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "discrétion + perception + compétence + minimum"
+role: "Discrétion, perception : les compétences minimum"
 valeur: "10"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFB088"
@@ -11,7 +11,7 @@ categorie: "Discrétion et détection"
 
 Système : [[Discrétion]] · Catégorie : [[Réglages - Discrétion et détection]]
 
-discrétion + perception + compétence + minimum
+Discrétion, perception : les compétences minimum
 
 - Nom complet : `fSneakPerceptionSkillMin`
 - Valeur dans le jeu : **10**

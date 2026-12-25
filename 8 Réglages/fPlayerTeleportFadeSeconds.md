@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "joueur + téléportation + fondu + secondes"
+role: "Joueur : atténuation de voyage, en secondes"
 valeur: "0.5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFBAE8"
@@ -11,7 +11,7 @@ categorie: "Joueur"
 
 Système : [[Joueur]] · Catégorie : [[Réglages - Joueur]]
 
-joueur + téléportation + fondu + secondes
+Joueur : atténuation de voyage, en secondes
 
 - Nom complet : `fPlayerTeleportFadeSeconds`
 - Valeur dans le jeu : **0.5**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "verrouillage/serrure + niveau + maximum + « impossible »"
+role: "« Impossible » : niveau maximum de verrouillage"
 valeur: "255"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+7FD3378"
@@ -11,7 +11,7 @@ categorie: "Joueur"
 
 Système : [[Joueur]] · Catégorie : [[Réglages - Joueur]]
 
-verrouillage/serrure + niveau + maximum + « impossible »
+« Impossible » : niveau maximum de verrouillage
 
 - Nom complet : `iLockLevelMaxImpossible`
 - Valeur dans le jeu : **255**

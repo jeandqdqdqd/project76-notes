@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Dialogue : dialogue + caméra + hors écran + souplesse"
+role: "Dialogues, caméra : effet ressort hors de l'écran"
 valeur: "1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8035808"
@@ -11,7 +11,7 @@ categorie: "Dialogues et quêtes"
 
 Système : [[Quêtes et dialogues]] · Catégorie : [[Réglages - Dialogues et quêtes]]
 
-Dialogue : dialogue + caméra + hors écran + souplesse
+Dialogues, caméra : effet ressort hors de l'écran
 
 - Nom complet : `fDialogueCameraOffscreenSpring:Dialogue`
 - Valeur dans le jeu : **1**

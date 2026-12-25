@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Général : « bendable » + courbe + « sag » + pourcentage"
+role: "Général, « Bendable », courbe du chemin : « Sag », en pourcentage"
 valeur: "1.4"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+812C508"
@@ -11,7 +11,7 @@ categorie: "Technique et tests"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Technique et tests]]
 
-Général : « bendable » + courbe + « sag » + pourcentage
+Général, « Bendable », courbe du chemin : « Sag », en pourcentage
 
 - Nom complet : `fBendableSplineSagPct:General`
 - Valeur dans le jeu : **1.4**

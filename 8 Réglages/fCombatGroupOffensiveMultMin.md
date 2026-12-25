@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "combat + groupe + offensif + multiplicateur + minimum"
+role: "Combat des PNJ, groupe : multiplicateur minimum d'attaque"
 valeur: "0"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8000400"
@@ -11,7 +11,7 @@ categorie: "Combat"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Combat]]
 
-combat + groupe + offensif + multiplicateur + minimum
+Combat des PNJ, groupe : multiplicateur minimum d'attaque
 
 - Nom complet : `fCombatGroupOffensiveMultMin`
 - Valeur dans le jeu : **0**

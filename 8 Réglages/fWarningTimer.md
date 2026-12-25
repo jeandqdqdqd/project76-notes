@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "avertissement + minuteur"
+role: "Minuteur d'alerte"
 valeur: "5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFAA88"
@@ -11,7 +11,7 @@ categorie: "Autres"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Autres]]
 
-avertissement + minuteur
+Minuteur d'alerte
 
 - Nom complet : `fWarningTimer`
 - Valeur dans le jeu : **5**
