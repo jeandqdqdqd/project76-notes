@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Détection, discrétion : correction de la lumière"
+role: "Discrétion, vue : visibilité fixe ajoutée, même dans le noir"
 valeur: "15"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFAFA8"
@@ -11,7 +11,9 @@ categorie: "Discrétion et détection"
 
 Système : [[Discrétion]] · Catégorie : [[Réglages - Discrétion et détection]]
 
-Détection, discrétion : correction de la lumière
+Discrétion, vue : visibilité fixe ajoutée, même dans le noir
+
+> **Vu dans le code** : lu dans [[sub_141573B00]], à `0x141573B00` dans IDA (touche **G**).
 
 - Nom complet : `fDetectionSneakLightMod`
 - Valeur dans le jeu : **15**

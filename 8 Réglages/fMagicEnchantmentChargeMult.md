@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Effets magiques, enchantement : multiplicateur de charge"
+role: "Charge d'un enchantement : multiplie la valeur de départ"
 valeur: "1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+801D198"
@@ -11,7 +11,9 @@ categorie: "Fabrication et objets"
 
 Système : [[Inventaire et objets]] · Catégorie : [[Réglages - Fabrication et objets]]
 
-Effets magiques, enchantement : multiplicateur de charge
+Charge d'un enchantement : multiplie la valeur de départ
+
+> **Vu dans le code** : lu dans [[sub_141588280]], à `0x141588280` dans IDA (touche **G**).
 
 - Nom complet : `fMagicEnchantmentChargeMult`
 - Valeur dans le jeu : **1**

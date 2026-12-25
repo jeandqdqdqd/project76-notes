@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Charge portée avant limite, vitesse : coefficient de pénalité"
+role: "Le personnage passe en état « beaucoup trop chargé » quand son poids dépasse sa capacité multipliée par ce nombre"
 valeur: "4"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8017BD0"
@@ -11,7 +11,9 @@ categorie: "Joueur"
 
 Système : [[Joueur]] · Catégorie : [[Réglages - Joueur]]
 
-Charge portée avant limite, vitesse : coefficient de pénalité
+Le personnage passe en état « beaucoup trop chargé » quand son poids dépasse sa capacité multipliée par ce nombre
+
+> **Vu dans le code** : lu dans [[sub_14188B480]], à `0x14188B480` dans IDA (touche **G**).
 
 - Nom complet : `fCarryWeightToCapacitySpeedPenaltyRatio`
 - Valeur dans le jeu : **4**

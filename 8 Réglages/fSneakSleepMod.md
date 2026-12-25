@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Discrétion : correction de sommeil"
+role: "Discrétion : change la capacité à repérer d'un PNJ qui dort (0 = rien, négatif = moins bonne)"
 valeur: "0"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFB048"
@@ -11,7 +11,9 @@ categorie: "Discrétion et détection"
 
 Système : [[Discrétion]] · Catégorie : [[Réglages - Discrétion et détection]]
 
-Discrétion : correction de sommeil
+Discrétion : change la capacité à repérer d'un PNJ qui dort (0 = rien, négatif = moins bonne)
+
+> **Vu dans le code** : lu dans [[sub_141573B00]], à `0x141573B00` dans IDA (touche **G**).
 
 - Nom complet : `fSneakSleepMod`
 - Valeur dans le jeu : **0**

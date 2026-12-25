@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Arc et flèches : intensité de balancement"
+role: "Flèche : taille du tremblement au départ"
 valeur: "0.1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FE2B48"
@@ -11,7 +11,9 @@ categorie: "Armes"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armes]]
 
-Arc et flèches : intensité de balancement
+Flèche : taille du tremblement au départ
+
+> **Vu dans le code** : lu dans [[sub_142B71CC0]], à `0x142B71CC0` dans IDA (touche **G**).
 
 - Nom complet : `fArrowWobbleAmplitude`
 - Valeur dans le jeu : **0.1**

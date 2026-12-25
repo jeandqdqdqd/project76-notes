@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Déplacement, vol : multiplicateur de course"
+role: "Multiplie la vitesse de course pour obtenir la vitesse de vol rapide"
 valeur: "35"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+801AD70"
@@ -11,7 +11,9 @@ categorie: "Joueur"
 
 Système : [[Joueur]] · Catégorie : [[Réglages - Joueur]]
 
-Déplacement, vol : multiplicateur de course
+Multiplie la vitesse de course pour obtenir la vitesse de vol rapide
+
+> **Vu dans le code** : lu dans [[sub_141585280]], à `0x141585280` dans IDA (touche **G**).
 
 - Nom complet : `fMoveFlyRunMult`
 - Valeur dans le jeu : **35**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Déséquilibre : l'agilité de base"
+role: "Chute sur un coup : valeur fixe ajoutée au diviseur de la chance"
 valeur: "0"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80128B0"
@@ -11,7 +11,9 @@ categorie: "Animation et physique"
 
 Système : [[Animation et physique]] · Catégorie : [[Réglages - Animation et physique]]
 
-Déséquilibre : l'agilité de base
+Chute sur un coup : valeur fixe ajoutée au diviseur de la chance
+
+> **Vu dans le code** : lu dans [[sub_1415787F0]], à `0x1415787F0` dans IDA (touche **G**).
 
 - Nom complet : `fKnockdownAgilBase`
 - Valeur dans le jeu : **0**

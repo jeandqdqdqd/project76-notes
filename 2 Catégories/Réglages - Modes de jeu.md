@@ -86,7 +86,7 @@ Système : [[Événements et modes de jeu]]
 | `fBabylonNukeLaunchDelay` | Nuclear Winter, bombes nucléaires : délai de lancement | 20 | `Project76Profile.exe+8028C80` | Peut-être |
 | `fBabylonPerkcardDupeOverseerXPBase` | Nuclear Winter, cartes d'atout, « Dupe » : expérience de base du superviseur | 50 | `Project76Profile.exe+8029140` | Peut-être |
 | `fBabylonPerkcardDupeOverseerXPFoilModifier` | Nuclear Winter, cartes d'atout, « Dupe », superviseur, expérience : correction des cartes brillantes | 2 | `Project76Profile.exe+8029160` | Peut-être |
-| [[fBabylonPlayerHealthOffset]] | Nuclear Winter, joueur : décalage de la vie | 0 | `Project76Profile.exe+8028720` |  |
+| [[fBabylonPlayerHealthOffset]] | Vie fixe ajoutée au joueur, en plus de l'Endurance et du niveau | 0 | `Project76Profile.exe+8028720` |  |
 | `fBabylonPowerArmorMarkerDistance` | Nuclear Winter, armure assistée : distance des repères | 9900 | `Project76Profile.exe+8028920` |  |
 | `fBabylonPowerArmorMarkerInWorldDistance` | Nuclear Winter, armure assistée : distance des repères dans le monde | 1900 | `Project76Profile.exe+8028980` |  |
 | `fBabylonStormDamageMultiplier` | Nuclear Winter, tempête : multiplicateur de dégâts | 1 | `Project76Profile.exe+8028840` | Peut-être |

@@ -31,7 +31,7 @@ Retour : [[Réglages - Atelier et CAMP]]
 | `bUseLockWhenUpdatingLinkedAliases:Workshop` | Atelier, verrouillage pendant mise à jour, liaison. Utilise : les rôles de quête (1 = oui, 0 = non) | 0 | `Project76Profile.exe+7FE0DE8` |  |
 | `bWorkshopBuildingRules:Workshop` | Atelier, construction. Option : les règles (1 = oui, 0 = non) | 1 | `Project76Profile.exe+7FE0220` |  |
 | `bWorkshopCaptureUseBuildArea:Workshop` | Atelier, capture, utilisation, construction. Option : la zone (1 = oui, 0 = non) | 1 | `Project76Profile.exe+7FDE6E0` |  |
-| `bWorkshopDisableAutomaticBudgetModifiers:Workshop` | Atelier, désactivation. Option : correction de budget automatique (1 = oui, 0 = non) | 0 | `Project76Profile.exe+7FDF048` |  |
+| `bWorkshopDisableAutomaticBudgetModifiers:Workshop` | Budget de construction : ignore les prix ajoutés selon le type d'objet (1 = oui, 0 = non) | 0 | `Project76Profile.exe+7FDF048` |  |
 | `bWorkshopForceGreenDefaultShader:Workshop` | Atelier, vert imposé. Option : les shaders par défaut (1 = oui, 0 = non) | 0 | `Project76Profile.exe+7FDF3B8` | Peut-être |
 | `bWorkshopFreeMode:Workshop` | Atelier. Option : mode de libre (1 = oui, 0 = non) | 0 | `Project76Profile.exe+7FDE880` |  |
 | `bWorkshopHighlightIntersectingRefs:Workshop` | Atelier, surbrillance, chevauchement. Option : les objets placés (1 = oui, 0 = non) | 0 | `Project76Profile.exe+7FDF418` |  |
@@ -54,15 +54,15 @@ Retour : [[Réglages - Atelier et CAMP]]
 | [[fDropModeCastDist\|fDropModeCastDist:Workshop]] | Atelier, objets lâchés, mode : distance de lancement | 1 | `Project76Profile.exe+7FDE948` |  |
 | `fFoundationMaxFloatingHeight:Workshop` | Atelier, bâtiment : hauteur maximum de flottement | 96 | `Project76Profile.exe+7FDE968` |  |
 | `fItemHoldDistantSpeed:Workshop` | Atelier, objets, maintien : vitesse de loin | 10 | `Project76Profile.exe+7FDF398` |  |
-| `fItemPlacementRadius:Workshop` | Atelier, objets : rayon de construction | 5000 | `Project76Profile.exe+7FDE988` |  |
+| `fItemPlacementRadius:Workshop` | Atelier : rayon de construction quand la zone n'a pas le sien | 5000 | `Project76Profile.exe+7FDE988` |  |
 | `fItemRotationSpeed:Workshop` | Atelier, objets : vitesse de rotation | 5 | `Project76Profile.exe+7FDF978` |  |
 | `fLoadedAreaBoundShelterOffset` | Chargement, zone, limite : décalage des abris | 2.5 | `Project76Profile.exe+7FF9AF8` |  |
 | `fMaxBlueprintPushAwayDistancePercentage` | Plans, poussée : distance maximum de loin, en pourcentage | 1.6 | `Project76Profile.exe+7FDFA58` |  |
 | [[fMaxMsUsagePerFrame\|fMaxMsUsagePerFrame:BudgetCaps]] | Budget de construction, par image : utilisation maximum, en millisecondes | 28 | `Project76Profile.exe+7FD9738` |  |
 | `fMinBlueprintPushAwayDistancePercentage` | Plans, poussée : distance minimum de loin, en pourcentage | 1 | `Project76Profile.exe+7FDFA78` |  |
-| [[fMoveCampCost]] | Déplacement : prix du C.A.M.P. | 10 | `Project76Profile.exe+8019B90` |  |
-| [[fMoveCampCostPenaltyDurationInSeconds]] | Déplacement, C.A.M.P., prix : durée de pénalité, en secondes | 600 | `Project76Profile.exe+8019BD0` |  |
-| [[fMoveCampCostPenaltyMultiplier]] | Déplacement, C.A.M.P., prix : multiplicateur de pénalité | 1 | `Project76Profile.exe+8019BB0` |  |
+| [[fMoveCampCost]] | Prix de base pour déplacer le C.A.M.P., en capsules (une courbe peut le remplacer) | 10 | `Project76Profile.exe+8019B90` |  |
+| [[fMoveCampCostPenaltyDurationInSeconds]] | Durée pendant laquelle redéplacer le C.A.M.P. coûte plus cher, en secondes | 600 | `Project76Profile.exe+8019BD0` |  |
+| [[fMoveCampCostPenaltyMultiplier]] | Multiplie le prix si le C.A.M.P. est déplacé à nouveau trop tôt | 1 | `Project76Profile.exe+8019BB0` |  |
 | `fMsActiveRefCount:BudgetCaps` | Budget de construction, activation : nombre des objets placés, en millisecondes | 0.05 | `Project76Profile.exe+7FD95D8` | Peut-être |
 | `fMsActorRefCount:BudgetCaps` | Budget de construction, personnages : nombre des objets placés, en millisecondes | 0.245 | `Project76Profile.exe+7FD95B8` | Peut-être |
 | `fMsAnimatedObjectsCount:BudgetCaps` | Budget de construction, animations : nombre des objets, en millisecondes | 0.05 | `Project76Profile.exe+7FD95F8` | Peut-être |
@@ -104,18 +104,18 @@ Retour : [[Réglages - Atelier et CAMP]]
 | [[fWorkshop\|fWorkshop:WorkshopSkipHitZForgiveness]] | WorkshopSkipHitZForgiveness : l'atelier | 0.2 | `Project76Profile.exe+7FDFF28` |  |
 | [[fWorkshopBorderBorderOffset\|fWorkshopBorderBorderOffset:Workshop]] | Atelier : décalage du bord | -30 | `Project76Profile.exe+7FDF958` |  |
 | `fWorkshopBorderTerrainAdaptStep:Workshop` | Atelier, bord, terrain : étape d'adaptation | 256 | `Project76Profile.exe+7FDF938` |  |
-| [[fWorkshopBudgetBaseCost]] | Atelier : prix de base de budget | 1 | `Project76Profile.exe+7FDEFC8` |  |
-| [[fWorkshopBudgetCategoryActor]] | Atelier, personnages : type de budget | 9 | `Project76Profile.exe+7FDEF68` |  |
-| `fWorkshopBudgetCategoryContainer` | Atelier, contenants : type de budget | 0 | `Project76Profile.exe+7FDEFA8` |  |
-| [[fWorkshopBudgetCategoryNavmesh]] | Atelier, surfaces de déplacement : type de budget | 2 | `Project76Profile.exe+7FDEF88` |  |
+| [[fWorkshopBudgetBaseCost]] | Budget de construction : prix de base de chaque objet | 1 | `Project76Profile.exe+7FDEFC8` |  |
+| [[fWorkshopBudgetCategoryActor]] | Budget de construction : prix ajouté pour un personnage ou un objet du même genre | 9 | `Project76Profile.exe+7FDEF68` |  |
+| `fWorkshopBudgetCategoryContainer` | Budget de construction : prix ajouté pour un contenant, selon sa capacité | 0 | `Project76Profile.exe+7FDEFA8` |  |
+| [[fWorkshopBudgetCategoryNavmesh]] | Budget de construction : prix ajouté si l'objet change la zone de marche des PNJ | 2 | `Project76Profile.exe+7FDEF88` |  |
 | [[fWorkshopBudgetDisplayTypeArmor]] | Atelier, budget, armure : type d'affichage | 1 | `Project76Profile.exe+7FDE4C0` |  |
 | [[fWorkshopBudgetDisplayTypeHolotape]] | Atelier, budget, holobandes : type d'affichage | 1 | `Project76Profile.exe+7FDE4E0` |  |
 | [[fWorkshopBudgetDisplayTypePotion]] | Atelier, budget, chems : type d'affichage | 0 | `Project76Profile.exe+7FDE500` |  |
 | [[fWorkshopBudgetDisplayTypeWeapon]] | Atelier, budget, armes : type d'affichage | 2 | `Project76Profile.exe+7FDE520` |  |
-| [[fWorkshopBudgetLightCost]] | Atelier, budget : prix de la lumière | 1 | `Project76Profile.exe+7FDF008` |  |
-| [[fWorkshopBudgetSplineCost]] | Atelier, budget : prix de la courbe du chemin | 0.25 | `Project76Profile.exe+7FDEFE8` |  |
+| [[fWorkshopBudgetLightCost]] | Budget de construction : prix ajouté pour un objet qui éclaire (supposé) | 1 | `Project76Profile.exe+7FDF008` |  |
+| [[fWorkshopBudgetSplineCost]] | Budget de construction : prix minimum d'un fil électrique | 0.25 | `Project76Profile.exe+7FDEFE8` |  |
 | `fWorkshopBuildBaseTimer` | Atelier : minuteur de base de construction | 0.1 | `Project76Profile.exe+7FDFA98` |  |
-| [[fWorkshopBuildHeight]] | Atelier : hauteur de construction | 1152 | `Project76Profile.exe+7FDE820` |  |
+| [[fWorkshopBuildHeight]] | Atelier : hauteur de construction, vers le haut et vers le bas, quand la zone n'a pas la sienne | 1152 | `Project76Profile.exe+7FDE820` |  |
 | `fWorkshopBuildResourceTimer` | Atelier, construction : minuteur des ressources | 0.4 | `Project76Profile.exe+7FDFAB8` |  |
 | `fWorkshopContestedHeight` | Atelier : hauteur du combat entre joueurs | 256 | `Project76Profile.exe+7FDF858` |  |
 | [[fWorkshopContestRadius]] | Atelier : rayon du combat entre joueurs | 512 | `Project76Profile.exe+7FDE540` |  |
@@ -145,8 +145,8 @@ Retour : [[Réglages - Atelier et CAMP]]
 | [[fWorkshopShapeCastMinNormal\|fWorkshopShapeCastMinNormal:Workshop]] | Atelier, forme : lancement minimum normal | 0.7 | `Project76Profile.exe+7FDFF08` |  |
 | [[fWorkshopShelterCheckHeight\|fWorkshopShelterCheckHeight:Workshop]] | Atelier, abris : hauteur de vérification | 500 | `Project76Profile.exe+7FDEB28` |  |
 | [[fWorkshopSnapIntersectAdjust\|fWorkshopSnapIntersectAdjust:Workshop]] | Atelier, alignement : correction de chevauchement | 4 | `Project76Profile.exe+7FDECB8` |  |
-| [[fWorkshopSplineMaxSlack\|fWorkshopSplineMaxSlack:Workshop]] | Atelier, courbe du chemin : les câbles maximum | 0.15 | `Project76Profile.exe+7FDAC40` |  |
-| [[fWorkshopSplineMinSlack\|fWorkshopSplineMinSlack:Workshop]] | Atelier, courbe du chemin : les câbles minimum | 0.05 | `Project76Profile.exe+7FDAC20` |  |
+| [[fWorkshopSplineMaxSlack\|fWorkshopSplineMaxSlack:Workshop]] | Atelier : mou d'un fil électrique à la longueur maximum | 0.15 | `Project76Profile.exe+7FDAC40` |  |
+| [[fWorkshopSplineMinSlack\|fWorkshopSplineMinSlack:Workshop]] | Atelier : mou d'un fil électrique très court | 0.05 | `Project76Profile.exe+7FDAC20` |  |
 | [[fWorkshopStateMessageRadius]] | Atelier, état : rayon du texte | 5000 | `Project76Profile.exe+7FDF878` |  |
 | `fWorkshopStateTimeoutClaimable` | Atelier, « Claimable » : délai avant abandon d'état | 1000 | `Project76Profile.exe+7FDE360` | Peut-être |
 | `fWorkshopStateTimeoutClaimedBase` | Atelier, récompenses : délai avant abandon de base d'état | 1000 | `Project76Profile.exe+7FDE380` | Peut-être |
@@ -157,8 +157,8 @@ Retour : [[Réglages - Atelier et CAMP]]
 | [[fWorkshopSupportedItemRayCastLength\|fWorkshopSupportedItemRayCastLength:Workshop]] | Atelier, prise en charge, objets : longueur des tests de ligne droite | 48 | `Project76Profile.exe+7FE02F8` |  |
 | [[fWorkshopSupportedItemRayCastStart\|fWorkshopSupportedItemRayCastStart:Workshop]] | Atelier, prise en charge, objets, tests de ligne droite : début | 16 | `Project76Profile.exe+7FE02D8` |  |
 | `fWorkshopThinItemCeilingCheckHeight:Workshop` | Atelier, objets étroits, bâtiment : hauteur de vérification | 16 | `Project76Profile.exe+7FE0338` | Peut-être |
-| [[fWorkshopVisibleBorderHeight]] | Atelier, visibilité : hauteur du bord | 128 | `Project76Profile.exe+7FDE860` |  |
-| [[fWorkshopWireMaxLength]] | Atelier : longueur maximum des câbles | 1100 | `Project76Profile.exe+7FDABE0` |  |
+| [[fWorkshopVisibleBorderHeight]] | Atelier : hauteur du bord vert affiché, au-dessus de l'atelier | 128 | `Project76Profile.exe+7FDE860` |  |
+| [[fWorkshopWireMaxLength]] | Atelier : longueur de fil électrique à laquelle le mou est au maximum, en unités du jeu | 1100 | `Project76Profile.exe+7FDABE0` |  |
 | `iBountyClaimWorkshopCaps` | Prime, récompenses, atelier : l'argent | 10 | `Project76Profile.exe+801A430` | Peut-être |
 | `iBountyContestWorkshopCaps` | Prime, combat entre joueurs, atelier : l'argent | 10 | `Project76Profile.exe+801A410` | Peut-être |
 | [[iFacegenTextureBudgetInBytes\|iFacegenTextureBudgetInBytes:General]] | Général, visage : budget des textures dans octets | 67108864 | `Project76Profile.exe+805BBE8` |  |

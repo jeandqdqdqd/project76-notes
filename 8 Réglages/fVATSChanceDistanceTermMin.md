@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Chance de toucher : minimum que la distance peut donner"
+role: "VATS : valeur minimum de l'effet de la distance, même très loin"
 valeur: "0.05"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8014C10"
@@ -11,7 +11,9 @@ categorie: "VATS"
 
 Système : [[VATS]] · Catégorie : [[Réglages - VATS]]
 
-Chance de toucher : minimum que la distance peut donner
+VATS : valeur minimum de l'effet de la distance, même très loin
+
+> **Vu dans le code** : lu dans [[sub_141579320]], à `0x141579320` dans IDA (touche **G**).
 
 - Nom complet : `fVATSChanceDistanceTermMin`
 - Valeur dans le jeu : **0.05**

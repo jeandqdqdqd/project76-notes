@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Chance de toucher : effet de la portée de l'arme"
+role: "VATS : multiplie la portée de l'arme pour calculer la perte due à la distance (plus grand = on touche de plus loin)"
 valeur: "1.25"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8014BF0"
@@ -11,7 +11,9 @@ categorie: "VATS"
 
 Système : [[VATS]] · Catégorie : [[Réglages - VATS]]
 
-Chance de toucher : effet de la portée de l'arme
+VATS : multiplie la portée de l'arme pour calculer la perte due à la distance (plus grand = on touche de plus loin)
+
+> **Vu dans le code** : lu dans [[sub_141579320]], à `0x141579320` dans IDA (touche **G**).
 
 - Nom complet : `fVATSChanceWeaponDistanceMultiplier`
 - Valeur dans le jeu : **1.25**

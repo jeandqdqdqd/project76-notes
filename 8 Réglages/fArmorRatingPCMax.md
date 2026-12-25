@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Armure, PC : niveau de qualité maximum"
+role: "Joueur : multiplicateur d'armure avec une compétence de 100"
 valeur: "1.4"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80149B0"
@@ -11,7 +11,9 @@ categorie: "Armure et dégâts"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armure et dégâts]]
 
-Armure, PC : niveau de qualité maximum
+Joueur : multiplicateur d'armure avec une compétence de 100
+
+> **Vu dans le code** : lu dans [[sub_141577FB0]], à `0x141577FB0` dans IDA (touche **G**).
 
 - Nom complet : `fArmorRatingPCMax`
 - Valeur dans le jeu : **1.4**

@@ -21,7 +21,7 @@ Retour : [[Réglages - Graphismes]]
 | `fAutoUvSimpSignificantAreaRatio:EnlightenExport` | EnlightenExport, image collée sur le modèle automatique, « Significant » simplifiée : coefficient de la zone | 0.1 | `Project76Profile.exe+8170DA0` |  |
 | [[fBeginLODDistMax\|fBeginLODDistMax:PSysLOD]] | PSysLOD, début : distance maximum de détail au loin | 0.456 | `Project76Profile.exe+8174178` |  |
 | [[fBlendSplitDirShadow\|fBlendSplitDirShadow:Display]] | Affichage, transition, ombres : direction de la séparation | 0 | `Project76Profile.exe+8171C70` |  |
-| `fBloodSplatterCountBase` | Sang sur l'écran : nombre de base | 2 | `Project76Profile.exe+8012170` |  |
+| `fBloodSplatterCountBase` | Taches de sang sur l'écran : nombre de base | 2 | `Project76Profile.exe+8012170` |  |
 | `fBloodSplatterCountRandomMargin` | Sang sur l'écran : marge au hasard de nombre | 1 | `Project76Profile.exe+80121D0` |  |
 | `fBloodSplatterDuration` | Sang sur l'écran : durée | 20 | `Project76Profile.exe+8011F70` |  |
 | [[fBloodSplatterFadeStart]] | Sang sur l'écran, début : atténuation | 0.4 | `Project76Profile.exe+8011F90` |  |

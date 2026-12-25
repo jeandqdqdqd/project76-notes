@@ -20,7 +20,7 @@ Système : [[Perks, magie et effets]]
 | [[fAddictionUsageMonitorThreshold]] | Dépendance, utilisation : seuil des mesures techniques | 70 | `Project76Profile.exe+801DDD8` |  |
 | [[fCloakEffectUpdateInterval\|fCloakEffectUpdateInterval:General]] | Général, invisibilité, effets : rythme de mise à jour | 0.5 | `Project76Profile.exe+804B088` |  |
 | `fCritEffectOnDeathPercent` | Coup critique : les effets sur la mort, en pourcentage | 25 | `Project76Profile.exe+8012790` |  |
-| `fDamagedRadsRegenDelay` | Dégâts, radiations : délai de récupération | 1 | `Project76Profile.exe+8018A50` |  |
+| `fDamagedRadsRegenDelay` | Attente après une prise de radiations, avant leur récupération, en secondes | 1 | `Project76Profile.exe+8018A50` |  |
 | `fDeathForceSpellImpactMult` | Mort, force, magie : multiplicateur d'impact | 2 | `Project76Profile.exe+8012D90` |  |
 | `fDiffMultEffectDuration_E` | Écart, multiplicateur : durée des effets (E) | 1 | `Project76Profile.exe+801B5A0` | Peut-être |
 | `fDiffMultEffectDuration_H` | Écart, multiplicateur : durée des effets (H) | 1 | `Project76Profile.exe+801B5E0` | Peut-être |
@@ -39,7 +39,7 @@ Système : [[Perks, magie et effets]]
 | [[fEffectShaderFillEdgeMinFadeRate]] | Effets, shaders, remplissage, bord : rythme minimum d'atténuation | 0.05 | `Project76Profile.exe+7FE3500` |  |
 | `fFastTravelHungerIncrease` | Voyage rapide : hausse de la nourriture et la boisson | 0 | `Project76Profile.exe+80199B0` | Peut-être |
 | `fFastTravelThirstIncrease` | Voyage rapide : hausse de la nourriture et la boisson | 0 | `Project76Profile.exe+80199D0` | Peut-être |
-| [[fLethalRads]] | Les radiations mortelle | 1000 | `Project76Profile.exe+8019C90` |  |
+| [[fLethalRads]] | Quantité de radiations qui remplit toute la barre de vie | 1000 | `Project76Profile.exe+8019C90` |  |
 | `fMagicAbsorbDistanceReachMult` | Effets magiques, perte, distance : multiplicateur de portée du bras | 3 | `Project76Profile.exe+801D298` | Peut-être |
 | `fMagicAbsorbVisualTimer` | Effets magiques, perte : minuteur de visibilité | 2.5 | `Project76Profile.exe+801DC38` |  |
 | [[fMagicAccumulatingModifierEffectHoldDuration]] | Effets magiques, accumulation, correction : durée de maintien | 0.5 | `Project76Profile.exe+801E0D8` |  |
@@ -109,7 +109,7 @@ Système : [[Perks, magie et effets]]
 | [[fMagicVACNoPartTargetedMult]] | Effets magiques, « VAC » sans les parties : multiplicateur de la cible | 1 | `Project76Profile.exe+801DDB8` |  |
 | `fMagicVACPartTargetedMult` | Effets magiques, « VAC », parties : multiplicateur de la cible | 0.1 | `Project76Profile.exe+801DD98` | Peut-être |
 | [[fModelReferenceEffectMaxWaitTime]] | Modèles 3D, objets placés, effets : durée maximum d'attente | 3 | `Project76Profile.exe+801DED8` |  |
-| [[fMoveEncumEffect]] | Déplacement, charge portée : les effets | 0.3 | `Project76Profile.exe+801ACB0` |  |
+| [[fMoveEncumEffect]] | Part de vitesse perdue quand le poids atteint fMoveWeightMax (0,3 = -30 %) | 0.3 | `Project76Profile.exe+801ACB0` |  |
 | `fPlayerMaxHungerRestorationForRespawn` | Joueur : récupération maximum de la nourriture et la boisson pour réapparition | 5400 | `Project76Profile.exe+8025720` | Peut-être |
 | `fPlayerMaxRadsRestorationForRespawn` | Joueur : récupération maximum des radiations pour réapparition | 750 | `Project76Profile.exe+8025700` | Peut-être |
 | `fPlayerMaxThirstRestorationForRespawn` | Joueur : récupération maximum de la nourriture et la boisson pour réapparition | 1800 | `Project76Profile.exe+8025740` | Peut-être |

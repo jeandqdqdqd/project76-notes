@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Chance de toucher : bonus de distance lié à la dispersion de l'arme"
+role: "VATS : bonus maximum quand la cible est toute proche"
 valeur: "0.8"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8014C30"
@@ -11,7 +11,9 @@ categorie: "VATS"
 
 Système : [[VATS]] · Catégorie : [[Réglages - VATS]]
 
-Chance de toucher : bonus de distance lié à la dispersion de l'arme
+VATS : bonus maximum quand la cible est toute proche
+
+> **Vu dans le code** : lu dans [[sub_141579320]], à `0x141579320` dans IDA (touche **G**).
 
 - Nom complet : `fVATSChanceConeDistanceBonus`
 - Valeur dans le jeu : **0.8**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Chance de toucher : valeur ajoutée au calcul de la distance"
+role: "VATS : base fixe ajoutée à l'effet de la distance"
 valeur: "0.05"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8014BD0"
@@ -11,7 +11,9 @@ categorie: "VATS"
 
 Système : [[VATS]] · Catégorie : [[Réglages - VATS]]
 
-Chance de toucher : valeur ajoutée au calcul de la distance
+VATS : base fixe ajoutée à l'effet de la distance
+
+> **Vu dans le code** : lu dans [[sub_141579320]], à `0x141579320` dans IDA (touche **G**).
 
 - Nom complet : `fVATSChanceDistanceOffset`
 - Valeur dans le jeu : **0.05**

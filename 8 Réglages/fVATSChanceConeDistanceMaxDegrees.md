@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Chance de toucher : dispersion maximale prise en compte, en degrés"
+role: "VATS : dispersion de l'arme, en degrés, à partir de laquelle le bonus de près ne va pas plus loin que fVATSChanceConeDistanceOffset"
 valeur: "20"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8014C90"
@@ -11,7 +11,9 @@ categorie: "VATS"
 
 Système : [[VATS]] · Catégorie : [[Réglages - VATS]]
 
-Chance de toucher : dispersion maximale prise en compte, en degrés
+VATS : dispersion de l'arme, en degrés, à partir de laquelle le bonus de près ne va pas plus loin que fVATSChanceConeDistanceOffset
+
+> **Vu dans le code** : lu dans [[sub_141579320]], à `0x141579320` dans IDA (touche **G**).
 
 - Nom complet : `fVATSChanceConeDistanceMaxDegrees`
 - Valeur dans le jeu : **20**

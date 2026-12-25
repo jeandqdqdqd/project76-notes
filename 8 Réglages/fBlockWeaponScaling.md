@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Parade : échelle des armes"
+role: "Blocage avec une arme : part qui dépend de la valeur de blocage"
 valeur: "0.2"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8014A90"
@@ -11,7 +11,9 @@ categorie: "Armes"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armes]]
 
-Parade : échelle des armes
+Blocage avec une arme : part qui dépend de la valeur de blocage
+
+> **Vu dans le code** : lu dans [[sub_141578030]], à `0x141578030` dans IDA (touche **G**).
 
 - Nom complet : `fBlockWeaponScaling`
 - Valeur dans le jeu : **0.2**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Armes, mains double, animations : multiplicateur de vitesse"
+role: "Multiplie la vitesse d'attaque des armes de mêlée à deux mains"
 valeur: "1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80132B0"
@@ -11,7 +11,9 @@ categorie: "Armes"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armes]]
 
-Armes, mains double, animations : multiplicateur de vitesse
+Multiplie la vitesse d'attaque des armes de mêlée à deux mains
+
+> **Vu dans le code** : lu dans [[sub_141577890]], à `0x141577890` dans IDA (touche **G**).
 
 - Nom complet : `fWeaponTwoHandedAnimationSpeedMult`
 - Valeur dans le jeu : **1**

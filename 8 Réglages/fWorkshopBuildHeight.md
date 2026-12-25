@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Atelier : hauteur de construction"
+role: "Atelier : hauteur de construction, vers le haut et vers le bas, quand la zone n'a pas la sienne"
 valeur: "1152"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FDE820"
@@ -11,7 +11,9 @@ categorie: "Atelier et CAMP"
 
 Système : [[CAMP et atelier]] · Catégorie : [[Réglages - Atelier et CAMP]]
 
-Atelier : hauteur de construction
+Atelier : hauteur de construction, vers le haut et vers le bas, quand la zone n'a pas la sienne
+
+> **Vu dans le code** : lu dans [[sub_140E7D3A0]], à `0x140E7D3A0` dans IDA (touche **G**).
 
 - Nom complet : `fWorkshopBuildHeight`
 - Valeur dans le jeu : **1152**

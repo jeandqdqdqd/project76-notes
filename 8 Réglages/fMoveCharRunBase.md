@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Déplacement, personnages : course de base"
+role: "Vitesse de course de base, en unités du jeu par seconde"
 valeur: "370"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+801AD90"
@@ -11,7 +11,9 @@ categorie: "Joueur"
 
 Système : [[Joueur]] · Catégorie : [[Réglages - Joueur]]
 
-Déplacement, personnages : course de base
+Vitesse de course de base, en unités du jeu par seconde
+
+> **Vu dans le code** : lu dans [[sub_141585100]], à `0x141585100` dans IDA (touche **G**).
 
 - Nom complet : `fMoveCharRunBase`
 - Valeur dans le jeu : **370**

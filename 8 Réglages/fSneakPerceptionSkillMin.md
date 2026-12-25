@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Discrétion, perception : les compétences minimum"
+role: "Discrétion : capacité à repérer d'un PNJ avec 0 en Perception"
 valeur: "10"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFB088"
@@ -11,7 +11,9 @@ categorie: "Discrétion et détection"
 
 Système : [[Discrétion]] · Catégorie : [[Réglages - Discrétion et détection]]
 
-Discrétion, perception : les compétences minimum
+Discrétion : capacité à repérer d'un PNJ avec 0 en Perception
+
+> **Vu dans le code** : lu dans [[sub_141573B00]], à `0x141573B00` dans IDA (touche **G**).
 
 - Nom complet : `fSneakPerceptionSkillMin`
 - Valeur dans le jeu : **10**

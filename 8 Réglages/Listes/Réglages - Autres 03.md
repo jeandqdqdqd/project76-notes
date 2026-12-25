@@ -15,12 +15,12 @@ Retour : [[Réglages - Autres]]
 | `fSecundaZOffset` | Lune : décalage, axe Z | 50 | `Project76Profile.exe+7FFA010` |  |
 | [[fSeenDataUpdateRadius]] | Données déjà vue : rayon de mise à jour | 1024 | `Project76Profile.exe+7FE81F8` |  |
 | `fSentTeamInviteExpirationDelaySeconds` | Envoi, équipe, invitations : délai de délai avant abandon, en secondes | 70 | `Project76Profile.exe+80277E0` |  |
-| [[fShieldBaseFactor]] | Coefficient de base de la protection | 0.45 | `Project76Profile.exe+8014A50` |  |
+| [[fShieldBaseFactor]] | Blocage avec un bouclier : base fixe ajoutée au résultat | 0.45 | `Project76Profile.exe+8014A50` |  |
 | `fShieldBashMax` | Protection : coup de crosse maximum | 0.25 | `Project76Profile.exe+8010F50` |  |
 | `fShieldBashMin` | Protection : coup de crosse minimum | 0.05 | `Project76Profile.exe+8010F30` |  |
 | `fShieldBashPCMax` | Protection, coup de crosse : le PC maximum | 0.25 | `Project76Profile.exe+8010F90` |  |
 | `fShieldBashPCMin` | Protection, coup de crosse : le PC minimum | 0.1 | `Project76Profile.exe+8010F70` |  |
-| [[fShieldScalingFactor]] | Protection : coefficient d'échelle | 0.2 | `Project76Profile.exe+8014A30` |  |
+| [[fShieldScalingFactor]] | Blocage avec un bouclier : part qui dépend de la valeur de blocage | 0.2 | `Project76Profile.exe+8014A30` |  |
 | `fShockBoltGrowWidth` | Électricité, flèches : largeur de hausse | 1 | `Project76Profile.exe+801D958` | Peut-être |
 | `fShockBoltsLength` | Électricité : longueur des flèches | 1024 | `Project76Profile.exe+801D8D8` | Peut-être |
 | `fShockBoltSmallWidth` | Électricité : largeur faible des flèches | 3 | `Project76Profile.exe+801D938` | Peut-être |
@@ -33,7 +33,7 @@ Retour : [[Réglages - Autres]]
 | `fShockSegmentLength` | Électricité : longueur des parties | 32 | `Project76Profile.exe+801DA98` | Peut-être |
 | `fShockSegmentVariance` | Électricité : écart des parties | 20 | `Project76Profile.exe+801DAB8` | Peut-être |
 | `fShockSubSegmentVariance` | Électricité : écart des parties secondaire | 0 | `Project76Profile.exe+801DAF8` | Peut-être |
-| `fShouldersUnderwaterThreshold` | Épaule : seuil de l'eau | 0.7 | `Project76Profile.exe+8017690` |  |
+| `fShouldersUnderwaterThreshold` | Part du corps dans l'eau à partir de laquelle une chute ne fait plus de dégâts | 0.7 | `Project76Profile.exe+8017690` |  |
 | `fShuffleCost` | Prix de mélange | 0 | `Project76Profile.exe+8019BF0` |  |
 | [[fShuffleCostPenaltyDurationInSeconds]] | Mélange, prix : durée de pénalité, en secondes | 300 | `Project76Profile.exe+8019C30` |  |
 | [[fShuffleCostPenaltyMultiplier]] | Mélange, prix : multiplicateur de pénalité | 2 | `Project76Profile.exe+8019C10` |  |
@@ -54,10 +54,10 @@ Retour : [[Réglages - Autres]]
 | [[fSubmergedLinearDampingV]] | Adoucissement linéaire de l'eau (V) | 4 | `Project76Profile.exe+8018690` |  |
 | `fSubSegmentVariance` | Écart des parties secondaire | 0 | `Project76Profile.exe+801DBD8` | Peut-être |
 | `fSummonDistanceCheckThreshold` | Invocation, distance : seuil de vérification | 750 | `Project76Profile.exe+801DF38` |  |
-| [[fSweetSpotAverage]] | Zone idéale : valeur en moyenne | 60 | `Project76Profile.exe+801B8B8` |  |
-| [[fSweetSpotEasy]] | Zone idéale : valeur facile | 80 | `Project76Profile.exe+801B898` |  |
-| [[fSweetSpotHard]] | Zone idéale : valeur stricte | 40 | `Project76Profile.exe+801B8D8` |  |
-| [[fSweetSpotVeryHard]] | Zone idéale : valeur très stricte | 20 | `Project76Profile.exe+801B8F8` |  |
+| [[fSweetSpotAverage]] | Crochetage, serrure moyenne : taille de la bonne zone | 60 | `Project76Profile.exe+801B8B8` |  |
+| [[fSweetSpotEasy]] | Crochetage, serrure facile : taille de la bonne zone | 80 | `Project76Profile.exe+801B898` |  |
+| [[fSweetSpotHard]] | Crochetage, serrure difficile : taille de la bonne zone | 40 | `Project76Profile.exe+801B8D8` |  |
+| [[fSweetSpotVeryHard]] | Crochetage, serrure très difficile : taille de la bonne zone | 20 | `Project76Profile.exe+801B8F8` |  |
 | `fTakeBackTimerSetting` | Ramassage, réglages : minuteur vers l'arrière | 20 | `Project76Profile.exe+7FFDE08` |  |
 | [[fTeamInvite_HoldButtonSecs]] | Équipe, invitations, maintien : les touches, en secondes | 0.75 | `Project76Profile.exe+804ADE8` |  |
 | `fTemporaryInvulnerabilityTimeOnBleedOut` | Durée de « Invulnerability » temporaire sur état à terre | 2 | `Project76Profile.exe+8028DA0` | Peut-être |

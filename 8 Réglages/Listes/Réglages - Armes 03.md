@@ -9,7 +9,7 @@ Retour : [[Réglages - Armes]]
 |---|---|---|---|---|
 | [[fMagicExplosionPowerMax]] | Effets magiques, explosions : énergie maximum | 100 | `Project76Profile.exe+801D338` |  |
 | `fMagicExplosionPowerMin` | Effets magiques, explosions : énergie minimum | 0 | `Project76Profile.exe+801D318` |  |
-| [[fMagicExplosionPowerMult]] | Effets magiques, explosions : multiplicateur d'énergie | 0.4 | `Project76Profile.exe+801D378` |  |
+| [[fMagicExplosionPowerMult]] | Explosion magique : importance de sa force, qui baisse avec la distance au centre | 0.4 | `Project76Profile.exe+801D378` |  |
 | `fMagicProjectileMaxDistance` | Effets magiques : distance maximum des projectiles | 10000 | `Project76Profile.exe+801D2F8` | Peut-être |
 | `fMaxLinearSpeedAfterExplosion:Explosion` | Explosion : vitesse linéaire maximum après les explosions | 2000 | `Project76Profile.exe+8061180` |  |
 | [[fMineAgeMax]] | Mines et pièges : l'âge maximum | 0 | `Project76Profile.exe+80112F0` |  |
@@ -124,17 +124,17 @@ Retour : [[Réglages - Armes]]
 | `fScopeExitingFadeInSec` | Zoom : apparition progressive de sortie, en secondes | 0.25 | `Project76Profile.exe+8027480` | Peut-être |
 | `fScopeExitingFadeOutSec` | Zoom : disparition progressive de sortie, en secondes | 0.25 | `Project76Profile.exe+80274A0` |  |
 | `fScopeSteadyAPDrainPerSec` | Zoom, points d'action (PA) stable, par seconde : perte | 10 | `Project76Profile.exe+8012770` |  |
-| [[fSmithingWeaponMax]] | Fabrication : les armes maximum | 1 | `Project76Profile.exe+801BC18` |  |
+| [[fSmithingWeaponMax]] | Fabrication d'armes : multiplicateur au niveau maximum de compétence (1 = pas de bonus) | 1 | `Project76Profile.exe+801BC18` |  |
 | `fSpawnExplosionOnGroundPickLength:Gameplay` | Jeu, apparition, explosions sur le sol : longueur de choix | 2048 | `Project76Profile.exe+8060E88` | Peut-être |
 | `fStagger1WeapAR` | Déséquilibre, armes : « AR » (n° 1) | 10 | `Project76Profile.exe+7FE5DC8` | Peut-être |
 | `fStagger2WeapAR` | Déséquilibre, armes : « AR » (n° 2) | 15 | `Project76Profile.exe+7FE5DE8` | Peut-être |
 | `fStaggerBowAR` | Déséquilibre, flèches : « AR » | 5 | `Project76Profile.exe+7FE5E08` | Peut-être |
-| [[fWeaponAccuracyConeOfFireNormalizationMax]] | Armes, tir, mise à l'échelle : cône maximum de précision | 20 | `Project76Profile.exe+8013D30` |  |
-| [[fWeaponAccuracyConeOfFireNormalizationMin]] | Armes, tir, mise à l'échelle : cône minimum de précision | 0 | `Project76Profile.exe+8013D10` |  |
-| [[fWeaponAccuracyConeOfFireWeight]] | Armes, précision, cône : poids de tir | 0.6 | `Project76Profile.exe+8013DD0` |  |
-| [[fWeaponAccuracyRecoilNormalizationMax]] | Armes, recul, mise à l'échelle : précision maximum | 30 | `Project76Profile.exe+8013D70` |  |
-| [[fWeaponAccuracyRecoilNormalizationMin]] | Armes, recul, mise à l'échelle : précision minimum | 0 | `Project76Profile.exe+8013D50` |  |
-| [[fWeaponAccuracyRecoilWeight]] | Armes, précision : poids du recul | 0.2 | `Project76Profile.exe+8013DF0` |  |
+| [[fWeaponAccuracyConeOfFireNormalizationMax]] | Précision affichée : dispersion qui donne la plus mauvaise note | 20 | `Project76Profile.exe+8013D30` |  |
+| [[fWeaponAccuracyConeOfFireNormalizationMin]] | Précision affichée : dispersion qui donne la meilleure note | 0 | `Project76Profile.exe+8013D10` |  |
+| [[fWeaponAccuracyConeOfFireWeight]] | Précision affichée : importance de la dispersion des tirs | 0.6 | `Project76Profile.exe+8013DD0` |  |
+| [[fWeaponAccuracyRecoilNormalizationMax]] | Précision affichée : recul qui donne la plus mauvaise note | 30 | `Project76Profile.exe+8013D70` |  |
+| [[fWeaponAccuracyRecoilNormalizationMin]] | Précision affichée : recul qui donne la meilleure note | 0 | `Project76Profile.exe+8013D50` |  |
+| [[fWeaponAccuracyRecoilWeight]] | Précision affichée : importance du recul | 0.2 | `Project76Profile.exe+8013DF0` |  |
 | `fWeaponBashMax` | Armes : coup de crosse maximum | 0.25 | `Project76Profile.exe+8010FD0` |  |
 | `fWeaponBashMin` | Armes : coup de crosse minimum | 0.1 | `Project76Profile.exe+8010FB0` |  |
 | `fWeaponBashPCMax` | Armes, coup de crosse : le PC maximum | 0.5 | `Project76Profile.exe+8011010` |  |
@@ -189,7 +189,7 @@ Retour : [[Réglages - Armes]]
 | `fWeaponConditionSpread7` | Armes : précision d'état (n° 7) | 0 | `Project76Profile.exe+80109D0` | Peut-être |
 | `fWeaponConditionSpread8` | Armes : précision d'état (n° 8) | 0 | `Project76Profile.exe+80109F0` | Peut-être |
 | `fWeaponConditionSpread9` | Armes : précision d'état (n° 9) | 0 | `Project76Profile.exe+8010A10` | Peut-être |
-| [[fWeaponTwoHandedAnimationSpeedMult]] | Armes, mains double, animations : multiplicateur de vitesse | 1 | `Project76Profile.exe+80132B0` |  |
+| [[fWeaponTwoHandedAnimationSpeedMult]] | Multiplie la vitesse d'attaque des armes de mêlée à deux mains | 1 | `Project76Profile.exe+80132B0` |  |
 | `iArrowInventoryChance` | Arc et flèches : chance de l'inventaire | 33 | `Project76Profile.exe+80113D0` | Peut-être |
 | `iArrowMaxCount` | Arc et flèches : nombre maximum | 32 | `Project76Profile.exe+8012A30` | Peut-être |
 | `iCombatRangedGrenadeThrowAtGroupTargetCountMax` | Combat des PNJ, à distance, grenades, lancer sur le groupe : nombre maximum de la cible | 3 | `Project76Profile.exe+8002800` |  |

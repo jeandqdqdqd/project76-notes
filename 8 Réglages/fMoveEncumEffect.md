@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Déplacement, charge portée : les effets"
+role: "Part de vitesse perdue quand le poids atteint fMoveWeightMax (0,3 = -30 %)"
 valeur: "0.3"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+801ACB0"
@@ -11,7 +11,9 @@ categorie: "Magie, chimie et effets"
 
 Système : [[Perks, magie et effets]] · Catégorie : [[Réglages - Magie, chimie et effets]]
 
-Déplacement, charge portée : les effets
+Part de vitesse perdue quand le poids atteint fMoveWeightMax (0,3 = -30 %)
+
+> **Vu dans le code** : lu dans [[sub_141585050]], à `0x141585050` dans IDA (touche **G**).
 
 - Nom complet : `fMoveEncumEffect`
 - Valeur dans le jeu : **0.3**

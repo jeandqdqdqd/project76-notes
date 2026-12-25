@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Chance de toucher : base quand le bras du joueur est blessé"
+role: "VATS : part de la chance de toucher gardée avec les deux bras blessés"
 valeur: "0.2"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8014CB0"
@@ -11,7 +11,9 @@ categorie: "VATS"
 
 Système : [[VATS]] · Catégorie : [[Réglages - VATS]]
 
-Chance de toucher : base quand le bras du joueur est blessé
+VATS : part de la chance de toucher gardée avec les deux bras blessés
+
+> **Vu dans le code** : lu dans [[sub_141579320]], à `0x141579320` dans IDA (touche **G**).
 
 - Nom complet : `fVATSChanceArmConditionBase`
 - Valeur dans le jeu : **0.2**

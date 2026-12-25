@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Discrétion : multiplicateur de la lumière"
+role: "Discrétion, vue : importance de la lumière en intérieur"
 valeur: "0.33"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFADC8"
@@ -11,7 +11,9 @@ categorie: "Discrétion et détection"
 
 Système : [[Discrétion]] · Catégorie : [[Réglages - Discrétion et détection]]
 
-Discrétion : multiplicateur de la lumière
+Discrétion, vue : importance de la lumière en intérieur
+
+> **Vu dans le code** : lu dans [[sub_141573B00]], à `0x141573B00` dans IDA (touche **G**).
 
 - Nom complet : `fSneakLightMult`
 - Valeur dans le jeu : **0.33**

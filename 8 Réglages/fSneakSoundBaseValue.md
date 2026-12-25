@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Discrétion : valeur de base des sons"
+role: "Discrétion, bruit : note de départ (négatif = il faut du bruit pour être repéré)"
 valeur: "-20"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFACC8"
@@ -11,7 +11,9 @@ categorie: "Discrétion et détection"
 
 Système : [[Discrétion]] · Catégorie : [[Réglages - Discrétion et détection]]
 
-Discrétion : valeur de base des sons
+Discrétion, bruit : note de départ (négatif = il faut du bruit pour être repéré)
+
+> **Vu dans le code** : lu dans [[sub_141573B00]], à `0x141573B00` dans IDA (touche **G**).
 
 - Nom complet : `fSneakSoundBaseValue`
 - Valeur dans le jeu : **-20**

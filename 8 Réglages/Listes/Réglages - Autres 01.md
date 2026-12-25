@@ -106,9 +106,9 @@ Retour : [[Réglages - Autres]]
 | `fConfidenceFoolhardy` | Le courage | 0 | `Project76Profile.exe+7FD4E80` | Peut-être |
 | `fCoveredAdvanceMinAdvanceDistanceMax` | À couvert : distance minimum maximum d'approche | 512 | `Project76Profile.exe+800F6F0` | Peut-être |
 | `fCoveredAdvanceMinAdvanceDistanceMin` | À couvert : distance minimum d'approche | 256 | `Project76Profile.exe+800F6D0` | Peut-être |
-| `fDamagedAPRegenDelay` | Dégâts, points d'action (PA) : délai de récupération | 1 | `Project76Profile.exe+80189F0` |  |
-| `fDamagedAVRegenDelay` | Dégâts, statistiques : délai de récupération | 1 | `Project76Profile.exe+80189B0` |  |
-| `fDamagedConditionRegenDelay` | Dégâts, état : délai de récupération | 30 | `Project76Profile.exe+8018A30` |  |
+| `fDamagedAPRegenDelay` | Attente avant que les PA remontent après une dépense, en secondes | 1 | `Project76Profile.exe+80189F0` |  |
+| `fDamagedAVRegenDelay` | Attente avant qu'une autre statistique remonte après une perte, en secondes | 1 | `Project76Profile.exe+80189B0` |  |
+| `fDamagedConditionRegenDelay` | Attente avant qu'un membre blessé se remette, en secondes | 30 | `Project76Profile.exe+8018A30` |  |
 | `fDebrisMaxVelocity` | Vitesse maximum des objets destructibles | 25 | `Project76Profile.exe+7FD3F78` |  |
 | `fDebrisMinExtent` | Étendue minimum des objets destructibles | 2 | `Project76Profile.exe+7FD3F58` |  |
 | [[fDecorateCost]] | Prix de la décoration | 1 | `Project76Profile.exe+7FDE4A0` |  |

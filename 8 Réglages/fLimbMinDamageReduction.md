@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Membres : baisse minimum de dégâts"
+role: "Dégâts à un membre : réduction minimum dès qu'il y a de la résistance (0,01 = 1 %)"
 valeur: "0.01"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8014FF0"
@@ -11,7 +11,9 @@ categorie: "Armure et dégâts"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armure et dégâts]]
 
-Membres : baisse minimum de dégâts
+Dégâts à un membre : réduction minimum dès qu'il y a de la résistance (0,01 = 1 %)
+
+> **Vu dans le code** : lu dans [[sub_14157C5D0]], à `0x14157C5D0` dans IDA (touche **G**).
 
 - Nom complet : `fLimbMinDamageReduction`
 - Valeur dans le jeu : **0.01**

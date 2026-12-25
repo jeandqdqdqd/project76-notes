@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Physique : vitesse minimum de dégâts"
+role: "Objet lancé : vitesse à dépasser pour faire des dégâts"
 valeur: "500"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8011E30"
@@ -11,7 +11,9 @@ categorie: "Armure et dégâts"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armure et dégâts]]
 
-Physique : vitesse minimum de dégâts
+Objet lancé : vitesse à dépasser pour faire des dégâts
+
+> **Vu dans le code** : lu dans [[sub_14154D670]], à `0x14154D670` dans IDA (touche **G**).
 
 - Nom complet : `fPhysicsDamageSpeedMin`
 - Valeur dans le jeu : **500**

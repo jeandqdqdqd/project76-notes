@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Sang sur l'écran, nombre : multiplicateur de dégâts"
+role: "Taches de sang sur l'écran : nombre ajouté selon les dégâts"
 valeur: "0.1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80121B0"
@@ -11,7 +11,9 @@ categorie: "Armure et dégâts"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armure et dégâts]]
 
-Sang sur l'écran, nombre : multiplicateur de dégâts
+Taches de sang sur l'écran : nombre ajouté selon les dégâts
+
+> **Vu dans le code** : lu dans [[sub_141579130]], à `0x141579130` dans IDA (touche **G**).
 
 - Nom complet : `fBloodSplatterCountDamageMult`
 - Valeur dans le jeu : **0.1**

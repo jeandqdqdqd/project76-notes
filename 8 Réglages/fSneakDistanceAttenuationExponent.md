@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Discrétion, distance : coefficient d'atténuation"
+role: "Discrétion : vitesse à laquelle vue et bruit baissent avec la distance (plus grand = plus vite)"
 valeur: "2"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFB0E8"
@@ -11,7 +11,9 @@ categorie: "Discrétion et détection"
 
 Système : [[Discrétion]] · Catégorie : [[Réglages - Discrétion et détection]]
 
-Discrétion, distance : coefficient d'atténuation
+Discrétion : vitesse à laquelle vue et bruit baissent avec la distance (plus grand = plus vite)
+
+> **Vu dans le code** : lu dans [[sub_141573B00]], à `0x141573B00` dans IDA (touche **G**).
 
 - Nom complet : `fSneakDistanceAttenuationExponent`
 - Valeur dans le jeu : **2**

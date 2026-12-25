@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Choix partiel facile"
+role: "Crochetage, serrure facile : zone où la serrure tourne un peu"
 valeur: "45"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+801B958"
@@ -11,7 +11,9 @@ categorie: "Autres"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Autres]]
 
-Choix partiel facile
+Crochetage, serrure facile : zone où la serrure tourne un peu
+
+> **Vu dans le code** : lu dans [[sub_1415868F0]], à `0x1415868F0` dans IDA (touche **G**).
 
 - Nom complet : `fPartialPickEasy`
 - Valeur dans le jeu : **45**

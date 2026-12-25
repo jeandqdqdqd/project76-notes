@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Chance de toucher : effet de la Perception du joueur"
+role: "VATS : chance de toucher ajoutée par point de Perception"
 valeur: "0.004"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8014B30"
@@ -11,7 +11,9 @@ categorie: "VATS"
 
 Système : [[VATS]] · Catégorie : [[Réglages - VATS]]
 
-Chance de toucher : effet de la Perception du joueur
+VATS : chance de toucher ajoutée par point de Perception
+
+> **Vu dans le code** : lu dans [[sub_141579320]], à `0x141579320` dans IDA (touche **G**).
 
 - Nom complet : `fVATSChancePerceptionMultiplier`
 - Valeur dans le jeu : **0.004**

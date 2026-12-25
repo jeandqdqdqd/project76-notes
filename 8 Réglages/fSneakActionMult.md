@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Discrétion : multiplicateur d'action"
+role: "Discrétion, bruit : importance du bruit des actions (tir, par exemple)"
 valeur: "1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFAF88"
@@ -11,7 +11,9 @@ categorie: "Discrétion et détection"
 
 Système : [[Discrétion]] · Catégorie : [[Réglages - Discrétion et détection]]
 
-Discrétion : multiplicateur d'action
+Discrétion, bruit : importance du bruit des actions (tir, par exemple)
+
+> **Vu dans le code** : lu dans [[sub_141573B00]], à `0x141573B00` dans IDA (touche **G**).
 
 - Nom complet : `fSneakActionMult`
 - Valeur dans le jeu : **1**

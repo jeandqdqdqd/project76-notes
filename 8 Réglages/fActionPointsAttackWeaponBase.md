@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Points d'action (PA), attaque : les armes de base"
+role: "Attaque puissante : PA de base, avant fPowerAttackActionPointsPenalty"
 valeur: "7"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8014D50"
@@ -11,7 +11,9 @@ categorie: "Armes"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armes]]
 
-Points d'action (PA), attaque : les armes de base
+Attaque puissante : PA de base, avant fPowerAttackActionPointsPenalty
+
+> **Vu dans le code** : lu dans [[sub_1415785B0]], à `0x1415785B0` dans IDA (touche **G**).
 
 - Nom complet : `fActionPointsAttackWeaponBase`
 - Valeur dans le jeu : **7**

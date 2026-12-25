@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Discrétion, agilité : les compétences minimum"
+role: "Discrétion : compétence du personnage accroupi avec 0 en Agilité"
 valeur: "0"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFAC48"
@@ -11,7 +11,9 @@ categorie: "Discrétion et détection"
 
 Système : [[Discrétion]] · Catégorie : [[Réglages - Discrétion et détection]]
 
-Discrétion, agilité : les compétences minimum
+Discrétion : compétence du personnage accroupi avec 0 en Agilité
+
+> **Vu dans le code** : lu dans [[sub_141573B00]], à `0x141573B00` dans IDA (touche **G**).
 
 - Nom complet : `fSneakAgilitySkillMin`
 - Valeur dans le jeu : **0**

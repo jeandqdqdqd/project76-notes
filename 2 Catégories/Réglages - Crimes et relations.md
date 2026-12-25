@@ -19,7 +19,7 @@ Système : [[PNJ et IA]]
 | `fAlignMinKarma` | Alignement : les relations minimum | -1000 | `Project76Profile.exe+7FD4DA8` | Peut-être |
 | `fAlignVeryEvilMaxKarma` | Alignement, morale très : les relations maximum | -750 | `Project76Profile.exe+7FD4CB8` | Peut-être |
 | `fAlignVeryGoodMinKarma` | Alignement, morale très : les relations minimum | 750 | `Project76Profile.exe+7FD4D18` | Peut-être |
-| [[fBountyRewardServerCut]] | Prime, récompenses, serveur : coupure | 0.5 | `Project76Profile.exe+801A570` | Oui |
+| [[fBountyRewardServerCut]] | Part de la prime qui disparaît avant d'être donnée (0,5 = la moitié) | 0.5 | `Project76Profile.exe+801A570` | Oui |
 | `fCrimeAlarmRespMult` | Crimes, alerte : multiplicateur de réaction | 1.7 | `Project76Profile.exe+7FFCE08` | Peut-être |
 | `fCrimeBufferObjectDamage` | Crimes, réserve : dégâts des objets | 99999 | `Project76Profile.exe+801A510` | Peut-être |
 | `fCrimeBufferObjectDamageTimer` | Crimes, réserve, objets : minuteur de dégâts | 0 | `Project76Profile.exe+801A4F0` | Peut-être |

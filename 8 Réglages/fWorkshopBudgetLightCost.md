@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Atelier, budget : prix de la lumière"
+role: "Budget de construction : prix ajouté pour un objet qui éclaire (supposé)"
 valeur: "1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FDF008"
@@ -11,7 +11,9 @@ categorie: "Atelier et CAMP"
 
 Système : [[CAMP et atelier]] · Catégorie : [[Réglages - Atelier et CAMP]]
 
-Atelier, budget : prix de la lumière
+Budget de construction : prix ajouté pour un objet qui éclaire (supposé)
+
+> **Vu dans le code** : lu dans [[sub_140EBBA10]], à `0x140EBBA10` dans IDA (touche **G**).
 
 - Nom complet : `fWorkshopBudgetLightCost`
 - Valeur dans le jeu : **1**

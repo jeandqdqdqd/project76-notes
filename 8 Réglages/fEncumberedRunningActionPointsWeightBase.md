@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Charge portée, course : poids de base des points d'action (PA)"
+role: "Coût de la course trop chargé avec un poids nul (1 = normal)"
 valeur: "1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+801BD38"
@@ -11,7 +11,9 @@ categorie: "Joueur"
 
 Système : [[Joueur]] · Catégorie : [[Réglages - Joueur]]
 
-Charge portée, course : poids de base des points d'action (PA)
+Coût de la course trop chargé avec un poids nul (1 = normal)
+
+> **Vu dans le code** : lu dans [[sub_141585EF0]], à `0x141585EF0` dans IDA (touche **G**).
 
 - Nom complet : `fEncumberedRunningActionPointsWeightBase`
 - Valeur dans le jeu : **1**

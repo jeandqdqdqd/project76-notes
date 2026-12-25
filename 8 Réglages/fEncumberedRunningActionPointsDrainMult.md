@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Charge portée, course, points d'action (PA) : multiplicateur de perte"
+role: "PA perdus par seconde en courant trop chargé, avant les effets du poids et de l'Endurance"
 valeur: "3"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8017B90"
@@ -11,7 +11,9 @@ categorie: "Joueur"
 
 Système : [[Joueur]] · Catégorie : [[Réglages - Joueur]]
 
-Charge portée, course, points d'action (PA) : multiplicateur de perte
+PA perdus par seconde en courant trop chargé, avant les effets du poids et de l'Endurance
+
+> **Vu dans le code** : lu dans [[sub_141585EF0]], à `0x141585EF0` dans IDA (touche **G**).
 
 - Nom complet : `fEncumberedRunningActionPointsDrainMult`
 - Valeur dans le jeu : **3**

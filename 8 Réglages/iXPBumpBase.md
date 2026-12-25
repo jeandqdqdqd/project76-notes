@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Expérience : la réaction quand on bouscule de base"
+role: "Expérience demandée en plus à chaque nouveau niveau (ignoré si le jeu a chargé une courbe)"
 valeur: "75"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+801AE70"
@@ -11,7 +11,9 @@ categorie: "Joueur"
 
 Système : [[Joueur]] · Catégorie : [[Réglages - Joueur]]
 
-Expérience : la réaction quand on bouscule de base
+Expérience demandée en plus à chaque nouveau niveau (ignoré si le jeu a chargé une courbe)
+
+> **Vu dans le code** : lu dans [[sub_1415861F0]], à `0x1415861F0` dans IDA (touche **G**).
 
 - Nom complet : `iXPBumpBase`
 - Valeur dans le jeu : **75**

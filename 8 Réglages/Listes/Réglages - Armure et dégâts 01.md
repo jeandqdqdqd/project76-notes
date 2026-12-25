@@ -11,15 +11,15 @@ Retour : [[Réglages - Armure et dégâts]]
 | `bArmorConditionDamage` | Armure. Option : dégâts d'état (1 = oui, 0 = non) | 1 | `Project76Profile.exe+8010BF0` | Peut-être |
 | `bEnablePowerArmorHUD` | Armure assistée. Active : l'affichage en jeu (1 = oui, 0 = non) | 1 | `Project76Profile.exe+8042F50` |  |
 | `bEssentialTakeNoDamage:GamePlay` | Jeu. Option : ramassage indispensable sans dégâts (1 = oui, 0 = non) | 1 | `Project76Profile.exe+805DA88` | Peut-être |
-| `bFallDamageEnabled` | Active : les dégâts de chute (1 = oui, 0 = non) | 1 | `Project76Profile.exe+80176D0` |  |
+| `bFallDamageEnabled` | Active les dégâts de chute (1 = oui, 0 = non) | 1 | `Project76Profile.exe+80176D0` |  |
 | `bHealthBarShowing:GamePlay` | Jeu, vie, jauge. Option : affichage (1 = oui, 0 = non) | 0 | `Project76Profile.exe+805DA68` |  |
 | `bHealthRegenFromRacePlayerOnly:General` | Général, vie, joueur, uniquement. Option : récupération depuis la race (1 = oui, 0 = non) | 1 | `Project76Profile.exe+7FFF218` |  |
 | `bShowDamageNumbers:Adventure` | Adventure. Affiche : nombre de dégâts (1 = oui, 0 = non) | 0 | `Project76Profile.exe+8042E50` |  |
 | `bShowDamageNumbers:Survival` | Survival. Affiche : nombre de dégâts (1 = oui, 0 = non) | 0 | `Project76Profile.exe+8042E70` |  |
 | `bUseNormalizedDamageResistFormula` | Résistance, « Formula ». Utilise : dégâts de mise à l'échelle (1 = oui, 0 = non) | 0 | `Project76Profile.exe+8014450` |  |
 | [[fActionPointsBlockDmgMult]] | Points d'action (PA), parade : multiplicateur de dégâts | 0 | `Project76Profile.exe+80131D0` |  |
-| [[fActionPointsPowerAttackMult]] | Points d'action (PA) : multiplicateur d'attaque puissante | 1.5 | `Project76Profile.exe+802C688` |  |
-| [[fActionPointsPowerBashBase]] | Points d'action (PA), énergie : coup de crosse de base | 10 | `Project76Profile.exe+8013250` |  |
+| [[fActionPointsPowerAttackMult]] | Multiplie le coût en PA d'une attaque puissante au corps à corps | 1.5 | `Project76Profile.exe+802C688` |  |
+| [[fActionPointsPowerBashBase]] | PA de base dépensés par un coup de crosse puissant | 10 | `Project76Profile.exe+8013250` |  |
 | `fActorArmorDesirabilityDamageMult` | Personnages, armure, intérêt d'un choix : multiplicateur de dégâts | 0.5 | `Project76Profile.exe+8017630` | Peut-être |
 | `fActorArmorDesirabilitySkillMult` | Personnages, armure, intérêt d'un choix : multiplicateur des compétences | 10 | `Project76Profile.exe+8017650` | Peut-être |
 | `fActorSwimBreathDamage` | Personnages : dégâts de la respiration | 0.08 | `Project76Profile.exe+8017C30` | Peut-être |
@@ -28,7 +28,7 @@ Retour : [[Réglages - Armure et dégâts]]
 | `fAimCrippleWobbleMultipleLimbs` | Visée, membres blessés, balancement : les membres groupés | 1 | `Project76Profile.exe+8014ED0` |  |
 | `fAimCrippleWobbleSingleLimb` | Visée, membres blessés, balancement : les membres seuls | 0.5 | `Project76Profile.exe+8014EB0` |  |
 | `fAIMeleeArmorMult` | PNJ, au corps à corps : multiplicateur d'armure | 1 | `Project76Profile.exe+800EC70` | Peut-être |
-| [[fAimStabilityCrippledArmPenalty]] | Visée, stabilité, membres blessés : pénalité des membres | -0.2 | `Project76Profile.exe+8014E50` |  |
+| [[fAimStabilityCrippledArmPenalty]] | Stabilité de visée ajoutée par bras blessé (négatif = la visée tremble plus) | -0.2 | `Project76Profile.exe+8014E50` |  |
 | `fAIPowerAttackCreatureChance` | PNJ, attaque puissante : chance des créatures | 75 | `Project76Profile.exe+8010010` | Peut-être |
 | `fAIPowerAttackKnockdownBonus` | PNJ, attaque puissante : bonus de déséquilibre | 15 | `Project76Profile.exe+8010070` | Peut-être |
 | `fAIPowerAttackNPCChance` | PNJ, attaque puissante : chance des PNJ | 20 | `Project76Profile.exe+8010030` | Peut-être |
@@ -36,28 +36,28 @@ Retour : [[Réglages - Armure et dégâts]]
 | [[fAnimateDelayHealthBarSpeed]] | Animations, délai, vie : vitesse de la jauge | 2 | `Project76Profile.exe+7FFD948` |  |
 | `fAPRestoredOnPowerArmorExit` | Sortie : récupération des points d'action (PA) sur l'armure assistée | 30 | `Project76Profile.exe+8019DF0` | Peut-être |
 | `fArmorBaseFactor` | Armure : coefficient de base | 0 | `Project76Profile.exe+8014950` | Peut-être |
-| [[fArmorRatingBase]] | Armure : niveau de qualité de base | 1 | `Project76Profile.exe+8014990` |  |
-| [[fArmorRatingMax]] | Armure : niveau de qualité maximum | 2.5 | `Project76Profile.exe+8014970` |  |
-| [[fArmorRatingPCBase]] | Armure, PC : niveau de qualité de base | 1 | `Project76Profile.exe+80149D0` |  |
-| [[fArmorRatingPCMax]] | Armure, PC : niveau de qualité maximum | 1.4 | `Project76Profile.exe+80149B0` |  |
+| [[fArmorRatingBase]] | PNJ : multiplicateur d'armure avec une compétence de 0 (sert aussi au blocage) | 1 | `Project76Profile.exe+8014990` |  |
+| [[fArmorRatingMax]] | PNJ : multiplicateur d'armure avec une compétence de 100 (sert aussi au blocage) | 2.5 | `Project76Profile.exe+8014970` |  |
+| [[fArmorRatingPCBase]] | Joueur : multiplicateur d'armure avec une compétence de 0 | 1 | `Project76Profile.exe+80149D0` |  |
+| [[fArmorRatingPCMax]] | Joueur : multiplicateur d'armure avec une compétence de 100 | 1.4 | `Project76Profile.exe+80149B0` |  |
 | `fArmorWeightLightMaxMod` | Armure, poids : correction maximum de la lumière | 0.6 | `Project76Profile.exe+80175B0` | Peut-être |
 | `fAudioRumblePowerAttackAdj:audio` | Audio, son, vibration de manette, attaque puissante : « Adj » | -0.15 | `Project76Profile.exe+805A020` |  |
-| [[fAVDHealthStartEndMult]] | Statistiques calculées, vie, début : multiplicateur de fin | 5 | `Project76Profile.exe+7FFF3B8` |  |
-| [[fAVDMeleeDamageMult]] | Statistiques calculées, au corps à corps : multiplicateur de dégâts | 0.05 | `Project76Profile.exe+7FFF058` |  |
+| [[fAVDHealthStartEndMult]] | Vie ajoutée par point d'Endurance, quel que soit le niveau | 5 | `Project76Profile.exe+7FFF3B8` |  |
+| [[fAVDMeleeDamageMult]] | Dégâts de mêlée ajoutés par point de Force (0,05 = +5 %) | 0.05 | `Project76Profile.exe+7FFF058` |  |
 | `fAVDUnarmedDamageMult` | Statistiques calculées, au corps à corps : multiplicateur de dégâts | 0 | `Project76Profile.exe+7FFF038` |  |
-| `fBlockPowerAttackMult` | Parade : multiplicateur d'attaque puissante | 1 | `Project76Profile.exe+8014AB0` |  |
-| [[fBloodSplatterCountDamageBase]] | Sang sur l'écran : dégâts de base de nombre | 0 | `Project76Profile.exe+8012190` |  |
-| [[fBloodSplatterCountDamageMult]] | Sang sur l'écran, nombre : multiplicateur de dégâts | 0.1 | `Project76Profile.exe+80121B0` |  |
+| `fBlockPowerAttackMult` | Multiplie le blocage contre une attaque puissante | 1 | `Project76Profile.exe+8014AB0` |  |
+| [[fBloodSplatterCountDamageBase]] | Taches de sang sur l'écran : nombre fixe ajouté au calcul des dégâts | 0 | `Project76Profile.exe+8012190` |  |
+| [[fBloodSplatterCountDamageMult]] | Taches de sang sur l'écran : nombre ajouté selon les dégâts | 0.1 | `Project76Profile.exe+80121B0` |  |
 | `fClothingArmorBase` | Tissus : armure de base | 0 | `Project76Profile.exe+8017050` |  |
 | `fClothingArmorScale` | Tissus : échelle d'armure | 1 | `Project76Profile.exe+8017030` |  |
 | `fDamageArmConditionBase` | Dégâts : état de base des membres | 0.2 | `Project76Profile.exe+8012710` | Peut-être |
 | `fDamageArmConditionMult` | Dégâts, membres : multiplicateur d'état | 0.8 | `Project76Profile.exe+80126F0` | Peut-être |
-| [[fDamagedHealthRegenDelay]] | Dégâts, vie : délai de récupération | 0.5 | `Project76Profile.exe+80189D0` |  |
+| [[fDamagedHealthRegenDelay]] | Attente avant que la vie remonte après une perte, en secondes | 0.5 | `Project76Profile.exe+80189D0` |  |
 | `fDamageNumberMaxDistance` | Dégâts : distance maximum de nombre | 8000 | `Project76Profile.exe+80239E0` | Peut-être |
-| [[fDamagePCSkillMax]] | PC, compétences : dégâts maximum | 1.5 | `Project76Profile.exe+80125B0` |  |
-| [[fDamagePCSkillMin]] | PC, compétences : dégâts minimum | 1 | `Project76Profile.exe+8012590` |  |
-| [[fDamageSkillMax]] | Compétences : dégâts maximum | 3 | `Project76Profile.exe+8012570` |  |
-| [[fDamageSkillMin]] | Compétences : dégâts minimum | 1 | `Project76Profile.exe+8012550` |  |
+| [[fDamagePCSkillMax]] | Joueur : multiplicateur de dégâts avec une compétence d'arme de 100 | 1.5 | `Project76Profile.exe+80125B0` |  |
+| [[fDamagePCSkillMin]] | Joueur : multiplicateur de dégâts avec une compétence d'arme de 0 | 1 | `Project76Profile.exe+8012590` |  |
+| [[fDamageSkillMax]] | PNJ : multiplicateur de dégâts avec une compétence d'arme de 100 | 3 | `Project76Profile.exe+8012570` |  |
+| [[fDamageSkillMin]] | PNJ : multiplicateur de dégâts avec une compétence d'arme de 0 | 1 | `Project76Profile.exe+8012550` |  |
 | [[fDamageStrengthBase]] | Force de base de dégâts | 1 | `Project76Profile.exe+8012650` |  |
 | `fDamageStrengthMult` | Dégâts : multiplicateur de force | 0.1 | `Project76Profile.exe+8012670` |  |
 | `fDamageToArmorPercentage` | Dégâts avant armure, en pourcentage | 0.35 | `Project76Profile.exe+8012690` | Peut-être |
@@ -124,24 +124,24 @@ Retour : [[Réglages - Armure et dégâts]]
 | `fHealthDataValue4` | Vie : valeur des données (n° 4) | 1.4 | `Project76Profile.exe+7FD34B8` | Peut-être |
 | `fHealthDataValue5` | Vie : valeur des données (n° 5) | 1.5 | `Project76Profile.exe+7FD3518` | Peut-être |
 | `fHealthDataValue6` | Vie : valeur des données (n° 6) | 1.6 | `Project76Profile.exe+7FD3578` | Peut-être |
-| [[fHealthEnduranceMult]] | Vie : multiplicateur de la fatigue | 0 | `Project76Profile.exe+7FFF3D8` |  |
-| [[fHealthEnduranceOffset]] | Vie : décalage de la fatigue | 0 | `Project76Profile.exe+7FFF3F8` |  |
+| [[fHealthEnduranceMult]] | Vie gagnée à chaque niveau, par point d'Endurance (à 0, monter de niveau ne donne rien) | 0 | `Project76Profile.exe+7FFF3D8` |  |
+| [[fHealthEnduranceOffset]] | Vie fixe gagnée à chaque niveau, sans compter l'Endurance | 0 | `Project76Profile.exe+7FFF3F8` |  |
 | [[fHealthRegenDelayMax]] | Vie : délai maximum de récupération | 5 | `Project76Profile.exe+7FFF0B8` |  |
 | `fInitialPowerAttackDelay` | Délai au départ d'attaque puissante | 0.3 | `Project76Profile.exe+805FCA0` | Peut-être |
 | `fInitialPowerBashDelay` | Énergie : délai au départ de coup de crosse | 0.3 | `Project76Profile.exe+805FCE0` | Peut-être |
-| [[fKnockbackDamageBase]] | Dégâts de base de déséquilibre | 0 | `Project76Profile.exe+8012990` |  |
-| [[fKnockbackDamageMult]] | Déséquilibre : multiplicateur de dégâts | 5 | `Project76Profile.exe+80129B0` |  |
-| [[fKnockdownBaseHealthThreshold]] | Déséquilibre : seuil de base de la vie | 75 | `Project76Profile.exe+8012F50` |  |
-| [[fKnockdownCurrentHealthThreshold]] | Déséquilibre : seuil en cours de la vie | 50 | `Project76Profile.exe+8012F70` |  |
-| [[fKnockdownDamageBase]] | Dégâts de base de déséquilibre | 0 | `Project76Profile.exe+80128F0` |  |
-| [[fKnockdownDamageMult]] | Déséquilibre : multiplicateur de dégâts | 0.3 | `Project76Profile.exe+8012910` |  |
-| [[fLimbArmorBase]] | Membres : armure de base | 0 | `Project76Profile.exe+8014FB0` |  |
-| [[fLimbArmorDmgReductionExp]] | Membres, armure, dégâts : expérience de baisse | 0.365 | `Project76Profile.exe+8014FD0` |  |
-| [[fLimbArmorFactor]] | Membres : coefficient d'armure | 1 | `Project76Profile.exe+8014F90` |  |
-| [[fLimbDamageBase]] | Les membres blessés de base | 0 | `Project76Profile.exe+8014F70` |  |
-| [[fLimbDamageFactor]] | Coefficient des membres blessés | 0.15 | `Project76Profile.exe+8014F50` |  |
-| [[fLimbMaxDamageReduction]] | Membres : baisse maximum de dégâts | 0.99 | `Project76Profile.exe+8015010` |  |
-| [[fLimbMinDamageReduction]] | Membres : baisse minimum de dégâts | 0.01 | `Project76Profile.exe+8014FF0` |  |
+| [[fKnockbackDamageBase]] | Recul sur un coup : force fixe | 0 | `Project76Profile.exe+8012990` |  |
+| [[fKnockbackDamageMult]] | Recul sur un coup : force ajoutée selon les dégâts | 5 | `Project76Profile.exe+80129B0` |  |
+| [[fKnockdownBaseHealthThreshold]] | Chute sur un coup : toujours si les dégâts dépassent ce % de la vie de base | 75 | `Project76Profile.exe+8012F50` |  |
+| [[fKnockdownCurrentHealthThreshold]] | Chute sur un coup : jamais si les dégâts ne dépassent pas ce % de la vie restante | 50 | `Project76Profile.exe+8012F70` |  |
+| [[fKnockdownDamageBase]] | Chute sur un coup : valeur fixe ajoutée à la chance | 0 | `Project76Profile.exe+80128F0` |  |
+| [[fKnockdownDamageMult]] | Chute sur un coup : chance ajoutée selon les dégâts | 0.3 | `Project76Profile.exe+8012910` |  |
+| [[fLimbArmorBase]] | Dégâts à un membre : résistance fixe ajoutée pour tous | 0 | `Project76Profile.exe+8014FB0` |  |
+| [[fLimbArmorDmgReductionExp]] | Dégâts à un membre : puissance du calcul dégâts ÷ résistance (forme de la réduction) | 0.365 | `Project76Profile.exe+8014FD0` |  |
+| [[fLimbArmorFactor]] | Dégâts à un membre : importance de la résistance (plus grand = mieux protégé) | 1 | `Project76Profile.exe+8014F90` |  |
+| [[fLimbDamageBase]] | Dégâts à un membre : valeur fixe ajoutée aux dégâts dans la comparaison avec la résistance | 0 | `Project76Profile.exe+8014F70` |  |
+| [[fLimbDamageFactor]] | Dégâts à un membre : importance des dégâts face à la résistance (plus grand = la résistance protège moins) | 0.15 | `Project76Profile.exe+8014F50` |  |
+| [[fLimbMaxDamageReduction]] | Dégâts à un membre : réduction maximum possible (0,99 = 99 %) | 0.99 | `Project76Profile.exe+8015010` |  |
+| [[fLimbMinDamageReduction]] | Dégâts à un membre : réduction minimum dès qu'il y a de la résistance (0,01 = 1 %) | 0.01 | `Project76Profile.exe+8014FF0` |  |
 | `fLowLevelNPCBaseHealthMult` | Niveau bas, PNJ : multiplicateur de base de la vie | 0.25 | `Project76Profile.exe+8017070` | Peut-être |
 | `fMagicLesserPowerCooldownTimer` | Effets magiques, énergie faible : minuteur de temps de repos | 3 | `Project76Profile.exe+801E098` |  |
 | `fMagicResistActorSkillBase` | Effets magiques, résistance, personnages : les compétences de base | 0 | `Project76Profile.exe+801D1F8` | Peut-être |
@@ -183,15 +183,15 @@ Retour : [[Réglages - Armure et dégâts]]
 | `fPhysicalMaxDamageReduction_NORM` | Physique : baisse maximum normale de dégâts | 0.8 | `Project76Profile.exe+80144D0` |  |
 | `fPhysicalMinDamageReduction` | Physique : baisse minimum de dégâts | 0.01 | `Project76Profile.exe+8013EF0` |  |
 | `fPhysicalMinDamageReduction_NORM` | Physique : baisse minimum normale de dégâts | 0.01 | `Project76Profile.exe+80144F0` |  |
-| [[fPhysicsDamage1Damage]] | Physique : dégâts (n° 1) | 1 | `Project76Profile.exe+8011D90` |  |
-| `fPhysicsDamage1Mass` | Physique : masse de dégâts (n° 1) | 20 | `Project76Profile.exe+8011D30` |  |
-| [[fPhysicsDamage2Damage]] | Physique : dégâts (n° 2) | 5 | `Project76Profile.exe+8011DB0` |  |
-| `fPhysicsDamage2Mass` | Physique : masse de dégâts (n° 2) | 50 | `Project76Profile.exe+8011D50` |  |
-| [[fPhysicsDamage3Damage]] | Physique : dégâts (n° 3) | 100 | `Project76Profile.exe+8011DD0` |  |
-| `fPhysicsDamage3Mass` | Physique : masse de dégâts (n° 3) | 100 | `Project76Profile.exe+8011D70` |  |
-| [[fPhysicsDamageSpeedBase]] | Physique : vitesse de base de dégâts | 1 | `Project76Profile.exe+8011DF0` |  |
-| [[fPhysicsDamageSpeedMin]] | Physique : vitesse minimum de dégâts | 500 | `Project76Profile.exe+8011E30` |  |
-| [[fPhysicsDamageSpeedMult]] | Physique, dégâts : multiplicateur de vitesse | 0.0001 | `Project76Profile.exe+8011E10` |  |
+| [[fPhysicsDamage1Damage]] | Objet lancé : dégâts de base d'un petit objet | 1 | `Project76Profile.exe+8011D90` |  |
+| `fPhysicsDamage1Mass` | Objet lancé : poids minimum pour faire des dégâts (petit objet) | 20 | `Project76Profile.exe+8011D30` |  |
+| [[fPhysicsDamage2Damage]] | Objet lancé : dégâts de base d'un objet moyen | 5 | `Project76Profile.exe+8011DB0` |  |
+| `fPhysicsDamage2Mass` | Objet lancé : poids à partir duquel il compte comme moyen | 50 | `Project76Profile.exe+8011D50` |  |
+| [[fPhysicsDamage3Damage]] | Objet lancé : dégâts de base d'un objet lourd | 100 | `Project76Profile.exe+8011DD0` |  |
+| `fPhysicsDamage3Mass` | Objet lancé : poids à partir duquel il compte comme lourd | 100 | `Project76Profile.exe+8011D70` |  |
+| [[fPhysicsDamageSpeedBase]] | Objet lancé : multiplicateur de dégâts de départ, avant l'effet de la vitesse | 1 | `Project76Profile.exe+8011DF0` |  |
+| [[fPhysicsDamageSpeedMin]] | Objet lancé : vitesse à dépasser pour faire des dégâts | 500 | `Project76Profile.exe+8011E30` |  |
+| [[fPhysicsDamageSpeedMult]] | Objet lancé : hausse des dégâts selon la vitesse | 0.0001 | `Project76Profile.exe+8011E10` |  |
 | `fPlayerBaseReviveHealth` | Joueur, réanimation : la vie de base | 1 | `Project76Profile.exe+80257A0` | Peut-être |
 | [[fPlayerHealthHeartbeatFast]] | Joueur : rythme rapide de la vie | 0.1 | `Project76Profile.exe+8017110` |  |
 | [[fPlayerHealthHeartbeatSlow]] | Joueur : rythme lent de la vie | 0.2 | `Project76Profile.exe+80170F0` |  |

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Membres : armure de base"
+role: "Dégâts à un membre : résistance fixe ajoutée pour tous"
 valeur: "0"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8014FB0"
@@ -11,7 +11,9 @@ categorie: "Armure et dégâts"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armure et dégâts]]
 
-Membres : armure de base
+Dégâts à un membre : résistance fixe ajoutée pour tous
+
+> **Vu dans le code** : lu dans [[sub_14157C5D0]], à `0x14157C5D0` dans IDA (touche **G**).
 
 - Nom complet : `fLimbArmorBase`
 - Valeur dans le jeu : **0**

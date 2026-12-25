@@ -57,11 +57,11 @@ Retour : [[Réglages - Joueur]]
 | `fSpawnMapPlayerRelevanceDist` | Apparition, carte, joueur : distance de « Relevance » | 2000 | `Project76Profile.exe+7FFED88` | Peut-être |
 | `fSpawnMapTooClosePlayerSortMult` | Apparition, carte, trop près, joueur : multiplicateur de tri | 0.5 | `Project76Profile.exe+7FFEDE8` | Peut-être |
 | `fSpeedOfSoundDefault` | Sons : vitesse par défaut | 24010 | `Project76Profile.exe+8033460` |  |
-| [[fSprintActionPointsDrainMult]] | Sprint, points d'action (PA) : multiplicateur de perte | 11 | `Project76Profile.exe+8017B10` |  |
-| [[fSprintActionPointsEndBase]] | Sprint, points d'action (PA) : fin de base | 1.05 | `Project76Profile.exe+801BCF8` |  |
-| [[fSprintActionPointsEndMult]] | Sprint, points d'action (PA) : multiplicateur de fin | -0.02 | `Project76Profile.exe+801BD18` |  |
-| [[fSprintActionPointsWeightBase]] | Sprint : poids de base des points d'action (PA) | 1 | `Project76Profile.exe+801BCB8` |  |
-| [[fSprintActionPointsWeightMult]] | Sprint, points d'action (PA) : multiplicateur de poids | 0 | `Project76Profile.exe+801BCD8` |  |
+| [[fSprintActionPointsDrainMult]] | PA perdus par seconde de sprint, avant les effets du poids et de l'Endurance | 11 | `Project76Profile.exe+8017B10` |  |
+| [[fSprintActionPointsEndBase]] | Coût du sprint avec 0 en Endurance (1 = normal) | 1.05 | `Project76Profile.exe+801BCF8` |  |
+| [[fSprintActionPointsEndMult]] | Effet de chaque point d'Endurance sur le coût du sprint (négatif = moins cher) | -0.02 | `Project76Profile.exe+801BD18` |  |
+| [[fSprintActionPointsWeightBase]] | Coût du sprint avec un poids nul (1 = normal) | 1 | `Project76Profile.exe+801BCB8` |  |
+| [[fSprintActionPointsWeightMult]] | Hausse du coût du sprint selon le poids (0 = le poids ne compte pas) | 0 | `Project76Profile.exe+801BCD8` |  |
 | `fSprintBatteryDrainRate` | Sprint, batterie : rythme de perte | 15 | `Project76Profile.exe+8019CD0` |  |
 | `fSprintBreathThreshold_A` | Sprint : seuil de la respiration | 0.65 | `Project76Profile.exe+8019F10` |  |
 | `fSprintBreathThreshold_B` | Sprint : seuil de la respiration, part de bleu | 0.4 | `Project76Profile.exe+8019F30` |  |
@@ -104,7 +104,7 @@ Retour : [[Réglages - Joueur]]
 | `iLevCharLevelDifferenceMax` | Niveau : écart maximum des personnages | 0 | `Project76Profile.exe+7FE37E0` |  |
 | `iLightLevelExteriorMod` | Lumière, niveau : correction en extérieur | 0 | `Project76Profile.exe+7FFAE68` | Peut-être |
 | `iLightLevelInteriorMod` | Lumière, niveau : correction en intérieur | 25 | `Project76Profile.exe+7FFAE48` | Peut-être |
-| [[iLightLevelMax]] | Lumière : niveau maximum | 150 | `Project76Profile.exe+7FFAEA8` |  |
+| [[iLightLevelMax]] | Discrétion, vue : lumière maximum prise en compte ; au-dessus, l'ombre n'aide plus | 150 | `Project76Profile.exe+7FFAEA8` |  |
 | `iLockLevelMaxAverage` | Niveau maximum en moyenne de verrouillage | 50 | `Project76Profile.exe+7FD3278` |  |
 | `iLockLevelMaxBarred` | « Barred » : niveau maximum de verrouillage | 251 | `Project76Profile.exe+7FD32F8` |  |
 | `iLockLevelMaxChained` | Série : niveau maximum de verrouillage | 252 | `Project76Profile.exe+7FD3318` |  |
@@ -144,8 +144,8 @@ Retour : [[Réglages - Joueur]]
 | `iTrainingJourneymanSkill` | Formation : les compétences moyens | 50 | `Project76Profile.exe+80171B0` | Peut-être |
 | `iTrainingMasterSkill` | Formation, difficulté : les compétences | 90 | `Project76Profile.exe+80171F0` | Peut-être |
 | `iTrainingNumAllowedPerLevel` | Par niveau permis : nombre de la formation | 5 | `Project76Profile.exe+8017190` | Peut-être |
-| [[iXPBase]] | Expérience : valeur de base | 200 | `Project76Profile.exe+801AE50` |  |
-| [[iXPBumpBase]] | Expérience : la réaction quand on bouscule de base | 75 | `Project76Profile.exe+801AE70` |  |
+| [[iXPBase]] | Expérience demandée pour chaque niveau, avant la hausse (ignoré si le jeu a chargé une courbe) | 200 | `Project76Profile.exe+801AE50` |  |
+| [[iXPBumpBase]] | Expérience demandée en plus à chaque nouveau niveau (ignoré si le jeu a chargé une courbe) | 75 | `Project76Profile.exe+801AE70` |  |
 | `iXPRewardDiscoverMapMarker` | Expérience, récompenses, découverte : les repères de la carte | 20 | `Project76Profile.exe+8019730` | Peut-être |
 | `iXPRewardDiscoverSecretArea` | Expérience, récompenses, découverte : la zone secrète | 20 | `Project76Profile.exe+8019750` | Peut-être |
 | `iXPRewardKillOpponent` | Expérience, récompenses, mise à mort : les ennemis | 20 | `Project76Profile.exe+8019710` | Peut-être |

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Effets magiques, explosions : multiplicateur d'énergie"
+role: "Explosion magique : importance de sa force, qui baisse avec la distance au centre"
 valeur: "0.4"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+801D378"
@@ -11,7 +11,9 @@ categorie: "Armes"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armes]]
 
-Effets magiques, explosions : multiplicateur d'énergie
+Explosion magique : importance de sa force, qui baisse avec la distance au centre
+
+> **Vu dans le code** : lu dans [[sub_1415882A0]], à `0x1415882A0` dans IDA (touche **G**).
 
 - Nom complet : `fMagicExplosionPowerMult`
 - Valeur dans le jeu : **0.4**

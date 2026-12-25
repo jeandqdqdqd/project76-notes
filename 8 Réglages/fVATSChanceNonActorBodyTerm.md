@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Chance de toucher : valeur utilisée pour une cible qui n'est pas un personnage"
+role: "VATS : valeur utilisée à la place de celle du membre quand la cible n'en a pas (objet, par exemple)"
 valeur: "50"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8014D10"
@@ -11,7 +11,9 @@ categorie: "VATS"
 
 Système : [[VATS]] · Catégorie : [[Réglages - VATS]]
 
-Chance de toucher : valeur utilisée pour une cible qui n'est pas un personnage
+VATS : valeur utilisée à la place de celle du membre quand la cible n'en a pas (objet, par exemple)
+
+> **Vu dans le code** : lu dans [[sub_141579320]], à `0x141579320` dans IDA (touche **G**).
 
 - Nom complet : `fVATSChanceNonActorBodyTerm`
 - Valeur dans le jeu : **50**

@@ -23,7 +23,7 @@ Retour : [[Réglages - Combat]]
 | [[fProjectileNearMissDist\|fProjectileNearMissDist:Combat]] | Combat, projectiles : distance manquante de près | 400 | `Project76Profile.exe+8061530` |  |
 | `fRemoteCombatMissedAttack` | De loin, en combat : attaque manquant | 4 | `Project76Profile.exe+7FFDA68` | Peut-être |
 | `fServerMineTriggerRadiusMutliplier:Combat` | Combat, serveur, mines et pièges, déclenchement : multiplicateur de rayon | 0.5 | `Project76Profile.exe+7FE2AA8` | Oui |
-| [[fSneakCombatMod]] | Discrétion : correction en combat | -0.4 | `Project76Profile.exe+7FFC988` |  |
+| [[fSneakCombatMod]] | Discrétion : change la capacité à repérer d'un PNJ en alerte (-0,4 = -40 % ; seulement en combat, supposé) | -0.4 | `Project76Profile.exe+7FFC988` |  |
 | [[fTargetFinderFalloffBorderHeight\|fTargetFinderFalloffBorderHeight:Combat]] | Combat, cible, recherche, atténuation : hauteur du bord | 50 | `Project76Profile.exe+8036208` |  |
 | [[fTargetFinderFalloffBorderMaxMult\|fTargetFinderFalloffBorderMaxMult:Combat]] | Combat, cible, recherche, atténuation : multiplicateur maximum du bord | 15 | `Project76Profile.exe+80361C8` |  |
 | [[fTargetFinderFalloffBorderMaxRange\|fTargetFinderFalloffBorderMaxRange:Combat]] | Combat, cible, recherche, atténuation : portée maximum du bord | 6000 | `Project76Profile.exe+80361A8` |  |
@@ -42,8 +42,8 @@ Retour : [[Réglages - Combat]]
 | `iCombatChargingAngleOffsetCount` | Combat des PNJ, charge, angle : nombre de décalage | 2 | `Project76Profile.exe+8004300` |  |
 | `iCombatChargingAngleOffsetGoalCount` | Combat des PNJ, charge, angle, décalage : nombre de la destination | 2 | `Project76Profile.exe+8004320` |  |
 | [[iCombatChargingDirectionOffsetCount]] | Combat des PNJ, charge, direction : nombre de décalage | 2 | `Project76Profile.exe+8004340` |  |
-| [[iCombatDismemberPartChance]] | Combat des PNJ, membre arraché : chance des parties | 20 | `Project76Profile.exe+8012F90` |  |
-| [[iCombatExplodePartChance]] | Combat des PNJ, explosions : chance des parties | 0 | `Project76Profile.exe+8012FB0` |  |
+| [[iCombatDismemberPartChance]] | Chance de base d'arracher un membre, en % | 20 | `Project76Profile.exe+8012F90` |  |
+| [[iCombatExplodePartChance]] | Chance de base de faire exploser un membre, en % (testée avant l'arrachement) | 0 | `Project76Profile.exe+8012FB0` |  |
 | `iCombatGroupMemberKilledGlanceCount` | Combat des PNJ, groupe, membres du groupe, mise à mort : nombre de regard | 2 | `Project76Profile.exe+8000B20` |  |
 | `iCombatHighPriorityModifier` | Combat des PNJ : correction de priorité haute | 100 | `Project76Profile.exe+80118F0` | Peut-être |
 | `iCombatHoverLocationCheckCount` | Combat des PNJ, en vol, lieu : nombre de vérification | 8 | `Project76Profile.exe+8006EA0` | Peut-être |

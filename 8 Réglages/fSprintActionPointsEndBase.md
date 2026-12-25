@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Sprint, points d'action (PA) : fin de base"
+role: "Coût du sprint avec 0 en Endurance (1 = normal)"
 valeur: "1.05"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+801BCF8"
@@ -11,7 +11,9 @@ categorie: "Joueur"
 
 Système : [[Joueur]] · Catégorie : [[Réglages - Joueur]]
 
-Sprint, points d'action (PA) : fin de base
+Coût du sprint avec 0 en Endurance (1 = normal)
+
+> **Vu dans le code** : lu dans [[sub_141585EA0]], à `0x141585EA0` dans IDA (touche **G**).
 
 - Nom complet : `fSprintActionPointsEndBase`
 - Valeur dans le jeu : **1.05**

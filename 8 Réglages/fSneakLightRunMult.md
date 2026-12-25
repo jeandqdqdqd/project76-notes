@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Discrétion, lumière : multiplicateur de course"
+role: "Discrétion, vue : visibilité ajoutée quand on court, en plus du mouvement (0,4 = +40 %)"
 valeur: "0.4"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFAFE8"
@@ -11,7 +11,9 @@ categorie: "Discrétion et détection"
 
 Système : [[Discrétion]] · Catégorie : [[Réglages - Discrétion et détection]]
 
-Discrétion, lumière : multiplicateur de course
+Discrétion, vue : visibilité ajoutée quand on court, en plus du mouvement (0,4 = +40 %)
+
+> **Vu dans le code** : lu dans [[sub_141573B00]], à `0x141573B00` dans IDA (touche **G**).
 
 - Nom complet : `fSneakLightRunMult`
 - Valeur dans le jeu : **0.4**

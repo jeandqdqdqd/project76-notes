@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Armes, précision : poids de champ de vision"
+role: "Précision affichée : importance du zoom de l'arme"
 valeur: "0.4"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8013E10"
@@ -11,7 +11,9 @@ categorie: "Caméra"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Caméra]]
 
-Armes, précision : poids de champ de vision
+Précision affichée : importance du zoom de l'arme
+
+> **Vu dans le code** : lu dans [[sub_141577200]], à `0x141577200` dans IDA (touche **G**).
 
 - Nom complet : `fWeaponAccuracyFOVWeight`
 - Valeur dans le jeu : **0.4**

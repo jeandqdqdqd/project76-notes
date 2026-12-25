@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Discrétion, compétences : multiplicateur de déplacement"
+role: "Discrétion, bruit : importance de l'écart entre qui repère et qui se cache"
 valeur: "0.25"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFAB28"
@@ -11,7 +11,9 @@ categorie: "Discrétion et détection"
 
 Système : [[Discrétion]] · Catégorie : [[Réglages - Discrétion et détection]]
 
-Discrétion, compétences : multiplicateur de déplacement
+Discrétion, bruit : importance de l'écart entre qui repère et qui se cache
+
+> **Vu dans le code** : lu dans [[sub_141573B00]], à `0x141573B00` dans IDA (touche **G**).
 
 - Nom complet : `fSneakSkillMovementMult`
 - Valeur dans le jeu : **0.25**

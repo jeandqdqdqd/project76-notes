@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Déplacement, vol : multiplicateur de marche"
+role: "Multiplie la vitesse de marche pour obtenir la vitesse de vol lente"
 valeur: "20"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+801AD50"
@@ -11,7 +11,9 @@ categorie: "Joueur"
 
 Système : [[Joueur]] · Catégorie : [[Réglages - Joueur]]
 
-Déplacement, vol : multiplicateur de marche
+Multiplie la vitesse de marche pour obtenir la vitesse de vol lente
+
+> **Vu dans le code** : lu dans [[sub_1415851D0]], à `0x1415851D0` dans IDA (touche **G**).
 
 - Nom complet : `fMoveFlyWalkMult`
 - Valeur dans le jeu : **20**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Crochetage, compétences : multiplicateur de choix partiel"
+role: "Crochetage : zone où la serrure tourne un peu, agrandie par point de compétence"
 valeur: "0.015"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+801B938"
@@ -11,7 +11,9 @@ categorie: "Joueur"
 
 Système : [[Joueur]] · Catégorie : [[Réglages - Joueur]]
 
-Crochetage, compétences : multiplicateur de choix partiel
+Crochetage : zone où la serrure tourne un peu, agrandie par point de compétence
+
+> **Vu dans le code** : lu dans [[sub_1415868F0]], à `0x1415868F0` dans IDA (touche **G**).
 
 - Nom complet : `fLockpickSkillPartialPickMult`
 - Valeur dans le jeu : **0.015**

@@ -10,10 +10,10 @@ Retour : [[Réglages - Armes]]
 | `bCombatFurnitureShouldReload` | Combat des PNJ, meubles. Option : rechargement demandé (1 = oui, 0 = non) | 0 | `Project76Profile.exe+8002260` |  |
 | `bDisableExplosionLimbDamage` | Explosions. Désactive : les membres blessés (1 = oui, 0 = non) | 0 | `Project76Profile.exe+8013C30` | Peut-être |
 | `bWeaponConditionDamage` | Armes. Option : dégâts d'état (1 = oui, 0 = non) | 1 | `Project76Profile.exe+80127B0` | Peut-être |
-| [[fActionPointsAttackWeaponBase]] | Points d'action (PA), attaque : les armes de base | 7 | `Project76Profile.exe+8014D50` |  |
-| [[fActionPointsAttackWeaponMult]] | Points d'action (PA), attaque : multiplicateur des armes | 0.1 | `Project76Profile.exe+8014D70` |  |
+| [[fActionPointsAttackWeaponBase]] | Attaque puissante : PA de base, avant fPowerAttackActionPointsPenalty | 7 | `Project76Profile.exe+8014D50` |  |
+| [[fActionPointsAttackWeaponMult]] | Attaque puissante : PA ajoutés selon le poids de l'arme, avant fPowerAttackActionPointsPenalty | 0.1 | `Project76Profile.exe+8014D70` |  |
 | `fActionPointsReload` | Points d'action (PA) : rechargement | 10 | `Project76Profile.exe+802C540` | Peut-être |
-| `fActionPointsRunAndGunMult` | Points d'action (PA) : multiplicateur de course et les armes à feu | 0 | `Project76Profile.exe+802C6A8` |  |
+| `fActionPointsRunAndGunMult` | Multiplie le coût en PA des attaques hors VATS (0 = gratuites dans ce calcul) | 0 | `Project76Profile.exe+802C6A8` |  |
 | `fActionPointsSwitchWeapon` | Points d'action (PA), changement : les armes | 10 | `Project76Profile.exe+802C560` | Peut-être |
 | `fActionPointsToggleWeaponDrawn` | Points d'action (PA), changement, armes : le rendu | 10 | `Project76Profile.exe+802C580` | Peut-être |
 | `fActorWeaponDesirabilityDamageMult` | Personnages, armes, intérêt d'un choix : multiplicateur de dégâts | 0.5 | `Project76Profile.exe+80175F0` | Peut-être |
@@ -59,7 +59,7 @@ Retour : [[Réglages - Armes]]
 | `fAimModelRecoilMinDegSingleCrippledLimbMult` | Visée de l'arme, recul, membres blessés seuls : multiplicateur minimum des membres, en degrés | 1.5 | `Project76Profile.exe+8013410` |  |
 | [[fAimModelRecoilRunawayExp]] | Visée de l'arme, recul : expérience de fuite | 3 | `Project76Profile.exe+80362C0` |  |
 | [[fAimModelRecoilSpringForce]] | Visée de l'arme, recul : force d'effet ressort | 3000 | `Project76Profile.exe+8036320` |  |
-| [[fAimStabilityCrouchedScopeMult]] | Visée, stabilité, accroupi : multiplicateur du zoom | 1.05 | `Project76Profile.exe+8014E70` |  |
+| [[fAimStabilityCrouchedScopeMult]] | Multiplie la stabilité de visée du joueur dans une posture précise (accroupi avec une lunette, supposé) | 1.05 | `Project76Profile.exe+8014E70` |  |
 | `fAIPowerAttackRecoilBonus` | PNJ, attaque puissante : bonus du recul | 10 | `Project76Profile.exe+8010050` | Peut-être |
 | `fAIRangedWeaponMult` | PNJ, à distance : multiplicateur des armes | 5 | `Project76Profile.exe+800ECB0` | Peut-être |
 | `fAITeammateKeepWeaponDrawnAfterCombatTimer` | PNJ, équipe, maintien, armes : minuteur du rendu après en combat | 20 | `Project76Profile.exe+7FFCEA8` |  |
@@ -71,33 +71,33 @@ Retour : [[Réglages - Armes]]
 | `fArrowBounceBlockPercentage` | Arc et flèches, rebond : parade, en pourcentage | 0.95 | `Project76Profile.exe+8012A90` | Peut-être |
 | [[fArrowBounceLinearSpeed]] | Arc et flèches : vitesse linéaire de rebond | 0.1 | `Project76Profile.exe+8012A70` |  |
 | `fArrowBounceRotateSpeed` | Arc et flèches, rebond : vitesse de rotation | 7.5 | `Project76Profile.exe+8012A50` | Peut-être |
-| [[fArrowBowFastMult]] | Arc et flèches : multiplicateur rapide des flèches | 1 | `Project76Profile.exe+8012B30` |  |
-| [[fArrowBowMinTime]] | Arc et flèches : durée minimum des flèches | 0.8 | `Project76Profile.exe+8012B10` |  |
-| [[fArrowBowSlowMult]] | Arc et flèches : multiplicateur lent des flèches | 0.5 | `Project76Profile.exe+8012B50` |  |
+| [[fArrowBowFastMult]] | Arc : vitesse d'arme considérée comme rapide (perte de vitesse maximum pour la flèche) | 1 | `Project76Profile.exe+8012B30` |  |
+| [[fArrowBowMinTime]] | Arc : temps avant que la puissance commence à monter, en secondes | 0.8 | `Project76Profile.exe+8012B10` |  |
+| [[fArrowBowSlowMult]] | Arc : vitesse d'arme considérée comme lente (pas de perte de vitesse pour la flèche) | 0.5 | `Project76Profile.exe+8012B50` |  |
 | `fArrowFakeMass` | Arc et flèches : masse de remplaçant | 0.25 | `Project76Profile.exe+8011410` | Peut-être |
 | `fArrowGravityBase` | Arc et flèches : la trajectoire de base | 0.3 | `Project76Profile.exe+8012AB0` | Peut-être |
 | `fArrowGravityMin` | Arc et flèches : la trajectoire minimum | 0.05 | `Project76Profile.exe+8012AF0` | Peut-être |
 | `fArrowGravityMult` | Arc et flèches : multiplicateur de la trajectoire | 0.002 | `Project76Profile.exe+8012AD0` | Peut-être |
 | `fArrowMaxDistance` | Arc et flèches : distance maximum | 2000 | `Project76Profile.exe+8011550` | Peut-être |
-| [[fArrowMinBowVelocity]] | Arc et flèches : vitesse minimum des flèches | 0.7 | `Project76Profile.exe+8012BD0` |  |
+| [[fArrowMinBowVelocity]] | Arc : part de la vitesse de la flèche gardée avec l'arc le plus rapide | 0.7 | `Project76Profile.exe+8012BD0` |  |
 | [[fArrowMinDistanceForTrails]] | Arc et flèches, traînée : distance minimum | 300 | `Project76Profile.exe+8012C30` |  |
-| [[fArrowMinPower]] | Arc et flèches : énergie minimum | 0.35 | `Project76Profile.exe+8012B90` |  |
+| [[fArrowMinPower]] | Arc : puissance d'un tir lâché tout de suite (1 = pleine puissance) | 0.35 | `Project76Profile.exe+8012B90` |  |
 | `fArrowMinSpeedForTrails` | Arc et flèches : vitesse minimum pour la traînée | 1500 | `Project76Profile.exe+8012C10` |  |
-| [[fArrowMinVelocity]] | Arc et flèches : vitesse minimum | 0.2 | `Project76Profile.exe+8012BB0` |  |
+| [[fArrowMinVelocity]] | Arc : part de la vitesse maximum gardée par une flèche tirée à la puissance minimum | 0.2 | `Project76Profile.exe+8012BB0` |  |
 | `fArrowOptimalDistance` | Arc et flèches : distance idéale | 1000 | `Project76Profile.exe+8011530` | Peut-être |
 | `fArrowSpeedMult` | Arc et flèches : multiplicateur de vitesse | 1500 | `Project76Profile.exe+8012A10` | Peut-être |
-| [[fArrowWeakGravity]] | Arc et flèches : la trajectoire moins bonne | 1.75 | `Project76Profile.exe+8012BF0` |  |
-| [[fArrowWobbleAmplitude]] | Arc et flèches : intensité de balancement | 0.1 | `Project76Profile.exe+7FE2B48` |  |
-| [[fArrowWobbleCurve]] | Arc et flèches : courbe de balancement | 1 | `Project76Profile.exe+7FE2B08` |  |
-| [[fArrowWobbleDuration]] | Arc et flèches : durée de balancement | 1 | `Project76Profile.exe+7FE2B28` |  |
-| [[fArrowWobblePeriod]] | Arc et flèches : rythme de balancement | 0.05 | `Project76Profile.exe+7FE2B68` |  |
+| [[fArrowWeakGravity]] | Gravité d'une flèche tirée sans puissance (plus grand = elle tombe plus vite) | 1.75 | `Project76Profile.exe+8012BF0` |  |
+| [[fArrowWobbleAmplitude]] | Flèche : taille du tremblement au départ | 0.1 | `Project76Profile.exe+7FE2B48` |  |
+| [[fArrowWobbleCurve]] | Flèche : façon dont le tremblement diminue (plus grand = plus régulier) | 1 | `Project76Profile.exe+7FE2B08` |  |
+| [[fArrowWobbleDuration]] | Flèche : durée du tremblement, multipliée par la force du tir | 1 | `Project76Profile.exe+7FE2B28` |  |
+| [[fArrowWobblePeriod]] | Flèche : durée d'un aller-retour du tremblement, en secondes | 0.05 | `Project76Profile.exe+7FE2B68` |  |
 | [[fAttachedArrowAgeMax]] | Liaison, flèches : l'âge maximum | 10 | `Project76Profile.exe+7FD3678` |  |
 | `fAutomaticWeaponBurstCooldownTime` | Armes automatique, rafale : durée de temps de repos | 1 | `Project76Profile.exe+8012750` | Peut-être |
 | `fAutomaticWeaponBurstFireTime` | Armes automatique, rafale : durée de tir | 1 | `Project76Profile.exe+8012730` | Peut-être |
 | `fBlockAmountWeaponMult` | Parade, nombre : multiplicateur des armes | 1 | `Project76Profile.exe+8012830` | Peut-être |
-| [[fBlockWeaponBase]] | Parade : les armes de base | 1 | `Project76Profile.exe+8014A70` |  |
-| [[fBlockWeaponScaling]] | Parade : échelle des armes | 0.2 | `Project76Profile.exe+8014A90` |  |
-| [[fBowDrawTime]] | Arc et flèches : arme sortie | 1.6667 | `Project76Profile.exe+8012B70` |  |
+| [[fBlockWeaponBase]] | Blocage avec une arme : base fixe ajoutée au résultat | 1 | `Project76Profile.exe+8014A70` |  |
+| [[fBlockWeaponScaling]] | Blocage avec une arme : part qui dépend de la valeur de blocage | 0.2 | `Project76Profile.exe+8014A90` |  |
+| [[fBowDrawTime]] | Arc : temps pour tendre l'arc à fond, en secondes (divisé par la vitesse de l'arme) | 1.6667 | `Project76Profile.exe+8012B70` |  |
 | `fBowHoldTimer` | Arc et flèches : minuteur de maintien | 0.8 | `Project76Profile.exe+7FFDA08` | Peut-être |
 | `fBowZoomActionPointsDrainMult` | Arc et flèches, zoom, points d'action (PA) : multiplicateur de perte | 15 | `Project76Profile.exe+8017B50` |  |
 | `fBowZoomActionPointsRegenDelay` | Arc et flèches, zoom, points d'action (PA) : délai de récupération | 0 | `Project76Profile.exe+8017B70` |  |
@@ -146,8 +146,8 @@ Retour : [[Réglages - Armes]]
 | `fCombatExplosionStaggerPowerThreshold` | Combat des PNJ, explosions, déséquilibre : seuil d'énergie | 0.25 | `Project76Profile.exe+80137D0` |  |
 | `fCombatFindBetterWeaponTime` | Combat des PNJ, recherche : durée des armes meilleurs | 5 | `Project76Profile.exe+800F070` | Peut-être |
 | [[fCombatFollowTargetAimConeAngle]] | Combat des PNJ, suivre la cible, visée : angle de cône | 120 | `Project76Profile.exe+800A940` |  |
-| [[fCombatGrenadeBounceTimeMax]] | Combat des PNJ, grenade : durée maximum de rebond | 5 | `Project76Profile.exe+8013CF0` |  |
-| [[fCombatGrenadeBounceTimeMin]] | Combat des PNJ, grenade : durée minimum de rebond | 0.5 | `Project76Profile.exe+8013CD0` |  |
+| [[fCombatGrenadeBounceTimeMax]] | Grenade : temps de rebond maximum ; le jeu prend le milieu entre le minimum et le maximum | 5 | `Project76Profile.exe+8013CF0` |  |
+| [[fCombatGrenadeBounceTimeMin]] | Grenade : temps de rebond minimum ; le jeu prend le milieu entre le minimum et le maximum | 0.5 | `Project76Profile.exe+8013CD0` |  |
 | `fCombatHideCheckViewConeDistanceMax` | Combat des PNJ, se cacher, vérification, regard : distance maximum de cône | 4096 | `Project76Profile.exe+80008C0` |  |
 | `fCombatHideCheckViewConeDistanceMin` | Combat des PNJ, se cacher, vérification, regard : distance minimum de cône | 1024 | `Project76Profile.exe+80008A0` |  |
 | [[fCombatHitConeAngle]] | Combat des PNJ, impact : angle de cône | 35 | `Project76Profile.exe+8010CD0` |  |

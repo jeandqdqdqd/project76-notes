@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Coup critique : multiplicateur du bonus de charge"
+role: "Multiplie le bonus de charge du critique donné au calcul (par l'arme, supposé)"
 valeur: "1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+801BE18"
@@ -11,7 +11,9 @@ categorie: "VATS"
 
 Système : [[VATS]] · Catégorie : [[Réglages - VATS]]
 
-Coup critique : multiplicateur du bonus de charge
+Multiplie le bonus de charge du critique donné au calcul (par l'arme, supposé)
+
+> **Vu dans le code** : lu dans [[sub_141586D80]], à `0x141586D80` dans IDA (touche **G**).
 
 - Nom complet : `fVATSCriticalChargeBonusMult`
 - Valeur dans le jeu : **1**

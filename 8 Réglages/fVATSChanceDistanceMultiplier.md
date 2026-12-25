@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Chance de toucher : effet de la distance (plus ou moins de chance de loin)"
+role: "VATS : importance de la distance dans la chance de toucher"
 valeur: "3"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8014B50"
@@ -11,7 +11,9 @@ categorie: "VATS"
 
 Système : [[VATS]] · Catégorie : [[Réglages - VATS]]
 
-Chance de toucher : effet de la distance (plus ou moins de chance de loin)
+VATS : importance de la distance dans la chance de toucher
+
+> **Vu dans le code** : lu dans [[sub_141579320]], à `0x141579320` dans IDA (touche **G**).
 
 - Nom complet : `fVATSChanceDistanceMultiplier`
 - Valeur dans le jeu : **3**

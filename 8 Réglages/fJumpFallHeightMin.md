@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Saut : hauteur minimum de chute"
+role: "Hauteur de chute sans dégâts pour le joueur, en unités du jeu"
 valeur: "700"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80176F0"
@@ -11,7 +11,9 @@ categorie: "Joueur"
 
 Système : [[Joueur]] · Catégorie : [[Réglages - Joueur]]
 
-Saut : hauteur minimum de chute
+Hauteur de chute sans dégâts pour le joueur, en unités du jeu
+
+> **Vu dans le code** : lu dans [[sub_142967570]], à `0x142967570` dans IDA (touche **G**).
 
 - Nom complet : `fJumpFallHeightMin`
 - Valeur dans le jeu : **700**

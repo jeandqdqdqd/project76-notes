@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Corps à corps : distance maximale pour attaquer en VATS"
+role: "VATS au corps à corps : au-delà de cette distance, la chance de toucher est de 0 (des atouts peuvent la changer)"
 valeur: "400"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8012EF0"
@@ -11,7 +11,9 @@ categorie: "VATS"
 
 Système : [[VATS]] · Catégorie : [[Réglages - VATS]]
 
-Corps à corps : distance maximale pour attaquer en VATS
+VATS au corps à corps : au-delà de cette distance, la chance de toucher est de 0 (des atouts peuvent la changer)
+
+> **Vu dans le code** : lu dans [[sub_141579320]], à `0x141579320` dans IDA (touche **G**).
 
 - Nom complet : `fVATSMeleeMaxDistance`
 - Valeur dans le jeu : **400**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Atelier, courbe du chemin : les câbles minimum"
+role: "Atelier : mou d'un fil électrique très court"
 valeur: "0.05"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FDAC20"
@@ -11,7 +11,9 @@ categorie: "Atelier et CAMP"
 
 Système : [[CAMP et atelier]] · Catégorie : [[Réglages - Atelier et CAMP]]
 
-Atelier, courbe du chemin : les câbles minimum
+Atelier : mou d'un fil électrique très court
+
+> **Vu dans le code** : lu dans [[sub_140E24800]], à `0x140E24800` dans IDA (touche **G**).
 
 - Nom complet : `fWorkshopSplineMinSlack:Workshop`
 - Valeur dans le jeu : **0.05**

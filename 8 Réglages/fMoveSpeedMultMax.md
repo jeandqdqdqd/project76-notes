@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Déplacement : multiplicateur de vitesse maximum"
+role: "Bonus de vitesse maximum pris en compte, en % (100 = vitesse normale)"
 valeur: "120"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+801AD10"
@@ -11,7 +11,9 @@ categorie: "Joueur"
 
 Système : [[Joueur]] · Catégorie : [[Réglages - Joueur]]
 
-Déplacement : multiplicateur de vitesse maximum
+Bonus de vitesse maximum pris en compte, en % (100 = vitesse normale)
+
+> **Vu dans le code** : lu dans [[sub_141585050]], à `0x141585050` dans IDA (touche **G**).
 
 - Nom complet : `fMoveSpeedMultMax`
 - Valeur dans le jeu : **120**

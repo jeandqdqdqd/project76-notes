@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Longue rafale : part de tirs fictifs (effet visuel)"
+role: "VATS : rythme des faux tirs pendant une longue rafale (rôle exact supposé)"
 valeur: "0.5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8036D38"
@@ -11,7 +11,9 @@ categorie: "VATS"
 
 Système : [[VATS]] · Catégorie : [[Réglages - VATS]]
 
-Longue rafale : part de tirs fictifs (effet visuel)
+VATS : rythme des faux tirs pendant une longue rafale (rôle exact supposé)
+
+> **Vu dans le code** : lu dans `sub_141AF3E30`, à `0x141AF3E30` dans IDA (touche **G**).
 
 - Nom complet : `fVATSLongBurstFakeShotFreq`
 - Valeur dans le jeu : **0.5**

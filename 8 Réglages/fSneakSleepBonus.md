@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Discrétion : bonus de sommeil"
+role: "Discrétion, bruit : change le bruit entendu par un PNJ qui dort (0 = rien)"
 valeur: "0"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFB148"
@@ -11,7 +11,9 @@ categorie: "Discrétion et détection"
 
 Système : [[Discrétion]] · Catégorie : [[Réglages - Discrétion et détection]]
 
-Discrétion : bonus de sommeil
+Discrétion, bruit : change le bruit entendu par un PNJ qui dort (0 = rien)
+
+> **Vu dans le code** : lu dans [[sub_141573B00]], à `0x141573B00` dans IDA (touche **G**).
 
 - Nom complet : `fSneakSleepBonus`
 - Valeur dans le jeu : **0**

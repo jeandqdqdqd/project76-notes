@@ -8,7 +8,7 @@ Retour : [[Réglages - PNJ et IA]]
 | Nom | À quoi ça sert | Valeur | Adresse Cheat Engine | Serveur ? |
 |---|---|---|---|---|
 | [[fCombatDistance]] | Combat des PNJ : distance | 141 | `Project76Profile.exe+8012870` |  |
-| [[fCombatDistanceMin]] | Combat des PNJ : distance minimum | 400 | `Project76Profile.exe+8012ED0` |  |
+| [[fCombatDistanceMin]] | Note entre deux combattants : distance sous laquelle l'éloignement ne compte pas | 400 | `Project76Profile.exe+8012ED0` |  |
 | `fCombatDiveBombSlowDownDistance` | Combat des PNJ, attaque en piqué : distance de ralentissement | 1024 | `Project76Profile.exe+8006CE0` |  |
 | `fCombatDodgeAcceptableThreatScoreMult` | Combat des PNJ, esquive, menace permise : multiplicateur de note | 0.5 | `Project76Profile.exe+8008D40` |  |
 | `fCombatDodgeAnimationDistanceOffset` | Combat des PNJ, esquive, animations : décalage de distance | -16 | `Project76Profile.exe+8008D60` |  |

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Déséquilibre : l'agilité de base"
+role: "Recul sur un coup : multiplicateur de départ, avant l'effet de l'Agilité"
 valeur: "1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8012950"
@@ -11,7 +11,9 @@ categorie: "Autres"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Autres]]
 
-Déséquilibre : l'agilité de base
+Recul sur un coup : multiplicateur de départ, avant l'effet de l'Agilité
+
+> **Vu dans le code** : lu dans [[sub_141578940]], à `0x141578940` dans IDA (touche **G**).
 
 - Nom complet : `fKnockbackAgilBase`
 - Valeur dans le jeu : **1**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Chance de toucher : valeur ajoutée au résultat"
+role: "VATS : valeur ajoutée à la chance de toucher à la fin du calcul"
 valeur: "0"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8014CF0"
@@ -11,7 +11,9 @@ categorie: "VATS"
 
 Système : [[VATS]] · Catégorie : [[Réglages - VATS]]
 
-Chance de toucher : valeur ajoutée au résultat
+VATS : valeur ajoutée à la chance de toucher à la fin du calcul
+
+> **Vu dans le code** : lu dans [[sub_141579320]], à `0x141579320` dans IDA (touche **G**).
 
 - Nom complet : `fVATSChanceOffset`
 - Valeur dans le jeu : **0**

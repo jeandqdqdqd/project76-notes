@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Enchantement, effets : multiplicateur de points"
+role: "Valeur d'un objet enchanté : ajout selon la force de l'effet (supposé)"
 valeur: "8"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8018590"
@@ -11,7 +11,9 @@ categorie: "Fabrication et objets"
 
 Système : [[Inventaire et objets]] · Catégorie : [[Réglages - Fabrication et objets]]
 
-Enchantement, effets : multiplicateur de points
+Valeur d'un objet enchanté : ajout selon la force de l'effet (supposé)
+
+> **Vu dans le code** : lu dans [[sub_141585450]], à `0x141585450` dans IDA (touche **G**).
 
 - Nom complet : `fEnchantmentEffectPointsMult`
 - Valeur dans le jeu : **8**

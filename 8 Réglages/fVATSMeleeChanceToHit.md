@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Corps à corps : chance de toucher (1 = 100 %)"
+role: "Précision fixe d'une arme de mêlée, utilisée comme chance de toucher dans le VATS (1 = 100 %)"
 valeur: "1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8010470"
@@ -11,7 +11,9 @@ categorie: "VATS"
 
 Système : [[VATS]] · Catégorie : [[Réglages - VATS]]
 
-Corps à corps : chance de toucher (1 = 100 %)
+Précision fixe d'une arme de mêlée, utilisée comme chance de toucher dans le VATS (1 = 100 %)
+
+> **Vu dans le code** : lu dans [[sub_141577200]], à `0x141577200` dans IDA (touche **G**).
 
 - Nom complet : `fVATSMeleeChanceToHit`
 - Valeur dans le jeu : **1**

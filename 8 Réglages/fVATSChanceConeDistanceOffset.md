@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Chance de toucher : distance ajoutée au calcul de la dispersion"
+role: "VATS : distance du bonus de près, même pour une arme peu précise"
 valeur: "300"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8014C50"
@@ -11,7 +11,9 @@ categorie: "VATS"
 
 Système : [[VATS]] · Catégorie : [[Réglages - VATS]]
 
-Chance de toucher : distance ajoutée au calcul de la dispersion
+VATS : distance du bonus de près, même pour une arme peu précise
+
+> **Vu dans le code** : lu dans [[sub_141579320]], à `0x141579320` dans IDA (touche **G**).
 
 - Nom complet : `fVATSChanceConeDistanceOffset`
 - Valeur dans le jeu : **300**

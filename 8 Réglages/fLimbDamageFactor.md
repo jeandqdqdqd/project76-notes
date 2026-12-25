@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Coefficient des membres blessés"
+role: "Dégâts à un membre : importance des dégâts face à la résistance (plus grand = la résistance protège moins)"
 valeur: "0.15"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8014F50"
@@ -11,7 +11,9 @@ categorie: "Armure et dégâts"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armure et dégâts]]
 
-Coefficient des membres blessés
+Dégâts à un membre : importance des dégâts face à la résistance (plus grand = la résistance protège moins)
+
+> **Vu dans le code** : lu dans [[sub_14157C5D0]], à `0x14157C5D0` dans IDA (touche **G**).
 
 - Nom complet : `fLimbDamageFactor`
 - Valeur dans le jeu : **0.15**

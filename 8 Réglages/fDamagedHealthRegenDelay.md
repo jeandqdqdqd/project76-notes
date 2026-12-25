@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Dégâts, vie : délai de récupération"
+role: "Attente avant que la vie remonte après une perte, en secondes"
 valeur: "0.5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+80189D0"
@@ -11,7 +11,9 @@ categorie: "Armure et dégâts"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armure et dégâts]]
 
-Dégâts, vie : délai de récupération
+Attente avant que la vie remonte après une perte, en secondes
+
+> **Vu dans le code** : lu dans [[sub_1429704B0]], à `0x1429704B0` dans IDA (touche **G**).
 
 - Nom complet : `fDamagedHealthRegenDelay`
 - Valeur dans le jeu : **0.5**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Sprint, points d'action (PA) : multiplicateur de fin"
+role: "Effet de chaque point d'Endurance sur le coût du sprint (négatif = moins cher)"
 valeur: "-0.02"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+801BD18"
@@ -11,7 +11,9 @@ categorie: "Joueur"
 
 Système : [[Joueur]] · Catégorie : [[Réglages - Joueur]]
 
-Sprint, points d'action (PA) : multiplicateur de fin
+Effet de chaque point d'Endurance sur le coût du sprint (négatif = moins cher)
+
+> **Vu dans le code** : lu dans [[sub_141585EA0]], à `0x141585EA0` dans IDA (touche **G**).
 
 - Nom complet : `fSprintActionPointsEndMult`
 - Valeur dans le jeu : **-0.02**

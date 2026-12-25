@@ -16,7 +16,7 @@ Système : [[Inventaire et objets]]
 | `bDogmeatDropNonCarryItem` | Compagnons, objets lâchés sans la charge portée. Option : les objets (1 = oui, 0 = non) | 1 | `Project76Profile.exe+7FE8D50` |  |
 | `bEnableArmorSmithing:Crafting` | Fabrication, armure. Active : la fabrication (1 = oui, 0 = non) | 0 | `Project76Profile.exe+801BC78` |  |
 | `bEnableItemConditionDamage` | Objets. Active : dégâts d'état (1 = oui, 0 = non) | 1 | `Project76Profile.exe+8011030` |  |
-| `bEnableWeaponSmithing:Crafting` | Fabrication, armes. Active : la fabrication (1 = oui, 0 = non) | 0 | `Project76Profile.exe+801BC38` |  |
+| `bEnableWeaponSmithing:Crafting` | Active le bonus de compétence dans la fabrication d'armes (1 = oui, 0 = non) | 0 | `Project76Profile.exe+801BC38` |  |
 | `bFreeItemRepair:Crafting` | Fabrication, libre, objets. Option : usure et réparation (1 = oui, 0 = non) | 0 | `Project76Profile.exe+804E8A8` |  |
 | `bShowFeaturedItemPopup` | Objets mise en avant. Affiche : les messages à l'écran (1 = oui, 0 = non) | 1 | `Project76Profile.exe+8028700` |  |
 | `bSkipCraftingLevelCheck` | Vérification. Ignore : niveau de la fabrication (1 = oui, 0 = non) | 0 | `Project76Profile.exe+80582D0` |  |
@@ -26,10 +26,10 @@ Système : [[Inventaire et objets]]
 | `fAlchemyGoldMult` | Chems : multiplicateur de l'argent | 1 | `Project76Profile.exe+801D000` | Peut-être |
 | `fAlchemyIngredientInitMult` | Chems, ressources : multiplicateur de préparation | 4 | `Project76Profile.exe+801BBD8` | Peut-être |
 | `fAlchemySkillFactor` | Chems : coefficient des compétences | 1.5 | `Project76Profile.exe+801BBF8` | Peut-être |
-| [[fBarterBuyMax]] | Commerce : achat et vente maximum | 0.75 | `Project76Profile.exe+7FFC448` |  |
-| [[fBarterMax]] | Le commerce maximum | 3.5 | `Project76Profile.exe+7FFC408` |  |
-| [[fBarterMin]] | Le commerce minimum | 2 | `Project76Profile.exe+7FFC428` |  |
-| [[fBarterSellMax]] | Commerce : achat et vente maximum | 0.5 | `Project76Profile.exe+7FFC468` |  |
+| [[fBarterBuyMax]] | Achat : prix le plus bas possible (0,75 = 75 % de la valeur) | 0.75 | `Project76Profile.exe+7FFC448` |  |
+| [[fBarterMax]] | Achat : prix avec 0 en Charisme, en nombre de fois la valeur de l'objet (la vente utilise l'inverse) | 3.5 | `Project76Profile.exe+7FFC408` |  |
+| [[fBarterMin]] | Achat : prix avec 10 en Charisme, en nombre de fois la valeur de l'objet (la vente utilise l'inverse) | 2 | `Project76Profile.exe+7FFC428` |  |
+| [[fBarterSellMax]] | Vente : prix le plus haut possible (0,5 = 50 % de la valeur) | 0.5 | `Project76Profile.exe+7FFC468` |  |
 | `fBuildableScrapCountMultBase` | Construction, recyclage : multiplicateur de nombre de base | 0.5 | `Project76Profile.exe+801BE38` |  |
 | `fContainerNotifyDistance:Inventory` | Inventaire, contenants : distance de notification | 512 | `Project76Profile.exe+7FD7650` |  |
 | `fDailyOpsDurabilityScalar` | Opérations quotidiennes : échelle d'usure et réparation | 0.5 | `Project76Profile.exe+8013C50` | Peut-être |
@@ -57,18 +57,18 @@ Système : [[Inventaire et objets]]
 | [[fEnchantingSkillCostMult]] | Enchantement, compétences : multiplicateur de prix | 3 | `Project76Profile.exe+801BB78` |  |
 | [[fEnchantingSkillCostScale]] | Enchantement, compétences : échelle de prix | 0.5 | `Project76Profile.exe+801BB98` |  |
 | `fEnchantingSkillFactor` | Enchantement : coefficient des compétences | 1.25 | `Project76Profile.exe+801BB38` | Peut-être |
-| [[fEnchantmentEffectPointsMult]] | Enchantement, effets : multiplicateur de points | 8 | `Project76Profile.exe+8018590` |  |
+| [[fEnchantmentEffectPointsMult]] | Valeur d'un objet enchanté : ajout selon la force de l'effet (supposé) | 8 | `Project76Profile.exe+8018590` |  |
 | `fEnchantmentGoldMult` | Enchantement : multiplicateur de l'argent | 1 | `Project76Profile.exe+801CFE0` | Peut-être |
-| [[fEnchantmentPointsMult]] | Enchantement : multiplicateur de points | 0.12 | `Project76Profile.exe+8018570` |  |
-| [[fEpicLootMaxPCLevelBase]] | Rare, butin : niveau maximum de base du PC | 0 | `Project76Profile.exe+7FD68B0` |  |
-| [[fEpicLootMaxPCLevelMult]] | Rare, butin, PC : multiplicateur de niveau maximum | 1 | `Project76Profile.exe+7FD68D0` |  |
-| [[fEpicLootMaxZoneLevelBase]] | Rare, butin : niveau maximum de base de la zone | 0 | `Project76Profile.exe+7FD68F0` |  |
-| [[fEpicLootMaxZoneLevelMult]] | Rare, butin, zone : multiplicateur de niveau maximum | 1 | `Project76Profile.exe+7FD6910` |  |
-| [[fEpicLootMinPCLevelBase]] | Rare, butin : niveau minimum de base du PC | 0 | `Project76Profile.exe+7FD6830` |  |
-| [[fEpicLootMinPCLevelMult]] | Rare, butin, PC : multiplicateur de niveau minimum | 0.5 | `Project76Profile.exe+7FD6850` |  |
-| [[fEpicLootMinZoneLevelBase]] | Rare, butin : niveau minimum de base de la zone | 0 | `Project76Profile.exe+7FD6870` |  |
-| [[fEpicLootMinZoneLevelMult]] | Rare, butin, zone : multiplicateur de niveau minimum | 0.5 | `Project76Profile.exe+7FD6890` |  |
-| [[fEpicLootWeighting]] | Rare : poids du butin | 4 | `Project76Profile.exe+7FD6930` |  |
+| [[fEnchantmentPointsMult]] | Valeur d'un objet enchanté : ajout selon les points d'enchantement | 0.12 | `Project76Profile.exe+8018570` |  |
+| [[fEpicLootMaxPCLevelBase]] | Butin rare : valeur fixe ajoutée au niveau maximum (côté joueur) | 0 | `Project76Profile.exe+7FD68B0` |  |
+| [[fEpicLootMaxPCLevelMult]] | Butin rare : part du niveau du joueur dans le niveau maximum du butin | 1 | `Project76Profile.exe+7FD68D0` |  |
+| [[fEpicLootMaxZoneLevelBase]] | Butin rare : valeur fixe ajoutée au niveau maximum (côté zone) | 0 | `Project76Profile.exe+7FD68F0` |  |
+| [[fEpicLootMaxZoneLevelMult]] | Butin rare : part du niveau de la zone dans le niveau maximum du butin | 1 | `Project76Profile.exe+7FD6910` |  |
+| [[fEpicLootMinPCLevelBase]] | Butin rare : valeur fixe ajoutée au niveau minimum (côté joueur) | 0 | `Project76Profile.exe+7FD6830` |  |
+| [[fEpicLootMinPCLevelMult]] | Butin rare : part du niveau du joueur dans le niveau minimum du butin | 0.5 | `Project76Profile.exe+7FD6850` |  |
+| [[fEpicLootMinZoneLevelBase]] | Butin rare : valeur fixe ajoutée au niveau minimum (côté zone) | 0 | `Project76Profile.exe+7FD6870` |  |
+| [[fEpicLootMinZoneLevelMult]] | Butin rare : part du niveau de la zone dans le niveau minimum du butin | 0.5 | `Project76Profile.exe+7FD6890` |  |
+| [[fEpicLootWeighting]] | Butin rare : plus c'est grand, plus le tirage reste près du niveau minimum | 4 | `Project76Profile.exe+7FD6930` |  |
 | `fExpeditionDurabilityScalar` | Expéditions : échelle d'usure et réparation | 0.5 | `Project76Profile.exe+8013C70` | Peut-être |
 | `fFastTravelFoodItemDegradation` | Voyage rapide, nourriture et la boisson : atténuation des objets | 0 | `Project76Profile.exe+8019A10` | Peut-être |
 | `fFastTravelItemDegradation` | Voyage rapide : atténuation des objets | 0 | `Project76Profile.exe+8019990` | Peut-être |
@@ -84,13 +84,13 @@ Système : [[Inventaire et objets]]
 | `fItemRepairCostMult` | Objets, usure et réparation : multiplicateur de prix | 1 | `Project76Profile.exe+8018330` | Peut-être |
 | `fLegendaryLootSharingDistanceMax` | Objets légendaires, butin : distance maximum de partage | 4200 | `Project76Profile.exe+800C3E0` |  |
 | `fMagicDefaultCEBarterFactor` | Effets magiques, « CE » : coefficient par défaut du commerce | 1 | `Project76Profile.exe+7FD2068` | Peut-être |
-| [[fMagicEnchantmentChargeBase]] | Effets magiques, enchantement : charge de base | 0 | `Project76Profile.exe+801D178` |  |
-| [[fMagicEnchantmentChargeMult]] | Effets magiques, enchantement : multiplicateur de charge | 1 | `Project76Profile.exe+801D198` |  |
+| [[fMagicEnchantmentChargeBase]] | Charge d'un enchantement : valeur fixe ajoutée | 0 | `Project76Profile.exe+801D178` |  |
+| [[fMagicEnchantmentChargeMult]] | Charge d'un enchantement : multiplie la valeur de départ | 1 | `Project76Profile.exe+801D198` |  |
 | `fMagicEnchantmentDrainBase` | Effets magiques, enchantement : perte de base | 0 | `Project76Profile.exe+801D1B8` | Peut-être |
 | `fMagicEnchantmentDrainMult` | Effets magiques, enchantement : multiplicateur de perte | 0.25 | `Project76Profile.exe+801D1D8` | Peut-être |
 | `fMaxRespawnMarkerDistanceNoCaps` | Réapparition : distance maximum des repères sans l'argent | 10000 | `Project76Profile.exe+801A2D0` |  |
-| [[fPerkCardScrapFoilValueMult]] | Atouts, cartes d'atout, recyclage, cartes brillantes : multiplicateur de valeur | 1 | `Project76Profile.exe+7FE11D0` |  |
-| [[fPerkCardScrapGlobalValueMult]] | Atouts, cartes d'atout, recyclage : multiplicateur de valeur en général | 2 | `Project76Profile.exe+7FE11B0` |  |
+| [[fPerkCardScrapFoilValueMult]] | Recyclage d'une carte d'atout brillante : multiplicateur en plus | 1 | `Project76Profile.exe+7FE11D0` |  |
+| [[fPerkCardScrapGlobalValueMult]] | Recyclage d'une carte d'atout : multiplie ce qu'elle rapporte | 2 | `Project76Profile.exe+7FE11B0` |  |
 | `fPickupItemDistanceFudge` | Ramassage, objets : marge d'erreur de distance | 32 | `Project76Profile.exe+800F250` | Peut-être |
 | [[fPipboyItemRotateSpeed]] | Pip-Boy, objets : vitesse de rotation | 0.5 | `Project76Profile.exe+80482A0` |  |
 | `fPlayerChangeNotifyContainerOutsideMult:Inventory` | Inventaire, joueur, écart, notification, contenants : multiplicateur en extérieur | 2 | `Project76Profile.exe+7FD7630` |  |
@@ -118,7 +118,7 @@ Système : [[Inventaire et objets]]
 | `iCraftingAptitudeComponentSecondary` | Fabrication, aptitudes : les composants secondaire | 30 | `Project76Profile.exe+7FE2218` | Peut-être |
 | `iCraftingAptitudeComponentTertiary` | Fabrication, aptitudes, composants : « Tertiary » | 20 | `Project76Profile.exe+7FE2238` | Peut-être |
 | `iDaysToRespawnVendor` | Le commerce avant réapparition, en jours | 2 | `Project76Profile.exe+7FF72F0` |  |
-| `iEpicLootEpicKeywordChance` | Rare, butin : chance des mots-clés | 100 | `Project76Profile.exe+7FD6950` |  |
+| `iEpicLootEpicKeywordChance` | Butin rare : chance de recevoir la marque « Epic », en % | 100 | `Project76Profile.exe+7FD6950` |  |
 | `iFeaturedItemMessageWaitTime` | Objets mise en avant, texte : durée d'attente | 1500 | `Project76Profile.exe+80209E0` | Peut-être |
 | `iFeaturedItemVaultboyDisplayTime` | Objets mise en avant, images d'interface : durée d'affichage | 4000 | `Project76Profile.exe+80209C0` | Peut-être |
 | `iFeaturedItemVaultboyWaitTime` | Objets mise en avant, images d'interface : durée d'attente | 500 | `Project76Profile.exe+80209A0` | Peut-être |

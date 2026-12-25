@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Discrétion, lumière : multiplicateur de déplacement"
+role: "Discrétion, vue : visibilité ajoutée quand on bouge (0,2 = +20 %)"
 valeur: "0.2"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFAFC8"
@@ -11,7 +11,9 @@ categorie: "Discrétion et détection"
 
 Système : [[Discrétion]] · Catégorie : [[Réglages - Discrétion et détection]]
 
-Discrétion, lumière : multiplicateur de déplacement
+Discrétion, vue : visibilité ajoutée quand on bouge (0,2 = +20 %)
+
+> **Vu dans le code** : lu dans [[sub_141573B00]], à `0x141573B00` dans IDA (touche **G**).
 
 - Nom complet : `fSneakLightMoveMult`
 - Valeur dans le jeu : **0.2**

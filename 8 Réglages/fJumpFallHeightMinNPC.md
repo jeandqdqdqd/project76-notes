@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Saut, PNJ : hauteur minimum de chute"
+role: "Hauteur de chute sans dégâts pour un PNJ, en unités du jeu"
 valeur: "450"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8017750"
@@ -11,7 +11,9 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-Saut, PNJ : hauteur minimum de chute
+Hauteur de chute sans dégâts pour un PNJ, en unités du jeu
+
+> **Vu dans le code** : lu dans [[sub_142967570]], à `0x142967570` dans IDA (touche **G**).
 
 - Nom complet : `fJumpFallHeightMinNPC`
 - Valeur dans le jeu : **450**

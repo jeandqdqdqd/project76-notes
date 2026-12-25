@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Saut, chute, PNJ : coefficient de hauteur"
+role: "Dégâts de chute d'un PNJ : puissance du calcul (plus grand = les grandes chutes font bien plus mal)"
 valeur: "1.65"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8017770"
@@ -11,7 +11,9 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-Saut, chute, PNJ : coefficient de hauteur
+Dégâts de chute d'un PNJ : puissance du calcul (plus grand = les grandes chutes font bien plus mal)
+
+> **Vu dans le code** : lu dans [[sub_142967570]], à `0x142967570` dans IDA (touche **G**).
 
 - Nom complet : `fJumpFallHeightExponentNPC`
 - Valeur dans le jeu : **1.65**

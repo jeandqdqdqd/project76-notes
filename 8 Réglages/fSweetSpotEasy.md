@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Zone idéale : valeur facile"
+role: "Crochetage, serrure facile : taille de la bonne zone"
 valeur: "80"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+801B898"
@@ -11,7 +11,9 @@ categorie: "Autres"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Autres]]
 
-Zone idéale : valeur facile
+Crochetage, serrure facile : taille de la bonne zone
+
+> **Vu dans le code** : lu dans [[sub_141586860]], à `0x141586860` dans IDA (touche **G**).
 
 - Nom complet : `fSweetSpotEasy`
 - Valeur dans le jeu : **80**

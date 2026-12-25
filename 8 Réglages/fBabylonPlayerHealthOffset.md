@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Nuclear Winter, joueur : décalage de la vie"
+role: "Vie fixe ajoutée au joueur, en plus de l'Endurance et du niveau"
 valeur: "0"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8028720"
@@ -11,7 +11,9 @@ categorie: "Modes de jeu"
 
 Système : [[Événements et modes de jeu]] · Catégorie : [[Réglages - Modes de jeu]]
 
-Nuclear Winter, joueur : décalage de la vie
+Vie fixe ajoutée au joueur, en plus de l'Endurance et du niveau
+
+> **Vu dans le code** : lu dans [[sub_1415751F0]], à `0x1415751F0` dans IDA (touche **G**).
 
 - Nom complet : `fBabylonPlayerHealthOffset`
 - Valeur dans le jeu : **0**

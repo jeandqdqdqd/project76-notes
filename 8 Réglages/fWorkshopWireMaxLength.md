@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Atelier : longueur maximum des câbles"
+role: "Atelier : longueur de fil électrique à laquelle le mou est au maximum, en unités du jeu"
 valeur: "1100"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FDABE0"
@@ -11,7 +11,9 @@ categorie: "Atelier et CAMP"
 
 Système : [[CAMP et atelier]] · Catégorie : [[Réglages - Atelier et CAMP]]
 
-Atelier : longueur maximum des câbles
+Atelier : longueur de fil électrique à laquelle le mou est au maximum, en unités du jeu
+
+> **Vu dans le code** : lu dans [[sub_140E24800]], à `0x140E24800` dans IDA (touche **G**).
 
 - Nom complet : `fWorkshopWireMaxLength`
 - Valeur dans le jeu : **1100**

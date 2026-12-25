@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Commerce : achat et vente maximum"
+role: "Achat : prix le plus bas possible (0,75 = 75 % de la valeur)"
 valeur: "0.75"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFC448"
@@ -11,7 +11,9 @@ categorie: "Fabrication et objets"
 
 Système : [[Inventaire et objets]] · Catégorie : [[Réglages - Fabrication et objets]]
 
-Commerce : achat et vente maximum
+Achat : prix le plus bas possible (0,75 = 75 % de la valeur)
+
+> **Vu dans le code** : lu dans [[sub_1415747A0]], à `0x1415747A0` dans IDA (touche **G**).
 
 - Nom complet : `fBarterBuyMax`
 - Valeur dans le jeu : **0.75**

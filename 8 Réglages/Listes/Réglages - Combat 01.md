@@ -176,7 +176,7 @@ Retour : [[Réglages - Combat]]
 | `fCombatBackoffChance` | Combat des PNJ, recul : chance | 0.25 | `Project76Profile.exe+8002C60` | Peut-être |
 | `fCombatBashChanceMax` | Combat des PNJ : chance maximum de coup de crosse | 0.2 | `Project76Profile.exe+8000D60` |  |
 | `fCombatBashChanceMin` | Combat des PNJ : chance minimum de coup de crosse | 0.025 | `Project76Profile.exe+8000D40` |  |
-| [[fCombatBashReach]] | Combat des PNJ, coup de crosse : portée du bras | 141 | `Project76Profile.exe+8010530` |  |
+| [[fCombatBashReach]] | Portée d'un coup de crosse, multipliée par la taille du personnage | 141 | `Project76Profile.exe+8010530` |  |
 | `fCombatBlockAttackChanceMax` | Combat des PNJ, parade : chance maximum d'attaque | 1 | `Project76Profile.exe+8001280` |  |
 | `fCombatBlockAttackChanceMin` | Combat des PNJ, parade : chance minimum d'attaque | 0 | `Project76Profile.exe+8001260` |  |
 | `fCombatBlockChanceMax` | Combat des PNJ : chance maximum de parade | 0 | `Project76Profile.exe+8001360` |  |

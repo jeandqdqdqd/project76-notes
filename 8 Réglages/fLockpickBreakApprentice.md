@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Crochetage, usure et réparation : la difficulté"
+role: "Crochetage, serrure Apprenti : multiplie la valeur de casse de l'épingle"
 valeur: "2"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+801BA18"
@@ -11,7 +11,9 @@ categorie: "Joueur"
 
 Système : [[Joueur]] · Catégorie : [[Réglages - Joueur]]
 
-Crochetage, usure et réparation : la difficulté
+Crochetage, serrure Apprenti : multiplie la valeur de casse de l'épingle
+
+> **Vu dans le code** : lu dans [[sub_141586960]], à `0x141586960` dans IDA (touche **G**).
 
 - Nom complet : `fLockpickBreakApprentice`
 - Valeur dans le jeu : **2**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Visée, stabilité, membres blessés : pénalité des membres"
+role: "Stabilité de visée ajoutée par bras blessé (négatif = la visée tremble plus)"
 valeur: "-0.2"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8014E50"
@@ -11,7 +11,9 @@ categorie: "Armure et dégâts"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armure et dégâts]]
 
-Visée, stabilité, membres blessés : pénalité des membres
+Stabilité de visée ajoutée par bras blessé (négatif = la visée tremble plus)
+
+> **Vu dans le code** : lu dans [[sub_1415799E0]], à `0x1415799E0` dans IDA (touche **G**).
 
 - Nom complet : `fAimStabilityCrippledArmPenalty`
 - Valeur dans le jeu : **-0.2**

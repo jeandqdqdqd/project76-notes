@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Charge portée, course, points d'action (PA) : fin de base"
+role: "Coût de la course trop chargé avec 0 en Endurance (1 = normal)"
 valeur: "1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+801BD78"
@@ -11,7 +11,9 @@ categorie: "Joueur"
 
 Système : [[Joueur]] · Catégorie : [[Réglages - Joueur]]
 
-Charge portée, course, points d'action (PA) : fin de base
+Coût de la course trop chargé avec 0 en Endurance (1 = normal)
+
+> **Vu dans le code** : lu dans [[sub_141585EF0]], à `0x141585EF0` dans IDA (touche **G**).
 
 - Nom complet : `fEncumberedRunningActionPointsEndBase`
 - Valeur dans le jeu : **1**

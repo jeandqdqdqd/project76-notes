@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Les radiations mortelle"
+role: "Quantité de radiations qui remplit toute la barre de vie"
 valeur: "1000"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8019C90"
@@ -11,7 +11,9 @@ categorie: "Magie, chimie et effets"
 
 Système : [[Perks, magie et effets]] · Catégorie : [[Réglages - Magie, chimie et effets]]
 
-Les radiations mortelle
+Quantité de radiations qui remplit toute la barre de vie
+
+> **Vu dans le code** : lu dans [[sub_1415753B0]], à `0x1415753B0` dans IDA (touche **G**).
 
 - Nom complet : `fLethalRads`
 - Valeur dans le jeu : **1000**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Crochetage, compétences : multiplicateur de la zone idéale"
+role: "Crochetage : bonne zone agrandie par point de compétence"
 valeur: "0.006"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+801B878"
@@ -11,7 +11,9 @@ categorie: "Joueur"
 
 Système : [[Joueur]] · Catégorie : [[Réglages - Joueur]]
 
-Crochetage, compétences : multiplicateur de la zone idéale
+Crochetage : bonne zone agrandie par point de compétence
+
+> **Vu dans le code** : lu dans [[sub_141586860]], à `0x141586860` dans IDA (touche **G**).
 
 - Nom complet : `fLockpickSkillSweetSpotMult`
 - Valeur dans le jeu : **0.006**

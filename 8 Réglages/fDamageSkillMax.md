@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Compétences : dégâts maximum"
+role: "PNJ : multiplicateur de dégâts avec une compétence d'arme de 100"
 valeur: "3"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8012570"
@@ -11,7 +11,9 @@ categorie: "Armure et dégâts"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armure et dégâts]]
 
-Compétences : dégâts maximum
+PNJ : multiplicateur de dégâts avec une compétence d'arme de 100
+
+> **Vu dans le code** : lu dans [[sub_141576600]], à `0x141576600` dans IDA (touche **G**).
 
 - Nom complet : `fDamageSkillMax`
 - Valeur dans le jeu : **3**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Arc et flèches : rythme de balancement"
+role: "Flèche : durée d'un aller-retour du tremblement, en secondes"
 valeur: "0.05"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FE2B68"
@@ -11,7 +11,9 @@ categorie: "Armes"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armes]]
 
-Arc et flèches : rythme de balancement
+Flèche : durée d'un aller-retour du tremblement, en secondes
+
+> **Vu dans le code** : lu dans [[sub_142B71CC0]], à `0x142B71CC0` dans IDA (touche **G**).
 
 - Nom complet : `fArrowWobblePeriod`
 - Valeur dans le jeu : **0.05**

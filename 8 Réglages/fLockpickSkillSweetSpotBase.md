@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Crochetage, compétences : la zone idéale de base"
+role: "Crochetage : taille de la bonne zone avec 0 en compétence"
 valeur: "0.2"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+801B858"
@@ -11,7 +11,9 @@ categorie: "Joueur"
 
 Système : [[Joueur]] · Catégorie : [[Réglages - Joueur]]
 
-Crochetage, compétences : la zone idéale de base
+Crochetage : taille de la bonne zone avec 0 en compétence
+
+> **Vu dans le code** : lu dans [[sub_141586860]], à `0x141586860` dans IDA (touche **G**).
 
 - Nom complet : `fLockpickSkillSweetSpotBase`
 - Valeur dans le jeu : **0.2**

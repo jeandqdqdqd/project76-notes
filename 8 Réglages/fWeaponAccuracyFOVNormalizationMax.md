@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Armes, mise à l'échelle : champ de vision maximum de précision"
+role: "Précision affichée : zoom qui donne la meilleure note"
 valeur: "12"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8013DB0"
@@ -11,7 +11,9 @@ categorie: "Caméra"
 
 Système : [[Caméra et graphismes]] · Catégorie : [[Réglages - Caméra]]
 
-Armes, mise à l'échelle : champ de vision maximum de précision
+Précision affichée : zoom qui donne la meilleure note
+
+> **Vu dans le code** : lu dans [[sub_141577200]], à `0x141577200` dans IDA (touche **G**).
 
 - Nom complet : `fWeaponAccuracyFOVNormalizationMax`
 - Valeur dans le jeu : **12**

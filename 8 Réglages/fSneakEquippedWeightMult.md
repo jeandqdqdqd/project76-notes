@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Discrétion, équipement : multiplicateur de poids"
+role: "Discrétion, bruit : hausse du bruit de pas selon le poids de l'équipement"
 valeur: "0.5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFAD48"
@@ -11,7 +11,9 @@ categorie: "Discrétion et détection"
 
 Système : [[Discrétion]] · Catégorie : [[Réglages - Discrétion et détection]]
 
-Discrétion, équipement : multiplicateur de poids
+Discrétion, bruit : hausse du bruit de pas selon le poids de l'équipement
+
+> **Vu dans le code** : lu dans [[sub_141573B00]], à `0x141573B00` dans IDA (touche **G**).
 
 - Nom complet : `fSneakEquippedWeightMult`
 - Valeur dans le jeu : **0.5**

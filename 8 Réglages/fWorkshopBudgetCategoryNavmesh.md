@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Atelier, surfaces de déplacement : type de budget"
+role: "Budget de construction : prix ajouté si l'objet change la zone de marche des PNJ"
 valeur: "2"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FDEF88"
@@ -11,7 +11,9 @@ categorie: "Atelier et CAMP"
 
 Système : [[CAMP et atelier]] · Catégorie : [[Réglages - Atelier et CAMP]]
 
-Atelier, surfaces de déplacement : type de budget
+Budget de construction : prix ajouté si l'objet change la zone de marche des PNJ
+
+> **Vu dans le code** : lu dans [[sub_140EBBA10]], à `0x140EBBA10` dans IDA (touche **G**).
 
 - Nom complet : `fWorkshopBudgetCategoryNavmesh`
 - Valeur dans le jeu : **2**

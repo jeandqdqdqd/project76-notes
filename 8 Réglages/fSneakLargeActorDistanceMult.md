@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Discrétion, personnages grands : multiplicateur de distance"
+role: "Discrétion : renforce l'effet de la taille sur la visibilité et la distance"
 valeur: "1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFB168"
@@ -11,7 +11,9 @@ categorie: "Discrétion et détection"
 
 Système : [[Discrétion]] · Catégorie : [[Réglages - Discrétion et détection]]
 
-Discrétion, personnages grands : multiplicateur de distance
+Discrétion : renforce l'effet de la taille sur la visibilité et la distance
+
+> **Vu dans le code** : lu dans [[sub_141573B00]], à `0x141573B00` dans IDA (touche **G**).
 
 - Nom complet : `fSneakLargeActorDistanceMult`
 - Valeur dans le jeu : **1**

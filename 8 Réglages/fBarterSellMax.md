@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Commerce : achat et vente maximum"
+role: "Vente : prix le plus haut possible (0,5 = 50 % de la valeur)"
 valeur: "0.5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFC468"
@@ -11,7 +11,9 @@ categorie: "Fabrication et objets"
 
 Système : [[Inventaire et objets]] · Catégorie : [[Réglages - Fabrication et objets]]
 
-Commerce : achat et vente maximum
+Vente : prix le plus haut possible (0,5 = 50 % de la valeur)
+
+> **Vu dans le code** : lu dans [[sub_1415747A0]], à `0x1415747A0` dans IDA (touche **G**).
 
 - Nom complet : `fBarterSellMax`
 - Valeur dans le jeu : **0.5**

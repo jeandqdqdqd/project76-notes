@@ -44,7 +44,7 @@ Retour : [[Réglages - Joueur]]
 | `fActionPointsAttackRanged` | Points d'action (PA), à distance : attaque | 30 | `Project76Profile.exe+802C520` | Peut-être |
 | `fActionPointsAttackTwoHandMelee` | Points d'action (PA), attaque, au corps à corps : les mains double | 30 | `Project76Profile.exe+802C4E0` | Peut-être |
 | `fActionPointsAttackUnarmed` | Points d'action (PA), au corps à corps : attaque | 22 | `Project76Profile.exe+802C4A0` |  |
-| `fActionPointsBashBase` | Points d'action (PA) : coup de crosse de base | 5 | `Project76Profile.exe+8013230` |  |
+| `fActionPointsBashBase` | PA de base dépensés par un coup de crosse | 5 | `Project76Profile.exe+8013230` |  |
 | [[fActionPointsBlockBase]] | Points d'action (PA) : parade de base | 0 | `Project76Profile.exe+8013210` |  |
 | [[fActionPointsBlockStaggerMult]] | Points d'action (PA), parade : multiplicateur de déséquilibre | 0 | `Project76Profile.exe+80131F0` |  |
 | `fActionPointsHeal` | Points d'action (PA) : la vie | 10 | `Project76Profile.exe+802C5A0` | Peut-être |
@@ -53,25 +53,25 @@ Retour : [[Réglages - Joueur]]
 | `fAimStabilityHoldBreathSpeed` | Visée, stabilité, maintien : vitesse de la respiration | 1.33 | `Project76Profile.exe+8014E90` |  |
 | `fAllowedBlendLipMorphOutSpeedPerSecond` | Transition permis, lèvres, forme du visage, par seconde : vitesse en sortie | 0.2 | `Project76Profile.exe+802BD70` |  |
 | [[fAttackActionPointCostModifierCap]] | Attaque, points d'action (PA), prix : limite de correction | 0.9 | `Project76Profile.exe+7FE4A08` |  |
-| [[fAVDActionPointsBase]] | Statistiques calculées : les points d'action (PA) de base | 60 | `Project76Profile.exe+7FFF2D8` |  |
-| [[fAVDActionPointsMult]] | Statistiques calculées : multiplicateur des points d'action (PA) | 10 | `Project76Profile.exe+7FFF2B8` |  |
-| [[fAVDCarryWeightBase]] | Statistiques calculées : la charge portée de base | 150 | `Project76Profile.exe+7FFF318` |  |
-| [[fAVDCarryWeightMult]] | Statistiques calculées : multiplicateur de la charge portée | 5 | `Project76Profile.exe+7FFF2F8` |  |
-| [[fAVDCharismaBaseEasy]] | Statistiques calculées : le charisme de base facile | -35 | `Project76Profile.exe+7FFC2A8` |  |
-| [[fAVDCharismaBaseHard]] | Statistiques calculées : le charisme de base strict | -65 | `Project76Profile.exe+7FFC2E8` |  |
-| [[fAVDCharismaBaseMedium]] | Statistiques calculées : le charisme de base moyen | -50 | `Project76Profile.exe+7FFC2C8` |  |
-| `fAVDCharismaMax` | Statistiques calculées : le charisme maximum | 100 | `Project76Profile.exe+7FFC388` |  |
-| `fAVDCharismaMin` | Statistiques calculées : le charisme minimum | 5 | `Project76Profile.exe+7FFC368` |  |
-| [[fAVDCharismaMultEasy]] | Statistiques calculées : multiplicateur facile du charisme | 15 | `Project76Profile.exe+7FFC308` |  |
-| [[fAVDCharismaMultHard]] | Statistiques calculées : multiplicateur strict du charisme | 15 | `Project76Profile.exe+7FFC348` |  |
-| [[fAVDCharismaMultMedium]] | Statistiques calculées : multiplicateur moyen du charisme | 15 | `Project76Profile.exe+7FFC328` |  |
+| [[fAVDActionPointsBase]] | Points d'action (PA) de base, avant le bonus d'Agilité | 60 | `Project76Profile.exe+7FFF2D8` |  |
+| [[fAVDActionPointsMult]] | Points d'action (PA) ajoutés par point d'Agilité | 10 | `Project76Profile.exe+7FFF2B8` |  |
+| [[fAVDCarryWeightBase]] | Poids transportable de base, avant le bonus de Force | 150 | `Project76Profile.exe+7FFF318` |  |
+| [[fAVDCarryWeightMult]] | Poids transportable ajouté par point de Force | 5 | `Project76Profile.exe+7FFF2F8` |  |
+| [[fAVDCharismaBaseEasy]] | Persuasion facile : chance de départ avec 0 en Charisme, en % | -35 | `Project76Profile.exe+7FFC2A8` |  |
+| [[fAVDCharismaBaseHard]] | Persuasion difficile : chance de départ avec 0 en Charisme, en % | -65 | `Project76Profile.exe+7FFC2E8` |  |
+| [[fAVDCharismaBaseMedium]] | Persuasion moyenne : chance de départ avec 0 en Charisme, en % | -50 | `Project76Profile.exe+7FFC2C8` |  |
+| `fAVDCharismaMax` | Persuasion : chance maximum, avant les atouts, en % | 100 | `Project76Profile.exe+7FFC388` |  |
+| `fAVDCharismaMin` | Persuasion : chance minimum, avant les atouts, en % | 5 | `Project76Profile.exe+7FFC368` |  |
+| [[fAVDCharismaMultEasy]] | Persuasion facile : chance ajoutée par point de Charisme, en % | 15 | `Project76Profile.exe+7FFC308` |  |
+| [[fAVDCharismaMultHard]] | Persuasion difficile : chance ajoutée par point de Charisme, en % | 15 | `Project76Profile.exe+7FFC348` |  |
+| [[fAVDCharismaMultMedium]] | Persuasion moyenne : chance ajoutée par point de Charisme, en % | 15 | `Project76Profile.exe+7FFC328` |  |
 | `fAVDCharismaXPEasy` | Statistiques calculées : expérience facile du charisme | 15 | `Project76Profile.exe+7FFC3A8` |  |
 | `fAVDCharismaXPHard` | Statistiques calculées : expérience stricte du charisme | 25 | `Project76Profile.exe+7FFC3E8` |  |
 | `fAVDCharismaXPMedium` | Statistiques calculées : expérience moyenne du charisme | 20 | `Project76Profile.exe+7FFC3C8` |  |
 | [[fBigBumpSpeed]] | Vitesse de la réaction quand on bouscule grande | 300 | `Project76Profile.exe+7FFB328` |  |
 | `fBlockSkillBase` | Parade : les compétences de base | 0 | `Project76Profile.exe+80127D0` | Peut-être |
 | `fBlockSkillMult` | Parade : multiplicateur des compétences | 2 | `Project76Profile.exe+80127F0` | Peut-être |
-| [[fCarryWeightToCapacitySpeedPenaltyRatio]] | Charge portée avant limite, vitesse : coefficient de pénalité | 4 | `Project76Profile.exe+8017BD0` |  |
+| [[fCarryWeightToCapacitySpeedPenaltyRatio]] | Le personnage passe en état « beaucoup trop chargé » quand son poids dépasse sa capacité multipliée par ce nombre | 4 | `Project76Profile.exe+8017BD0` |  |
 | `fCharacterControllerMultipleStepSpeed` | Personnages, manette : vitesse d'étape groupée | 25 | `Project76Profile.exe+7FD4098` |  |
 | [[fCheckPositionFallDistance]] | Vérification, position : distance de chute | 72 | `Project76Profile.exe+8011CF0` |  |
 | `fClosetoPlayerDistance` | De près : distance du joueur | 800 | `Project76Profile.exe+7FFDD48` | Peut-être |
@@ -83,7 +83,7 @@ Retour : [[Réglages - Joueur]]
 | `fCookingExpMult` | Fabrication : multiplicateur d'expérience | 0.15 | `Project76Profile.exe+8026A20` | Peut-être |
 | `fCreditsScrollSpeed` | Argent : vitesse du défilement | 2 | `Project76Profile.exe+80241E0` |  |
 | `fDailyOpRespawnTimerIncreaseMultiplier` | Opérations quotidiennes, réapparition, minuteur : multiplicateur de hausse | 1.5 | `Project76Profile.exe+8025760` | Peut-être |
-| `fDamagedStaminaRegenDelay` | Dégâts, endurance : délai de récupération | 0.5 | `Project76Profile.exe+8018A10` |  |
+| `fDamagedStaminaRegenDelay` | Attente avant que l'endurance remonte après une perte, en secondes | 0.5 | `Project76Profile.exe+8018A10` |  |
 | `fDeathDropJunkTax` | Mort, objets lâchés, recyclage : la taxe | 1 | `Project76Profile.exe+8018090` | Peut-être |
 | `fDeathForceForceMax` | Mort : force maximum | 12 | `Project76Profile.exe+8012CB0` |  |
 | [[fDeathForceForceMin]] | Mort : force minimum | 4 | `Project76Profile.exe+8012C90` |  |
@@ -98,11 +98,11 @@ Retour : [[Réglages - Joueur]]
 | `fDialogFocalDepthStrength` | Dialogues, mise au point : force de profondeur | 0.65 | `Project76Profile.exe+8020F40` | Peut-être |
 | `fDisenchantSkillUse` | « Disenchant », compétences : utilisation | 0.0025 | `Project76Profile.exe+80185B0` | Peut-être |
 | `fEMSRunRecheckTime` | « EMS », course : durée de vérification | 60 | `Project76Profile.exe+7FFEE48` | Peut-être |
-| [[fEncumberedRunningActionPointsDrainMult]] | Charge portée, course, points d'action (PA) : multiplicateur de perte | 3 | `Project76Profile.exe+8017B90` |  |
-| [[fEncumberedRunningActionPointsEndBase]] | Charge portée, course, points d'action (PA) : fin de base | 1 | `Project76Profile.exe+801BD78` |  |
-| [[fEncumberedRunningActionPointsEndMult]] | Charge portée, course, points d'action (PA) : multiplicateur de fin | 0 | `Project76Profile.exe+801BD98` |  |
-| [[fEncumberedRunningActionPointsWeightBase]] | Charge portée, course : poids de base des points d'action (PA) | 1 | `Project76Profile.exe+801BD38` |  |
-| [[fEncumberedRunningActionPointsWeightMult]] | Charge portée, course, points d'action (PA) : multiplicateur de poids | 0 | `Project76Profile.exe+801BD58` |  |
+| [[fEncumberedRunningActionPointsDrainMult]] | PA perdus par seconde en courant trop chargé, avant les effets du poids et de l'Endurance | 3 | `Project76Profile.exe+8017B90` |  |
+| [[fEncumberedRunningActionPointsEndBase]] | Coût de la course trop chargé avec 0 en Endurance (1 = normal) | 1 | `Project76Profile.exe+801BD78` |  |
+| [[fEncumberedRunningActionPointsEndMult]] | Effet de chaque point d'Endurance sur le coût de la course trop chargé (0 = aucun) | 0 | `Project76Profile.exe+801BD98` |  |
+| [[fEncumberedRunningActionPointsWeightBase]] | Coût de la course trop chargé avec un poids nul (1 = normal) | 1 | `Project76Profile.exe+801BD38` |  |
+| [[fEncumberedRunningActionPointsWeightMult]] | Hausse du coût de la course trop chargé selon le poids (0 = aucune) | 0 | `Project76Profile.exe+801BD58` |  |
 | `fEssentialDeathTime` | Durée de la mort indispensable | 20 | `Project76Profile.exe+8018F30` |  |
 | `fEWS_Default_FindPlayerRadius` | Vagues d'ennemis, recherche : rayon par défaut du joueur | 4096 | `Project76Profile.exe+7FD0540` | Peut-être |
 | `fEWS_Default_FindPlayerRadiusMin` | Vagues d'ennemis, recherche : rayon par défaut minimum du joueur | 2048 | `Project76Profile.exe+7FD0560` | Peut-être |
@@ -129,14 +129,14 @@ Retour : [[Réglages - Joueur]]
 | `fHeadTrackSpeedMaxAngle` | Regard qui suit une cible : angle maximum de vitesse | 10 | `Project76Profile.exe+7FFD428` | Peut-être |
 | `fHeadTrackSpeedMin` | Vitesse minimum du regard qui suit une cible | 60 | `Project76Profile.exe+7FFD3C8` | Peut-être |
 | `fHeadTrackSpeedMinAngle` | Regard qui suit une cible : angle minimum de vitesse | 5 | `Project76Profile.exe+7FFD408` | Peut-être |
-| [[fHoursToRespawnActors]] | Les personnages avant réapparition, en heures | 5 | `Project76Profile.exe+7FE8278` |  |
+| [[fHoursToRespawnActors]] | Heures à attendre avant que les PNJ réapparaissent (peut être multiplié par une donnée du jeu) | 5 | `Project76Profile.exe+7FE8278` |  |
 | `fHoursToRespawnCell` | Les cellules (zones du monde) avant réapparition, en heures | 72 | `Project76Profile.exe+7FE8238` |  |
 | `fHoursToRespawnCellCleared` | Cellules (zones du monde) : suppression avant réapparition, en heures | 72 | `Project76Profile.exe+7FE8258` |  |
 | [[fJogInterpolationBetweenWalkAndRun]] | Petite course : transition douce entre marche et course | 0.65 | `Project76Profile.exe+7FFD8C8` |  |
 | `fJumpDoubleMult` | Saut : multiplicateur double | 0.5 | `Project76Profile.exe+8017870` | Peut-être |
-| [[fJumpFallHeightExponent]] | Saut, chute : coefficient de hauteur | 1.45 | `Project76Profile.exe+8017710` |  |
-| [[fJumpFallHeightMin]] | Saut : hauteur minimum de chute | 700 | `Project76Profile.exe+80176F0` |  |
-| [[fJumpFallHeightMult]] | Saut, chute : multiplicateur de hauteur | 0.1 | `Project76Profile.exe+8017730` |  |
+| [[fJumpFallHeightExponent]] | Dégâts de chute du joueur : puissance du calcul (plus grand = les grandes chutes font bien plus mal) | 1.45 | `Project76Profile.exe+8017710` |  |
+| [[fJumpFallHeightMin]] | Hauteur de chute sans dégâts pour le joueur, en unités du jeu | 700 | `Project76Profile.exe+80176F0` |  |
+| [[fJumpFallHeightMult]] | Dégâts de chute du joueur : multiplie la hauteur au-dessus du minimum, avant la puissance | 0.1 | `Project76Profile.exe+8017730` |  |
 | `fJumpFallRiderMult` | Saut, chute : multiplicateur du cavalier | 0 | `Project76Profile.exe+8017810` | Peut-être |
 | `fJumpFallSkillBase` | Saut, chute : les compétences de base | 1.25 | `Project76Profile.exe+80177D0` | Peut-être |
 | `fJumpFallSkillMult` | Saut, chute : multiplicateur des compétences | -0.01 | `Project76Profile.exe+80177F0` | Peut-être |
@@ -159,17 +159,17 @@ Retour : [[Réglages - Joueur]]
 | `fLightRecalcTimerPlayer` | Lumière, joueur : minuteur de mise à jour | 0.5 | `Project76Profile.exe+7FFB028` | Peut-être |
 | `fLockLevelBase` | Niveau de base de verrouillage | 0 | `Project76Profile.exe+7FFCCA8` | Peut-être |
 | `fLockLevelMult` | Verrouillage : multiplicateur de niveau | -1 | `Project76Profile.exe+7FFCCC8` | Peut-être |
-| `fLockpickBreakAdept` | Crochetage, usure et réparation : la difficulté | 2 | `Project76Profile.exe+801BA38` |  |
-| [[fLockpickBreakApprentice]] | Crochetage, usure et réparation : la difficulté | 2 | `Project76Profile.exe+801BA18` |  |
-| `fLockpickBreakExpert` | Crochetage, usure et réparation : la difficulté | 2 | `Project76Profile.exe+801BA58` |  |
-| `fLockpickBreakMaster` | Crochetage, usure et réparation : la difficulté | 2 | `Project76Profile.exe+801BA78` |  |
-| [[fLockpickBreakSkillBase]] | Crochetage, usure et réparation : les compétences de base | 1 | `Project76Profile.exe+801B9D8` |  |
-| [[fLockpickBreakSkillMult]] | Crochetage, usure et réparation : multiplicateur des compétences | 0.005 | `Project76Profile.exe+801B9F8` |  |
-| [[fLockpickBrokenPicksMult]] | Crochetage, usure et réparation : multiplicateur de choix | 0 | `Project76Profile.exe+801B838` |  |
-| [[fLockpickSkillPartialPickBase]] | Crochetage, compétences : choix partiel de base | 1 | `Project76Profile.exe+801B918` |  |
-| [[fLockpickSkillPartialPickMult]] | Crochetage, compétences : multiplicateur de choix partiel | 0.015 | `Project76Profile.exe+801B938` |  |
-| [[fLockpickSkillSweetSpotBase]] | Crochetage, compétences : la zone idéale de base | 0.2 | `Project76Profile.exe+801B858` |  |
-| [[fLockpickSkillSweetSpotMult]] | Crochetage, compétences : multiplicateur de la zone idéale | 0.006 | `Project76Profile.exe+801B878` |  |
+| `fLockpickBreakAdept` | Crochetage, serrure Adepte : multiplie la valeur de casse de l'épingle | 2 | `Project76Profile.exe+801BA38` |  |
+| [[fLockpickBreakApprentice]] | Crochetage, serrure Apprenti : multiplie la valeur de casse de l'épingle | 2 | `Project76Profile.exe+801BA18` |  |
+| `fLockpickBreakExpert` | Crochetage, serrure Expert : multiplie la valeur de casse de l'épingle | 2 | `Project76Profile.exe+801BA58` |  |
+| `fLockpickBreakMaster` | Crochetage, serrure Maître : multiplie la valeur de casse de l'épingle | 2 | `Project76Profile.exe+801BA78` |  |
+| [[fLockpickBreakSkillBase]] | Crochetage : valeur de casse de l'épingle avec 0 en compétence | 1 | `Project76Profile.exe+801B9D8` |  |
+| [[fLockpickBreakSkillMult]] | Crochetage : effet de chaque point de compétence sur la casse de l'épingle (plus solide, supposé) | 0.005 | `Project76Profile.exe+801B9F8` |  |
+| [[fLockpickBrokenPicksMult]] | Crochetage : bonne zone agrandie à chaque épingle cassée (0 = non) | 0 | `Project76Profile.exe+801B838` |  |
+| [[fLockpickSkillPartialPickBase]] | Crochetage : zone où la serrure tourne un peu, avec 0 en compétence | 1 | `Project76Profile.exe+801B918` |  |
+| [[fLockpickSkillPartialPickMult]] | Crochetage : zone où la serrure tourne un peu, agrandie par point de compétence | 0.015 | `Project76Profile.exe+801B938` |  |
+| [[fLockpickSkillSweetSpotBase]] | Crochetage : taille de la bonne zone avec 0 en compétence | 0.2 | `Project76Profile.exe+801B858` |  |
+| [[fLockpickSkillSweetSpotMult]] | Crochetage : bonne zone agrandie par point de compétence | 0.006 | `Project76Profile.exe+801B878` |  |
 | `fLockpickXPRewardAverage` | Crochetage, récompenses : expérience en moyenne | 10 | `Project76Profile.exe+801B738` | Peut-être |
 | `fLockpickXPRewardEasy` | Crochetage, récompenses : expérience facile | 5 | `Project76Profile.exe+801B718` | Peut-être |
 | `fLockpickXPRewardHard` | Crochetage, récompenses : expérience stricte | 15 | `Project76Profile.exe+801B758` | Peut-être |
@@ -180,13 +180,13 @@ Retour : [[Réglages - Joueur]]
 | `fMaxFurnitureApproachAngleToMaintainSpeed` | Meubles, approche, angle : vitesse maximum de maintien | 0.18 | `Project76Profile.exe+7FFEC28` |  |
 | `fMinPlayerMoveToDistSqrForLoadScreen` | Joueur, déplacement avant distance : carré pour l'écran de chargement minimum | 16384 | `Project76Profile.exe+80278A0` | Peut-être |
 | `fMissileSeekStrength` | Projectiles : force de recherche | 0.0008 | `Project76Profile.exe+8012C50` |  |
-| [[fMoveCharRunBase]] | Déplacement, personnages : course de base | 370 | `Project76Profile.exe+801AD90` |  |
-| [[fMoveCharWalkBase]] | Déplacement, personnages : marche de base | 100 | `Project76Profile.exe+801AD30` |  |
-| [[fMoveFlyRunMult]] | Déplacement, vol : multiplicateur de course | 35 | `Project76Profile.exe+801AD70` |  |
-| [[fMoveFlyWalkMult]] | Déplacement, vol : multiplicateur de marche | 20 | `Project76Profile.exe+801AD50` |  |
-| [[fMoveSpeedMultMax]] | Déplacement : multiplicateur de vitesse maximum | 120 | `Project76Profile.exe+801AD10` |  |
-| [[fMoveSprintMult]] | Déplacement : multiplicateur de sprint | 1.3 | `Project76Profile.exe+801ADB0` |  |
-| [[fMoveWeightFactorSpeedPercentageMin]] | Déplacement, poids : vitesse minimum de coefficient, en pourcentage | 0.6 | `Project76Profile.exe+801ACF0` |  |
+| [[fMoveCharRunBase]] | Vitesse de course de base, en unités du jeu par seconde | 370 | `Project76Profile.exe+801AD90` |  |
+| [[fMoveCharWalkBase]] | Vitesse de marche de base, en unités du jeu par seconde | 100 | `Project76Profile.exe+801AD30` |  |
+| [[fMoveFlyRunMult]] | Multiplie la vitesse de course pour obtenir la vitesse de vol rapide | 35 | `Project76Profile.exe+801AD70` |  |
+| [[fMoveFlyWalkMult]] | Multiplie la vitesse de marche pour obtenir la vitesse de vol lente | 20 | `Project76Profile.exe+801AD50` |  |
+| [[fMoveSpeedMultMax]] | Bonus de vitesse maximum pris en compte, en % (100 = vitesse normale) | 120 | `Project76Profile.exe+801AD10` |  |
+| [[fMoveSprintMult]] | Multiplie la vitesse de course pendant le sprint | 1.3 | `Project76Profile.exe+801ADB0` |  |
+| [[fMoveWeightFactorSpeedPercentageMin]] | Part de vitesse gardée au poids maximum (0,6 = 60 %) | 0.6 | `Project76Profile.exe+801ACF0` |  |
 | `fNearbyPlayerLevelMult` | De près, joueur : multiplicateur de niveau | 0.1 | `Project76Profile.exe+7FE9088` | Peut-être |
 | `fNearbyPlayerRadius` | De près : rayon du joueur | 24000 | `Project76Profile.exe+7FE9068` | Peut-être |
 | `fOutOfBreathActionPointsRegenDelay` | Points d'action (PA) : délai de récupération depuis la respiration | 2 | `Project76Profile.exe+8017B30` |  |

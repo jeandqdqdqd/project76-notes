@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Combat des PNJ, explosions : chance des parties"
+role: "Chance de base de faire exploser un membre, en % (testée avant l'arrachement)"
 valeur: "0"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+8012FB0"
@@ -11,7 +11,9 @@ categorie: "Combat"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Combat]]
 
-Combat des PNJ, explosions : chance des parties
+Chance de base de faire exploser un membre, en % (testée avant l'arrachement)
+
+> **Vu dans le code** : lu dans [[sub_141578D90]], à `0x141578D90` dans IDA (touche **G**).
 
 - Nom complet : `iCombatExplodePartChance`
 - Valeur dans le jeu : **0**

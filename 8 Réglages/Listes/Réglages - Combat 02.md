@@ -72,7 +72,7 @@ Retour : [[Réglages - Combat]]
 | `fCombatDamageBonusSneakingMult` | Combat des PNJ, dégâts, bonus : multiplicateur de discrétion | 1 | `Project76Profile.exe+8012250` | Peut-être |
 | `fCombatDamageMeleeCrippledMultipleMult` | Combat des PNJ, dégâts, au corps à corps : multiplicateur groupé des membres blessés | 0.33 | `Project76Profile.exe+80122B0` |  |
 | `fCombatDamageMeleeCrippledSingleMult` | Combat des PNJ, dégâts, au corps à corps : multiplicateur seul des membres blessés | 0.67 | `Project76Profile.exe+8012290` |  |
-| [[fCombatDamageScale]] | Combat des PNJ : échelle de dégâts | 0.5 | `Project76Profile.exe+800EBF8` |  |
+| [[fCombatDamageScale]] | Note entre deux combattants : vitesse à laquelle elle baisse avec la distance | 0.5 | `Project76Profile.exe+800EBF8` |  |
 | [[fCombatDetectionAttackDuplicateTimeThreshold]] | Combat des PNJ, détection, attaque, doubles : seuil de durée | 1 | `Project76Profile.exe+80097C0` |  |
 | `fCombatDetectionAttackLocationConfirmedOffsetMax` | Combat des PNJ, détection, attaque : décalage confirmé maximum du lieu | 64 | `Project76Profile.exe+8009820` |  |
 | `fCombatDetectionAttackLocationConfirmedOffsetMin` | Combat des PNJ, détection, attaque : décalage confirmé minimum du lieu | 16 | `Project76Profile.exe+8009800` |  |

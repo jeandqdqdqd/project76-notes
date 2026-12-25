@@ -16,21 +16,21 @@ Retour : [[Réglages - Armure et dégâts]]
 | `fPowerArmorBeaconCooldownMs` | Armure assistée : temps de repos des repères, en millisecondes | 120 | `Project76Profile.exe+8019DB0` |  |
 | `fPowerArmorBrokenWeight` | Armure assistée : poids d'usure et réparation | 1 | `Project76Profile.exe+8019EF0` |  |
 | `fPowerArmorDamageOnDeathPenalty` | Armure assistée, dégâts : pénalité sur la mort | 0 | `Project76Profile.exe+8019DD0` | Peut-être |
-| [[fPowerArmorLowBatterySoundThreshold]] | Armure assistée, batterie basse : seuil des sons | 25 | `Project76Profile.exe+8019EB0` |  |
+| [[fPowerArmorLowBatterySoundThreshold]] | Armure assistée : charge sous laquelle le son « batterie faible » se lance | 25 | `Project76Profile.exe+8019EB0` |  |
 | `fPowerArmorPowerDrainPerActionPoint` | Armure assistée, énergie : perte par les points d'action (PA) | 0.05 | `Project76Profile.exe+8019E10` |  |
 | `fPowerArmorPowerDrainPerImpactLand` | Armure assistée, énergie, perte par impact : atterrissage | 0 | `Project76Profile.exe+8019E90` | Peut-être |
 | `fPowerArmorPowerDrainPerJump` | Armure assistée, énergie : perte par saut | 0 | `Project76Profile.exe+8019E70` | Peut-être |
 | `fPowerArmorPowerDrainPerMeleeAttack` | Armure assistée, énergie, perte par au corps à corps : attaque | 0 | `Project76Profile.exe+8019E50` | Peut-être |
 | `fPowerArmorPowerDrainPerSecondRunning` | Armure assistée, énergie, perte, par seconde : course | 0.05 | `Project76Profile.exe+8019E30` | Peut-être |
 | `fPowerArmorTransitionImmunityTime` | Armure assistée, transition : durée de « Immunity » | 10 | `Project76Profile.exe+8019ED0` | Peut-être |
-| [[fPowerAttackActionPointsPenalty]] | Attaque puissante : pénalité des points d'action (PA) | 5 | `Project76Profile.exe+8014D90` |  |
-| [[fPowerAttackCoolDownTime]] | Attaque puissante : durée de temps de repos | 0 | `Project76Profile.exe+8010090` |  |
+| [[fPowerAttackActionPointsPenalty]] | Attaque puissante : multiplie tout le coût en PA | 5 | `Project76Profile.exe+8014D90` |  |
+| [[fPowerAttackCoolDownTime]] | Temps d'attente enregistré pour l'attaque puissante du joueur (0 = aucun ; effet exact supposé) | 0 | `Project76Profile.exe+8010090` |  |
 | `fPowerAttackDefaultBonus` | Bonus par défaut d'attaque puissante | 1 | `Project76Profile.exe+8010510` | Peut-être |
 | `fPropModScaleArmouiHealth` | Modification d'armure, facteur : la vie | 1 | `Project76Profile.exe+7FE3C78` | Peut-être |
 | `fPropModScaleWeapuiHealth` | Modification d'arme, facteur : la vie | 1 | `Project76Profile.exe+7FE4EC8` | Peut-être |
 | `fPropModScaleWeapusAttackDamage` | Modification d'objet, facteur, armes : dégâts d'attaque | 1 | `Project76Profile.exe+7FE4E48` | Peut-être |
-| [[fRadiationHealthCurve]] | Radiations : courbe de la vie | 1 | `Project76Profile.exe+7FFF398` |  |
-| [[fRadiationHealthMin]] | Radiations : la vie minimum | 0 | `Project76Profile.exe+7FFF378` |  |
+| [[fRadiationHealthCurve]] | Forme de la perte de vie due aux radiations : 1 = régulière, plus grand = plus forte dès le début | 1 | `Project76Profile.exe+7FFF398` |  |
+| [[fRadiationHealthMin]] | Part de la vie maximum que les radiations ne peuvent pas retirer (0 = aucune) | 0 | `Project76Profile.exe+7FFF378` |  |
 | `fRadsArmorBase` | Radiations : armure de base | 0 | `Project76Profile.exe+80142F0` |  |
 | `fRadsArmorBase_NORM` | Radiations : armure de base normal | 51 | `Project76Profile.exe+80147B0` |  |
 | `fRadsArmorDmgReductionExp` | Radiations, armure, dégâts : expérience de baisse | 0.365 | `Project76Profile.exe+8014310` |  |

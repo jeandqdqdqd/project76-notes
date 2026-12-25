@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Enchantement : multiplicateur de points"
+role: "Valeur d'un objet enchanté : ajout selon les points d'enchantement"
 valeur: "0.12"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8018570"
@@ -11,7 +11,9 @@ categorie: "Fabrication et objets"
 
 Système : [[Inventaire et objets]] · Catégorie : [[Réglages - Fabrication et objets]]
 
-Enchantement : multiplicateur de points
+Valeur d'un objet enchanté : ajout selon les points d'enchantement
+
+> **Vu dans le code** : lu dans [[sub_141585450]], à `0x141585450` dans IDA (touche **G**).
 
 - Nom complet : `fEnchantmentPointsMult`
 - Valeur dans le jeu : **0.12**

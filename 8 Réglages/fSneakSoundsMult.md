@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Discrétion : multiplicateur des sons"
+role: "Discrétion, bruit : multiplie tout le bruit entendu"
 valeur: "1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFAE08"
@@ -11,7 +11,9 @@ categorie: "Discrétion et détection"
 
 Système : [[Discrétion]] · Catégorie : [[Réglages - Discrétion et détection]]
 
-Discrétion : multiplicateur des sons
+Discrétion, bruit : multiplie tout le bruit entendu
+
+> **Vu dans le code** : lu dans [[sub_141573B00]], à `0x141573B00` dans IDA (touche **G**).
 
 - Nom complet : `fSneakSoundsMult`
 - Valeur dans le jeu : **1**

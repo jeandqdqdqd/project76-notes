@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Atouts, cartes d'atout, recyclage : multiplicateur de valeur en général"
+role: "Recyclage d'une carte d'atout : multiplie ce qu'elle rapporte"
 valeur: "2"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FE11B0"
@@ -11,7 +11,9 @@ categorie: "Fabrication et objets"
 
 Système : [[Inventaire et objets]] · Catégorie : [[Réglages - Fabrication et objets]]
 
-Atouts, cartes d'atout, recyclage : multiplicateur de valeur en général
+Recyclage d'une carte d'atout : multiplie ce qu'elle rapporte
+
+> **Vu dans le code** : lu dans [[sub_140FD6D10]], à `0x140FD6D10` dans IDA (touche **G**).
 
 - Nom complet : `fPerkCardScrapGlobalValueMult`
 - Valeur dans le jeu : **2**

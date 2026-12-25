@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Physique, dégâts : multiplicateur de vitesse"
+role: "Objet lancé : hausse des dégâts selon la vitesse"
 valeur: "0.0001"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8011E10"
@@ -11,7 +11,9 @@ categorie: "Armure et dégâts"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armure et dégâts]]
 
-Physique, dégâts : multiplicateur de vitesse
+Objet lancé : hausse des dégâts selon la vitesse
+
+> **Vu dans le code** : lu dans [[sub_14154D670]], à `0x14154D670` dans IDA (touche **G**).
 
 - Nom complet : `fPhysicsDamageSpeedMult`
 - Valeur dans le jeu : **0.0001**

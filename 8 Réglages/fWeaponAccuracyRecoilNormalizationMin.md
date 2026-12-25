@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Armes, recul, mise à l'échelle : précision minimum"
+role: "Précision affichée : recul qui donne la meilleure note"
 valeur: "0"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8013D50"
@@ -11,7 +11,9 @@ categorie: "Armes"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armes]]
 
-Armes, recul, mise à l'échelle : précision minimum
+Précision affichée : recul qui donne la meilleure note
+
+> **Vu dans le code** : lu dans [[sub_141577200]], à `0x141577200` dans IDA (touche **G**).
 
 - Nom complet : `fWeaponAccuracyRecoilNormalizationMin`
 - Valeur dans le jeu : **0**

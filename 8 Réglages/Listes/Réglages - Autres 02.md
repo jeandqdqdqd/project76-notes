@@ -53,8 +53,8 @@ Retour : [[Réglages - Autres]]
 | `fJumpingAPDrain` | Saut, points d'action (PA) : perte | 10 | `Project76Profile.exe+8019910` | Peut-être |
 | [[fKillMoveMaxDuration]] | Mise à mort : durée maximum de déplacement | 10 | `Project76Profile.exe+80123F0` |  |
 | `fKillWitnessesTimerSetting` | Mise à mort, réglages : minuteur des témoins | 30 | `Project76Profile.exe+7FFDE28` |  |
-| [[fKnockbackAgilBase]] | Déséquilibre : l'agilité de base | 1 | `Project76Profile.exe+8012950` |  |
-| [[fKnockbackAgilMult]] | Déséquilibre : multiplicateur de l'agilité | -0.008 | `Project76Profile.exe+8012970` |  |
+| [[fKnockbackAgilBase]] | Recul sur un coup : multiplicateur de départ, avant l'effet de l'Agilité | 1 | `Project76Profile.exe+8012950` |  |
+| [[fKnockbackAgilMult]] | Recul sur un coup : effet de l'Agilité (remplacée par 50 pour tout le monde) | -0.008 | `Project76Profile.exe+8012970` |  |
 | `fKnockbackForceMax` | Force maximum de déséquilibre | 128 | `Project76Profile.exe+80129D0` |  |
 | `fKnockbackTime` | Durée de déséquilibre | 0.3 | `Project76Profile.exe+80129F0` |  |
 | `fLargeActivatePickLength_G` | Activation grande : longueur de choix, part de vert | 500 | `Project76Profile.exe+8037C90` |  |
@@ -94,8 +94,8 @@ Retour : [[Réglages - Autres]]
 | `fmodifiedTargetAttackRange` | « fmodified », cible : portée d'attaque | 512 | `Project76Profile.exe+80085E0` |  |
 | [[fMotdRefreshTime]] | Message du jour : durée de mise à jour | 600 | `Project76Profile.exe+8027C40` |  |
 | `fMountedMaxLookingDown` | Monture, vers le bas : regard maximum | 40 | `Project76Profile.exe+7FFD968` |  |
-| [[fMoveWeightMax]] | Poids maximum de déplacement | 60 | `Project76Profile.exe+801AC90` |  |
-| [[fMoveWeightMin]] | Poids minimum de déplacement | 0 | `Project76Profile.exe+801AC70` |  |
+| [[fMoveWeightMax]] | Poids à partir duquel la vitesse ne baisse plus (de l'équipement, supposé) | 60 | `Project76Profile.exe+801AC90` |  |
+| [[fMoveWeightMin]] | Poids minimum utilisé dans le calcul du ralentissement | 0 | `Project76Profile.exe+801AC70` |  |
 | `fMysteriousSaviorDistance` | Distance du mystérieux sauveur | 10 | `Project76Profile.exe+8024780` | Peut-être |
 | `fMysteriousSaviorMaxDistance` | Distance maximum du mystérieux sauveur | 20 | `Project76Profile.exe+80247A0` | Peut-être |
 | `fMysteriousSaviorTime` | Durée du mystérieux sauveur | 4 | `Project76Profile.exe+80247C0` | Peut-être |
@@ -111,10 +111,10 @@ Retour : [[Réglages - Autres]]
 | `fOverShoulderRangedMountedPosX` | Caméra à la troisième personne, à distance : position de la monture, axe X | 0 | `Project76Profile.exe+8065FA8` |  |
 | `fOverShoulderRangedMountedPosZ` | Caméra à la troisième personne, à distance : position de la monture, axe Z | 90 | `Project76Profile.exe+8065FC8` |  |
 | [[fPainDelay]] | Délai de la douleur | 1.5 | `Project76Profile.exe+8018A70` |  |
-| `fPartialPickAverage` | Choix partiel en moyenne | 35 | `Project76Profile.exe+801B978` |  |
-| [[fPartialPickEasy]] | Choix partiel facile | 45 | `Project76Profile.exe+801B958` |  |
-| `fPartialPickHard` | Choix partiel strict | 25 | `Project76Profile.exe+801B998` |  |
-| `fPartialPickVeryHard` | Choix partiel très strict | 15 | `Project76Profile.exe+801B9B8` |  |
+| `fPartialPickAverage` | Crochetage, serrure moyenne : zone où la serrure tourne un peu | 35 | `Project76Profile.exe+801B978` |  |
+| [[fPartialPickEasy]] | Crochetage, serrure facile : zone où la serrure tourne un peu | 45 | `Project76Profile.exe+801B958` |  |
+| `fPartialPickHard` | Crochetage, serrure difficile : zone où la serrure tourne un peu | 25 | `Project76Profile.exe+801B998` |  |
+| `fPartialPickVeryHard` | Crochetage, serrure très difficile : zone où la serrure tourne un peu | 15 | `Project76Profile.exe+801B9B8` |  |
 | `fPersAdmireAggr` | Personne, discours pour convaincre : agressivité | -5 | `Project76Profile.exe+80167D0` | Peut-être |
 | `fPersAdmireConf` | Personne, discours pour convaincre : les réglages | 1 | `Project76Profile.exe+80167F0` | Peut-être |
 | `fPersAdmireEner` | Personne, discours pour convaincre : l'énergie | -2 | `Project76Profile.exe+8016810` | Peut-être |

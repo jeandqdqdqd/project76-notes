@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Chance de toucher : effet de la partie du corps visée"
+role: "VATS : importance de la valeur propre au membre visé dans la chance de toucher"
 valeur: "0.075"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8014B10"
@@ -11,7 +11,9 @@ categorie: "VATS"
 
 Système : [[VATS]] · Catégorie : [[Réglages - VATS]]
 
-Chance de toucher : effet de la partie du corps visée
+VATS : importance de la valeur propre au membre visé dans la chance de toucher
+
+> **Vu dans le code** : lu dans [[sub_141579320]], à `0x141579320` dans IDA (touche **G**).
 
 - Nom complet : `fVATSChanceBodyPartMultiplier`
 - Valeur dans le jeu : **0.075**

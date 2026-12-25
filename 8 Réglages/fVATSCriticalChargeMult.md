@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Coup critique : multiplicateur de la charge gagnée"
+role: "Charge du critique gagnée par tir et par point de Chance (ignoré si le jeu a chargé une courbe)"
 valeur: "1.5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+801BDD8"
@@ -11,7 +11,9 @@ categorie: "VATS"
 
 Système : [[VATS]] · Catégorie : [[Réglages - VATS]]
 
-Coup critique : multiplicateur de la charge gagnée
+Charge du critique gagnée par tir et par point de Chance (ignoré si le jeu a chargé une courbe)
+
+> **Vu dans le code** : lu dans [[sub_141586D80]], à `0x141586D80` dans IDA (touche **G**).
 
 - Nom complet : `fVATSCriticalChargeMult`
 - Valeur dans le jeu : **1.5**

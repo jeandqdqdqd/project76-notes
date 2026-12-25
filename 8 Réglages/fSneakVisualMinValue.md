@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Discrétion : valeur minimum de visibilité"
+role: "Discrétion, vue : note minimum quand tu es tout près et devant le PNJ"
 valeur: "25"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFABC8"
@@ -11,7 +11,9 @@ categorie: "Discrétion et détection"
 
 Système : [[Discrétion]] · Catégorie : [[Réglages - Discrétion et détection]]
 
-Discrétion : valeur minimum de visibilité
+Discrétion, vue : note minimum quand tu es tout près et devant le PNJ
+
+> **Vu dans le code** : lu dans [[sub_141573B00]], à `0x141573B00` dans IDA (touche **G**).
 
 - Nom complet : `fSneakVisualMinValue`
 - Valeur dans le jeu : **25**

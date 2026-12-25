@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Zone idéale : valeur stricte"
+role: "Crochetage, serrure difficile : taille de la bonne zone"
 valeur: "40"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+801B8D8"
@@ -11,7 +11,9 @@ categorie: "Autres"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Autres]]
 
-Zone idéale : valeur stricte
+Crochetage, serrure difficile : taille de la bonne zone
+
+> **Vu dans le code** : lu dans [[sub_141586860]], à `0x141586860` dans IDA (touche **G**).
 
 - Nom complet : `fSweetSpotHard`
 - Valeur dans le jeu : **40**

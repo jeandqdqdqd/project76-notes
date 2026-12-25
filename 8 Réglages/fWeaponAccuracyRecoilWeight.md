@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Armes, précision : poids du recul"
+role: "Précision affichée : importance du recul"
 valeur: "0.2"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8013DF0"
@@ -11,7 +11,9 @@ categorie: "Armes"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armes]]
 
-Armes, précision : poids du recul
+Précision affichée : importance du recul
+
+> **Vu dans le code** : lu dans [[sub_141577200]], à `0x141577200` dans IDA (touche **G**).
 
 - Nom complet : `fWeaponAccuracyRecoilWeight`
 - Valeur dans le jeu : **0.2**

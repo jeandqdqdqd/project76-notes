@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Arc et flèches : durée de balancement"
+role: "Flèche : durée du tremblement, multipliée par la force du tir"
 valeur: "1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FE2B28"
@@ -11,7 +11,9 @@ categorie: "Armes"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armes]]
 
-Arc et flèches : durée de balancement
+Flèche : durée du tremblement, multipliée par la force du tir
+
+> **Vu dans le code** : lu dans [[sub_142B71CC0]], à `0x142B71CC0` dans IDA (touche **G**).
 
 - Nom complet : `fArrowWobbleDuration`
 - Valeur dans le jeu : **1**

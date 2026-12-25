@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Coefficient de base de la protection"
+role: "Blocage avec un bouclier : base fixe ajoutée au résultat"
 valeur: "0.45"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8014A50"
@@ -11,7 +11,9 @@ categorie: "Autres"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Autres]]
 
-Coefficient de base de la protection
+Blocage avec un bouclier : base fixe ajoutée au résultat
+
+> **Vu dans le code** : lu dans [[sub_141578030]], à `0x141578030` dans IDA (touche **G**).
 
 - Nom complet : `fShieldBaseFactor`
 - Valeur dans le jeu : **0.45**

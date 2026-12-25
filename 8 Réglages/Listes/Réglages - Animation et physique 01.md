@@ -142,9 +142,9 @@ Retour : [[Réglages - Animation et physique]]
 | `fImpulseLimit:RagdollAnim` | RagdollAnim : limite de poussée | 15 | `Project76Profile.exe+81017F8` |  |
 | [[fInterpLODDistanceScaleSlope\|fInterpLODDistanceScaleSlope:Animation]] | Animation, transition douce, détail au loin, distance : pente d'échelle | 0.045 | `Project76Profile.exe+80F4F18` |  |
 | `fInterpLODMaxDistanceScale:Animation` | Animation, transition douce, détail au loin : échelle maximum de distance | 4 | `Project76Profile.exe+80F4F38` |  |
-| [[fKnockdownAgilBase]] | Déséquilibre : l'agilité de base | 0 | `Project76Profile.exe+80128B0` |  |
-| [[fKnockdownAgilMult]] | Déséquilibre : multiplicateur de l'agilité | 1 | `Project76Profile.exe+80128D0` |  |
-| [[fKnockdownChance]] | Chance de déséquilibre | 0.25 | `Project76Profile.exe+8012930` |  |
+| [[fKnockdownAgilBase]] | Chute sur un coup : valeur fixe ajoutée au diviseur de la chance | 0 | `Project76Profile.exe+80128B0` |  |
+| [[fKnockdownAgilMult]] | Chute sur un coup : divise la chance (l'Agilité est remplacée par 50 pour tout le monde) | 1 | `Project76Profile.exe+80128D0` |  |
+| [[fKnockdownChance]] | Chute sur un coup : chance maximum (0,25 = 25 %) | 0.25 | `Project76Profile.exe+8012930` |  |
 | `fKnockdownTargetMagnitude:Gameplay` | Jeu, déséquilibre : intensité de la cible | 100 | `Project76Profile.exe+8060E68` |  |
 | `fMaxFrameCounterDifferenceToConsiderVisible:Animation` | Animation, images, visibilité : écart maximum du compteur avant prise en compte | 0.066667 | `Project76Profile.exe+805C720` |  |
 | `fMaxPickTime:HAVOK` | Physique : durée maximum de choix | 0.003 | `Project76Profile.exe+7FD3F18` |  |

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Discrétion : distance minimum maximum de visibilité"
+role: "Discrétion, vue : distance à partir de laquelle la note minimum ne joue plus"
 valeur: "300"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFAB88"
@@ -11,7 +11,9 @@ categorie: "Discrétion et détection"
 
 Système : [[Discrétion]] · Catégorie : [[Réglages - Discrétion et détection]]
 
-Discrétion : distance minimum maximum de visibilité
+Discrétion, vue : distance à partir de laquelle la note minimum ne joue plus
+
+> **Vu dans le code** : lu dans [[sub_141573B00]], à `0x141573B00` dans IDA (touche **G**).
 
 - Nom complet : `fSneakVisualMinDistanceMax`
 - Valeur dans le jeu : **300**

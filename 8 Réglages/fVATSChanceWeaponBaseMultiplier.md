@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Chance de toucher : effet de la précision de base de l'arme"
+role: "VATS : importance de la précision de l'arme dans la chance de toucher"
 valeur: "0.03"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8014AF0"
@@ -11,7 +11,9 @@ categorie: "VATS"
 
 Système : [[VATS]] · Catégorie : [[Réglages - VATS]]
 
-Chance de toucher : effet de la précision de base de l'arme
+VATS : importance de la précision de l'arme dans la chance de toucher
+
+> **Vu dans le code** : lu dans [[sub_141579320]], à `0x141579320` dans IDA (touche **G**).
 
 - Nom complet : `fVATSChanceWeaponBaseMultiplier`
 - Valeur dans le jeu : **0.03**

@@ -202,8 +202,8 @@ Retour : [[Réglages - Armes]]
 | `fLargeProjectilePickBufferSize` | Projectiles grands, choix : taille de réserve | 4 | `Project76Profile.exe+800F530` | Peut-être |
 | `fLargeProjectileSize` | Taille des projectiles grands | 5 | `Project76Profile.exe+800F4F0` |  |
 | [[fMagicChainExplosionEffectivenessDelta]] | Effets magiques, série, explosions : écart d'efficacité | 0.35 | `Project76Profile.exe+801D3F8` |  |
-| [[fMagicExplosionAgilityMult]] | Effets magiques, explosions : multiplicateur de l'agilité | 0 | `Project76Profile.exe+801D398` |  |
+| [[fMagicExplosionAgilityMult]] | Explosion magique : force retirée par point d'Agilité (0 = aucune) | 0 | `Project76Profile.exe+801D398` |  |
 | [[fMagicExplosionClutterMult]] | Effets magiques, explosions : multiplicateur des objets destructibles | 6.5 | `Project76Profile.exe+801D418` |  |
 | `fMagicExplosionIncorporealMult` | Effets magiques : multiplicateur sans corps des explosions | 600 | `Project76Profile.exe+801D3B8` |  |
 | `fMagicExplosionIncorporealTime` | Effets magiques : durée sans corps des explosions | 1.25 | `Project76Profile.exe+801D3D8` |  |
-| [[fMagicExplosionPowerBase]] | Effets magiques, explosions : énergie de base | 100 | `Project76Profile.exe+801D358` |  |
+| [[fMagicExplosionPowerBase]] | Explosion magique : force fixe ajoutée, même au bord | 100 | `Project76Profile.exe+801D358` |  |

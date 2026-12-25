@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Combat des PNJ : échelle de dégâts"
+role: "Note entre deux combattants : vitesse à laquelle elle baisse avec la distance"
 valeur: "0.5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+800EBF8"
@@ -11,7 +11,9 @@ categorie: "Combat"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Combat]]
 
-Combat des PNJ : échelle de dégâts
+Note entre deux combattants : vitesse à laquelle elle baisse avec la distance
+
+> **Vu dans le code** : lu dans [[sub_141578CA0]], à `0x141578CA0` dans IDA (touche **G**).
 
 - Nom complet : `fCombatDamageScale`
 - Valeur dans le jeu : **0.5**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Discrétion : distance maximum"
+role: "Discrétion : distance de détection maximum en intérieur, en unités du jeu"
 valeur: "4096"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFACE8"
@@ -11,7 +11,9 @@ categorie: "Discrétion et détection"
 
 Système : [[Discrétion]] · Catégorie : [[Réglages - Discrétion et détection]]
 
-Discrétion : distance maximum
+Discrétion : distance de détection maximum en intérieur, en unités du jeu
+
+> **Vu dans le code** : lu dans [[sub_1415736E0]], à `0x1415736E0` dans IDA (touche **G**).
 
 - Nom complet : `fSneakMaxDistance`
 - Valeur dans le jeu : **4096**

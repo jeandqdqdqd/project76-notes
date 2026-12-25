@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Saut, chute : coefficient de hauteur"
+role: "Dégâts de chute du joueur : puissance du calcul (plus grand = les grandes chutes font bien plus mal)"
 valeur: "1.45"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8017710"
@@ -11,7 +11,9 @@ categorie: "Joueur"
 
 Système : [[Joueur]] · Catégorie : [[Réglages - Joueur]]
 
-Saut, chute : coefficient de hauteur
+Dégâts de chute du joueur : puissance du calcul (plus grand = les grandes chutes font bien plus mal)
+
+> **Vu dans le code** : lu dans [[sub_142967570]], à `0x142967570` dans IDA (touche **G**).
 
 - Nom complet : `fJumpFallHeightExponent`
 - Valeur dans le jeu : **1.45**

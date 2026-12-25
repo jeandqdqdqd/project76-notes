@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Atelier, visibilité : hauteur du bord"
+role: "Atelier : hauteur du bord vert affiché, au-dessus de l'atelier"
 valeur: "128"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FDE860"
@@ -11,7 +11,9 @@ categorie: "Atelier et CAMP"
 
 Système : [[CAMP et atelier]] · Catégorie : [[Réglages - Atelier et CAMP]]
 
-Atelier, visibilité : hauteur du bord
+Atelier : hauteur du bord vert affiché, au-dessus de l'atelier
+
+> **Vu dans le code** : lu dans [[sub_140E7D3A0]], à `0x140E7D3A0` dans IDA (touche **G**).
 
 - Nom complet : `fWorkshopVisibleBorderHeight`
 - Valeur dans le jeu : **128**

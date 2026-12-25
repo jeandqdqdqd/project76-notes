@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Nombre de balles par tir automatique en VATS"
+role: "VATS : nombre de tirs par action avec une arme automatique"
 valeur: "3"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+8036CD8"
@@ -11,7 +11,9 @@ categorie: "VATS"
 
 Système : [[VATS]] · Catégorie : [[Réglages - VATS]]
 
-Nombre de balles par tir automatique en VATS
+VATS : nombre de tirs par action avec une arme automatique
+
+> **Vu dans le code** : lu dans `sub_141AF42A0`, à `0x141AF42A0` dans IDA (touche **G**).
 
 - Nom complet : `uVATSNumAutoShots`
 - Valeur dans le jeu : **3**

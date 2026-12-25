@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Déséquilibre : multiplicateur de l'agilité"
+role: "Recul sur un coup : effet de l'Agilité (remplacée par 50 pour tout le monde)"
 valeur: "-0.008"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8012970"
@@ -11,7 +11,9 @@ categorie: "Autres"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Autres]]
 
-Déséquilibre : multiplicateur de l'agilité
+Recul sur un coup : effet de l'Agilité (remplacée par 50 pour tout le monde)
+
+> **Vu dans le code** : lu dans [[sub_141578940]], à `0x141578940` dans IDA (touche **G**).
 
 - Nom complet : `fKnockbackAgilMult`
 - Valeur dans le jeu : **-0.008**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Chance de toucher : valeur ajoutée pour la partie du corps visée"
+role: "VATS : base fixe ajoutée à l'effet du membre visé"
 valeur: "0"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8014BB0"
@@ -11,7 +11,9 @@ categorie: "VATS"
 
 Système : [[VATS]] · Catégorie : [[Réglages - VATS]]
 
-Chance de toucher : valeur ajoutée pour la partie du corps visée
+VATS : base fixe ajoutée à l'effet du membre visé
+
+> **Vu dans le code** : lu dans [[sub_141579320]], à `0x141579320` dans IDA (touche **G**).
 
 - Nom complet : `fVATSChanceBodyPartOffset`
 - Valeur dans le jeu : **0**

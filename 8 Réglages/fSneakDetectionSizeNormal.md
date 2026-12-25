@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Discrétion : taille normale de détection"
+role: "Discrétion : multiplie la visibilité d'un personnage de taille normale"
 valeur: "1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFB1C8"
@@ -11,7 +11,9 @@ categorie: "Discrétion et détection"
 
 Système : [[Discrétion]] · Catégorie : [[Réglages - Discrétion et détection]]
 
-Discrétion : taille normale de détection
+Discrétion : multiplie la visibilité d'un personnage de taille normale
+
+> **Vu dans le code** : lu dans [[sub_141573B00]], à `0x141573B00` dans IDA (touche **G**).
 
 - Nom complet : `fSneakDetectionSizeNormal`
 - Valeur dans le jeu : **1**

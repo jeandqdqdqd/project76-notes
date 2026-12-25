@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Effets magiques, explosions : multiplicateur de l'agilité"
+role: "Explosion magique : force retirée par point d'Agilité (0 = aucune)"
 valeur: "0"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+801D398"
@@ -11,7 +11,9 @@ categorie: "Armes"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armes]]
 
-Effets magiques, explosions : multiplicateur de l'agilité
+Explosion magique : force retirée par point d'Agilité (0 = aucune)
+
+> **Vu dans le code** : lu dans [[sub_1415882A0]], à `0x1415882A0` dans IDA (touche **G**).
 
 - Nom complet : `fMagicExplosionAgilityMult`
 - Valeur dans le jeu : **0**

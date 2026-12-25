@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Saut, chute : multiplicateur de hauteur"
+role: "Dégâts de chute du joueur : multiplie la hauteur au-dessus du minimum, avant la puissance"
 valeur: "0.1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8017730"
@@ -11,7 +11,9 @@ categorie: "Joueur"
 
 Système : [[Joueur]] · Catégorie : [[Réglages - Joueur]]
 
-Saut, chute : multiplicateur de hauteur
+Dégâts de chute du joueur : multiplie la hauteur au-dessus du minimum, avant la puissance
+
+> **Vu dans le code** : lu dans [[sub_142967570]], à `0x142967570` dans IDA (touche **G**).
 
 - Nom complet : `fJumpFallHeightMult`
 - Valeur dans le jeu : **0.1**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Le commerce minimum"
+role: "Achat : prix avec 10 en Charisme, en nombre de fois la valeur de l'objet (la vente utilise l'inverse)"
 valeur: "2"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFC428"
@@ -11,7 +11,9 @@ categorie: "Fabrication et objets"
 
 Système : [[Inventaire et objets]] · Catégorie : [[Réglages - Fabrication et objets]]
 
-Le commerce minimum
+Achat : prix avec 10 en Charisme, en nombre de fois la valeur de l'objet (la vente utilise l'inverse)
+
+> **Vu dans le code** : lu dans [[sub_1415747A0]], à `0x1415747A0` dans IDA (touche **G**).
 
 - Nom complet : `fBarterMin`
 - Valeur dans le jeu : **2**

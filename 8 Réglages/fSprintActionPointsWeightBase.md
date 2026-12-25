@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Sprint : poids de base des points d'action (PA)"
+role: "Coût du sprint avec un poids nul (1 = normal)"
 valeur: "1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+801BCB8"
@@ -11,7 +11,9 @@ categorie: "Joueur"
 
 Système : [[Joueur]] · Catégorie : [[Réglages - Joueur]]
 
-Sprint : poids de base des points d'action (PA)
+Coût du sprint avec un poids nul (1 = normal)
+
+> **Vu dans le code** : lu dans [[sub_141585EA0]], à `0x141585EA0` dans IDA (touche **G**).
 
 - Nom complet : `fSprintActionPointsWeightBase`
 - Valeur dans le jeu : **1**

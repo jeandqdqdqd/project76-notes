@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Poids minimum de déplacement"
+role: "Poids minimum utilisé dans le calcul du ralentissement"
 valeur: "0"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+801AC70"
@@ -11,7 +11,9 @@ categorie: "Autres"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Autres]]
 
-Poids minimum de déplacement
+Poids minimum utilisé dans le calcul du ralentissement
+
+> **Vu dans le code** : lu dans [[sub_141585050]], à `0x141585050` dans IDA (touche **G**).
 
 - Nom complet : `fMoveWeightMin`
 - Valeur dans le jeu : **0**

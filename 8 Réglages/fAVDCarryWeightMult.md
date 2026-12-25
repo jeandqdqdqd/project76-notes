@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Statistiques calculées : multiplicateur de la charge portée"
+role: "Poids transportable ajouté par point de Force"
 valeur: "5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFF2F8"
@@ -11,7 +11,9 @@ categorie: "Joueur"
 
 Système : [[Joueur]] · Catégorie : [[Réglages - Joueur]]
 
-Statistiques calculées : multiplicateur de la charge portée
+Poids transportable ajouté par point de Force
+
+> **Vu dans le code** : lu dans [[sub_141575160]], à `0x141575160` dans IDA (touche **G**).
 
 - Nom complet : `fAVDCarryWeightMult`
 - Valeur dans le jeu : **5**

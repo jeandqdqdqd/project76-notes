@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Radiations : courbe de la vie"
+role: "Forme de la perte de vie due aux radiations : 1 = régulière, plus grand = plus forte dès le début"
 valeur: "1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFF398"
@@ -11,7 +11,9 @@ categorie: "Armure et dégâts"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armure et dégâts]]
 
-Radiations : courbe de la vie
+Forme de la perte de vie due aux radiations : 1 = régulière, plus grand = plus forte dès le début
+
+> **Vu dans le code** : lu dans [[sub_1415753B0]], à `0x1415753B0` dans IDA (touche **G**).
 
 - Nom complet : `fRadiationHealthCurve`
 - Valeur dans le jeu : **1**

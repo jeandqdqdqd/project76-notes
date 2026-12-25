@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Charge portée, course, points d'action (PA) : multiplicateur de poids"
+role: "Hausse du coût de la course trop chargé selon le poids (0 = aucune)"
 valeur: "0"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+801BD58"
@@ -11,7 +11,9 @@ categorie: "Joueur"
 
 Système : [[Joueur]] · Catégorie : [[Réglages - Joueur]]
 
-Charge portée, course, points d'action (PA) : multiplicateur de poids
+Hausse du coût de la course trop chargé selon le poids (0 = aucune)
+
+> **Vu dans le code** : lu dans [[sub_141585EF0]], à `0x141585EF0` dans IDA (touche **G**).
 
 - Nom complet : `fEncumberedRunningActionPointsWeightMult`
 - Valeur dans le jeu : **0**

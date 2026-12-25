@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Discrétion : correction en combat"
+role: "Discrétion : change la capacité à repérer d'un PNJ en alerte (-0,4 = -40 % ; seulement en combat, supposé)"
 valeur: "-0.4"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFC988"
@@ -11,7 +11,9 @@ categorie: "Combat"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Combat]]
 
-Discrétion : correction en combat
+Discrétion : change la capacité à repérer d'un PNJ en alerte (-0,4 = -40 % ; seulement en combat, supposé)
+
+> **Vu dans le code** : lu dans [[sub_141573B00]], à `0x141573B00` dans IDA (touche **G**).
 
 - Nom complet : `fSneakCombatMod`
 - Valeur dans le jeu : **-0.4**

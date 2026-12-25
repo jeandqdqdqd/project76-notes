@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Chance de toucher : valeur ajoutée pour l'arme et la Perception"
+role: "VATS : base fixe ajoutée à la partie « arme + Perception » de la chance de toucher"
 valeur: "0.05"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8014B90"
@@ -11,7 +11,9 @@ categorie: "VATS"
 
 Système : [[VATS]] · Catégorie : [[Réglages - VATS]]
 
-Chance de toucher : valeur ajoutée pour l'arme et la Perception
+VATS : base fixe ajoutée à la partie « arme + Perception » de la chance de toucher
+
+> **Vu dans le code** : lu dans [[sub_141579320]], à `0x141579320` dans IDA (touche **G**).
 
 - Nom complet : `fVATSChanceWeaponPerceptionOffset`
 - Valeur dans le jeu : **0.05**

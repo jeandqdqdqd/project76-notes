@@ -87,12 +87,12 @@ Retour : [[Réglages - Combat]]
 | [[fCombatPlayerBleedoutHealthDamageMult]] | Combat des PNJ, joueur, état à terre, vie : multiplicateur de dégâts | 1 | `Project76Profile.exe+80132D0` |  |
 | `fCombatPlayerBodyPartDamageMult` | Combat des PNJ, joueur, parties du corps : multiplicateur de dégâts | 1 | `Project76Profile.exe+8012350` |  |
 | [[fCombatPlayerDamagePlayerMult]] | Combat des PNJ, joueur : multiplicateur de dégâts | 1 | `Project76Profile.exe+8012470` |  |
-| [[fCombatPlayerLimbDamageMult]] | Combat des PNJ, joueur : multiplicateur des membres blessés | 1 | `Project76Profile.exe+8012330` |  |
+| [[fCombatPlayerLimbDamageMult]] | Multiplie les dégâts reçus par les membres du joueur | 1 | `Project76Profile.exe+8012330` |  |
 | [[fCombatPositionAngleBuffer]] | Combat des PNJ, position : réserve d'angle | 0.25 | `Project76Profile.exe+8004CC0` |  |
 | [[fCombatPositionRadiusBuffer]] | Combat des PNJ, position : réserve de rayon | 8 | `Project76Profile.exe+8004CA0` |  |
 | [[fCombatQuestActorOffNavmeshTimeThreshold]] | Combat des PNJ, quêtes, personnages, désactivation, surfaces de déplacement : seuil de durée | 10 | `Project76Profile.exe+8000A80` |  |
 | `fCombatRadiusMinMult` | Combat des PNJ : multiplicateur de rayon minimum | 0.9 | `Project76Profile.exe+800F8F0` | Peut-être |
-| [[fCombatRelativeDamageMod]] | Combat des PNJ : correction de dégâts relative | 100 | `Project76Profile.exe+8012EB0` |  |
+| [[fCombatRelativeDamageMod]] | Note entre deux combattants : importance du rapport de dégâts (supposé) | 100 | `Project76Profile.exe+8012EB0` |  |
 | `fCombatRestoreHealthPercentMax` | Combat des PNJ, vie : récupération maximum, en pourcentage | 1 | `Project76Profile.exe+80076C0` |  |
 | `fCombatRestoreHealthPercentMin` | Combat des PNJ, vie : récupération minimum, en pourcentage | 0 | `Project76Profile.exe+80076A0` |  |
 | `fCombatRestoreHealthRestrictTime` | Combat des PNJ, récupération, vie : durée de limite | 15 | `Project76Profile.exe+80076E0` |  |
@@ -164,7 +164,7 @@ Retour : [[Réglages - Combat]]
 | `fCombatViewAngleThresholdMin` | Combat des PNJ, regard : seuil d'angle minimum | 90 | `Project76Profile.exe+8007EE0` |  |
 | `fCombatViewGlanceTimeMax` | Combat des PNJ : durée maximum de regard | 0.4 | `Project76Profile.exe+8007F60` |  |
 | `fCombatViewGlanceTimeMin` | Combat des PNJ : durée minimum de regard | 0.25 | `Project76Profile.exe+8007F40` |  |
-| [[fCombatVulnerabilityMod]] | Combat des PNJ : correction de la vulnérabilité | 0.1 | `Project76Profile.exe+8012E90` |  |
+| [[fCombatVulnerabilityMod]] | Note entre deux combattants : importance de l'écart entre leurs deux premières valeurs (rôle exact supposé) | 0.1 | `Project76Profile.exe+8012E90` |  |
 | [[fCombatYieldRetryTime]] | Combat des PNJ, don : durée d'essais | 600 | `Project76Profile.exe+800FEF0` |  |
 | `fCombatYieldTime` | Combat des PNJ : durée de don | 10 | `Project76Profile.exe+800FED0` |  |
 | [[fCreatureOutOfCombatHealthRegenDelay]] | Créatures, hors combat, vie : délai de récupération | 15 | `Project76Profile.exe+8018F90` |  |

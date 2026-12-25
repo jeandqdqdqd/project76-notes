@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Discrétion : angle minimum de visibilité"
+role: "Discrétion, vue : angle maximum, en degrés, pour que la note minimum joue"
 valeur: "45"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFABA8"
@@ -11,7 +11,9 @@ categorie: "Discrétion et détection"
 
 Système : [[Discrétion]] · Catégorie : [[Réglages - Discrétion et détection]]
 
-Discrétion : angle minimum de visibilité
+Discrétion, vue : angle maximum, en degrés, pour que la note minimum joue
+
+> **Vu dans le code** : lu dans [[sub_141573B00]], à `0x141573B00` dans IDA (touche **G**).
 
 - Nom complet : `fSneakVisualMinAngle`
 - Valeur dans le jeu : **45**

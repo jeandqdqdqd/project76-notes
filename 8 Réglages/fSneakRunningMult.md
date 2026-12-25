@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Discrétion : multiplicateur de course"
+role: "Discrétion, bruit : multiplie le bruit de pas quand on court"
 valeur: "2"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFADA8"
@@ -11,7 +11,9 @@ categorie: "Discrétion et détection"
 
 Système : [[Discrétion]] · Catégorie : [[Réglages - Discrétion et détection]]
 
-Discrétion : multiplicateur de course
+Discrétion, bruit : multiplie le bruit de pas quand on court
+
+> **Vu dans le code** : lu dans [[sub_141573B00]], à `0x141573B00` dans IDA (touche **G**).
 
 - Nom complet : `fSneakRunningMult`
 - Valeur dans le jeu : **2**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Sprint, points d'action (PA) : multiplicateur de poids"
+role: "Hausse du coût du sprint selon le poids (0 = le poids ne compte pas)"
 valeur: "0"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+801BCD8"
@@ -11,7 +11,9 @@ categorie: "Joueur"
 
 Système : [[Joueur]] · Catégorie : [[Réglages - Joueur]]
 
-Sprint, points d'action (PA) : multiplicateur de poids
+Hausse du coût du sprint selon le poids (0 = le poids ne compte pas)
+
+> **Vu dans le code** : lu dans [[sub_141585EA0]], à `0x141585EA0` dans IDA (touche **G**).
 
 - Nom complet : `fSprintActionPointsWeightMult`
 - Valeur dans le jeu : **0**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Crochetage, usure et réparation : multiplicateur de choix"
+role: "Crochetage : bonne zone agrandie à chaque épingle cassée (0 = non)"
 valeur: "0"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+801B838"
@@ -11,7 +11,9 @@ categorie: "Joueur"
 
 Système : [[Joueur]] · Catégorie : [[Réglages - Joueur]]
 
-Crochetage, usure et réparation : multiplicateur de choix
+Crochetage : bonne zone agrandie à chaque épingle cassée (0 = non)
+
+> **Vu dans le code** : lu dans [[sub_141586860]], à `0x141586860` dans IDA (touche **G**).
 
 - Nom complet : `fLockpickBrokenPicksMult`
 - Valeur dans le jeu : **0**

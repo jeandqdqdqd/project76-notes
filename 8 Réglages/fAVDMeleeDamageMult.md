@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Statistiques calculées, au corps à corps : multiplicateur de dégâts"
+role: "Dégâts de mêlée ajoutés par point de Force (0,05 = +5 %)"
 valeur: "0.05"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFF058"
@@ -11,7 +11,9 @@ categorie: "Armure et dégâts"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armure et dégâts]]
 
-Statistiques calculées, au corps à corps : multiplicateur de dégâts
+Dégâts de mêlée ajoutés par point de Force (0,05 = +5 %)
+
+> **Vu dans le code** : lu dans [[sub_141574DF0]], à `0x141574DF0` dans IDA (touche **G**).
 
 - Nom complet : `fAVDMeleeDamageMult`
 - Valeur dans le jeu : **0.05**

@@ -169,9 +169,9 @@ Retour : [[Réglages - PNJ et IA]]
 | `fHostileActorInteriorDistance` | Ennemis, personnages : distance en intérieur | 1000 | `Project76Profile.exe+8018850` |  |
 | `fHostileFlyingActorExteriorDistance` | Ennemis, vol, personnages : distance en extérieur | 7500 | `Project76Profile.exe+8018890` |  |
 | `fIdleMarkerAngleTolerance` | Animations d'attente, repères : marge d'erreur d'angle | 1 | `Project76Profile.exe+7FFE8A8` |  |
-| [[fJumpFallHeightExponentNPC]] | Saut, chute, PNJ : coefficient de hauteur | 1.65 | `Project76Profile.exe+8017770` |  |
-| [[fJumpFallHeightMinNPC]] | Saut, PNJ : hauteur minimum de chute | 450 | `Project76Profile.exe+8017750` |  |
-| [[fJumpFallHeightMultNPC]] | Saut, chute, PNJ : multiplicateur de hauteur | 0.1 | `Project76Profile.exe+8017790` |  |
+| [[fJumpFallHeightExponentNPC]] | Dégâts de chute d'un PNJ : puissance du calcul (plus grand = les grandes chutes font bien plus mal) | 1.65 | `Project76Profile.exe+8017770` |  |
+| [[fJumpFallHeightMinNPC]] | Hauteur de chute sans dégâts pour un PNJ, en unités du jeu | 450 | `Project76Profile.exe+8017750` |  |
+| [[fJumpFallHeightMultNPC]] | Dégâts de chute d'un PNJ : multiplie la hauteur au-dessus du minimum, avant la puissance | 0.1 | `Project76Profile.exe+8017790` |  |
 | `fLeveledActorMultEasy` | Niveau : multiplicateur facile des personnages | 0.5 | `Project76Profile.exe+7FD35F8` |  |
 | `fLeveledActorMultHard` | Niveau : multiplicateur strict des personnages | 1 | `Project76Profile.exe+7FD3638` | Peut-être |
 | `fLeveledActorMultMedium` | Niveau : multiplicateur moyen des personnages | 0.7 | `Project76Profile.exe+7FD3618` | Peut-être |

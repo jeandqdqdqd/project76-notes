@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Points d'action (PA) : multiplicateur d'attaque puissante"
+role: "Multiplie le coût en PA d'une attaque puissante au corps à corps"
 valeur: "1.5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+802C688"
@@ -11,7 +11,9 @@ categorie: "Armure et dégâts"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armure et dégâts]]
 
-Points d'action (PA) : multiplicateur d'attaque puissante
+Multiplie le coût en PA d'une attaque puissante au corps à corps
+
+> **Vu dans le code** : lu dans [[sub_1415C0200]], à `0x1415C0200` dans IDA (touche **G**).
 
 - Nom complet : `fActionPointsPowerAttackMult`
 - Valeur dans le jeu : **1.5**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Arc et flèches : vitesse minimum"
+role: "Arc : part de la vitesse maximum gardée par une flèche tirée à la puissance minimum"
 valeur: "0.2"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8012BB0"
@@ -11,7 +11,9 @@ categorie: "Armes"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armes]]
 
-Arc et flèches : vitesse minimum
+Arc : part de la vitesse maximum gardée par une flèche tirée à la puissance minimum
+
+> **Vu dans le code** : lu dans [[sub_141578AF0]], à `0x141578AF0` dans IDA (touche **G**).
 
 - Nom complet : `fArrowMinVelocity`
 - Valeur dans le jeu : **0.2**

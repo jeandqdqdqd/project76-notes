@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Discrétion, en extérieur : multiplicateur de distance"
+role: "Discrétion : multiplie la distance de détection en extérieur"
 valeur: "1.25"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFAC88"
@@ -11,7 +11,9 @@ categorie: "Discrétion et détection"
 
 Système : [[Discrétion]] · Catégorie : [[Réglages - Discrétion et détection]]
 
-Discrétion, en extérieur : multiplicateur de distance
+Discrétion : multiplie la distance de détection en extérieur
+
+> **Vu dans le code** : lu dans [[sub_1415736E0]], à `0x1415736E0` dans IDA (touche **G**).
 
 - Nom complet : `fSneakExteriorDistanceMult`
 - Valeur dans le jeu : **1.25**

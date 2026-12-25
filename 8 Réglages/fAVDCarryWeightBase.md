@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Statistiques calculées : la charge portée de base"
+role: "Poids transportable de base, avant le bonus de Force"
 valeur: "150"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFF318"
@@ -11,7 +11,9 @@ categorie: "Joueur"
 
 Système : [[Joueur]] · Catégorie : [[Réglages - Joueur]]
 
-Statistiques calculées : la charge portée de base
+Poids transportable de base, avant le bonus de Force
+
+> **Vu dans le code** : lu dans [[sub_141575160]], à `0x141575160` dans IDA (touche **G**).
 
 - Nom complet : `fAVDCarryWeightBase`
 - Valeur dans le jeu : **150**

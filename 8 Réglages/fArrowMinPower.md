@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Arc et flèches : énergie minimum"
+role: "Arc : puissance d'un tir lâché tout de suite (1 = pleine puissance)"
 valeur: "0.35"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8012B90"
@@ -11,7 +11,9 @@ categorie: "Armes"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armes]]
 
-Arc et flèches : énergie minimum
+Arc : puissance d'un tir lâché tout de suite (1 = pleine puissance)
+
+> **Vu dans le code** : lu dans [[sub_141579EE0]], à `0x141579EE0` dans IDA (touche **G**).
 
 - Nom complet : `fArrowMinPower`
 - Valeur dans le jeu : **0.35**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Discrétion, sons : multiplicateur de ligne de vue"
+role: "Discrétion, bruit : part du bruit entendue sans ligne de vue directe (0,4 = 40 %)"
 valeur: "0.4"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFAD88"
@@ -11,7 +11,9 @@ categorie: "Discrétion et détection"
 
 Système : [[Discrétion]] · Catégorie : [[Réglages - Discrétion et détection]]
 
-Discrétion, sons : multiplicateur de ligne de vue
+Discrétion, bruit : part du bruit entendue sans ligne de vue directe (0,4 = 40 %)
+
+> **Vu dans le code** : lu dans [[sub_141573B00]], à `0x141573B00` dans IDA (touche **G**).
 
 - Nom complet : `fSneakSoundLosMult`
 - Valeur dans le jeu : **0.4**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Attaque puissante : durée de temps de repos"
+role: "Temps d'attente enregistré pour l'attaque puissante du joueur (0 = aucun ; effet exact supposé)"
 valeur: "0"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8010090"
@@ -11,7 +11,9 @@ categorie: "Armure et dégâts"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armure et dégâts]]
 
-Attaque puissante : durée de temps de repos
+Temps d'attente enregistré pour l'attaque puissante du joueur (0 = aucun ; effet exact supposé)
+
+> **Vu dans le code** : lu dans [[sub_142A410C0]], à `0x142A410C0` dans IDA (touche **G**).
 
 - Nom complet : `fPowerAttackCoolDownTime`
 - Valeur dans le jeu : **0**

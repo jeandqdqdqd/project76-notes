@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Effets magiques, explosions : énergie de base"
+role: "Explosion magique : force fixe ajoutée, même au bord"
 valeur: "100"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+801D358"
@@ -11,7 +11,9 @@ categorie: "Armes"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armes]]
 
-Effets magiques, explosions : énergie de base
+Explosion magique : force fixe ajoutée, même au bord
+
+> **Vu dans le code** : lu dans [[sub_1415882A0]], à `0x1415882A0` dans IDA (touche **G**).
 
 - Nom complet : `fMagicExplosionPowerBase`
 - Valeur dans le jeu : **100**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Atelier, budget : prix de la courbe du chemin"
+role: "Budget de construction : prix minimum d'un fil électrique"
 valeur: "0.25"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FDEFE8"
@@ -11,7 +11,9 @@ categorie: "Atelier et CAMP"
 
 Système : [[CAMP et atelier]] · Catégorie : [[Réglages - Atelier et CAMP]]
 
-Atelier, budget : prix de la courbe du chemin
+Budget de construction : prix minimum d'un fil électrique
+
+> **Vu dans le code** : lu dans [[sub_140EBBA10]], à `0x140EBBA10` dans IDA (touche **G**).
 
 - Nom complet : `fWorkshopBudgetSplineCost`
 - Valeur dans le jeu : **0.25**

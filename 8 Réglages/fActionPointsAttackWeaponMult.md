@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Points d'action (PA), attaque : multiplicateur des armes"
+role: "Attaque puissante : PA ajoutés selon le poids de l'arme, avant fPowerAttackActionPointsPenalty"
 valeur: "0.1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8014D70"
@@ -11,7 +11,9 @@ categorie: "Armes"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armes]]
 
-Points d'action (PA), attaque : multiplicateur des armes
+Attaque puissante : PA ajoutés selon le poids de l'arme, avant fPowerAttackActionPointsPenalty
+
+> **Vu dans le code** : lu dans [[sub_1415785B0]], à `0x1415785B0` dans IDA (touche **G**).
 
 - Nom complet : `fActionPointsAttackWeaponMult`
 - Valeur dans le jeu : **0.1**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Dégâts de base de déséquilibre"
+role: "Recul sur un coup : force fixe"
 valeur: "0"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8012990"
@@ -11,7 +11,9 @@ categorie: "Armure et dégâts"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armure et dégâts]]
 
-Dégâts de base de déséquilibre
+Recul sur un coup : force fixe
+
+> **Vu dans le code** : lu dans [[sub_141578940]], à `0x141578940` dans IDA (touche **G**).
 
 - Nom complet : `fKnockbackDamageBase`
 - Valeur dans le jeu : **0**

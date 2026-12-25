@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Multiplicateur du coût en points d'action (PA) des attaques au corps à corps en VATS"
+role: "VATS : multiplie le coût en PA des attaques au corps à corps"
 valeur: "1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+802C6C8"
@@ -11,7 +11,9 @@ categorie: "VATS"
 
 Système : [[VATS]] · Catégorie : [[Réglages - VATS]]
 
-Multiplicateur du coût en points d'action (PA) des attaques au corps à corps en VATS
+VATS : multiplie le coût en PA des attaques au corps à corps
+
+> **Vu dans le code** : lu dans [[sub_1415C0200]], à `0x1415C0200` dans IDA (touche **G**).
 
 - Nom complet : `fActionPointsVATSMeleeMult`
 - Valeur dans le jeu : **1**

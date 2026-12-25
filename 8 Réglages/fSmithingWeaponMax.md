@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Fabrication : les armes maximum"
+role: "Fabrication d'armes : multiplicateur au niveau maximum de compétence (1 = pas de bonus)"
 valeur: "1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+801BC18"
@@ -11,7 +11,9 @@ categorie: "Armes"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armes]]
 
-Fabrication : les armes maximum
+Fabrication d'armes : multiplicateur au niveau maximum de compétence (1 = pas de bonus)
+
+> **Vu dans le code** : lu dans [[sub_141586B30]], à `0x141586B30` dans IDA (touche **G**).
 
 - Nom complet : `fSmithingWeaponMax`
 - Valeur dans le jeu : **1**

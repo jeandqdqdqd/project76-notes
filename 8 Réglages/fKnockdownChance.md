@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Chance de déséquilibre"
+role: "Chute sur un coup : chance maximum (0,25 = 25 %)"
 valeur: "0.25"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8012930"
@@ -11,7 +11,9 @@ categorie: "Animation et physique"
 
 Système : [[Animation et physique]] · Catégorie : [[Réglages - Animation et physique]]
 
-Chance de déséquilibre
+Chute sur un coup : chance maximum (0,25 = 25 %)
+
+> **Vu dans le code** : lu dans [[sub_1415787F0]], à `0x1415787F0` dans IDA (touche **G**).
 
 - Nom complet : `fKnockdownChance`
 - Valeur dans le jeu : **0.25**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Atelier, courbe du chemin : les câbles maximum"
+role: "Atelier : mou d'un fil électrique à la longueur maximum"
 valeur: "0.15"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FDAC40"
@@ -11,7 +11,9 @@ categorie: "Atelier et CAMP"
 
 Système : [[CAMP et atelier]] · Catégorie : [[Réglages - Atelier et CAMP]]
 
-Atelier, courbe du chemin : les câbles maximum
+Atelier : mou d'un fil électrique à la longueur maximum
+
+> **Vu dans le code** : lu dans [[sub_140E24800]], à `0x140E24800` dans IDA (touche **G**).
 
 - Nom complet : `fWorkshopSplineMaxSlack:Workshop`
 - Valeur dans le jeu : **0.15**

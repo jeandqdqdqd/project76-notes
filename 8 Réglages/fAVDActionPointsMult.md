@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Statistiques calculées : multiplicateur des points d'action (PA)"
+role: "Points d'action (PA) ajoutés par point d'Agilité"
 valeur: "10"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFF2B8"
@@ -11,7 +11,9 @@ categorie: "Joueur"
 
 Système : [[Joueur]] · Catégorie : [[Réglages - Joueur]]
 
-Statistiques calculées : multiplicateur des points d'action (PA)
+Points d'action (PA) ajoutés par point d'Agilité
+
+> **Vu dans le code** : lu dans [[sub_141575100]], à `0x141575100` dans IDA (touche **G**).
 
 - Nom complet : `fAVDActionPointsMult`
 - Valeur dans le jeu : **10**

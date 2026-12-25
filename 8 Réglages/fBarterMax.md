@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Le commerce maximum"
+role: "Achat : prix avec 0 en Charisme, en nombre de fois la valeur de l'objet (la vente utilise l'inverse)"
 valeur: "3.5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFC408"
@@ -11,7 +11,9 @@ categorie: "Fabrication et objets"
 
 Système : [[Inventaire et objets]] · Catégorie : [[Réglages - Fabrication et objets]]
 
-Le commerce maximum
+Achat : prix avec 0 en Charisme, en nombre de fois la valeur de l'objet (la vente utilise l'inverse)
+
+> **Vu dans le code** : lu dans [[sub_1415747A0]], à `0x1415747A0` dans IDA (touche **G**).
 
 - Nom complet : `fBarterMax`
 - Valeur dans le jeu : **3.5**

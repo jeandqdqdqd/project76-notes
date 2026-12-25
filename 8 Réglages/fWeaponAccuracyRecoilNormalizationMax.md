@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Armes, recul, mise à l'échelle : précision maximum"
+role: "Précision affichée : recul qui donne la plus mauvaise note"
 valeur: "30"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8013D70"
@@ -11,7 +11,9 @@ categorie: "Armes"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armes]]
 
-Armes, recul, mise à l'échelle : précision maximum
+Précision affichée : recul qui donne la plus mauvaise note
+
+> **Vu dans le code** : lu dans [[sub_141577200]], à `0x141577200` dans IDA (touche **G**).
 
 - Nom complet : `fWeaponAccuracyRecoilNormalizationMax`
 - Valeur dans le jeu : **30**

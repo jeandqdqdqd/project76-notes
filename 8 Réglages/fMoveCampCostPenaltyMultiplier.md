@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Déplacement, C.A.M.P., prix : multiplicateur de pénalité"
+role: "Multiplie le prix si le C.A.M.P. est déplacé à nouveau trop tôt"
 valeur: "1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8019BB0"
@@ -11,7 +11,9 @@ categorie: "Atelier et CAMP"
 
 Système : [[CAMP et atelier]] · Catégorie : [[Réglages - Atelier et CAMP]]
 
-Déplacement, C.A.M.P., prix : multiplicateur de pénalité
+Multiplie le prix si le C.A.M.P. est déplacé à nouveau trop tôt
+
+> **Vu dans le code** : lu dans [[sub_141587050]], à `0x141587050` dans IDA (touche **G**).
 
 - Nom complet : `fMoveCampCostPenaltyMultiplier`
 - Valeur dans le jeu : **1**

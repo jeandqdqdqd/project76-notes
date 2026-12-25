@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Discrétion : correction d'alerte"
+role: "Discrétion : change la capacité à repérer d'un PNJ en alerte (0 = rien, 0,5 = +50 %)"
 valeur: "0"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFB068"
@@ -11,7 +11,9 @@ categorie: "Discrétion et détection"
 
 Système : [[Discrétion]] · Catégorie : [[Réglages - Discrétion et détection]]
 
-Discrétion : correction d'alerte
+Discrétion : change la capacité à repérer d'un PNJ en alerte (0 = rien, 0,5 = +50 %)
+
+> **Vu dans le code** : lu dans [[sub_141573B00]], à `0x141573B00` dans IDA (touche **G**).
 
 - Nom complet : `fSneakAlertMod`
 - Valeur dans le jeu : **0**

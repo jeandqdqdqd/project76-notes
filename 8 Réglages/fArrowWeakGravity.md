@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Arc et flèches : la trajectoire moins bonne"
+role: "Gravité d'une flèche tirée sans puissance (plus grand = elle tombe plus vite)"
 valeur: "1.75"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8012BF0"
@@ -11,7 +11,9 @@ categorie: "Armes"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armes]]
 
-Arc et flèches : la trajectoire moins bonne
+Gravité d'une flèche tirée sans puissance (plus grand = elle tombe plus vite)
+
+> **Vu dans le code** : lu dans [[sub_142B40CC0]], à `0x142B40CC0` dans IDA (touche **G**).
 
 - Nom complet : `fArrowWeakGravity`
 - Valeur dans le jeu : **1.75**

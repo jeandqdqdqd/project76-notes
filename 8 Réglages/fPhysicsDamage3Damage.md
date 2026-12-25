@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Physique : dégâts (n° 3)"
+role: "Objet lancé : dégâts de base d'un objet lourd"
 valeur: "100"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8011DD0"
@@ -11,7 +11,9 @@ categorie: "Armure et dégâts"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armure et dégâts]]
 
-Physique : dégâts (n° 3)
+Objet lancé : dégâts de base d'un objet lourd
+
+> **Vu dans le code** : lu dans [[sub_14154D670]], à `0x14154D670` dans IDA (touche **G**).
 
 - Nom complet : `fPhysicsDamage3Damage`
 - Valeur dans le jeu : **100**

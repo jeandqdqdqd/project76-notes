@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Arc et flèches : durée minimum des flèches"
+role: "Arc : temps avant que la puissance commence à monter, en secondes"
 valeur: "0.8"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8012B10"
@@ -11,7 +11,9 @@ categorie: "Armes"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armes]]
 
-Arc et flèches : durée minimum des flèches
+Arc : temps avant que la puissance commence à monter, en secondes
+
+> **Vu dans le code** : lu dans [[sub_141579EE0]], à `0x141579EE0` dans IDA (touche **G**).
 
 - Nom complet : `fArrowBowMinTime`
 - Valeur dans le jeu : **0.8**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Vie : décalage de la fatigue"
+role: "Vie fixe gagnée à chaque niveau, sans compter l'Endurance"
 valeur: "0"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFF3F8"
@@ -11,7 +11,9 @@ categorie: "Armure et dégâts"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armure et dégâts]]
 
-Vie : décalage de la fatigue
+Vie fixe gagnée à chaque niveau, sans compter l'Endurance
+
+> **Vu dans le code** : lu dans [[sub_1415751F0]], à `0x1415751F0` dans IDA (touche **G**).
 
 - Nom complet : `fHealthEnduranceOffset`
 - Valeur dans le jeu : **0**

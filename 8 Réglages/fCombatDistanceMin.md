@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Combat des PNJ : distance minimum"
+role: "Note entre deux combattants : distance sous laquelle l'éloignement ne compte pas"
 valeur: "400"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8012ED0"
@@ -11,7 +11,9 @@ categorie: "PNJ et IA"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - PNJ et IA]]
 
-Combat des PNJ : distance minimum
+Note entre deux combattants : distance sous laquelle l'éloignement ne compte pas
+
+> **Vu dans le code** : lu dans [[sub_141578CA0]], à `0x141578CA0` dans IDA (touche **G**).
 
 - Nom complet : `fCombatDistanceMin`
 - Valeur dans le jeu : **400**

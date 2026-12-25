@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Rare, butin : niveau maximum de base de la zone"
+role: "Butin rare : valeur fixe ajoutée au niveau maximum (côté zone)"
 valeur: "0"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FD68F0"
@@ -11,7 +11,9 @@ categorie: "Fabrication et objets"
 
 Système : [[Inventaire et objets]] · Catégorie : [[Réglages - Fabrication et objets]]
 
-Rare, butin : niveau maximum de base de la zone
+Butin rare : valeur fixe ajoutée au niveau maximum (côté zone)
+
+> **Vu dans le code** : lu dans [[sub_140D23A40]], à `0x140D23A40` dans IDA (touche **G**).
 
 - Nom complet : `fEpicLootMaxZoneLevelBase`
 - Valeur dans le jeu : **0**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Discrétion : poids de base d'équipement"
+role: "Discrétion, bruit : bruit de pas avec un équipement sans poids"
 valeur: "12"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFAD28"
@@ -11,7 +11,9 @@ categorie: "Discrétion et détection"
 
 Système : [[Discrétion]] · Catégorie : [[Réglages - Discrétion et détection]]
 
-Discrétion : poids de base d'équipement
+Discrétion, bruit : bruit de pas avec un équipement sans poids
+
+> **Vu dans le code** : lu dans [[sub_141573B00]], à `0x141573B00` dans IDA (touche **G**).
 
 - Nom complet : `fSneakEquippedWeightBase`
 - Valeur dans le jeu : **12**

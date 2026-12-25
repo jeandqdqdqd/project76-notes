@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Lumière : niveau maximum"
+role: "Discrétion, vue : lumière maximum prise en compte ; au-dessus, l'ombre n'aide plus"
 valeur: "150"
 type_ce: "4 Bytes"
 cheat_engine: "Project76Profile.exe+7FFAEA8"
@@ -11,7 +11,9 @@ categorie: "Joueur"
 
 Système : [[Joueur]] · Catégorie : [[Réglages - Joueur]]
 
-Lumière : niveau maximum
+Discrétion, vue : lumière maximum prise en compte ; au-dessus, l'ombre n'aide plus
+
+> **Vu dans le code** : lu dans [[sub_141573B00]], à `0x141573B00` dans IDA (touche **G**).
 
 - Nom complet : `iLightLevelMax`
 - Valeur dans le jeu : **150**

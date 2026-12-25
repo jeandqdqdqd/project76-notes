@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Armes, précision, cône : poids de tir"
+role: "Précision affichée : importance de la dispersion des tirs"
 valeur: "0.6"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8013DD0"
@@ -11,7 +11,9 @@ categorie: "Armes"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armes]]
 
-Armes, précision, cône : poids de tir
+Précision affichée : importance de la dispersion des tirs
+
+> **Vu dans le code** : lu dans [[sub_141577200]], à `0x141577200` dans IDA (touche **G**).
 
 - Nom complet : `fWeaponAccuracyConeOfFireWeight`
 - Valeur dans le jeu : **0.6**

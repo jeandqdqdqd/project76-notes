@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Sprint, points d'action (PA) : multiplicateur de perte"
+role: "PA perdus par seconde de sprint, avant les effets du poids et de l'Endurance"
 valeur: "11"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8017B10"
@@ -11,7 +11,9 @@ categorie: "Joueur"
 
 Système : [[Joueur]] · Catégorie : [[Réglages - Joueur]]
 
-Sprint, points d'action (PA) : multiplicateur de perte
+PA perdus par seconde de sprint, avant les effets du poids et de l'Endurance
+
+> **Vu dans le code** : lu dans [[sub_141585EA0]], à `0x141585EA0` dans IDA (touche **G**).
 
 - Nom complet : `fSprintActionPointsDrainMult`
 - Valeur dans le jeu : **11**

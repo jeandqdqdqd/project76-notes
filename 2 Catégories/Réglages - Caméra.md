@@ -167,9 +167,9 @@ Système : [[Caméra et graphismes]]
 | `fVertibirdAutoVanityZoom:Camera` | Caméra, Vertibird, inactivité du joueur automatique : le zoom | 975 | `Project76Profile.exe+80656D0` |  |
 | [[fVertibirdVanityModeMaxDist\|fVertibirdVanityModeMaxDist:Camera]] | Caméra, Vertibird, inactivité du joueur : distance maximum de mode | 2000 | `Project76Profile.exe+8066608` |  |
 | [[fVertibirdVanityModeMinDist\|fVertibirdVanityModeMinDist:Camera]] | Caméra, Vertibird, inactivité du joueur : distance minimum de mode | 975 | `Project76Profile.exe+80665E8` |  |
-| [[fWeaponAccuracyFOVNormalizationMax]] | Armes, mise à l'échelle : champ de vision maximum de précision | 12 | `Project76Profile.exe+8013DB0` |  |
-| [[fWeaponAccuracyFOVNormalizationMin]] | Armes, mise à l'échelle : champ de vision minimum de précision | 0 | `Project76Profile.exe+8013D90` |  |
-| [[fWeaponAccuracyFOVWeight]] | Armes, précision : poids de champ de vision | 0.4 | `Project76Profile.exe+8013E10` |  |
+| [[fWeaponAccuracyFOVNormalizationMax]] | Précision affichée : zoom qui donne la meilleure note | 12 | `Project76Profile.exe+8013DB0` |  |
+| [[fWeaponAccuracyFOVNormalizationMin]] | Précision affichée : zoom qui donne la plus mauvaise note | 0 | `Project76Profile.exe+8013D90` |  |
+| [[fWeaponAccuracyFOVWeight]] | Précision affichée : importance du zoom de l'arme | 0.4 | `Project76Profile.exe+8013E10` |  |
 | [[fWorkbenchCameraPitch\|fWorkbenchCameraPitch:Camera]] | Caméra, atelier : inclinaison de la caméra | 0.5 | `Project76Profile.exe+8065E28` |  |
 | `fWorkbenchCameraTranslateX:Camera` | Caméra, atelier : le déplacement, axe X | 0 | `Project76Profile.exe+8065E68` |  |
 | `fWorkbenchCameraTranslateY:Camera` | Caméra, atelier : le déplacement, axe Y | 50 | `Project76Profile.exe+8065E88` |  |

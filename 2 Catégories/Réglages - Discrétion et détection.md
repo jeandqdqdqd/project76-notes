@@ -23,7 +23,7 @@ Système : [[Discrétion]]
 | `fDetectEventDistanceNPC` | Détection, PNJ : distance des événements | 512 | `Project76Profile.exe+7FFB388` |  |
 | [[fDetectEventDistancePlayer]] | Détection, joueur : distance des événements | 2048 | `Project76Profile.exe+7FFB368` |  |
 | `fDetectEventDistanceVeryLoudMult` | Détection, événements : multiplicateur très bruyant de distance | 2 | `Project76Profile.exe+7FFB3A8` |  |
-| [[fDetectEventMaxDistanceMult]] | Détection, événements : multiplicateur de distance maximum | 2 | `Project76Profile.exe+7FFB3C8` |  |
+| [[fDetectEventMaxDistanceMult]] | Discrétion : multiplie la distance de détection d'un bruit précis (la limite reste fSneakMaxDistance) | 2 | `Project76Profile.exe+7FFB3C8` |  |
 | `fDetectionActionTimer` | Détection : minuteur d'action | 1.2 | `Project76Profile.exe+7FFDB28` | Peut-être |
 | [[fDetectionCheckShouldHelpDeadAllyTime]] | Détection, vérification, conseils demandés, mort : durée des alliés | 5 | `Project76Profile.exe+7FFB588` |  |
 | `fDetectionCheckShouldHelpTargetDistance` | Détection, vérification, conseils demandés : distance de la cible | 8192 | `Project76Profile.exe+7FFB568` |  |
@@ -47,7 +47,7 @@ Système : [[Discrétion]]
 | [[fDetectionObjectVisibilityMult]] | Détection, objets : multiplicateur de visibilité | 0.4 | `Project76Profile.exe+7FFB828` |  |
 | [[fDetectionObjectVisibilityMultMin]] | Détection, objets : multiplicateur minimum de visibilité | 0.15 | `Project76Profile.exe+7FFB868` |  |
 | [[fDetectionObjectVisibilityMultOffset]] | Détection, objets, visibilité, multiplicateur : décalage | 0.15 | `Project76Profile.exe+7FFB848` |  |
-| [[fDetectionSneakLightMod]] | Détection, discrétion : correction de la lumière | 15 | `Project76Profile.exe+7FFAFA8` |  |
+| [[fDetectionSneakLightMod]] | Discrétion, vue : visibilité fixe ajoutée, même dans le noir | 15 | `Project76Profile.exe+7FFAFA8` |  |
 | [[fDetectionStateExpireTime]] | Détection, état : durée de délai avant abandon | 30 | `Project76Profile.exe+7FFB548` |  |
 | `fDetectionUpdateTimeMax` | Détection : durée maximum de mise à jour | 2 | `Project76Profile.exe+7FFB528` |  |
 | `fDetectionUpdateTimeMin` | Détection : durée minimum de mise à jour | 1 | `Project76Profile.exe+7FFB508` |  |
@@ -79,51 +79,51 @@ Système : [[Discrétion]]
 | `fPropModScaleWeapfAimModelConeSneakMultiplier` | Modification d'arme, facteur, visée, modèles 3D, cône : multiplicateur de discrétion | 1 | `Project76Profile.exe+7FE50C8` | Peut-être |
 | `fSkillUsageSneakHidden` | Compétences, utilisation, discrétion : masquage | 2.5 | `Project76Profile.exe+801BAF8` |  |
 | `fSkillUsageSneakPerSecond` | Compétences, utilisation, par seconde : discrétion | 0.625 | `Project76Profile.exe+801BAD8` | Peut-être |
-| [[fSneakActionMult]] | Discrétion : multiplicateur d'action | 1 | `Project76Profile.exe+7FFAF88` |  |
-| [[fSneakAgilitySkillMax]] | Discrétion, agilité : les compétences maximum | 50 | `Project76Profile.exe+7FFAC68` |  |
-| [[fSneakAgilitySkillMin]] | Discrétion, agilité : les compétences minimum | 0 | `Project76Profile.exe+7FFAC48` |  |
-| [[fSneakAlertMod]] | Discrétion : correction d'alerte | 0 | `Project76Profile.exe+7FFB068` |  |
+| [[fSneakActionMult]] | Discrétion, bruit : importance du bruit des actions (tir, par exemple) | 1 | `Project76Profile.exe+7FFAF88` |  |
+| [[fSneakAgilitySkillMax]] | Discrétion : compétence du personnage accroupi avec 10 en Agilité | 50 | `Project76Profile.exe+7FFAC68` |  |
+| [[fSneakAgilitySkillMin]] | Discrétion : compétence du personnage accroupi avec 0 en Agilité | 0 | `Project76Profile.exe+7FFAC48` |  |
+| [[fSneakAlertMod]] | Discrétion : change la capacité à repérer d'un PNJ en alerte (0 = rien, 0,5 = +50 %) | 0 | `Project76Profile.exe+7FFB068` |  |
 | `fSneakAmbushNonTargetMod` | Discrétion : correction d'embuscade sans la cible | 0 | `Project76Profile.exe+7FFC9A8` | Peut-être |
-| `fSneakAmbushTargetMod` | Discrétion, embuscade : correction de la cible | 0.5 | `Project76Profile.exe+7FFAAE8` |  |
+| `fSneakAmbushTargetMod` | Discrétion : change la capacité à repérer la cible d'une embuscade (0,5 = +50 %) | 0.5 | `Project76Profile.exe+7FFAAE8` |  |
 | `fSneakAttackSkillUsageMelee` | Discrétion, attaque, compétences, au corps à corps : utilisation | 30 | `Project76Profile.exe+80122F0` |  |
 | `fSneakAttackSkillUsageRanged` | Discrétion, attaque, compétences, à distance : utilisation | 2.5 | `Project76Profile.exe+80122D0` |  |
-| `fSneakDetectionSizeLarge` | Discrétion : taille grande de détection | 1.5 | `Project76Profile.exe+7FFB1E8` |  |
-| [[fSneakDetectionSizeNormal]] | Discrétion : taille normale de détection | 1 | `Project76Profile.exe+7FFB1C8` |  |
-| `fSneakDetectionSizeSmall` | Discrétion : taille faible de détection | 0.5 | `Project76Profile.exe+7FFB1A8` |  |
-| `fSneakDetectionSizeVeryLarge` | Discrétion : taille très grande de détection | 2 | `Project76Profile.exe+7FFB208` |  |
-| [[fSneakDistanceAttenuationExponent]] | Discrétion, distance : coefficient d'atténuation | 2 | `Project76Profile.exe+7FFB0E8` |  |
-| [[fSneakEquippedWeightBase]] | Discrétion : poids de base d'équipement | 12 | `Project76Profile.exe+7FFAD28` |  |
-| [[fSneakEquippedWeightMult]] | Discrétion, équipement : multiplicateur de poids | 0.5 | `Project76Profile.exe+7FFAD48` |  |
-| [[fSneakExteriorDistanceMult]] | Discrétion, en extérieur : multiplicateur de distance | 1.25 | `Project76Profile.exe+7FFAC88` |  |
-| [[fSneakFlyingDistanceMult]] | Discrétion, vol : multiplicateur de distance | 3 | `Project76Profile.exe+7FFB0C8` |  |
-| [[fSneakLargeActorDistanceMult]] | Discrétion, personnages grands : multiplicateur de distance | 1 | `Project76Profile.exe+7FFB168` |  |
-| [[fSneakLightExteriorMult]] | Discrétion, lumière : multiplicateur en extérieur | 0.5 | `Project76Profile.exe+7FFADE8` |  |
-| [[fSneakLightMoveMult]] | Discrétion, lumière : multiplicateur de déplacement | 0.2 | `Project76Profile.exe+7FFAFC8` |  |
-| [[fSneakLightMult]] | Discrétion : multiplicateur de la lumière | 0.33 | `Project76Profile.exe+7FFADC8` |  |
-| [[fSneakLightRunMult]] | Discrétion, lumière : multiplicateur de course | 0.4 | `Project76Profile.exe+7FFAFE8` |  |
-| [[fSneakMaxDistance]] | Discrétion : distance maximum | 4096 | `Project76Profile.exe+7FFACE8` |  |
+| `fSneakDetectionSizeLarge` | Discrétion : multiplie la visibilité d'un grand personnage | 1.5 | `Project76Profile.exe+7FFB1E8` |  |
+| [[fSneakDetectionSizeNormal]] | Discrétion : multiplie la visibilité d'un personnage de taille normale | 1 | `Project76Profile.exe+7FFB1C8` |  |
+| `fSneakDetectionSizeSmall` | Discrétion : multiplie la visibilité d'un petit personnage | 0.5 | `Project76Profile.exe+7FFB1A8` |  |
+| `fSneakDetectionSizeVeryLarge` | Discrétion : multiplie la visibilité d'un très grand personnage | 2 | `Project76Profile.exe+7FFB208` |  |
+| [[fSneakDistanceAttenuationExponent]] | Discrétion : vitesse à laquelle vue et bruit baissent avec la distance (plus grand = plus vite) | 2 | `Project76Profile.exe+7FFB0E8` |  |
+| [[fSneakEquippedWeightBase]] | Discrétion, bruit : bruit de pas avec un équipement sans poids | 12 | `Project76Profile.exe+7FFAD28` |  |
+| [[fSneakEquippedWeightMult]] | Discrétion, bruit : hausse du bruit de pas selon le poids de l'équipement | 0.5 | `Project76Profile.exe+7FFAD48` |  |
+| [[fSneakExteriorDistanceMult]] | Discrétion : multiplie la distance de détection en extérieur | 1.25 | `Project76Profile.exe+7FFAC88` |  |
+| [[fSneakFlyingDistanceMult]] | Discrétion : multiplie la distance de détection quand l'un des deux vole | 3 | `Project76Profile.exe+7FFB0C8` |  |
+| [[fSneakLargeActorDistanceMult]] | Discrétion : renforce l'effet de la taille sur la visibilité et la distance | 1 | `Project76Profile.exe+7FFB168` |  |
+| [[fSneakLightExteriorMult]] | Discrétion, vue : importance de la lumière en extérieur | 0.5 | `Project76Profile.exe+7FFADE8` |  |
+| [[fSneakLightMoveMult]] | Discrétion, vue : visibilité ajoutée quand on bouge (0,2 = +20 %) | 0.2 | `Project76Profile.exe+7FFAFC8` |  |
+| [[fSneakLightMult]] | Discrétion, vue : importance de la lumière en intérieur | 0.33 | `Project76Profile.exe+7FFADC8` |  |
+| [[fSneakLightRunMult]] | Discrétion, vue : visibilité ajoutée quand on court, en plus du mouvement (0,4 = +40 %) | 0.4 | `Project76Profile.exe+7FFAFE8` |  |
+| [[fSneakMaxDistance]] | Discrétion : distance de détection maximum en intérieur, en unités du jeu | 4096 | `Project76Profile.exe+7FFACE8` |  |
 | `fSneakNoticedMin` | Discrétion : soupçon minimum | 0 | `Project76Profile.exe+7FFAC28` | Peut-être |
 | `fSneakNoticeMin` | Discrétion : soupçon minimum | -20 | `Project76Profile.exe+8021100` | Peut-être |
-| [[fSneakPerceptionSkillMax]] | Discrétion, perception : les compétences maximum | 90 | `Project76Profile.exe+7FFB0A8` |  |
-| [[fSneakPerceptionSkillMin]] | Discrétion, perception : les compétences minimum | 10 | `Project76Profile.exe+7FFB088` |  |
-| [[fSneakRunningMult]] | Discrétion : multiplicateur de course | 2 | `Project76Profile.exe+7FFADA8` |  |
+| [[fSneakPerceptionSkillMax]] | Discrétion : capacité à repérer d'un PNJ avec 10 en Perception | 90 | `Project76Profile.exe+7FFB0A8` |  |
+| [[fSneakPerceptionSkillMin]] | Discrétion : capacité à repérer d'un PNJ avec 0 en Perception | 10 | `Project76Profile.exe+7FFB088` |  |
+| [[fSneakRunningMult]] | Discrétion, bruit : multiplie le bruit de pas quand on court | 2 | `Project76Profile.exe+7FFADA8` |  |
 | `fSneakSizeBase` | Discrétion : taille de base | 20 | `Project76Profile.exe+7FFAF68` | Peut-être |
-| [[fSneakSkillMovementMult]] | Discrétion, compétences : multiplicateur de déplacement | 0.25 | `Project76Profile.exe+7FFAB28` |  |
-| [[fSneakSkillMult]] | Discrétion : multiplicateur des compétences | 0.5 | `Project76Profile.exe+7FFAD68` |  |
-| [[fSneakSleepBonus]] | Discrétion : bonus de sommeil | 0 | `Project76Profile.exe+7FFB148` |  |
-| [[fSneakSleepMod]] | Discrétion : correction de sommeil | 0 | `Project76Profile.exe+7FFB048` |  |
-| [[fSneakSoundBaseValue]] | Discrétion : valeur de base des sons | -20 | `Project76Profile.exe+7FFACC8` |  |
-| [[fSneakSoundLosMult]] | Discrétion, sons : multiplicateur de ligne de vue | 0.4 | `Project76Profile.exe+7FFAD88` |  |
+| [[fSneakSkillMovementMult]] | Discrétion, bruit : importance de l'écart entre qui repère et qui se cache | 0.25 | `Project76Profile.exe+7FFAB28` |  |
+| [[fSneakSkillMult]] | Discrétion, vue : importance des compétences, celle qui repère et celle qui se cache | 0.5 | `Project76Profile.exe+7FFAD68` |  |
+| [[fSneakSleepBonus]] | Discrétion, bruit : change le bruit entendu par un PNJ qui dort (0 = rien) | 0 | `Project76Profile.exe+7FFB148` |  |
+| [[fSneakSleepMod]] | Discrétion : change la capacité à repérer d'un PNJ qui dort (0 = rien, négatif = moins bonne) | 0 | `Project76Profile.exe+7FFB048` |  |
+| [[fSneakSoundBaseValue]] | Discrétion, bruit : note de départ (négatif = il faut du bruit pour être repéré) | -20 | `Project76Profile.exe+7FFACC8` |  |
+| [[fSneakSoundLosMult]] | Discrétion, bruit : part du bruit entendue sans ligne de vue directe (0,4 = 40 %) | 0.4 | `Project76Profile.exe+7FFAD88` |  |
 | `fSneakSoundRatingMult` | Discrétion, sons : multiplicateur de niveau de qualité | 0.025 | `Project76Profile.exe+7FFAB48` | Peut-être |
-| [[fSneakSoundsMult]] | Discrétion : multiplicateur des sons | 1 | `Project76Profile.exe+7FFAE08` |  |
-| `fSneakStealthBoyMult` | Discrétion : multiplicateur des personnages | 0 | `Project76Profile.exe+7FFB108` |  |
-| `fSneakTargetObservedDistanceMult` | Discrétion, cible, « Observed » : multiplicateur de distance | 1.25 | `Project76Profile.exe+7FFAD08` |  |
-| [[fSneakVisualBaseValue]] | Discrétion : valeur de base de visibilité | -20 | `Project76Profile.exe+7FFACA8` |  |
+| [[fSneakSoundsMult]] | Discrétion, bruit : multiplie tout le bruit entendu | 1 | `Project76Profile.exe+7FFAE08` |  |
+| `fSneakStealthBoyMult` | Discrétion : visibilité restante avec un Stealth Boy (0 = la lumière ne te trahit plus) | 0 | `Project76Profile.exe+7FFB108` |  |
+| `fSneakTargetObservedDistanceMult` | Discrétion : multiplie la distance de détection d'une cible déjà observée (supposé) | 1.25 | `Project76Profile.exe+7FFAD08` |  |
+| [[fSneakVisualBaseValue]] | Discrétion, vue : note de départ (négatif = il faut être assez visible pour être repéré) | -20 | `Project76Profile.exe+7FFACA8` |  |
 | [[fSneakVisualCoverMod]] | Discrétion, visibilité : correction à couvert | 0.5 | `Project76Profile.exe+7FFB128` |  |
-| [[fSneakVisualMinAngle]] | Discrétion : angle minimum de visibilité | 45 | `Project76Profile.exe+7FFABA8` |  |
-| [[fSneakVisualMinDistanceMax]] | Discrétion : distance minimum maximum de visibilité | 300 | `Project76Profile.exe+7FFAB88` |  |
-| [[fSneakVisualMinDistanceMin]] | Discrétion : distance minimum de visibilité | 150 | `Project76Profile.exe+7FFAB68` |  |
-| [[fSneakVisualMinValue]] | Discrétion : valeur minimum de visibilité | 25 | `Project76Profile.exe+7FFABC8` |  |
+| [[fSneakVisualMinAngle]] | Discrétion, vue : angle maximum, en degrés, pour que la note minimum joue | 45 | `Project76Profile.exe+7FFABA8` |  |
+| [[fSneakVisualMinDistanceMax]] | Discrétion, vue : distance à partir de laquelle la note minimum ne joue plus | 300 | `Project76Profile.exe+7FFAB88` |  |
+| [[fSneakVisualMinDistanceMin]] | Discrétion, vue : distance sous laquelle la note minimum joue à fond | 150 | `Project76Profile.exe+7FFAB68` |  |
+| [[fSneakVisualMinValue]] | Discrétion, vue : note minimum quand tu es tout près et devant le PNJ | 25 | `Project76Profile.exe+7FFABC8` |  |
 | `fSneakVisualRatingMult` | Discrétion, visibilité : multiplicateur de niveau de qualité | 0.025 | `Project76Profile.exe+7FFAB08` | Peut-être |
 | `fSpellCastingDetectionHitActorMod` | Magie, lancement, détection, impact : correction des personnages | 40 | `Project76Profile.exe+7FFDB08` | Peut-être |
 | `fSpellCastingDetectionMod` | Magie, lancement : correction de détection | 10 | `Project76Profile.exe+7FFDAE8` | Peut-être |

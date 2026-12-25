@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Déplacement, personnages : marche de base"
+role: "Vitesse de marche de base, en unités du jeu par seconde"
 valeur: "100"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+801AD30"
@@ -11,7 +11,9 @@ categorie: "Joueur"
 
 Système : [[Joueur]] · Catégorie : [[Réglages - Joueur]]
 
-Déplacement, personnages : marche de base
+Vitesse de marche de base, en unités du jeu par seconde
+
+> **Vu dans le code** : lu dans [[sub_141585050]], à `0x141585050` dans IDA (touche **G**).
 
 - Nom complet : `fMoveCharWalkBase`
 - Valeur dans le jeu : **100**

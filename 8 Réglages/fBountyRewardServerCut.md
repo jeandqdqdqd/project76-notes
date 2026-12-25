@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Prime, récompenses, serveur : coupure"
+role: "Part de la prime qui disparaît avant d'être donnée (0,5 = la moitié)"
 valeur: "0.5"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+801A570"
@@ -12,7 +12,9 @@ serveur: "Oui"
 
 Système : [[PNJ et IA]] · Catégorie : [[Réglages - Crimes et relations]]
 
-Prime, récompenses, serveur : coupure
+Part de la prime qui disparaît avant d'être donnée (0,5 = la moitié)
+
+> **Vu dans le code** : lu dans [[sub_14188F1D0]], à `0x14188F1D0` dans IDA (touche **G**).
 
 - Nom complet : `fBountyRewardServerCut`
 - Valeur dans le jeu : **0.5**

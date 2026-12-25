@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Membres : coefficient d'armure"
+role: "Dégâts à un membre : importance de la résistance (plus grand = mieux protégé)"
 valeur: "1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8014F90"
@@ -11,7 +11,9 @@ categorie: "Armure et dégâts"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armure et dégâts]]
 
-Membres : coefficient d'armure
+Dégâts à un membre : importance de la résistance (plus grand = mieux protégé)
+
+> **Vu dans le code** : lu dans [[sub_14157C5D0]], à `0x14157C5D0` dans IDA (touche **G**).
 
 - Nom complet : `fLimbArmorFactor`
 - Valeur dans le jeu : **1**

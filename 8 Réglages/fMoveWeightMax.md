@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Poids maximum de déplacement"
+role: "Poids à partir duquel la vitesse ne baisse plus (de l'équipement, supposé)"
 valeur: "60"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+801AC90"
@@ -11,7 +11,9 @@ categorie: "Autres"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Autres]]
 
-Poids maximum de déplacement
+Poids à partir duquel la vitesse ne baisse plus (de l'équipement, supposé)
+
+> **Vu dans le code** : lu dans [[sub_141585050]], à `0x141585050` dans IDA (touche **G**).
 
 - Nom complet : `fMoveWeightMax`
 - Valeur dans le jeu : **60**

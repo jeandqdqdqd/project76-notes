@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Crochetage, compétences : choix partiel de base"
+role: "Crochetage : zone où la serrure tourne un peu, avec 0 en compétence"
 valeur: "1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+801B918"
@@ -11,7 +11,9 @@ categorie: "Joueur"
 
 Système : [[Joueur]] · Catégorie : [[Réglages - Joueur]]
 
-Crochetage, compétences : choix partiel de base
+Crochetage : zone où la serrure tourne un peu, avec 0 en compétence
+
+> **Vu dans le code** : lu dans [[sub_1415868F0]], à `0x1415868F0` dans IDA (touche **G**).
 
 - Nom complet : `fLockpickSkillPartialPickBase`
 - Valeur dans le jeu : **1**

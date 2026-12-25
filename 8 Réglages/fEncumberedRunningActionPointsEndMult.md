@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Charge portée, course, points d'action (PA) : multiplicateur de fin"
+role: "Effet de chaque point d'Endurance sur le coût de la course trop chargé (0 = aucun)"
 valeur: "0"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+801BD98"
@@ -11,7 +11,9 @@ categorie: "Joueur"
 
 Système : [[Joueur]] · Catégorie : [[Réglages - Joueur]]
 
-Charge portée, course, points d'action (PA) : multiplicateur de fin
+Effet de chaque point d'Endurance sur le coût de la course trop chargé (0 = aucun)
+
+> **Vu dans le code** : lu dans [[sub_141585EF0]], à `0x141585EF0` dans IDA (touche **G**).
 
 - Nom complet : `fEncumberedRunningActionPointsEndMult`
 - Valeur dans le jeu : **0**

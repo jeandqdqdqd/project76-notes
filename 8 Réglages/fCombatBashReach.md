@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Combat des PNJ, coup de crosse : portée du bras"
+role: "Portée d'un coup de crosse, multipliée par la taille du personnage"
 valeur: "141"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8010530"
@@ -11,7 +11,9 @@ categorie: "Combat"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Combat]]
 
-Combat des PNJ, coup de crosse : portée du bras
+Portée d'un coup de crosse, multipliée par la taille du personnage
+
+> **Vu dans le code** : lu dans [[sub_1429752F0]], à `0x1429752F0` dans IDA (touche **G**).
 
 - Nom complet : `fCombatBashReach`
 - Valeur dans le jeu : **141**

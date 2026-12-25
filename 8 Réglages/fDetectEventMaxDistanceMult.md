@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Détection, événements : multiplicateur de distance maximum"
+role: "Discrétion : multiplie la distance de détection d'un bruit précis (la limite reste fSneakMaxDistance)"
 valeur: "2"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFB3C8"
@@ -11,7 +11,9 @@ categorie: "Discrétion et détection"
 
 Système : [[Discrétion]] · Catégorie : [[Réglages - Discrétion et détection]]
 
-Détection, événements : multiplicateur de distance maximum
+Discrétion : multiplie la distance de détection d'un bruit précis (la limite reste fSneakMaxDistance)
+
+> **Vu dans le code** : lu dans [[sub_141573910]], à `0x141573910` dans IDA (touche **G**).
 
 - Nom complet : `fDetectEventMaxDistanceMult`
 - Valeur dans le jeu : **2**

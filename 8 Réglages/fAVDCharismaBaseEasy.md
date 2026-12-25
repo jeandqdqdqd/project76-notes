@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Statistiques calculées : le charisme de base facile"
+role: "Persuasion facile : chance de départ avec 0 en Charisme, en %"
 valeur: "-35"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+7FFC2A8"
@@ -11,7 +11,9 @@ categorie: "Joueur"
 
 Système : [[Joueur]] · Catégorie : [[Réglages - Joueur]]
 
-Statistiques calculées : le charisme de base facile
+Persuasion facile : chance de départ avec 0 en Charisme, en %
+
+> **Vu dans le code** : lu dans [[sub_1415744D0]], à `0x1415744D0` dans IDA (touche **G**).
 
 - Nom complet : `fAVDCharismaBaseEasy`
 - Valeur dans le jeu : **-35**

@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Armes, tir, mise à l'échelle : cône maximum de précision"
+role: "Précision affichée : dispersion qui donne la plus mauvaise note"
 valeur: "20"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8013D30"
@@ -11,7 +11,9 @@ categorie: "Armes"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armes]]
 
-Armes, tir, mise à l'échelle : cône maximum de précision
+Précision affichée : dispersion qui donne la plus mauvaise note
+
+> **Vu dans le code** : lu dans [[sub_141577200]], à `0x141577200` dans IDA (touche **G**).
 
 - Nom complet : `fWeaponAccuracyConeOfFireNormalizationMax`
 - Valeur dans le jeu : **20**

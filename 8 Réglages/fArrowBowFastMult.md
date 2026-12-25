@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Arc et flèches : multiplicateur rapide des flèches"
+role: "Arc : vitesse d'arme considérée comme rapide (perte de vitesse maximum pour la flèche)"
 valeur: "1"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+8012B30"
@@ -11,7 +11,9 @@ categorie: "Armes"
 
 Système : [[Combat et armes]] · Catégorie : [[Réglages - Armes]]
 
-Arc et flèches : multiplicateur rapide des flèches
+Arc : vitesse d'arme considérée comme rapide (perte de vitesse maximum pour la flèche)
+
+> **Vu dans le code** : lu dans [[sub_141578AA0]], à `0x141578AA0` dans IDA (touche **G**).
 
 - Nom complet : `fArrowBowFastMult`
 - Valeur dans le jeu : **1**

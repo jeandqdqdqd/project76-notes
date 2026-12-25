@@ -1,6 +1,6 @@
 ---
 type: "réglage"
-role: "Zone idéale : valeur en moyenne"
+role: "Crochetage, serrure moyenne : taille de la bonne zone"
 valeur: "60"
 type_ce: "Float"
 cheat_engine: "Project76Profile.exe+801B8B8"
@@ -11,7 +11,9 @@ categorie: "Autres"
 
 Système : [[Scripts et moteur]] · Catégorie : [[Réglages - Autres]]
 
-Zone idéale : valeur en moyenne
+Crochetage, serrure moyenne : taille de la bonne zone
+
+> **Vu dans le code** : lu dans [[sub_141586860]], à `0x141586860` dans IDA (touche **G**).
 
 - Nom complet : `fSweetSpotAverage`
 - Valeur dans le jeu : **60**
